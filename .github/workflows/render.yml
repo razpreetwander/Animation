@@ -44,12 +44,14 @@ on:
         default: ''
         type: string
       voice:
-        description: 'Voice mode for stick-figure / zach-d-films (keep, kokoro, elevenlabs)'
+        description: 'Voice mode for stick-figure / zach-d-films (auto reads reel.json, or keep/edge/kokoro/elevenlabs)'
         required: false
-        default: 'keep'
+        default: 'auto'
         type: choice
         options:
+          - auto
           - keep
+          - edge
           - kokoro
           - elevenlabs
       voice_setup:
@@ -197,7 +199,7 @@ jobs:
           path: |
             kit/.venv
             kit/models
-          key: xsupreme-voice-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
+          key: xsupreme-voice-v2-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
 
       - name: Run kit/setup.sh
         if: steps.plan.outputs.has_targets == 'true'
@@ -231,7 +233,7 @@ jobs:
             render "${TARGET_LIST[@]}"
             --skill "${{ github.event.inputs.skill || 'auto' }}"
             --mode "${{ github.event.inputs.mode || 'video' }}"
-            --voice "${{ github.event.inputs.voice || 'keep' }}"
+            --voice "${{ github.event.inputs.voice || 'auto' }}"
             --workers 4
             --manifest-out build-artifacts/manifest.txt
           )

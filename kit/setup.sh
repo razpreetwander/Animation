@@ -113,7 +113,7 @@ if [ "${1:-}" = "--voice" ] || [ "${1:-}" = "--stick" ]; then
     "$VPY" -m venv "$KIT/.venv"
   fi
   "$KIT/.venv/bin/python" -m pip install -q --timeout 30 --retries 5 --upgrade pip
-  "$KIT/.venv/bin/python" -m pip install -q --timeout 30 --retries 5 numpy scipy soundfile kokoro-onnx sherpa-onnx
+  "$KIT/.venv/bin/python" -m pip install -q --timeout 30 --retries 5 numpy scipy soundfile edge-tts kokoro-onnx sherpa-onnx
   M="$KIT/models"
   mkdir -p "$M"
   say "downloading the voice and word-timing models (about 1 GB, once)"

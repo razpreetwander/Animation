@@ -205,7 +205,13 @@ def render_quick(skill: str, spec_path: Path, mode: str, snap_times: str | None)
 def render_stick_figure(folder: Path, mode: str, snap_times: str | None, voice: str, workers: int) -> list[Path]:
     engine = SKILLS / 'stick-figure' / 'engine'
     env = {'NODE_PATH': str(KIT / 'node_modules'), 'WORKERS': str(workers)}
+    py_venv = KIT / '.venv' / 'bin' / 'python'
     if mode == 'stills':
+        if voice.startswith('edge') and not (folder / 'audio' / 'lines.json').exists() and py_venv.exists():
+            edge_args = [py_venv, engine / 'tools' / 'tts_edge.py']
+            if ':' in voice:
+                edge_args.append(voice.split(':', 1)[1])
+            run_cmd(edge_args, cwd=folder, env=env)
         times = snap_times or '1.5,4.2,9.0'
         run_cmd(['node', engine / 'tools' / 'render.js', 'stills', times], cwd=folder, env=env)
         stills_dir = folder / 'stills'
@@ -247,6 +253,11 @@ def render_zach(folder: Path, mode: str, snap_times: str | None, voice: str) -> 
         if voice == 'elevenlabs':
             run_cmd([py_venv, SKILLS / 'stick-figure' / 'engine' / 'tools' / 'tts_elevenlabs.py', 'audio/vo_el.mp3'], cwd=folder)
             run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', 'audio/vo_el.mp3', '-ac', '1', '-ar', '44100', 'audio/vo.wav'], cwd=folder)
+        elif voice.startswith('edge') and py_venv.exists():
+            edge_args = [py_venv, SKILLS / 'stick-figure' / 'engine' / 'tools' / 'tts_edge.py']
+            if ':' in voice:
+                edge_args.append(voice.split(':', 1)[1])
+            run_cmd(edge_args, cwd=folder)
         elif py_venv.exists():
             run_cmd([py_venv, SKILLS / 'stick-figure' / 'engine' / 'tools' / 'tts_kokoro.py'], cwd=folder)
             if (audio_dir / 'vo_kokoro.wav').exists():
@@ -315,7 +326,7 @@ def cmd_render(args: argparse.Namespace) -> int:
         print(f'\n=== Rendering [{skill}] -> {target} ===', flush=True)
         mode = args.mode
         snap = args.snap or opts.get('snap')
-        voice = args.voice or opts.get('voice', 'keep')
+        voice = (None if args.voice in (None, 'auto') else args.voice) or opts.get('voice', 'keep')
         if skill in QUICK_SKILLS:
             rendered.extend(render_quick(skill, target, mode, snap))
         elif skill == 'stick-figure':

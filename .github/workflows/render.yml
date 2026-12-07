@@ -206,7 +206,15 @@ jobs:
             bash kit/setup.sh
           fi
           (cd kit && npx --yes playwright install-deps chromium)
-          npx --yes hyperframes@0.8.34 --help || true
+          echo "=== Diagnostic: node/npm versions ==="
+          node -v && npm -v
+          echo "=== Diagnostic: npx --loglevel=verbose hyperframes@0.8.34 --help ==="
+          npx --loglevel=verbose --yes hyperframes@0.8.34 --help || echo "npx exit=$?"
+          echo "=== Diagnostic: install hyperframes globally and test doctor ==="
+          npm install -g hyperframes@0.8.34
+          which hyperframes
+          hyperframes doctor || echo "doctor exit=$?"
+          hyperframes browser ensure || echo "browser ensure exit=$?"
 
       - name: Execute smoke render (2D + 3D WebGL)
         if: steps.plan.outputs.is_smoke == 'true'

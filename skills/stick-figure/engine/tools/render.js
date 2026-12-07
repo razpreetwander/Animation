@@ -20,6 +20,7 @@ const fs = require('fs');
   const fps = dims.fps;
   await page.setViewportSize({ width: dims.width, height: dims.height });
   await page.evaluate(async () => {
+    if (window.ASSETS_READY) await window.ASSETS_READY;
     await document.fonts.load('700 40px Poppins');
     await document.fonts.load('700 40px Lora');
     await document.fonts.load('600 40px Lora');

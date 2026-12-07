@@ -1,0 +1,18 @@
+{
+  "skill": "stick-figure",
+  "voice": "fish",
+  "aspect": "16:9",
+  "shards": 12,
+  "env": {
+    "FISH_MODEL": "s3-pro-free",
+    "FISH_FALLBACK_MODEL": "s3-pro",
+    "FISH_TEMPO": "1.06",
+    "FISH_WORKERS": "3",
+    "WHISPER_MODEL": "tiny",
+    "FFMPEG_PRESET": "veryfast",
+    "FFMPEG_TUNE": "animation",
+    "FFMPEG_CRF": "19",
+    "FFMPEG_THREADS": "1",
+    "GRAB_Q": "0.86"
+  }
+}

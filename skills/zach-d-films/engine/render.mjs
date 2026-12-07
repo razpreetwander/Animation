@@ -31,13 +31,15 @@ const browser = await launch(BR).catch(e => {
   console.log(`[render] could not start ${BR}; using Playwright's Chromium`);
   return launch('bundled');
 });
-const page = await browser.newPage({ viewport: { width: 720, height: 1280 } });
+const IS_16_9 = process.env.ANIM_ASPECT === '16:9';
+const VW = IS_16_9 ? 1280 : 720, VH = IS_16_9 ? 720 : 1280;
+const page = await browser.newPage({ viewport: { width: VW, height: VH } });
 page.on('console', m => { if (m.type() === 'error' || m.type() === 'warning') console.log('[page]', m.text()); });
 page.on('pageerror', e => console.log('[pageerror]', e.message));
-await page.goto(`http://127.0.0.1:${port}/index.html?render=1`);
+await page.goto(`http://127.0.0.1:${port}/index.html?render=1${IS_16_9 ? '&aspect=16:9' : ''}`);
 await page.waitForFunction(() => window.renderAt && window.ready);
 await page.evaluate(() => window.ready);
-const shot = () => page.screenshot({ clip: { x: 0, y: 0, width: 720, height: 1280 }, type: 'png' });
+const shot = () => page.screenshot({ clip: { x: 0, y: 0, width: VW, height: VH }, type: 'png' });
 
 const [mode, a, b, c, d, e] = process.argv.slice(2);
 if (mode === 'stills') {

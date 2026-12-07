@@ -7,7 +7,16 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { ShaderPass } from 'three/addons/postprocessing/ShaderPass.js';
 import { SHOTS, CAPTIONS, DURATION, FADES } from './shots.js';
 
-const W = 720, H = 1280;
+const qs0 = new URLSearchParams(location.search);
+const IS_16_9 = qs0.get('aspect') === '16:9';
+const W = IS_16_9 ? 1280 : 720, H = IS_16_9 ? 720 : 1280;
+const stageEl = document.getElementById('stage');
+stageEl.style.width = `${W}px`; stageEl.style.height = `${H}px`;
+if (IS_16_9) {
+  const capStyle = document.getElementById('cap').style;
+  capStyle.top = '575px';
+  capStyle.fontSize = '40px';
+}
 const renderer = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' });
 renderer.setPixelRatio(1);
 renderer.setSize(W, H);
@@ -15,7 +24,7 @@ renderer.toneMapping = THREE.ACESFilmicToneMapping;
 renderer.toneMappingExposure = 1.0;
 renderer.shadowMap.enabled = true;
 renderer.shadowMap.type = THREE.PCFSoftShadowMap;
-document.getElementById('stage').prepend(renderer.domElement);
+stageEl.prepend(renderer.domElement);
 
 // ---------- shared environment (reflections for the metal) ----------
 const SKY_FRAG = `
@@ -86,12 +95,12 @@ const renderPass = new RenderPass(dummyScene, dummyCam);
 const bokeh = new BokehPass(dummyScene, dummyCam, { focus: 2, aperture: 0.002, maxblur: 0.01 });
 const bloom = new UnrealBloomPass(new THREE.Vector2(W, H), 0.25, 0.4, 1.6);
 const grade = new ShaderPass({
-  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uVig: { value: 0.28 } },
+  uniforms: { tDiffuse: { value: null }, uTime: { value: 0 }, uVig: { value: 0.28 }, uAspect: { value: W / H } },
   vertexShader: `varying vec2 vUv; void main(){ vUv=uv; gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.); }`,
-  fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime, uVig; varying vec2 vUv;
+  fragmentShader: `uniform sampler2D tDiffuse; uniform float uTime, uVig, uAspect; varying vec2 vUv;
     float h(vec2 p){ return fract(sin(dot(p, vec2(12.9898,78.233)) + uTime*7.13) * 43758.5453); }
     void main(){ vec4 c = texture2D(tDiffuse, vUv);
-      vec2 q = vUv - 0.5; q.x *= 0.5625;
+      vec2 q = vUv - 0.5; q.x *= uAspect;
       c.rgb *= 1.0 - uVig * smoothstep(0.18, 0.62, length(q));
       c.rgb += (h(vUv*1280.0) - 0.5) * 0.018;
       gl_FragColor = c; }`,

@@ -12,6 +12,8 @@ const fs = require('fs');
   page.on('console', m => console.log('[page]', m.text()));
   page.on('pageerror', e => console.log('[err]', e.message));
   await page.goto('file://' + process.cwd() + '/web/index.html');
+  const dims = await page.evaluate(() => ({ width: typeof W === 'number' ? W : 1080, height: typeof H === 'number' ? H : 1920 }));
+  await page.setViewportSize(dims);
   await page.evaluate(async () => {
     await document.fonts.load('700 40px Poppins');
     await document.fonts.load('700 40px Lora');

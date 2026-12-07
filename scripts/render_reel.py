@@ -185,13 +185,20 @@ def ensure_symlink(src: Path, dst: Path) -> None:
     dst.symlink_to(src)
 
 
-def render_quick(skill: str, spec_path: Path, mode: str, snap_times: str | None) -> list[Path]:
+def render_quick(
+    skill: str,
+    spec_path: Path,
+    mode: str,
+    snap_times: str | None,
+    aspect: str | None = None,
+) -> list[Path]:
     builder = SKILLS / skill / 'build.py'
     cmd: list[str | Path] = [sys.executable, builder, spec_path]
     if mode == 'stills':
         times = snap_times or '2.0'
         cmd.extend(['--snap', times])
-    run_cmd(cmd, cwd=spec_path.parent)
+    env = {'ANIM_ASPECT': aspect} if aspect else None
+    run_cmd(cmd, cwd=spec_path.parent, env=env)
 
     spec_data = json.loads(spec_path.read_text(encoding='utf-8'))
     out = Path(spec_data['out']) if spec_data.get('out') else spec_path.with_suffix('.mp4')
@@ -207,7 +214,14 @@ def render_quick(skill: str, spec_path: Path, mode: str, snap_times: str | None)
     return outputs
 
 
-def render_stick_figure(folder: Path, mode: str, snap_times: str | None, voice: str, workers: int) -> list[Path]:
+def render_stick_figure(
+    folder: Path,
+    mode: str,
+    snap_times: str | None,
+    voice: str,
+    workers: int,
+    aspect: str = '9:16',
+) -> list[Path]:
     engine = SKILLS / 'stick-figure' / 'engine'
     env = {'NODE_PATH': str(KIT / 'node_modules'), 'WORKERS': str(workers)}
     py_venv = KIT / '.venv' / 'bin' / 'python'
@@ -233,6 +247,13 @@ def render_stick_figure(folder: Path, mode: str, snap_times: str | None, voice: 
     mp4 = folder / f'{folder.name}.mp4'
     outputs = [mp4] if mp4.exists() else []
     if mp4.exists():
+        if aspect == '16:9':
+            if str(KIT) not in sys.path:
+                sys.path.insert(0, str(KIT))
+            import anim as kit_anim
+            vw, vh = kit_anim.dimensions(mp4)
+            if vw < vh:
+                kit_anim.to_landscape(mp4)
         sheet = folder / f'{folder.name}.sheet.jpg'
         run_cmd([sys.executable, KIT / 'anim.py', 'sheet', mp4, sheet])
         if sheet.exists():
@@ -240,9 +261,15 @@ def render_stick_figure(folder: Path, mode: str, snap_times: str | None, voice: 
     return outputs
 
 
-def render_zach(folder: Path, mode: str, snap_times: str | None, voice: str) -> list[Path]:
+def render_zach(
+    folder: Path,
+    mode: str,
+    snap_times: str | None,
+    voice: str,
+    aspect: str = '9:16',
+) -> list[Path]:
     ensure_symlink(KIT / 'node_modules', folder / 'node_modules')
-    env = {'GL': os.environ.get('GL', 'swiftshader')}
+    env = {'GL': os.environ.get('GL', 'swiftshader'), 'ANIM_ASPECT': aspect}
 
     if mode == 'stills':
         times = snap_times or '1.5,6.8,14.0'
@@ -272,12 +299,13 @@ def render_zach(folder: Path, mode: str, snap_times: str | None, voice: str) -> 
     run_cmd(['node', folder / 'render.mjs', 'video', 'silent.mp4', '30'], cwd=folder, env=env)
 
     out_mp4 = folder / f'{folder.name}.mp4'
+    scale_vf = 'scale=1920:1080:flags=lanczos' if aspect == '16:9' else 'scale=1080:1920:flags=lanczos'
     if vo_wav.exists():
         run_cmd([
             'ffmpeg', '-v', 'error', '-y',
             '-i', 'silent.mp4', '-i', 'audio/vo.wav',
             '-map', '0:v', '-map', '1:a',
-            '-vf', 'scale=1080:1920:flags=lanczos',
+            '-vf', scale_vf,
             '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p',
             '-af', 'apad,loudnorm=I=-14:TP=-1.5',
             '-c:a', 'aac', '-b:a', '192k', '-shortest',
@@ -287,7 +315,7 @@ def render_zach(folder: Path, mode: str, snap_times: str | None, voice: str) -> 
         run_cmd([
             'ffmpeg', '-v', 'error', '-y',
             '-i', 'silent.mp4',
-            '-vf', 'scale=1080:1920:flags=lanczos',
+            '-vf', scale_vf,
             '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p',
             '-movflags', '+faststart', str(out_mp4.name),
         ], cwd=folder)
@@ -332,12 +360,13 @@ def cmd_render(args: argparse.Namespace) -> int:
         mode = args.mode
         snap = args.snap or opts.get('snap')
         voice = (None if args.voice in (None, 'auto') else args.voice) or opts.get('voice', 'keep')
+        requested_aspect = (None if args.aspect in (None, 'auto') else args.aspect) or opts.get('aspect')
         if skill in QUICK_SKILLS:
-            rendered.extend(render_quick(skill, target, mode, snap))
+            rendered.extend(render_quick(skill, target, mode, snap, aspect=requested_aspect))
         elif skill == 'stick-figure':
-            rendered.extend(render_stick_figure(target, mode, snap, voice, args.workers))
+            rendered.extend(render_stick_figure(target, mode, snap, voice, args.workers, aspect=requested_aspect or '9:16'))
         elif skill in {'zach-d-films', 'zach-3d-films'}:
-            rendered.extend(render_zach(target, mode, snap, voice))
+            rendered.extend(render_zach(target, mode, snap, voice, aspect=requested_aspect or '9:16'))
         else:
             raise ValueError(f'Unsupported skill: {skill}')
 
@@ -414,6 +443,7 @@ def build_parser() -> argparse.ArgumentParser:
     r.add_argument('targets', nargs='+', help='Spec JSON path(s) or reel folder path(s)')
     r.add_argument('--skill', default='auto', choices=['auto', *sorted(ALL_SKILLS)])
     r.add_argument('--mode', default='video', choices=['video', 'stills'])
+    r.add_argument('--aspect', default='auto', choices=['auto', '9:16', '16:9'], help='Output aspect ratio (default auto reads spec/reel.json, else 9:16)')
     r.add_argument('--snap', default=None, help='Comma-separated timestamps for stills/--snap')
     r.add_argument('--voice', default=None, help='Voice option for stick-figure/zach-d-films (keep|kokoro|elevenlabs|path)')
     r.add_argument('--workers', type=int, default=4, help='Parallel render workers for stick-figure')

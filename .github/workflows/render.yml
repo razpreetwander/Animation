@@ -43,6 +43,15 @@ on:
         required: false
         default: ''
         type: string
+      aspect:
+        description: 'Output aspect ratio (auto reads spec/reel.json, default 9:16, or 16:9 widescreen)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - '9:16'
+          - '16:9'
       voice:
         description: 'Voice mode for stick-figure / zach-d-films (auto reads reel.json, or keep/edge/kokoro/elevenlabs)'
         required: false
@@ -83,7 +92,7 @@ concurrency:
 
 jobs:
   render:
-    name: Render 9:16 Animation (X SUPREME)
+    name: Render Animation (X SUPREME)
     runs-on: ubuntu-latest
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
     env:
@@ -233,6 +242,7 @@ jobs:
             render "${TARGET_LIST[@]}"
             --skill "${{ github.event.inputs.skill || 'auto' }}"
             --mode "${{ github.event.inputs.mode || 'video' }}"
+            --aspect "${{ github.event.inputs.aspect || 'auto' }}"
             --voice "${{ github.event.inputs.voice || 'auto' }}"
             --workers 4
             --manifest-out build-artifacts/manifest.txt

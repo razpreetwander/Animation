@@ -53,7 +53,7 @@ def load_spec(path, defaults):
     spec = json.loads(Path(path).read_text(encoding='utf-8'))
     for k, v in defaults.items():
         spec.setdefault(k, v)
-    unknown = sorted(set(spec) - set(defaults) - {'out', 'hold', 'template'})
+    unknown = sorted(set(spec) - set(defaults) - {'out', 'hold', 'template', 'aspect'})
     if unknown:
         print(f'note: ignoring unknown spec fields: {", ".join(unknown)}')
     return spec
@@ -106,15 +106,53 @@ def snapshots(work, times, out_dir):
     print(f'wrote {len(shots)} snapshots to {out_dir}')
 
 
+def dimensions(video):
+    r = subprocess.run(
+        ['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0:s=x', str(video)],
+        capture_output=True, text=True, check=True,
+    )
+    w, h = r.stdout.strip().split('x')
+    return int(w), int(h)
+
+
+def to_landscape(video, out=None):
+    """Frame a 9:16 video cleanly inside 1920x1080 with darkened blurred ambient background (preserves audio)."""
+    video = Path(video)
+    vw, vh = dimensions(video)
+    if vw == 1920 and vh == 1080:
+        return video
+    target = Path(out) if out else video
+    tmp = video.with_name(video.stem + '.16x9.part.mp4')
+    vf = (
+        '[0:v]split=2[bg][fg];'
+        '[bg]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,boxblur=35:12,eq=brightness=-0.22[bgf];'
+        '[fg]scale=-2:1080:flags=lanczos[fgf];'
+        '[bgf][fgf]overlay=(W-w)/2:(H-h)/2,format=yuv420p[v]'
+    )
+    run([
+        'ffmpeg', '-v', 'error', '-y', '-i', video,
+        '-filter_complex', vf, '-map', '[v]', '-map', '0:a?',
+        '-c:v', 'libx264', '-preset', 'medium', '-crf', '18',
+        '-c:a', 'copy', '-movflags', '+faststart', tmp,
+    ])
+    shutil.move(tmp, target)
+    return target
+
+
 def sheet(video, out, n=6):
-    """contact sheet of a finished video; the red frame is the part Instagram leaves uncovered"""
-    tw, th = 270, 480
-    k = tw / W
-    draw = (f'drawbox=x={SAFE_SIDE * k:.0f}:y={SAFE_TOP * k:.0f}:w={(W - 2 * SAFE_SIDE) * k:.0f}:'
-            f'h={(SAFE_BOTTOM - SAFE_TOP) * k:.0f}:color=red@0.8:t=2')
+    """contact sheet of a finished video; marks Instagram safe area for 9:16 vertical videos"""
+    vw, vh = dimensions(video)
     rate = n / duration(video)
-    run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-vf', f'fps={rate:.5f},scale={tw}:{th},{draw},tile={n}x1',
-         '-frames:v', '1', out])
+    if vw > vh:
+        tw, th = 320, 180
+        vf = f'fps={rate:.5f},scale={tw}:{th},tile={n}x1'
+    else:
+        tw, th = 270, 480
+        k = tw / W
+        draw = (f'drawbox=x={SAFE_SIDE * k:.0f}:y={SAFE_TOP * k:.0f}:w={(W - 2 * SAFE_SIDE) * k:.0f}:'
+                f'h={(SAFE_BOTTOM - SAFE_TOP) * k:.0f}:color=red@0.8:t=2')
+        vf = f'fps={rate:.5f},scale={tw}:{th},{draw},tile={n}x1'
+    run(['ffmpeg', '-v', 'error', '-y', '-i', video, '-vf', vf, '-frames:v', '1', out])
 
 
 def still(video, t, out):
@@ -146,6 +184,9 @@ def build(template, defaults, duration=lambda spec: 4.0, three=False, check=None
         snapshots(work, snap, out.with_suffix('.snaps'))
         return
     render(work, out)
+    aspect = spec.get('aspect') or os.environ.get('ANIM_ASPECT', '9:16')
+    if aspect == '16:9':
+        to_landscape(out)
     sh = out.with_suffix('.sheet.jpg')
     sheet(out, sh)
     print(f'done: {out}\nsheet: {sh}')

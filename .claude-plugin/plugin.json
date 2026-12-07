@@ -1,0 +1,26 @@
+{
+  "name": "x-supreme-animation-skills",
+  "version": "1.1.0",
+  "description": "X SUPREME Animation Studio by razpreetwander — Eleven open-source, code-first skills for 9:16 Reels & Shorts (2D, 3D, Voxel, Kurzgesagt-style, Line Art, Stick-Figure & 3D Explainers), powered by HyperFrames, Three.js, Playwright & GitHub Actions Cloud Rendering.",
+  "author": {
+    "name": "razpreetwander (X SUPREME)",
+    "url": "https://github.com/razpreetwander/Animation"
+  },
+  "homepage": "https://github.com/razpreetwander/Animation",
+  "repository": "https://github.com/razpreetwander/Animation",
+  "license": "MIT",
+  "keywords": [
+    "x-supreme",
+    "razpreetwander",
+    "animation",
+    "hyperframes",
+    "github-actions",
+    "instagram-reels",
+    "youtube-shorts",
+    "kurzgesagt",
+    "low-poly",
+    "motion-graphics",
+    "three.js",
+    "voxel"
+  ]
+}

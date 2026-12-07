@@ -1,0 +1,15 @@
+{
+  "name": "x-supreme-animation",
+  "owner": {
+    "name": "razpreetwander (X SUPREME)",
+    "url": "https://github.com/razpreetwander/Animation"
+  },
+  "description": "X SUPREME open-source code-first animation studio by razpreetwander (based on MIT-licensed claude-animation-skills).",
+  "plugins": [
+    {
+      "name": "x-supreme-animation-skills",
+      "source": "./",
+      "description": "Eleven code-first 9:16 animation skills and full explainer engines: low-poly 3D, Minecraft-style voxel build, 3D cartoon explainer (zach-d-films / zach-3d-films), Kurzgesagt-style flat space, Dan Koe-style line art, stick-figure explainer, minimal steps, 3D map route, 3D exploded view, and animated line graph."
+    }
+  ]
+}

@@ -1,0 +1,283 @@
+name: X SUPREME Cloud Render
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'reels/**'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Spec JSON or reel directory (e.g. reels/my-reel or __smoke_test__)'
+        required: true
+        default: '__smoke_test__'
+        type: string
+      skill:
+        description: 'Skill override (auto detects from filename/folder)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - graph
+          - minimalistic-graphics
+          - dan-koe
+          - kurzgesagt
+          - map-route
+          - breakdown
+          - low-poly
+          - minecraft
+          - stick-figure
+          - zach-d-films
+          - zach-3d-films
+      mode:
+        description: 'Render full video or quick PNG stills'
+        required: false
+        default: 'video'
+        type: choice
+        options:
+          - video
+          - stills
+      snap_times:
+        description: 'Comma-separated seconds for stills/--snap (e.g. 1.5,3.2)'
+        required: false
+        default: ''
+        type: string
+      voice:
+        description: 'Voice mode for stick-figure / zach-d-films (keep, kokoro, elevenlabs)'
+        required: false
+        default: 'keep'
+        type: choice
+        options:
+          - keep
+          - kokoro
+          - elevenlabs
+      voice_setup:
+        description: 'Voice model setup (auto detects engine skills)'
+        required: false
+        default: 'auto'
+        type: choice
+        options:
+          - auto
+          - 'true'
+          - 'false'
+      include_3d_smoke:
+        description: 'When target=__smoke_test__, also test 3D WebGL (breakdown)'
+        required: false
+        default: true
+        type: boolean
+      commit_outputs:
+        description: 'Commit rendered .mp4 and .sheet.jpg outputs back to the repo'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+concurrency:
+  group: render-${{ github.ref }}-${{ github.event.inputs.target || 'push' }}
+  cancel-in-progress: false
+
+jobs:
+  render:
+    name: Render 9:16 Animation (X SUPREME)
+    runs-on: ubuntu-latest
+    if: "!contains(github.event.head_commit.message, '[skip ci]')"
+    env:
+      GL: swiftshader
+      ANIM_IPV4: '1'
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'npm'
+          cache-dependency-path: kit/package-lock.json
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Determine render targets and voice requirement
+        id: plan
+        run: |
+          set -euo pipefail
+          MODE="${{ github.event.inputs.mode || 'video' }}"
+          TARGET="${{ github.event.inputs.target || '' }}"
+          SKILL="${{ github.event.inputs.skill || 'auto' }}"
+          VOICE_SETUP="${{ github.event.inputs.voice_setup || 'auto' }}"
+
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            if [ "$TARGET" = "__smoke_test__" ]; then
+              echo "is_smoke=true" >> "$GITHUB_OUTPUT"
+              echo "has_targets=true" >> "$GITHUB_OUTPUT"
+              echo "targets=__smoke_test__" >> "$GITHUB_OUTPUT"
+              NEED_VOICE="false"
+            else
+              echo "is_smoke=false" >> "$GITHUB_OUTPUT"
+              echo "has_targets=true" >> "$GITHUB_OUTPUT"
+              echo "targets=$TARGET" >> "$GITHUB_OUTPUT"
+              if [ "$VOICE_SETUP" = "auto" ]; then
+                NEED_VOICE=$(python3 scripts/render_reel.py check-voice "$TARGET" --skill "$SKILL")
+              else
+                NEED_VOICE="$VOICE_SETUP"
+              fi
+            fi
+          else
+            echo "is_smoke=false" >> "$GITHUB_OUTPUT"
+            BASE="${{ github.event.before }}"
+            if [ -z "$BASE" ] || [ "$BASE" = "0000000000000000000000000000000000000000" ]; then
+              BASE="HEAD~1"
+            fi
+            mapfile -t CHANGED < <(git diff --name-only --diff-filter=ACMR "$BASE" HEAD -- reels/ 2>/dev/null || git ls-files reels/)
+            FILTERED=()
+            for f in "${CHANGED[@]}"; do
+              case "$f" in
+                *.mp4|*.sheet.jpg|*.png|*.jpg|*.md|*.wav|*.m4a) ;;
+                *) [ -e "$f" ] && FILTERED+=("$f") ;;
+              esac
+            done
+            if [ "${#FILTERED[@]}" -eq 0 ]; then
+              echo "has_targets=false" >> "$GITHUB_OUTPUT"
+              echo "targets=" >> "$GITHUB_OUTPUT"
+              NEED_VOICE="false"
+            else
+              echo "has_targets=true" >> "$GITHUB_OUTPUT"
+              {
+                echo "targets<<EOF"
+                printf '%s\n' "${FILTERED[@]}"
+                echo "EOF"
+              } >> "$GITHUB_OUTPUT"
+              NEED_VOICE=$(python3 scripts/render_reel.py check-voice "${FILTERED[@]}")
+            fi
+          fi
+          echo "need_voice=$NEED_VOICE" >> "$GITHUB_OUTPUT"
+          echo "Plan -> is_smoke=$(grep '^is_smoke=' "$GITHUB_OUTPUT" | cut -d= -f2) need_voice=$NEED_VOICE"
+
+      - name: Ensure ffmpeg and Playwright Chromium OS deps
+        if: steps.plan.outputs.has_targets == 'true'
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ffmpeg
+          fi
+          ffmpeg -version | head -n 2
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
+          fi
+
+      - name: Cache kit dependencies & Playwright browsers
+        if: steps.plan.outputs.has_targets == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            kit/node_modules
+            kit/vendor
+            ~/.cache/ms-playwright
+          key: xsupreme-kit-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
+
+      - name: Cache voice venv & Kokoro/Parakeet models
+        if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.need_voice == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            kit/.venv
+            kit/models
+          key: xsupreme-voice-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
+
+      - name: Run kit/setup.sh
+        if: steps.plan.outputs.has_targets == 'true'
+        run: |
+          set -euo pipefail
+          if [ "${{ steps.plan.outputs.need_voice }}" = "true" ]; then
+            bash kit/setup.sh --voice
+          else
+            bash kit/setup.sh
+          fi
+          (cd kit && npx --yes playwright install-deps chromium)
+
+      - name: Execute smoke render (2D + 3D WebGL)
+        if: steps.plan.outputs.is_smoke == 'true'
+        run: |
+          set -euo pipefail
+          EXTRA=""
+          if [ "${{ github.event.inputs.include_3d_smoke }}" = "true" ]; then
+            EXTRA="--include-3d"
+          fi
+          python3 scripts/render_reel.py smoke --out-dir build-artifacts/smoke $EXTRA
+
+      - name: Render target reels / specs
+        if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.is_smoke == 'false'
+        run: |
+          set -euo pipefail
+          mapfile -t TARGET_LIST <<< "${{ steps.plan.outputs.targets }}"
+          ARGS=(
+            render "${TARGET_LIST[@]}"
+            --skill "${{ github.event.inputs.skill || 'auto' }}"
+            --mode "${{ github.event.inputs.mode || 'video' }}"
+            --voice "${{ github.event.inputs.voice || 'keep' }}"
+            --workers 4
+            --manifest-out build-artifacts/manifest.txt
+          )
+          if [ -n "${{ github.event.inputs.snap_times || '' }}" ]; then
+            ARGS+=(--snap "${{ github.event.inputs.snap_times }}")
+          fi
+          mkdir -p build-artifacts
+          python3 scripts/render_reel.py "${ARGS[@]}"
+
+      - name: Upload rendered outputs as GitHub Actions artifact
+        if: steps.plan.outputs.has_targets == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-supreme-renders-${{ github.run_number }}
+          path: |
+            build-artifacts/smoke/*.mp4
+            build-artifacts/smoke/*.sheet.jpg
+            reels/**/*.mp4
+            reels/**/*.sheet.jpg
+            reels/**/*.snaps/*.png
+            reels/**/stills/*
+            !reels/**/silent.mp4
+          if-no-files-found: warn
+          retention-days: 14
+
+      - name: Commit rendered outputs back to branch (optional)
+        if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.is_smoke == 'false' && github.event.inputs.commit_outputs == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "x-supreme-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -f build-artifacts/manifest.txt ]; then
+            while IFS= read -r f; do
+              [ -n "$f" ] && [ -e "$f" ] && git add -f "$f"
+            done < build-artifacts/manifest.txt
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "render: update generated reels [skip ci]"
+            git push
+          else
+            echo "No new rendered files to commit."
+          fi
+
+      - name: Write workflow summary
+        if: always()
+        run: |
+          {
+            echo "## X SUPREME Cloud Render Summary"
+            echo "- **Maintainer:** razpreetwander (X SUPREME)"
+            echo "- **Trigger:** \`${{ github.event_name }}\`"
+            echo "- **Voice models installed:** \`${{ steps.plan.outputs.need_voice || 'false' }}\`"
+            echo ""
+            echo "### Generated Media Files"
+            find build-artifacts reels -maxdepth 4 \( -name '*.mp4' -o -name '*.sheet.jpg' -o -name '*.png' \) ! -name 'silent.mp4' 2>/dev/null | sort | sed 's/^/- \`/;s/$/\`/' || true
+          } >> "$GITHUB_STEP_SUMMARY"

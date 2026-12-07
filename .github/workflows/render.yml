@@ -53,13 +53,14 @@ on:
           - '9:16'
           - '16:9'
       voice:
-        description: 'Voice mode for stick-figure / zach-d-films (auto reads reel.json, or keep/edge/kokoro/elevenlabs)'
+        description: 'Voice mode for stick-figure / zach-d-films (auto reads reel.json, or keep/fish/edge/kokoro/elevenlabs)'
         required: false
         default: 'auto'
         type: choice
         options:
           - auto
           - keep
+          - fish
           - edge
           - kokoro
           - elevenlabs
@@ -195,6 +196,7 @@ jobs:
       ANIM_IPV4: '1'
       ONNXRUNTIME_NODE_INSTALL_CUDA: skip
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
 
     steps:
       - name: Checkout repository
@@ -343,6 +345,7 @@ jobs:
       ANIM_IPV4: '1'
       ONNXRUNTIME_NODE_INSTALL_CUDA: skip
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      FISH_API_KEY: ${{ secrets.FISH_API_KEY }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4

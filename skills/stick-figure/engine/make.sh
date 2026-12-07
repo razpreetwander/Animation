@@ -27,6 +27,8 @@ case "$VOICE" in
   kokoro)     "$PY" "$ENGINE/tools/tts_kokoro.py"; cp audio/vo_kokoro.wav audio/vo.wav ;;
   edge)       "$PY" "$ENGINE/tools/tts_edge.py"; SKIP_ALIGN=1 ;;
   edge:*)     "$PY" "$ENGINE/tools/tts_edge.py" "${VOICE#edge:}"; SKIP_ALIGN=1 ;;
+  fish)       "$PY" "$ENGINE/tools/tts_fish.py"; SKIP_ALIGN=1 ;;
+  fish:*)     FISH_REFERENCE_ID="${VOICE#fish:}" "$PY" "$ENGINE/tools/tts_fish.py"; SKIP_ALIGN=1 ;;
   elevenlabs) "$PY" "$ENGINE/tools/tts_elevenlabs.py" audio/vo_el.mp3
               ffmpeg -v error -y -i audio/vo_el.mp3 -ac 1 -ar 44100 audio/vo.wav ;;
   *)          ffmpeg -v error -y -i "$VOICE" -ac 1 -ar 44100 audio/vo.wav ;;

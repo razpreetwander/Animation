@@ -1,4 +1,4 @@
-// ---------- Fast 16:9 Compositor: shots, whip transitions, Devanagari/English captions, cached grade ----------
+// ---------- Fast Light-Mode 16:9 Compositor: pop transitions, sparkles, Devanagari/English captions ----------
 const canvas = document.getElementById('c'); canvas.width = W; canvas.height = H;
 const out = canvas.getContext('2d');
 const buf = document.createElement('canvas'); buf.width = W; buf.height = H; const bctx = buf.getContext('2d');
@@ -25,14 +25,14 @@ const DUR = (typeof TOTAL_VO_DUR !== 'undefined' && TOTAL_VO_DUR > 0)
 window.SHOT_SPANS = SHOTS.map((s, i) => [toNew(s.start), i === SHOTS.length - 1 ? DUR : toNew(s.end)]);
 const TOTAL_FRAMES = Math.round(DUR * FPS);
 
-// Precompute static widescreen radial vignette ONCE (avoids 2M-pixel gradient & overlay cost per frame)
+// Subtle airy paper-edge frame glow (no dark vignette!)
 const vigCan = document.createElement('canvas');
 vigCan.width = W; vigCan.height = H;
 (() => {
   const vc = vigCan.getContext('2d');
-  const g = vc.createRadialGradient(W / 2, H * 0.48, H * 0.42, W / 2, H / 2, W * 0.62);
-  g.addColorStop(0, 'rgba(0,0,0,0)');
-  g.addColorStop(1, 'rgba(8,6,18,0.34)');
+  const g = vc.createRadialGradient(W / 2, H * 0.48, H * 0.45, W / 2, H / 2, W * 0.66);
+  g.addColorStop(0, 'rgba(255,255,255,0)');
+  g.addColorStop(1, 'rgba(100,116,139,0.12)');
   vc.fillStyle = g;
   vc.fillRect(0, 0, W, H);
 })();
@@ -63,7 +63,7 @@ const ACCENT_RE = /^(england|superpower|1066|1215|1348|1485|1534|1588|1600|1607|
 function drawCaption(ctx, t) {
   const c = CHUNKS.find(c => t >= c.s && t < c.e); if (!c) return;
   const txt = capText(c.text); if (!txt) return;
-  const k = clamp((t - c.s) / .08); const sc = .88 + .12 * backOut(k);
+  const k = clamp((t - c.s) / .08); const sc = .86 + .14 * backOut(k);
   const hasAccent = txt.split(' ').some(w => ACCENT_RE.test(w));
   const fillCol = hasAccent ? '#ffd84d' : '#ffffff';
 
@@ -76,20 +76,54 @@ function drawCaption(ctx, t) {
   ctx.textBaseline = 'middle';
 
   const tw = Math.min(1500, ctx.measureText(txt).width + 64);
-  ctx.fillStyle = 'rgba(10, 12, 22, 0.72)';
-  ctx.beginPath(); ctx.roundRect(-tw / 2, -40, tw, 80, 16); ctx.fill();
-  ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,0.16)'; ctx.stroke();
+  ctx.fillStyle = 'rgba(15, 23, 42, 0.86)';
+  ctx.beginPath(); ctx.roundRect(-tw / 2, -40, tw, 80, 18); ctx.fill();
+  ctx.lineWidth = 2.5; ctx.strokeStyle = 'rgba(255,255,255,0.28)'; ctx.stroke();
 
-  ctx.lineWidth = 10; ctx.strokeStyle = '#0e0c14'; ctx.lineJoin = 'round'; ctx.strokeText(txt, 0, 2);
+  ctx.lineWidth = 8; ctx.strokeStyle = '#0f172a'; ctx.lineJoin = 'round'; ctx.strokeText(txt, 0, 2);
   ctx.fillStyle = fillCol; ctx.fillText(txt, 0, 2);
   ctx.restore();
 }
 
 function renderShot(ctx, i, t) {
   const s = SHOTS[i];
+  const lt = t - s.start;
+  const dur = s.end - s.start;
+  window._tNow = t;
+
   ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over'; ctx.filter = 'none';
-  ctx.fillStyle = '#0b0e18'; ctx.fillRect(0, 0, W, H);
-  ctx.save(); s.draw(ctx, t - s.start, t, s.end - s.start); ctx.restore();
+  ctx.fillStyle = '#eff7ff'; ctx.fillRect(0, 0, W, H);
+  ctx.save();
+  // Varied lively pop animations per shot + gentle living breath
+  const breath = 1 + Math.sin(lt * 1.45) * 0.012;
+  const style = (i * 7 + 3) % 4;
+  ctx.translate(W / 2, H / 2);
+  if (lt < 0.32) {
+    const k = clamp(lt / 0.32);
+    const b = backOut(k);
+    if (style === 0) {
+      const sc = (0.85 + 0.15 * b) * breath;
+      ctx.scale(sc, sc);
+    } else if (style === 1) {
+      ctx.translate(0, lerp(75, 0, b));
+      ctx.scale(breath, breath);
+    } else if (style === 2) {
+      ctx.rotate(lerp(-0.04, 0, b));
+      const sc = (0.9 + 0.1 * b) * breath;
+      ctx.scale(sc, sc);
+    } else {
+      ctx.translate(lerp((i % 2 ? -95 : 95), 0, b), 0);
+      const sc = (0.92 + 0.08 * b) * breath;
+      ctx.scale(sc, sc);
+    }
+  } else {
+    ctx.scale(breath, breath);
+  }
+  ctx.translate(-W / 2, -H / 2);
+
+  s.draw(ctx, lt, t, dur);
+  shotPopFx(ctx, i + 1, lt, t, dur);
+  ctx.restore();
 }
 
 function blit(src, dx, blur) {
@@ -127,7 +161,7 @@ function renderFrame(f) {
     renderShot(out, i, t);
   } else {
     out.setTransform(1, 0, 0, 1, 0, 0);
-    out.fillStyle = '#0b0e18'; out.fillRect(0, 0, W, H);
+    out.fillStyle = '#eff7ff'; out.fillRect(0, 0, W, H);
     renderShot(bctx, i, t);
     blit(buf, dx, blur);
   }

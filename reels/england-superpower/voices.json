@@ -1,0 +1,23 @@
+{
+  "default_reference_id": "015e4f0be89c4c7b834ac30876597fc0",
+  "ranges": [
+    { "start": 0,  "end": 6,  "reference_id": "7db45f836fc541ab8993d0d1b9edea3c", "tag": "" },
+    { "start": 7,  "end": 22, "reference_id": "015e4f0be89c4c7b834ac30876597fc0", "tag": "" },
+    { "start": 23, "end": 26, "reference_id": "6209a5682085409fa935f901f0bce950", "tag": "" },
+    { "start": 27, "end": 33, "reference_id": "2f4654989a3147b0a775db4f9a13ae74", "tag": "" },
+    { "start": 34, "end": 38, "reference_id": "94fc4065e6e04b9baf1aea2107e91d66", "tag": "" },
+    { "start": 39, "end": 44, "reference_id": "7b9a4ac6ec9849fd8a3290671f024515", "tag": "" },
+    { "start": 45, "end": 45, "reference_id": "94fc4065e6e04b9baf1aea2107e91d66", "tag": "" },
+    { "start": 46, "end": 49, "reference_id": "7db45f836fc541ab8993d0d1b9edea3c", "tag": "" },
+    { "start": 50, "end": 51, "reference_id": "6209a5682085409fa935f901f0bce950", "tag": "" },
+    { "start": 52, "end": 59, "reference_id": "015e4f0be89c4c7b834ac30876597fc0", "tag": "" },
+    { "start": 60, "end": 69, "reference_id": "7db45f836fc541ab8993d0d1b9edea3c", "tag": "" },
+    { "start": 70, "end": 72, "reference_id": "6209a5682085409fa935f901f0bce950", "tag": "" },
+    { "start": 73, "end": 75, "reference_id": "7b9a4ac6ec9849fd8a3290671f024515", "tag": "" },
+    { "start": 76, "end": 80, "reference_id": "015e4f0be89c4c7b834ac30876597fc0", "tag": "" },
+    { "start": 81, "end": 81, "reference_id": "6209a5682085409fa935f901f0bce950", "tag": "" },
+    { "start": 82, "end": 86, "reference_id": "2f4654989a3147b0a775db4f9a13ae74", "tag": "" },
+    { "start": 87, "end": 89, "reference_id": "6209a5682085409fa935f901f0bce950", "tag": "" },
+    { "start": 90, "end": 90, "reference_id": "7db45f836fc541ab8993d0d1b9edea3c", "tag": "" }
+  ]
+}

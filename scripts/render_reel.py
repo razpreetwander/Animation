@@ -254,6 +254,12 @@ def _stick_prepare_audio(folder: Path, voice: str, env: dict[str, str]) -> None:
             edge_args.append(voice.split(':', 1)[1])
         run_cmd(edge_args, cwd=folder, env=env)
         skip_align = True
+    elif voice == 'fish' or voice.startswith('fish:'):
+        fish_env = dict(env)
+        if ':' in voice:
+            fish_env['FISH_REFERENCE_ID'] = voice.split(':', 1)[1]
+        run_cmd([py_venv, engine / 'tools' / 'tts_fish.py'], cwd=folder, env=fish_env)
+        skip_align = True
     elif voice == 'elevenlabs':
         run_cmd([py_venv, engine / 'tools' / 'tts_elevenlabs.py', 'audio/vo_el.mp3'], cwd=folder, env=env)
         run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', 'audio/vo_el.mp3', '-ac', '1', '-ar', '44100', 'audio/vo.wav'], cwd=folder)

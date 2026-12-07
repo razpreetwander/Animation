@@ -112,27 +112,44 @@ function renderShot(ctx, i, t) {
   ctx.restore();
 }
 
+function blit(src, dx, blur) {
+  const n = blur > 2 ? 7 : 1;
+  out.save(); out.setTransform(1, 0, 0, 1, 0, 0);
+  for (let k = 0; k < n; k++) {
+    const off = n > 1 ? (k / (n - 1) - 0.5) * blur : 0;
+    out.globalAlpha = 1 / (k + 1);
+    const x = dx + off;
+    out.drawImage(src, x, 0);
+    if (x > 0) out.drawImage(src, x - W, 0);
+    if (x < 0) out.drawImage(src, x + W, 0);
+  }
+  out.restore();
+}
+
 function renderFrame(f) {
   const tNew = f / FPS;
-  const tOld = toOld(tNew);
-  let i = SHOTS.findIndex(s => tOld < s.end);
+  const t = Math.min(toOld(tNew), SHOTS[SHOTS.length - 1].end - 1e-3);
+  let i = SHOTS.findIndex(s => t >= s.start && t < s.end);
   if (i < 0) i = SHOTS.length - 1;
-  const s = SHOTS[i], tr = s.tr || 'whip';
+  const s = SHOTS[i];
+  const WT = 0.18;
 
-  renderShot(out, i, tOld);
-  if (i < SHOTS.length - 1 && tOld > s.end - 0.14) {
-    const k = clamp((tOld - (s.end - 0.14)) / 0.14);
-    renderShot(bctx, i + 1, SHOTS[i + 1].start + k * 0.14);
-    out.save(); out.setTransform(1, 0, 0, 1, 0, 0);
-    if (tr === 'whip') {
-      const m = (i % 2 ? -1 : 1) * W * (1 - k);
-      out.globalAlpha = easeInOut(k);
-      out.drawImage(buf, m * 0.25, 0);
-    } else {
-      out.globalAlpha = k;
-      out.drawImage(buf, 0, 0);
-    }
-    out.restore();
+  let dx = 0, blur = 0;
+  if (s.tr === 'whip' && i < SHOTS.length - 1 && t > s.end - WT) {
+    const p = easeIn((t - (s.end - WT)) / WT); dx = -p * 520; blur = p * 280;
+  }
+  const prev = SHOTS[i - 1];
+  if (prev && prev.tr === 'whip' && t < s.start + WT) {
+    const p = 1 - easeOut((t - s.start) / WT); dx = p * 520; blur = p * 280;
+  }
+
+  if (dx === 0 && blur === 0) {
+    renderShot(out, i, t);
+  } else {
+    out.setTransform(1, 0, 0, 1, 0, 0);
+    out.fillStyle = '#eff7ff'; out.fillRect(0, 0, W, H);
+    renderShot(bctx, i, t);
+    blit(buf, dx, blur);
   }
 
   out.setTransform(1, 0, 0, 1, 0, 0);
@@ -140,4 +157,7 @@ function renderFrame(f) {
   drawCaption(out, tNew);
 }
 
-function grab(q = 0.88) { return canvas.toDataURL('image/jpeg', q); }
+window.renderFrame = renderFrame;
+window.TOTAL_FRAMES = TOTAL_FRAMES;
+window.DUR = DUR;
+window.grab = (q = 0.86) => canvas.toDataURL('image/jpeg', q);

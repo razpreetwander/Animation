@@ -1,0 +1,15 @@
+{
+  "skill": "stick-figure",
+  "voice": "edge",
+  "aspect": "16:9",
+  "shards": 6,
+  "env": {
+    "EDGE_VOICE": "hi-IN-MadhurNeural",
+    "EDGE_RATE": "+16%",
+    "FFMPEG_PRESET": "veryfast",
+    "FFMPEG_TUNE": "animation",
+    "FFMPEG_CRF": "19",
+    "FFMPEG_THREADS": "1",
+    "GRAB_Q": "0.85"
+  }
+}

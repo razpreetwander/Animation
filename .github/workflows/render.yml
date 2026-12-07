@@ -91,35 +91,26 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
-  render:
-    name: Render Animation (X SUPREME)
+  plan:
+    name: Plan Render Targets
     runs-on: ubuntu-latest
     if: "!contains(github.event.head_commit.message, '[skip ci]')"
-    env:
-      GL: swiftshader
-      ANIM_IPV4: '1'
-      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
-      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
-
+    outputs:
+      has_targets: ${{ steps.plan.outputs.has_targets }}
+      is_smoke: ${{ steps.plan.outputs.is_smoke }}
+      need_voice: ${{ steps.plan.outputs.need_voice }}
+      targets: ${{ steps.plan.outputs.targets }}
+      use_shards: ${{ steps.plan.outputs.use_shards }}
+      shard_count: ${{ steps.plan.outputs.shard_count }}
+      shards_json: ${{ steps.plan.outputs.shards_json }}
+      reel_rel: ${{ steps.plan.outputs.reel_rel }}
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
         with:
           fetch-depth: 2
 
-      - name: Setup Node.js 22
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: 'npm'
-          cache-dependency-path: kit/package-lock.json
-
-      - name: Setup Python 3.12
-        uses: actions/setup-python@v5
-        with:
-          python-version: '3.12'
-
-      - name: Determine render targets and voice requirement
+      - name: Determine render targets, voice, and shard matrix
         id: plan
         run: |
           set -euo pipefail
@@ -133,6 +124,10 @@ jobs:
               echo "is_smoke=true" >> "$GITHUB_OUTPUT"
               echo "has_targets=true" >> "$GITHUB_OUTPUT"
               echo "targets=__smoke_test__" >> "$GITHUB_OUTPUT"
+              echo "use_shards=false" >> "$GITHUB_OUTPUT"
+              echo "shard_count=1" >> "$GITHUB_OUTPUT"
+              echo "shards_json=[]" >> "$GITHUB_OUTPUT"
+              echo "reel_rel=" >> "$GITHUB_OUTPUT"
               NEED_VOICE="false"
             else
               echo "is_smoke=false" >> "$GITHUB_OUTPUT"
@@ -143,6 +138,7 @@ jobs:
               else
                 NEED_VOICE="$VOICE_SETUP"
               fi
+              python3 scripts/render_reel.py shard-info "$TARGET" --skill "$SKILL" --mode "$MODE" --github-output "$GITHUB_OUTPUT"
             fi
           else
             echo "is_smoke=false" >> "$GITHUB_OUTPUT"
@@ -161,6 +157,10 @@ jobs:
             if [ "${#FILTERED[@]}" -eq 0 ]; then
               echo "has_targets=false" >> "$GITHUB_OUTPUT"
               echo "targets=" >> "$GITHUB_OUTPUT"
+              echo "use_shards=false" >> "$GITHUB_OUTPUT"
+              echo "shard_count=1" >> "$GITHUB_OUTPUT"
+              echo "shards_json=[]" >> "$GITHUB_OUTPUT"
+              echo "reel_rel=" >> "$GITHUB_OUTPUT"
               NEED_VOICE="false"
             else
               echo "has_targets=true" >> "$GITHUB_OUTPUT"
@@ -170,13 +170,40 @@ jobs:
                 echo "EOF"
               } >> "$GITHUB_OUTPUT"
               NEED_VOICE=$(python3 scripts/render_reel.py check-voice "${FILTERED[@]}")
+              python3 scripts/render_reel.py shard-info "${FILTERED[@]}" --mode "$MODE" --github-output "$GITHUB_OUTPUT"
             fi
           fi
           echo "need_voice=$NEED_VOICE" >> "$GITHUB_OUTPUT"
-          echo "Plan -> is_smoke=$(grep '^is_smoke=' "$GITHUB_OUTPUT" | cut -d= -f2) need_voice=$NEED_VOICE"
+          cat "$GITHUB_OUTPUT"
+
+  render:
+    name: Render Animation (X SUPREME)
+    needs: plan
+    runs-on: ubuntu-latest
+    if: needs.plan.outputs.has_targets == 'true' && needs.plan.outputs.use_shards != 'true'
+    env:
+      GL: swiftshader
+      ANIM_IPV4: '1'
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: kit/package-lock.json
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
 
       - name: Ensure ffmpeg and Playwright Chromium OS deps
-        if: steps.plan.outputs.has_targets == 'true'
         run: |
           set -euo pipefail
           if ! command -v ffmpeg >/dev/null 2>&1; then
@@ -189,7 +216,6 @@ jobs:
           fi
 
       - name: Cache kit dependencies & browser binaries
-        if: steps.plan.outputs.has_targets == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -202,7 +228,7 @@ jobs:
           key: xsupreme-kit-node22-v2-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
 
       - name: Cache voice venv & Kokoro/Parakeet models
-        if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.need_voice == 'true'
+        if: needs.plan.outputs.need_voice == 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -211,10 +237,9 @@ jobs:
           key: xsupreme-voice-v3-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
 
       - name: Run kit/setup.sh
-        if: steps.plan.outputs.has_targets == 'true'
         run: |
           set -euo pipefail
-          if [ "${{ steps.plan.outputs.need_voice }}" = "true" ]; then
+          if [ "${{ needs.plan.outputs.need_voice }}" = "true" ]; then
             bash kit/setup.sh --voice
           else
             bash kit/setup.sh
@@ -224,7 +249,7 @@ jobs:
           npx --yes hyperframes@0.8.34 doctor || true
 
       - name: Execute smoke render (2D + 3D WebGL)
-        if: steps.plan.outputs.is_smoke == 'true'
+        if: needs.plan.outputs.is_smoke == 'true'
         run: |
           set -euo pipefail
           EXTRA=""
@@ -234,10 +259,10 @@ jobs:
           python3 scripts/render_reel.py smoke --out-dir build-artifacts/smoke $EXTRA
 
       - name: Render target reels / specs
-        if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.is_smoke == 'false'
+        if: needs.plan.outputs.is_smoke == 'false'
         run: |
           set -euo pipefail
-          mapfile -t TARGET_LIST <<< "${{ steps.plan.outputs.targets }}"
+          mapfile -t TARGET_LIST <<< "${{ needs.plan.outputs.targets }}"
           ARGS=(
             render "${TARGET_LIST[@]}"
             --skill "${{ github.event.inputs.skill || 'auto' }}"
@@ -254,7 +279,6 @@ jobs:
           python3 scripts/render_reel.py "${ARGS[@]}"
 
       - name: Upload rendered outputs as GitHub Actions artifact
-        if: steps.plan.outputs.has_targets == 'true'
         uses: actions/upload-artifact@v4
         with:
           name: x-supreme-renders-${{ github.run_number }}
@@ -271,7 +295,7 @@ jobs:
           retention-days: 14
 
       - name: Commit rendered outputs back to branch (optional)
-        if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.is_smoke == 'false' && github.event.inputs.commit_outputs == 'true'
+        if: needs.plan.outputs.is_smoke == 'false' && github.event.inputs.commit_outputs == 'true'
         run: |
           set -euo pipefail
           git config user.name "x-supreme-bot"
@@ -295,8 +319,218 @@ jobs:
             echo "## X SUPREME Cloud Render Summary"
             echo "- **Maintainer:** razpreetwander (X SUPREME)"
             echo "- **Trigger:** \`${{ github.event_name }}\`"
-            echo "- **Voice models installed:** \`${{ steps.plan.outputs.need_voice || 'false' }}\`"
+            echo "- **Voice models installed:** \`${{ needs.plan.outputs.need_voice || 'false' }}\`"
             echo ""
             echo "### Generated Media Files"
             find build-artifacts reels -maxdepth 4 \( -name '*.mp4' -o -name '*.sheet.jpg' -o -name '*.png' \) ! -name 'silent.mp4' 2>/dev/null | sort | sed 's/^/- \`/;s/$/\`/' || true
+          } >> "$GITHUB_STEP_SUMMARY"
+
+  prepare:
+    name: Prepare Voice & Audio Mix
+    needs: plan
+    runs-on: ubuntu-latest
+    if: needs.plan.outputs.has_targets == 'true' && needs.plan.outputs.use_shards == 'true'
+    env:
+      ANIM_IPV4: '1'
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+      ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: kit/package-lock.json
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ensure ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Cache kit dependencies & browser binaries
+        uses: actions/cache@v4
+        with:
+          path: |
+            kit/node_modules
+            kit/vendor
+            ~/.cache/ms-playwright
+            ~/.cache/puppeteer
+            ~/.cache/hyperframes
+            ~/.npm/_npx
+          key: xsupreme-kit-node22-v2-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
+
+      - name: Cache voice venv & models
+        uses: actions/cache@v4
+        with:
+          path: |
+            kit/.venv
+            kit/models
+          key: xsupreme-voice-v3-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
+
+      - name: Run kit/setup.sh --voice
+        run: bash kit/setup.sh --voice
+
+      - name: Synthesize voiceover & audio mix
+        run: python3 scripts/render_reel.py prepare-stick "${{ needs.plan.outputs.reel_rel }}" --voice "${{ github.event.inputs.voice || 'auto' }}"
+
+      - name: Upload prepared audio bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: prep-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep
+          retention-days: 1
+
+  render-shard:
+    name: Render Shard ${{ matrix.shard }}
+    needs: [plan, prepare]
+    runs-on: ubuntu-latest
+    if: needs.plan.outputs.has_targets == 'true' && needs.plan.outputs.use_shards == 'true'
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: ${{ fromJson(needs.plan.outputs.shards_json) }}
+    env:
+      GL: swiftshader
+      ANIM_IPV4: '1'
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+          cache-dependency-path: kit/package-lock.json
+
+      - name: Ensure ffmpeg and Chromium OS deps
+        run: |
+          set -euo pipefail
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
+          fi
+
+      - name: Cache kit dependencies & Chromium
+        uses: actions/cache@v4
+        with:
+          path: |
+            kit/node_modules
+            kit/vendor
+            ~/.cache/ms-playwright
+            ~/.cache/puppeteer
+            ~/.cache/hyperframes
+            ~/.npm/_npx
+          key: xsupreme-kit-node22-v2-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
+
+      - name: Setup Playwright Chromium
+        run: |
+          set -euo pipefail
+          bash kit/setup.sh
+          (cd kit && npx --yes playwright install-deps chromium)
+
+      - name: Download prepared bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep
+
+      - name: Render shard segments
+        run: python3 scripts/render_reel.py render-shard "${{ needs.plan.outputs.reel_rel }}" --shard "${{ matrix.shard }}" --shards "${{ needs.plan.outputs.shard_count }}" --workers 4
+
+      - name: Upload shard segments
+        uses: actions/upload-artifact@v4
+        with:
+          name: shard-${{ github.run_id }}-${{ matrix.shard }}
+          path: ${{ needs.plan.outputs.reel_rel }}/seg/*.mp4
+          retention-days: 1
+
+  assemble:
+    name: Assemble Final Video (X SUPREME)
+    needs: [plan, prepare, render-shard]
+    runs-on: ubuntu-latest
+    if: needs.plan.outputs.has_targets == 'true' && needs.plan.outputs.use_shards == 'true'
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Ensure ffmpeg
+        run: |
+          if ! command -v ffmpeg >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+
+      - name: Download prepared audio bundle
+        uses: actions/download-artifact@v4
+        with:
+          name: prep-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep
+
+      - name: Download rendered shard segments
+        uses: actions/download-artifact@v4
+        with:
+          pattern: shard-${{ github.run_id }}-*
+          merge-multiple: true
+          path: ${{ needs.plan.outputs.reel_rel }}/seg
+
+      - name: Concatenate shards, mux audio, and generate contact sheet
+        run: |
+          set -euo pipefail
+          mkdir -p build-artifacts
+          python3 scripts/render_reel.py assemble-stick "${{ needs.plan.outputs.reel_rel }}" --aspect "${{ github.event.inputs.aspect || 'auto' }}" --manifest-out build-artifacts/manifest.txt
+
+      - name: Upload rendered outputs as GitHub Actions artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-supreme-renders-${{ github.run_number }}
+          path: |
+            ${{ needs.plan.outputs.reel_rel }}/*.mp4
+            ${{ needs.plan.outputs.reel_rel }}/*.sheet.jpg
+          if-no-files-found: error
+          retention-days: 14
+
+      - name: Commit rendered outputs back to branch (optional)
+        if: github.event.inputs.commit_outputs == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "x-supreme-bot"
+          git config user.email "actions@users.noreply.github.com"
+          if [ -f build-artifacts/manifest.txt ]; then
+            while IFS= read -r f; do
+              [ -n "$f" ] && [ -e "$f" ] && git add -f "$f"
+            done < build-artifacts/manifest.txt
+          fi
+          if ! git diff --cached --quiet; then
+            git commit -m "render: update generated reels [skip ci]"
+            git push
+          fi
+
+      - name: Write workflow summary
+        if: always()
+        run: |
+          {
+            echo "## X SUPREME Distributed Cloud Render Summary"
+            echo "- **Maintainer:** razpreetwander (X SUPREME)"
+            echo "- **Shards:** \`${{ needs.plan.outputs.shard_count }}\`"
+            echo "- **Target:** \`${{ needs.plan.outputs.reel_rel }}\`"
+            echo ""
+            echo "### Generated Media Files"
+            find "${{ needs.plan.outputs.reel_rel }}" -maxdepth 1 \( -name '*.mp4' -o -name '*.sheet.jpg' \) | sort | sed 's/^/- \`/;s/$/\`/' || true
           } >> "$GITHUB_STEP_SUMMARY"

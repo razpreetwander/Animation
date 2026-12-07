@@ -19,6 +19,7 @@ from __future__ import annotations
 import argparse
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -214,6 +215,108 @@ def render_quick(
     return outputs
 
 
+PREP_AUDIO_FILES = ('mix.wav', 'lines.json', 'words_new.json', 'words_ref.json', 'warp.json')
+PREP_WEB_FILES = ('words.js', 'lines.js', 'warp.js')
+
+
+def _stick_env(folder: Path, workers: int, manifest: dict | None = None) -> dict[str, str]:
+    opts = manifest if manifest is not None else (load_manifest(folder) or {})
+    env = {'NODE_PATH': str(KIT / 'node_modules'), 'WORKERS': str(workers)}
+    for k, v in (opts.get('env') or {}).items():
+        env[str(k)] = str(v)
+    return env
+
+
+def _stick_shot_count(folder: Path) -> int:
+    text = (folder / 'web' / 'shots.js').read_text(encoding='utf-8')
+    return len(re.findall(r'^\s*SHOTS\.push\s*\(', text, re.M))
+
+
+def _stick_prepare_audio(folder: Path, voice: str, env: dict[str, str]) -> None:
+    engine = SKILLS / 'stick-figure' / 'engine'
+    py_venv = KIT / '.venv' / 'bin' / 'python'
+    audio_dir = folder / 'audio'
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    vo_wav = audio_dir / 'vo.wav'
+    skip_align = False
+
+    if voice == 'keep':
+        if not vo_wav.is_file():
+            if not (audio_dir / 'vo_kokoro.wav').is_file():
+                run_cmd([py_venv, engine / 'tools' / 'tts_kokoro.py'], cwd=folder, env=env)
+            shutil.copy2(audio_dir / 'vo_kokoro.wav', vo_wav)
+    elif voice == 'kokoro':
+        run_cmd([py_venv, engine / 'tools' / 'tts_kokoro.py'], cwd=folder, env=env)
+        shutil.copy2(audio_dir / 'vo_kokoro.wav', vo_wav)
+    elif voice == 'edge' or voice.startswith('edge:'):
+        edge_args: list[str | Path] = [py_venv, engine / 'tools' / 'tts_edge.py']
+        if ':' in voice:
+            edge_args.append(voice.split(':', 1)[1])
+        run_cmd(edge_args, cwd=folder, env=env)
+        skip_align = True
+    elif voice == 'elevenlabs':
+        run_cmd([py_venv, engine / 'tools' / 'tts_elevenlabs.py', 'audio/vo_el.mp3'], cwd=folder, env=env)
+        run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', 'audio/vo_el.mp3', '-ac', '1', '-ar', '44100', 'audio/vo.wav'], cwd=folder)
+    else:
+        run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', voice, '-ac', '1', '-ar', '44100', 'audio/vo.wav'], cwd=folder)
+
+    if not skip_align:
+        run_cmd([
+            'ffmpeg', '-v', 'error', '-y', '-i', 'audio/vo.wav',
+            '-af', 'silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse',
+            'audio/vo_trim.wav',
+        ], cwd=folder)
+        (folder / 'audio' / 'vo_trim.wav').replace(vo_wav)
+        run_cmd([py_venv, engine / 'tools' / 'align.py', 'audio/vo.wav'], cwd=folder, env=env)
+
+    run_cmd([py_venv, 'audio.py'], cwd=folder, env=env)
+
+
+def _stick_prep_bundle(folder: Path) -> Path:
+    prep = folder / 'prep'
+    if prep.exists():
+        shutil.rmtree(prep)
+    (prep / 'audio').mkdir(parents=True, exist_ok=True)
+    (prep / 'web').mkdir(parents=True, exist_ok=True)
+    for name in PREP_AUDIO_FILES:
+        src = folder / 'audio' / name
+        if src.is_file():
+            shutil.copy2(src, prep / 'audio' / name)
+    for name in PREP_WEB_FILES:
+        src = folder / 'web' / name
+        if src.is_file():
+            shutil.copy2(src, prep / 'web' / name)
+    return prep
+
+
+def _stick_restore_prep(folder: Path) -> None:
+    prep = folder / 'prep'
+    if not prep.is_dir():
+        return
+    (folder / 'audio').mkdir(parents=True, exist_ok=True)
+    (folder / 'web').mkdir(parents=True, exist_ok=True)
+    for f in prep.rglob('*'):
+        if f.is_file() and f.parent.name in ('audio', 'web'):
+            shutil.copy2(f, folder / f.parent.name / f.name)
+
+
+def _finalize_stick_mp4(folder: Path, mp4: Path, aspect: str) -> list[Path]:
+    outputs = [mp4] if mp4.exists() else []
+    if mp4.exists():
+        if aspect == '16:9':
+            if str(KIT) not in sys.path:
+                sys.path.insert(0, str(KIT))
+            import anim as kit_anim
+            vw, vh = kit_anim.dimensions(mp4)
+            if vw < vh:
+                kit_anim.to_landscape(mp4)
+        sheet = folder / f'{folder.name}.sheet.jpg'
+        run_cmd([sys.executable, KIT / 'anim.py', 'sheet', mp4, sheet])
+        if sheet.exists():
+            outputs.append(sheet)
+    return outputs
+
+
 def render_stick_figure(
     folder: Path,
     mode: str,
@@ -221,9 +324,10 @@ def render_stick_figure(
     voice: str,
     workers: int,
     aspect: str = '9:16',
+    extra_env: dict | None = None,
 ) -> list[Path]:
     engine = SKILLS / 'stick-figure' / 'engine'
-    env = {'NODE_PATH': str(KIT / 'node_modules'), 'WORKERS': str(workers)}
+    env = _stick_env(folder, workers, {'env': extra_env} if extra_env else None)
     py_venv = KIT / '.venv' / 'bin' / 'python'
     if mode == 'stills':
         if voice.startswith('edge') and not (folder / 'audio' / 'lines.json').exists() and py_venv.exists():
@@ -245,20 +349,7 @@ def render_stick_figure(
         raise
 
     mp4 = folder / f'{folder.name}.mp4'
-    outputs = [mp4] if mp4.exists() else []
-    if mp4.exists():
-        if aspect == '16:9':
-            if str(KIT) not in sys.path:
-                sys.path.insert(0, str(KIT))
-            import anim as kit_anim
-            vw, vh = kit_anim.dimensions(mp4)
-            if vw < vh:
-                kit_anim.to_landscape(mp4)
-        sheet = folder / f'{folder.name}.sheet.jpg'
-        run_cmd([sys.executable, KIT / 'anim.py', 'sheet', mp4, sheet])
-        if sheet.exists():
-            outputs.append(sheet)
-    return outputs
+    return _finalize_stick_mp4(folder, mp4, aspect)
 
 
 def render_zach(
@@ -364,7 +455,11 @@ def cmd_render(args: argparse.Namespace) -> int:
         if skill in QUICK_SKILLS:
             rendered.extend(render_quick(skill, target, mode, snap, aspect=requested_aspect))
         elif skill == 'stick-figure':
-            rendered.extend(render_stick_figure(target, mode, snap, voice, args.workers, aspect=requested_aspect or '9:16'))
+            rendered.extend(render_stick_figure(
+                target, mode, snap, voice, args.workers,
+                aspect=requested_aspect or '9:16',
+                extra_env=opts.get('env'),
+            ))
         elif skill in {'zach-d-films', 'zach-3d-films'}:
             rendered.extend(render_zach(target, mode, snap, voice, aspect=requested_aspect or '9:16'))
         else:
@@ -385,6 +480,137 @@ def cmd_check_voice(args: argparse.Namespace) -> int:
     jobs = resolve_targets(args.targets, args.skill)
     need = any(skill in ENGINE_SKILLS for skill, _, _ in jobs)
     print('true' if need else 'false')
+    return 0
+
+
+def cmd_shard_info(args: argparse.Namespace) -> int:
+    jobs = resolve_targets(args.targets, args.skill)
+    use_shards = False
+    shard_count = 1
+    reel_rel = ''
+    if len(jobs) == 1 and jobs[0][0] == 'stick-figure' and args.mode == 'video':
+        folder, opts = jobs[0][1], jobs[0][2]
+        req = int(opts.get('shards', 1) or 1)
+        if req > 1:
+            use_shards = True
+            shard_count = req
+            reel_rel = str(folder.relative_to(ROOT)) if folder.is_relative_to(ROOT) else str(folder)
+    payload = {
+        'use_shards': 'true' if use_shards else 'false',
+        'shard_count': shard_count,
+        'shards_json': json.dumps(list(range(shard_count)) if use_shards else []),
+        'reel_rel': reel_rel,
+    }
+    if args.github_output:
+        with open(args.github_output, 'a', encoding='utf-8') as f:
+            for k, v in payload.items():
+                f.write(f'{k}={v}\n')
+    print(json.dumps(payload))
+    return 0
+
+
+def cmd_prepare_stick(args: argparse.Namespace) -> int:
+    folder = (ROOT / args.target).resolve()
+    manifest = load_manifest(folder) or {}
+    voice = (None if args.voice in (None, 'auto') else args.voice) or manifest.get('voice', 'keep')
+    env = _stick_env(folder, 1, manifest)
+    _stick_prepare_audio(folder, voice, env)
+    prep = _stick_prep_bundle(folder)
+    print(f'Prepared bundle -> {prep}')
+    return 0
+
+
+def cmd_render_shard(args: argparse.Namespace) -> int:
+    folder = (ROOT / args.target).resolve()
+    _stick_restore_prep(folder)
+    manifest = load_manifest(folder) or {}
+    workers = max(1, args.workers)
+    env = _stick_env(folder, workers, manifest)
+    total_shots = _stick_shot_count(folder)
+    shard_ids = [i for i in range(total_shots) if i % args.shards == args.shard]
+    if not shard_ids:
+        print(f'Shard {args.shard}/{args.shards}: no shots assigned.')
+        return 0
+    seg_dir = folder / 'seg'
+    seg_dir.mkdir(parents=True, exist_ok=True)
+    buckets = [b for b in (shard_ids[w::workers] for w in range(workers)) if b]
+    engine_render = SKILLS / 'stick-figure' / 'engine' / 'tools' / 'render.js'
+    full_env = os.environ.copy()
+    full_env.setdefault('ONNXRUNTIME_NODE_INSTALL_CUDA', 'skip')
+    full_env.update(env)
+    procs = []
+    for wi, ids in enumerate(buckets):
+        ids_csv = ','.join(str(x) for x in ids)
+        log_path = seg_dir / f'log_s{args.shard}_w{wi}.txt'
+        print(f'+ [shard {args.shard} w{wi}] node {engine_render} segments {ids_csv}', flush=True)
+        log_f = open(log_path, 'w', encoding='utf-8')
+        p = subprocess.Popen(
+            ['node', str(engine_render), 'segments', ids_csv],
+            cwd=str(folder), env=full_env, stdout=log_f, stderr=subprocess.STDOUT,
+        )
+        procs.append((p, log_f, log_path))
+    failed = False
+    for p, log_f, log_path in procs:
+        rc = p.wait()
+        log_f.close()
+        if rc != 0:
+            failed = True
+            print(f'=== Worker failed ({log_path.name}, exit {rc}) ===')
+            print(log_path.read_text(encoding='utf-8', errors='replace')[-2000:])
+    if failed:
+        raise RuntimeError(f'Shard {args.shard}/{args.shards} had failed worker(s)')
+    print(f'Shard {args.shard}/{args.shards}: rendered {len(shard_ids)}/{total_shots} shots.')
+    return 0
+
+
+def cmd_assemble_stick(args: argparse.Namespace) -> int:
+    folder = (ROOT / args.target).resolve()
+    _stick_restore_prep(folder)
+    manifest = load_manifest(folder) or {}
+    aspect = (None if args.aspect in (None, 'auto') else args.aspect) or manifest.get('aspect', '9:16')
+    total_shots = _stick_shot_count(folder)
+    seg_dir = folder / 'seg'
+    segs: list[Path] = []
+    missing: list[int] = []
+    for i in range(total_shots):
+        p = seg_dir / f'shot_{i:04d}.mp4'
+        if p.is_file():
+            segs.append(p)
+        else:
+            missing.append(i)
+    if missing:
+        raise FileNotFoundError(f'Missing {len(missing)} shot segments: {missing[:10]}')
+
+    list_file = seg_dir / 'list.txt'
+    list_file.write_text(''.join(f"file '{p.resolve()}'\n" for p in segs), encoding='utf-8')
+    silent = folder / 'silent.mp4'
+    run_cmd(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list_file, '-c', 'copy', silent], cwd=folder)
+
+    out_mp4 = folder / f'{folder.name}.mp4'
+    part_mp4 = folder / f'{folder.name}.part.mp4'
+    run_cmd([
+        'ffmpeg', '-v', 'error', '-y',
+        '-i', silent, '-i', folder / 'audio' / 'mix.wav',
+        '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+        '-af', 'alimiter=limit=0.8:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9',
+        '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart',
+        part_mp4,
+    ], cwd=folder)
+    part_mp4.replace(out_mp4)
+    silent.unlink(missing_ok=True)
+    prep = folder / 'prep'
+    if prep.exists():
+        shutil.rmtree(prep)
+
+    rendered = _finalize_stick_mp4(folder, out_mp4, aspect)
+    if args.manifest_out:
+        Path(args.manifest_out).write_text(
+            '\n'.join(str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p) for p in rendered) + '\n',
+            encoding='utf-8',
+        )
+    print('\n=== Assembled Outputs ===')
+    for p in rendered:
+        print(p)
     return 0
 
 
@@ -454,6 +680,31 @@ def build_parser() -> argparse.ArgumentParser:
     cv.add_argument('targets', nargs='+')
     cv.add_argument('--skill', default='auto')
     cv.set_defaults(func=cmd_check_voice)
+
+    si = sub.add_parser('shard-info', help='Inspect target manifest for distributed shard rendering')
+    si.add_argument('targets', nargs='+')
+    si.add_argument('--skill', default='auto')
+    si.add_argument('--mode', default='video')
+    si.add_argument('--github-output', default=None)
+    si.set_defaults(func=cmd_shard_info)
+
+    ps = sub.add_parser('prepare-stick', help='Generate VO and mixed audio bundle for sharded rendering')
+    ps.add_argument('target')
+    ps.add_argument('--voice', default='auto')
+    ps.set_defaults(func=cmd_prepare_stick)
+
+    rs = sub.add_parser('render-shard', help='Render one shard slice of stick-figure shots')
+    rs.add_argument('target')
+    rs.add_argument('--shard', type=int, required=True)
+    rs.add_argument('--shards', type=int, required=True)
+    rs.add_argument('--workers', type=int, default=4)
+    rs.set_defaults(func=cmd_render_shard)
+
+    asmb = sub.add_parser('assemble-stick', help='Concatenate rendered shards, mux audio, and generate sheet')
+    asmb.add_argument('target')
+    asmb.add_argument('--aspect', default='auto', choices=['auto', '9:16', '16:9'])
+    asmb.add_argument('--manifest-out', default=None)
+    asmb.set_defaults(func=cmd_assemble_stick)
 
     d = sub.add_parser('discover', help='List renderable targets changed between two git refs')
     d.add_argument('--base', default='HEAD~1')

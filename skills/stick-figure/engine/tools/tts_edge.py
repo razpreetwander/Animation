@@ -193,50 +193,72 @@ def align_line_words(
     return out
 
 
+async def synth_edge_all(lines: list[str], voice: str, rate: str) -> tuple[str, list[tuple[np.ndarray, float, list[dict]]]]:
+    sem = asyncio.Semaphore(10)
+
+    async def one(li: int, text: str) -> tuple[np.ndarray, float, list[dict]]:
+        mp3_path = f'audio/line_{li:02d}.mp3'
+        last_err: Exception | None = None
+        async with sem:
+            for attempt in range(3):
+                try:
+                    bounds = await try_edge_tts(text, mp3_path, voice, rate)
+                    samples = await asyncio.to_thread(load_audio_mono, mp3_path)
+                    samples, trim_s = trim_silence(samples)
+                    return samples, trim_s, bounds
+                except Exception as exc:
+                    last_err = exc
+                    await asyncio.sleep(0.4 * (attempt + 1))
+        raise last_err if last_err else RuntimeError(f'edge-tts failed on line {li}')
+
+    first = await one(0, lines[0])
+    rest = await asyncio.gather(*(one(i, lines[i]) for i in range(1, len(lines))))
+    return 'edge', [first, *rest]
+
+
 def main() -> None:
     lines = json.load(open('script.json', encoding='utf-8'))
     repl = json.load(open('captions.json', encoding='utf-8')) if os.path.exists('captions.json') else {}
     os.makedirs('audio', exist_ok=True)
     os.makedirs('web', exist_ok=True)
+    if not lines:
+        raise RuntimeError('script.json is empty')
 
     backend = os.environ.get('TTS_BACKEND', 'auto')  # auto | edge | gtts | kokoro
+    synth_results: list[tuple[str, np.ndarray, float, list[dict]]] = []
+
+    if backend in ('auto', 'edge'):
+        try:
+            used, items = asyncio.run(synth_edge_all(lines, VOICE, RATE))
+            synth_results = [(used, s, tr, b) for s, tr, b in items]
+        except Exception as exc:
+            print(f'note: edge-tts failed ({exc}); falling back to sequential gTTS/Kokoro', flush=True)
+            backend = 'gtts'
+
+    if not synth_results:
+        for li, raw_line in enumerate(lines):
+            mp3_path = f'audio/line_{li:02d}.mp3'
+            if backend == 'gtts':
+                try:
+                    samples = synth_gtts(raw_line, mp3_path)
+                    samples, trim_s = trim_silence(samples)
+                    synth_results.append(('gtts', samples, trim_s, []))
+                    continue
+                except Exception as exc:
+                    print(f'note: gTTS failed on line {li} ({exc}); switching to offline Kokoro Hindi', flush=True)
+                    backend = 'kokoro'
+            samples = synth_kokoro_hi(raw_line)
+            samples, trim_s = trim_silence(samples)
+            synth_results.append(('kokoro', samples, trim_s, []))
+
     whisper_model = None
     chunks = []
     meta = []
     all_words = []
     t_cursor = 0.0
 
-    for li, raw_line in enumerate(lines):
-        mp3_path = f'audio/line_{li:02d}.mp3'
+    for li, (raw_line, (used_backend, samples, trim_s, bounds)) in enumerate(zip(lines, synth_results)):
         wav_path = f'audio/line_{li:02d}.wav'
-        bounds: list[dict] = []
-        trim_s = 0.0
-        used_backend = backend
-
-        if backend in ('auto', 'edge'):
-            try:
-                bounds = asyncio.run(try_edge_tts(raw_line, mp3_path, VOICE, RATE))
-                samples = load_audio_mono(mp3_path)
-                samples, trim_s = trim_silence(samples)
-                used_backend = 'edge'
-            except Exception as exc:
-                print(f'note: edge-tts unavailable on line {li} ({exc}); switching to gTTS', flush=True)
-                backend = 'gtts'
-
-        if backend == 'gtts':
-            try:
-                samples = synth_gtts(raw_line, mp3_path)
-                samples, trim_s = trim_silence(samples)
-                used_backend = 'gtts'
-            except Exception as exc:
-                print(f'note: gTTS failed on line {li} ({exc}); switching to offline Kokoro Hindi', flush=True)
-                backend = 'kokoro'
-
-        if backend == 'kokoro':
-            samples = synth_kokoro_hi(raw_line)
-            samples, trim_s = trim_silence(samples)
-            used_backend = 'kokoro'
-
         sf.write(wav_path, samples, SR)
         line_dur = len(samples) / SR
 
@@ -244,7 +266,6 @@ def main() -> None:
             if whisper_model is None:
                 whisper_model = get_whisper_model()
             bounds = whisper_line_bounds(whisper_model, wav_path)
-            # whisper_line_bounds already ran on trimmed wav_path, so trim_s=0 for it
             bounds_trim = 0.0
         else:
             bounds_trim = trim_s

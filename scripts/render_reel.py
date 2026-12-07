@@ -272,32 +272,42 @@ def _stick_prepare_audio(folder: Path, voice: str, env: dict[str, str]) -> None:
     run_cmd([py_venv, 'audio.py'], cwd=folder, env=env)
 
 
-def _stick_prep_bundle(folder: Path) -> Path:
-    prep = folder / 'prep'
-    if prep.exists():
-        shutil.rmtree(prep)
-    (prep / 'audio').mkdir(parents=True, exist_ok=True)
-    (prep / 'web').mkdir(parents=True, exist_ok=True)
-    for name in PREP_AUDIO_FILES:
+def _stick_prep_bundle(folder: Path) -> tuple[Path, Path]:
+    prep_web = folder / 'prep-web'
+    prep_audio = folder / 'prep-audio'
+    for d in (prep_web, prep_audio):
+        if d.exists():
+            shutil.rmtree(d)
+    (prep_web / 'audio').mkdir(parents=True, exist_ok=True)
+    (prep_web / 'web').mkdir(parents=True, exist_ok=True)
+    (prep_audio / 'audio').mkdir(parents=True, exist_ok=True)
+
+    for name in ('lines.json', 'words_new.json', 'words_ref.json', 'warp.json'):
         src = folder / 'audio' / name
         if src.is_file():
-            shutil.copy2(src, prep / 'audio' / name)
+            shutil.copy2(src, prep_web / 'audio' / name)
     for name in PREP_WEB_FILES:
         src = folder / 'web' / name
         if src.is_file():
-            shutil.copy2(src, prep / 'web' / name)
-    return prep
+            shutil.copy2(src, prep_web / 'web' / name)
+
+    mix_wav = folder / 'audio' / 'mix.wav'
+    if mix_wav.is_file():
+        mix_flac = prep_audio / 'audio' / 'mix.flac'
+        run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', mix_wav, '-c:a', 'flac', mix_flac], cwd=folder)
+    return prep_web, prep_audio
 
 
 def _stick_restore_prep(folder: Path) -> None:
-    prep = folder / 'prep'
-    if not prep.is_dir():
-        return
     (folder / 'audio').mkdir(parents=True, exist_ok=True)
     (folder / 'web').mkdir(parents=True, exist_ok=True)
-    for f in prep.rglob('*'):
-        if f.is_file() and f.parent.name in ('audio', 'web'):
-            shutil.copy2(f, folder / f.parent.name / f.name)
+    for root_name in ('prep', 'prep-web', 'prep-audio'):
+        pdir = folder / root_name
+        if not pdir.is_dir():
+            continue
+        for f in pdir.rglob('*'):
+            if f.is_file() and f.parent.name in ('audio', 'web'):
+                shutil.copy2(f, folder / f.parent.name / f.name)
 
 
 def _finalize_stick_mp4(folder: Path, mp4: Path, aspect: str) -> list[Path]:
@@ -515,8 +525,8 @@ def cmd_prepare_stick(args: argparse.Namespace) -> int:
     voice = (None if args.voice in (None, 'auto') else args.voice) or manifest.get('voice', 'keep')
     env = _stick_env(folder, 1, manifest)
     _stick_prepare_audio(folder, voice, env)
-    prep = _stick_prep_bundle(folder)
-    print(f'Prepared bundle -> {prep}')
+    prep_web, prep_audio = _stick_prep_bundle(folder)
+    print(f'Prepared bundles -> {prep_web}, {prep_audio}')
     return 0
 
 
@@ -586,11 +596,15 @@ def cmd_assemble_stick(args: argparse.Namespace) -> int:
     silent = folder / 'silent.mp4'
     run_cmd(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list_file, '-c', 'copy', silent], cwd=folder)
 
+    audio_mix = folder / 'audio' / 'mix.flac'
+    if not audio_mix.is_file():
+        audio_mix = folder / 'audio' / 'mix.wav'
+
     out_mp4 = folder / f'{folder.name}.mp4'
     part_mp4 = folder / f'{folder.name}.part.mp4'
     run_cmd([
         'ffmpeg', '-v', 'error', '-y',
-        '-i', silent, '-i', folder / 'audio' / 'mix.wav',
+        '-i', silent, '-i', audio_mix,
         '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
         '-af', 'alimiter=limit=0.8:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9',
         '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart',
@@ -598,9 +612,10 @@ def cmd_assemble_stick(args: argparse.Namespace) -> int:
     ], cwd=folder)
     part_mp4.replace(out_mp4)
     silent.unlink(missing_ok=True)
-    prep = folder / 'prep'
-    if prep.exists():
-        shutil.rmtree(prep)
+    for dname in ('prep', 'prep-web', 'prep-audio'):
+        d = folder / dname
+        if d.exists():
+            shutil.rmtree(d)
 
     rendered = _finalize_stick_mp4(folder, out_mp4, aspect)
     if args.manifest_out:

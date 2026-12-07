@@ -382,11 +382,18 @@ jobs:
       - name: Synthesize voiceover & audio mix
         run: python3 scripts/render_reel.py prepare-stick "${{ needs.plan.outputs.reel_rel }}" --voice "${{ github.event.inputs.voice || 'auto' }}"
 
-      - name: Upload prepared audio bundle
+      - name: Upload prepared web timing bundle (<250KB)
         uses: actions/upload-artifact@v4
         with:
-          name: prep-${{ github.run_id }}
-          path: ${{ needs.plan.outputs.reel_rel }}/prep
+          name: prep-web-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep-web
+          retention-days: 1
+
+      - name: Upload prepared compressed audio bundle
+        uses: actions/upload-artifact@v4
+        with:
+          name: prep-audio-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep-audio
           retention-days: 1
 
   render-shard:
@@ -441,11 +448,11 @@ jobs:
           bash kit/setup.sh
           (cd kit && npx --yes playwright install-deps chromium)
 
-      - name: Download prepared bundle
+      - name: Download prepared web bundle
         uses: actions/download-artifact@v4
         with:
-          name: prep-${{ github.run_id }}
-          path: ${{ needs.plan.outputs.reel_rel }}/prep
+          name: prep-web-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep-web
 
       - name: Render shard segments
         run: python3 scripts/render_reel.py render-shard "${{ needs.plan.outputs.reel_rel }}" --shard "${{ matrix.shard }}" --shards "${{ needs.plan.outputs.shard_count }}" --workers 4
@@ -480,8 +487,8 @@ jobs:
       - name: Download prepared audio bundle
         uses: actions/download-artifact@v4
         with:
-          name: prep-${{ github.run_id }}
-          path: ${{ needs.plan.outputs.reel_rel }}/prep
+          name: prep-audio-${{ github.run_id }}
+          path: ${{ needs.plan.outputs.reel_rel }}/prep-audio
 
       - name: Download rendered shard segments
         uses: actions/download-artifact@v4

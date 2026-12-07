@@ -256,6 +256,7 @@ jobs:
             reels/**/*.snaps/*.png
             reels/**/stills/*
             !reels/**/silent.mp4
+            !reels/**/seg/**
           if-no-files-found: warn
           retention-days: 14
 

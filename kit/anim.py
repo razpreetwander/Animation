@@ -108,11 +108,13 @@ def snapshots(work, times, out_dir):
 
 def dimensions(video):
     r = subprocess.run(
-        ['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'csv=p=0:s=x', str(video)],
+        ['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=width,height', '-of', 'default=noprint_wrappers=1:nokey=1', str(video)],
         capture_output=True, text=True, check=True,
     )
-    w, h = r.stdout.strip().split('x')
-    return int(w), int(h)
+    vals = [int(tok) for tok in r.stdout.replace('x', '\n').split() if tok.isdigit()]
+    if len(vals) < 2:
+        raise ValueError(f'Could not parse video dimensions from ffprobe output: {r.stdout!r}')
+    return vals[0], vals[1]
 
 
 def to_landscape(video, out=None):

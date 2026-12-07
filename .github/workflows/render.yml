@@ -199,7 +199,7 @@ jobs:
           path: |
             kit/.venv
             kit/models
-          key: xsupreme-voice-v2-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
+          key: xsupreme-voice-v3-${{ runner.os }}-${{ hashFiles('kit/setup.sh') }}
 
       - name: Run kit/setup.sh
         if: steps.plan.outputs.has_targets == 'true'

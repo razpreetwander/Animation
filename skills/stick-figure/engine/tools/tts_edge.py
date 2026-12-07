@@ -1,14 +1,17 @@
 #!/usr/bin/env python3
-"""Generate multilingual (Hindi/Hinglish/English) voiceover + exact word timings with edge-tts.
+"""Generate multilingual (Hindi/Hinglish/English) voiceover + word timings.
+
+Tries backends cleanly in order:
+  1. edge-tts (Microsoft Edge Neural voice, e.g. hi-IN-MadhurNeural)
+  2. gTTS (Google Indian Hindi TTS, tld='co.in', sped cleanly via ffmpeg atempo)
+  3. Offline Kokoro ONNX fallback (hm_omega, lang='hi')
+
+When exact WordBoundary events aren't available (e.g. gTTS or Kokoro fallback),
+runs faster-whisper ('base', int8, cached in kit/models/whisper) per sentence
+to extract true spoken word timings, with neighbor interpolation for mixed English words.
 
 Run from a reel folder:
     python3 <engine>/tools/tts_edge.py [voice] [rate]
-
-Defaults: voice='hi-IN-MadhurNeural', rate='+10%'.
-Writes:
-  audio/line_XX.mp3, audio/vo_edge.wav, audio/vo.wav, audio/lines.json,
-  audio/words_new.json, audio/words_ref.json,
-  web/words.js, web/lines.js, web/warp.js
 """
 import asyncio
 import difflib
@@ -19,17 +22,39 @@ import shutil
 import subprocess
 import sys
 
-import edge_tts
 import numpy as np
 import soundfile as sf
 
+TOOLS = os.path.dirname(os.path.realpath(__file__))
+KIT = os.path.realpath(os.path.join(TOOLS, '..', '..', '..', '..', 'kit'))
 SR = 44100
 GAP = 0.12
 VOICE = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('EDGE_VOICE', 'hi-IN-MadhurNeural')
 RATE = sys.argv[2] if len(sys.argv) > 2 else os.environ.get('EDGE_RATE', '+12%')
+GTTS_TEMPO = float(os.environ.get('GTTS_TEMPO', '1.16'))
 
 
-async def synth_line(text: str, mp3_path: str, voice: str, rate: str) -> list[dict]:
+def load_audio_mono(path: str, tempo: float = 1.0) -> np.ndarray:
+    cmd = ['ffmpeg', '-v', 'error', '-y', '-i', path]
+    if abs(tempo - 1.0) > 1e-3:
+        cmd.extend(['-af', f'atempo={tempo:.3f}'])
+    cmd.extend(['-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'])
+    raw = subprocess.run(cmd, capture_output=True, check=True).stdout
+    return np.frombuffer(raw, dtype=np.float32).copy()
+
+
+def trim_silence(samples: np.ndarray) -> tuple[np.ndarray, float]:
+    a = np.abs(samples)
+    idx = np.where(a > 0.01)[0]
+    if not len(idx):
+        return samples, 0.0
+    i0 = max(0, int(idx[0]) - int(0.02 * SR))
+    i1 = min(len(samples), int(idx[-1]) + int(0.05 * SR))
+    return samples[i0:i1], i0 / SR
+
+
+async def try_edge_tts(text: str, mp3_path: str, voice: str, rate: str) -> list[dict]:
+    import edge_tts
     comm = edge_tts.Communicate(text, voice=voice, rate=rate, boundary='WordBoundary')
     bounds = []
     with open(mp3_path, 'wb') as f:
@@ -44,12 +69,56 @@ async def synth_line(text: str, mp3_path: str, voice: str, rate: str) -> list[di
     return bounds
 
 
-def load_mp3_mono(mp3_path: str) -> np.ndarray:
-    raw = subprocess.run(
-        ['ffmpeg', '-v', 'error', '-y', '-i', mp3_path, '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'],
-        capture_output=True, check=True,
-    ).stdout
-    return np.frombuffer(raw, dtype=np.float32).copy()
+def synth_gtts(text: str, mp3_path: str) -> np.ndarray:
+    from gtts import gTTS
+    tts = gTTS(text=text, lang='hi', tld='co.in', slow=False)
+    tts.save(mp3_path)
+    return load_audio_mono(mp3_path, tempo=GTTS_TEMPO)
+
+
+def synth_kokoro_hi(text: str, voice: str = 'hm_omega') -> np.ndarray:
+    import tempfile
+    import espeakng_loader
+    from kokoro_onnx import EspeakConfig, Kokoro
+
+    data = espeakng_loader.get_data_path()
+    if len(data) > 100:
+        short = os.path.join(tempfile.gettempdir(), 'kokoro-espeak-ng-data')
+        if not os.path.exists(os.path.join(short, 'phontab')):
+            shutil.rmtree(short, ignore_errors=True)
+            shutil.copytree(data, short)
+        data = short
+    espeak = EspeakConfig(lib_path=espeakng_loader.get_library_path(), data_path=data)
+    k = Kokoro(os.path.join(KIT, 'models/kokoro-v1.0.onnx'), os.path.join(KIT, 'models/voices-v1.0.bin'), espeak_config=espeak)
+    samples, sr = k.create(text, voice=voice, speed=1.1, lang='hi')
+    if sr != SR:
+        n = int(len(samples) * SR / sr)
+        samples = np.interp(np.linspace(0, len(samples) - 1, n), np.arange(len(samples)), samples).astype(np.float32)
+    return samples
+
+
+def get_whisper_model():
+    try:
+        from faster_whisper import WhisperModel
+        wdir = os.path.join(KIT, 'models', 'whisper')
+        os.makedirs(wdir, exist_ok=True)
+        return WhisperModel('base', device='cpu', compute_type='int8', download_root=wdir)
+    except Exception as exc:
+        print(f'note: faster-whisper unavailable ({exc}), using proportional line timings')
+        return None
+
+
+def whisper_line_bounds(model, wav_path: str) -> list[dict]:
+    if model is None:
+        return []
+    segments, _ = model.transcribe(wav_path, language='hi', word_timestamps=True, vad_filter=False)
+    bounds = []
+    for seg in segments:
+        for w in (seg.words or []):
+            tok = w.word.strip()
+            if tok:
+                bounds.append({'w': tok, 's': float(w.start), 'e': float(w.end)})
+    return bounds
 
 
 def norm_tok(w: str) -> str:
@@ -68,10 +137,16 @@ def distribute_words(tokens: list[str], t0: float, dur: float) -> list[tuple[str
     return out
 
 
-def align_line_words(display_tokens: list[str], bounds: list[dict], trim_s: float, line_start: float, line_dur: float) -> list[dict]:
+def align_line_words(
+    display_tokens: list[str],
+    bounds: list[dict],
+    trim_s: float,
+    line_start: float,
+    line_dur: float,
+) -> list[dict]:
     if not display_tokens:
         return []
-    if len(bounds) < max(2, len(display_tokens) // 3):
+    if len(bounds) < max(2, len(display_tokens) // 4):
         dist = distribute_words(display_tokens, line_start, line_dur)
         return [{'w': w, 's': round(s, 3), 'e': round(min(line_start + line_dur, e), 3)} for w, s, e in dist]
 
@@ -88,6 +163,14 @@ def align_line_words(display_tokens: list[str], bounds: list[dict], trim_s: floa
     for blk in sm.get_matching_blocks():
         for k in range(blk.size):
             starts[blk.a + k] = shifted[blk.b + k][1]
+
+    # If few exact matches (e.g. mixed script), anchor proportional progress to recognized word slots
+    matched_count = sum(1 for x in starts if x is not None)
+    if matched_count < max(2, len(display_tokens) // 3) and len(shifted) >= 2:
+        for i in range(len(display_tokens)):
+            if starts[i] is None:
+                bi = min(len(shifted) - 1, round(i * (len(shifted) - 1) / max(1, len(display_tokens) - 1)))
+                starts[i] = shifted[bi][1]
 
     for i in range(len(display_tokens)):
         if starts[i] is None:
@@ -116,6 +199,8 @@ def main() -> None:
     os.makedirs('audio', exist_ok=True)
     os.makedirs('web', exist_ok=True)
 
+    backend = os.environ.get('TTS_BACKEND', 'auto')  # auto | edge | gtts | kokoro
+    whisper_model = None
     chunks = []
     meta = []
     all_words = []
@@ -123,28 +208,53 @@ def main() -> None:
 
     for li, raw_line in enumerate(lines):
         mp3_path = f'audio/line_{li:02d}.mp3'
-        bounds = asyncio.run(synth_line(raw_line, mp3_path, VOICE, RATE))
-        samples = load_mp3_mono(mp3_path)
+        wav_path = f'audio/line_{li:02d}.wav'
+        bounds: list[dict] = []
+        trim_s = 0.0
+        used_backend = backend
 
-        a = np.abs(samples)
-        idx = np.where(a > 0.01)[0]
-        if len(idx):
-            i0 = max(0, int(idx[0]) - int(0.02 * SR))
-            i1 = min(len(samples), int(idx[-1]) + int(0.05 * SR))
-            samples = samples[i0:i1]
-            trim_s = i0 / SR
-        else:
-            trim_s = 0.0
+        if backend in ('auto', 'edge'):
+            try:
+                bounds = asyncio.run(try_edge_tts(raw_line, mp3_path, VOICE, RATE))
+                samples = load_audio_mono(mp3_path)
+                samples, trim_s = trim_silence(samples)
+                used_backend = 'edge'
+            except Exception as exc:
+                print(f'note: edge-tts unavailable on line {li} ({exc}); switching to gTTS', flush=True)
+                backend = 'gtts'
 
+        if backend == 'gtts':
+            try:
+                samples = synth_gtts(raw_line, mp3_path)
+                samples, trim_s = trim_silence(samples)
+                used_backend = 'gtts'
+            except Exception as exc:
+                print(f'note: gTTS failed on line {li} ({exc}); switching to offline Kokoro Hindi', flush=True)
+                backend = 'kokoro'
+
+        if backend == 'kokoro':
+            samples = synth_kokoro_hi(raw_line)
+            samples, trim_s = trim_silence(samples)
+            used_backend = 'kokoro'
+
+        sf.write(wav_path, samples, SR)
         line_dur = len(samples) / SR
-        sf.write(f'audio/line_{li:02d}.wav', samples, SR)
+
+        if not bounds:
+            if whisper_model is None:
+                whisper_model = get_whisper_model()
+            bounds = whisper_line_bounds(whisper_model, wav_path)
+            # whisper_line_bounds already ran on trimmed wav_path, so trim_s=0 for it
+            bounds_trim = 0.0
+        else:
+            bounds_trim = trim_s
 
         disp_line = raw_line
         for k, v in repl.items():
             disp_line = disp_line.replace(k, v)
         disp_tokens = disp_line.split()
 
-        line_words = align_line_words(disp_tokens, bounds, trim_s, t_cursor, line_dur)
+        line_words = align_line_words(disp_tokens, bounds, bounds_trim, t_cursor, line_dur)
         for w in line_words:
             w['line'] = li
             all_words.append(w)
@@ -159,6 +269,7 @@ def main() -> None:
             'start': round(t_cursor, 3),
             'dur': round(line_dur, 3),
             'end': round(t_cursor + line_dur + gap, 3),
+            'backend': used_backend,
             'bounds_count': len(bounds),
         })
         t_cursor += line_dur + gap
@@ -169,8 +280,10 @@ def main() -> None:
     json.dump(meta, open('audio/lines.json', 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
     json.dump(all_words, open('audio/words_new.json', 'w', encoding='utf-8'), indent=0, ensure_ascii=False)
     shutil.copy('audio/words_new.json', 'audio/words_ref.json')
-    json.dump({'anchors': [[0.0, 0.0], [round(t_cursor, 3), round(t_cursor, 3)]], 'old_end': round(t_cursor, 3), 'new_end': round(t_cursor, 3)},
-              open('audio/warp.json', 'w', encoding='utf-8'))
+    json.dump(
+        {'anchors': [[0.0, 0.0], [round(t_cursor, 3), round(t_cursor, 3)]], 'old_end': round(t_cursor, 3), 'new_end': round(t_cursor, 3)},
+        open('audio/warp.json', 'w', encoding='utf-8'),
+    )
 
     with open('web/words.js', 'w', encoding='utf-8') as f:
         f.write('const WORDS=' + json.dumps(all_words, ensure_ascii=False) + ';')
@@ -179,9 +292,9 @@ def main() -> None:
     with open('web/warp.js', 'w', encoding='utf-8') as f:
         f.write('window.WARP=null;')
 
-    print(f'{VOICE} ({RATE}) total {len(vo)/SR:.2f}s, {len(all_words)} words')
+    print(f'TTS ({meta[0]["backend"] if meta else backend}) total {len(vo)/SR:.2f}s, {len(all_words)} words')
     for m in meta:
-        print(f"  [{m['i']:02d}] {m['start']:.2f}s -> {m['end']:.2f}s (bounds={m['bounds_count']}) {m['text'][:55]}")
+        print(f"  [{m['i']:02d}] {m['start']:.2f}s -> {m['end']:.2f}s ({m['backend']}, b={m['bounds_count']}) {m['text'][:50]}")
 
 
 if __name__ == '__main__':

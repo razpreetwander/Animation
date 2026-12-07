@@ -108,7 +108,7 @@ See full details in [`docs/GITHUB_ACTIONS_GUIDE.md`](docs/GITHUB_ACTIONS_GUIDE.m
 
 ## Local Setup (macOS / Linux / Ubuntu)
 
-If you are running directly on macOS or Linux (`ffmpeg`, `Node.js 18+`, `Python 3.9+`):
+If you are running directly on macOS or Linux (`ffmpeg`, `Node.js 22.12+`, `Python 3.9+`):
 
 ```bash
 git clone https://github.com/razpreetwander/Animation.git

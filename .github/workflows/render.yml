@@ -95,10 +95,10 @@ jobs:
         with:
           fetch-depth: 2
 
-      - name: Setup Node.js 20
+      - name: Setup Node.js 22
         uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '22'
           cache: 'npm'
           cache-dependency-path: kit/package-lock.json
 
@@ -176,7 +176,7 @@ jobs:
             echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
           fi
 
-      - name: Cache kit dependencies & Playwright browsers
+      - name: Cache kit dependencies & browser binaries
         if: steps.plan.outputs.has_targets == 'true'
         uses: actions/cache@v4
         with:
@@ -184,7 +184,8 @@ jobs:
             kit/node_modules
             kit/vendor
             ~/.cache/ms-playwright
-          key: xsupreme-kit-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
+            ~/.cache/puppeteer
+          key: xsupreme-kit-node22-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
 
       - name: Cache voice venv & Kokoro/Parakeet models
         if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.need_voice == 'true'
@@ -205,6 +206,7 @@ jobs:
             bash kit/setup.sh
           fi
           (cd kit && npx --yes playwright install-deps chromium)
+          npx --yes hyperframes@0.8.34 --version
 
       - name: Execute smoke render (2D + 3D WebGL)
         if: steps.plan.outputs.is_smoke == 'true'

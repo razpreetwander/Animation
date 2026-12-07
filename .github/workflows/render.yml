@@ -206,7 +206,7 @@ jobs:
             bash kit/setup.sh
           fi
           (cd kit && npx --yes playwright install-deps chromium)
-          npx --yes hyperframes@0.8.34 --version
+          npx --yes hyperframes@0.8.34 --help >/dev/null && echo "hyperframes CLI OK"
 
       - name: Execute smoke render (2D + 3D WebGL)
         if: steps.plan.outputs.is_smoke == 'true'

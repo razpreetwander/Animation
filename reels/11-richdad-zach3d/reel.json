@@ -1,0 +1,12 @@
+{
+  "skill": "zach-3d-films",
+  "voice": "fish",
+  "aspect": "9:16",
+  "env": {
+    "FISH_MODEL": "s3-pro-free",
+    "FISH_FALLBACK_MODEL": "s3-pro",
+    "FISH_TEMPO": "1.10",
+    "FISH_WORKERS": "2",
+    "WHISPER_MODEL": "tiny"
+  }
+}

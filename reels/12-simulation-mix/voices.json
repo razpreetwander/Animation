@@ -1,0 +1,16 @@
+{
+  "default_reference_id": "6209a5682085409fa935f901f0bce950",
+  "lines": {
+    "0": { "reference_id": "06134e9a49cb4a36997b75402c8a0621", "tag": "(calm)" },
+    "1": { "reference_id": "57d3b77e5746448db5ef44e0b3dc22df", "tag": "(curious)" },
+    "2": { "reference_id": "6366ea69a97d41ada9eb855a64e56fba", "tag": "(confident)" },
+    "3": { "reference_id": "7cccb9161ca24b13861f77f038aaa97a", "tag": "(lonely)" },
+    "4": { "reference_id": "2f4654989a3147b0a775db4f9a13ae74", "tag": "(amazed)" },
+    "5": { "reference_id": "0de8162a9e384545a0106046b57488a7", "tag": "(mysterious)" },
+    "6": { "reference_id": "2b9e2a84cb664489a7ab9ca71af5dff5", "tag": "(whispering)" },
+    "7": { "reference_id": "b79b6174191548d08af0fb6bf0396127", "tag": "(excited)" },
+    "8": { "reference_id": "ea7cdc74aeae4b608be27fdc37fdcb05", "tag": "(tense)" },
+    "9": { "reference_id": "fe75b42ae3454e83972cfeec12869358", "tag": "(shocked)" },
+    "10": { "reference_id": "015e4f0be89c4c7b834ac30876597fc0", "tag": "(urgent)" }
+  }
+}

@@ -121,6 +121,7 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
 
         if p.is_file():
             # If a file inside a reel engine folder changed, bubble up to the reel root.
+            bubbled = False
             for parent in p.parents:
                 if parent == ROOT or parent == parent.parent:
                     break
@@ -132,30 +133,33 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
                     elif manifest.get('skill'):
                         skill = manifest['skill']
                     add_job(skill, parent, manifest)
+                    bubbled = True
                     break
-            else:
-                if p.name == 'reel.json':
-                    manifest = load_manifest(p.parent) or {}
-                    skill = skill_override if skill_override != 'auto' else manifest.get('skill', '')
-                    spec_rel = manifest.get('spec')
-                    if skill in QUICK_SKILLS and spec_rel:
-                        add_job(skill, p.parent / spec_rel, manifest)
-                    elif skill in ENGINE_SKILLS:
-                        add_job(skill, p.parent, manifest)
-                    continue
+            if bubbled:
+                continue
 
-                parent_manifest = load_manifest(p.parent) or {}
-                if p.suffix.lower() == '.json':
-                    skill = skill_override if skill_override != 'auto' else (infer_skill_from_filename(p) or '')
-                    if skill in QUICK_SKILLS:
-                        add_job(skill, p, parent_manifest)
-                        continue
-                # If a template.html / helper inside a quick-skill reel folder changed, trigger sibling specs.
-                sibling_specs = [f for f in p.parent.glob('*.json') if infer_skill_from_filename(f)]
-                for spec in sibling_specs:
-                    s = skill_override if skill_override != 'auto' else infer_skill_from_filename(spec)
-                    if s:
-                        add_job(s, spec, parent_manifest)
+            if p.name == 'reel.json':
+                manifest = load_manifest(p.parent) or {}
+                skill = skill_override if skill_override != 'auto' else manifest.get('skill', '')
+                spec_rel = manifest.get('spec')
+                if skill in QUICK_SKILLS and spec_rel:
+                    add_job(skill, p.parent / spec_rel, manifest)
+                elif skill in ENGINE_SKILLS:
+                    add_job(skill, p.parent, manifest)
+                continue
+
+            parent_manifest = load_manifest(p.parent) or {}
+            if p.suffix.lower() == '.json':
+                skill = skill_override if skill_override != 'auto' else (infer_skill_from_filename(p) or '')
+                if skill in QUICK_SKILLS:
+                    add_job(skill, p, parent_manifest)
+                    continue
+            # If a template.html / helper inside a quick-skill reel folder changed, trigger sibling specs.
+            sibling_specs = [f for f in p.parent.glob('*.json') if infer_skill_from_filename(f)]
+            for spec in sibling_specs:
+                s = skill_override if skill_override != 'auto' else infer_skill_from_filename(spec)
+                if s:
+                    add_job(s, spec, parent_manifest)
             continue
 
         # Directory target

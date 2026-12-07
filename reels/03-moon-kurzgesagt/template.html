@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'InterT';font-weight:700;src:url(fonts/inter-tight-700-normal.woff2) format('woff2')}
+@font-face{font-family:'InterT';font-weight:900;src:url(fonts/inter-tight-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#090624}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 34%,#20165c 0%,#120d42 52%,#070520 100%);font-family:'InterT','Deva',sans-serif}
+svg{position:absolute;inset:0;display:block}
+.pill{position:absolute;padding:12px 24px;border-radius:999px;font:700 28px/1 'InterT','Deva',sans-serif;letter-spacing:.03em;color:#0b1024;box-shadow:0 10px 30px rgba(0,0,0,.45);white-space:nowrap;opacity:0;transform-origin:center}
+#badge-top{position:absolute;left:50%;top:175px;transform:translateX(-50%);padding:10px 24px;border-radius:999px;background:rgba(60,242,160,.14);border:2px solid #3cf2a0;color:#3cf2a0;font:700 25px/1 'InterT','Deva',sans-serif;letter-spacing:.12em}
+#cap-wrap{position:absolute;left:70px;right:70px;top:1430px;display:flex;justify-content:center;pointer-events:none;z-index:20}
+#cap{display:inline-block;padding:18px 34px;border-radius:26px;background:rgba(10,12,38,.88);border:2.5px solid rgba(110,195,255,.38);color:#fff;font:800 50px/1.18 'InterT','Deva',sans-serif;text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.55);opacity:0}
+#cta-brand{position:absolute;left:0;right:0;top:1585px;text-align:center;font:900 32px/1 'InterT','Deva',sans-serif;letter-spacing:.14em;color:#ffd24a;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <radialGradient id="neb" cx="50%" cy="42%" r="60%">
+      <stop offset="0%" stop-color="#3c2694" stop-opacity=".5"/>
+      <stop offset="60%" stop-color="#191052" stop-opacity=".2"/>
+      <stop offset="100%" stop-color="#070520" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="24"/></filter>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="9"/></filter>
+    <clipPath id="cpEarth"><circle cx="290" cy="480" r="148"/></clipPath>
+    <clipPath id="cpMoon"><circle cx="540" cy="760" r="285"/></clipPath>
+  </defs>
+  <rect width="1080" height="1920" fill="url(#neb)"/>
+  <g id="stars"></g>
+  <g id="orbits" fill="none" opacity=".32">
+    <circle cx="540" cy="760" r="410" stroke="#5cc8ff" stroke-width="2" stroke-dasharray="6 12"/>
+    <circle cx="540" cy="760" r="560" stroke="#a088ff" stroke-width="1.5" stroke-dasharray="3 10"/>
+    <ellipse cx="540" cy="760" rx="490" ry="165" stroke="#3cf2a0" stroke-width="2" stroke-dasharray="10 10" transform="rotate(-18 540 760)"/>
+  </g>
+
+  <!-- ACT 1: HUMBLE SHOP + TOY DREAMS + EARTH -->
+  <g id="act1">
+    <circle cx="290" cy="480" r="172" fill="#3aa0ff" opacity=".42" filter="url(#glow)"/>
+    <g clip-path="url(#cpEarth)">
+      <circle cx="290" cy="480" r="148" fill="#2d93ff"/>
+      <ellipse cx="235" cy="435" rx="68" ry="44" fill="#3cf2a0"/>
+      <ellipse cx="340" cy="510" rx="58" ry="62" fill="#3cf2a0"/>
+      <ellipse cx="215" cy="480" rx="152" ry="185" fill="#130d45" opacity=".76"/>
+      <circle cx="345" cy="422" r="28" fill="#fff" opacity=".16" filter="url(#soft)"/>
+    </g>
+    <!-- Vector corner shop -->
+    <g id="shop" transform="translate(520,860)">
+      <rect x="-150" y="-95" width="300" height="195" rx="22" fill="#291f78" stroke="#ffd24a" stroke-width="5"/>
+      <path d="M-175,-95 H175 L150,-165 H-150 Z" fill="#ff5b7f"/>
+      <rect x="-110" y="-35" width="120" height="82" rx="10" fill="#ffd24a" opacity=".88"/>
+      <rect x="36" y="-35" width="76" height="135" rx="10" fill="#140c3f"/>
+      <text x="0" y="-118" text-anchor="middle" fill="#fff" font-size="26" font-weight="800">SMALL SHOP</text>
+    </g>
+    <!-- Sad piggybank / locked toy -->
+    <g id="toy" transform="translate(300,1095)">
+      <rect x="-115" y="-56" width="230" height="112" rx="20" fill="#1e155b" stroke="#64b5ff" stroke-width="3.5"/>
+      <circle cx="-48" cy="0" r="28" fill="#ffd24a"/>
+      <rect x="-4" y="-16" width="90" height="14" rx="7" fill="#64b5ff"/>
+      <rect x="-4" y="10" width="58" height="12" rx="6" fill="#ff5b7f"/>
+    </g>
+  </g>
+
+  <!-- ACT 2: MOON LAND DEED -->
+  <g id="act2" opacity="0">
+    <circle cx="540" cy="760" r="325" fill="#9c8dff" opacity=".38" filter="url(#glow)"/>
+    <g clip-path="url(#cpMoon)">
+      <circle cx="540" cy="760" r="285" fill="#d8d2ee"/>
+      <circle cx="445" cy="675" r="46" fill="#b4acce"/>
+      <circle cx="620" cy="640" r="32" fill="#b4acce"/>
+      <circle cx="660" cy="840" r="56" fill="#b4acce"/>
+      <circle cx="460" cy="870" r="36" fill="#b4acce"/>
+      <circle cx="555" cy="755" r="24" fill="#b4acce"/>
+      <!-- Claimed lunar sector overlay -->
+      <path id="moon-wedge" d="M540,760 L540,475 A285,285 0 0,1 810,855 Z" fill="#3cf2a0" opacity=".46"/>
+      <ellipse cx="385" cy="760" rx="295" ry="355" fill="#15104b" opacity=".74"/>
+    </g>
+    <circle cx="540" cy="760" r="285" fill="none" stroke="#fff" stroke-opacity=".28" stroke-width="3"/>
+    <path id="sector-ring" d="M540,452 A308,308 0 0,1 835,862" fill="none" stroke="#3cf2a0" stroke-width="8" stroke-linecap="round" stroke-dasharray="700" stroke-dashoffset="700"/>
+    <!-- Stamp deed icon -->
+    <g id="will-doc" transform="translate(540,1220)">
+      <rect x="-195" y="-68" width="390" height="136" rx="22" fill="#15104a" stroke="#3cf2a0" stroke-width="4"/>
+      <text x="0" y="-12" text-anchor="middle" fill="#3cf2a0" font-size="27" font-weight="800">LUNAR LAND DEED</text>
+      <text x="0" y="34" text-anchor="middle" fill="#fff" font-size="34" font-weight="900">ENTIRE SECTOR LOCKED</text>
+    </g>
+  </g>
+
+  <!-- ACT 3: PASSPORT, CLASSIFIED FILES & BRASS KEY -->
+  <g id="act3" opacity="0">
+    <g id="passport" transform="translate(265,675)">
+      <rect x="-110" y="-150" width="220" height="300" rx="24" fill="#1b3a8a" stroke="#ffd24a" stroke-width="5"/>
+      <circle cx="0" cy="-24" r="52" fill="none" stroke="#ffd24a" stroke-width="4"/>
+      <ellipse cx="0" cy="-24" rx="24" ry="52" fill="none" stroke="#ffd24a" stroke-width="3"/>
+      <line x1="-52" y1="-24" x2="52" y2="-24" stroke="#ffd24a" stroke-width="3"/>
+      <text x="0" y="76" text-anchor="middle" fill="#ffd24a" font-size="24" font-weight="800">PASSPORT</text>
+    </g>
+    <g id="secret-file" transform="translate(545,620)">
+      <rect x="-125" y="-165" width="250" height="330" rx="22" fill="#1f185e" stroke="#64b5ff" stroke-width="4.5"/>
+      <rect x="-86" y="-115" width="172" height="24" rx="8" fill="#64b5ff"/>
+      <rect x="-86" y="-68" width="140" height="14" rx="7" fill="#9c8dff"/>
+      <rect x="-86" y="-36" width="164" height="14" rx="7" fill="#9c8dff"/>
+      <rect x="-92" y="25" width="184" height="58" rx="12" fill="#ff5b7f"/>
+      <text x="0" y="63" text-anchor="middle" fill="#fff" font-size="25" font-weight="900">SPACE CO.</text>
+    </g>
+    <g id="brass-key" transform="translate(815,720)">
+      <circle cx="0" cy="-78" r="54" fill="none" stroke="#ffd24a" stroke-width="18"/>
+      <rect x="-11" y="-28" width="22" height="175" rx="9" fill="#ffd24a"/>
+      <rect x="8" y="88" width="44" height="20" rx="6" fill="#ffd24a"/>
+      <rect x="8" y="122" width="32" height="18" rx="6" fill="#ffd24a"/>
+    </g>
+  </g>
+
+  <!-- ACT 4: MISSION PORTAL & -9 MONTHS TWIST -->
+  <g id="act4" opacity="0">
+    <rect x="135" y="420" width="810" height="590" rx="34" fill="#100c3b" stroke="#5cc8ff" stroke-width="5"/>
+    <rect x="135" y="420" width="810" height="68" rx="34" fill="#1d1866"/>
+    <circle cx="192" cy="454" r="12" fill="#ff5b7f"/><circle cx="234" cy="454" r="12" fill="#ffd24a"/><circle cx="276" cy="454" r="12" fill="#3cf2a0"/>
+    <text x="540" y="464" text-anchor="middle" fill="#9cd8ff" font-size="24" font-weight="700">classified-space-mission.org</text>
+    <!-- Portrait frame + scan beam -->
+    <rect x="395" y="528" width="290" height="250" rx="26" fill="#1d1761" stroke="#3cf2a0" stroke-width="4"/>
+    <circle cx="540" cy="622" r="48" fill="#5cc8ff"/>
+    <path d="M462,748 C462,695 618,695 618,748 Z" fill="#5cc8ff"/>
+    <line id="scanbar" x1="405" y1="540" x2="675" y2="540" stroke="#3cf2a0" stroke-width="5"/>
+    <text x="540" y="838" text-anchor="middle" fill="#ffd24a" font-size="34" font-weight="900">MISSION OWNER: YOU</text>
+    <!-- -9 MONTHS timeline bar -->
+    <line x1="215" y1="935" x2="865" y2="935" stroke="#ff5b7f" stroke-width="6" stroke-linecap="round"/>
+    <circle id="birth-dot" cx="760" cy="935" r="18" fill="#5cc8ff"/>
+    <text x="760" y="902" text-anchor="middle" fill="#9cd8ff" font-size="22" font-weight="700">YOUR BIRTH</text>
+    <circle id="prebirth-dot" cx="310" cy="935" r="24" fill="#ff5b7f"/>
+    <text x="310" y="896" text-anchor="middle" fill="#ff5b7f" font-size="27" font-weight="900">-9 MONTHS BEFORE BIRTH!</text>
+  </g>
+</svg>
+
+<div id="badge-top">SCI-FI MYSTERY</div>
+<div class="pill" id="p-moon" style="background:#3cf2a0;left:640px;top:520px">MOON DEED</div>
+<div class="pill" id="p-miss" style="background:#ffd24a;left:540px;top:1055px;transform:translateX(-50%)">MISSION OWNER</div>
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta-brand">@HARDTORELATE</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function(){
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const NS = 'http://www.w3.org/2000/svg';
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+
+// Starfield
+const sg = document.getElementById('stars');
+let seed = 3030;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+for (let i = 0; i < 110; i++) {
+  const c = document.createElementNS(NS, 'circle');
+  const cx = rnd() * 1080, cy = rnd() * 1920, r = 1.2 + rnd() * 3.4;
+  c.setAttribute('cx', cx.toFixed(1)); c.setAttribute('cy', cy.toFixed(1)); c.setAttribute('r', r.toFixed(1));
+  c.setAttribute('fill', i % 7 === 0 ? '#ffd24a' : '#d8d2ff');
+  c.setAttribute('opacity', (0.25 + rnd() * 0.65).toFixed(2));
+  sg.appendChild(c);
+  if (i % 5 === 0) {
+    tl.to(c, { attr: { opacity: 0.15 }, duration: 1.4 + rnd(), yoyo: true, repeat: Math.floor(DUR / 2.2), ease: 'sine.inOut' }, rnd() * 1.5);
+  }
+}
+
+// Orbits gentle rotation
+tl.to('#orbits', { rotation: 36, svgOrigin: '540 760', duration: DUR, ease: 'none' }, 0);
+
+// Act 1 animations
+tl.from('#shop', { y: 80, opacity: 0, duration: 0.6, ease: 'back.out(1.7)' }, L(0, 0));
+tl.from('#toy', { scale: 0.5, opacity: 0, duration: 0.5, ease: 'back.out(2)' }, L(1, 4));
+tl.to('#act1', { opacity: 0, y: -60, duration: 0.5, ease: 'power2.in' }, Math.max(0, L(2, 8) - 0.15));
+
+// Act 2 animations: Moon rises + Lunar Deed locks
+const t2 = L(2, 8.5);
+tl.to('#act2', { opacity: 1, duration: 0.55, ease: 'power2.out' }, t2);
+tl.from('#moon-wedge', { opacity: 0, scale: 0.85, svgOrigin: '540 760', duration: 0.6, ease: 'back.out(1.7)' }, L(3, t2 + 4));
+tl.to('#sector-ring', { attr: { 'stroke-dashoffset': 0 }, duration: 0.9, ease: 'power2.out' }, L(4, t2 + 8));
+tl.from('#will-doc', { y: 40, opacity: 0, duration: 0.45, ease: 'back.out(1.8)' }, L(3, t2 + 4));
+tl.to('#p-moon', { opacity: 1, scale: 1.05, duration: 0.35, ease: 'back.out(2.2)' }, L(4, t2 + 8));
+tl.to(['#act2', '#p-moon'], { opacity: 0, duration: 0.45 }, Math.max(t2 + 1, L(5, 22) - 0.2));
+
+// Act 3 animations: Passport + Space Co. + Key
+const t3 = L(5, 23);
+tl.to('#act3', { opacity: 1, duration: 0.45 }, t3);
+tl.from('#passport', { x: -160, opacity: 0, rotation: -14, svgOrigin: '265 675', duration: 0.55, ease: 'back.out(1.7)' }, t3);
+tl.from('#secret-file', { y: -120, opacity: 0, duration: 0.55, ease: 'back.out(1.7)' }, L(6, t3 + 4));
+tl.from('#brass-key', { x: 160, opacity: 0, rotation: 24, svgOrigin: '815 720', duration: 0.55, ease: 'back.out(1.8)' }, t3 + 0.8);
+tl.to('#act3', { opacity: 0, scale: 0.9, svgOrigin: '540 700', duration: 0.45 }, Math.max(t3 + 1, L(7, 33) - 0.2));
+
+// Act 4 animations: Website scan + Mission Owner + -9 Months
+const t4 = L(7, 34);
+tl.to('#act4', { opacity: 1, duration: 0.45 }, t4);
+tl.to('#scanbar', { attr: { y1: 765, y2: 765 }, duration: 1.6, repeat: 2, yoyo: true, ease: 'sine.inOut' }, t4);
+tl.to('#p-miss', { opacity: 1, scale: 1.08, duration: 0.4, ease: 'back.out(2.2)' }, L(8, t4 + 4));
+tl.from('#prebirth-dot', { scale: 0, svgOrigin: '310 935', duration: 0.5, ease: 'back.out(2.5)' }, L(9, t4 + 8));
+tl.to('#prebirth-dot', { scale: 1.35, svgOrigin: '310 935', duration: 0.45, yoyo: true, repeat: 4, ease: 'sine.inOut' }, L(9, t4 + 8) + 0.5);
+tl.to('#cta-brand', { opacity: 1, duration: 0.4, ease: 'power2.out' }, L(10, DUR - 6));
+
+// Deterministic synced captions across random-access seeks
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 19 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\- ]/gu, '').trim();
+});
+const capEl = document.getElementById('cap');
+const ACCENT = /(चांद|moon|mission|owner|जन्म|नौ|nine|9|पासपोर्ट|चाबी|hardtorelate|part)/i;
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+tl.set({}, {}, DUR);
+tl.eventCallback('onUpdate', () => {
+  const t = tl.time();
+  const c = chunks.find(x => t >= x.s && t < x.endT);
+  if (!c || !c.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = c.clean;
+  capEl.style.color = ACCENT.test(c.t) ? '#ffd24a' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(Math.min(1, Math.max(0, (t - c.s) / 0.12)));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+});
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+})();
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Poppins';font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:700;src:url(fonts/jetbrains-mono-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#000}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#000;color:#fff;font-family:'Poppins','Deva',sans-serif}
+svg{position:absolute;inset:0;display:block}
+.topnote{position:absolute;left:100px;width:880px;top:215px;text-align:center;font:400 40px/1.2 'Poppins','Deva',sans-serif;color:#cfcfcf;letter-spacing:.01em}
+#clock-readout{position:absolute;left:50%;top:315px;transform:translateX(-50%);font:700 62px/1 'Mono',sans-serif;color:#fff;letter-spacing:.08em;opacity:0}
+#cap-wrap{position:absolute;left:70px;right:70px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:16px 32px;border-radius:20px;background:rgba(12,12,12,.9);border:1.5px solid rgba(255,255,255,.35);color:#fff;font:700 48px/1.18 'Poppins','Deva',sans-serif;text-align:center;opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:700 30px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffd447;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<div class="topnote" id="note1">one white dot, 24 hours ahead</div>
+<div class="topnote" id="note2" style="opacity:0;color:#ff6b6b">every branch still ends at 11:59</div>
+<div id="clock-readout">24:00</div>
+
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+  <g id="tree" fill="none" stroke="#fff" stroke-linecap="round"></g>
+  <g id="converge" fill="none" stroke="#ff5555" stroke-width="2" opacity="0">
+    <path d="M180,520 C320,760 440,860 540,940"/>
+    <path d="M360,460 C430,720 490,850 540,940"/>
+    <path d="M720,460 C650,720 590,850 540,940"/>
+    <path d="M900,520 C760,760 640,860 540,940"/>
+  </g>
+  <!-- Milestone minimal tags on branches -->
+  <g id="tags" opacity="0">
+    <g transform="translate(275,775)"><rect x="-82" y="-22" width="164" height="44" rx="22" fill="#000" stroke="#fff" stroke-width="2"/><text x="0" y="7" text-anchor="middle" fill="#fff" font-size="22" font-family="Mono">LOTTERY ✓</text></g>
+    <g transform="translate(805,775)"><rect x="-88" y="-22" width="176" height="44" rx="22" fill="#000" stroke="#fff" stroke-width="2"/><text x="0" y="7" text-anchor="middle" fill="#fff" font-size="22" font-family="Mono">SAFE PASS ✓</text></g>
+    <g transform="translate(540,565)"><rect x="-112" y="-26" width="224" height="52" rx="26" fill="#fff"/><text x="0" y="9" text-anchor="middle" fill="#000" font-size="26" font-family="Mono" font-weight="700">₹1,00,00,000+</text></g>
+  </g>
+  <!-- Inverted tombstone silhouette at twist -->
+  <g id="tomb" opacity="0" transform="translate(540,1170)">
+    <path d="M-76,125 V-45 A76,76 0 0,1 76,-45 V125 Z" fill="#090909" stroke="#e5e5e5" stroke-width="2.5"/>
+    <line x1="-130" y1="125" x2="130" y2="125" stroke="#fff" stroke-width="2.5"/>
+    <line x1="0" y1="-82" x2="0" y2="-18" stroke="#ff5555" stroke-width="3"/>
+    <line x1="-22" y1="-58" x2="22" y2="-58" stroke="#ff5555" stroke-width="3"/>
+    <text x="0" y="34" text-anchor="middle" fill="#e5e5e5" font-size="22" font-family="Mono" font-weight="700">BURIED</text>
+    <text x="0" y="68" text-anchor="middle" fill="#ff5555" font-size="26" font-family="Mono" font-weight="700">10 YRS AGO</text>
+  </g>
+  <g id="sparks"></g>
+  <circle id="pulse" cx="540" cy="1160" r="26" fill="none" stroke="#fff" stroke-width="2.5" opacity="0"/>
+  <circle id="dot" cx="540" cy="1160" r="16" fill="#fff"/>
+</svg>
+
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@hardtorelate</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function(){
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const NS = 'http://www.w3.org/2000/svg';
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+
+// Recursive hairline Dan Koe choice tree growing upward from (540, 1160)
+const tg = document.getElementById('tree');
+const D = 7;
+let seed = 1159;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const layers = Array.from({ length: D + 1 }, () => []);
+function branch(x, y, a, len, d) {
+  const x2 = x + Math.sin(a) * len, y2 = y - Math.cos(a) * len;
+  const line = document.createElementNS(NS, 'line');
+  line.setAttribute('x1', x.toFixed(1)); line.setAttribute('y1', y.toFixed(1));
+  line.setAttribute('x2', x2.toFixed(1)); line.setAttribute('y2', y2.toFixed(1));
+  const sw = Math.max(0.8, 3.2 - d * 0.35);
+  line.setAttribute('stroke-width', sw.toFixed(2));
+  line.setAttribute('stroke-opacity', Math.max(0.28, 0.95 - d * 0.08).toFixed(2));
+  const Llen = Math.hypot(x2 - x, y2 - y);
+  line.setAttribute('stroke-dasharray', Llen.toFixed(1));
+  line.setAttribute('stroke-dashoffset', Llen.toFixed(1));
+  tg.appendChild(line);
+  layers[d].push({ el: line, L: Llen, x2, y2 });
+  if (d < D) {
+    const sp = 0.34 - d * 0.02 + (rnd() - 0.5) * 0.05;
+    branch(x2, y2, a - sp, len * 0.78, d + 1);
+    branch(x2, y2, a + sp, len * 0.78, d + 1);
+  }
+}
+branch(540, 1160, 0, 185, 0);
+
+// Sparks for apex payoff & 11:59 lock
+const sp = document.getElementById('sparks');
+for (let i = 0; i < 20; i++) {
+  const c = document.createElementNS(NS, 'circle');
+  c.setAttribute('cx', 540); c.setAttribute('cy', 940);
+  c.setAttribute('r', i % 2 ? 3.5 : 5); c.setAttribute('fill', i % 3 === 0 ? '#ff5555' : '#fff');
+  c.setAttribute('opacity', 0); c.id = 'sp' + i;
+  sp.appendChild(c);
+}
+
+// Timeline choreo synced to narration
+const tTree = L(0, 0);
+const tWin = L(2, 9);
+const tRich = L(3, 15);
+const tVision = L(5, 23);
+const tTrap = L(6, 28);
+const tLoop = L(7, 32);
+const tTomb = L(9, 41);
+
+tl.from('#dot', { scale: 0, svgOrigin: '540 1160', duration: 0.4, ease: 'back.out(2.5)' }, tTree);
+layers.forEach((arr, d) => {
+  const st = tTree + 0.35 + d * 1.1;
+  arr.forEach(item => {
+    tl.to(item.el, { attr: { 'stroke-dashoffset': 0 }, duration: 0.75, ease: 'power2.out' }, st);
+  });
+});
+
+// White dot hops between golden choice nodes during lines 2-3
+tl.to('#tags', { opacity: 1, duration: 0.5 }, tWin);
+tl.to('#dot', { attr: { cx: 275, cy: 775 }, duration: 0.9, ease: 'power2.inOut' }, tWin);
+tl.to('#dot', { attr: { cx: 805, cy: 775 }, duration: 0.9, ease: 'power2.inOut' }, tWin + 1.5);
+tl.to('#dot', { attr: { cx: 540, cy: 565 }, duration: 0.85, ease: 'power2.inOut' }, tRich);
+
+// 11:59 Convergence Trap
+tl.to('#note1', { opacity: 0, duration: 0.35 }, tVision);
+tl.to('#note2', { opacity: 1, duration: 0.45 }, tTrap);
+tl.to('#clock-readout', { opacity: 1, duration: 0.4 }, tTrap);
+tl.to(['#tree', '#tags'], { opacity: 0.22, duration: 0.6 }, tTrap);
+tl.to('#converge', { opacity: 1, duration: 0.55 }, tTrap);
+tl.to('#dot', { attr: { cx: 540, cy: 940, fill: '#ff4d4d', r: 22 }, duration: 0.7, ease: 'power3.inOut' }, tTrap);
+tl.to('#dot', { attr: { cx: 340, cy: 720 }, duration: 0.45, ease: 'power2.out' }, tLoop);
+tl.to('#dot', { attr: { cx: 540, cy: 940 }, duration: 0.45, ease: 'power3.in' }, tLoop + 0.5);
+tl.to('#dot', { attr: { cx: 740, cy: 720 }, duration: 0.45, ease: 'power2.out' }, tLoop + 1.1);
+tl.to('#dot', { attr: { cx: 540, cy: 940 }, duration: 0.45, ease: 'power3.in' }, tLoop + 1.6);
+
+for (let i = 0; i < 20; i++) {
+  const a = (i / 20) * Math.PI * 2;
+  const dist = 120 + (i % 3) * 45;
+  tl.to('#sp' + i, { attr: { cx: 540 + Math.cos(a) * dist, cy: 940 + Math.sin(a) * dist }, opacity: 0.85, duration: 0.7, ease: 'power3.out' }, tTrap + 0.2);
+}
+
+// Tombstone 10 YRS AGO reveal
+tl.to('#tomb', { opacity: 1, duration: 0.6, ease: 'power2.out' }, tTomb);
+tl.fromTo('#pulse', { attr: { cx: 540, cy: 1170 }, scale: 1, opacity: 0.85 }, { scale: 6.5, opacity: 0, duration: 1.4, repeat: 2, ease: 'power2.out' }, tTomb);
+tl.to('#cta', { opacity: 1, duration: 0.35 }, L(10, DUR - 6));
+
+const clockEl = document.getElementById('clock-readout');
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 19 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\- ]/gu, '').trim();
+});
+const capEl = document.getElementById('cap');
+const ACCENT = /(24|lottery|करोड़पति|11|59|मौत|10|दस|दफना|hardtorelate|part)/i;
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+tl.set({}, {}, DUR);
+tl.eventCallback('onUpdate', () => {
+  const t = tl.time();
+  if (t >= tTrap) {
+    clockEl.textContent = '11:59 PM';
+    clockEl.style.color = '#ff5555';
+  } else {
+    clockEl.textContent = '24:00 AHEAD';
+    clockEl.style.color = '#ffffff';
+  }
+  const c = chunks.find(x => t >= x.s && t < x.endT);
+  if (!c || !c.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = c.clean;
+  capEl.style.color = ACCENT.test(c.t) ? '#ff6b6b' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(Math.min(1, Math.max(0, (t - c.s) / 0.12)));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+});
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+})();
+</script>
+</div>
+</body>
+</html>

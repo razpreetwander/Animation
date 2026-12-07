@@ -5,14 +5,15 @@
 <title>zach-d-films</title>
 <style>
   @font-face { font-family: 'Cap'; src: url('node_modules/@fontsource/montserrat/files/montserrat-latin-700-normal.woff2') format('woff2'); font-weight: 700; }
+  @font-face { font-family: 'Deva'; src: url('fonts/NotoSansDevanagari-Variable.ttf') format('truetype'); font-weight: 400 900; }
   html, body { margin: 0; background: #000; overflow: hidden; }
   #stage { position: relative; width: 720px; height: 1280px; }
   canvas { display: block; }
   #cap {
-    position: absolute; left: 0; right: 0; top: 968px; text-align: center;
-    font: 700 46px/1.1 'Cap', sans-serif; color: #fff; letter-spacing: -0.3px;
-    text-shadow: 0 0 2px rgba(0,0,0,.55), 0 3px 10px rgba(0,0,0,.55), 0 0 22px rgba(0,0,0,.25);
-    -webkit-text-stroke: 0.6px rgba(0,0,0,.25);
+    position: absolute; left: 48px; right: 48px; top: 920px; text-align: center;
+    font: 800 44px/1.15 'Cap', 'Deva', sans-serif; color: #fff; letter-spacing: -0.2px;
+    text-shadow: 0 0 3px rgba(0,0,0,.78), 0 4px 12px rgba(0,0,0,.72), 0 0 24px rgba(0,0,0,.38);
+    -webkit-text-stroke: 0.7px rgba(0,0,0,.42);
   }
   #fade { position: absolute; inset: 0; background: #000; opacity: 0; pointer-events: none; }
   #hud { position: fixed; left: 730px; top: 10px; color: #aaa; font: 13px monospace; }

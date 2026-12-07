@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Poppins';font-weight:400;src:url(fonts/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:700;src:url(fonts/jetbrains-mono-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#050505}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#050505;color:#fff;font-family:'Poppins','Deva',sans-serif}
+svg{position:absolute;inset:0;display:block}
+#top-line{position:absolute;left:90px;right:90px;top:210px;text-align:center;font:400 42px/1.2 'Poppins','Deva',sans-serif;color:#e5e5e5}
+#cap-wrap{position:absolute;left:70px;right:70px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:16px 32px;border-radius:22px;background:rgba(12,12,14,.92);border:2px solid rgba(255,255,255,.4);color:#fff;font:700 48px/1.18 'Poppins','Deva',sans-serif;text-align:center;opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:700 30px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffd447;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<div id="top-line">cracked phone · no sim card</div>
+
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+  <!-- ACT 1: CRACKED WIREFRAME PHONE -->
+  <g id="phone" transform="translate(540,780)">
+    <rect x="-195" y="-350" width="390" height="700" rx="46" fill="#09090b" stroke="#fff" stroke-width="5"/>
+    <rect x="-170" y="-295" width="340" height="585" rx="18" fill="none" stroke="#fff" stroke-opacity=".35" stroke-width="2.5"/>
+    <!-- Screen fracture geometry -->
+    <path d="M-170,-160 L-45,-35 L65,-95 L170,25 M-45,-35 L-110,140 M65,-95 L125,-220" fill="none" stroke="#fff" stroke-width="3" stroke-opacity=".75"/>
+    <rect x="-85" y="-250" width="170" height="44" rx="22" fill="#18181b" stroke="#ff5c5c" stroke-width="2.5"/>
+    <text x="0" y="-220" text-anchor="middle" fill="#ff5c5c" font-size="22" font-family="Mono" font-weight="700">NO SIM CARD</text>
+    <!-- SMS bubble inside phone -->
+    <g id="sms1" opacity="0" transform="translate(0,45)">
+      <rect x="-145" y="-65" width="290" height="130" rx="20" fill="#fff"/>
+      <text x="0" y="-12" text-anchor="middle" fill="#000" font-size="22" font-family="Mono" font-weight="700">+10 YEARS AHEAD</text>
+      <text x="0" y="32" text-anchor="middle" fill="#000" font-size="28" font-weight="700">DO NOT GO OUT</text>
+    </g>
+  </g>
+
+  <!-- Flash Hazard Inversion (Line 3) -->
+  <g id="crash" opacity="0" transform="translate(540,780)">
+    <polygon points="0,-130 140,115 -140,115" fill="none" stroke="#ff3b3b" stroke-width="10"/>
+    <text x="0" y="68" text-anchor="middle" fill="#ff3b3b" font-size="110" font-weight="900">!</text>
+  </g>
+
+  <!-- ACT 2: ASCENDING GEOMETRIC STEPS + HOPPING BALL -->
+  <g id="stairs" opacity="0">
+    <g id="bars" fill="none" stroke="#fff" stroke-width="3"></g>
+    <circle id="orbit" cx="805" cy="490" r="145" fill="none" stroke="#fff" stroke-width="2.5" stroke-dasharray="6 10" opacity="0"/>
+    <ellipse id="ring" cx="805" cy="490" rx="220" ry="50" fill="none" stroke="#bdbdbd" stroke-width="2" opacity="0"/>
+    <circle id="pulse" cx="0" cy="0" r="32" fill="none" stroke="#fff" stroke-width="3" opacity="0"/>
+    <circle id="ball" cx="0" cy="0" r="28" fill="#fff"/>
+  </g>
+
+  <!-- ACT 3: 02:00 AM DOOR + KNOCK SHOCKWAVES + SELF SENDER -->
+  <g id="act3" opacity="0">
+    <g id="door" transform="translate(540,745)">
+      <rect x="-165" y="-310" width="330" height="580" rx="12" fill="#070709" stroke="#fff" stroke-width="5"/>
+      <rect x="-130" y="-265" width="260" height="220" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5"/>
+      <rect x="-130" y="5" width="260" height="225" fill="none" stroke="#fff" stroke-opacity=".45" stroke-width="2.5"/>
+      <circle cx="115" cy="18" r="14" fill="#ff4d4d"/>
+      <text x="0" y="-135" text-anchor="middle" fill="#ff4d4d" font-size="56" font-family="Mono" font-weight="700">02:00 AM</text>
+    </g>
+    <circle id="knock1" cx="540" cy="745" r="90" fill="none" stroke="#ff4d4d" stroke-width="4" opacity="0"/>
+    <circle id="knock2" cx="540" cy="745" r="90" fill="none" stroke="#ffffff" stroke-width="3" opacity="0"/>
+
+    <!-- Final paradox SMS card -->
+    <g id="paradox" opacity="0" transform="translate(540,860)">
+      <rect x="-350" y="-120" width="700" height="240" rx="28" fill="#0d0d12" stroke="#ff4d4d" stroke-width="4.5"/>
+      <text x="0" y="-44" text-anchor="middle" fill="#ff4d4d" font-size="25" font-family="Mono" font-weight="700">FROM: YOUR OWN NAME (+10 YRS)</text>
+      <text x="0" y="20" text-anchor="middle" fill="#ffffff" font-size="34" font-weight="800">"OPEN THE DOOR AND</text>
+      <text x="0" y="72" text-anchor="middle" fill="#ffd447" font-size="36" font-weight="900">I WILL NEVER BE BORN"</text>
+    </g>
+  </g>
+</svg>
+
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@hardtorelate</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function(){
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const NS = 'http://www.w3.org/2000/svg';
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+
+// Step-climbing geometry (authentic minimalistic-graphics look)
+const N = 6, LX = 160, RX = 920;
+const BW = 104, pitch = (RX - LX - BW) / (N - 1);
+const BX = [...Array(N)].map((_, k) => LX + BW / 2 + k * pitch);
+const TOP = [...Array(N)].map((_, k) => 1210 - k * 140);
+const R = 28;
+const bars = document.getElementById('bars');
+const labels = ['DAY 1', 'WIN', 'SAFE', 'RICH', 'FATE', '2:00'];
+BX.forEach((x, k) => {
+  const r = document.createElementNS(NS, 'rect');
+  r.id = 'b' + k; r.setAttribute('x', (x - BW / 2).toFixed(1));
+  r.setAttribute('y', 1940); r.setAttribute('width', BW); r.setAttribute('height', 1600); r.setAttribute('rx', 10);
+  bars.appendChild(r);
+  const tx = document.createElementNS(NS, 'text');
+  tx.id = 'bt' + k; tx.setAttribute('x', x.toFixed(1)); tx.setAttribute('y', TOP[k] - 34);
+  tx.setAttribute('text-anchor', 'middle'); tx.setAttribute('fill', '#999'); tx.setAttribute('font-size', '22'); tx.setAttribute('font-family', 'Mono');
+  tx.setAttribute('opacity', 0); tx.textContent = labels[k];
+  bars.appendChild(tx);
+});
+
+const tSms1 = L(1, 4.5), tCrash = L(3, 13), tStairs = L(4, 18), tDoor = L(6, 27), tKnock = L(7, 32), tParadox = L(9, 41);
+
+// Act 1: Phone drops + first SMS + Crash impact
+tl.from('#phone', { y: 120, opacity: 0, duration: 0.65, ease: 'power3.out' }, L(0, 0));
+tl.fromTo('#sms1', { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.45, ease: 'back.out(2)' }, tSms1);
+tl.to('#phone', { opacity: 0.18, duration: 0.3 }, tCrash);
+tl.fromTo('#crash', { opacity: 0, scale: 0.4, svgOrigin: '540 780' }, { opacity: 1, scale: 1.05, duration: 0.35, ease: 'back.out(2.4)' }, tCrash);
+tl.to(['#phone', '#crash'], { opacity: 0, duration: 0.4 }, Math.max(tCrash + 1, tStairs - 0.3));
+
+// Act 2: Hopping ball staircase progression
+tl.to('#stairs', { opacity: 1, duration: 0.35 }, tStairs);
+tl.set('#ball', { attr: { cx: BX[0], cy: TOP[0] - R }, opacity: 0 }, tStairs);
+const stepSpan = Math.max(0.7, (tDoor - tStairs - 0.8) / N);
+BX.forEach((x, k) => {
+  const ts = tStairs + k * stepSpan;
+  tl.to('#b' + k, { attr: { y: TOP[k] }, duration: 0.4, ease: 'power3.out' }, ts);
+  tl.to('#bt' + k, { opacity: 1, duration: 0.3 }, ts + 0.15);
+  if (k === 0) {
+    tl.to('#ball', { opacity: 1, duration: 0.25 }, ts + 0.1);
+  } else {
+    const px = BX[k - 1], py = TOP[k - 1] - R, y1 = TOP[k] - R;
+    tl.to('#ball', { attr: { cx: (px + x) / 2, cy: Math.min(py, y1) - 110 }, duration: 0.22, ease: 'power2.out' }, ts + 0.15);
+    tl.to('#ball', { attr: { cx: x, cy: y1 }, duration: 0.22, ease: 'power2.in' }, ts + 0.37);
+  }
+});
+tl.to(['#orbit', '#ring'], { opacity: 0.85, duration: 0.5 }, tStairs + (N - 1) * stepSpan);
+tl.to('#orbit', { rotation: 120, svgOrigin: '805 490', duration: 3.0, ease: 'none' }, tStairs + (N - 1) * stepSpan);
+tl.to('#stairs', { opacity: 0, duration: 0.4 }, Math.max(tStairs + 1, tDoor - 0.2));
+
+// Act 3: 02:00 AM Door -> Knocks -> Self-Sender Paradox
+tl.to('#act3', { opacity: 1, duration: 0.4 }, tDoor);
+tl.from('#door', { y: 90, opacity: 0, duration: 0.55, ease: 'power3.out' }, tDoor);
+for (let k = 0; k < 3; k++) {
+  const tk = tKnock + k * 0.55;
+  tl.fromTo('#knock1', { r: 90, opacity: 0.9 }, { r: 420, opacity: 0, duration: 0.65, ease: 'power2.out', immediateRender: false }, tk);
+  tl.fromTo('#knock2', { r: 60, opacity: 0.7 }, { r: 340, opacity: 0, duration: 0.55, ease: 'power2.out', immediateRender: false }, tk + 0.08);
+}
+tl.to('#door', { opacity: 0.18, duration: 0.45 }, tParadox - 0.15);
+tl.fromTo('#paradox', { opacity: 0, scale: 0.85, svgOrigin: '540 860' }, { opacity: 1, scale: 1, duration: 0.55, ease: 'back.out(2)' }, tParadox);
+tl.to('#cta', { opacity: 1, duration: 0.35 }, L(10, DUR - 6));
+
+const topEl = document.getElementById('top-line');
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 19 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\- ]/gu, '').trim();
+});
+const capEl = document.getElementById('cap');
+const ACCENT = /(sim|मैसेज|2|दरवाजा|दस्तक|lottery|एक्सीडेंट|पैदा|hardtorelate|part)/i;
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+tl.set({}, {}, DUR);
+tl.eventCallback('onUpdate', () => {
+  const t = tl.time();
+  if (t >= tParadox) topEl.textContent = '10 years later · message from you';
+  else if (t >= tDoor) topEl.textContent = 'do not open the door at 2:00 am';
+  else if (t >= tStairs) topEl.textContent = 'every message came true';
+  else topEl.textContent = 'cracked phone · no sim card';
+
+  const c = chunks.find(x => t >= x.s && t < x.endT);
+  if (!c || !c.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = c.clean;
+  capEl.style.color = ACCENT.test(c.t) ? '#ff5c5c' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(Math.min(1, Math.max(0, (t - c.s) / 0.12)));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+});
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+})();
+</script>
+</div>
+</body>
+</html>

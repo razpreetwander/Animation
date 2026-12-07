@@ -1,0 +1,10 @@
+{
+  "default_reference_id": "ea7cdc74aeae4b608be27fdc37fdcb05",
+  "ranges": [
+    { "start": 0, "end": 2, "tag": "(curious)" },
+    { "start": 3, "end": 3, "tag": "(mysterious)" },
+    { "start": 4, "end": 6, "tag": "(excited)" },
+    { "start": 7, "end": 9, "tag": "(shocked)" },
+    { "start": 10, "end": 10, "tag": "(urgent)" }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "default_reference_id": "6366ea69a97d41ada9eb855a64e56fba",
+  "ranges": [
+    { "start": 0, "end": 1, "tag": "(sad)" },
+    { "start": 2, "end": 3, "tag": "(angry)" },
+    { "start": 4, "end": 7, "tag": "(confident)" },
+    { "start": 8, "end": 9, "tag": "(shocked)" },
+    { "start": 10, "end": 10, "tag": "(urgent)" }
+  ]
+}

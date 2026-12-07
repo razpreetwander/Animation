@@ -1,0 +1,10 @@
+{
+  "default_reference_id": "06134e9a49cb4a36997b75402c8a0621",
+  "ranges": [
+    { "start": 0, "end": 1, "tag": "(calm)" },
+    { "start": 2, "end": 3, "tag": "(confident)" },
+    { "start": 4, "end": 6, "tag": "(tense)" },
+    { "start": 7, "end": 9, "tag": "(whispering)" },
+    { "start": 10, "end": 10, "tag": "(mysterious)" }
+  ]
+}

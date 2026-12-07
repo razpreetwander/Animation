@@ -1,0 +1,11 @@
+{
+  "out": "07-phone-minimal.mp4",
+  "template": "template.html",
+  "aspect": "9:16",
+  "steps": 6,
+  "light": false,
+  "lines": [
+    "no sim. +10 years ahead.",
+    "do not open at 2:00 am"
+  ]
+}

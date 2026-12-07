@@ -97,13 +97,19 @@ def load_manifest(folder: Path) -> dict | None:
 def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> list[tuple[str, Path, dict]]:
     """Resolve CLI/CI paths into unique (skill, target_path, options) render jobs."""
     jobs: list[tuple[str, Path, dict]] = []
-    seen: set[tuple[str, Path]] = set()
+    seen: dict[tuple[str, Path], int] = {}
 
     def add_job(skill: str, target: Path, opts: dict | None = None) -> None:
-        key = (skill, target.resolve())
+        resolved = target.resolve()
+        key = (skill, resolved)
+        if not opts:
+            base_dir = resolved if resolved.is_dir() else resolved.parent
+            opts = load_manifest(base_dir) or {}
         if key not in seen:
-            seen.add(key)
-            jobs.append((skill, target.resolve(), opts or {}))
+            seen[key] = len(jobs)
+            jobs.append((skill, resolved, opts))
+        elif opts and not jobs[seen[key]][2]:
+            jobs[seen[key]] = (skill, resolved, opts)
 
     for raw in raw_targets:
         if not raw.strip():
@@ -138,17 +144,18 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
                         add_job(skill, p.parent, manifest)
                     continue
 
+                parent_manifest = load_manifest(p.parent) or {}
                 if p.suffix.lower() == '.json':
                     skill = skill_override if skill_override != 'auto' else (infer_skill_from_filename(p) or '')
                     if skill in QUICK_SKILLS:
-                        add_job(skill, p)
+                        add_job(skill, p, parent_manifest)
                         continue
                 # If a template.html / helper inside a quick-skill reel folder changed, trigger sibling specs.
                 sibling_specs = [f for f in p.parent.glob('*.json') if infer_skill_from_filename(f)]
                 for spec in sibling_specs:
                     s = skill_override if skill_override != 'auto' else infer_skill_from_filename(spec)
                     if s:
-                        add_job(s, spec)
+                        add_job(s, spec, parent_manifest)
             continue
 
         # Directory target
@@ -163,15 +170,15 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
                 continue
 
         if is_stick_figure_dir(p):
-            add_job('stick-figure' if skill_override == 'auto' else skill_override, p)
+            add_job('stick-figure' if skill_override == 'auto' else skill_override, p, manifest)
         elif is_zach_dir(p):
-            add_job('zach-d-films' if skill_override == 'auto' else skill_override, p)
+            add_job('zach-d-films' if skill_override == 'auto' else skill_override, p, manifest)
         else:
             specs = sorted(f for f in p.rglob('*.json') if infer_skill_from_filename(f))
             for spec in specs:
                 s = skill_override if skill_override != 'auto' else infer_skill_from_filename(spec)
                 if s:
-                    add_job(s, spec)
+                    add_job(s, spec, load_manifest(spec.parent) or {})
 
     return jobs
 
@@ -186,28 +193,127 @@ def ensure_symlink(src: Path, dst: Path) -> None:
     dst.symlink_to(src)
 
 
+def _audio_duration_s(audio_path: Path) -> float:
+    import wave
+    try:
+        with wave.open(str(audio_path), 'rb') as w:
+            return w.getnframes() / float(w.getframerate())
+    except Exception:
+        res = subprocess.run(
+            ['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'default=nw=1:nk=1', str(audio_path)],
+            capture_output=True, text=True, check=False,
+        )
+        return float(res.stdout.strip() or 0.0)
+
+
+def _build_fallback_timings(folder: Path) -> tuple[list[dict], list[dict], float]:
+    raw_lines = json.loads((folder / 'script.json').read_text(encoding='utf-8'))
+    lines_data: list[dict] = []
+    words_data: list[dict] = []
+    t = 0.0
+    for i, text in enumerate(raw_lines):
+        tokens = [w for w in str(text).split() if w]
+        line_start = round(t, 3)
+        for tok in tokens:
+            w_dur = max(0.24, min(0.62, 0.14 + 0.045 * len(tok)))
+            words_data.append({'w': tok, 'start': round(t, 3), 'end': round(t + w_dur, 3), 'line': i})
+            t += w_dur
+        gap = 0.25 if tokens else 0.35
+        line_dur = max(0.4, round(t - line_start, 3))
+        t += gap
+        lines_data.append({'i': i, 'text': text, 'start': line_start, 'dur': line_dur, 'end': round(t, 3)})
+    return lines_data, words_data, round(t + 0.5, 3)
+
+
+def _write_zach_timings(folder: Path, lines_data: list[dict], words_data: list[dict], total_dur: float) -> None:
+    src_dir = folder / 'src'
+    src_dir.mkdir(parents=True, exist_ok=True)
+    js = (
+        f'export const LINES = {json.dumps(lines_data, ensure_ascii=False)};\n'
+        f'export const WORDS = {json.dumps(words_data, ensure_ascii=False)};\n'
+        f'export const TOTAL_DUR = {total_dur:.3f};\n'
+    )
+    (src_dir / 'timings.js').write_text(js, encoding='utf-8')
+
+
 def render_quick(
     skill: str,
     spec_path: Path,
     mode: str,
     snap_times: str | None,
     aspect: str | None = None,
+    voice: str = 'keep',
+    extra_env: dict | None = None,
 ) -> list[Path]:
     builder = SKILLS / skill / 'build.py'
-    cmd: list[str | Path] = [sys.executable, builder, spec_path]
+    folder = spec_path.parent
+    spec_data = json.loads(spec_path.read_text(encoding='utf-8'))
+    out = Path(spec_data['out']) if spec_data.get('out') else spec_path.with_suffix('.mp4')
+    if not out.is_absolute():
+        out = folder / out
+
+    run_spec = spec_path
+    runtime_spec_path: Path | None = None
+    audio_src: Path | None = None
+
+    if (folder / 'script.json').is_file():
+        env_q = _stick_env(folder, 2, {'env': extra_env} if extra_env else None)
+        if mode == 'video':
+            _stick_prepare_audio(folder, voice, env_q)
+
+        lines_path = folder / 'audio' / 'lines.json'
+        words_path = folder / 'audio' / 'words_new.json'
+        mix_wav = folder / 'audio' / 'mix.wav'
+        vo_wav = folder / 'audio' / 'vo.wav'
+        audio_src = mix_wav if mix_wav.is_file() else (vo_wav if vo_wav.is_file() else None)
+
+        if lines_path.is_file() and words_path.is_file():
+            lines_data = json.loads(lines_path.read_text(encoding='utf-8'))
+            words_data = json.loads(words_path.read_text(encoding='utf-8'))
+            last_end = float(lines_data[-1]['end']) + 0.55 if lines_data else 45.0
+            dur = max(_audio_duration_s(audio_src) if audio_src else 0.0, last_end)
+        else:
+            lines_data, words_data, dur = _build_fallback_timings(folder)
+
+        patched = dict(spec_data)
+        patched['lines_data'] = lines_data
+        patched['words_data'] = words_data
+        patched['duration'] = round(dur, 3)
+        patched['out'] = str(out)
+        runtime_spec_path = folder / f'.runtime.{spec_path.name}'
+        runtime_spec_path.write_text(json.dumps(patched, ensure_ascii=False), encoding='utf-8')
+        run_spec = runtime_spec_path
+
+    cmd: list[str | Path] = [sys.executable, builder, run_spec]
     if mode == 'stills':
         times = snap_times or '2.0'
         cmd.extend(['--snap', times])
     env = {'ANIM_ASPECT': aspect} if aspect else None
-    run_cmd(cmd, cwd=spec_path.parent, env=env)
+    try:
+        run_cmd(cmd, cwd=folder, env=env)
+    finally:
+        if runtime_spec_path and runtime_spec_path.exists():
+            runtime_spec_path.unlink()
 
-    spec_data = json.loads(spec_path.read_text(encoding='utf-8'))
-    out = Path(spec_data['out']) if spec_data.get('out') else spec_path.with_suffix('.mp4')
-    if not out.is_absolute():
-        out = spec_path.parent / out
     if mode == 'stills':
         snaps = out.with_suffix('.snaps')
         return sorted(snaps.glob('frame-*.png')) if snaps.exists() else []
+
+    if audio_src and audio_src.is_file() and out.exists():
+        silent_tmp = out.with_suffix('.silent.mp4')
+        shutil.move(str(out), str(silent_tmp))
+        run_cmd([
+            'ffmpeg', '-v', 'error', '-y',
+            '-i', str(silent_tmp), '-i', str(audio_src),
+            '-map', '0:v', '-map', '1:a',
+            '-c:v', 'copy',
+            '-af', 'apad,loudnorm=I=-14:TP=-1.5',
+            '-c:a', 'aac', '-b:a', '192k', '-shortest',
+            '-movflags', '+faststart', str(out),
+        ], cwd=folder)
+        silent_tmp.unlink(missing_ok=True)
+        run_cmd([sys.executable, KIT / 'anim.py', 'sheet', out, out.with_suffix('.sheet.jpg')], cwd=folder)
+
     outputs = [out]
     sheet = out.with_suffix('.sheet.jpg')
     if sheet.exists():
@@ -275,7 +381,10 @@ def _stick_prepare_audio(folder: Path, voice: str, env: dict[str, str]) -> None:
         (folder / 'audio' / 'vo_trim.wav').replace(vo_wav)
         run_cmd([py_venv, engine / 'tools' / 'align.py', 'audio/vo.wav'], cwd=folder, env=env)
 
-    run_cmd([py_venv, 'audio.py'], cwd=folder, env=env)
+    if (folder / 'audio.py').is_file():
+        run_cmd([py_venv, 'audio.py'], cwd=folder, env=env)
+    elif vo_wav.is_file():
+        shutil.copy2(vo_wav, audio_dir / 'mix.wav')
 
 
 def _stick_prep_bundle(folder: Path) -> tuple[Path, Path]:
@@ -374,9 +483,32 @@ def render_zach(
     snap_times: str | None,
     voice: str,
     aspect: str = '9:16',
+    extra_env: dict | None = None,
 ) -> list[Path]:
     ensure_symlink(KIT / 'node_modules', folder / 'node_modules')
+    ensure_symlink(KIT / 'fonts', folder / 'fonts')
     env = {'GL': os.environ.get('GL', 'swiftshader'), 'ANIM_ASPECT': aspect}
+    audio_dir = folder / 'audio'
+    audio_dir.mkdir(parents=True, exist_ok=True)
+    vo_wav = audio_dir / 'vo.wav'
+    mix_wav = audio_dir / 'mix.wav'
+
+    if (folder / 'script.json').is_file():
+        if mode == 'video':
+            env_z = _stick_env(folder, 2, {'env': extra_env} if extra_env else None)
+            _stick_prepare_audio(folder, voice, env_z)
+
+        lines_path = audio_dir / 'lines.json'
+        words_path = audio_dir / 'words_new.json'
+        audio_ref = mix_wav if mix_wav.is_file() else (vo_wav if vo_wav.is_file() else None)
+        if lines_path.is_file() and words_path.is_file():
+            lines_data = json.loads(lines_path.read_text(encoding='utf-8'))
+            words_data = json.loads(words_path.read_text(encoding='utf-8'))
+            last_end = float(lines_data[-1]['end']) + 0.65 if lines_data else 45.0
+            total_dur = max(_audio_duration_s(audio_ref) if audio_ref else 0.0, last_end)
+        else:
+            lines_data, words_data, total_dur = _build_fallback_timings(folder)
+        _write_zach_timings(folder, lines_data, words_data, total_dur)
 
     if mode == 'stills':
         times = snap_times or '1.5,6.8,14.0'
@@ -384,33 +516,17 @@ def render_zach(
         stills_dir = folder / 'stills'
         return sorted(stills_dir.glob('*.png')) if stills_dir.exists() else []
 
-    audio_dir = folder / 'audio'
-    audio_dir.mkdir(parents=True, exist_ok=True)
-    vo_wav = audio_dir / 'vo.wav'
-    py_venv = KIT / '.venv' / 'bin' / 'python'
-    if not vo_wav.exists() and (folder / 'script.json').is_file():
-        if voice == 'elevenlabs':
-            run_cmd([py_venv, SKILLS / 'stick-figure' / 'engine' / 'tools' / 'tts_elevenlabs.py', 'audio/vo_el.mp3'], cwd=folder)
-            run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', 'audio/vo_el.mp3', '-ac', '1', '-ar', '44100', 'audio/vo.wav'], cwd=folder)
-        elif voice.startswith('edge') and py_venv.exists():
-            edge_args = [py_venv, SKILLS / 'stick-figure' / 'engine' / 'tools' / 'tts_edge.py']
-            if ':' in voice:
-                edge_args.append(voice.split(':', 1)[1])
-            run_cmd(edge_args, cwd=folder)
-        elif py_venv.exists():
-            run_cmd([py_venv, SKILLS / 'stick-figure' / 'engine' / 'tools' / 'tts_kokoro.py'], cwd=folder)
-            if (audio_dir / 'vo_kokoro.wav').exists():
-                shutil.copy(audio_dir / 'vo_kokoro.wav', vo_wav)
-
     silent = folder / 'silent.mp4'
     run_cmd(['node', folder / 'render.mjs', 'video', 'silent.mp4', '30'], cwd=folder, env=env)
 
     out_mp4 = folder / f'{folder.name}.mp4'
     scale_vf = 'scale=1920:1080:flags=lanczos' if aspect == '16:9' else 'scale=1080:1920:flags=lanczos'
-    if vo_wav.exists():
+    audio_src = mix_wav if mix_wav.exists() else (vo_wav if vo_wav.exists() else None)
+    if audio_src:
+        rel_audio = audio_src.relative_to(folder)
         run_cmd([
             'ffmpeg', '-v', 'error', '-y',
-            '-i', 'silent.mp4', '-i', 'audio/vo.wav',
+            '-i', 'silent.mp4', '-i', str(rel_audio),
             '-map', '0:v', '-map', '1:a',
             '-vf', scale_vf,
             '-c:v', 'libx264', '-crf', '17', '-pix_fmt', 'yuv420p',
@@ -469,7 +585,12 @@ def cmd_render(args: argparse.Namespace) -> int:
         voice = (None if args.voice in (None, 'auto') else args.voice) or opts.get('voice', 'keep')
         requested_aspect = (None if args.aspect in (None, 'auto') else args.aspect) or opts.get('aspect')
         if skill in QUICK_SKILLS:
-            rendered.extend(render_quick(skill, target, mode, snap, aspect=requested_aspect))
+            rendered.extend(render_quick(
+                skill, target, mode, snap,
+                aspect=requested_aspect,
+                voice=voice,
+                extra_env=opts.get('env'),
+            ))
         elif skill == 'stick-figure':
             rendered.extend(render_stick_figure(
                 target, mode, snap, voice, args.workers,
@@ -477,7 +598,11 @@ def cmd_render(args: argparse.Namespace) -> int:
                 extra_env=opts.get('env'),
             ))
         elif skill in {'zach-d-films', 'zach-3d-films'}:
-            rendered.extend(render_zach(target, mode, snap, voice, aspect=requested_aspect or '9:16'))
+            rendered.extend(render_zach(
+                target, mode, snap, voice,
+                aspect=requested_aspect or '9:16',
+                extra_env=opts.get('env'),
+            ))
         else:
             raise ValueError(f'Unsupported skill: {skill}')
 
@@ -494,7 +619,10 @@ def cmd_render(args: argparse.Namespace) -> int:
 
 def cmd_check_voice(args: argparse.Namespace) -> int:
     jobs = resolve_targets(args.targets, args.skill)
-    need = any(skill in ENGINE_SKILLS for skill, _, _ in jobs)
+    need = any(
+        skill in ENGINE_SKILLS or ((target if target.is_dir() else target.parent) / 'script.json').is_file()
+        for skill, target, _ in jobs
+    )
     print('true' if need else 'false')
     return 0
 

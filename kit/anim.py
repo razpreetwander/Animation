@@ -53,7 +53,10 @@ def load_spec(path, defaults):
     spec = json.loads(Path(path).read_text(encoding='utf-8'))
     for k, v in defaults.items():
         spec.setdefault(k, v)
-    unknown = sorted(set(spec) - set(defaults) - {'out', 'hold', 'template', 'aspect'})
+    unknown = sorted(
+        set(spec) - set(defaults)
+        - {'out', 'hold', 'template', 'aspect', 'duration', 'lines_data', 'words_data', 'captions', 'theme', 'meta', 'outro', 'voice'}
+    )
     if unknown:
         print(f'note: ignoring unknown spec fields: {", ".join(unknown)}')
     return spec
@@ -67,8 +70,9 @@ def prepare(template, spec, dur, work, three=False):
     html = Path(template).read_text(encoding='utf-8')
     data = json.dumps(spec, ensure_ascii=False).replace('</', '<\\/')
     (work / 'index.html').write_text(html.replace('__SPEC__', data).replace('__DURATION__', f'{dur:.3f}'), encoding='utf-8')
-    for f in (KIT / 'fonts').glob('*.woff2'):
-        link(f, work / 'fonts' / f.name)
+    for ext in ('*.woff2', '*.ttf'):
+        for f in (KIT / 'fonts').glob(ext):
+            link(f, work / 'fonts' / f.name)
     link(KIT / 'vendor' / 'gsap.min.js', work / 'vendor' / 'gsap.min.js')
     if three:
         t = KIT / 'node_modules' / 'three'
@@ -174,7 +178,7 @@ def build(template, defaults, duration=lambda spec: 4.0, three=False, check=None
     spec = load_spec(spec_path, defaults)
     if check:
         check(spec)
-    dur = duration(spec) + float(spec.get('hold', 0))
+    dur = float(spec['duration']) if spec.get('duration') else duration(spec) + float(spec.get('hold', 0))
     out = Path(spec['out']) if spec.get('out') else spec_path.with_suffix('.mp4')
     if not out.is_absolute():
         out = spec_path.parent / out

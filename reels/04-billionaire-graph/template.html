@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-500-normal.woff2) format('woff2')}
+@font-face{font-family:'InterT';font-weight:700;src:url(fonts/inter-tight-700-normal.woff2) format('woff2')}
+@font-face{font-family:'InterT';font-weight:900;src:url(fonts/inter-tight-900-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:700;src:url(fonts/jetbrains-mono-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#fafafa}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#fafafa;color:#111;font-family:'InterT','Deva',sans-serif}
+svg{position:absolute;inset:0;display:block}
+#hdr{position:absolute;left:96px;right:96px;top:210px}
+#kicker{font:700 26px/1 'Mono',sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#888}
+#num{margin-top:16px;font:900 132px/.95 'InterT',sans-serif;letter-spacing:-.04em;font-variant-numeric:tabular-nums}
+#sub{margin-top:18px;font:600 32px/1.2 'InterT','Deva',sans-serif;color:#555}
+#convoy{position:absolute;left:96px;right:96px;top:520px;display:flex;flex-wrap:wrap;gap:14px;opacity:0}
+.car-chip{padding:10px 18px;border-radius:12px;background:#141418;color:#ffd447;font:700 22px/1 'Mono',sans-serif;border:1.5px solid rgba(255,212,71,.4)}
+#photo-card{position:absolute;left:50%;top:620px;transform:translateX(-50%) scale(.85);width:660px;padding:32px;border-radius:28px;background:#1d1814;border:3px solid #d4a65a;box-shadow:0 30px 70px rgba(0,0,0,.6);opacity:0}
+#cap-wrap{position:absolute;left:70px;right:70px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:18px 34px;border-radius:24px;background:rgba(12,14,22,.9);color:#fff;font:800 50px/1.18 'InterT','Deva',sans-serif;text-align:center;box-shadow:0 16px 38px rgba(0,0,0,.4);opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:900 32px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffd447;opacity:0}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<svg width="1080" height="1920" viewBox="0 0 1080 1920">
+  <defs>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffd447" stop-opacity=".42"/>
+      <stop offset="100%" stop-color="#ffd447" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipDraw"><rect id="clipRect" x="96" y="450" width="0" height="860"/></clipPath>
+  </defs>
+  <!-- Editorial gridlines -->
+  <g id="grid" stroke="#000" stroke-opacity=".07" stroke-width="1.5">
+    <line x1="96" y1="620" x2="984" y2="620"/><line x1="96" y1="790" x2="984" y2="790"/>
+    <line x1="96" y1="960" x2="984" y2="960"/><line x1="96" y1="1130" x2="984" y2="1130"/>
+    <line x1="96" y1="1270" x2="984" y2="1270"/>
+  </g>
+  <!-- Bully vs You comparison bars (Act 1) -->
+  <g id="bars">
+    <rect x="230" y="920" width="160" height="350" rx="14" fill="#d4d7de"/>
+    <text x="310" y="896" text-anchor="middle" fill="#666" font-size="28" font-weight="700">BULLY: ₹50L</text>
+    <rect id="your-bar" x="620" y="1250" width="160" height="20" rx="8" fill="#ef4444"/>
+    <text x="700" y="1225" text-anchor="middle" fill="#ef4444" font-size="28" font-weight="800">YOU: ₹0</text>
+  </g>
+  <!-- Main growth curve (Act 2 & 3) -->
+  <g clip-path="url(#clipDraw)">
+    <path d="M96,1268 L260,1268 L430,1262 L580,1215 L720,960 C820,760 890,540 980,480 L980,1270 L96,1270 Z" fill="url(#areaGrad)"/>
+    <path id="curve" d="M96,1268 L260,1268 L430,1262 L580,1215 L720,960 C820,760 890,540 980,480" fill="none" stroke="#ffd447" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+  <circle id="tip-halo" cx="96" cy="1268" r="34" fill="#ffd447" opacity=".25"/>
+  <circle id="tip" cx="96" cy="1268" r="14" fill="#ffd447"/>
+  <g id="milestone1" opacity="0" transform="translate(580,1155)">
+    <rect x="-110" y="-44" width="220" height="44" rx="10" fill="#181b24" stroke="#ffd447" stroke-width="2.5"/>
+    <text x="0" y="-14" text-anchor="middle" fill="#ffd447" font-size="22" font-weight="800">18 YRS SEARCH</text>
+  </g>
+  <g id="milestone2" opacity="0" transform="translate(810,505)">
+    <rect x="-135" y="-50" width="270" height="50" rx="12" fill="#ffd447"/>
+    <text x="0" y="-16" text-anchor="middle" fill="#0b0c10" font-size="24" font-weight="900">+90 BILLION $</text>
+  </g>
+</svg>
+
+<div id="hdr">
+  <div id="kicker">NET WORTH TRACKER</div>
+  <div id="num">₹0</div>
+  <div id="sub">NO MONEY · WORKING MOTHER</div>
+</div>
+
+<div id="convoy"></div>
+
+<div id="photo-card">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:22px">
+    <span style="font:700 24px/1 'Mono';color:#d4a65a;letter-spacing:.12em">ARCHIVAL PHOTO · 18 YRS AGO</span>
+    <span style="padding:8px 16px;border-radius:999px;background:#ef4444;color:#fff;font:800 22px/1 'Mono'">SHOCK TWIST</span>
+  </div>
+  <svg viewBox="0 0 580 280" style="position:relative;width:100%;height:280px;background:#2a2219;border-radius:18px;border:2px solid #8c6a3a">
+    <circle cx="195" cy="115" r="46" fill="#d9b98c"/>
+    <path d="M125,255 C125,180 265,180 265,255 Z" fill="#8b693c"/>
+    <text x="195" y="268" text-anchor="middle" fill="#f5deb3" font-size="22" font-weight="800">GRANDPA ($90B)</text>
+    <circle cx="385" cy="122" r="44" fill="#e6c89c"/>
+    <path d="M320,255 C320,185 450,185 450,255 Z" fill="#b44b4b"/>
+    <circle cx="385" cy="122" r="64" fill="none" stroke="#ef4444" stroke-width="5" stroke-dasharray="10 6"/>
+    <text x="385" y="268" text-anchor="middle" fill="#ff7070" font-size="22" font-weight="900">YOUR MOTHER ?!</text>
+  </svg>
+</div>
+
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@HARDTORELATE</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script>
+(function(){
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const gsap = window.gsap;
+const tl = gsap.timeline({ paused: true });
+
+// Build 20 Rolls-Royce badges dynamically
+const convoyEl = document.getElementById('convoy');
+for (let i = 1; i <= 20; i++) {
+  const sp = document.createElement('div');
+  sp.className = 'car-chip';
+  sp.textContent = `RR #${String(i).padStart(2, '0')}`;
+  convoyEl.appendChild(sp);
+}
+
+// Curve LUT sampled directly from SVG path length for exact dot tracking
+const curve = document.getElementById('curve');
+const totalLen = curve.getTotalLength();
+const prog = { k: 0, money: 0 };
+
+// Act 1 -> Act 2 color inversion into Billionaire Dark-Gold mode
+const tConvoy = L(4, 18);
+const tBillion = L(7, 32);
+const tTwist = L(9, 41);
+
+tl.to('#bars', { opacity: 0, duration: 0.45 }, Math.max(0, tConvoy - 0.3));
+tl.to('#root', { backgroundColor: '#090b10', color: '#ffffff', duration: 0.55 }, tConvoy);
+tl.to('#grid', { stroke: '#ffffff', strokeOpacity: 0.1, duration: 0.55 }, tConvoy);
+tl.to('#kicker', { color: '#ffd447', textContent: 'CONVOY DETECTED · 20x ROLLS-ROYCE', duration: 0.1 }, tConvoy);
+tl.to('#convoy', { opacity: 1, duration: 0.4 }, tConvoy + 0.15);
+tl.to('#convoy .car-chip', { y: 0, scale: 1, stagger: 0.03, from: 'start' }, tConvoy + 0.2);
+
+// Curve sweeps smoothly across convoy -> 18 yrs -> $90B
+tl.to(prog, { k: 0.52, duration: Math.max(1.0, tBillion - tConvoy - 0.3), ease: 'power1.inOut' }, tConvoy + 0.3);
+tl.to('#milestone1', { opacity: 1, duration: 0.35 }, L(6, 26));
+tl.to('#convoy', { opacity: 0.14, duration: 0.4 }, tBillion - 0.2);
+tl.to(prog, { k: 1.0, duration: Math.max(2.0, tTwist - tBillion - 0.4), ease: 'power3.out' }, tBillion);
+tl.to(prog, { money: 90, duration: Math.max(2.2, tTwist - tBillion - 0.3), ease: 'power2.out' }, tBillion);
+tl.to('#milestone2', { opacity: 1, scale: 1.06, duration: 0.4, ease: 'back.out(2)' }, tBillion + 1.5);
+
+// Photo twist finale
+tl.to(['#bars', '#curve', '#tip', '#tip-halo', '#milestone1', '#milestone2', '#convoy'], { opacity: 0.12, duration: 0.45 }, tTwist - 0.15);
+tl.to('#photo-card', { opacity: 1, scale: 1, duration: 0.55, ease: 'back.out(1.8)' }, tTwist);
+tl.to('#cta', { opacity: 1, duration: 0.35 }, L(10, DUR - 6));
+
+const numEl = document.getElementById('num');
+const subEl = document.getElementById('sub');
+const kickEl = document.getElementById('kicker');
+const tipEl = document.getElementById('tip');
+const haloEl = document.getElementById('tip-halo');
+const clipRect = document.getElementById('clipRect');
+
+// Caption chunks + dynamic state update in onUpdate
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 19 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!₹$%:\- ]/gu, '').trim();
+});
+const capEl = document.getElementById('cap');
+const ACCENT = /(rolls|royce|18|90|billion|empire|मां|तस्वीर|सच|hardtorelate|part)/i;
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+tl.set({}, {}, DUR);
+tl.eventCallback('onUpdate', () => {
+  const t = tl.time();
+  const pt = curve.getPointAtLength(Math.max(0.01, prog.k) * totalLen);
+  tipEl.setAttribute('cx', pt.x.toFixed(1)); tipEl.setAttribute('cy', pt.y.toFixed(1));
+  haloEl.setAttribute('cx', pt.x.toFixed(1)); haloEl.setAttribute('cy', pt.y.toFixed(1));
+  clipRect.setAttribute('width', Math.max(0, pt.x - 96).toFixed(1));
+
+  if (t >= tTwist) {
+    kickEl.textContent = 'FAMILY ARCHIVE TWIST';
+    numEl.textContent = '$90B';
+    numEl.style.color = '#ffd447';
+    subEl.textContent = 'WHY WAS SHE IN THIS PHOTO?';
+  } else if (t >= tBillion) {
+    kickEl.textContent = 'INHERITANCE UNLOCKED';
+    const b = prog.money;
+    numEl.textContent = b >= 1 ? `$${b.toFixed(b >= 10 ? 0 : 1)}B` : `$${Math.round(b * 1000)}M`;
+    numEl.style.color = '#ffd447';
+    subEl.textContent = 'WORLD’S RICHEST EMPIRE';
+  } else if (t >= tConvoy) {
+    kickEl.textContent = 'SCHOOL GATE CONVOY';
+    numEl.textContent = '20 CARS';
+    numEl.style.color = '#ffd447';
+    subEl.textContent = '18 YEARS OF SEARCH COMPLETE';
+  } else {
+    kickEl.textContent = 'SCHOOL COMPARISON';
+    numEl.textContent = '₹0';
+    numEl.style.color = '#ef4444';
+    subEl.textContent = 'BULLIED EVERY SINGLE DAY';
+  }
+
+  const c = chunks.find(x => t >= x.s && t < x.endT);
+  if (!c || !c.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = c.clean;
+  capEl.style.color = ACCENT.test(c.t) ? '#ffd447' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(Math.min(1, Math.max(0, (t - c.s) / 0.12)));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+});
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+})();
+</script>
+</div>
+</body>
+</html>

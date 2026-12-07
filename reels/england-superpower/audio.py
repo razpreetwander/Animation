@@ -200,10 +200,10 @@ ERA_CHORDS = [
 ]
 
 pluck_cache = {}
-for _, _, chord, cutoff, gain, arp, step in ERA_CHORDS:
-    if _ >= len(LINES):
+for s_lo, s_hi, chord, cutoff, gain, arp, step in ERA_CHORDS:
+    if s_lo >= len(LINES):
         continue
-    i0, i1 = _, min(len(LINES), __)
+    i0, i1 = s_lo, min(len(LINES), s_hi)
     t0 = L_start(i0)
     t1 = L_end(i1 - 1) if i1 == len(LINES) else L_start(i1)
     if t1 <= t0:
@@ -228,7 +228,7 @@ vo = vo.astype(np.float32)
 if vsr != SR:
     vo = signal.resample_poly(vo, SR, vsr).astype(np.float32)
 vo = hp(vo, 85)
-envv = lp(np.abs(signal.hilbert(vo)).astype(np.float32), 18)
+envv = lp(np.abs(vo), 18) * 1.45
 gain = np.where(envv > 0.15, (0.15 / np.maximum(envv, 1e-6)) ** 0.4, 1.0).astype(np.float32)
 vo = vo * gain
 vo = vo / (np.max(np.abs(vo)) + 1e-9) * 0.9

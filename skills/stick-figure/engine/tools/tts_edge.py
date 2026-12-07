@@ -206,13 +206,13 @@ def align_line_words(
 async def synth_edge_all(lines: list[str], voice: str, rate: str) -> tuple[str, list[tuple[np.ndarray, float, list[dict]]]]:
     sem = asyncio.Semaphore(2)
 
-    async def one(li: int, text: str) -> tuple[np.ndarray, float, list[dict]]:
+    async def one(li: int, text: str, retries: int = 4) -> tuple[np.ndarray, float, list[dict]]:
         mp3_path = f'audio/line_{li:02d}.mp3'
         last_err: Exception | None = None
         async with sem:
             if li > 0:
                 await asyncio.sleep(0.18)
-            for attempt in range(4):
+            for attempt in range(retries):
                 try:
                     bounds = await try_edge_tts(text, mp3_path, voice, rate)
                     samples = await asyncio.to_thread(load_audio_mono, mp3_path)
@@ -220,10 +220,11 @@ async def synth_edge_all(lines: list[str], voice: str, rate: str) -> tuple[str, 
                     return samples, trim_s, bounds
                 except Exception as exc:
                     last_err = exc
-                    await asyncio.sleep(0.6 * (attempt + 1))
+                    if attempt + 1 < retries:
+                        await asyncio.sleep(0.4 * (attempt + 1))
         raise last_err if last_err else RuntimeError(f'edge-tts failed on line {li}')
 
-    first = await one(0, lines[0])
+    first = await one(0, lines[0], retries=2)
     rest = await asyncio.gather(*(one(i, lines[i]) for i in range(1, len(lines))))
     return 'edge', [first, *rest]
 
@@ -258,7 +259,7 @@ def main() -> None:
     if not synth_results and backend == 'gtts':
         try:
             from concurrent.futures import ThreadPoolExecutor
-            with ThreadPoolExecutor(max_workers=4) as pool:
+            with ThreadPoolExecutor(max_workers=8) as pool:
                 synth_results = list(pool.map(synth_gtts_worker, enumerate(lines)))
         except Exception as exc:
             print(f'note: gTTS failed ({exc}); switching to offline Kokoro Hindi', flush=True)

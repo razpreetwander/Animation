@@ -1,0 +1,273 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:500 700;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#090b12}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#171b2e 0%,#080a10 75%);color:#fff;font-family:'Inter','Deva',sans-serif}
+#c{position:absolute;inset:0;width:1080px;height:1920px;display:block}
+#hud-svg{position:absolute;inset:0;pointer-events:none}
+#hdr{position:absolute;left:76px;top:175px;z-index:10}
+#hdr h1{font:700 44px/1 'Inter';letter-spacing:-.02em;color:#fff}
+#hdr p{margin-top:8px;font:500 24px/1 'Mono';letter-spacing:.14em;color:#F08A5D;text-transform:uppercase}
+.tag{position:absolute;left:0;top:0;width:300px;padding:12px 16px;border-radius:14px;background:rgba(12,15,24,.84);border:1.5px solid rgba(240,138,93,.42);backdrop-filter:blur(6px);opacity:0;transition:none}
+.tag b{display:block;font:700 24px/1.1 'Inter';color:#fff}
+.tag span{display:block;margin-top:4px;font:500 20px/1.1 'Mono';color:#f5a97f}
+.tag.active{border-color:#ff4d4d;box-shadow:0 0 24px rgba(255,77,77,.35)}
+#cap-wrap{position:absolute;left:70px;right:70px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:16px 32px;border-radius:22px;background:rgba(9,11,18,.9);border:2px solid rgba(240,138,93,.5);color:#fff;font:700 48px/1.18 'Inter','Deva',sans-serif;text-align:center;opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:700 30px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffd447;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<canvas id="c" width="540" height="960"></canvas>
+<svg id="hud-svg" width="1080" height="1920" viewBox="0 0 1080 1920">
+  <g id="leaders"></g>
+</svg>
+<div id="hdr"><h1 id="ht">CASE FILE #07</h1><p id="hs">FORENSIC TEARDOWN</p></div>
+<div id="tags"></div>
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@HARDTORELATE</div>
+<script src="vendor/gsap.min.js"></script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true, alpha: true });
+renderer.setPixelRatio(1);
+renderer.setSize(540, 960, false);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.15;
+
+const scene = new THREE.Scene();
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
+scene.environmentIntensity = 0.9;
+
+const camera = new THREE.PerspectiveCamera(34, 540 / 960, 0.1, 100);
+scene.add(new THREE.HemisphereLight(0xdce6ff, 0x1e2030, 0.8));
+const keyL = new THREE.DirectionalLight(0xfff1e0, 2.2);
+keyL.position.set(-4, 6, 5);
+scene.add(keyL);
+const rimL = new THREE.PointLight(0xff5252, 2.5, 16);
+rimL.position.set(3.5, 1.5, -2.5);
+scene.add(rimL);
+
+function makeCardTex(bg, border, title, line1, line2, extraFn) {
+  const cv = document.createElement('canvas'); cv.width = 512; cv.height = 768;
+  const g = cv.getContext('2d');
+  g.fillStyle = bg; g.fillRect(0, 0, 512, 768);
+  g.strokeStyle = border; g.lineWidth = 10; g.strokeRect(18, 18, 476, 732);
+  g.fillStyle = '#fff'; g.font = 'bold 34px sans-serif'; g.textAlign = 'center';
+  g.fillText(title, 256, 95);
+  g.fillStyle = '#f5a97f'; g.font = 'bold 26px monospace';
+  g.fillText(line1, 256, 150);
+  if (extraFn) extraFn(g);
+  g.fillStyle = '#d4d8e4'; g.font = '24px monospace';
+  g.fillText(line2, 256, 690);
+  const tex = new THREE.CanvasTexture(cv); tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+
+const group = new THREE.Group();
+scene.add(group);
+const W = 2.0, H = 3.1;
+
+// Layer 0: Shattered Garland Cover Glass
+const glassTex = makeCardTex('#101522', '#ffd447', 'OBITUARY SEAL', 'DECEASED 7 YEARS', 'IN MEMORY · GARLAND', (g) => {
+  g.strokeStyle = '#ffd447'; g.lineWidth = 6;
+  g.beginPath(); g.arc(256, 370, 118, 0, Math.PI * 2); g.stroke();
+  g.fillStyle = '#334155'; g.beginPath(); g.arc(256, 330, 44, 0, Math.PI * 2); g.fill();
+  g.beginPath(); g.arc(256, 445, 78, Math.PI, 0); g.fill();
+  g.strokeStyle = '#ff4d4d'; g.lineWidth = 8; g.strokeRect(110, 505, 292, 68);
+  g.fillStyle = '#ff4d4d'; g.font = 'bold 34px monospace'; g.fillText('DECLARED DEAD', 256, 550);
+});
+const L0 = new THREE.Mesh(new THREE.BoxGeometry(W, H, 0.05), [
+  new THREE.MeshPhysicalMaterial({ color: 0x22283a, metalness: 0.5, roughness: 0.2 }),
+  new THREE.MeshPhysicalMaterial({ color: 0x22283a, metalness: 0.5, roughness: 0.2 }),
+  new THREE.MeshPhysicalMaterial({ color: 0x22283a, metalness: 0.5, roughness: 0.2 }),
+  new THREE.MeshPhysicalMaterial({ color: 0x22283a, metalness: 0.5, roughness: 0.2 }),
+  new THREE.MeshPhysicalMaterial({ map: glassTex, transparent: true, opacity: 0.92, roughness: 0.12, clearcoat: 1 }),
+  new THREE.MeshPhysicalMaterial({ color: 0x111522 }),
+]);
+
+// Layer 1: Police Civic Registry ID Screen
+const idTex = makeCardTex('#0c172b', '#38bdf8', 'GOVT REGISTRY ID', 'SCAN RESULT: ERROR', 'LIVING BIOMETRICS ACTIVE', (g) => {
+  g.fillStyle = '#1e293b'; g.fillRect(76, 220, 360, 290);
+  g.fillStyle = '#38bdf8'; g.fillRect(108, 250, 96, 120);
+  g.fillStyle = '#e2e8f0'; g.font = 'bold 26px monospace'; g.textAlign = 'left';
+  g.fillText('STATUS: DEAD', 224, 290);
+  g.fillStyle = '#ef4444'; g.fillText('ALERT: ALIVE!', 224, 340);
+  g.fillStyle = '#94a3b8'; g.fillText('STATION #04', 224, 410);
+});
+const L1 = new THREE.Mesh(new THREE.BoxGeometry(W * 0.96, H * 0.96, 0.05), new THREE.MeshStandardMaterial({ map: idTex, roughness: 0.35 }));
+
+// Layer 2: Metallic Precinct Case Frame
+const L2 = new THREE.Mesh(new THREE.BoxGeometry(W * 1.03, H * 1.03, 0.09), new THREE.MeshPhysicalMaterial({ color: 0x8b95a5, metalness: 0.88, roughness: 0.28 }));
+
+// Layer 3: Autopsy Homicide Report
+const repTex = makeCardTex('#1a1412', '#f08a5d', 'CASE REPORT #774', 'CRIME: HOMICIDE', 'KILLER: NEVER CAUGHT', (g) => {
+  g.fillStyle = '#d6cfc2'; g.fillRect(70, 200, 372, 380);
+  g.fillStyle = '#1f2937'; g.font = 'bold 25px monospace'; g.textAlign = 'left';
+  g.fillText('VICTIM : YOUR NAME', 96, 256);
+  g.fillText('YEAR   : 7 YRS AGO', 96, 306);
+  g.fillText('CAUSE  : MURDER', 96, 356);
+  g.fillStyle = '#b91c1c'; g.font = 'bold 30px monospace';
+  g.fillText('[CLASSIFIED]', 96, 440);
+});
+const L3 = new THREE.Mesh(new THREE.BoxGeometry(W * 0.95, H * 0.95, 0.05), new THREE.MeshStandardMaterial({ map: repTex, roughness: 0.5 }));
+
+// Layer 4: LAST PAGE EVIDENCE PHOTO (YOU STANDING BESIDE YOU!)
+const phoTex = makeCardTex('#170b0e', '#ff3b3b', 'LAST PAGE PHOTO', '2 FIGURES CAPTURED', 'KILLER = YOUR OWN FACE', (g) => {
+  g.fillStyle = '#261a14'; g.fillRect(62, 195, 388, 360);
+  // Figure 1 (You - Left)
+  g.fillStyle = '#d9b98c'; g.beginPath(); g.arc(170, 320, 42, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#3b82f6'; g.fillRect(122, 372, 96, 150);
+  // Figure 2 (Your Double / Killer - Right)
+  g.fillStyle = '#d9b98c'; g.beginPath(); g.arc(342, 320, 42, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#ef4444'; g.fillRect(294, 372, 96, 150);
+  g.strokeStyle = '#ff3b3b'; g.lineWidth = 7; g.beginPath(); g.arc(342, 320, 62, 0, Math.PI * 2); g.stroke();
+  g.fillStyle = '#ffd447'; g.font = 'bold 26px monospace'; g.textAlign = 'center';
+  g.fillText('MATCH: 100% YOU', 256, 610);
+});
+const L4 = new THREE.Mesh(new THREE.BoxGeometry(W * 0.97, H * 0.97, 0.06), new THREE.MeshStandardMaterial({ map: phoTex, roughness: 0.25 }));
+
+// Layer 5: Dark Titanium Backplate
+const L5 = new THREE.Mesh(new THREE.BoxGeometry(W * 1.01, H * 1.01, 0.06), new THREE.MeshPhysicalMaterial({ color: 0x1a1c24, metalness: 0.75, roughness: 0.42 }));
+
+const LAYERS = [
+  { mesh: L0, baseZ: 0.30, expZ: 1.95, expY: 0.65 },
+  { mesh: L1, baseZ: 0.18, expZ: 1.15, expY: 0.38 },
+  { mesh: L2, baseZ: 0.04, expZ: 0.35, expY: 0.10 },
+  { mesh: L3, baseZ: -0.08, expZ: -0.45, expY: -0.15 },
+  { mesh: L4, baseZ: -0.20, expZ: -1.25, expY: -0.42 },
+  { mesh: L5, baseZ: -0.32, expZ: -2.05, expY: -0.70 },
+];
+LAYERS.forEach(l => { l.mesh.position.z = l.baseZ; group.add(l.mesh); });
+
+// Leader lines & HTML callout labels
+const svgNS = 'http://www.w3.org/2000/svg';
+const leadersG = document.getElementById('leaders');
+const tagsDiv = document.getElementById('tags');
+const labelMeta = SPEC.labels || [];
+const callouts = LAYERS.map((_, i) => {
+  const [title, sub] = labelMeta[i] || [`Layer ${i + 1}`, ''];
+  const poly = document.createElementNS(svgNS, 'polyline');
+  poly.setAttribute('fill', 'none'); poly.setAttribute('stroke', '#F08A5D'); poly.setAttribute('stroke-width', '2.5');
+  leadersG.appendChild(poly);
+  const dot = document.createElementNS(svgNS, 'circle');
+  dot.setAttribute('r', '5'); dot.setAttribute('fill', '#ffd447');
+  leadersG.appendChild(dot);
+  const el = document.createElement('div');
+  el.className = 'tag';
+  el.innerHTML = `<b>${title}</b><span>${sub}</span>`;
+  tagsDiv.appendChild(el);
+  return { poly, dot, el, side: i % 2 === 0 ? -1 : 1 };
+});
+
+const ctaEl = document.getElementById('cta');
+const capEl = document.getElementById('cap');
+const ACCENT = /(7|सात|मरे|जिंदा|id|फाइल|हत्या|तस्वीर|खुद|hardtorelate|part)/i;
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 19 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\-# ]/gu, '').trim();
+});
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+
+const tPol = L(3, 14), tFile = L(5, 22), tPhoto = L(6, 28), tTwist = L(8, 37), tOutro = L(10, DUR - 6);
+const projVec = new THREE.Vector3();
+
+function renderScene(t) {
+  const sep = smooth(clamp((t - 2.0) / Math.max(3.0, tFile - 2.0)));
+  const photoFocus = smooth(clamp((t - tPhoto) / 1.8));
+  const twistPop = smooth(clamp((t - tTwist) / 1.4));
+
+  group.rotation.y = -0.58 + 0.25 * Math.sin(t * 0.28) + photoFocus * 0.32;
+  group.rotation.x = 0.22 - photoFocus * 0.16;
+
+  LAYERS.forEach((l, i) => {
+    const zBase = l.baseZ + (l.expZ - l.baseZ) * sep;
+    const yBase = l.expY * sep * 0.65;
+    if (i === 4) {
+      l.mesh.position.z = zBase + photoFocus * 2.55;
+      l.mesh.position.y = yBase * (1 - photoFocus) + photoFocus * 0.15;
+      const sc = 1 + photoFocus * 0.16 + twistPop * 0.08;
+      l.mesh.scale.setScalar(sc);
+    } else {
+      l.mesh.position.z = zBase - photoFocus * 0.55;
+      l.mesh.position.y = yBase;
+    }
+  });
+
+  const camDist = 11.2 - photoFocus * 2.6;
+  camera.position.set(0.3 * Math.cos(t * 0.2), 0.7 - photoFocus * 0.35, camDist);
+  camera.lookAt(0, 0.05, photoFocus * 0.8);
+  rimL.intensity = t >= tTwist ? 5.2 : 2.2;
+  renderer.render(scene, camera);
+
+  // Project 3D anchors onto 1080x1920 SVG overlay
+  group.updateMatrixWorld(true);
+  camera.updateMatrixWorld(true);
+  const labelVis = smooth(clamp((t - 2.5) / 1.2)) * (1 - smooth(clamp((t - tPhoto) / 0.8)));
+  callouts.forEach((c, i) => {
+    const mesh = LAYERS[i].mesh;
+    projVec.set(c.side * 0.96, 0.18 * (i % 2 ? -1 : 1), 0).applyMatrix4(mesh.matrixWorld).project(camera);
+    const sx = (projVec.x * 0.5 + 0.5) * 1080;
+    const sy = (-projVec.y * 0.5 + 0.5) * 1920;
+    const tx = i % 2 === 0 ? 72 : 708;
+    const ty = 430 + i * 145;
+    const show = (i === 4 && t >= tPhoto) ? Math.max(labelVis, photoFocus) : labelVis;
+    c.el.style.opacity = show.toFixed(2);
+    c.el.style.transform = `translate(${tx}px, ${ty}px)`;
+    c.el.classList.toggle('active', (i === 1 && t >= tPol && t < tFile) || (i === 3 && t >= tFile && t < tPhoto) || (i === 4 && t >= tPhoto));
+    c.poly.style.opacity = show.toFixed(2);
+    c.dot.style.opacity = show.toFixed(2);
+    c.dot.setAttribute('cx', sx.toFixed(1)); c.dot.setAttribute('cy', sy.toFixed(1));
+    const ex = i % 2 === 0 ? tx + 300 : tx;
+    const ey = ty + 36;
+    c.poly.setAttribute('points', `${sx.toFixed(1)},${sy.toFixed(1)} ${(sx + ex) / 2},${ey.toFixed(1)} ${ex.toFixed(1)},${ey.toFixed(1)}`);
+  });
+
+  ctaEl.style.opacity = t >= tOutro ? '1' : '0';
+  const ch = chunks.find(x => t >= x.s && t < x.endT);
+  if (!ch || !ch.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = ch.clean;
+  capEl.style.color = ACCENT.test(ch.t) ? '#ff5c5c' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(clamp((t - ch.s) / 0.12));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+}
+
+const tl = window.gsap.timeline({ paused: true });
+const clk = { t: 0 };
+tl.to(clk, { t: DUR, duration: DUR, ease: 'none' }, 0);
+tl.eventCallback('onUpdate', () => renderScene(clk.t));
+renderScene(0);
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+</script>
+</div>
+</body>
+</html>

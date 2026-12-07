@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Pixel';font-weight:700;src:url(fonts/PixelifySans-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:500 700;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0e1526}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0e1526;font-family:'Pixel','Deva',sans-serif}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+#hud-badge{position:absolute;left:70px;top:175px;padding:10px 22px;background:rgba(12,18,32,.88);border:4px solid #38bdf8;color:#38bdf8;font:700 28px/1 'Pixel',sans-serif;letter-spacing:.08em}
+#bigword{position:absolute;left:0;right:0;top:295px;text-align:center;font:700 102px/1 'Pixel',sans-serif;color:#ffe45c;letter-spacing:.04em;
+  text-shadow:0 8px 0 #1f1728,-4px -4px 0 #1f1728,4px -4px 0 #1f1728,-4px 4px 0 #1f1728,4px 4px 0 #1f1728;opacity:0}
+#cap-wrap{position:absolute;left:60px;right:60px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:14px 30px;background:rgba(15,20,34,.9);border:4px solid #ffe45c;color:#fff;font:700 48px/1.16 'Pixel','Deva',sans-serif;text-align:center;
+  text-shadow:0 3px 0 #000;opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:700 30px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffe45c;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<canvas id="c" width="540" height="960"></canvas>
+<div id="hud-badge">SURFACE · BOARDING SCHOOL</div>
+<div id="bigword">SECRET CITY</div>
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@HARDTORELATE</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script type="module">
+import * as THREE from 'three';
+
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const RW = 540, RH = 960;
+
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: false });
+renderer.setPixelRatio(1); renderer.setSize(RW, RH, false);
+
+const scene = new THREE.Scene();
+const SKY_NIGHT = new THREE.Color(0x162244), SKY_CAVE = new THREE.Color(0x090b16);
+scene.background = SKY_NIGHT.clone();
+scene.fog = new THREE.Fog(0x162244, 22, 62);
+const camera = new THREE.PerspectiveCamera(42, RW / RH, 0.2, 120);
+
+const hemi = new THREE.HemisphereLight(0xaad0ff, 0x1b2436, 1.35); scene.add(hemi);
+const moonL = new THREE.DirectionalLight(0xd8e8ff, 1.3); moonL.position.set(14, 24, 16); scene.add(moonL);
+const caveL = new THREE.PointLight(0x38bdf8, 0, 32); caveL.position.set(0, -14, 2); scene.add(caveL);
+const torchL = new THREE.PointLight(0xffa040, 0, 20); torchL.position.set(0, -6, 2); scene.add(torchL);
+
+// Procedural 16x16 pixel-art CanvasTextures
+let seed = 909;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+function pxTex(draw) {
+  const cv = document.createElement('canvas'); cv.width = 16; cv.height = 16;
+  const g = cv.getContext('2d'); g.imageSmoothingEnabled = false; draw(g);
+  const t = new THREE.CanvasTexture(cv);
+  t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+  t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+const fill16 = (g, cols) => {
+  for (let y = 0; y < 16; y++) for (let x = 0; x < 16; x++) {
+    g.fillStyle = cols[Math.floor(rnd() * cols.length)]; g.fillRect(x, y, 1, 1);
+  }
+};
+
+const M = {
+  grass: new THREE.MeshLambertMaterial({ map: pxTex(g => { fill16(g, ['#4c8a38', '#589c42', '#41782e']); }) }),
+  brick: new THREE.MeshLambertMaterial({ map: pxTex(g => {
+    g.fillStyle = '#8b3e33'; g.fillRect(0, 0, 16, 16);
+    g.fillStyle = '#a44a3c'; for (let y = 0; y < 16; y += 4) for (let x = (y % 8 ? 0 : 4); x < 16; x += 8) g.fillRect(x, y, 6, 3);
+  }) }),
+  stone: new THREE.MeshLambertMaterial({ map: pxTex(g => { fill16(g, ['#59616e', '#4c5360', '#697282', '#3f4550']); }) }),
+  deep: new THREE.MeshLambertMaterial({ map: pxTex(g => { fill16(g, ['#252a36', '#1e222e', '#2f3545']); }) }),
+  oak: new THREE.MeshLambertMaterial({ map: pxTex(g => {
+    for (let y = 0; y < 16; y++) { g.fillStyle = y % 4 === 0 ? '#5c3c22' : '#7c5330'; g.fillRect(0, y, 16, 1); }
+  }) }),
+  lantern: new THREE.MeshBasicMaterial({ map: pxTex(g => {
+    g.fillStyle = '#38bdf8'; g.fillRect(0, 0, 16, 16);
+    g.fillStyle = '#bae6fd'; g.fillRect(3, 3, 10, 10);
+    g.fillStyle = '#ffffff'; g.fillRect(6, 6, 4, 4);
+  }) }),
+  gold: new THREE.MeshLambertMaterial({ map: pxTex(g => { fill16(g, ['#f59e0b', '#fbbf24', '#ffd84d']); }) }),
+  win: new THREE.MeshBasicMaterial({ color: 0xffd166 }),
+  leaf: new THREE.MeshLambertMaterial({ map: pxTex(g => { fill16(g, ['#2e662b', '#387a34', '#235221']); }) }),
+};
+
+const unitBox = new THREE.BoxGeometry(1, 1, 1);
+const blocks = [];
+function addVox(x, y, z, mat, dropStart = 0) {
+  const m = new THREE.Mesh(unitBox, mat);
+  m.position.set(x, y, z);
+  m.userData = { targetY: y, t0: dropStart };
+  scene.add(m);
+  blocks.push(m);
+  return m;
+}
+
+// 1. SURFACE: Boarding School Campus (y = 0..10)
+for (let x = -7; x <= 7; x++) for (let z = -6; z <= 6; z++) {
+  if (Math.abs(x) <= 1 && Math.abs(z) <= 1) continue; // open stairwell shaft center!
+  addVox(x, 0, z, M.grass, 0.05 + (rnd() * 0.4));
+}
+// School Walls & Clock Tower
+for (let y = 1; y <= 6; y++) {
+  for (let x = -4; x <= 4; x++) for (let z = -4; z <= 2; z++) {
+    const edge = Math.abs(x) === 4 || z === -4 || z === 2;
+    if (!edge) continue;
+    if (y <= 3 && z === 2 && Math.abs(x) <= 1) continue; // entrance arch
+    const mat = (y % 3 === 0 && (x === -2 || x === 2)) ? M.win : M.brick;
+    addVox(x, y, z, mat, 0.3 + y * 0.25 + rnd() * 0.2);
+  }
+}
+// Clock tower peak
+for (let y = 7; y <= 10; y++) for (let x = -1; x <= 1; x++) for (let z = -2; z <= 0; z++) {
+  addVox(x, y, z, (y === 9 && x === 0 && z === 0) ? M.gold : M.oak, 1.8 + y * 0.2);
+}
+// Trees & clouds
+for (const [tx, tz] of [[-6, 4], [6, -4], [-6, -4]]) {
+  addVox(tx, 1, tz, M.oak, 1.2); addVox(tx, 2, tz, M.oak, 1.3);
+  for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) addVox(tx + dx, 3, tz + dz, M.leaf, 1.5);
+  addVox(tx, 4, tz, M.leaf, 1.7);
+}
+
+// 2. DEEP SPIRAL STAIRCASE SHAFT (y = -1 .. -14)
+for (let y = -1; y >= -14; y--) {
+  const stepA = (-y * Math.PI) / 4;
+  const sx = Math.round(Math.cos(stepA) * 1.4), sz = Math.round(Math.sin(stepA) * 1.4);
+  addVox(sx, y, sz, M.stone, 4.0 + (-y) * 0.15);
+  for (let r = 0; r < 4; r++) {
+    const wx = r === 0 ? -3 : r === 1 ? 3 : 0, wz = r === 2 ? -3 : r === 3 ? 3 : 0;
+    addVox(wx, y, wz, (-y % 4 === 0) ? M.lantern : M.deep, 3.8);
+  }
+}
+
+// 3. SUBTERRANEAN VOXEL TOWN BELOW (y = -18 .. -11)
+for (let x = -8; x <= 8; x++) for (let z = -8; z <= 8; z++) {
+  addVox(x, -18, z, (Math.abs(x) <= 1 || Math.abs(z) <= 1) ? M.stone : M.deep, 6.0);
+}
+// Underground glowing voxel houses around plaza
+[[-5, -5], [5, -5], [-5, 5], [5, 5]].forEach(([hx, hz], hi) => {
+  for (let y = -17; y <= -14; y++) {
+    for (let dx = -1; dx <= 1; dx++) for (let dz = -1; dz <= 1; dz++) {
+      if (y === -15 && dx === 0 && dz === 0) addVox(hx + dx, y, hz + dz, M.lantern, 7 + hi * 0.3);
+      else addVox(hx + dx, y, hz + dz, y === -14 ? M.oak : (hi % 2 ? M.brick : M.stone), 7 + hi * 0.3);
+    }
+  }
+});
+// Floating Elder Voxel Villager in central square
+addVox(0, -17, 2.5, M.deep, 8.0);
+addVox(0, -16, 2.5, M.brick, 8.2);
+addVox(0, -15, 2.5, M.gold, 8.4);
+
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+const tKey = L(2, 9), tStairs = L(3, 14), tCity = L(5, 22), tElder = L(7, 32), tOutro = L(10, DUR - 6);
+const hudEl = document.getElementById('hud-badge'), bigEl = document.getElementById('bigword');
+const ctaEl = document.getElementById('cta'), capEl = document.getElementById('cap');
+const ACCENT = /(boarding|10|basement|चाबी|सीढ़ी|शहर|18|बूढ़ा|15|साल|hardtorelate|part)/i;
+
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 18 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\- ]/gu, '').trim();
+});
+
+function renderScene(t) {
+  // Deterministic drop-in bounce for visible voxel chunks
+  blocks.forEach(b => {
+    const k = clamp((t - b.userData.t0 * 0.45) / 0.55);
+    if (k <= 0) { b.visible = false; }
+    else {
+      b.visible = true;
+      b.position.y = b.userData.targetY + (1 - backOut(k)) * 3.5;
+      b.scale.setScalar(0.15 + 0.85 * Math.min(1, k * 1.4));
+    }
+  });
+
+  // 3-act vertical camera descent: School Top -> Deep Stairwell -> Secret Town Below
+  const kDive = smooth(clamp((t - tStairs) / Math.max(2.5, tCity - tStairs)));
+  const kCity = smooth(clamp((t - tCity) / 2.2));
+  const ang = 0.6 + t * 0.16;
+
+  if (t < tStairs) {
+    camera.position.set(Math.sin(ang) * 16, 13 - smooth(t / 12) * 3, Math.cos(ang) * 16);
+    camera.lookAt(0, 3.2, 0);
+    scene.background.copy(SKY_NIGHT); scene.fog.color.copy(SKY_NIGHT);
+    hemi.intensity = 1.35; caveL.intensity = 0; torchL.intensity = 0;
+    hudEl.textContent = '10 PM · NO BASEMENT ALLOWED';
+  } else if (t < tCity) {
+    const cy = 6 - kDive * 18;
+    camera.position.set(Math.sin(ang) * (10 - kDive * 3.5), cy, Math.cos(ang) * (10 - kDive * 3.5));
+    camera.lookAt(0, cy - 4.5, 0);
+    scene.background.lerpColors(SKY_NIGHT, SKY_CAVE, kDive); scene.fog.color.copy(scene.background);
+    hemi.intensity = 1.35 - kDive * 0.9;
+    torchL.intensity = 5.5; torchL.position.y = cy - 2;
+    caveL.intensity = kDive * 4.5;
+    hudEl.textContent = `DESCENDING SHAFT · -${Math.round(kDive * 120)} FT`;
+  } else {
+    camera.position.set(Math.sin(ang) * (14 - kCity * 3), -10.5 - kCity * 1.8, Math.cos(ang) * (14 - kCity * 3));
+    camera.lookAt(0, -15.5, 0.8);
+    scene.background.copy(SKY_CAVE); scene.fog.color.copy(SKY_CAVE);
+    hemi.intensity = 0.55; torchL.intensity = 2.0; caveL.intensity = 6.5;
+    hudEl.textContent = t >= tElder ? '"WE WAITED 15 YEARS FOR YOU!"' : 'SUBTERRANEAN VOXEL TOWN (UNDER 18)';
+  }
+
+  // Pixel-font title slam at Secret City reveal
+  if (t >= tCity + 0.3) {
+    const bk = clamp((t - (tCity + 0.3)) / 0.45);
+    bigEl.style.opacity = '1';
+    bigEl.style.transform = `scale(${backOut(bk).toFixed(3)})`;
+    bigEl.textContent = t >= tElder ? '15 YRS WAIT' : 'SECRET CITY';
+  } else {
+    bigEl.style.opacity = '0';
+  }
+
+  renderer.render(scene, camera);
+
+  ctaEl.style.opacity = t >= tOutro ? '1' : '0';
+  const ch = chunks.find(x => t >= x.s && t < x.endT);
+  if (!ch || !ch.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = ch.clean;
+  capEl.style.color = ACCENT.test(ch.t) ? '#ffe45c' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(clamp((t - ch.s) / 0.12));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+}
+
+const tl = window.gsap.timeline({ paused: true });
+const clk = { t: 0 };
+tl.to(clk, { t: DUR, duration: DUR, ease: 'none' }, 0);
+tl.eventCallback('onUpdate', () => renderScene(clk.t));
+renderScene(0);
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+</script>
+</div>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "out": "01-dead-breakdown.mp4",
+  "template": "template.html",
+  "aspect": "9:16",
+  "title": "CASE FILE #07",
+  "subtitle": "FORENSIC TEARDOWN",
+  "accent": "#F08A5D",
+  "labels": [
+    ["Garland Seal", "7 Yrs Deceased"],
+    ["Civic Registry", "ID: Marked Dead"],
+    ["Precinct Case", "Murder Dossier"],
+    ["Autopsy Layer", "Killer Unknown"],
+    ["Evidence Photo", "Twin Beside You"],
+    ["Case Backplate", "Self-Reported?"]
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "default_reference_id": "0de8162a9e384545a0106046b57488a7",
+  "ranges": [
+    { "start": 0, "end": 2, "tag": "(shocked)" },
+    { "start": 3, "end": 5, "tag": "(tense)" },
+    { "start": 6, "end": 8, "tag": "(terrified)" },
+    { "start": 9, "end": 10, "tag": "(urgent)" }
+  ]
+}

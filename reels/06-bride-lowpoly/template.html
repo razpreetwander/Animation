@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:500 700;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0b0714}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#0b0714;font-family:'Inter','Deva',sans-serif}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block;image-rendering:pixelated;image-rendering:crisp-edges}
+#top-badge{position:absolute;left:70px;top:175px;padding:10px 22px;background:rgba(10,6,20,.85);border:3px solid #f5deb3;color:#f5deb3;font:700 26px/1 'Mono',sans-serif;letter-spacing:.12em}
+#year-counter{position:absolute;right:70px;top:175px;padding:10px 22px;background:#ef4444;color:#fff;font:700 28px/1 'Mono',sans-serif;opacity:0}
+#cap-wrap{position:absolute;left:60px;right:60px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:14px 28px;background:rgba(8,6,14,.86);border:3px solid #fff21a;color:#fff21a;font:700 48px/1.15 'Inter','Deva',sans-serif;text-align:center;
+  text-shadow:-3px -3px 0 #000,3px -3px 0 #000,-3px 3px 0 #000,3px 3px 0 #000;opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:700 30px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffd447;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<canvas id="c" width="360" height="640"></canvas>
+<div id="top-badge">MANOR ARCHIVE · 1926</div>
+<div id="year-counter">1926</div>
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@HARDTORELATE</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script type="module">
+import * as THREE from 'three';
+
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const RW = 360, RH = 640;
+
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: false });
+renderer.setPixelRatio(1); renderer.setSize(RW, RH, false);
+
+const scene = new THREE.Scene();
+const FOG_DAY = new THREE.Color(0x281b2e), FOG_DARK = new THREE.Color(0x040208);
+scene.background = FOG_DAY.clone();
+scene.fog = new THREE.Fog(0x281b2e, 6, 28);
+const camera = new THREE.PerspectiveCamera(50, RW / RH, 0.08, 70);
+
+// Authentic PS1 vertex snap + 15-bit Bayer dithering shader patch
+const SNX = (RW / 2).toFixed(1), SNY = (RH / 2).toFixed(1);
+function ps1(m) {
+  m.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader.replace('#include <project_vertex>', `#include <project_vertex>
+      if (gl_Position.w > 0.0) { vec2 sn = vec2(${SNX}, ${SNY});
+        gl_Position.xy = floor(gl_Position.xy / gl_Position.w * sn + 0.5) / sn * gl_Position.w; }`);
+    sh.fragmentShader = sh.fragmentShader.replace('#include <dithering_fragment>', `#include <dithering_fragment>
+      { const float BY[16] = float[16](0.,8.,2.,10.,12.,4.,14.,6.,3.,11.,1.,9.,15.,7.,13.,5.);
+        ivec2 q = ivec2(mod(gl_FragCoord.xy, 4.0));
+        float th = (BY[q.x + q.y * 4] + 0.5) / 16.0 - 0.5;
+        gl_FragColor.rgb = clamp(floor(gl_FragColor.rgb * 31.0 + th + 0.5) / 31.0, 0.0, 1.0); }`);
+  };
+  m.customProgramCacheKey = () => 'ps1';
+  return m;
+}
+const lam = (o) => ps1(new THREE.MeshLambertMaterial({ flatShading: true, ...o }));
+const basic = (o) => ps1(new THREE.MeshBasicMaterial(o));
+
+let seed = 1926;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+function tex(w, h, draw) {
+  const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
+  const g = cv.getContext('2d'); g.imageSmoothingEnabled = false; draw(g);
+  const t = new THREE.CanvasTexture(cv);
+  t.magFilter = t.minFilter = THREE.NearestFilter; t.generateMipmaps = false;
+  t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace;
+  return t;
+}
+
+const texStone = tex(32, 32, g => {
+  g.fillStyle = '#3b3345'; g.fillRect(0, 0, 32, 32);
+  for (let y = 0; y < 32; y += 8) for (let x = 0; x < 32; x += 16) {
+    g.fillStyle = rnd() > 0.5 ? '#483f56' : '#31293b';
+    g.fillRect(x + ((y / 8) % 2) * 6, y + 1, 14, 6);
+  }
+});
+const texWood = tex(32, 32, g => {
+  for (let y = 0; y < 32; y += 4) { g.fillStyle = y % 8 ? '#543522' : '#442818'; g.fillRect(0, y, 32, 4); }
+});
+const texPhoto = tex(64, 80, g => {
+  g.fillStyle = '#d4b88c'; g.fillRect(0, 0, 64, 80);
+  g.strokeStyle = '#4a3319'; g.lineWidth = 4; g.strokeRect(2, 2, 60, 76);
+  g.fillStyle = '#3a2818'; g.fillRect(18, 28, 28, 32);
+  g.fillStyle = '#e8d4b4'; g.beginPath(); g.arc(32, 22, 10, 0, Math.PI * 2); g.fill();
+  g.fillStyle = '#24180c'; g.font = 'bold 12px monospace'; g.textAlign = 'center';
+  g.fillText('1926', 32, 72);
+});
+const texChecker = tex(32, 32, g => {
+  g.fillStyle = '#261f32'; g.fillRect(0, 0, 32, 32);
+  g.fillStyle = '#433852'; g.fillRect(0, 0, 16, 16); g.fillRect(16, 16, 16, 16);
+});
+
+const hemi = new THREE.HemisphereLight(0x9b80d8, 0x1c1228, 1.3); scene.add(hemi);
+const sunL = new THREE.DirectionalLight(0xffcf9e, 1.2); sunL.position.set(5, 8, 6); scene.add(sunL);
+const lanternL = new THREE.PointLight(0xffa048, 4.5, 16); lanternL.position.set(0, 3.2, 1.5); scene.add(lanternL);
+const photoSpot = new THREE.PointLight(0xfff0c8, 3.2, 8); photoSpot.position.set(-1.9, 2.2, 2.2); scene.add(photoSpot);
+
+// Floor + path
+const floor = new THREE.Mesh(new THREE.PlaneGeometry(36, 36), lam({ map: texChecker }));
+texChecker.repeat.set(14, 14);
+floor.rotation.x = -Math.PI / 2; scene.add(floor);
+
+// Manor House Facade in background (z = -6)
+const manor = new THREE.Group();
+const addB = (w, h, d, mat, x, y, z, parent = manor) => {
+  const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat); m.position.set(x, y, z); parent.add(m); return m;
+};
+const mStone = lam({ map: texStone }), mWood = lam({ map: texWood }), mDark = lam({ color: 0x181322 });
+const mWinLit = basic({ color: 0xffc864 }), mRoof = lam({ color: 0x1c1528 });
+addB(10, 6.2, 4, mStone, 0, 3.1, -6.5);
+addB(3.2, 8.8, 3.6, mStone, 0, 4.4, -6.0);
+// Steep gable roof cone
+const roof = new THREE.Mesh(new THREE.ConeGeometry(2.8, 2.6, 4), mRoof);
+roof.rotation.y = Math.PI / 4; roof.position.set(0, 10.1, -6.0); manor.add(roof);
+// Glowing warm manor windows
+const winMeshes = [];
+[[-3.2, 4.2, -4.48], [3.2, 4.2, -4.48], [-3.2, 1.8, -4.48], [3.2, 1.8, -4.48], [0, 5.8, -4.18]].forEach(p => {
+  const wm = addB(1.1, 1.4, 0.1, mWinLit.clone(), ...p);
+  winMeshes.push(wm);
+});
+// Arched Porch Columns + Wedding Garland
+for (const x of [-1.4, 1.4]) addB(0.32, 3.4, 0.32, mWood, x, 1.7, -3.5);
+addB(3.4, 0.4, 0.45, mWood, 0, 3.4, -3.5);
+// Hanging wedding lanterns
+for (const x of [-1.1, 0, 1.1]) addB(0.24, 0.36, 0.24, mWinLit, x, 3.05, -3.3);
+scene.add(manor);
+
+// Low-poly Bride Figure (white gown + floating veil) at z = -2.2
+const bride = new THREE.Group();
+const mDress = lam({ color: 0xf4f0ff }), mVeil = lam({ color: 0xdad4f0, transparent: true, opacity: 0.78 }), mSkin = lam({ color: 0xe6c8b0 });
+const gown = new THREE.Mesh(new THREE.ConeGeometry(0.55, 1.35, 7), mDress); gown.position.y = 0.68; bride.add(gown);
+addB(0.36, 0.45, 0.26, mDress, 0, 1.42, 0, bride);
+addB(0.28, 0.30, 0.28, mSkin, 0, 1.82, 0, bride);
+addB(0.34, 0.14, 0.32, mDark, 0, 1.98, -0.02, bride);
+const veil = addB(0.46, 0.9, 0.08, mVeil, 0, 1.55, -0.22, bride);
+bride.position.set(0.3, 0, -2.0);
+scene.add(bride);
+
+// Crimson Eyes glowing inside dark porch after blackout
+const eyesG = new THREE.Group();
+const eyeMat = basic({ color: 0xff2222 });
+const eyeL = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.07, 0.07), eyeMat); eyeL.position.set(-0.22, 1.7, -3.9);
+const eyeR = new THREE.Mesh(new THREE.BoxGeometry(0.14, 0.07, 0.07), eyeMat); eyeR.position.set(0.22, 1.7, -3.9);
+eyesG.add(eyeL, eyeR); eyesG.visible = false; scene.add(eyesG);
+
+// Sepia 1926 Portrait Easel foreground left
+const easel = new THREE.Group();
+addB(0.08, 1.7, 0.08, mWood, -0.35, 0.85, 0, easel).rotation.z = -0.15;
+addB(0.08, 1.7, 0.08, mWood, 0.35, 0.85, 0, easel).rotation.z = 0.15;
+addB(0.95, 1.2, 0.08, mWood, 0, 1.25, 0.06, easel);
+addB(0.82, 1.05, 0.04, lam({ map: texPhoto }), 0, 1.25, 0.11, easel);
+easel.position.set(-1.55, 0, 0.6); easel.rotation.y = 0.42;
+scene.add(easel);
+
+// Falling ghostly petals / ash
+const petals = [];
+const pGeo = new THREE.BoxGeometry(0.07, 0.03, 0.07), pMat = basic({ color: 0xffd1dc });
+for (let i = 0; i < 48; i++) {
+  const m = new THREE.Mesh(pGeo, pMat);
+  m.userData = { x: (rnd() - 0.5) * 9, y: rnd() * 7, z: (rnd() - 0.5) * 8 - 1.5, sp: 0.4 + rnd() * 0.6, ph: rnd() * 6.28 };
+  scene.add(m); petals.push(m);
+}
+
+const tPhoto = L(2, 9), tSilent = L(4, 17), tYear = L(6, 26), tSave = L(8, 36), tBlackout = L(9, 41), tOutro = L(10, DUR - 6);
+const yearEl = document.getElementById('year-counter');
+const badgeEl = document.getElementById('top-badge');
+const ctaEl = document.getElementById('cta');
+const capEl = document.getElementById('cap');
+const ACCENT = /(1926|शादी|20|साल|गायब|बचाना|लाइटें|बंद|कौन|hardtorelate|part)/i;
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 18 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\- ]/gu, '').trim();
+});
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+function renderScene(t) {
+  const kPhoto = smooth(clamp((t - tPhoto) / 1.8));
+  const kSilent = smooth(clamp((t - tSilent) / 1.5));
+  const kBlack = t >= tBlackout ? 1 : 0;
+
+  // Drift petals deterministically
+  petals.forEach(p => {
+    const u = p.userData;
+    p.position.set(u.x + Math.sin(t + u.ph) * 0.25, ((u.y - t * u.sp) % 7 + 7) % 7, u.z);
+    p.rotation.y = t + u.ph;
+  });
+  veil.rotation.x = 0.08 + 0.1 * Math.sin(t * 2.4);
+
+  // Camera glides from courtyard arch -> close onto 1926 Easel -> slowly turns toward Bride at Manor
+  if (t < tSilent) {
+    const px = -1.15 * kPhoto, pz = 5.4 - kPhoto * 2.3;
+    camera.position.set(px + Math.sin(t * 0.4) * 0.18, 1.85 - kPhoto * 0.35, pz);
+    camera.lookAt(-1.45 * kPhoto, 1.3, 0.5 * kPhoto - 2.0 * (1 - kPhoto));
+  } else {
+    const approach = smooth(clamp((t - tSilent) / 8.0));
+    camera.position.set(0.35 * Math.sin(t * 0.35), 1.65, 3.2 - approach * 2.1);
+    camera.lookAt(0.22, 1.55, -2.5);
+  }
+
+  // Lighting mood: warm wedding -> cold 20-yr countdown -> PITCH BLACKOUT!
+  if (kBlack) {
+    const fl = t < tBlackout + 0.45 ? Math.abs(Math.sin(t * 50)) * 0.35 : 0;
+    hemi.intensity = fl; sunL.intensity = 0; lanternL.intensity = fl; photoSpot.intensity = 0;
+    scene.background.copy(FOG_DARK); scene.fog.color.copy(FOG_DARK);
+    winMeshes.forEach(w => w.material.color.setHex(0x050308));
+    eyesG.visible = t > tBlackout + 0.35;
+    badgeEl.textContent = 'LIGHTS OUT · POWER CUT';
+  } else {
+    hemi.intensity = 1.3 - kSilent * 0.55; sunL.intensity = 1.2 - kSilent * 0.6;
+    lanternL.intensity = 4.2 + Math.sin(t * 14) * 0.5;
+    photoSpot.intensity = 3.2;
+    scene.background.copy(FOG_DAY); scene.fog.color.copy(FOG_DAY);
+    winMeshes.forEach(w => w.material.color.setHex(0xffc864));
+    eyesG.visible = false;
+    badgeEl.textContent = t >= tSave ? 'BRIDE CONFESSION' : 'MANOR ARCHIVE · 1926';
+  }
+
+  if (t >= tYear && t < tBlackout + 0.5) {
+    yearEl.style.opacity = '1';
+    const years = [1926, 1946, 1966, 1986, 2006, 2026];
+    const yi = Math.min(years.length - 1, Math.floor(clamp((t - tYear) / 4.2) * years.length));
+    yearEl.textContent = `${years[yi]} · +20 YRS`;
+  } else {
+    yearEl.style.opacity = '0';
+  }
+
+  renderer.render(scene, camera);
+
+  ctaEl.style.opacity = t >= tOutro ? '1' : '0';
+  const ch = chunks.find(x => t >= x.s && t < x.endT);
+  if (!ch || !ch.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = ch.clean;
+  capEl.style.color = ACCENT.test(ch.t) ? '#ff5555' : '#fff21a';
+  const sc = 0.86 + 0.14 * backOut(clamp((t - ch.s) / 0.12));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+}
+
+const tl = window.gsap.timeline({ paused: true });
+const clk = { t: 0 };
+tl.to(clk, { t: DUR, duration: DUR, ease: 'none' }, 0);
+tl.eventCallback('onUpdate', () => renderScene(clk.t));
+renderScene(0);
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+</script>
+</div>
+</body>
+</html>

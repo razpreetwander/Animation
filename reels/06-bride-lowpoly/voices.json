@@ -1,0 +1,10 @@
+{
+  "default_reference_id": "2b9e2a84cb664489a7ab9ca71af5dff5",
+  "ranges": [
+    { "start": 0, "end": 1, "tag": "(warm)" },
+    { "start": 2, "end": 4, "tag": "(mysterious)" },
+    { "start": 5, "end": 7, "tag": "(fearful)" },
+    { "start": 8, "end": 8, "tag": "(whispering)" },
+    { "start": 9, "end": 10, "tag": "(terrified)" }
+  ]
+}

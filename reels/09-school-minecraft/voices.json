@@ -1,0 +1,15 @@
+{
+  "default_reference_id": "b79b6174191548d08af0fb6bf0396127",
+  "ranges": [
+    { "start": 0, "end": 2, "tag": "(curious)" },
+    { "start": 3, "end": 4, "tag": "(whispering)" },
+    { "start": 5, "end": 7, "tag": "(amazed)" },
+    { "start": 9, "end": 10, "tag": "(mysterious)" }
+  ],
+  "lines": {
+    "8": {
+      "reference_id": "f35d20ad503146d08af0ff9e28670aa",
+      "tag": "(emotional)"
+    }
+  }
+}

@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="hi"><head><meta charset="utf-8">
+<style>
+@font-face{font-family:'Inter';font-weight:500;src:url(fonts/inter-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;src:url(fonts/inter-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;src:url(fonts/inter-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Mono';font-weight:500 700;src:url(fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Deva';font-weight:100 900;src:url(fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#eef0f1}
+#root{position:relative;width:1080px;height:1920px;overflow:hidden;background:#eef0f1;font-family:'Inter','Deva',sans-serif}
+#c{position:absolute;left:0;top:0;width:1080px;height:1920px;display:block}
+.lbl{position:absolute;left:0;top:0;transform:translate(-50%,-50%);font:700 24px 'Mono','Deva',sans-serif;color:#475569;white-space:nowrap;padding:6px 14px;border-radius:12px;background:rgba(255,255,255,.88);box-shadow:0 4px 14px rgba(15,23,42,.12);opacity:0}
+#eta{position:absolute;left:74px;top:175px;background:#fff;border-radius:26px;padding:18px 26px;display:flex;align-items:center;gap:18px;box-shadow:0 12px 32px rgba(20,30,50,.18)}
+#eta .ic{width:54px;height:54px;border-radius:16px;background:#2f7cf6;display:grid;place-items:center}
+#eta b{display:block;font:700 30px/1 'Mono';color:#0f172a}
+#eta span{display:block;margin-top:7px;font:600 23px/1 'Inter';color:#64748b}
+#card{position:absolute;left:0;top:0;transform:translate(-50%,-100%);background:#0f172a;border:2.5px solid #ef4444;border-radius:24px;padding:18px 26px;box-shadow:0 18px 40px rgba(0,0,0,.35);opacity:0;white-space:nowrap}
+#card b{display:block;font:700 32px/1 'Mono';color:#ff5b5b}
+#card span{display:block;margin-top:8px;font:600 24px/1 'Inter';color:#f8fafc}
+#cap-wrap{position:absolute;left:70px;right:70px;top:1430px;display:flex;justify-content:center;z-index:20}
+#cap{display:inline-block;padding:16px 32px;border-radius:24px;background:rgba(15,23,42,.92);border:2px solid rgba(255,255,255,.28);color:#fff;font:700 48px/1.18 'Inter','Deva',sans-serif;text-align:center;box-shadow:0 16px 38px rgba(0,0,0,.35);opacity:0}
+#cta{position:absolute;left:0;right:0;top:1585px;text-align:center;font:700 30px/1 'Mono','Deva',sans-serif;letter-spacing:.14em;color:#ffd447;opacity:0}
+</style>
+<script type="importmap">{"imports":{"three":"./vendor/three/three.module.js","three/addons/":"./vendor/three/addons/"}}</script>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="__DURATION__" data-fps="30" data-width="1080" data-height="1920">
+<canvas id="c" width="540" height="960"></canvas>
+<div class="lbl" id="l0">HOME · EMPTY</div>
+<div class="lbl" id="l1">POLICE STATION</div>
+<div class="lbl" id="l2">CITY HOSPITAL</div>
+<div class="lbl" id="l3">AIRPORT TERMINAL</div>
+<div class="lbl" id="l4">TV BROADCAST</div>
+<div id="eta"><div class="ic" id="eta-ic"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M12 2.5 20 21l-8-4-8 4z" fill="#fff"/></svg></div>
+<div><b id="etan">POPULATION: 1</b><span id="etad">DAY 01 · SILENT CITY</span></div></div>
+<div id="card"><b>EXPERIMENT SUCCESSFUL</b><span>CHOOSE THE NEXT PERSON...</span></div>
+<div id="cap-wrap"><div id="cap"></div></div>
+<div id="cta">@HARDTORELATE</div>
+
+<script src="vendor/gsap.min.js"></script>
+<script type="module">
+import * as THREE from 'three';
+
+const SPEC = __SPEC__;
+const DUR = Number(document.getElementById('root').dataset.duration || 52);
+const LINES = SPEC.lines_data || [];
+const WORDS = SPEC.words_data || [];
+const L = (i, fb) => (LINES[i] ? LINES[i].start : fb);
+const RW = 540, RH = 960;
+
+const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('c'), antialias: true });
+renderer.setPixelRatio(1); renderer.setSize(RW, RH, false);
+renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+
+const scene = new THREE.Scene();
+const BG_DAY = new THREE.Color(0xeef0f1), BG_ALERT = new THREE.Color(0x1e2538);
+scene.background = BG_DAY.clone();
+scene.fog = new THREE.Fog(0xeef0f1, 65, 130);
+const camera = new THREE.PerspectiveCamera(32, RW / RH, 0.5, 250);
+
+const hemi = new THREE.HemisphereLight(0xffffff, 0xcfd3d6, 1.85); scene.add(hemi);
+const sun = new THREE.DirectionalLight(0xffffff, 1.45);
+sun.castShadow = true; sun.shadow.mapSize.set(1024, 1024);
+Object.assign(sun.shadow.camera, { left: -36, right: 36, top: 36, bottom: -36, near: 1, far: 120 });
+sun.shadow.bias = -0.0006; sun.position.set(18, 42, 22);
+scene.add(sun);
+
+const ground = new THREE.Mesh(new THREE.PlaneGeometry(320, 320), new THREE.MeshStandardMaterial({ color: 0xf6f7f5, roughness: 1 }));
+ground.rotation.x = -Math.PI / 2; ground.receiveShadow = true; scene.add(ground);
+
+// River cutting across north city
+const river = new THREE.Mesh(new THREE.PlaneGeometry(240, 4.2), new THREE.MeshStandardMaterial({ color: 0xbfd8e6, roughness: 0.65 }));
+river.rotation.x = -Math.PI / 2; river.position.set(0, 0.02, -16); scene.add(river);
+
+// Seeded architectural city blocks + green parks
+let seed = 8080;
+const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+const bMat = new THREE.MeshStandardMaterial({ color: 0xffffff, roughness: 0.88 });
+const bMatPark = new THREE.MeshStandardMaterial({ color: 0xcbe3ce, roughness: 0.95 });
+const carMat = new THREE.MeshStandardMaterial({ color: 0x334155, roughness: 0.4 });
+for (let gx = -24; gx <= 24; gx += 6) {
+  for (let gz = -36; gz <= 12; gz += 6) {
+    if (Math.abs(gz + 16) < 4) continue;
+    if (Math.abs(gx) % 12 === 0 && Math.abs(gz) % 12 === 0) continue; // reserve street corridors
+    if (rnd() < 0.22) {
+      const p = new THREE.Mesh(new THREE.BoxGeometry(4.4, 0.14, 4.4), bMatPark);
+      p.position.set(gx, 0.07, gz); p.receiveShadow = true; scene.add(p);
+      continue;
+    }
+    const bh = (Math.abs(gx) <= 6 && gz <= -22) ? 6 + rnd() * 9 : 1.4 + rnd() * 4.8;
+    const m = new THREE.Mesh(new THREE.BoxGeometry(3.8 + rnd() * 0.7, bh, 3.8 + rnd() * 0.7), bMat);
+    m.position.set(gx, bh / 2, gz); m.castShadow = true; m.receiveShadow = true; scene.add(m);
+  }
+}
+
+// Abandoned stopped cars frozen mid-road
+[[0, 4], [0, -6], [-6, -12], [6, -24]].forEach(([cx, cz]) => {
+  const c = new THREE.Mesh(new THREE.BoxGeometry(0.95, 0.55, 1.85), carMat);
+  c.position.set(cx, 0.28, cz); c.rotation.y = (rnd() - 0.5) * 0.6; c.castShadow = true; scene.add(c);
+});
+
+// Route waypoints: Home -> Police HQ -> Hospital -> Airport -> Central TV Tower
+const PTS = [
+  new THREE.Vector3(0, 0.16, 10),
+  new THREE.Vector3(0, 0.16, 0),
+  new THREE.Vector3(-12, 0.16, 0),
+  new THREE.Vector3(-12, 0.16, -10),
+  new THREE.Vector3(6, 0.16, -10),
+  new THREE.Vector3(6, 0.16, -22),
+  new THREE.Vector3(-6, 0.16, -22),
+  new THREE.Vector3(0, 0.16, -30),
+];
+const curve = new THREE.CatmullRomCurve3(PTS, false, 'catmullrom', 0.15);
+const tubeGeo = new THREE.TubeGeometry(curve, 180, 0.42, 8, false);
+const routeMat = new THREE.MeshStandardMaterial({ color: 0x2f7cf6, emissive: 0x164ea8, emissiveIntensity: 0.35, roughness: 0.3 });
+const routeMesh = new THREE.Mesh(tubeGeo, routeMat);
+scene.add(routeMesh);
+const totalIndices = tubeGeo.index ? tubeGeo.index.count : tubeGeo.attributes.position.count;
+
+// Map markers & Destination Pin + Glowing TV Screen on Tower
+const MARKERS = [
+  new THREE.Vector3(0, 1.2, 10),     // Home
+  new THREE.Vector3(-12, 2.2, 0),    // Police
+  new THREE.Vector3(-12, 2.5, -10),  // Hospital
+  new THREE.Vector3(6, 2.6, -22),    // Airport
+  new THREE.Vector3(0, 9.5, -30),    // Central TV Tower
+];
+const pins = MARKERS.map((pos, i) => {
+  const g = new THREE.Group(); g.position.copy(pos);
+  const head = new THREE.Mesh(
+    new THREE.SphereGeometry(i === 4 ? 1.15 : 0.72, 20, 16),
+    new THREE.MeshStandardMaterial({ color: i === 4 ? 0xef4444 : 0x2f7cf6, emissive: i === 4 ? 0x991b1b : 0x1e3a8a, roughness: 0.25 })
+  );
+  head.position.y = 0.8; g.add(head);
+  const stem = new THREE.Mesh(new THREE.CylinderGeometry(0.1, 0.02, 1.4, 10), new THREE.MeshStandardMaterial({ color: 0x1e293b }));
+  stem.position.y = 0.1; g.add(stem);
+  scene.add(g); return g;
+});
+
+// Glowing Billboard TV Screen erupting at Day 17
+const tvGroup = new THREE.Group(); tvGroup.position.set(0, 8.2, -30);
+const tvFrame = new THREE.Mesh(new THREE.BoxGeometry(5.6, 3.6, 0.6), new THREE.MeshStandardMaterial({ color: 0x0f172a }));
+const tvScreen = new THREE.Mesh(new THREE.PlaneGeometry(5.0, 3.0), new THREE.MeshBasicMaterial({ color: 0x38bdf8 }));
+tvScreen.position.z = 0.32;
+tvGroup.add(tvFrame, tvScreen); tvGroup.visible = false; scene.add(tvGroup);
+
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const smooth = x => { x = clamp(x); return x * x * (3 - 2 * x); };
+const backOut = k => { const c1 = 1.7, c3 = c1 + 1; return k <= 0 ? 0 : k >= 1 ? 1 : 1 + c3 * Math.pow(k - 1, 3) + c1 * Math.pow(k - 1, 2); };
+
+const tRouteStart = L(1, 4.5), tStops = L(3, 13.5), tDay17 = L(6, 27.5), tScreen = L(7, 32.0), tOutro = L(10, DUR - 6);
+const etaN = document.getElementById('etan'), etaD = document.getElementById('etad'), etaIc = document.getElementById('eta-ic');
+const cardEl = document.getElementById('card'), ctaEl = document.getElementById('cta'), capEl = document.getElementById('cap');
+const lbls = [0, 1, 2, 3, 4].map(i => document.getElementById('l' + i));
+const ACCENT = /(खाली|सन्नाटा|गायब|17वें|टीवी|experiment|अगला|hardtorelate|part)/i;
+
+const chunks = [];
+let cur = null;
+WORDS.forEach((w, i) => {
+  const prev = WORDS[i - 1];
+  const brk = !cur || cur.w.length >= 3 || (cur.t + ' ' + w.w).length > 19 || /[.,?!।—]$/.test(prev ? prev.w : '') || (prev && prev.line !== w.line);
+  if (brk) { cur = { w: [w], t: w.w, s: w.start ?? w.s ?? 0, e: w.end ?? w.e ?? 0 }; chunks.push(cur); }
+  else { cur.w.push(w); cur.t += ' ' + w.w; cur.e = w.end ?? w.e ?? cur.e; }
+});
+chunks.forEach((c, idx) => {
+  const next = chunks[idx + 1];
+  c.endT = next && next.s - c.e < 0.45 ? next.s : c.e + 0.25;
+  c.clean = c.t.replace(/[^\p{L}\p{M}\p{N}?!%:\- ]/gu, '').trim();
+});
+const pVec = new THREE.Vector3();
+
+function renderScene(t) {
+  const rp = smooth(clamp((t - 1.2) / Math.max(4.0, tDay17 - 1.5)));
+  const kDay17 = smooth(clamp((t - tDay17) / 1.4));
+  if (tubeGeo.index) tubeGeo.setDrawRange(0, Math.max(6, Math.floor(rp * totalIndices)));
+
+  // Day counter & alert mood transition
+  const day = t < tDay17 ? 1 + Math.floor(smooth(clamp((t - tStops) / Math.max(1, tDay17 - tStops))) * 15) : 17;
+  etaN.textContent = t >= tDay17 ? 'SIGNAL DETECTED' : 'POPULATION: 1 (YOU)';
+  etaD.textContent = `DAY ${String(day).padStart(2, '0')} · ${t >= tDay17 ? 'TV BROADCAST ACTIVE' : 'ALL SECTORS EMPTY'}`;
+  etaIc.style.background = t >= tDay17 ? '#ef4444' : '#2f7cf6';
+
+  if (t >= tDay17) {
+    routeMat.color.setHex(0xef4444); routeMat.emissive.setHex(0x991b1b);
+    scene.background.lerpColors(BG_DAY, BG_ALERT, kDay17);
+    scene.fog.color.copy(scene.background);
+    hemi.intensity = 1.85 - kDay17 * 0.9;
+    tvGroup.visible = true;
+    tvScreen.material.color.setHex(Math.sin(t * 24) > 0 ? 0x38bdf8 : 0xef4444);
+  } else {
+    routeMat.color.setHex(0x2f7cf6); routeMat.emissive.setHex(0x164ea8);
+    scene.background.copy(BG_DAY); scene.fog.color.copy(BG_DAY);
+    hemi.intensity = 1.85;
+    tvGroup.visible = false;
+  }
+
+  // Camera glides smoothly along the route tip toward Central TV Tower
+  const lookPt = curve.getPointAt(clamp(rp, 0.01, 0.99));
+  const elev = 22 + kDay17 * 4;
+  camera.position.set(lookPt.x + 15 - kDay17 * 5, elev, lookPt.z + 24);
+  camera.lookAt(lookPt.x, kDay17 * 4.5, lookPt.z - kDay17 * 3);
+  renderer.render(scene, camera);
+
+  // Project landmark pills onto 1080x1920 overlay
+  camera.updateMatrixWorld(true);
+  pins.forEach((pin, i) => {
+    const showAt = i === 0 ? 0.5 : i === 1 ? tRouteStart : i === 2 ? tStops : i === 3 ? tStops + 2.5 : tDay17;
+    const vis = smooth(clamp((t - showAt) / 0.5));
+    pin.scale.setScalar(0.3 + 0.7 * vis);
+    pVec.copy(MARKERS[i]).setY(MARKERS[i].y + 1.8).project(camera);
+    const x = (pVec.x * 0.5 + 0.5) * 1080;
+    const y = (-pVec.y * 0.5 + 0.5) * 1920;
+    lbls[i].style.left = `${x.toFixed(1)}px`; lbls[i].style.top = `${y.toFixed(1)}px`;
+    lbls[i].style.opacity = (pVec.z < 1 && y > 260 && y < 1340) ? vis.toFixed(2) : '0';
+  });
+
+  if (t >= tScreen) {
+    pVec.set(0, 12.6, -30).project(camera);
+    cardEl.style.left = `${clamp((pVec.x * 0.5 + 0.5) * 1080, 260, 820).toFixed(1)}px`;
+    cardEl.style.top = `${clamp((-pVec.y * 0.5 + 0.5) * 1920, 420, 920).toFixed(1)}px`;
+    cardEl.style.opacity = '1';
+  } else {
+    cardEl.style.opacity = '0';
+  }
+
+  ctaEl.style.opacity = t >= tOutro ? '1' : '0';
+  const ch = chunks.find(x => t >= x.s && t < x.endT);
+  if (!ch || !ch.clean) { capEl.style.opacity = '0'; return; }
+  capEl.textContent = ch.clean;
+  capEl.style.color = ACCENT.test(ch.t) ? '#ff5b5b' : '#ffffff';
+  const sc = 0.86 + 0.14 * backOut(clamp((t - ch.s) / 0.12));
+  capEl.style.opacity = '1';
+  capEl.style.transform = `scale(${sc.toFixed(3)})`;
+}
+
+const tl = window.gsap.timeline({ paused: true });
+const clk = { t: 0 };
+tl.to(clk, { t: DUR, duration: DUR, ease: 'none' }, 0);
+tl.eventCallback('onUpdate', () => renderScene(clk.t));
+renderScene(0);
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+</script>
+</div>
+</body>
+</html>

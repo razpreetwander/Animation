@@ -26,7 +26,7 @@ import soundfile as sf
 SR = 44100
 GAP = 0.12
 VOICE = sys.argv[1] if len(sys.argv) > 1 else os.environ.get('EDGE_VOICE', 'hi-IN-MadhurNeural')
-RATE = sys.argv[2] if len(sys.argv) > 2 else os.environ.get('EDGE_RATE', '+10%')
+RATE = sys.argv[2] if len(sys.argv) > 2 else os.environ.get('EDGE_RATE', '+12%')
 
 
 async def synth_line(text: str, mp3_path: str, voice: str, rate: str) -> list[dict]:

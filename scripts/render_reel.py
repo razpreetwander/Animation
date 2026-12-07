@@ -114,12 +114,17 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
 
         if p.is_file():
             # If a file inside a reel engine folder changed, bubble up to the reel root.
-            for parent in [p.parent, p.parent.parent]:
-                if parent != ROOT and (is_stick_figure_dir(parent) or is_zach_dir(parent)):
+            for parent in p.parents:
+                if parent == ROOT or parent == parent.parent:
+                    break
+                if is_stick_figure_dir(parent) or is_zach_dir(parent):
+                    manifest = load_manifest(parent) or {}
                     skill = 'stick-figure' if is_stick_figure_dir(parent) else 'zach-d-films'
                     if skill_override != 'auto':
                         skill = skill_override
-                    add_job(skill, parent)
+                    elif manifest.get('skill'):
+                        skill = manifest['skill']
+                    add_job(skill, parent, manifest)
                     break
             else:
                 if p.name == 'reel.json':

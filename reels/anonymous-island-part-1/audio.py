@@ -6,7 +6,7 @@ from scipy import signal
 
 SR = 44100
 LINES = json.load(open('audio/lines.json', encoding='utf-8')) if os.path.exists('audio/lines.json') else []
-DUR = (LINES[-1]['end'] if LINES else 61.3) + 0.65
+DUR = (LINES[-1].get('end', LINES[-1]['start'] + LINES[-1]['dur'] + 0.15) if LINES else 61.3) + 0.65
 N = int(DUR * SR)
 rng = np.random.default_rng(7)
 

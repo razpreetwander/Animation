@@ -86,8 +86,9 @@ if [ ! -s "$KIT/vendor/gsap.min.js" ]; then
   fetch "$KIT/vendor/gsap.min.js" https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js
 fi
 
+export ONNXRUNTIME_NODE_INSTALL_CUDA="${ONNXRUNTIME_NODE_INSTALL_CUDA:-skip}"
 say "warming up HyperFrames (first run downloads it)"
-npx --yes hyperframes@0.8.34 --version >/dev/null 2>&1 || echo "warning: could not run hyperframes yet; the first render will retry"
+npx --yes hyperframes@0.8.34 --help >/dev/null 2>&1 || echo "warning: could not run hyperframes yet; the first render will retry"
 
 if [ "${1:-}" = "--voice" ] || [ "${1:-}" = "--stick" ]; then
   # kokoro-onnx needs Python 3.10 to 3.13 (macOS's own python3 is 3.9)

@@ -87,6 +87,7 @@ jobs:
     env:
       GL: swiftshader
       ANIM_IPV4: '1'
+      ONNXRUNTIME_NODE_INSTALL_CUDA: skip
       ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
 
     steps:
@@ -185,7 +186,9 @@ jobs:
             kit/vendor
             ~/.cache/ms-playwright
             ~/.cache/puppeteer
-          key: xsupreme-kit-node22-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
+            ~/.cache/hyperframes
+            ~/.npm/_npx
+          key: xsupreme-kit-node22-v2-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
 
       - name: Cache voice venv & Kokoro/Parakeet models
         if: steps.plan.outputs.has_targets == 'true' && steps.plan.outputs.need_voice == 'true'
@@ -206,15 +209,8 @@ jobs:
             bash kit/setup.sh
           fi
           (cd kit && npx --yes playwright install-deps chromium)
-          echo "=== Diagnostic: node/npm versions ==="
-          node -v && npm -v
-          echo "=== Diagnostic: npx --loglevel=verbose hyperframes@0.8.34 --help ==="
-          npx --loglevel=verbose --yes hyperframes@0.8.34 --help || echo "npx exit=$?"
-          echo "=== Diagnostic: install hyperframes globally and test doctor ==="
-          npm install -g hyperframes@0.8.34
-          which hyperframes
-          hyperframes doctor || echo "doctor exit=$?"
-          hyperframes browser ensure || echo "browser ensure exit=$?"
+          npx --yes hyperframes@0.8.34 browser ensure || true
+          npx --yes hyperframes@0.8.34 doctor || true
 
       - name: Execute smoke render (2D + 3D WebGL)
         if: steps.plan.outputs.is_smoke == 'true'

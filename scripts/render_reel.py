@@ -59,6 +59,7 @@ SUFFIX_TO_SKILL = {
 
 def run_cmd(cmd: list[str | Path], cwd: Path | None = None, env: dict[str, str] | None = None) -> None:
     full_env = os.environ.copy()
+    full_env.setdefault('ONNXRUNTIME_NODE_INSTALL_CUDA', 'skip')
     if env:
         full_env.update(env)
     cmd_str = [str(c) for c in cmd]

@@ -55,7 +55,11 @@ def load_spec(path, defaults):
         spec.setdefault(k, v)
     unknown = sorted(
         set(spec) - set(defaults)
-        - {'out', 'hold', 'template', 'aspect', 'duration', 'lines_data', 'words_data', 'captions', 'theme', 'meta', 'outro', 'voice'}
+        - {
+            'out', 'hold', 'template', 'aspect', 'duration', 'lines_data', 'words_data',
+            'captions', 'theme', 'meta', 'outro', 'voice', 'style', 'scenes', 'lyrics',
+            'audio', 'start', 'handle', 'subtitle', 'title_end', 'font',
+        }
     )
     if unknown:
         print(f'note: ignoring unknown spec fields: {", ".join(unknown)}')
@@ -67,9 +71,17 @@ def prepare(template, spec, dur, work, three=False):
     if work.exists():
         shutil.rmtree(work)
     work.mkdir(parents=True)
+    aspect = spec.get('aspect') or os.environ.get('ANIM_ASPECT', '9:16')
+    w, h = (1920, 1080) if aspect == '16:9' else (1080, 1920)
     html = Path(template).read_text(encoding='utf-8')
     data = json.dumps(spec, ensure_ascii=False).replace('</', '<\\/')
-    (work / 'index.html').write_text(html.replace('__SPEC__', data).replace('__DURATION__', f'{dur:.3f}'), encoding='utf-8')
+    html = (
+        html.replace('__SPEC__', data)
+        .replace('__DURATION__', f'{dur:.3f}')
+        .replace('__WIDTH__', str(w))
+        .replace('__HEIGHT__', str(h))
+    )
+    (work / 'index.html').write_text(html, encoding='utf-8')
     for ext in ('*.woff2', '*.ttf'):
         for f in (KIT / 'fonts').glob(ext):
             link(f, work / 'fonts' / f.name)

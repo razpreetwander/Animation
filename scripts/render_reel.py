@@ -38,6 +38,7 @@ QUICK_SKILLS = {
     'kurzgesagt',
     'low-poly',
     'minecraft',
+    '2d-exotic',
 }
 ENGINE_SKILLS = {'stick-figure', 'zach-d-films', 'zach-3d-films'}
 ALL_SKILLS = QUICK_SKILLS | ENGINE_SKILLS
@@ -55,6 +56,8 @@ SUFFIX_TO_SKILL = {
     '.lowpoly.json': 'low-poly',
     '.low-poly.json': 'low-poly',
     '.minecraft.json': 'minecraft',
+    '.2d-exotic.json': '2d-exotic',
+    '.exotic.json': '2d-exotic',
 }
 
 
@@ -284,9 +287,16 @@ def render_quick(
         patched['words_data'] = words_data
         patched['duration'] = round(dur, 3)
         patched['out'] = str(out)
+        if aspect:
+            patched['aspect'] = aspect
         runtime_spec_path = folder / f'.runtime.{spec_path.name}'
         runtime_spec_path.write_text(json.dumps(patched, ensure_ascii=False), encoding='utf-8')
         run_spec = runtime_spec_path
+    elif spec_data.get('audio'):
+        cand = Path(spec_data['audio'])
+        cand = cand if cand.is_absolute() else (folder / cand)
+        if cand.is_file():
+            audio_src = cand
 
     cmd: list[str | Path] = [sys.executable, builder, run_spec]
     if mode == 'stills':
@@ -306,12 +316,16 @@ def render_quick(
     if audio_src and audio_src.is_file() and out.exists():
         silent_tmp = out.with_suffix('.silent.mp4')
         shutil.move(str(out), str(silent_tmp))
+        clip_start = str(spec_data.get('start', 0) or 0)
+        ff_in = ['-ss', clip_start, '-i', str(audio_src)] if clip_start not in ('0', '0.0', '0:00') else ['-i', str(audio_src)]
+        fade_at = max(0.0, float(spec_data.get('duration') or 20.0) - 1.5)
+        af = f'afade=t=out:st={fade_at:.2f}:d=1.5' if spec_data.get('audio') and not (folder / 'script.json').is_file() else 'apad,loudnorm=I=-14:TP=-1.5'
         run_cmd([
             'ffmpeg', '-v', 'error', '-y',
-            '-i', str(silent_tmp), '-i', str(audio_src),
+            '-i', str(silent_tmp), *ff_in,
             '-map', '0:v', '-map', '1:a',
             '-c:v', 'copy',
-            '-af', 'apad,loudnorm=I=-14:TP=-1.5',
+            '-af', af,
             '-c:a', 'aac', '-b:a', '192k', '-shortest',
             '-movflags', '+faststart', str(out),
         ], cwd=folder)

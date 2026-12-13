@@ -1,0 +1,157 @@
+name: Extract Source PDF Text & Spans
+
+on:
+  push:
+    branches:
+      - notes
+    paths:
+      - 'sources/text_request.txt'
+      - '.github/workflows/extract_text.yml'
+  workflow_dispatch:
+    inputs:
+      book:
+        description: 'Book folder(s) inside sources/6th BOOK_NOTES/ (newline separated, or all)'
+        required: false
+        default: ''
+
+jobs:
+  extract-text:
+    name: Extract Verbatim Text & Layout Spans
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Install poppler-utils & PyMuPDF
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils qpdf
+          python3 -m pip install --quiet pymupdf pdfplumber
+
+      - name: Extract verbatim text and span metadata
+        env:
+          BOOK_IN: ${{ github.event.inputs.book || '' }}
+          PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
+        run: |
+          python3 - << 'EOF'
+          import json, os, subprocess, tempfile
+          from pathlib import Path
+          import fitz
+
+          src_root = Path('sources/6th BOOK_NOTES')
+          book_in = os.environ.get('BOOK_IN', '').strip()
+          if book_in:
+              req_books = [b.strip() for b in book_in.splitlines() if b.strip() and not b.strip().startswith('#')]
+          elif Path('sources/text_request.txt').is_file():
+              req_books = [
+                  b.strip() for b in Path('sources/text_request.txt').read_text(encoding='utf-8').splitlines()
+                  if b.strip() and not b.strip().startswith('#')
+              ]
+          else:
+              req_books = ['all']
+
+          pw = os.environ.get('PDF_PW', '')
+          out_root = Path('extracted_text')
+          out_root.mkdir(parents=True, exist_ok=True)
+
+          if req_books == ['all']:
+              pdfs = sorted(src_root.rglob('*.pdf'))
+          else:
+              pdfs = []
+              for b in req_books:
+                  bdir = src_root / b
+                  assert bdir.is_dir(), f'Book directory not found: {bdir}'
+                  pdfs.extend(sorted(bdir.rglob('*.pdf')))
+
+          with tempfile.TemporaryDirectory() as td:
+              for pdf in pdfs:
+                  rel = pdf.relative_to(src_root)
+                  book_name = rel.parts[0]
+                  ch_stem = pdf.stem
+                  dest_dir = out_root / book_name / ch_stem
+                  dest_dir.mkdir(parents=True, exist_ok=True)
+
+                  doc = fitz.open(str(pdf))
+                  if doc.needs_pass:
+                      if not pw or not doc.authenticate(pw):
+                          raise SystemExit(f'Password failed for {rel}')
+
+                  dec_pdf = Path(td) / f'{book_name}_{ch_stem}.pdf'
+                  if doc.needs_pass:
+                      subprocess.run(['qpdf', f'--password={pw}', '--decrypt', str(pdf), str(dec_pdf)], check=True)
+                  else:
+                      dec_pdf = pdf
+
+                  # 1. pdftotext verbatim outputs (plain + layout)
+                  raw_txt = subprocess.check_output(['pdftotext', '-enc', 'UTF-8', str(dec_pdf), '-']).decode('utf-8', errors='replace')
+                  layout_txt = subprocess.check_output(['pdftotext', '-layout', '-enc', 'UTF-8', str(dec_pdf), '-']).decode('utf-8', errors='replace')
+                  (dest_dir / 'raw.txt').write_text(raw_txt, encoding='utf-8')
+                  (dest_dir / 'layout.txt').write_text(layout_txt, encoding='utf-8')
+
+                  # 2. PyMuPDF structured pages -> lines -> spans (font, flags, size, bbox) + detected tables
+                  pages_data = []
+                  for pidx, page in enumerate(doc):
+                      d = page.get_text('dict', flags=fitz.TEXT_PRESERVE_WHITESPACE)
+                      blocks_out = []
+                      for b in d.get('blocks', []):
+                          if b.get('type') != 0:
+                              continue
+                          lines_out = []
+                          for ln in b.get('lines', []):
+                              spans_out = []
+                              for sp in ln.get('spans', []):
+                                  txt = sp.get('text', '')
+                                  if not txt:
+                                      continue
+                                  spans_out.append({
+                                      'text': txt,
+                                      'font': sp.get('font', ''),
+                                      'size': round(sp.get('size', 0), 2),
+                                      'flags': sp.get('flags', 0),
+                                      'bold': ('Bold' in sp.get('font', '')) or bool(sp.get('flags', 0) & 16),
+                                      'color': sp.get('color', 0),
+                                      'bbox': [round(v, 1) for v in sp.get('bbox', [])],
+                                  })
+                              if spans_out:
+                                  lines_out.append({
+                                      'bbox': [round(v, 1) for v in ln.get('bbox', [])],
+                                      'spans': spans_out,
+                                  })
+                          if lines_out:
+                              blocks_out.append({
+                                  'bbox': [round(v, 1) for v in b.get('bbox', [])],
+                                  'lines': lines_out,
+                              })
+                      tables_out = []
+                      try:
+                          tf = page.find_tables()
+                          for tab in tf.tables:
+                              tables_out.append({
+                                  'bbox': [round(v, 1) for v in tab.bbox],
+                                  'rows': tab.extract(),
+                              })
+                      except Exception:
+                          pass
+                      if blocks_out or tables_out:
+                          pages_data.append({
+                              'page': pidx + 1,
+                              'width': round(page.rect.width, 1),
+                              'height': round(page.rect.height, 1),
+                              'blocks': blocks_out,
+                              'tables': tables_out,
+                          })
+
+                  (dest_dir / 'spans.json').write_text(
+                      json.dumps({'file': str(rel), 'pages': pages_data}, ensure_ascii=False, indent=1),
+                      encoding='utf-8',
+                  )
+                  print(f'Extracted {rel}: {len(pages_data)} non-empty pages, {len(raw_txt)} chars')
+          EOF
+
+      - name: Upload extracted text artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-text-${{ github.run_number }}
+          path: extracted_text/
+          if-no-files-found: error
+          retention-days: 7

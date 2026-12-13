@@ -1,0 +1,219 @@
+{
+ "title": "पाठ-8 शरीर मे गति",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "हमारे शरीर में स्वतः ही अनेक गतियाँ निरंतर होती रहती हैं।",
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "चलना , टहलना , दौड़ना , उड़ना , छलाँग मारना , रेंगना एवं तैरना इत्यादि।"
+    },
+    {
+     "type": "icons",
+     "color": "blue",
+     "items": [
+      { "icon": "walk", "label": "चलना" },
+      { "icon": "stroll", "label": "टहलना" },
+      { "icon": "run", "label": "दौड़ना" },
+      { "icon": "fly", "label": "उड़ना" }
+     ]
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "jump", "label": "छलाँग मारना" },
+      { "icon": "crawl", "label": "रेंगना" },
+      { "icon": "swim", "label": "तैरना" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "हम शरीर के विभिन्न भागों को उसी स्थान से मोड़ अथवा घुमा पाते हैं , जहाँ पर दो हिस्से एक-दूसरे से जुड़े हो।"
+    },
+    {
+     "type": "heading",
+     "text": "उदाहरण के लिए :- कोहनी , कंधा , अथवा गर्दन",
+     "color": "purple"
+    },
+    {
+     "type": "icons",
+     "color": "purple",
+     "items": [
+      { "icon": "elbow", "label": "कोहनी" },
+      { "icon": "shoulder", "label": "कंधा" },
+      { "icon": "neck", "label": "गर्दन" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "संधि :-",
+     "text": "हम शरीर के विभिन्न भागों को उसी स्थान से मोड़ अथवा घुमा पाते हैं , जहां पर दो हिस्सेएक-दूसरे से जुड़े हो इन स्थानों को संधि कहते हैं।",
+     "color": "blue"
+    },
+    {
+     "type": "def",
+     "term": "कंदुक-खल्लिका संधि :-",
+     "text": "सभी दिशाओं में गति करता है।",
+     "color": "orange"
+    },
+    {
+     "type": "text",
+     "text": "घुटना हिंज संधि का एक उदाहरण हैं।"
+    },
+    {
+     "type": "def",
+     "term": "अचल संधि :-",
+     "text": "हमारे सिर की कुछ संधियों में अस्थि हिल नही सकती ऐसे संधियों को अचल संधि कहते हैं।",
+     "color": "red"
+    },
+    {
+     "type": "figure",
+     "svg": "art/joints_types.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 88
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "कंकाल :-",
+     "text": "हमारे शरीर की सभी अस्थियाँ ठीक इसी प्रकार शरीर को एक सुंदर आकृति प्रदान करने के लिए एक ढाँचे का निर्माण करती हैं इस ढाँचे को कंकाल कहते हैं।",
+     "color": "purple"
+    },
+    {
+     "type": "def",
+     "term": "पसली-पिंजर :-",
+     "text": "पसलियाँ वक्ष की अस्थि एवं मेरुदंड से जुड़कर एक बक्से की रचना करती हैं इस शंकुरुपी बक्शे को पसली-पिंजर कहते हैं।",
+     "color": "green"
+    },
+    {
+     "type": "text",
+     "text": "अस्थियाँ एवं उपस्थियाँ संयुक्त रूप से शरीर का कंकाल का निर्माण करते हैं।"
+    },
+    {
+     "type": "figure",
+     "svg": "art/skeleton_ribcage.svg",
+     "caption": "",
+     "color": "purple",
+     "width": 86
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "red",
+     "items": [
+      "गति करने समय पेशियों के संकुचन से अस्थियाँ खिंचती हैं।"
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/muscle_pull.svg",
+     "caption": "",
+     "color": "red",
+     "width": 80
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "हिंज संधि :-",
+     "text": "ऐसी संधि जो केवल आगे और पीछे एक ही दिशा में गति करती है उसे हिंज संधि कहते है।",
+     "color": "blue"
+    },
+    {
+     "type": "figure",
+     "svg": "art/hinge_joint.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 80
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "green",
+     "items": [
+      "**केंचुए** में गति शरीर की पेशियों के बारी-बारी से विस्तरण एवं संकुचन से होती हैं।"
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/earthworm_motion.svg",
+     "caption": "",
+     "color": "green",
+     "width": 82
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "orange",
+     "items": [
+      "**पेशियों** के जोड़े के एकांतर क्रम में सिकुड़ने एवं फैलने से अस्थियाँ गति करती हैं।"
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/muscle_pair.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 82
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "blue",
+     "items": [
+      "मछली के शरीर पर पंख होते हैं जो तैरते समय जल में संतुलन बनाए रखने में एवं दिशा निर्धारण में सहायता करते हैं।"
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/fish_swimming.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 82
+    }
+   ]
+  }
+ ]
+}

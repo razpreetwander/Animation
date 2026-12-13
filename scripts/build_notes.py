@@ -178,7 +178,15 @@ def main() -> int:
     args = ap.parse_args()
     raw_targets = list(args.targets)
     if args.base and args.head and not raw_targets and not args.book:
-        raw_targets = git_changed_files(args.base, args.head)
+        changed = git_changed_files(args.base, args.head)
+        touched_books = []
+        for c in changed:
+            parts = Path(c).parts
+            if len(parts) >= 2 and parts[0] == 'chapters':
+                bdir = str(Path('chapters') / parts[1])
+                if bdir not in touched_books:
+                    touched_books.append(bdir)
+        raw_targets = touched_books or changed
 
     chapters = find_chapters(raw_targets or None, args.book or None)
     if not chapters:

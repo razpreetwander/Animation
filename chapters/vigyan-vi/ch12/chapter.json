@@ -1,0 +1,272 @@
+{
+ "title": "पाठ-12 विद्युत् तथा परिपथ",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "def",
+   "term": "विद्युत :-",
+   "text": "किसी चालक में विद्युत आवेशों के बहाव से उत्पन्न ऊर्जा को विद्युत कहते है।",
+   "color": "red"
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "विद्युत के प्रकार :-",
+     "text": "स्थिर विद्युत आवेश के रूप में होता हैं और इसे अधिक मात्रा में उत्पन्न नही कर सकते है। गतिशील विद्युत का उत्पादन बहुत अधिक मात्रा में किया जा सकता हैं।",
+     "color": "orange"
+    },
+    {
+     "type": "figure",
+     "svg": "art/electric_types.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 78
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "विद्युत सेल:",
+     "color": "blue"
+    },
+    {
+     "type": "def",
+     "term": "घनात्मक :-",
+     "text": "विद्युत सेल में धातु की टॉपी धनात्मक सिरा कहलाता है।",
+     "color": "red"
+    },
+    {
+     "type": "def",
+     "term": "ऋणात्मक :-",
+     "text": "धातु की डिस्क ऋणात्मक सिरा कहलाता है।",
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "**विद्युत-सेल में संचित रासायनिक पदार्थों से सेल विद्युत उत्पन्न करता है।**"
+    },
+    {
+     "type": "figure",
+     "svg": "art/electric_cell.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 78
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "तंतु :-",
+     "text": "प्रकाश उत्सर्जित करने वाले पतले तार को बल्ब का तंतु कहते हैं।",
+     "color": "orange"
+    },
+    {
+     "type": "figure",
+     "svg": "art/bulb_filament.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 76
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "विद्युत् – परिपथ :-",
+     "text": "वह पथ जिसमे इलेक्ट्रॉन एक बिंदु से दूसरे बिंदु तक प्रवाहित हो सके, विद्युत परिपथ कहलाता है।",
+     "color": "purple"
+    },
+    {
+     "type": "heading",
+     "text": "विद्युत परिपथ चार प्रकार के होते है –",
+     "color": "purple"
+    },
+    {
+     "type": "cards",
+     "color": "purple",
+     "items": [
+      {
+       "svg": "art/circuit_open.svg",
+       "text": "**1.खुला परिपथ**"
+      },
+      {
+       "svg": "art/circuit_closed.svg",
+       "text": "**2.बंद परिपथ**"
+      },
+      {
+       "svg": "art/circuit_short.svg",
+       "text": "**3.लघु परिपथ**"
+      },
+      {
+       "svg": "art/circuit_leakage.svg",
+       "text": "**4.लीकेज परिपथ**"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**विद्युत् -परिपथ** विद्युत् -धारा की विद्युत् – सेल के (+) टर्मिनल से ( -) टर्मिनल की ओर होती हैं।"
+    },
+    {
+     "type": "text",
+     "text": "जब बल्ब टर्मिनलों को तार के द्वारा विद्युत् – सेल के टर्मिनलों से जोड़ा जाता है तो बल्ब के तंतु से होकर विद्युत् -धारा प्रवाहित होती है। यह बल्ब को दीप्तिमान करती है।"
+    },
+    {
+     "type": "figure",
+     "svg": "art/current_flow_bulb.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 76
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "विद्युत् – स्विच :-",
+     "text": "विद्युत् -बल्ब को ‘ ऑन ‘ अथवा ‘ ऑफ ‘ करने में विद्युत् – सेल की नोक से स्पर्श कराते अथवा हटाते है।",
+     "color": "green"
+    },
+    {
+     "type": "figure",
+     "svg": "art/electric_switch.svg",
+     "caption": "",
+     "color": "green",
+     "width": 78
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "विद्युत् – चालक :-",
+     "text": "जिन पदार्थों से होकर -धारा प्रवाहित हो सकती है , विद्युत् – चालक कहलाते हैं।",
+     "color": "green"
+    },
+    {
+     "type": "text",
+     "text": "उदाहरण – चांदी, तांबा, एल्युमीनियम आदि ।"
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      {
+       "icon": "silver",
+       "label": "चांदी"
+      },
+      {
+       "icon": "copper",
+       "label": "तांबा"
+      },
+      {
+       "icon": "aluminium",
+       "label": "एल्युमीनियम"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "विद्युत् अचालक :-",
+     "text": "वे पदार्थ जिनमें विद्युत धारा प्रवाहित नहीं होती है, अचालक पदार्थ कहलाते हैं तथा इनमें मुक्त इलेक्ट्रान नहीं (न के बराबर) होते है ।",
+     "color": "red"
+    },
+    {
+     "type": "text",
+     "text": "उदाहरण – **रबर, प्लास्टिक, कांच** आदि ।"
+    },
+    {
+     "type": "icons",
+     "color": "red",
+     "items": [
+      {
+       "icon": "rubber",
+       "label": "रबर"
+      },
+      {
+       "icon": "plastic",
+       "label": "प्लास्टिक"
+      },
+      {
+       "icon": "glass",
+       "label": "कांच"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "विद्युत् – रोधक :-",
+     "text": "जिन पदार्थों से होकर -धारा प्रवाहित नही हो सकती , वे विद्युत् – रोधक कहलाते हैं।",
+     "color": "orange"
+    },
+    {
+     "type": "text",
+     "text": "उदाहरण :- **लकड़ी, रबर, कांच, कागज, वायु** इत्यादि."
+    },
+    {
+     "type": "icons",
+     "color": "orange",
+     "items": [
+      {
+       "icon": "wood",
+       "label": "लकड़ी"
+      },
+      {
+       "icon": "rubber",
+       "label": "रबर"
+      },
+      {
+       "icon": "glass",
+       "label": "कांच"
+      },
+      {
+       "icon": "paper",
+       "label": "कागज"
+      },
+      {
+       "icon": "air",
+       "label": "वायु"
+      }
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/conductor_insulator.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 78
+    }
+   ]
+  }
+ ]
+}

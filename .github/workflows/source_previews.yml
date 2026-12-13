@@ -34,7 +34,8 @@ jobs:
       - name: Convert PDFs to non-blank JPG page images
         env:
           BOOK_IN: ${{ github.event.inputs.book || '' }}
-          DPI_IN: ${{ github.event.inputs.dpi || '135' }}
+          DPI_IN: ${{ github.event.inputs.dpi || '120' }}
+          PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
         run: |
           python3 - << 'EOF'
           import os, subprocess, tempfile
@@ -43,20 +44,29 @@ jobs:
 
           src_root = Path('sources/6th BOOK_NOTES')
           book_in = os.environ.get('BOOK_IN', '').strip()
-          if not book_in and Path('sources/extract_request.txt').is_file():
-              book_in = Path('sources/extract_request.txt').read_text(encoding='utf-8').splitlines()[0].strip()
-          dpi = os.environ.get('DPI_IN', '135').strip() or '135'
+          req_books = []
+          if book_in:
+              req_books = [b.strip() for b in book_in.splitlines() if b.strip() and not b.strip().startswith('#')]
+          elif Path('sources/extract_request.txt').is_file():
+              req_books = [
+                  b.strip() for b in Path('sources/extract_request.txt').read_text(encoding='utf-8').splitlines()
+                  if b.strip() and not b.strip().startswith('#')
+              ]
+          dpi = os.environ.get('DPI_IN', '120').strip() or '120'
+          pw = os.environ.get('PDF_PW', '')
           out_root = Path('source_pages')
           out_root.mkdir(parents=True, exist_ok=True)
 
-          if book_in == 'all':
+          if req_books == ['all']:
               pdfs = sorted(src_root.rglob('*.pdf'))
           else:
-              bdir = src_root / book_in
-              assert bdir.is_dir(), f'Book directory not found: {bdir}'
-              pdfs = sorted(bdir.rglob('*.pdf'))
+              pdfs = []
+              for b in req_books:
+                  bdir = src_root / b
+                  assert bdir.is_dir(), f'Book directory not found: {bdir}'
+                  pdfs.extend(sorted(bdir.rglob('*.pdf')))
 
-          kept, skipped = 0, 0
+          kept, skipped, locked = 0, 0, []
           with tempfile.TemporaryDirectory() as td:
               for pdf in pdfs:
                   rel = pdf.relative_to(src_root)
@@ -67,7 +77,23 @@ jobs:
                   tmp_pref = Path(td) / f'{ch_stem}'
                   for old in Path(td).glob(f'{ch_stem}-*.png'):
                       old.unlink()
-                  subprocess.run(['pdftoppm', '-r', dpi, '-png', str(pdf), str(tmp_pref)], check=True)
+                  cmd_base = ['pdftoppm', '-r', dpi, '-png']
+                  ok = False
+                  attempts = [cmd_base + [str(pdf), str(tmp_pref)]]
+                  if pw:
+                      attempts.extend([
+                          cmd_base + ['-upw', pw, str(pdf), str(tmp_pref)],
+                          cmd_base + ['-opw', pw, str(pdf), str(tmp_pref)],
+                      ])
+                  for cmd in attempts:
+                      res = subprocess.run(cmd, capture_output=True, text=True)
+                      if res.returncode == 0:
+                          ok = True
+                          break
+                  if not ok:
+                      locked.append(str(rel))
+                      print(f'LOCKED/SKIP: {rel}')
+                      continue
                   for pg in sorted(Path(td).glob(f'{ch_stem}-*.png')):
                       im = Image.open(pg).convert('L')
                       st = ImageStat.Stat(im)
@@ -75,9 +101,11 @@ jobs:
                           skipped += 1
                           continue
                       out_jpg = dest_dir / f'{pg.stem.split("-")[-1]}.jpg'
-                      Image.open(pg).convert('RGB').save(out_jpg, quality=92, optimize=True)
+                      Image.open(pg).convert('RGB').save(out_jpg, quality=88, optimize=True)
                       kept += 1
-          print(f'Rendered {len(pdfs)} PDFs -> kept {kept} content pages, skipped {skipped} blank pages')
+          print(f'Rendered {len(pdfs)} PDFs -> kept {kept} content pages, skipped {skipped} blank pages, locked {len(locked)}')
+          if kept == 0 and locked:
+              raise SystemExit(f'No pages could be extracted; {len(locked)} PDFs remain locked.')
           EOF
 
       - name: Upload rendered source page images

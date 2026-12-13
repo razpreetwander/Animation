@@ -1,0 +1,378 @@
+{
+ "title": "The Raven and the Fox",
+ "subtitle": "POORVI · GRADE 6 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "**Unit:** Fables and Folk Tales",
+    "**Form and source:** Poem / fable · Jean de La Fontaine",
+    "**Characters / voice:** Mr Raven and Reynard the Fox",
+    "**Key idea:** Pride, flattery and good judgement."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "1. What the poem teaches",
+   "color": "green"
+  },
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    {
+     "icon": "raven_bird",
+     "label": "Mr Raven"
+    },
+    {
+     "icon": "sly_fox",
+     "label": "Reynard Fox"
+    },
+    {
+     "icon": "cheese_morsel",
+     "label": "Morsel Lost"
+    },
+    {
+     "icon": "wise_mind",
+     "label": "Ignore Flattery"
+    }
+   ]
+  },
+  {
+   "type": "text",
+   "text": "A hungry Fox tricks a Raven by flattering him. This fable in verse shows how pride can make us forget common sense."
+  },
+  {
+   "type": "text",
+   "text": "The lesson is to judge praise carefully and not let vanity overcome common sense. The poem does not say that every compliment is false. It warns against sweet words used to manipulate someone."
+  },
+  {
+   "type": "figure",
+   "svg": "art/flattery_trap.svg",
+   "caption": "How Reynard Tricks Mr Raven",
+   "color": "orange",
+   "width": 86
+  },
+  {
+   "type": "heading",
+   "text": "2. Poem Summary",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Mr Raven sits on a tree branch with a morsel of food in his beak. Reynard the Fox notices it and wants it for himself. Instead of trying to take the food by force, he decides to use the Raven's love of praise."
+  },
+  {
+   "type": "text",
+   "text": "The Fox calls the Raven handsome and admires his feathers. He then suggests that if the Raven sings, the birds will call him their king. Pleased by these flattering words, the Raven forgets that his voice is only a croak and opens his beak to sing. The food falls out."
+  },
+  {
+   "type": "text",
+   "text": "The Fox laughs and explains that the Raven's pride has made him foolish. The Raven hoped to gain admiration but loses his food instead. Through this simple incident, the poem warns us to think carefully about praise and the intentions of the person offering it."
+  },
+  {
+   "type": "def",
+   "term": "KEY IDEA",
+   "text": "",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Think about why someone is praising you before you act on their words."
+  },
+  {
+   "type": "text",
+   "text": "Stanza-wise Explanation Stanza 1 - the situation: Mr Raven is sitting on a tree limb with a morsel in his large beak. Reynard looks up at him. The Fox values the morsel and would make an effort to obtain it. This introduces the Fox's motive before he begins speaking."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 2 - the trap: The Fox speaks admiringly, calls the Raven handsome and praises his feathers. He addresses him as 'Sir', making the praise sound respectful. He then suggests that, if the Raven sings, the birds of the woods will call him King. The praise is designed to make the Raven open his beak."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 3 - the mistake: The Raven does not understand the trick. His delight in the praise makes him forget that his voice is only a croak. He opens his beak in pride. The morsel falls, giving the Fox the opportunity he wanted. The food is lost because of the Raven's response to flattery."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 4 - the lesson: The Fox laughs and tells the Raven to ignore flattering words that make him feel excessively pleased with himself. He says pride is unwise. The lesson is surprising because it comes from the very animal that deceived the Raven. The Raven expected admiration but instead suffers embarrassment and loss."
+  },
+  {
+   "type": "heading",
+   "text": "3. Characters and their motives",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Mr Raven: Has food and therefore something to lose. He enjoys being admired and becomes careless. His mistake is not simply having a rough voice; it is believing exaggerated praise without considering the Fox's motive."
+  },
+  {
+   "type": "text",
+   "text": "Reynard: Clever, observant and manipulative. He identifies the Raven's desire for admiration and exploits it. Calling him 'Sir' and promising kingship are parts of the same plan. His cleverness helps him obtain food, but the method is dishonest."
+  },
+  {
+   "type": "heading",
+   "text": "4. Poetic features",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Rhyming couplets: Adjacent pairs of lines rhyme. Each four-line stanza has the pattern AABB when considered separately. Examples include limb/him and beak/seek. The regular rhyme makes the story easy to remember and narrate."
+  },
+  {
+   "type": "text",
+   "text": "Alliteration: Nearby words begin with the same consonant sound. 'Big beak' repeats /b/. 'Would' and 'woods' repeat /w/. Look for a repeated sound, not merely the same written letter."
+  },
+  {
+   "type": "text",
+   "text": "Personification: The animals talk, offer praise, feel pride and teach lessons like people."
+  },
+  {
+   "type": "text",
+   "text": "Dialogue lets the reader hear the Fox's persuasive words."
+  },
+  {
+   "type": "text",
+   "text": "Irony appears when the promise of glory produces humiliation instead."
+  },
+  {
+   "type": "text",
+   "text": "Tone: The opening is descriptive, the Fox's speech sounds admiring, and the ending is mocking and instructive. The moral is made explicit in the final stanza."
+  },
+  {
+   "type": "heading",
+   "text": "5. Important words",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "Word or phrase | Meaning",
+    "Perched | sat on a branch.",
+    "Limb | a branch of a tree.",
+    "Morsel | a small piece of food.",
+    "Seek | look for.",
+    "Admiring | showing approval or appreciation.",
+    "Croak | a harsh, rough call.",
+    "Pride | an excessively high opinion of oneself in this poem.",
+    "Eyed | looked at with interest or desire.",
+    "Ignore | pay no attention to.",
+    "Word or phrase | Meaning",
+    "Glow | feel pleased or proud in this context.",
+    "Humility | freedom from an exaggerated sense of self-importance."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "6. Writing a strong answer",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Connect an action to its reason: the Fox praises the Raven because he wants the morsel; the Raven opens his beak because he wants to sing after hearing praise. Explain the result as well. In a different ending, clearly show how a changed decision changes the outcome."
+  },
+  {
+   "type": "text",
+   "text": "Model creative answers are labelled and give a different ending from the poem."
+  },
+  {
+   "type": "heading",
+   "text": "Before reading and Let us discuss - pages 13-15",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Before reading I: Both frogs and ravens can be described as croaking. In the poem, the Raven's voice is rough, which makes the Fox's request to sing especially misleading."
+  },
+  {
+   "type": "text",
+   "text": "Before reading II: 2. fox is the animal commonly shown as cunning in these stories."
+  },
+  {
+   "type": "text",
+   "text": "Fill in the blanks:"
+  },
+  {
+   "type": "text",
+   "text": "Stanza 1: (i) bird; (ii) Reynard; (iii) a piece of food."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 2: (i) good-looking; (ii) sing; (iii) woods."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 3: (i) forgot; (ii) sing; (iii) food."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 4: (i) laughed; (ii) wise; (iii) lesson."
+  },
+  {
+   "type": "text",
+   "text": "Word meanings: 1-(iv), 2-(i), 3-(v), 4-(iii), 5-(ii), 6-(vii), 7-(vi)."
+  },
+  {
+   "type": "text",
+   "text": "Picture order: Top-left 2; top-right 4; bottom-left 1; bottom-right 3. First the Raven has the food, then the Fox flatters him, then the food falls, and finally the Fox goes away with it."
+  },
+  {
+   "type": "heading",
+   "text": "Think and reflect; language - pages 16-17",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "II.1(i): A. shiny and beautiful."
+  },
+  {
+   "type": "text",
+   "text": "II.1(ii): According to the Fox's flattering claim, the Raven's singing, added to his handsome appearance, would make the other birds call him King. The claim is a trick, not a reliable judgement of his singing."
+  },
+  {
+   "type": "text",
+   "text": "II.1(iii): 'Sir' sounds respectful and makes the Raven feel important. It helps the Fox gain his trust and encourage him to sing."
+  },
+  {
+   "type": "text",
+   "text": "II.2(i): He opens his beak to sing after being persuaded by the Fox's praise."
+  },
+  {
+   "type": "text",
+   "text": "II.2(ii): foolish."
+  },
+  {
+   "type": "text",
+   "text": "III: The flattering words fill him with pride. He concentrates on being admired and forgets the actual sound of his voice."
+  },
+  {
+   "type": "text",
+   "text": "IV: Reynard praises the Raven's looks and feathers, addresses him politely and says singing would make him King of the birds. This tempts the Raven to prove himself."
+  },
+  {
+   "type": "text",
+   "text": "V: Pride makes the Raven careless and easy to deceive. By opening his beak to display his talent, he loses his food."
+  },
+  {
+   "type": "text",
+   "text": "VI: The Raven expects praise and honour, but receives humiliation and a lesson from the Fox who tricked him."
+  },
+  {
+   "type": "text",
+   "text": "VII - model: I would thank the person politely but think about whether the praise was reasonable. I would not make a foolish decision merely to receive more compliments."
+  },
+  {
+   "type": "text",
+   "text": "Let us learn I - rhymes: Stanza 1: limb/him, beak/seek. Stanza 2: word/bird, sing/King. Stanza 3: joke/croak, pride/eyed. Stanza 4: know/glow, unwise/surprise."
+  },
+  {
+   "type": "text",
+   "text": "II - alliteration: 'would' and 'woods' in the final line of Stanza 2 repeat the /w/ sound. The words need not be immediately next to each other."
+  },
+  {
+   "type": "text",
+   "text": "III - opposites: perched/flew; forgot/remembered; foolish/wise; pride/humility; laughed/cried; ignore/notice; glow/dim. Extra words: happy, silly. Some are opposites in the exercise's context rather than exact opposites in every use."
+  },
+  {
+   "type": "text",
+   "text": "Four model sentences: The bird flew over the field. I remembered my friend's birthday. A wise person listens carefully. We should notice when someone needs help."
+  },
+  {
+   "type": "heading",
+   "text": "Listening, speaking, writing and exploration - pages 18-19",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Listening:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "1. True."
+   ]
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "2. False."
+   ]
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "3. True. The printed transcript calls the bird a crow and says he feels sad after being cheated. He realises that intelligence does not depend on beautiful feathers and warns others not to lose what they have through pride."
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Speaking - model story with a different ending: This is a story about a clever fox named Reynard and Mr Raven. One day, the Raven sat on a branch holding some food. Reynard praised his feathers and asked him to sing. The Raven almost opened his beak, but suddenly noticed the Fox staring at the morsel. He realised what the Fox wanted. He kept his beak closed and flew away with the food. The disappointed Fox learnt that flattery does not always succeed."
+  },
+  {
+   "type": "text",
+   "text": "Writing - model conversation for this changed ending:"
+  },
+  {
+   "type": "text",
+   "text": "Reynard: Good morning, Mr Raven! You seem to be awake so early!"
+  },
+  {
+   "type": "text",
+   "text": "(Mr Raven nods.)"
+  },
+  {
+   "type": "text",
+   "text": "Reynard: What beautiful feathers you have! Surely your voice is just as lovely."
+  },
+  {
+   "type": "text",
+   "text": "(Mr Raven watches him without opening his beak.)"
+  },
+  {
+   "type": "text",
+   "text": "Reynard: Please sing. The birds will call you King!"
+  },
+  {
+   "type": "text",
+   "text": "(Mr Raven notices the Fox looking eagerly at his food. He tightens his grip on it.)"
+  },
+  {
+   "type": "text",
+   "text": "Reynard: Just one little song!"
+  },
+  {
+   "type": "text",
+   "text": "(Mr Raven flies to another tree with the morsel still in his beak.)"
+  },
+  {
+   "type": "text",
+   "text": "Reynard: My flattering words have failed today!"
+  },
+  {
+   "type": "text",
+   "text": "Exploration - puppet activity: Fold or draw a raven and a fox, attach them to sticks and prepare a simple branch prop. Give one student the narrator's role and another the Fox's speech. The Raven's performer uses movements while holding the pretend morsel. Practise the fall of the food and the final moral."
+  },
+  {
+   "type": "text",
+   "text": "Origami means making shapes by folding paper; use the textbook's pictures as the visual guide."
+  },
+  {
+   "type": "heading",
+   "text": "Quick Revision",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Poet: Jean de La Fontaine. Characters: Mr Raven and Reynard the Fox."
+  },
+  {
+   "type": "text",
+   "text": "Setting: woods; the Raven sits on a tree branch with a morsel in his beak. The Fox praises his looks and suggests that singing will make him King. Pride makes the Raven forget his croaking voice and open his beak. The morsel falls. The Fox laughs and explains the lesson. Moral: do not allow flattery and pride to defeat good judgement. Devices: personification, alliteration, dialogue, irony and rhyming couplets. Rhyme pairs: limb/him, beak/seek, word/bird, sing/King, joke/croak, pride/eyed, know/glow, unwise/surprise. Exam reminder: Explain the Fox's motive whenever you discuss his compliments. Distinguish sincere appreciation from praise designed to obtain something."
+  }
+ ]
+}

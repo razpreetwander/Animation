@@ -56,7 +56,7 @@
   {
    "type": "figure",
    "svg": "art/village_tiers.svg",
-   "width": 78,
+   "width": 58,
    "caption": "गाँवों के प्रमुख वर्ग: तमिल और उत्तरी भारत",
    "color": "blue"
   },
@@ -94,9 +94,18 @@
    "type": "icons",
    "color": "orange",
    "items": [
-    { "icon": "iron_plow", "label": "लोहे के औज़ार" },
-    { "icon": "punch_coin", "label": "आहत सिक्के" },
-    { "icon": "nbpw_pot", "label": "उत्तरी काले चमकीले पात्र" }
+    {
+     "icon": "iron_plow",
+     "label": "लोहे के औज़ार"
+    },
+    {
+     "icon": "punch_coin",
+     "label": "आहत सिक्के"
+    },
+    {
+     "icon": "nbpw_pot",
+     "label": "उत्तरी काले चमकीले पात्र"
+    }
    ]
   }
  ]

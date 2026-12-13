@@ -24,9 +24,9 @@ def build() -> None:
     b += '<rect x="80" y="158" width="560" height="10" rx="5" fill="#ea580c"/>'
     b += '<polygon points="342,158 352,72 368,72 378,158" fill="#cbd5e1" stroke="#334155" stroke-width="2.5"/>'
     b += '<path d="M360 36 C374 52 372 68 360 72 C348 68 346 52 360 36 Z" fill="#f59e0b"/>'
-    for bx, t, col in [(155, 'Built in Jan 2019 (New Delhi)', '#ea580c'), (360, 'Amar Chakra &amp; Eternal Flame', '#dc2626'), (565, 'Tribute to Brave Soldiers', '#15803d')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.2" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, 'Built in Jan 2019 (New Delhi)', '#ea580c'), (360, 'Amar Chakra &amp; Eternal Flame', '#dc2626'), (596, 'Tribute to Brave Soldiers', '#15803d')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>'
@@ -39,7 +39,14 @@ def build() -> None:
     for cx, t, sub, col in chakras:
         b2 += f'<rect x="{cx-68}" y="28" width="136" height="130" rx="12" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="68" font-size="12.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="108" font-size="10.2" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 19:
+            b2 += f'<text x="{cx}" y="108" font-size="10.2" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10.2" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10.2" fill="#1e293b" text-anchor="middle">{_l2}</text>'
     save('four_chakras', 660, 186, b2, '')
 
     save('eternal_flame', 120, 120,

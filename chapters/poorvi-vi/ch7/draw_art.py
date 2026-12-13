@@ -22,9 +22,9 @@ def build() -> None:
     # Grand Neem tree
     b += '<rect x="342" y="106" width="36" height="72" fill="#78350f"/>'
     b += '<ellipse cx="360" cy="88" rx="110" ry="44" fill="#16a34a" stroke="#14532d" stroke-width="2.5"/>'
-    for bx, t, col in [(155, 'Ancient Medicinal Tree', '#15803d'), (360, 'Amber &amp; Neem Baba Dialogue', '#0284c7'), (565, 'Leaves, Bark, Seeds &amp; Twigs', '#b45309')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, 'Ancient Medicinal Tree', '#15803d'), (360, 'Amber &amp; Neem Baba Dialogue', '#0284c7'), (596, 'Leaves, Bark, Seeds &amp; Twigs', '#b45309')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#ecfdf5" stroke="#86efac" stroke-width="2"/>'
@@ -37,7 +37,14 @@ def build() -> None:
     for cx, t, sub, col in parts:
         b2 += f'<rect x="{cx-68}" y="28" width="136" height="130" rx="12" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="68" font-size="14" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="108" font-size="10.2" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 19:
+            b2 += f'<text x="{cx}" y="108" font-size="10.2" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10.2" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10.2" fill="#1e293b" text-anchor="middle">{_l2}</text>'
     save('neem_parts', 660, 186, b2, '')
 
     save('neem_leaf', 120, 120,

@@ -23,9 +23,9 @@ def build() -> None:
     b += '<circle cx="360" cy="96" r="16" fill="#ea580c"/>'
     b += '<path d="M360 116 L332 162 H388 Z" fill="#c2410c"/>'
     b += '<ellipse cx="360" cy="172" rx="44" ry="12" fill="#9a3412"/>'
-    for bx, t, col in [(155, 'Asanas: Body Flexibility', '#ea580c'), (360, 'Pranayama &amp; Patanjali', '#15803d'), (565, 'WHO mYoga &amp; 21 June', '#0284c7')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, 'Asanas: Body Flexibility', '#ea580c'), (360, 'Pranayama &amp; Patanjali', '#15803d'), (596, 'WHO mYoga &amp; 21 June', '#0284c7')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>'
@@ -37,7 +37,14 @@ def build() -> None:
     for cx, t, sub, col, bg in pillars:
         b2 += f'<rect x="{cx-92}" y="28" width="184" height="130" rx="12" fill="{bg}" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="66" font-size="13.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="106" font-size="10.8" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 26:
+            b2 += f'<text x="{cx}" y="108" font-size="10.8" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10.8" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10.8" fill="#1e293b" text-anchor="middle">{_l2}</text>'
     save('yoga_triad', 660, 186, b2, '')
 
     save('yoga_pose', 120, 120,

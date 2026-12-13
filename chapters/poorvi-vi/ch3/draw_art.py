@@ -24,9 +24,9 @@ def build() -> None:
     b += '<rect x="270" y="88" width="180" height="92" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>'
     b += '<polygon points="254,90 360,46 466,90" fill="#ea580c" stroke="#9a3412" stroke-width="2"/>'
     b += '<text x="360" y="138" font-size="18" font-weight="700" fill="#dc2626" text-anchor="middle">RAMA! RAMA!</text>'
-    for bx, t, col in [(155, 'Quiet Alert at Night', '#f59e0b'), (360, 'Clever Baby Name Signal', '#dc2626'), (565, 'Kotwal Rama Arrests Thief', '#22c55e')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, 'Quiet Alert at Night', '#f59e0b'), (360, 'Clever Baby Name Signal', '#dc2626'), (596, 'Kotwal Rama Arrests Thief', '#22c55e')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>'
@@ -38,7 +38,14 @@ def build() -> None:
     for i, (cx, t, sub, col, bg) in enumerate(flow):
         b2 += f'<rect x="{cx-92}" y="28" width="184" height="130" rx="12" fill="{bg}" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="66" font-size="13.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="106" font-size="10.8" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 26:
+            b2 += f'<text x="{cx}" y="108" font-size="10.8" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10.8" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10.8" fill="#1e293b" text-anchor="middle">{_l2}</text>'
         if i < 2:
             b2 += f'<line x1="{cx+94}" y1="93" x2="{cx+122}" y2="93" stroke="#334155" stroke-width="3"/>'
     save('rescue_plan', 660, 186, b2, '')

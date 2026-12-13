@@ -14,15 +14,8 @@
    ]
   },
   {
-   "type": "list",
-   "color": "blue",
-   "items": [
-    "T | he National War Memorial honours brave soldiers and keeps their service and sacrifice alive in public memory. The poem asks us to look at the memorial"
-   ]
-  },
-  {
    "type": "text",
-   "text": "with pride, gratitude and respect. Its engraved names, stones and eternal flame remind the speaker that the nation's history includes the lives of individual people who served it."
+   "text": "The National War Memorial honours brave soldiers and keeps their service and sacrifice alive in public memory. The poem asks us to look at the memorial with pride, gratitude and respect. Its engraved names, stones and eternal flame remind the speaker that the nation's history includes the lives of individual people who served it."
   },
   {
    "type": "heading",
@@ -84,7 +77,7 @@
    "svg": "art/four_chakras.svg",
    "caption": "Four Concentric Chakras of National War Memorial",
    "color": "red",
-   "width": 86
+   "width": 64
   },
   {
    "type": "heading",

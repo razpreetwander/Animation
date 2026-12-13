@@ -23,9 +23,9 @@ def build() -> None:
     b += '<ellipse cx="290" cy="152" rx="34" ry="16" fill="#d97706" stroke="#78350f" stroke-width="2.5"/>'
     b += '<circle cx="440" cy="126" r="36" fill="#22c55e" stroke="#15803d" stroke-width="2.5"/>'
     b += '<path d="M560 96 Q586 78 600 96 Q614 78 640 96" fill="none" stroke="#1e293b" stroke-width="3.5" stroke-linecap="round"/>'
-    for bx, t, col in [(155, '1-2. Blue Shell &amp; Straw Nest', '#b45309'), (360, '3. World of Green Leaves', '#15803d'), (565, '4. Boundless Open Sky', '#0284c7')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, '1-2. Blue Shell &amp; Straw Nest', '#b45309'), (360, '3. World of Green Leaves', '#15803d'), (596, '4. Boundless Open Sky', '#0284c7')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="2"/>'
@@ -38,7 +38,14 @@ def build() -> None:
     for i, (cx, t, sub, col) in enumerate(worlds):
         b2 += f'<rect x="{cx-68}" y="28" width="136" height="130" rx="12" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="68" font-size="12" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="108" font-size="10" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 19:
+            b2 += f'<text x="{cx}" y="108" font-size="10" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10" fill="#1e293b" text-anchor="middle">{_l2}</text>'
     save('bird_worlds', 660, 186, b2, '')
 
     save('pale_shell', 120, 120,

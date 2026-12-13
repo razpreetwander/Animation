@@ -32,7 +32,7 @@
    "svg": "art/stupa_temple_parts.svg",
    "caption": "स्तूप और आरंभिक मंदिरों की संरचना",
    "color": "orange",
-   "width": 84
+   "width": 60
   },
   {
    "type": "def",
@@ -73,7 +73,7 @@
    "svg": "art/science_books.svg",
    "caption": "साहित्य, विज्ञान, शून्य और आयुर्वेद",
    "color": "green",
-   "width": 84
+   "width": 60
   },
   {
    "type": "icons",

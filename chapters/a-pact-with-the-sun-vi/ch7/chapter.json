@@ -7,12 +7,30 @@
    "type": "icons",
    "color": "orange",
    "items": [
-    { "icon": "sick_mother", "label": "Sick Mother" },
-    { "icon": "specialist", "label": "Specialist Doctor" },
-    { "icon": "jewellery", "label": "Jewellery Sold" },
-    { "icon": "sunny_room", "label": "Sunny Room" },
-    { "icon": "clouds", "label": "Dark Clouds" },
-    { "icon": "sun_rays", "label": "Sun's Rays" }
+    {
+     "icon": "sick_mother",
+     "label": "Sick Mother"
+    },
+    {
+     "icon": "specialist",
+     "label": "Specialist Doctor"
+    },
+    {
+     "icon": "jewellery",
+     "label": "Jewellery Sold"
+    },
+    {
+     "icon": "sunny_room",
+     "label": "Sunny Room"
+    },
+    {
+     "icon": "clouds",
+     "label": "Dark Clouds"
+    },
+    {
+     "icon": "sun_rays",
+     "label": "Sun's Rays"
+    }
    ]
   },
   {
@@ -30,46 +48,36 @@
    ]
   },
   {
-   "type": "group",
-   "blocks": [
-    {
-     "type": "def",
-     "term": "",
-     "text": "Some people didn't agree with the specialist's advice, but Saeeda's mom didn't listen to them. She moved her bed to a bigger room and planned to sit in the sun for an hour every day. But, for a few days, it was very cloudy and there was no sunlight. Saeeda's mom was very upset and started complaining.",
-     "color": "blue"
-    },
-    {
-     "type": "def",
-     "term": "",
-     "text": "Late one afternoon, Saeeda saw a bit of sunlight. Some people told Saeeda's mom that it was too late and too cold to sit in the sun. Saeeda asked the sun to come the next day, full of warmth and brightness, for her sick mom. The sun agreed because it wanted to help Saeeda's mom.",
-     "color": "orange"
-    },
-    {
-     "type": "figure",
-     "svg": "art/saeeda_pact.svg",
-     "caption": "",
-     "color": "orange",
-     "width": 86
-    }
-   ]
+   "type": "def",
+   "term": "",
+   "text": "Some people didn't agree with the specialist's advice, but Saeeda's mom didn't listen to them. She moved her bed to a bigger room and planned to sit in the sun for an hour every day. But, for a few days, it was very cloudy and there was no sunlight. Saeeda's mom was very upset and started complaining.",
+   "color": "blue"
   },
   {
-   "type": "group",
-   "blocks": [
-    {
-     "type": "def",
-     "term": "",
-     "text": "The next morning, the sun's rays were ready to go to earth early, because they promised Saeeda. But, there were clouds blocking the way. One of the sun rays said, \"I promised Saeeda, so I will push through the clouds and reach her courtyard.\"",
-     "color": "green"
-    },
-    {
-     "type": "figure",
-     "svg": "art/rays_pierce_clouds.svg",
-     "caption": "",
-     "color": "green",
-     "width": 88
-    }
-   ]
+   "type": "def",
+   "term": "",
+   "text": "Late one afternoon, Saeeda saw a bit of sunlight. Some people told Saeeda's mom that it was too late and too cold to sit in the sun. Saeeda asked the sun to come the next day, full of warmth and brightness, for her sick mom. The sun agreed because it wanted to help Saeeda's mom.",
+   "color": "orange"
+  },
+  {
+   "type": "figure",
+   "svg": "art/saeeda_pact.svg",
+   "caption": "",
+   "color": "orange",
+   "width": 64
+  },
+  {
+   "type": "def",
+   "term": "",
+   "text": "The next morning, the sun's rays were ready to go to earth early, because they promised Saeeda. But, there were clouds blocking the way. One of the sun rays said, \"I promised Saeeda, so I will push through the clouds and reach her courtyard.\"",
+   "color": "green"
+  },
+  {
+   "type": "figure",
+   "svg": "art/rays_pierce_clouds.svg",
+   "caption": "",
+   "color": "green",
+   "width": 64
   },
   {
    "type": "def",

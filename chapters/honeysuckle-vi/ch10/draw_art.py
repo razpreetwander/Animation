@@ -52,7 +52,7 @@ def build() -> None:
     for i, (cx, hd, sub, col, bg) in enumerate(cols):
         b2 += f'<rect x="{cx - 94}" y="42" width="188" height="122" rx="12" fill="{bg}" stroke="{col}" stroke-width="2.4"/>'
         b2 += f'<text x="{cx}" y="76" font-size="15.5" font-weight="700" fill="{col}" text-anchor="middle">{hd}</text>'
-        b2 += f'<text x="{cx}" y="114" font-size="11" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        b2 += f'<text x="{cx}" y="114" font-size="9.5" fill="#1e293b" text-anchor="middle">{sub}</text>'
         if i < 2:
             b2 += f'<line x1="{cx + 96}" y1="103" x2="{cx + 124}" y2="103" stroke="#64748b" stroke-width="3"/>'
     save('banyan_duel', 680, 206, b2, '')

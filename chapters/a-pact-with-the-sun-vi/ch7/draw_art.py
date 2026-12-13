@@ -75,9 +75,9 @@ def build_hero() -> None:
     # Green potted plant
     b += '<rect x="588" y="168" width="24" height="24" rx="3" fill="#b45309"/><circle cx="600" cy="154" r="18" fill="#16a34a"/>'
     # Pills
-    b += pill(222, 28, 'Sunbeams Scatter Clouds', 186, '#b85c00', '#b85c00', '#fff6e8', 13)
-    b += pill(434, 28, "Saeeda's Pact with Sun", 180, '#1558b0', '#1558b0', '#eef5ff', 13)
-    b += pill(616, 28, 'Fresh Air & Glow', 148, '#1f7a3a', '#1f7a3a', '#ebfbee', 13)
+    b += pill(224, 28, 'Sunbeams Scatter Clouds', 214, '#b85c00', '#b85c00', '#fff6e8', 12)
+    b += pill(440, 28, "Saeeda's Pact with Sun", 194, '#1558b0', '#1558b0', '#eef5ff', 12)
+    b += pill(622, 28, 'Fresh Air & Glow', 148, '#1f7a3a', '#1f7a3a', '#ebfbee', 12)
     save('hero', 720, 230, b, defs)
 
 

@@ -26,9 +26,9 @@ def build() -> None:
     # Buntee dog
     b += '<ellipse cx="448" cy="146" rx="26" ry="14" fill="#d97706" stroke="#78350f" stroke-width="2"/>'
     b += '<circle cx="426" cy="130" r="11" fill="#d97706"/>'
-    for bx, t, col in [(155, 'Gajaraj the Elephant', '#475569'), (360, 'Shared Food &amp; True Bond', '#db2777'), (565, 'Buntee the Strayed Dog', '#b45309')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, 'Gajaraj the Elephant', '#475569'), (360, 'Shared Food &amp; True Bond', '#db2777'), (596, 'Buntee the Strayed Dog', '#b45309')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#fdf2f8" stroke="#fbcfe8" stroke-width="2"/>'
@@ -40,7 +40,14 @@ def build() -> None:
     for i, (cx, t, sub, col, bg) in enumerate(arc):
         b2 += f'<rect x="{cx-92}" y="28" width="184" height="130" rx="12" fill="{bg}" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="66" font-size="13.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="106" font-size="10.5" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 26:
+            b2 += f'<text x="{cx}" y="108" font-size="10.5" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10.5" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10.5" fill="#1e293b" text-anchor="middle">{_l2}</text>'
         if i < 2:
             b2 += f'<line x1="{cx+94}" y1="93" x2="{cx+122}" y2="93" stroke="#9d174d" stroke-width="3"/>'
     save('friendship_bond', 660, 186, b2, '')

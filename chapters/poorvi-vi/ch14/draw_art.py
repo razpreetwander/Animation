@@ -23,9 +23,9 @@ def build() -> None:
     for kx, ky, col in [(220, 108, '#ef4444'), (360, 88, '#f59e0b'), (520, 114, '#7c3aed')]:
         b += f'<polygon points="{kx},{ky-32} {kx+26},{ky} {kx},{ky+38} {kx-26},{ky}" fill="{col}" stroke="#1e293b" stroke-width="2"/>'
         b += f'<path d="M{kx} {ky+38} Q{kx+16} {ky+62} {kx-8} {ky+88}" fill="none" stroke="#334155" stroke-width="2"/>'
-    for bx, t, col in [(155, 'Coloured Paper Birds', '#dc2626'), (360, 'Imagine Riding the Wind', '#b45309'), (565, 'View Over Park &amp; Roofs', '#6d28d9')]:
-        b += f'<rect x="{bx-94}" y="18" width="188" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
-        b += f'<text x="{bx}" y="38" font-size="11.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
+    for bx, t, col in [(124, 'Coloured Paper Birds', '#dc2626'), (360, 'Imagine Riding the Wind', '#b45309'), (596, 'View Over Park &amp; Roofs', '#6d28d9')]:
+        b += f'<rect x="{bx-104}" y="18" width="208" height="30" rx="15" fill="#ffffff" stroke="{col}" stroke-width="2.2"/>'
+        b += f'<text x="{bx}" y="38" font-size="10.0" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
     save('hero', 720, 230, b, defs)
 
     b2 = '<rect width="660" height="186" rx="12" fill="#f0f9ff" stroke="#7dd3fc" stroke-width="2"/>'
@@ -37,7 +37,14 @@ def build() -> None:
     for cx, t, sub, col, bg in items:
         b2 += f'<rect x="{cx-92}" y="28" width="184" height="130" rx="12" fill="{bg}" stroke="{col}" stroke-width="2.2"/>'
         b2 += f'<text x="{cx}" y="66" font-size="13.5" font-weight="700" fill="{col}" text-anchor="middle">{t}</text>'
-        b2 += f'<text x="{cx}" y="106" font-size="10.8" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        _u = __import__('html').unescape(sub)
+        if len(_u) <= 26:
+            b2 += f'<text x="{cx}" y="108" font-size="10.8" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        else:
+            _w = _u.split(' '); _bi = min(range(1, len(_w)), key=lambda _k: abs(len(' '.join(_w[:_k])) - len(' '.join(_w[_k:]))))
+            _l1 = __import__('html').escape(' '.join(_w[:_bi])); _l2 = __import__('html').escape(' '.join(_w[_bi:]))
+            b2 += f'<text x="{cx}" y="99" font-size="10.8" fill="#1e293b" text-anchor="middle">{_l1}</text>'
+            b2 += f'<text x="{cx}" y="117" font-size="10.8" fill="#1e293b" text-anchor="middle">{_l2}</text>'
     save('kite_imagery', 660, 186, b2, '')
 
     save('diamond_kite', 120, 120,

@@ -5,7 +5,7 @@ Maintained by **razpreetwander** for illustrated Hindi/English Class 6–12 stud
 ## Core Rules
 1. **Follow `skills/hindi-visual-notes/SKILL.md` strictly**:
    - **Never alter even a single character of the source text** (preserve original headings, punctuation like `|` or `:-`, numbering, and spellings). List any source spelling typos separately for the user after generation.
-   - **Never copy-paste extracted PDF text on legacy Hindi fonts (Kruti Dev / Mangal)** — always read page PNGs / visual PDF screenshots first.
+   - **Never copy-paste extracted PDF text on legacy Hindi fonts (Kruti Dev / Mangal)** — always read pre-rendered **`.png`/`.jpg` page images** (NEVER pass raw `.pdf` files directly to `view_file`, because legacy Kruti Dev PDFs can trigger `400 INVALID_MEDIA`; render crisp page images on GitHub Actions using `.github/workflows/source_previews.yml` first!).
    - **Zero emojis** in `chapter.json` (use crisp SVG artwork in `art/` or `skills/hindi-visual-notes/assets/icons/`).
    - Every definition needs an adjacent illustration (`icons`, `figure`, `cards`, `hero.svg`). Every SVG must include `viewBox`, `font-family="P"`, and unique gradient IDs per file.
    - Preserve `@AceYourExaam` branding (`logo_hd.png`, footer, copyright, clickable Instagram/YouTube buttons).

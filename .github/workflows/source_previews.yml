@@ -1,0 +1,83 @@
+name: Extract Source PDF Page Images (PNG/JPG)
+
+on:
+  workflow_dispatch:
+    inputs:
+      book:
+        description: 'Book folder inside sources/6th BOOK_NOTES/ (e.g. पृथ्वी हमारा आवास (VI)) or all'
+        required: true
+        default: 'पृथ्वी हमारा आवास (VI)'
+      dpi:
+        description: 'Render DPI for pdftoppm (default 135)'
+        required: false
+        default: '135'
+
+jobs:
+  extract-pages:
+    name: Render Source PDFs to Images
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Install poppler-utils & Python Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils python3-pil
+
+      - name: Convert PDFs to non-blank JPG page images
+        env:
+          BOOK_IN: ${{ github.event.inputs.book }}
+          DPI_IN: ${{ github.event.inputs.dpi }}
+        run: |
+          python3 - << 'EOF'
+          import os, subprocess, tempfile
+          from pathlib import Path
+          from PIL import Image, ImageStat
+
+          src_root = Path('sources/6th BOOK_NOTES')
+          book_in = os.environ['BOOK_IN'].strip()
+          dpi = os.environ.get('DPI_IN', '135').strip() or '135'
+          out_root = Path('source_pages')
+          out_root.mkdir(parents=True, exist_ok=True)
+
+          if book_in == 'all':
+              pdfs = sorted(src_root.rglob('*.pdf'))
+          else:
+              bdir = src_root / book_in
+              assert bdir.is_dir(), f'Book directory not found: {bdir}'
+              pdfs = sorted(bdir.rglob('*.pdf'))
+
+          kept, skipped = 0, 0
+          with tempfile.TemporaryDirectory() as td:
+              for pdf in pdfs:
+                  rel = pdf.relative_to(src_root)
+                  book_name = rel.parts[0]
+                  ch_stem = pdf.stem
+                  dest_dir = out_root / book_name / ch_stem
+                  dest_dir.mkdir(parents=True, exist_ok=True)
+                  tmp_pref = Path(td) / f'{ch_stem}'
+                  for old in Path(td).glob(f'{ch_stem}-*.png'):
+                      old.unlink()
+                  subprocess.run(['pdftoppm', '-r', dpi, '-png', str(pdf), str(tmp_pref)], check=True)
+                  for pg in sorted(Path(td).glob(f'{ch_stem}-*.png')):
+                      im = Image.open(pg).convert('L')
+                      # Skip completely blank pages (stddev < 2.0)
+                      st = ImageStat.Stat(im)
+                      if st.stddev[0] < 2.0:
+                          skipped += 1
+                          continue
+                      out_jpg = dest_dir / f'{pg.stem.split("-")[-1]}.jpg'
+                      im_rgb = Image.open(pg).convert('RGB')
+                      im_rgb.save(out_jpg, quality=92, optimize=True)
+                      kept += 1
+          print(f'Rendered {len(pdfs)} PDFs -> kept {kept} content pages, skipped {skipped} blank pages')
+          EOF
+
+      - name: Upload rendered source page images
+        uses: actions/upload-artifact@v4
+        with:
+          name: source-pages-${{ github.run_number }}
+          path: source_pages/
+          if-no-files-found: error
+          retention-days: 7

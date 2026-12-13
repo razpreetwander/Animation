@@ -132,7 +132,7 @@ def build_diagrams() -> None:
     for ax in (214, 440):
         b1 += f'<path d="M{ax} 91 H{ax+22}" stroke="#6b3fa0" stroke-width="3.5" stroke-linecap="round"/>'
         b1 += f'<polygon points="{ax+26},91 {ax+17},85 {ax+17},97" fill="#6b3fa0"/>'
-    b1 += pill(340, 184, 'From Research Scientist & Qualified Pilot to Space Shuttle', 418, '#6b3fa0', '#6b3fa0', '#ffffff', 13)
+    b1 += pill(340, 184, 'From Research Scientist & Qualified Pilot to Space Shuttle', 470, '#6b3fa0', '#6b3fa0', '#ffffff', 12.5)
     save('space_mission', 680, 220, b1, defs1)
 
     # 2. astronaut_skills.svg

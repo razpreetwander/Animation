@@ -75,9 +75,9 @@ def build_hero() -> None:
     # Green potted plant
     b += '<rect x="588" y="168" width="24" height="24" rx="3" fill="#b45309"/><circle cx="600" cy="154" r="18" fill="#16a34a"/>'
     # Pills
-    b += pill(210, 28, 'Sunbeams Scatter Clouds', 186, '#b85c00', '#b85c00', '#fff6e8', 13)
-    b += pill(430, 28, "Saeeda's Pact with Sun", 184, '#1558b0', '#1558b0', '#eef5ff', 13)
-    b += pill(615, 28, 'Fresh Air & Glow', 148, '#1f7a3a', '#1f7a3a', '#ebfbee', 13)
+    b += pill(222, 28, 'Sunbeams Scatter Clouds', 186, '#b85c00', '#b85c00', '#fff6e8', 13)
+    b += pill(434, 28, "Saeeda's Pact with Sun", 180, '#1558b0', '#1558b0', '#eef5ff', 13)
+    b += pill(616, 28, 'Fresh Air & Glow', 148, '#1f7a3a', '#1f7a3a', '#ebfbee', 13)
     save('hero', 720, 230, b, defs)
 
 
@@ -104,7 +104,7 @@ def build_diagrams() -> None:
     b2 += '<rect x="164" y="54" width="76" height="58" rx="4" fill="#bae6fd" stroke="#78350f" stroke-width="2.5"/>'
     b2 += '<circle cx="202" cy="76" r="14" fill="#fde047" stroke="#f59e0b" stroke-width="1.5"/>'
     b2 += '<text x="202" y="134" font-size="11" font-weight="700" fill="#b85c00" text-anchor="middle">8 to 9 AM Sun</text>'
-    b2 += pill(140, 22, 'Specialist: Fresh Air &amp; Sun', 210, '#1558b0', '#1558b0', '#ffffff', 11.5)
+    b2 += pill(140, 22, 'Specialist: Fresh Air & Sun', 210, '#1558b0', '#1558b0', '#ffffff', 11.5)
     save('specialist_advice', 280, 150, b2, d2)
 
     # 3. Saeeda pact (figure 640x205)
@@ -139,7 +139,7 @@ def build_diagrams() -> None:
     b4 += pill(496, 56, '"I Promised Saeeda!"', 180, '#1f7a3a', '#1f7a3a', '#ffffff', 12)
     b4 += leader(235, 134, 480, 110, '#b85c00')
     b4 += pill(496, 110, 'Warmth Scatters the Clouds', 216, '#b85c00', '#b85c00', '#fff6e8', 12)
-    b4 += pill(496, 164, 'Mother Heals &amp; Face Glows', 212, '#6b3fa0', '#6b3fa0', '#f6f0ff', 12)
+    b4 += pill(496, 164, 'Mother Heals & Face Glows', 212, '#6b3fa0', '#6b3fa0', '#f6f0ff', 12)
     save('rays_pierce_clouds', 640, 215, b4, d4)
 
 

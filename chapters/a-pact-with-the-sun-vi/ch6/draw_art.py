@@ -131,7 +131,7 @@ def build_diagrams() -> None:
     b3 += '<circle cx="102" cy="84" r="12" fill="#facc15" stroke="#a16207" stroke-width="1.5"/>'
     b3 += '<text x="154" y="88" font-size="11" font-weight="700" fill="#1558b0" text-anchor="middle">Ideas!</text>'
     b3 += '<text x="140" y="136" font-size="11.5" font-weight="700" fill="#b4232c" text-anchor="middle">Cannot tell the future</text>'
-    b3 += pill(140, 22, 'Dreams Block Noise &amp; Aid Ideas', 236, '#1f7a3a', '#1f7a3a', '#ffffff', 11)
+    b3 += pill(140, 22, 'Dreams Block Noise & Aid Ideas', 236, '#1f7a3a', '#1f7a3a', '#ffffff', 11)
     save('dreams_role', 280, 150, b3, d3)
 
     # 4. Sweet world (card 280x150)

@@ -50,7 +50,7 @@ def build() -> None:
     for i, (bx, hd, sub, col, bg) in enumerate(boxes):
         b2 += f'<rect x="{bx - 96}" y="42" width="192" height="122" rx="12" fill="{bg}" stroke="{col}" stroke-width="2.5"/>'
         b2 += f'<text x="{bx}" y="78" font-size="16" font-weight="700" fill="{col}" text-anchor="middle">{hd}</text>'
-        b2 += f'<text x="{bx}" y="116" font-size="12.5" fill="#1e293b" text-anchor="middle">{sub}</text>'
+        b2 += f'<text x="{bx}" y="116" font-size="11" fill="#1e293b" text-anchor="middle">{sub}</text>'
         if i < 2:
             b2 += f'<line x1="{bx + 98}" y1="103" x2="{bx + 122}" y2="103" stroke="#64748b" stroke-width="3"/>'
     save('lucky_shop_trick', 680, 206, b2, '')

@@ -150,7 +150,7 @@ def build_diagrams() -> None:
     ]
     for sx, t1, t2, col, bg in steps:
         b2 += f'<rect x="{sx-94}" y="42" width="188" height="106" rx="14" fill="{bg}" stroke="{col}" stroke-width="2.5"/>'
-        b2 += f'<text x="{sx}" y="82" font-size="16" font-weight="700" fill="{col}" text-anchor="middle">{esc(t1)}</text>'
+        b2 += f'<text x="{sx}" y="82" font-size="14" font-weight="700" fill="{col}" text-anchor="middle">{esc(t1)}</text>'
         b2 += f'<text x="{sx}" y="114" font-size="13" font-weight="500" fill="#1e293b" text-anchor="middle">{esc(t2)}</text>'
     for ax in (212, 438):
         b2 += f'<path d="M{ax} 95 H{ax+24}" stroke="#6b3fa0" stroke-width="3.5" stroke-linecap="round"/>'

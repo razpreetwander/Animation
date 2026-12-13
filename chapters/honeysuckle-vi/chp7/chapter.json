@@ -1,0 +1,62 @@
+{
+ "title": "Vocation",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "On his way to school or even when he's at home, the kid sees three different people - a hawker who sells bracelets, a gardener who works with the soil, and a night watchman. This poem is about these people from the child's point of view. He feels a bit jealous because they seem to have more freedom than he does.",
+     "color": "purple"
+    },
+    {
+     "type": "icons",
+     "color": "purple",
+     "items": [
+      { "icon": "hawker", "label": "hawker" },
+      { "icon": "gardener", "label": "gardener" },
+      { "icon": "watchman", "label": "watchman" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "Every day as he's going to school, he watches the hawker sell his bracelets. The hawker can go down any road he wants and doesn't have a set time to come home. The kid sometimes wishes he could be just like the hawker!",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "",
+     "text": "When he's at his house, he watches the gardener digging the earth and getting his clothes dirty. Nobody tells the gardener to stop digging or to keep his clothes clean. The gardener seems so free that the kid dreams of being a gardener one day.",
+     "color": "green"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "At night, the kid sees the watchman walking back and forth in the street through his bedroom window. Nobody tells the watchman that it's night time and he should be in bed. The kid sometimes wishes he could be the watchman.",
+     "color": "blue"
+    },
+    {
+     "type": "figure",
+     "svg": "art/three_vocations.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 90
+    }
+   ]
+  }
+ ]
+}

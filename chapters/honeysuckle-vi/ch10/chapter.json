@@ -1,0 +1,91 @@
+{
+ "title": "The Banyan Tree",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Part I",
+     "color": "green"
+    },
+    {
+     "type": "def",
+     "term": "I. The Boy's Abode",
+     "text": "The young lad resided with his elder patriarch, his grandfather, in the quaint town of Dehra Dun. Within their home's garden stood a magnificent, ancient banyan tree. The boy took immense pleasure in perching himself in the tree, observing the world from its height. As his grandfather was unable to ascend the tree, it was solely the boy's territory.",
+     "color": "green"
+    },
+    {
+     "type": "def",
+     "term": "II. The Squirrel Companion",
+     "text": "There resided a squirrel, who eventually became the boy's companion after ascertaining the boy possessed neither a catapult nor an airgun. As the boy began to offer bits of cake and biscuit, the squirrel soon began to accept these treats directly from his hand. During springtime, the tree teemed with various bird species, becoming the garden's liveliest spot. The boy built a rough platform in the tree, serving as his refuge for reading during the warm afternoons. Thus, the banyan tree doubled up as the boy's personal library.",
+     "color": "blue"
+    },
+    {
+     "type": "def",
+     "term": "III. The Mongoose and Cobra Encounter",
+     "text": "On days the boy wasn't engrossed in his books, he observed the world below. One such afternoon witnessed a riveting showdown between a mongoose and a cobra.",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Part II",
+     "color": "red"
+    },
+    {
+     "type": "def",
+     "term": "IV. The Confrontation",
+     "text": "On a sweltering afternoon, the narrator spotted a large, dark cobra slithering out from a cactus. Almost simultaneously, a mongoose sprang into view, directly confronting the cobra. They stood poised beneath the banyan tree, ready for a duel of champions.",
+     "color": "red"
+    },
+    {
+     "type": "def",
+     "term": "V. Preparing for the Confrontation",
+     "text": "The cobra, roughly six feet long, faced the three-foot mongoose. As the cobra flaunted its expansive hood, the mongoose fluffed its tail. The boy, along with a myna and a crow, spectated the impending clash.",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "VI. The Battle Commences",
+     "text": "The mongoose faked a move to one side, provoking the cobra to strike. But before the cobra could reach, the agile mongoose sidestepped and retaliated with a bite to the snake's back. The combat continued in similar fashion with the mongoose prevailing each round. During one such clash, the crow, caught in the fray, fell victim to the cobra's venomous bite.",
+     "color": "purple"
+    },
+    {
+     "type": "def",
+     "term": "VII. The Cobra's Demise",
+     "text": "Gradually, the cobra weakened. The mongoose, lifting itself on its short legs, managed to latch onto the snake's snout. The snake made a desperate attempt to resist but eventually succumbed. After its struggle ceased, the mongoose grasped its hood and dragged the lifeless snake into the undergrowth.",
+     "color": "red"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "figure",
+     "svg": "art/banyan_duel.svg",
+     "caption": "",
+     "color": "green",
+     "width": 88
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "squirrel", "label": "Squirrel" },
+      { "icon": "banyan_library", "label": "Tree Library" },
+      { "icon": "cobra", "label": "Cobra" },
+      { "icon": "myna_bird", "label": "Myna & Crow" }
+     ]
+    }
+   ]
+  }
+ ]
+}

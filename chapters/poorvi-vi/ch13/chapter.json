@@ -1,0 +1,415 @@
+{
+ "title": "Hamara Bharat - Incredible India!",
+ "subtitle": "POORVI · GRADE 6 · NCERT · CHAPTER 13 · UNIT 5 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "**Unit:** Culture and Tradition",
+    "**Form and source:** Informational passage / dialogue · Poorvi textbook",
+    "**Characters / voice:** Renu, Bala, Akanksha, Priyaranjan, Chitra and Balamurali",
+    "**Key idea:** Unity in diversity and respect for traditional crafts."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "What this chapter teaches",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "This chapter celebrates Bharat's natural beauty, cultural variety and shared identity. Children from four states introduce local crafts, helping us understand unity in diversity through real examples."
+  },
+  {
+   "type": "def",
+   "term": "Central message:",
+   "text": "Different languages, customs and art forms can exist within one nation. Traditional crafts preserve knowledge, connect generations and show how people use local materials creatively.",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Summary",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "The chapter begins by describing Bharat's natural beauty and rich culture. Rivers, lakes, mountains and forests form part of its wealth, while different languages and traditions give it variety. People share a national bond despite these differences. The passage asks everyone to keep working for the country's prosperity."
+  },
+  {
+   "type": "text",
+   "text": "The next section brings this idea into a classroom through the Ek Bharat, Shreshtha Bharat programme. A teacher and students meet children from different states on a video call. Each child introduces a local craft, showing how learning about art can help people understand one another."
+  },
+  {
+   "type": "text",
+   "text": "Akanksha from Uttarakhand explains Aipan: white rice flour designs made on a geru-red surface during family functions and festivals. Priyaranjan from Odisha describes Dhokra, in which a wax shape inside a clay covering is replaced by melted brass to make a metal figure."
+  },
+  {
+   "type": "text",
+   "text": "Chitra from Kerala describes cleaning, shaping and polishing coconut shells to make useful and decorative objects. Balamurali from Andhra Pradesh explains how Kondapalli toys are carved from soft wood, joined with makku and painted. These toys often show animals, folk stories and village life."
+  },
+  {
+   "type": "text",
+   "text": "Together, the four presentations show how local materials, skills and traditions contribute to India's shared heritage. The chapter's message is unity in diversity: appreciating different regions helps us value both their uniqueness and the bond that connects them."
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "KEY IDEA",
+     "text": "Different regional traditions enrich the shared heritage of Bharat.",
+     "color": "orange"
+    },
+    {
+     "type": "cards",
+     "color": "orange",
+     "items": [
+      {
+       "svg": "art/craft_aipan.svg",
+       "text": "**Aipan** — Uttarakhand"
+      },
+      {
+       "svg": "art/craft_dhokra.svg",
+       "text": "**Dhokra** — Odisha"
+      },
+      {
+       "svg": "art/craft_coconut.svg",
+       "text": "**Coconut shell craft** — Kerala"
+      },
+      {
+       "svg": "art/craft_kondapalli.svg",
+       "text": "**Kondapalli toys** — Andhra Pradesh"
+      }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Connect each craft with its state and material. Images: NCERT Poorvi, pp. 134-135."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Detailed explanation and summary",
+   "color": "purple"
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Bharat: nature, culture and responsibility",
+     "color": "green"
+    },
+    {
+     "type": "text",
+     "text": "The passage describes Bharat as a land of wise and heroic individuals. Its rich and diverse culture has attracted travellers since ancient times. Diversity means that people have different traditions and ways of life; living in unison means that they remain united despite these differences. The phrase unity in diversity combines both ideas."
+    },
+    {
+     "type": "text",
+     "text": "Rivers, lakes, high mountains and green forests are part of the country's natural wealth. Forests support plants, insects, birds and animals. The passage connects these natural and cultural resources with the country's prosperity and global respect. It ends with a responsibility: its inhabitants should keep working hard so that Bharat continues to prosper."
+    },
+    {
+     "type": "figure",
+     "svg": "art/bharat_unity_scene.svg",
+     "caption": "",
+     "color": "green",
+     "width": 86
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "A classroom meets the country",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "A teacher and students gather in a large hall for the Ek Bharat, Shreshtha Bharat programme. When the teacher asks about its purpose, Renu explains that everyone belongs to one nation and shares that bond. Bala notices that a video has begun. Small windows on the screen show smiling children from different states, each ready to share an art form."
+  },
+  {
+   "type": "text",
+   "text": "The scene changes an abstract idea into a friendly exchange. The children do not merely name their states; they explain what their communities make and how. Their different greetings also suggest linguistic variety within a shared conversation."
+  },
+  {
+   "type": "heading",
+   "text": "Aipan: Uttarakhand",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Akanksha explains Aipan, a folk art made during family functions and festivals. Women in the family draw designs using white rice flour paste on a brick-red surface coloured with geru. Aipan appears on the floors and walls of puja rooms and outside the main entrance of a home."
+  },
+  {
+   "type": "text",
+   "text": "Its designs are both beautiful and mathematical. Repeated patterns and shapes come from cultural traditions and observations of nature. The white designs stand out against the red background, giving the craft a recognisable appearance. The reading spells the child's name Aakansha, while the exercise uses Akanksha; these notes follow the exercise spelling."
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Dhokra: Odisha",
+     "color": "orange"
+    },
+    {
+     "type": "text",
+     "text": "Priyaranjan describes his tribe's metal craft, which the passage calls 4000 years old. A clay figure is made, dried and covered with wax. Fine details are carved into the wax. The figure is covered with another layer of clay and heated. The wax melts and leaves through small openings, creating a space inside the clay covering."
+    },
+    {
+     "type": "text",
+     "text": "Melted brass scrap is poured into that space and takes the shape previously occupied by the wax. The outer clay covering is removed and the metal figure is finished. This explains the principle of lost-wax casting: wax provides a detailed temporary shape that is replaced by metal. Remember that the final object is metal, not wax or clay."
+    },
+    {
+     "type": "figure",
+     "svg": "art/dhokra_process.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 88
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Coconut shell craft: Kerala",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Chitra explains how a brown coconut shell becomes a useful or decorative object. The inside and outside are cleaned, then smoothed with sandpaper or a machine. The shell is given the desired shape, and a base is fixed underneath to make it stable. Wood polish gives it a shine."
+  },
+  {
+   "type": "text",
+   "text": "Craftspeople make bowls, jewellery and other household items from shells. The chapter describes this as a biodegradable craft. A more precise meaning of biodegradable is able to break down through natural biological processes. Turning a shell into an object also shows the creative reuse of a natural material."
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Kondapalli toys: Andhra Pradesh",
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Balamurali comes from Kondapalli village and describes its 400-year-old toy-making tradition. Soft wood is taken from nearby hills. Each part of a toy is carved separately, then joined with makku, a paste made from tamarind seed powder and sawdust. Details are added and the toy is finished."
+    },
+    {
+     "type": "text",
+     "text": "Oil colours, watercolours, vegetable dyes or enamel paints are used for colouring. The toys show folk stories, animals, birds, bullock carts and rural life. They preserve scenes from the community's surroundings and imagination. Do not confuse makku with paint: it joins the pieces before colouring."
+    },
+    {
+     "type": "figure",
+     "svg": "art/kondapalli_coconut_process.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 88
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Four crafts at a glance",
+     "color": "purple"
+    },
+    {
+     "type": "list",
+     "color": "purple",
+     "items": [
+      "**Child | State | Art form | Main materials and method**",
+      "**Akanksha** | Uttarakhand | Aipan | White rice flour paste on a geru-red surface; patterned drawing.",
+      "**Priyaranjan** | Odisha | Dhokra | Clay, wax, brass scrap and fire; metal casting.",
+      "**Chitra** | Kerala | Coconut shell craft | Coconut shell, sandpaper or a machine, a base and wood polish; cleaning, shaping and polishing.",
+      "**Balamurali** | Andhra Pradesh | Kondapalli toys | Soft wood, makku and colours; carving, joining and painting."
+     ]
+    },
+    {
+     "type": "icons",
+     "color": "purple",
+     "items": [
+      {
+       "icon": "aipan_icon",
+       "label": "Aipan (Uttarakhand)"
+      },
+      {
+       "icon": "dhokra_icon",
+       "label": "Dhokra (Odisha)"
+      },
+      {
+       "icon": "coconut_icon",
+       "label": "Coconut shell craft (Kerala)"
+      },
+      {
+       "icon": "kondapalli_icon",
+       "label": "Kondapalli toys (Andhra Pradesh)"
+      }
+     ]
+    },
+    {
+     "type": "def",
+     "term": "Exam reminder:",
+     "text": "Link each child with the correct state and craft. Aipan is a drawing tradition, Dhokra is metal casting, coconut craft shapes shells, and Kondapalli toys are carved from wood.",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Important words and vocabulary",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "**Word or phrase — Meaning**",
+    "**Diverse:** Showing many different kinds.",
+    "**Unison:** Acting or living together in harmony.",
+    "**Inhabitants:** People who live in a place.",
+    "**Prosper:** Grow, develop and do well.",
+    "**Folk art:** Traditional art associated with a community.",
+    "**Geru:** Red clay used as a colour.",
+    "**Scrap:** Small unwanted or leftover pieces of material.",
+    "**Carve:** Cut or shape a material to make an object or design.",
+    "**Stable:** Firmly supported and unlikely to tip or move.",
+    "**Biodegradable:** Able to break down naturally through biological processes.",
+    "**Tamarind:** A fruit with a sour edible pulp.",
+    "**Sawdust:** Fine particles produced when wood is cut.",
+    "**Dyes:** Substances used to give materials colour.",
+    "**Enamel paint:** Paint that forms a hard protective coating.",
+    "**Makku:** The tamarind-seed-powder and sawdust paste used to join Kondapalli toy parts.",
+    "**Mutual understanding:** Understanding and respect shared by people or groups."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Let us discuss: Bharat",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "1. What has Bharat always been known for?",
+   "text": "Bharat has always been known as a land of wise and heroic individuals. The opening passage also highlights its rich and diverse culture.",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "2. What is attractive about Bharat?",
+   "text": "Its rich and diverse culture is attractive and has drawn travellers since ancient times. Its rivers, lakes, mountains and green forests also make it beautiful.",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "3. What is special about the fact that the people live here in unison?",
+   "text": "People remain united even though their languages, traditions and ways of life differ. This presents unity in diversity to the world.",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "4. What geographical features does the passage mention?",
+   "text": "The passage mentions rivers, lakes, high mountains and green forests.",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "5. What is the advice given to everyone?",
+   "text": "Everyone should continue working hard and help Bharat prosper. The advice makes the country's progress a shared responsibility.",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "Before reading: Kalakritiyon ka Bharat",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "**Our country is beautiful and every state has its own uniqueness. The words given below are part of our identity. Complete these words with the correct vowels (A, E, I, O, U).**",
+    "1. We like to decorate our homes with our f _ _ l k _ _ r t.",
+    "2. Our c _ _ l t _ _ r e consists of our ideas, customs, traditions, values, arts, and languages.",
+    "3. All of us celebrate our f _ _ s t _ _ v _ _ l s together.",
+    "4. We tell stories to our children to teach them about our c _ _ l t _ _ r e, h _ _ s t _ _ r y, and l _ _ g _ _ n d s.",
+    "5. We have our own l _ _ n g _ _ a g _ _ s to talk to each other.",
+    "**Answers:**",
+    "1. folk art;",
+    "2. culture;",
+    "3. festivals;",
+    "4. culture, history, legends;",
+    "5. languages."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Let us discuss: the programme and crafts",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "1. What is the Ek Bharat, Shreshtha Bharat programme all about?",
+   "text": "It helps people recognise their shared national identity and appreciate the cultures of different states. Renu explains that belonging to one nation is the bond everyone shares.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "2. Why is this programme being conducted?",
+   "text": "It is being conducted so that children can learn about other regions and understand unity in diversity. Sharing art forms encourages respect and friendship across states.",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "**On the basis of what the speakers said about the art forms, complete the table given below. Headings: Name of the child, State, Art form, Things needed.**",
+    "**Name of the child | State | Art form | Things needed**",
+    "Akanksha | Uttarakhand | Aipan | White rice flour paste and geru for the brick-red surface.",
+    "Priyaranjan | Odisha | Dhokra | Clay, brass scrap, wax and fire.",
+    "Chitra | Kerala | Coconut shell craft | Brown coconut shell, sandpaper or a machine, base and wood polish.",
+    "Balamurali | Andhra Pradesh | Kondapalli | Soft wood, makku made with tamarind seed powder and sawdust, and colours."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Let us think and reflect",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "**I. Fill in the blanks to complete the following sentences.**",
+    "1. The designs for Aipan are taken from _________________________ and _________________________.",
+    "2. Dhokra metal craft is very old because it is _________________________ old.",
+    "3. A base is needed for coconut shell craft to make it _________________________.",
+    "4. Soft wood, _________________________ and colours are used to make Kondapalli toys.",
+    "**Answers:**",
+    "1. cultural traditions; observations of nature. 2. 4000 years.",
+    "3. stable.",
+    "4. makku."
+   ]
+  },
+  {
+   "type": "def",
+   "term": "II. Why does Akanksha's family make Aipan?",
+   "text": "Her family makes Aipan for family functions and festivals. It decorates important parts of the home and continues a cultural tradition passed on within the family.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "III. In Dhokra, why does wax come out of the small openings?",
+   "text": "The figure is heated in a fire, so the wax melts and flows out through the openings in the clay covering. The empty space is then filled with melted brass.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "IV. What is common in the toys made in Balamurali's village and coconut shell craft in Kerala?",
+   "text": "Both use natural materials to make attractive objects: soft wood for the toys and coconut shells for the Kerala craft. Both require skill in shaping and finishing. They show how local resources become useful or decorative works of art.",
+   "color": "purple"
+  }
+ ]
+}

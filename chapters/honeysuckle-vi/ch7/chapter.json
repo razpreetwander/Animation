@@ -1,0 +1,83 @@
+{
+ "title": "Fair Play",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Part I",
+     "color": "orange"
+    },
+    {
+     "type": "text",
+     "text": "Jumman Shaikh and Algu Chowdhry were close friends who were held in high regard in their village. Jumman had an elderly aunt who owned some property, which she transferred to him on the condition that she could live with him and he would take care of her. This arrangement worked well for two years, but then things started to change. Jumman and his family became less kind to the old aunt, and the small amount of food they gave her was given grudgingly. Eventually, the aunt couldn't bear it any longer and asked Jumman to provide her with a monthly stipend so she could manage her own kitchen. Jumman declined, insisting that his wife was the best person to manage their home. Frustrated, the aunt decided to take the matter to the village council, or Panchayat."
+    },
+    {
+     "type": "text",
+     "text": "The elderly aunt approached villagers with her issue. Some sympathised with her, some laughed, and others advised her to make amends with Jumman and his wife. Eventually, she spoke to Algu Chowdhry, who hesitated as he didn't want to oppose his good friend, Jumman. However, the aunt challenged him, asking if it was right to stay silent when justice was at stake."
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Part II",
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "The Panchayat gathered under an ancient banyan tree. Jumman suggested that his aunt should choose the Panch, and he would respect her decision. She nominated Algu Chowdhry, much to Jumman's delight as he believed his friend would side with him. However, Algu shocked everyone by ruling in favour of the old lady. The aunt remarked that God lives in the hearts of those who are just and fair. However, Jumman was furious and their friendship ended because of the verdict."
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Part III",
+     "color": "green"
+    },
+    {
+     "type": "text",
+     "text": "A few days later, Algu found himself in a predicament. He had sold his bullock to Samjhu Sahu, who promised to pay for it after a month. Unfortunately, the bullock passed away before the payment was due, and Sahu refused to pay. The issue was once again brought before the Panchayat."
+    },
+    {
+     "type": "text",
+     "text": "This time, Sahu suggested Jumman as Panch. Algu was worried, knowing that Jumman still held a grudge against him, but he agreed to the proposal. To his surprise, Jumman, despite his thirst for revenge, upheld justice and ruled in Algu's favour. Algu was ecstatic and declared it a triumph of justice and the Panchayat, repeating the saying that God resides in the hearts of the fair and just."
+    },
+    {
+     "type": "text",
+     "text": "Overcome with emotion, the two friends hugged each other and cried. Their tears washed away the misunderstanding between them, restoring their broken friendship."
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "figure",
+     "svg": "art/panchayat_verdicts.svg",
+     "caption": "",
+     "color": "green",
+     "width": 88
+    },
+    {
+     "type": "icons",
+     "color": "blue",
+     "items": [
+      { "icon": "banyan_tree", "label": "Banyan Tree" },
+      { "icon": "justice_scales", "label": "Panchayat" },
+      { "icon": "bullock_cart", "label": "Bullock" },
+      { "icon": "friendship_hug", "label": "Friendship" }
+     ]
+    }
+   ]
+  }
+ ]
+}

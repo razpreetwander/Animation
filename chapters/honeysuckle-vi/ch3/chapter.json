@@ -1,0 +1,90 @@
+{
+ "title": "Taro's Reward",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "orange",
+     "items": [
+      "Once upon a time, a young lumberjack named Taro lived with his elderly parents on a solitary hillside. His earnings from cutting wood were minimal, which saddened him as he desired to provide a more comfortable life for his parents. During a particularly cold day, Taro's father expressed his wish for a cup of sake, a traditional Japanese drink.",
+      "This request saddened Taro even more, as sake was quite expensive. However, the next day he rose earlier than usual and headed into the forest to work. He chopped wood for a lengthy period. Despite his parched mouth and intense thirst, he persisted with his work."
+     ]
+    },
+    {
+     "type": "icons",
+     "color": "orange",
+     "items": [
+      { "icon": "hut", "label": "Solitary Hillside" },
+      { "icon": "axe", "label": "Cutting Wood" },
+      { "icon": "cup", "label": "Cup of Sake" },
+      { "icon": "forest", "label": "Forest" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "blue",
+     "items": [
+      "Suddenly, Taro heard the sound of water flowing nearby. He was surprised as he hadn't noticed a water source in that area before. Overcome by thirst, he ran towards the sound and discovered a small, beautiful waterfall. When he took a sip of the liquid, he was astounded to find it was not water, but sake. He quickly filled his pitcher with the delicious drink and hurried home.",
+      "His father was overjoyed with the beverage. Just a single sip stopped his shivering, and he started to dance out of happiness. A villager visited their home that day, and they shared the sake with her. Taro shared the tale of the magical waterfall, and soon the news spread throughout the village. The villagers visited Taro's home, and in no time, the pitcher was empty."
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/sake_waterfall.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 86
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "red",
+     "items": [
+      "The following morning, before Taro could even get there, all the villagers had already visited the magical waterfall. However, their excitement turned to anger when they tasted the liquid - it was just cold water. They believed Taro had tricked them and wanted to punish him. Taro managed to hide in the forest until their anger subsided. After they left, Taro tasted the liquid himself and found it to be the same delicious sake. It became clear that the magical waterfall gifted sake only to Taro, while it offered only water to others. It seemed as though a divine force was rewarding Taro for his dutiful nature as a son."
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/sake_vs_water.svg",
+     "caption": "",
+     "color": "red",
+     "width": 86
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "green",
+     "items": [
+      "The tale of Taro and his magical waterfall eventually reached the emperor, who summoned Taro and awarded him twenty pieces of gold. The emperor also named the city's most stunning fountain after Taro as a means to encourage all children to respect and care for their parents."
+     ]
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "pitcher", "label": "Pitcher" },
+      { "icon": "gold_coins", "label": "Twenty Pieces of Gold" },
+      { "icon": "fountain", "label": "Fountain Named After Taro" }
+     ]
+    }
+   ]
+  }
+ ]
+}

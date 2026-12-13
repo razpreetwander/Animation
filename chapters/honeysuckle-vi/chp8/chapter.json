@@ -1,0 +1,68 @@
+{
+ "title": "What if",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "Sometimes, our minds get crowded with worries and uncertainties, and we start imagining negative scenarios. This poem speaks about those moments of apprehension.",
+     "color": "purple"
+    },
+    {
+     "type": "def",
+     "term": "",
+     "text": "\"One night, I was lying in bed with lots of thoughts spinning in my head. I started to wonder - what if I can't answer any questions at school? What if they won't let me swim in the pool and they tease me? Maybe, someone could put something bad in my drink. What if I start crying a lot, get really sick, and even die? What if I don't pass my test?",
+     "color": "blue"
+    },
+    {
+     "type": "icons",
+     "color": "blue",
+     "items": [
+      { "icon": "school_test", "label": "test" },
+      { "icon": "pool", "label": "pool" },
+      { "icon": "drink", "label": "drink" },
+      { "icon": "tears", "label": "crying" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "figure",
+     "svg": "art/whatif_spiral.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 90
+    },
+    {
+     "type": "def",
+     "term": "",
+     "text": "And then I thought of even more scary things. What if I grow green hair on my chest and everyone thinks I'm weird? What if I get hit by lightning? Instead of growing taller, what if I start getting shorter? What if a strong wind breaks my kite?",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "",
+     "text": "What if there's a war, or my parents decide they don't want to be married anymore? All these worrying thoughts keep growing in my mind and it makes me feel really upset.\"",
+     "color": "red"
+    },
+    {
+     "type": "icons",
+     "color": "red",
+     "items": [
+      { "icon": "lightning", "label": "lightning" },
+      { "icon": "kite_wind", "label": "kite" },
+      { "icon": "height_ruler", "label": "shorter" },
+      { "icon": "night_bed", "label": "bed" }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "title": "An Indian American Woman in Space: Kalpana Chawla",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "blue",
+     "items": [
+      "Kalpana Chawla was born in Karnal, Haryana, India, but she later became a U.S. citizen following her marriage to Jean-Pierre Harrison, an American flight instructor. This led to her being recognized as an Indian-American. She finished her school education at Tagore School in Karnal and then pursued engineering. After that, she moved to the U.S. to obtain her master's degree and eventually earned her Ph.D. in aerospace engineering."
+     ]
+    },
+    {
+     "type": "icons",
+     "color": "blue",
+     "items": [
+      { "icon": "school", "label": "Tagore School, Karnal" },
+      { "icon": "degree", "label": "Ph.D. Aerospace" },
+      { "icon": "pilot", "label": "Qualified Pilot" },
+      { "icon": "astronaut", "label": "NASA Astronaut" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "purple",
+     "items": [
+      "Once she became a qualified pilot, she was inspired to apply for NASA's space shuttle program. Initially, she worked as a research scientist and in 1994, she was chosen by NASA to be trained as an astronaut. This accomplishment made her the first Indian-American woman astronaut.",
+      "Chawla's inaugural mission in space lasted for 15 days, 16 hours, and 34 minutes. The team consisted of astronauts from different nationalities, including a Japanese and a Ukrainian astronaut. They conducted various experiments costing approximately 56 million dollars."
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/space_mission.svg",
+     "caption": "",
+     "color": "purple",
+     "width": 86
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "list",
+     "color": "red",
+     "items": [
+      "The devastating news of the Columbia disaster sent shockwaves of disbelief across the world. Unfortunately, it was confirmed that Kalpana Chawla, along with the other crew members on the space shuttle, had perished."
+     ]
+    },
+    {
+     "type": "list",
+     "color": "orange",
+     "items": [
+      "A journalist penned that Kalpana Chawla was a true hero. In his view, an astronaut is an exceptionally skilled individual who must possess knowledge ranging from biology to astrophysics to aeronautical engineering. They must have a comprehensive understanding of many disciplines."
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/astronaut_skills.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 84
+    }
+   ]
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "Kalpana Chawla once shared that anyone could turn a dream into reality. She believed that it required courage and dedication to achieve this goal."
+   ]
+  }
+ ]
+}

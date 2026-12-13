@@ -1,0 +1,81 @@
+{
+ "title": "Who I Am",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story tells us that even though every person in the world is unique, we all have our own special qualities that make us interesting. The author illustrates this by describing six different individuals."
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "Radha",
+     "text": "Radha loves to climb trees, it's her favourite hobby. Even though her mom usually tells her not to, one day she joined Radha up in a mango tree right outside their home. They chatted and enjoyed unripe mangoes together. Radha feels on top of the world when she's up in a tree.",
+     "color": "green"
+    },
+    {
+     "type": "def",
+     "term": "Nasir",
+     "text": "Nasir's family grows cotton in their village, and his father spends a lot on seeds each year. Nasir remembers his grandfather telling him that he used to collect seeds from his own plants to grow new ones, something that doesn't work nowadays. Nasir is curious to find out why this is, and he wants to learn how to save seeds, so his family won't have to buy new ones every year.",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "Rohit",
+     "text": "Rohit has a passion for travel. If he could, he would journey all around the world. He dreams of seeing the mountains in New Zealand and the Amazon river in South America. He also wants to relax on the beaches of Lakshadweep and visit the Konark Temple in Orissa. The historical city of Beijing in China and the Pyramids of Egypt are also on his travel wish-list.",
+     "color": "blue"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "Serbjit",
+     "text": "Serbjit often feels frustrated because people tend to distrust him. His teacher doesn't believe him when he says he couldn't do his homework because Ravi had borrowed his book. His parents blame him for fights, even when it's his younger brother who started it. This lack of trust upsets him, and he has to work hard to manage his anger.",
+     "color": "red"
+    },
+    {
+     "type": "def",
+     "term": "Dolma",
+     "text": "Dolma is a girl with big dreams. She wants to serve her country by becoming the Prime Minister. She believes she has the leadership qualities necessary for the job. Her classmates often turn to her with their problems, and her teachers trust her with school responsibilities. As Prime Minister, she wants to make life better for everyone.",
+     "color": "purple"
+    },
+    {
+     "type": "def",
+     "term": "Peter",
+     "text": "Peter looks forward to the second Sunday of every month. That's when his dad takes the family out for a fun day. They go to the movies, where Peter enjoys munching on peanuts. After the movie, they have ice cream. On these days, everyone is in high spirits, feeling fortunate to be part of such a joyful family.",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "figure",
+     "svg": "art/six_qualities.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 88
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "mango_tree", "label": "Radha" },
+      { "icon": "cotton_seed", "label": "Nasir" },
+      { "icon": "globe_travel", "label": "Rohit" },
+      { "icon": "anger_calm", "label": "Serbjit" },
+      { "icon": "leadership", "label": "Dolma" },
+      { "icon": "cinema_icecream", "label": "Peter" }
+     ]
+    }
+   ]
+  }
+ ]
+}

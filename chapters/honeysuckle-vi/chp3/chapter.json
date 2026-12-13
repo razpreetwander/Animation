@@ -1,0 +1,63 @@
+{
+ "title": "The Quarrel",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "The poet had a disagreement with his brother over something minor. The issue was so insignificant that he can't even remember what it was about now. One thing led to another, and both of them felt they were in the right. What started as a small argument had grown into something bigger, leading to feelings of resentment. The afternoon became very tense and uncomfortable for them both.",
+     "color": "red"
+    },
+    {
+     "type": "icons",
+     "color": "red",
+     "items": [
+      { "icon": "small_spark", "label": "minor" },
+      { "icon": "argument", "label": "argument" },
+      { "icon": "resentment", "label": "resentment" },
+      { "icon": "tense_afternoon", "label": "afternoon" }
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/quarrel_arc.svg",
+     "caption": "",
+     "color": "purple",
+     "width": 90
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "Then, out of the blue, the poet's brother gave him a friendly pat on the back. He admitted that they couldn't continue to behave this way for a long time, as it would make the night very difficult to bear. He took the blame and said that he was the one who made the mistake. At this moment, the poet realized that his brother was correct, and it was actually he who was in the wrong.",
+     "color": "green"
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "friendly_pat", "label": "friendly pat" },
+      { "icon": "night_sky", "label": "night" },
+      { "icon": "mistake_admit", "label": "mistake" },
+      { "icon": "brotherhood", "label": "brother" }
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/afternoon_vs_evening.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 90
+    }
+   ]
+  }
+ ]
+}

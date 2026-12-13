@@ -1,0 +1,67 @@
+{
+ "title": "Where Do All the Teachers Go",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "The young poet is curious about his teachers' lives. He finds it hard to believe that his teachers could be just regular people living mundane lives like everyone else. So, he wonders what happens to them at 4 o'clock when school is over. Do they reside in ordinary homes, performing simple tasks such as cleaning and washing?",
+     "color": "blue"
+    },
+    {
+     "type": "icons",
+     "color": "blue",
+     "items": [
+      { "icon": "school_clock", "label": "4 o'clock" },
+      { "icon": "ordinary_home", "label": "ordinary homes" },
+      { "icon": "cleaning", "label": "cleaning" },
+      { "icon": "washing", "label": "washing" }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "The young poet is curious if his teachers were also once ordinary children who misbehaved, as children often do. He wonders if they ever struggled with spellings and received punishments for their mistakes.",
+     "color": "orange"
+    },
+    {
+     "type": "figure",
+     "svg": "art/teacher_questions.svg",
+     "caption": "",
+     "color": "purple",
+     "width": 90
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "His teachers seem so flawless. The child contemplates if these teachers ever misplaced their books like he does, or wore clothes that weren't clean, like some kids do. He plans to trail one of his teachers home one day when they leave school, to discover the reality. Afterward, he'll pen it down in a poem that the teachers can then read to the other students in class.",
+     "color": "green"
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "books", "label": "books" },
+      { "icon": "clothes", "label": "clothes" },
+      { "icon": "footprints", "label": "trail" },
+      { "icon": "poem_pen", "label": "poem" }
+     ]
+    }
+   ]
+  }
+ ]
+}

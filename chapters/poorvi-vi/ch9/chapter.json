@@ -1,0 +1,532 @@
+{
+ "title": "Spices that Heal Us",
+ "subtitle": "POORVI · GRADE 6 · NCERT · CHAPTER 9 · UNIT 3 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "**Unit:** Nurturing Nature",
+    "**Form and source:** Letter · A letter from Daadi",
+    "**Characters / voice:** Daadi, Vikram and Vaibhavi",
+    "**Key idea:** Kitchen spices and knowledge shared across generations."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "1. Central idea and form",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "In a warm letter, Daadi introduces her grandchildren to kitchen spices and the traditional uses she learnt from her grandmother. The lesson connects familiar plants with family affection and shared knowledge."
+  },
+  {
+   "type": "text",
+   "text": "This is an affectionate family letter. It begins with a greeting and concern for the children, develops through examples of spices, and ends with love, blessings and advice. The reading activities ask us to understand **what the letter says**. The health uses summarised below are the traditional uses and claims described in the textbook, rather than personal treatment instructions."
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "2. Summary",
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "Daadi writes an affectionate letter to her grandchildren, Vikram and Vaibhavi. She is glad that they are feeling better and asks them to remember the knowledge she has shared. She learnt these kitchen traditions from her own grandmother and now wants the children to learn about the spices around them."
+    },
+    {
+     "type": "text",
+     "text": "She begins with haldi and methi, then describes jeera and heeng. In her account, these spices have uses connected with digestion, energy and other everyday health concerns. Her examples make the letter feel personal, especially when she recalls caring for the children when they were babies."
+    },
+    {
+     "type": "text",
+     "text": "Next, she discusses dalchini, laung, adrak, kali mirch, saunf, ajwain and elaichi. She links different spices with different traditional uses. For instance, she mentions cinnamon and clove for temporary toothache relief until a dentist can be consulted, and ginger for cough, cold and pain."
+    },
+    {
+     "type": "text",
+     "text": "Daadi ends by asking the children to identify the spices in their kitchen and consult an elder before using them. She sends love and blessings. The letter connects family affection with knowledge passed down through generations; the uses it describes are part of the textbook account."
+    },
+    {
+     "type": "def",
+     "term": "KEY IDEA",
+     "text": "Daadi shares family knowledge with affection and asks the children to learn with guidance.",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "icons",
+     "color": "orange",
+     "items": [
+      { "icon": "turmeric", "label": "**Turmeric** (Haldi)" },
+      { "icon": "fenugreek", "label": "**Fenugreek** (Methi)" },
+      { "icon": "cumin", "label": "**Cumin** (Jeera)" },
+      { "icon": "asafoetida", "label": "**Asafoetida** (Heeng)" },
+      { "icon": "cinnamon", "label": "**Cinnamon** (Dalchini)" }
+     ]
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      { "icon": "clove", "label": "**Clove** (Laung)" },
+      { "icon": "ginger", "label": "**Ginger** (Adrak)" },
+      { "icon": "black_pepper", "label": "**Black pepper** (Kali mirch)" },
+      { "icon": "fennel", "label": "**Fennel** (Saunf)" },
+      { "icon": "cardamom", "label": "**Cardamom** (Elaichi)" }
+     ]
+    },
+    {
+     "type": "text",
+     "text": "Recognise ten spices pictured in the lesson. Daadi also mentions ajwain (carom seeds). Images: NCERT Poorvi, p. 93."
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "3. People, relationships and themes",
+     "color": "purple"
+    },
+    {
+     "type": "list",
+     "color": "purple",
+     "items": [
+      "**Daadi:** Caring, knowledgeable about her family's traditions and keen to share what she has learnt. She writes warmly and includes practical examples the children recognise.",
+      "**Vikram and Vaibhavi:** The grandchildren receiving the letter. The opening refers to their recent illness and recovery. The text encourages them to remember, identify and learn about familiar plants.",
+      "**Daadi's grandmother:** The earlier source of the family knowledge. Her place in the letter is important because it establishes the chain of learning across generations.",
+      "**Themes:** family affection, observation, learning from elders, nature's role in daily life and passing on knowledge. The unit title **Nurturing Nature** encourages appreciation of useful plants.",
+      "**Title:** Spices are commonly thought of as ingredients that give flavour and colour. The title introduces the traditional health uses described by Daadi. In an answer, connect this second role to the examples in her letter."
+     ]
+    },
+    {
+     "type": "figure",
+     "svg": "art/knowledge_chain.svg",
+     "caption": "",
+     "color": "purple",
+     "width": 84
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "4. Spices and uses described in the letter",
+     "color": "red"
+    },
+    {
+     "type": "list",
+     "color": "red",
+     "items": [
+      "**Common name | English name | Uses mentioned by Daadi**",
+      "**Haldi** | Turmeric | Energy, digestion and body pain",
+      "**Methi** | Fenugreek | Managing sugar level and body weight in her account",
+      "**Jeera** | Cumin | Digestion and sleeplessness",
+      "**Heeng** | Asafoetida | Gas in the tummy; cough and cold",
+      "**Dalchini** | Cinnamon | Temporary toothache relief before consulting a dentist",
+      "**Laung** | Clove | Temporary toothache relief before consulting a dentist",
+      "**Adrak** | Ginger | Cough, cold and pain",
+      "**Kali mirch** | Black pepper | Digestion and body pain",
+      "**Saunf** | Fennel seeds | Digestion after meals",
+      "**Ajwain** | Carom seeds | Digestion after meals",
+      "**Elaichi** | Cardamom | Digestion, respiratory troubles and bad breath"
+     ]
+    },
+    {
+     "type": "text",
+     "text": "**Remember the distinctions:** Fennel is linked to digestion, not body pain in this letter. Ginger is the spice associated with the four-thousand-year cooking history. Cinnamon and clove do not replace the dentist in Daadi's account; their role is described as temporary relief."
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "5. Vocabulary and language",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "**Word or phrase | Meaning**",
+    "**Spice** | a plant part used to add flavour or colour to food.",
+    "**Natural cure/home remedy** | a traditional preparation used at home for an illness.",
+    "**Digestion** | the process of breaking down food.",
+    "**Relief** | lessening of discomfort.",
+    "**Soak** | leave something in liquid for a period.",
+    "**Overnight** | through the night.",
+    "**Extensively** | widely or to a large degree.",
+    "**Respiratory** | related to breathing.",
+    "**Consult** | ask an informed person for advice.",
+    "**Affectionately** | with love or fondness.",
+    "**Aashirwaad** | blessings."
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Letter features:** salutation ('Dear Vikram and Vaibhavi'), greeting, opening concern, body paragraphs, closing advice and affectionate sign-off. The body moves from one spice to another with examples."
+    },
+    {
+     "type": "text",
+     "text": "**Modals and related helping expressions:** may suggests permission or possibility; should gives advice; can expresses ability or possibility; must expresses a strong requirement; need to expresses necessity; used to describes a past habit. After may, should, can and must, use the base verb: 'should remember', not 'should remembers'. 'Need to' and 'used to' already include 'to'."
+    },
+    {
+     "type": "figure",
+     "svg": "art/modals_chart.svg",
+     "caption": "",
+     "color": "blue",
+     "width": 84
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "6. Before-reading activities",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "I. A spice is any seed, fruit, root, bark, leaf or any other part of a plant used to give taste and colour to our food. Try to recall the names of three spices that are used for cooking in your home. Write them below and share your answers with your teacher.",
+     "text": "**Model answer:** turmeric, cumin and black pepper. Replace these with spices actually used in your home.",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "II. Given below are pictures of some spices. Work in pairs and write what you call them in your language. Their names in English are given in the last column. Share your answers with your teacher.",
+     "text": "**Hindi example:** Turmeric - haldi; fenugreek - methi; cumin seeds - jeera; asafoetida - heeng; cinnamon - dalchini; clove - laung; ginger - adrak; black pepper - kali mirch; fennel seeds - saunf; cardamom - elaichi. If your home language is different, use its names and confirm regional spellings with an adult or teacher.",
+     "color": "orange"
+    },
+    {
+     "type": "def",
+     "term": "III. Do you know if these spices can be used for something else other than cooking? Let us find out by reading the letter given below.",
+     "text": "**Answer:** The letter discusses traditional health uses of spices as well as their use in food. While reading, note which spice is associated with each use and what advice Daadi gives at the end.",
+     "color": "orange"
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "7. Let us think and reflect - full questions and answers",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "I. Read the given lines and answer the following questions.",
+   "text": "**Extract:** 'When I was a child, I learnt them from my grandmother. She used to find cures for most of the weather-related common illnesses in the kitchen.'",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "**1. Where exactly in the kitchen did her grandmother find the cures?** **Answer:** Among the kitchen's herbs and spices, which she used in traditional home remedies.",
+    "**2. Give one example of weather-related common illnesses.** **Answer:** A cold. Cough is another example connected with the letter's discussion.",
+    "**3. What kind of relationship did the speaker have with her grandmother?** **Answer:** A close, caring relationship in which the grandmother shared knowledge and the speaker learnt from her. The speaker remembers and values this guidance."
+   ]
+  },
+  {
+   "type": "def",
+   "term": "II. Fill in the blanks to complete the sentence. Daadi soaked methi seeds overnight and drank the water in the morning to manage ___________________ and ___________________ .",
+   "text": "**Answer:** **her sugar level; her body weight**, according to the letter.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "III. Circle the spice that is not useful for body pain according to Daadi's letter.",
+   "text": "1. Turmeric; 2. Fennel seeds; 3. Ginger; 4. Black pepper. **Answer:** **2. Fennel seeds.** The letter discusses fennel in connection with digestion, while the other three are connected with pain.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "IV. Why did Daadi ask Vikram and Vaibhavi to share the natural cures with their friends?",
+   "text": "**Answer:** She believed that the knowledge had helped them and might be useful to others. Sharing it would also help preserve what she had learnt from her grandmother. Her closing advice about consulting an elder remains part of the same message.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "V. What was Daadi's final advice to Vikram and Vaibhavi?",
+   "text": "**Answer:** She asked them to identify the herbs and spices in the kitchen and reminded them to **consult an elder before using them**.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "VI. How do we know that natural cures are passed from one generation to another?",
+   "text": "**Answer:** Daadi says that she learnt them from her grandmother when she was a child. She now shares them with Vikram and Vaibhavi. The letter directly shows knowledge moving between generations.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "VII. Why do you think we should know about the healing properties of spices?",
+   "text": "**Answer:** In the context of the lesson, this knowledge helps us understand familiar plants and appreciate traditions shared by elders. It also encourages us to ask informed questions about how ingredients are used, rather than treating kitchen items as unimportant. The letter pairs learning with advice to consult an elder.",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "8. Let us learn - plant parts and modals",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "**I. You have read the uses of spices in the letter. Complete the following table with the help of your teacher. You may use the words from the box given below.**"
+  },
+  {
+   "type": "text",
+   "text": "**Word banks:** Part of the plant - root, bark, leaves, flower buds, fruit, seeds. Texture - rough, soft, silky. Taste - bitter, sweet, sour, salty, spicy."
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "**Model entries: Spice | Plant part | Typical colour | Texture and taste**",
+    "**Turmeric** | Rhizome; fits the textbook's simplified 'root' category | Yellow-orange inside | Fresh cut surface firm/smooth; dried surface rough; bitter/earthy",
+    "**Fenugreek** | Seeds | Yellowish brown | Hard/rough; bitter",
+    "**Cinnamon** | Bark | Brown | Dry/rough; sweet and spicy",
+    "**Clove** | Flower buds | Dark brown | Hard/rough; strong and spicy",
+    "**Black pepper** | Fruit | Black when dried | Rough/wrinkled; spicy",
+    "**Cardamom** | Fruit/pod with seeds | Commonly green outside | Ridged/rough pod; aromatic, mildly sweet/spicy seeds"
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "Texture and colour can vary with the fresh, dried or powdered sample. Turmeric is botanically an underground stem called a **rhizome**, although the exercise's basic word bank groups it under 'root'. Do not call every spice a seed: cinnamon is bark and clove is a flower bud."
+    },
+    {
+     "type": "figure",
+     "svg": "art/plant_parts.svg",
+     "caption": "",
+     "color": "purple",
+     "width": 84
+    }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "II.1. The words given in Column A are helping verbs. Match the helping verbs in Column A with their functions in Column B.",
+   "text": "**Column A:** (i) may, (ii) should, (iii) can, (iv) must, (v) need to, (vi) used to. **Column B:** a. past habit; b. suggestion; c. compulsion; d. advice; e. ability; f. necessity. **Matches:** (i)-b; (ii)-d; (iii)-e; (iv)-c; (v)-f; (vi)-a.",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "**Examples from the lesson:**",
+    "'You may share them with your friends' offers a suggestion or permission.",
+    "'You should try to remember these cures' gives advice.",
+    "'It can help control cough and cold' expresses an attributed ability.",
+    "'You must consult an elder' gives a strong requirement.",
+    "'I need to soak the methi seeds' expresses necessity.",
+    "'I used to put heeng water on your tummy' describes a past habit."
+   ]
+  },
+  {
+   "type": "def",
+   "term": "II.2. Complete the following dialogues with any four modals from the table given above. Use a modal only once.",
+   "text": "**Question dialogue:** Ajay: Anand had fever last week. He (i) ___________________ take good rest. | Suman: Yes, he (ii) ___________________ or he will fall ill again. | Ajay: He (iii) ___________________ take grandmother's natural cures. | Suman: Yes, we (iv) ___________________ remember how effective they are. **One suitable set:** (i) **should**; (ii) **must**; (iii) **may**; (iv) **need to**. Each is used once. The second turn has an understood phrase: 'Yes, he must [take good rest]'. Other choices can be discussed if they fit both the grammar and intended meaning. This is completion of the textbook dialogue.",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "9. Let us listen - Tulsi fact sheet",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "You will listen to the benefits of Tulsi (Holy Basil), a common herb. As you listen, complete the fact sheet given below."
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "**1. Name: Tulsi. Family:** ___________________. Answer: **basil**.",
+    "**2. First found in** ___________________. Answer: **north central India**, as stated in the transcript.",
+    "**3. Now found:** everywhere in India - already supplied in the fact sheet.",
+    "**4. Known as the** ___________________ **of herbs.** Answer: **Queen**.",
+    "**5. Can decrease levels of** ___________________ **and cholesterol.** Answer: **glucose**.",
+    "**6. Used to treat disorders of breathing and** ___________________. Answer: **digestion**.",
+    "**7. Is used to make mouth wash and** ___________________. Answer: **toothpaste**.",
+    "**8. We can have Tulsi leaves by eating them** ___________________ **or adding them while making** ___________________. Answer: **raw; tea**."
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Additional transcript details:** Tulsi is described as a shrub. The recording also mentions blood pressure, antibacterial properties, herbal hand sanitisers, mouth-related uses and calming tea. These are details to recognise in listening comprehension. Use the transcript's exact words, especially 'glucose', rather than replacing every answer with a general synonym."
+    },
+    {
+     "type": "figure",
+     "svg": "art/tulsi_facts.svg",
+     "caption": "",
+     "color": "green",
+     "width": 84
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "10. Let us speak",
+     "color": "orange"
+    },
+    {
+     "type": "list",
+     "color": "orange",
+     "items": [
+      "1. Daadi told Vikram and Vaibhavi about many spices. Choose one spice and introduce yourself as that spice to the class.",
+      "2. Before you speak, make a spicy headband for the spice you chose.",
+      "3. Mention your name, part of the plant, colour, texture, taste and benefits while speaking.",
+      "**Headband steps:** Cut paper strips two inches wide. Join the ends into a band that fits your head. Make and colour a small card showing your chosen spice. Attach the card to the band and use it during the introduction.",
+      "**Model introduction:** Hello, I am cinnamon, called dalchini in Hindi. I come from a tree's bark. I am brown and usually sold as dry, curled pieces with a rough texture. I have a warm, sweet and spicy taste and add flavour to food. In Daadi's letter, clove and I are mentioned in connection with temporary toothache relief before consulting a dentist. Can you recognise my curled shape?"
+     ]
+    }
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "11. Let us write - language tasks",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "**I. Vikram's grandmother shared two natural cures to cure his cough in her earlier letter. It was kept outside and a few drops of rain fell on it. Some of the words got washed away by the rain. Help Vikram complete the natural cures. Use the phrases given in the box below. There are two phrases that you do not need.**"
+  },
+  {
+   "type": "text",
+   "text": "**Phrase bank:** some leaves of basil; for cough; amount of honey; the mixture; for high fever; a piece of fresh ginger; you can have it; grind to get; home remedy."
+  },
+  {
+   "type": "def",
+   "term": "Passage 1, with all question blanks:",
+   "text": "To prepare this home remedy, you just need ginger and honey. First, take ___________________, grate it and take the juice from it. Take about two teaspoons of this juice and add about two and half teaspoons of honey to it. Mix it properly. Warm ___________________ slightly on very low heat for a minute. Then ___________________ about three to four times a day to get relief from cough. Have patience to see the effect as natural cures ___________________ with ginger and honey might take some time to show results. **Answers in order: a piece of fresh ginger; the mixture; you can have it; for cough.**",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "Passage 2, with all question blanks:",
+   "text": "To prepare the second ___________________ for cough, take about 10 grams of each - long pepper, dried ginger and basil leaves. Add four to six small cardamoms and ___________________ a fine powder. If you take this powder with an equal ___________________, it will give you relief from cough. **Answers in order: home remedy; grind to get; amount of honey.**",
+   "color": "red"
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "**Unused phrases: some leaves of basil; for high fever.** The quantities and claims above belong to the textbook's fill-in-the-blanks passage. The task here is to restore its wording."
+    },
+    {
+     "type": "figure",
+     "svg": "art/cough_remedies.svg",
+     "caption": "",
+     "color": "red",
+     "width": 84
+    }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "II. Now, write a short paragraph on Tulsi based on the completed fact sheet in 'Let us listen'.",
+   "text": "**Model paragraph - Tulsi, the Wonder Herb:** The textbook's listening passage describes Tulsi as a shrub in the basil family. It says that Tulsi was first found in north central India and now grows widely across India. Known as the Queen of Herbs, it is associated in the passage with many traditional and herbal uses. The transcript mentions glucose and cholesterol, breathing and digestion, and products such as mouthwash and toothpaste. It also describes using washed leaves raw or in tea. Tulsi is therefore presented as a familiar plant with many uses.",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "12. Let us explore - riddles and observation",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "**I. Now that you have read about many spices, can you guess the spices based on the riddles given below?**"
+  },
+  {
+   "type": "def",
+   "term": "1. When your tummy felt funny / I was used by your granny / I made you fit and fine / And brought back your smile. / Who am I?",
+   "text": "**Answer:** Asafoetida, or heeng. The clue refers to Daadi's account of using heeng when the babies had gas in their tummies.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "2. I come from under the ground / Thousands of years, I've been around. / For cooking you use me daily / From cold I can cure you surely. / Who am I?",
+   "text": "**Answer:** Ginger, or adrak. The underground part and long cooking history connect the riddle to the letter's ginger paragraph.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "II. Fill in the blanks to complete the riddle below. Write another riddle of your own and ask your family members to guess the spice.",
+   "text": "**Question:** Brownish- ____________ in colour, / and ____________ to taste, / I help everyone, / to ____________ their weight. / Who am I? / Answer: Fenugreek (methi). **Answer:** yellow; bitter; control.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "Model original riddle:",
+   "text": "I am a tiny wrinkled fruit, My dark coat makes me easy to see. I add a sharp taste to your food; Can you guess the name of me? **Answer:** Black pepper.",
+   "color": "purple"
+  },
+  {
+   "type": "cards",
+   "color": "purple",
+   "items": [
+    { "svg": "art/card_heeng.svg", "text": "**Asafoetida, or heeng** — gas in tummy" },
+    { "svg": "art/card_ginger.svg", "text": "**Ginger, or adrak** — under the ground" },
+    { "svg": "art/card_methi.svg", "text": "**Fenugreek (methi)** — brownish-yellow, bitter" },
+    { "svg": "art/card_pepper.svg", "text": "**Black pepper** — tiny wrinkled fruit" }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "III. Close your eyes and learn about spices by smelling and feeling them. The teacher may also provide a few different spices to try.",
+   "text": "**Activity guidance:** Under the teacher's supervision, examine familiar samples and describe their shape, smell and texture. Record which clues helped identify each one, then check its label. This activity depends on actual classroom samples; there is no fixed list of observations to copy.",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "Quick Revision",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "Form: a letter from **Daadi to Vikram and Vaibhavi**.",
+    "Knowledge chain: Daadi's grandmother → Daadi → grandchildren.",
+    "Haldi/turmeric: energy, digestion and body pain in the letter.",
+    "Methi/fenugreek: sugar level and body weight in Daadi's account.",
+    "Jeera/cumin: digestion and sleeplessness. Heeng/asafoetida: gas, cough and cold.",
+    "Dalchini/cinnamon and laung/clove: temporary toothache relief before a dentist.",
+    "Adrak/ginger: cough, cold and pain; cooking history of more than 4,000 years.",
+    "Kali mirch/black pepper: digestion and body pain.",
+    "Saunf/fennel and ajwain/carom: digestion. Elaichi/cardamom: digestion, respiratory troubles and bad breath.",
+    "Closing advice: identify the spices and consult an elder before using them.",
+    "Plant parts: cinnamon - bark; clove - flower bud; fenugreek - seed; pepper - fruit; turmeric - rhizome.",
+    "Modals: may - suggestion; should - advice; can - ability; must - compulsion; need to - necessity; used to - past habit.",
+    "Tulsi listening answers: basil; north central India; Queen; glucose; digestion; toothpaste; raw; tea.",
+    "Riddles: heeng, ginger; methi blanks - yellow, bitter, control."
+   ]
+  },
+  {
+   "type": "text",
+   "text": "**Exam reminder:** Match each claim to the spice named in the letter. For health-related questions, explain the reading passage rather than adding new claims or instructions."
+  }
+ ]
+}

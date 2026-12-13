@@ -1,0 +1,81 @@
+{
+ "title": "A Pact with the Sun",
+ "subtitle": "",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    { "icon": "sick_mother", "label": "Sick Mother" },
+    { "icon": "specialist", "label": "Specialist Doctor" },
+    { "icon": "jewellery", "label": "Jewellery Sold" },
+    { "icon": "sunny_room", "label": "Sunny Room" },
+    { "icon": "clouds", "label": "Dark Clouds" },
+    { "icon": "sun_rays", "label": "Sun's Rays" }
+   ]
+  },
+  {
+   "type": "cards",
+   "color": "red",
+   "items": [
+    {
+     "svg": "art/dark_stuffy_room.svg",
+     "text": "Saeeda's mom was really sick. She had a fever, a cough, body pain, and her joints were hurting. Many different doctors tried to help her, but they didn't really understand what she needed. They told her to stay in her room all the time and avoid fresh air and sunlight, which wasn't helpful. Actually, she needed fresh air and sunlight to feel better."
+    },
+    {
+     "svg": "art/specialist_advice.svg",
+     "text": "People recommended that she should see a specialist doctor. Even though she didn't have much money, Saeeda's mom knew that her health was more important. She sold her jewellery to pay for the medicine. The specialist doctor was really helpful. He gave her good medicine, told her she could eat anything she wanted, and, most importantly, said she needed fresh air and sunlight. He even told her to move her bed to a bigger room with lots of windows and sit in the sun every day from eight to nine in the morning."
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "Some people didn't agree with the specialist's advice, but Saeeda's mom didn't listen to them. She moved her bed to a bigger room and planned to sit in the sun for an hour every day. But, for a few days, it was very cloudy and there was no sunlight. Saeeda's mom was very upset and started complaining.",
+     "color": "blue"
+    },
+    {
+     "type": "def",
+     "term": "",
+     "text": "Late one afternoon, Saeeda saw a bit of sunlight. Some people told Saeeda's mom that it was too late and too cold to sit in the sun. Saeeda asked the sun to come the next day, full of warmth and brightness, for her sick mom. The sun agreed because it wanted to help Saeeda's mom.",
+     "color": "orange"
+    },
+    {
+     "type": "figure",
+     "svg": "art/saeeda_pact.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 86
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "",
+     "text": "The next morning, the sun's rays were ready to go to earth early, because they promised Saeeda. But, there were clouds blocking the way. One of the sun rays said, \"I promised Saeeda, so I will push through the clouds and reach her courtyard.\"",
+     "color": "green"
+    },
+    {
+     "type": "figure",
+     "svg": "art/rays_pierce_clouds.svg",
+     "caption": "",
+     "color": "green",
+     "width": 88
+    }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "",
+   "text": "The sun's rays used their warmth to scatter the clouds and keep their promise. They reached Saeeda's mom a bit late, but she still sat in the sun and breathed the fresh air. Her face started to glow, and the doctor's advice worked like magic. She is all better now.",
+   "color": "purple"
+  }
+ ]
+}

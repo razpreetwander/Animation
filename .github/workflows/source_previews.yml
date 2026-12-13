@@ -1,10 +1,16 @@
-name: Extract Source PDF Page Images (PNG/JPG)
+name: Extract Source PDF Page Images (JPG)
 
 on:
+  push:
+    branches:
+      - notes
+    paths:
+      - 'sources/extract_request.txt'
+      - '.github/workflows/source_previews.yml'
   workflow_dispatch:
     inputs:
       book:
-        description: 'Book folder inside sources/6th BOOK_NOTES/ (e.g. पृथ्वी हमारा आवास (VI)) or all'
+        description: 'Book folder inside sources/6th BOOK_NOTES/ (or all)'
         required: true
         default: 'पृथ्वी हमारा आवास (VI)'
       dpi:
@@ -27,8 +33,8 @@ jobs:
 
       - name: Convert PDFs to non-blank JPG page images
         env:
-          BOOK_IN: ${{ github.event.inputs.book }}
-          DPI_IN: ${{ github.event.inputs.dpi }}
+          BOOK_IN: ${{ github.event.inputs.book || '' }}
+          DPI_IN: ${{ github.event.inputs.dpi || '135' }}
         run: |
           python3 - << 'EOF'
           import os, subprocess, tempfile
@@ -36,7 +42,9 @@ jobs:
           from PIL import Image, ImageStat
 
           src_root = Path('sources/6th BOOK_NOTES')
-          book_in = os.environ['BOOK_IN'].strip()
+          book_in = os.environ.get('BOOK_IN', '').strip()
+          if not book_in and Path('sources/extract_request.txt').is_file():
+              book_in = Path('sources/extract_request.txt').read_text(encoding='utf-8').splitlines()[0].strip()
           dpi = os.environ.get('DPI_IN', '135').strip() or '135'
           out_root = Path('source_pages')
           out_root.mkdir(parents=True, exist_ok=True)
@@ -62,14 +70,12 @@ jobs:
                   subprocess.run(['pdftoppm', '-r', dpi, '-png', str(pdf), str(tmp_pref)], check=True)
                   for pg in sorted(Path(td).glob(f'{ch_stem}-*.png')):
                       im = Image.open(pg).convert('L')
-                      # Skip completely blank pages (stddev < 2.0)
                       st = ImageStat.Stat(im)
                       if st.stddev[0] < 2.0:
                           skipped += 1
                           continue
                       out_jpg = dest_dir / f'{pg.stem.split("-")[-1]}.jpg'
-                      im_rgb = Image.open(pg).convert('RGB')
-                      im_rgb.save(out_jpg, quality=92, optimize=True)
+                      Image.open(pg).convert('RGB').save(out_jpg, quality=92, optimize=True)
                       kept += 1
           print(f'Rendered {len(pdfs)} PDFs -> kept {kept} content pages, skipped {skipped} blank pages')
           EOF

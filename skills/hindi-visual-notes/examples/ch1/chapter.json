@@ -1,0 +1,392 @@
+{
+ "title": "1. भोजन : यह कहाँ से आता है",
+ "subtitle": "खाद्य संघटक और स्रोत",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "संघटक :",
+     "text": "भोजन बनाने के लिए हमें कई चीजों की आवश्यकता होती है | जैसे- कच्ची सब्जियाँ, नमक, मसाला, तेल और पानी आदि | इन्हें ही संघटक कहते हैं |",
+     "color": "red"
+    },
+    {
+     "type": "icons",
+     "color": "red",
+     "items": [
+      {
+       "icon": "vegetables",
+       "label": "कच्ची सब्जियाँ"
+      },
+      {
+       "icon": "salt",
+       "label": "नमक"
+      },
+      {
+       "icon": "spice",
+       "label": "मसाला"
+      },
+      {
+       "icon": "oil",
+       "label": "तेल"
+      },
+      {
+       "icon": "water",
+       "label": "पानी"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "खाद्य पदार्थों के स्रोत :",
+   "text": "जिन-जिन चीजों से हम अपना भोजन प्राप्त करते हैं उन्हें ही खाद्य पदार्थों का स्रोत कहते है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "हम खाद्य पदार्थ दो स्रोतों से प्राप्त करते हैं |"
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "(i) पौधों से प्राप्त खाद्य पदार्थ :",
+     "text": "गेंहूँ, दाल, चावल, मक्का, सब्जी और वनस्पति तेल इत्यादि |",
+     "color": "green"
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      {
+       "icon": "wheat",
+       "label": "गेंहूँ"
+      },
+      {
+       "icon": "dal",
+       "label": "दाल"
+      },
+      {
+       "icon": "rice",
+       "label": "चावल"
+      },
+      {
+       "icon": "maize",
+       "label": "मक्का"
+      },
+      {
+       "icon": "vegetables",
+       "label": "सब्जी"
+      },
+      {
+       "icon": "vegoil",
+       "label": "वनस्पति तेल"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "(ii) जन्तुओ से प्राप्त खाद्य पदार्थ :",
+     "text": "उदाहरण - अंडा, मांस, दूध, दही, मछली और पनीर इत्यादि |",
+     "color": "orange"
+    },
+    {
+     "type": "icons",
+     "color": "orange",
+     "items": [
+      {
+       "icon": "egg",
+       "label": "अंडा"
+      },
+      {
+       "icon": "meat",
+       "label": "मांस"
+      },
+      {
+       "icon": "milk",
+       "label": "दूध"
+      },
+      {
+       "icon": "curd",
+       "label": "दही"
+      },
+      {
+       "icon": "fish",
+       "label": "मछली"
+      },
+      {
+       "icon": "paneer",
+       "label": "पनीर"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "कच्ची सामग्री :",
+   "text": "खाद्य पदार्थों को बनाने के लिए जिन संघटकों का हम प्रयोग करते है, उन्हें कच्ची सामग्री कहते है | जैसे - नमक, दाल, सब्जी, पानी और मसाला इत्यादि |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "पौधों के खाने योग्य भाग :",
+   "text": "कुछ पौधों के दो या दो से अधिक भागों को खाया जाता है, इन्हें ही खाने योग्य भाग (edible part) कहा जाता है | जैसे - जड़, तना, फल, फुल, पत्ता इत्यादि ये सब खाने योग्य भाग होते हैं |",
+   "color": "green"
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "पौधे के भाग :",
+     "color": "green"
+    },
+    {
+     "type": "figure",
+     "svg": "art/plant.svg",
+     "caption": "",
+     "color": "green",
+     "width": 64
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "text",
+     "text": "जैसे-"
+    },
+    {
+     "type": "cards",
+     "color": "green",
+     "items": [
+      {
+       "svg": "art/potato.svg",
+       "text": "(i) आलु का तना खाया जाता है |"
+      },
+      {
+       "svg": "art/radish.svg",
+       "text": "(ii) मुली का जड़ और पत्ता दोनों खाया जाता है |"
+      },
+      {
+       "svg": "art/gourd.svg",
+       "text": "(iii) लौकी का फल खाया जाता है |"
+      },
+      {
+       "svg": "art/spinach.svg",
+       "text": "(iv) पालक का पत्ता खाया जाता है |"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "def",
+   "term": "अंकुरण :",
+   "text": "बीज से शिशु पौधे का उगना अंकुरण कहलाता है |",
+   "color": "red"
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "(i) मुंग का अंकुरण",
+     "color": "green"
+    },
+    {
+     "type": "figure",
+     "svg": "art/moong.svg",
+     "caption": "",
+     "color": "green",
+     "width": 76
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "(ii) चने का अंकुरण",
+     "color": "orange"
+    },
+    {
+     "type": "figure",
+     "svg": "art/chana.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 76
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "अंकुर (sprout) :",
+     "text": "अंकुरित बीजों से एक सफ़ेद रंग की धागे जैसी संरचना निकलती है जिसे अंकुर कहते हैं |",
+     "color": "red"
+    },
+    {
+     "type": "figure",
+     "svg": "art/sprout.svg",
+     "caption": "",
+     "color": "green",
+     "width": 55
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "मकरंद (नेक्टर) :",
+     "text": "मधुमक्खियों द्वारा इक्कठा की गयी फूलों के मीठे रस को मकरंद (नेक्टर) कहते है जो बाद में शहद बन जाता है |",
+     "color": "orange"
+    },
+    {
+     "type": "figure",
+     "svg": "art/honey.svg",
+     "caption": "",
+     "color": "orange",
+     "width": 82
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "मधुमक्खियाँ मकरंद (नेक्टर) का भण्डारण करती है क्योंकि :",
+     "color": "blue"
+    },
+    {
+     "type": "text",
+     "text": "फुल और उनका मकरंद, वर्ष के केवल कुछ समय में ही उपलब्ध् होते हैं। अतः मधुमक्खियाँ इस मकरंद का भंडारण कर लेती हैं ताकि पूरे वर्ष इसका उपयोग किया जा सके।"
+    },
+    {
+     "type": "text",
+     "text": "भंडारित शहद को मधुमक्खियाँ भोजन के रूप में प्रयोग करती हैं |"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "खाद्य पदार्थों के ग्रहण करने के आधार पर जंतुओं के प्रकार:",
+     "color": "purple"
+    },
+    {
+     "type": "list",
+     "items": [
+      "1. शाकाहारी",
+      "2. मांसाहारी",
+      "3. सर्वाहारी"
+     ],
+     "color": "purple"
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "शाकाहारी :",
+     "text": "वे जंतु जो केवल पादप या पादप-उत्पाद खाते हैं वे शाकाहारी कहलाते हैं | जैसे - गाय, हिरण, भैस और खरगोस आदि |",
+     "color": "green"
+    },
+    {
+     "type": "icons",
+     "color": "green",
+     "items": [
+      {
+       "icon": "cow",
+       "label": "गाय"
+      },
+      {
+       "icon": "deer",
+       "label": "हिरण"
+      },
+      {
+       "icon": "buffalo",
+       "label": "भैस"
+      },
+      {
+       "icon": "rabbit",
+       "label": "खरगोस"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "मांसाहारी :",
+     "text": "वे जंतु जो केवल जंतु या जंतु-उत्पादों को ही खाते है उन्हें मांसाहारी कहते है | जैसे शेर, बाघ आदि |",
+     "color": "red"
+    },
+    {
+     "type": "icons",
+     "color": "red",
+     "items": [
+      {
+       "icon": "lion",
+       "label": "शेर"
+      },
+      {
+       "icon": "tiger",
+       "label": "बाघ"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "type": "group",
+   "blocks": [
+    {
+     "type": "def",
+     "term": "सर्वाहारी :",
+     "text": "वे जंतु जो पादप और जंतु दोनों को खाते है वे सर्वाहारी कहलाते हैं | जैसे मनुष्य, कौवा आदि |",
+     "color": "purple"
+    },
+    {
+     "type": "icons",
+     "color": "purple",
+     "items": [
+      {
+       "icon": "human",
+       "label": "मनुष्य"
+      },
+      {
+       "icon": "crow",
+       "label": "कौवा"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

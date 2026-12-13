@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+work/
+outputs/*.pdf
+outputs/*.sheet.jpg
+outputs/*.zip
+outputs/**/*.pdf
+outputs/**/*.sheet.jpg
+outputs/**/*.zip
+.DS_Store
+build-artifacts/

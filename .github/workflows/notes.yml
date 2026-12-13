@@ -1,0 +1,130 @@
+name: Build AceYourExaam Visual Notes (Cloud PDF + ZIP)
+
+on:
+  push:
+    branches:
+      - notes
+    paths:
+      - 'chapters/**'
+      - 'scripts/**'
+      - 'skills/hindi-visual-notes/**'
+      - '.github/workflows/notes.yml'
+  workflow_dispatch:
+    inputs:
+      target:
+        description: 'Optional chapter or book path (e.g. chapters/vigyan-vi/ch2). Blank = build all chapters'
+        required: false
+        default: ''
+      book:
+        description: 'Optional book slug (e.g. vigyan-vi) or all'
+        required: false
+        default: ''
+      make_zip:
+        description: 'Package generated notes PDFs into book .zip archives'
+        required: false
+        default: true
+        type: boolean
+      commit_outputs:
+        description: 'Optional: commit built PDFs/ZIPs back into notes branch [skip ci]'
+        required: false
+        default: false
+        type: boolean
+
+permissions:
+  contents: write
+
+jobs:
+  build-notes:
+    name: Build Notes PDFs & ZIP (AceYourExaam)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: 'pip'
+
+      - name: Install system PDF tools (poppler-utils)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
+          fi
+
+      - name: Cache Playwright browsers & Python deps
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            .venv
+          key: aceyourexaam-notes-v1-${{ runner.os }}-${{ hashFiles('.github/workflows/notes.yml') }}
+
+      - name: Install Python dependencies & Chromium
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install --upgrade pip -q
+          .venv/bin/pip install -q playwright pypdf reportlab Pillow
+          .venv/bin/playwright install chromium
+          .venv/bin/playwright install-deps chromium
+
+      - name: Build Visual Notes PDFs, Previews & Book ZIPs
+        run: |
+          set -euo pipefail
+          CMD=(.venv/bin/python scripts/build_notes.py build --manifest-out outputs/manifest.txt)
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            TGT="${{ github.event.inputs.target || '' }}"
+            BK="${{ github.event.inputs.book || '' }}"
+            [ -n "$TGT" ] && CMD+=("$TGT")
+            [ -n "$BK" ] && CMD+=(--book "$BK")
+          else
+            BASE="${{ github.event.before || '' }}"
+            if [ -n "$BASE" ] && [ "$BASE" != "0000000000000000000000000000000000000000" ]; then
+              CMD+=(--base "$BASE" --head "${{ github.sha }}")
+            fi
+          fi
+          if [ "${{ github.event.inputs.make_zip }}" = "false" ]; then
+            CMD+=(--no-zip)
+          fi
+          "${CMD[@]}"
+
+      - name: Upload Visual Notes PDFs, Contact Sheets & ZIPs
+        uses: actions/upload-artifact@v4
+        with:
+          name: aceyourexaam-notes-${{ github.run_number }}
+          path: |
+            outputs/**/*.pdf
+            outputs/**/*.sheet.jpg
+            outputs/**/*.zip
+            outputs/*.zip
+          if-no-files-found: error
+          retention-days: 30
+
+      - name: Commit outputs back to notes branch (optional)
+        if: github.event.inputs.commit_outputs == 'true'
+        run: |
+          set -euo pipefail
+          git config user.name "x-supreme-bot"
+          git config user.email "actions@users.noreply.github.com"
+          while IFS= read -r f; do
+            [ -n "$f" ] && [ -e "$f" ] && git add -f "$f"
+          done < outputs/manifest.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "notes: update built PDFs and ZIPs [skip ci]"
+            git push
+          fi
+
+      - name: Write workflow summary
+        if: always()
+        run: |
+          {
+            echo "## AceYourExaam Visual Notes Build Summary"
+            echo "- **Branch:** \`notes\`"
+            echo "- **Skill:** \`skills/hindi-visual-notes\`"
+            echo ""
+            echo "### Built PDFs, Previews & ZIPs"
+            find outputs -maxdepth 3 \( -name '*.pdf' -o -name '*.sheet.jpg' -o -name '*.zip' \) | sort | sed 's/^/- \`/;s/$/\`/' || true
+          } >> "$GITHUB_STEP_SUMMARY"

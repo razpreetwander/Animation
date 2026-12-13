@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="826" height="896" viewBox="116 137 826 896">
+<ellipse cx="529" cy="585" rx="397" ry="432" fill="#fff" stroke="#6e6a67" stroke-width="12"/>
+<ellipse cx="529" cy="585" rx="377" ry="412" fill="none" stroke="#8a8682" stroke-width="5"/>
+<path id="arc" d="M239 590 A292 292 0 0 1 823 590" fill="none"/>
+<text font-family="Arimo, 'Liberation Sans', Arial, sans-serif" font-weight="700" font-size="100" fill="#55504d"><textPath href="#arc" startOffset="50%" text-anchor="middle" textLength="700" lengthAdjust="spacingAndGlyphs">AceYour<tspan fill="#47a557">Exam</tspan></textPath></text>
+<g transform="translate(320 370) scale(.5)" stroke="#6e5d4f" stroke-width="11" stroke-linecap="round" stroke-linejoin="round">
+<path fill="#9fc5ad" d="M590 390 C630 385 655 380 690 360 C745 325 770 270 787 222 C800 200 828 210 830 245 C842 340 822 440 748 508 C720 532 690 545 650 540Z"/>
+<path fill="#f6c6a6" stroke="none" d="M822 300 C826 390 795 455 732 512 C728 490 732 472 742 462 C792 424 812 365 822 300Z"/>
+<path fill="#86ac9a" d="M590 640 C590 690 610 720 645 727 C682 730 694 705 692 660 L690 620Z"/>
+<path fill="#86ac9a" d="M215 570 C185 615 142 630 140 675 C145 715 180 745 215 740 C245 730 255 690 300 640Z"/>
+<path fill="#9fc5ad" d="M200 540 C300 500 480 430 610 440 C700 450 760 520 752 570 C740 640 650 640 620 640 C560 700 420 730 330 680 C270 660 210 610 200 540Z"/>
+<path fill="#f6c6a6" d="M262 624 C300 620 345 630 368 650 L345 690 C310 682 278 658 262 624Z"/>
+<path fill="#f6c6a6" d="M470 675 C540 668 590 645 620 615 C640 628 642 645 632 660 C590 705 530 725 462 722Z"/>
+<path fill="#9fc5ad" d="M470 570 C420 590 360 640 340 690 C310 700 282 725 288 755 C300 795 350 812 392 800 C432 785 442 750 445 735 C480 700 490 650 520 620"/>
+<path fill="#9fc5ad" d="M660 540 C720 530 790 560 808 605 C825 660 800 690 768 688 C735 688 725 655 715 635 C680 628 640 620 620 590"/>
+<path fill="#9fc5ad" d="M135 190 C125 135 150 100 185 103 C200 75 235 68 265 80 C280 35 355 28 385 75 C420 70 450 80 462 100 C505 90 535 125 525 160 C580 170 612 215 590 260 C620 290 620 350 595 370 C610 420 580 470 540 468 C530 510 490 535 450 528 C420 575 340 605 260 592 C180 590 110 545 95 470 C85 445 90 445 85 440 C45 425 35 385 55 355 C35 320 40 260 70 245 C70 215 100 195 135 190Z"/>
+<path fill="#83a999" stroke="none" d="M590 372 C600 420 578 462 538 462 C526 505 488 528 448 522 C415 568 340 598 262 586 C330 565 395 548 425 505 C450 490 455 440 470 420 C500 390 550 405 590 372Z"/>
+<path fill="none" d="M598 365 C585 390 565 395 548 388 M540 462 C530 510 490 535 450 528"/>
+<path fill="none" d="M135 210 C120 280 100 370 98 440 M225 228 C250 210 275 208 305 215"/>
+<path fill="#fdeedb" d="M132 188 C150 170 205 235 212 265 C215 300 160 312 145 290 C128 260 125 215 132 188Z"/>
+<path fill="#f3bda4" stroke="none" d="M141 275 C165 285 190 278 209 262 C212 294 162 306 141 275Z"/>
+<path fill="#fdeedb" d="M375 160 C398 160 418 250 422 283 C425 320 345 320 340 285 C335 250 355 165 375 160Z"/>
+<path fill="#f3bda4" stroke="none" d="M346 285 C370 300 400 298 416 281 C420 312 350 316 346 285Z"/>
+<g stroke="none" fill="#4b3a30"><ellipse cx="158" cy="420" rx="24" ry="29"/><ellipse cx="347" cy="420" rx="28" ry="31"/></g>
+<g stroke="none" fill="#fff"><circle cx="150" cy="409" r="8"/><circle cx="337" cy="408" r="9"/></g>
+<path fill="#fdeedb" d="M208 382 C228 378 262 430 264 450 C264 485 195 488 190 455 C184 425 192 385 208 382Z"/>
+<g stroke="none" fill="#f28470" opacity=".85"><ellipse cx="128" cy="475" rx="27" ry="19"/><ellipse cx="382" cy="478" rx="33" ry="20"/></g>
+<path fill="none" d="M195 520 Q235 550 285 515 M283 500 Q300 505 297 520"/>
+<path fill="none" stroke-width="9" d="M305 745 q15 8 12 25 M340 758 q14 10 10 27 M150 690 q14 6 14 22 M178 708 q12 8 9 22 M780 660 q-4 14 -17 18 M640 705 q4 12 -4 20 M665 375 q15 8 18 22"/>
+<ellipse cx="662" cy="432" rx="17" ry="14" stroke="none" fill="#83a999"/>
+</g>
+
+<text x="532" y="818" font-size="27" text-anchor="middle" fill="#77736f" font-family="Arimo, 'Liberation Sans', Arial, sans-serif" font-weight="700">© AceYourExaam Copyright Content</text><text x="532" y="857" font-size="26" text-anchor="middle" fill="#77736f" font-family="Arimo, 'Liberation Sans', Arial, sans-serif" font-weight="700">DISTRIBUTION PROHIBITED</text><text x="532" y="893" font-size="26" text-anchor="middle" fill="#77736f" font-family="Arimo, 'Liberation Sans', Arial, sans-serif" font-weight="700">UNAUTHORIZED COPYING IS</text><text x="532" y="929" font-size="26" text-anchor="middle" fill="#77736f" font-family="Arimo, 'Liberation Sans', Arial, sans-serif" font-weight="700">A VIOLATION OF LAW</text>
+</svg>

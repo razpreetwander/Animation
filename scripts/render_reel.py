@@ -147,7 +147,7 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
                 spec_rel = manifest.get('spec')
                 if skill in QUICK_SKILLS and spec_rel:
                     add_job(skill, p.parent / spec_rel, manifest)
-                elif skill in ENGINE_SKILLS:
+                elif skill in ENGINE_SKILLS or is_stick_figure_dir(p.parent):
                     add_job(skill, p.parent, manifest)
                 continue
 
@@ -172,7 +172,7 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
             if skill in QUICK_SKILLS and manifest.get('spec'):
                 add_job(skill, p / manifest['spec'], manifest)
                 continue
-            if skill in ENGINE_SKILLS:
+            if skill in ENGINE_SKILLS or is_stick_figure_dir(p):
                 add_job(skill, p, manifest)
                 continue
 
@@ -602,7 +602,13 @@ def cmd_render(args: argparse.Namespace) -> int:
         snap = args.snap or opts.get('snap')
         voice = (None if args.voice in (None, 'auto') else args.voice) or opts.get('voice', 'keep')
         requested_aspect = (None if args.aspect in (None, 'auto') else args.aspect) or opts.get('aspect')
-        if skill in QUICK_SKILLS:
+        if target.is_dir() and is_stick_figure_dir(target):
+            rendered.extend(render_stick_figure(
+                target, mode, snap, voice, args.workers,
+                aspect=requested_aspect or '9:16',
+                extra_env=opts.get('env'),
+            ))
+        elif skill in QUICK_SKILLS:
             rendered.extend(render_quick(
                 skill, target, mode, snap,
                 aspect=requested_aspect,
@@ -650,10 +656,10 @@ def cmd_shard_info(args: argparse.Namespace) -> int:
     use_shards = False
     shard_count = 1
     reel_rel = ''
-    if len(jobs) == 1 and jobs[0][0] == 'stick-figure' and args.mode == 'video':
+    if len(jobs) == 1 and args.mode == 'video':
         folder, opts = jobs[0][1], jobs[0][2]
         req = int(opts.get('shards', 1) or 1)
-        if req > 1:
+        if req > 1 and folder.is_dir() and is_stick_figure_dir(folder):
             use_shards = True
             shard_count = req
             reel_rel = str(folder.relative_to(ROOT)) if folder.is_relative_to(ROOT) else str(folder)

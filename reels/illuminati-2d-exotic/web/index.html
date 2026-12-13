@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Poppins;font-weight:400;src:url(../../../kit/fonts/poppins-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:500;src:url(../../../kit/fonts/poppins-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:Poppins;font-weight:700;src:url(../../../kit/fonts/poppins-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:InterT;font-weight:800;src:url(../../../kit/fonts/inter-tight-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:Lora;font-weight:600;src:url(../../../kit/fonts/inter-600-normal.woff2) format('woff2')}
+@font-face{font-family:Lora;font-weight:700;src:url(../../../kit/fonts/inter-tight-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:Pixel;font-weight:700;src:url(../../../kit/fonts/PixelifySans-700-normal.woff2) format('woff2')}
+@font-face{font-family:JetBrainsMono;font-weight:500;src:url(../../../kit/fonts/jetbrains-mono-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:NotoSansDevanagari;font-weight:100 900;src:url(../../../kit/fonts/NotoSansDevanagari-Variable.ttf) format('truetype')}
+*{margin:0;padding:0;box-sizing:border-box}
+body{margin:0;background:#110f17;overflow:hidden}
+canvas{display:block;width:1920px;height:1080px}
+</style>
+</head>
+<body>
+<canvas id="c" width="1920" height="1080"></canvas>
+<script>
+const W = 1920, H = 1080, FPS = 30;
+window.ASSETS = {};
+const ASSET_FILES = [
+  '01_ig_watchers.jpg','02_world_eye_net.jpg','03_codex_gigas.jpg','04_medieval_pope_devil.jpg',
+  '05_medieval_pact.jpg','06_beast_666.jpg','07_adam_weishaupt.jpg','08_bavaria_hall.jpg',
+  '09_secret_oath.jpg','10_council_engraving.jpg','11_robison_book_1797.jpg','12_masonic_apron.jpg',
+  '13_founding_fathers.jpg','14_dollar_pyramid.jpg','15_rothschild_dynasty.jpg','16_baphomet_levi.jpg',
+  '17_baphomet_bust.jpg','18_bohemian_grove_owl.jpg','19_concert_pyramid.jpg','20_jayz_kanye_roc.jpg',
+  '21_jayz_beyonce_roc.jpg','22_jayz_red_stage.jpg','23_rihanna_triangle.jpg','24_one_eye_collage.jpg',
+  '25_beyonce_eye_frame.jpg','26_black_eye_rdj.jpg','27_skull_bones_kerry.jpg','28_royal_bilderberg.jpg',
+  '29_mkultra_doc.jpg','30_mkultra_hearing.jpg','31_power_roundtable.jpg','32_wallstreet_skyline.jpg',
+  '33_occult_throne.jpg','34_occult_ritual_red.jpg'
+];
+window.ASSETS_READY = Promise.all(ASSET_FILES.map(fn => new Promise(resolve => {
+  const img = new Image();
+  img.onload = () => { window.ASSETS[fn] = img; resolve(); };
+  img.onerror = () => { console.warn('Asset load warning:', fn); resolve(); };
+  img.src = '../assets/' + fn;
+})));
+</script>
+<script src="lines.js"></script>
+<script src="words.js"></script>
+<script src="warp.js"></script>
+<script src="scenes_2d.js"></script>
+<script src="shots.js"></script>
+<script src="main.js"></script>
+</body>
+</html>

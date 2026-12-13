@@ -1,0 +1,19 @@
+{
+  "skill": "2d-exotic",
+  "voice": "fish",
+  "aspect": "16:9",
+  "shards": 12,
+  "env": {
+    "FISH_MODEL": "s3-pro-free",
+    "FISH_FALLBACK_MODEL": "s3-pro",
+    "FISH_REFERENCE_ID": "015e4f0be89c4c7b834ac30876597fc0",
+    "FISH_TEMPO": "1.08",
+    "FISH_WORKERS": "3",
+    "WHISPER_MODEL": "tiny",
+    "FFMPEG_PRESET": "veryfast",
+    "FFMPEG_TUNE": "animation",
+    "FFMPEG_CRF": "19",
+    "FFMPEG_THREADS": "1",
+    "GRAB_Q": "0.86"
+  }
+}

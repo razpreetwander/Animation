@@ -1,0 +1,25 @@
+{
+  "default_reference_id": "015e4f0be89c4c7b834ac30876597fc0",
+  "ranges": [
+    { "start": 0, "end": 2, "tag": "(mysterious)" },
+    { "start": 3, "end": 5, "tag": "(serious)" },
+    { "start": 6, "end": 17, "tag": "(storytelling)" },
+    { "start": 18, "end": 28, "tag": "(curious)" },
+    { "start": 29, "end": 36, "tag": "(serious)" },
+    { "start": 37, "end": 40, "tag": "(mysterious)" },
+    { "start": 41, "end": 60, "tag": "(intriguing)" },
+    { "start": 61, "end": 66, "tag": "(serious)" },
+    { "start": 67, "end": 73, "tag": "(tense)" },
+    { "start": 74, "end": 86, "tag": "(serious)" },
+    { "start": 87, "end": 97, "tag": "(tense)" },
+    { "start": 97, "end": 100, "tag": "(mysterious)" }
+  ],
+  "lines": {
+    "1": { "tag": "(whispering)" },
+    "37": { "tag": "(curious)" },
+    "67": { "tag": "(tense)" },
+    "68": { "tag": "(serious)" },
+    "93": { "tag": "(tense)" },
+    "100": { "tag": "(serious)" }
+  }
+}

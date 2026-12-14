@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Render clean high-DPI PNGs of source PDFs and extract Devanagari/English/Math text via Tesseract best LSTM."""
+"""Render contrast-normalized high-DPI PNGs and extract clean text + word TSV via Tesseract best LSTM."""
 from __future__ import annotations
 
 import json
@@ -32,8 +32,20 @@ def _decrypt_cmd_for(pdf: Path, dec_pdf: Path) -> Path:
     return pdf
 
 
-def ocr_one_pdf(args: tuple[str, int, str, bool]) -> tuple[str, bool, int, str]:
-    pdf_str, dpi, langs, save_jpg = args
+def _normalize_ink(png_path: Path) -> None:
+    """Turn colored ink (red/blue/purple/green text) into sharp dark grayscale on white background."""
+    im = Image.open(png_path).convert('RGB')
+    r, g, b = im.split()
+    # Minimum channel makes saturated red/blue/green dark while keeping white/light-tint backgrounds bright!
+    from PIL import ImageChops
+    dark = ImageChops.darker(ImageChops.darker(r, g), b)
+    # Contrast stretch: >210 -> white (255), <145 -> proportional black
+    lut = [255 if i > 210 else (0 if i < 65 else int((i - 65) * 255 / 145)) for i in range(256)]
+    dark.point(lut).save(png_path)
+
+
+def ocr_one_pdf(args: tuple[str, int, str, int, bool, bool]) -> tuple[str, bool, int, str]:
+    pdf_str, dpi, langs, psm, save_jpg, save_tsv = args
     pdf = Path(pdf_str)
     rel = pdf.relative_to(SRC_ROOT)
     dest_dir = OUT_ROOT / rel.parent / pdf.stem
@@ -48,7 +60,6 @@ def ocr_one_pdf(args: tuple[str, int, str, bool]) -> tuple[str, bool, int, str]:
         pref = tdp / 'pg'
         r = subprocess.run(['pdftoppm', '-r', str(dpi), '-png', str(dec_pdf), str(pref)], capture_output=True, text=True)
         if r.returncode != 0:
-            # Try with password flags directly
             for pw in _pws():
                 if not pw:
                     continue
@@ -60,38 +71,60 @@ def ocr_one_pdf(args: tuple[str, int, str, bool]) -> tuple[str, bool, int, str]:
             return (str(rel), False, 0, f'pdftoppm failed: {r.stderr.strip()[:120]}')
 
         pages_txt: list[str] = []
-        pages_meta: list[dict] = []
+        pages_tsv: list[dict] = []
         for idx, png in enumerate(pngs, 1):
-            im = Image.open(png).convert('L')
-            if ImageStat.Stat(im).stddev[0] < 1.8:
+            im_l = Image.open(png).convert('L')
+            if ImageStat.Stat(im_l).stddev[0] < 1.8:
                 continue
             if save_jpg:
                 rgb = Image.open(png).convert('RGB')
                 rgb.thumbnail((1200, 1700), Image.Resampling.LANCZOS)
                 rgb.save(dest_dir / f'page-{idx:03d}.jpg', quality=82, optimize=True)
 
-            t_res = subprocess.run(
+            _normalize_ink(png)
+            w_px, h_px = Image.open(png).size
+
+            tsv_raw = subprocess.run(
                 [
                     'tesseract', str(png), 'stdout',
                     '--tessdata-dir', str(TESS_DIR),
-                    '--oem', '1', '--psm', '3',
-                    '-l', langs,
+                    '--oem', '1', '--psm', str(psm),
+                    '-l', langs, 'tsv',
                 ],
                 env=env, capture_output=True, text=True,
-            )
-            txt = t_res.stdout.strip()
-            pages_txt.append(f'=== PAGE {idx} ===\n{txt}')
-            pages_meta.append({'page': idx, 'chars': len(txt)})
+            ).stdout
+            words = []
+            lines_map: dict[tuple[int, int, int], list[str]] = {}
+            for line in tsv_raw.splitlines()[1:]:
+                cols = line.split('\t')
+                if len(cols) >= 12 and cols[0] == '5' and cols[11].strip():
+                    key = (int(cols[2]), int(cols[3]), int(cols[4]))
+                    lines_map.setdefault(key, []).append(cols[11])
+                    words.append([
+                        int(cols[6]), int(cols[7]), int(cols[8]), int(cols[9]),
+                        int(float(cols[10])), cols[11]
+                    ])
+            t_txt = '\n'.join(' '.join(ws) for ws in lines_map.values()).strip()
+            pages_txt.append(f'=== PAGE {idx} ===\n{t_txt}')
+            if save_tsv:
+                pages_tsv.append({'page': idx, 'w': w_px, 'h': h_px, 'words': words})
 
         (dest_dir / 'ocr.txt').write_text('\n\n'.join(pages_txt) + '\n', encoding='utf-8')
-        return (str(rel), True, len(pages_meta), f'{sum(p["chars"] for p in pages_meta)}c')
+        if save_tsv:
+            (dest_dir / 'ocr_tsv.json').write_text(
+                json.dumps(pages_tsv, ensure_ascii=False, separators=(',', ':')),
+                encoding='utf-8',
+            )
+        return (str(rel), True, len(pages_txt), f'{sum(len(p) for p in pages_txt)}c')
 
 
 def main() -> int:
     raw_in = os.environ.get('TARGET_IN', '').strip()
-    dpi = int(os.environ.get('DPI_IN', '280').strip() or '280')
-    langs = os.environ.get('LANGS_IN', 'hin+eng').strip() or 'hin+eng'
+    dpi = int(os.environ.get('DPI_IN', '300').strip() or '300')
+    langs = os.environ.get('LANGS_IN', 'hin').strip() or 'hin'
+    psm = int(os.environ.get('PSM_IN', '6').strip() or '6')
     save_jpg = os.environ.get('SAVE_JPG', 'false').lower() == 'true'
+    save_tsv = os.environ.get('SAVE_TSV', 'true').lower() == 'true'
     workers = int(os.environ.get('WORKERS_IN', '4').strip() or '4')
 
     if not raw_in and (SRC_ROOT / 'ocr_request.txt').is_file():
@@ -101,20 +134,21 @@ def main() -> int:
             s = l.strip()
             if not s:
                 continue
-            if s.startswith('#save_jpg=true'):
-                save_jpg = True
-                continue
-            if s.startswith('#dpi='):
-                dpi = int(s.split('=', 1)[1])
-                continue
-            if s.startswith('#langs='):
+            if s.startswith('#save_jpg='):
+                save_jpg = s.split('=', 1)[1].strip().lower() == 'true'
+            elif s.startswith('#save_tsv='):
+                save_tsv = s.split('=', 1)[1].strip().lower() == 'true'
+            elif s.startswith('#dpi='):
+                dpi = int(s.split('=', 1)[1].strip())
+            elif s.startswith('#langs='):
                 langs = s.split('=', 1)[1].strip()
-                continue
-            if s.startswith('#'):
-                continue
-            req.append(s)
+            elif s.startswith('#psm='):
+                psm = int(s.split('=', 1)[1].strip())
+            elif not s.startswith('#'):
+                req.append(s)
     else:
         req = [b.strip() for b in raw_in.splitlines() if b.strip() and not b.strip().startswith('#')]
+
     pdfs: list[Path] = []
     for rp in req:
         cand = SRC_ROOT / rp
@@ -126,13 +160,13 @@ def main() -> int:
 
     seen: set[Path] = set()
     pdfs = [p for p in pdfs if not (p in seen or seen.add(p))]
-    print(f'OCR queued: {len(pdfs)} PDFs | dpi={dpi} | langs={langs} | save_jpg={save_jpg}', flush=True)
+    print(f'OCR queued: {len(pdfs)} PDFs | dpi={dpi} | langs={langs} | psm={psm} | save_tsv={save_tsv}', flush=True)
 
     OUT_ROOT.mkdir(parents=True, exist_ok=True)
     ok_cnt, errs = 0, []
     ctx = multiprocessing.get_context('spawn')
     with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as ex:
-        futs = {ex.submit(ocr_one_pdf, (str(p), dpi, langs, save_jpg)): p for p in pdfs}
+        futs = {ex.submit(ocr_one_pdf, (str(p), dpi, langs, psm, save_jpg, save_tsv)): p for p in pdfs}
         for i, fut in enumerate(as_completed(futs), 1):
             rel, ok, npg, info = fut.result()
             if ok:

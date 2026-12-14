@@ -1,0 +1,128 @@
+{
+ "title": "Meadow Surprises",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · POEM 9 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The meadow is full of fun surprises if you just take the time to look. Strolling on the fluffy, soft grass, hearing the stream, or watching a butterfly drink nectar from flowers can all bring immense joy. It's like receiving unexpected gifts from nature."
+  },
+  {
+   "type": "text",
+   "text": "If you walk a bit further, you might discover a rabbit hidden in the grass. You might not see it right away, but once it gets startled, it'll hop right out. You might also spot a dandelion that's bloomed from a golden bud a few days ago."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Meadow Surprises",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "There are all sorts of homes in the meadow. Burrows dug in the ground, nests tucked under the tall grass, and even ant hills. Every visitor can find something surprising there."
+  },
+  {
+   "type": "text",
+   "text": "Breaking Down the Poem"
+  },
+  {
+   "type": "text",
+   "text": "Stanza 1"
+  },
+  {
+   "type": "text",
+   "text": "Meadows have surprises, You can find them if you look; Walk softly through the velvet grass, And listen by the brook."
+  },
+  {
+   "type": "text",
+   "text": "Reference These lines are from Lois Brandt Phillips' poem, 'Meadow Surprises.' Context The poet tells us that a meadow is full of surprises. Explanation If you pay attention, a meadow has many surprises to show you. It's a real joy to walk on the fluffy soft grass and hear the sound of the brook."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 2"
+  },
+  {
+   "type": "text",
+   "text": "You may see a butterfly Rest upon a buttercup And unfold its drinking straws To sip the nectar up."
+  },
+  {
+   "type": "text",
+   "text": "Reference Same as Stanza 1. Context The poet paints a pretty picture of a sight you might see in the meadow. Explanation In the meadow, you might see a butterfly sitting on a buttercup flower, drinking up the sweet nectar as if it were using a straw."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 3"
+  },
+  {
+   "type": "text",
+   "text": "You may scare a rabbit Who is sitting very still; Though at first you may not see him, When he hops you will."
+  },
+  {
+   "type": "text",
+   "text": "Reference Same as Stanza 1. Context The poet describes another wonderful sight. Explanation If you're walking on the soft grass, you might not spot the rabbit hiding right away. But if your steps frighten it, it'll hop out of the grass. That's a sight worth seeing!"
+  },
+  {
+   "type": "text",
+   "text": "Stanza 4"
+  },
+  {
+   "type": "text",
+   "text": "A dandelion whose fuzzy head Was golden days ago Has turned to airy parachutes That flutter when you blow."
+  },
+  {
+   "type": "text",
+   "text": "Reference Same as Stanza 1. Context The poet describes how buds turn into flowers. Explanation Dandelions, those bright yellow flowers that looked like gold a few days back, have now blossomed. They flutter around when you blow on them."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 5"
+  },
+  {
+   "type": "text",
+   "text": "Explore the meadow houses, The burrows in the ground, A nest beneath tall grasses, The ant’s amazing mound."
+  },
+  {
+   "type": "text",
+   "text": "Reference Same as Stanza 1."
+  },
+  {
+   "type": "text",
+   "text": "Context The poet talks about some of the homes you can find in the meadow. Explanation If you explore the meadow, you'll find all sorts of homes. There are burrows dug by small animals, nests hidden under the tall grass, and ant hills."
+  },
+  {
+   "type": "text",
+   "text": "Stanza 6"
+  },
+  {
+   "type": "text",
+   "text": "Oh! Meadows have surprises And many things to tell; You may discover these yourself, If you look and listen well."
+  },
+  {
+   "type": "text",
+   "text": "Reference Same as Stanza 1. Context The poet reminds us again that a meadow is full of surprises. Explanation If you take the time to look closely and listen carefully, you'll find lots of beautiful surprises in the meadow."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

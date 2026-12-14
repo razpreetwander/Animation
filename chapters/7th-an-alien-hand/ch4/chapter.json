@@ -1,0 +1,68 @@
+{
+ "title": "Chandni",
+ "subtitle": "AN ALIEN HAND · GRADE 7 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Once upon a time, there was an old man named Abbu Khan who lived in Almora. He had a few pet goats, each with a funny name. Unfortunately, his goats often escaped at night to roam the hills, as they craved freedom. His goats were a special hill breed that disliked being tied up. Unfortunately, their desire for freedom would lead them to be eaten by an old wolf living in the hills."
+  },
+  {
+   "type": "text",
+   "text": "After losing all his goats, Abbu Khan felt very sad and decided not to have any more pet goats. But, he felt lonely without them and changed his mind. He decided to get a very young goat, hoping it would stay with him longer. He planned to shower it with so much love that it would never want to leave. So, he bought a cute young goat and named it Chandni."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Chandni",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Chandni lived with Abbu Khan for several years, but as she grew older, she too felt the pull of the hills. Her leash held her back, and she grew to hate it. She stopped eating and lost interest in Abbu Khan's stories, becoming thin and unhappy. Abbu Khan didn't understand her sadness, so Chandni decided to speak up. She asked to be allowed to go to the hills. Once Abbu Khan understood her desire, he warned her about the wolf. Chandni insisted she could defend herself, but despite her arguments, Abbu Khan still refused."
+  },
+  {
+   "type": "text",
+   "text": "He was frustrated and, wanting to keep Chandni safe, locked her in a small hut. He forgot to close the window, and that very night, Chandni escaped to the hills."
+  },
+  {
+   "type": "text",
+   "text": "Once Chandni reached the hills, she was thrilled with her freedom. It was the best day of her life. She spent hours playing in the fields and met a group of wild goats. They invited her to join them, but she wanted to enjoy her newfound freedom alone."
+  },
+  {
+   "type": "text",
+   "text": "As night fell, Chandni heard the wolf's howl. It scared her, and she briefly considered returning to Abbu Khan. But then she decided, \"Death in an open field is far better than life in a small hut.\""
+  },
+  {
+   "type": "text",
+   "text": "Chandni found herself face to face with the wolf. Despite being much smaller, she remained brave and decided, \"I must put up a good fight.\" She fought for her freedom, knowing that winning or losing was a matter of luck."
+  },
+  {
+   "type": "text",
+   "text": "Chandni fought courageously, battling the wolf all night. By morning, Chandni lay dead on the ground, the wolf ready to feast on her. A group of birds had watched the fight. While most believed the wolf had won, a wise old bird declared that Chandni was the true winner because she fought for her freedom."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

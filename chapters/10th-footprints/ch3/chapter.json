@@ -1,0 +1,56 @@
+{
+ "title": "The Midnight Visitor",
+ "subtitle": "FOOTPRINTS WITHOUT FEET · GRADE 10 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is by Robert Arthur and it is about a smart spy named Ausable. He had a friend named Fowler who was a writer. One day, they went out to have some fun together. Ausable told Fowler that he might have thought that he was a spy who faced danger and mystery every day, with people shooting at him and putting poison in his drink. But when Fowler met Ausable, he saw that he was a fat man who spoke French and German with an American accent. He had moved from Paris to Boston twenty years ago."
+  },
+  {
+   "type": "text",
+   "text": "They went to Ausable’s room and opened the door. They saw a man with a gun in the room. He was Max, another spy. He wanted to get a report about some rockets that Ausable was waiting for. Fowler was scared and shocked. He had never seen anything like this before."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Midnight Visitor",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Ausable made up a story about a balcony outside the window of the room. He wanted to trick Max. Then, someone knocked on the door very loudly. Ausable said that it was the police who came to check on him sometimes. Max was nervous and said he would hide on the balcony until they left."
+  },
+  {
+   "type": "text",
+   "text": "Max told them not to move or he would shoot them. He jumped out of the window and screamed. Then, Ausable opened the door and it was a waiter with some wine that he had ordered. The waiter left the wine and glasses on the table and went away. Fowler was confused and asked about the police. Ausable said that he lied about the police to scare Max. Fowler asked if Max was on the balcony, but Ausable said that there was no balcony at all. He made up the whole thing to fool Max, and Max believed him."
+  },
+  {
+   "type": "text",
+   "text": "This story shows how clever Ausable was in a dangerous situation. He made Max panic and jump out of the window and die. Ausable did not look like a cool spy, but he was a brilliant one. He saved himself and his friend Fowler from being killed.The Midnight Visitor teaches us that we should not be afraid in a hard situation but think clearly and find a way to solve the problem with our brains."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

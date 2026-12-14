@@ -1,0 +1,64 @@
+{
+ "title": "The Necklace",
+ "subtitle": "FOOTPRINTS WITHOUT FEET · GRADE 10 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is by Guy de Maupassant. He was a famous writer in the 19th century who wrote short stories about real-life situations. This story is about a pretty woman, Matilda Loisel, who lives in a small flat with her husband. He is a clerk who works for the government and loves his wife very much. They are not rich and have a simple life. Matilda is unhappy with her life and always wants to be rich. She wishes she had a big house and lots of money to buy nice clothes and jewellery, but she has none of them."
+  },
+  {
+   "type": "text",
+   "text": "One day, Mme Loisel’s husband brings her an invitation to a big party at the Minister’s house. He thinks his wife will be happy to see the invitation, but she is not. She throws the invitation away and cries about her life. She says she has nothing to wear for such a big party. She wants to look beautiful and get attention from everyone. Her husband feels sorry for Matilda and gives her all his money that he saved for four hundred francs to buy a nice dress. He wanted to buy a gun for himself but he gave the money to his wife to buy her dress."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Necklace",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "The week of the party comes and Matilda is worried again. She says she has no jewellery to go with her dress. Her husband tells her to ask her friend, Mme Jeanne Forestier, for a necklace. Matilda goes to Jeanne’s house and borrows a shiny diamond necklace."
+  },
+  {
+   "type": "text",
+   "text": "Mme Loisel goes to the party with her husband and is happy with how she looks. She gets a lot of attention from the people at the party. They have a great time at the party. They leave the party late at night and go home. When they get home, Matilda realises that the necklace is gone from her neck. She and her husband are very scared that it might have dropped in the cab that they took from the party. Her husband goes back to look for it on the streets but he does not find it."
+  },
+  {
+   "type": "text",
+   "text": "He also goes to the police and puts an ad in the newspapers offering a reward, but nothing works. They have no choice but to write a letter to Mme Forestier and tell her that the clasp broke and they will fix it and return it soon. They find another necklace that looks like the one they lost and decide to replace it with"
+  },
+  {
+   "type": "text",
+   "text": "the old one. But the new necklace is very costly and costs thirty-six thousand francs. Matilda’s father-in-law had left eighteen thousand francs for his son. They use that money and borrow more money to buy the new necklace. They buy the necklace with all their money and debt."
+  },
+  {
+   "type": "text",
+   "text": "Their life changes a lot because of the big loan. They move to a smaller place and Matilda does all the work at home. Her husband works hard in many jobs to pay back the loan. Ten years pass and they look older and tired because of all the work. One day, Matilda meets Mme Jeanne Forestier, who does not recognize her because she looks so different. Mme Loisel tells her friend what happened and how they had to pay for the expensive necklace that they lost. Mme Forestier is shocked and tells her that the necklace that she lent her for the party was not real and was worth only five hundred francs.The Necklace tells Class 10 students that we should be happy with what we have and not want things that are too expensive for us. Wanting too much can make us unhappy and lose our peace of mind."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

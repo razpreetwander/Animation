@@ -1,0 +1,52 @@
+{
+ "title": "Geography Lesson",
+ "subtitle": "HONEYDEW · GRADE 8 · NCERT · POEM 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The City from Above In the first part of this poem, the poet talks about his city. He tells us how it looks from the window of a flying machine. He says that the city grew as the people needed it. So what seemed messy on the ground seemed right from above."
+  },
+  {
+   "type": "text",
+   "text": "Why People Live Where They Do Now the flying machine goes higher—ten thousand feet high. The poet can see why people live where they do. He can see that the cities in his country are near the rivers. The low lands are full of people for the same reason. It is because people need land and water."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Geography Lesson",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "More Water than Land When the flying machine goes even higher—six miles high, the earth looks like a ball. From that height, it is clear that the earth has more water than land. But there is one thing he does not understand. It is hard to understand why people hate and hurt each other."
+  },
+  {
+   "type": "text",
+   "text": "The Puzzle So it is easy to understand why people live where they do from a height. But it is very hard to understand why humans hate each other. This is a puzzle."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

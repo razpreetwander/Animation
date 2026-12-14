@@ -1,0 +1,2206 @@
+{
+ "title": "पाठ 5. समान्तर श्रेढ़ी",
+ "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 5.1",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित स्थितयों में से किन स्थितयों में संबद्ध संख्याओं की सूची A.P है और क्यों?"
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "पाठ 5. समान्तर श्रेढ़ी",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(1) प्रत्येक किलों मीटर के बाद टैक्सी का किराया, जबकि प्रथम किल्लो मीटर के लिए किराया 15 रु० है और"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "प्रत्येक अतिरिक्त किल्लो मीटर के लिए किराया 8 रु० है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "प्रथम किलोमीटर का किराया = 15 रुपये |"
+  },
+  {
+   "type": "text",
+   "text": "अतिरिक्त किलोमीटर का किराया = 8 रुपये"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखला",
+   "text": "15, 23, 31, 39................................",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "जाँच",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "a = 15"
+  },
+  {
+   "type": "text",
+   "text": "d₁ = a₂ - a₁"
+  },
+  {
+   "type": "text",
+   "text": "= 23 - 15 = 8"
+  },
+  {
+   "type": "text",
+   "text": "d₂ = a₃ - a₂"
+  },
+  {
+   "type": "text",
+   "text": "= 31 - 23 = 8"
+  },
+  {
+   "type": "text",
+   "text": "d₃ = a₄ - a₃"
+  },
+  {
+   "type": "text",
+   "text": "= 39 - 31 = 8"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि सभी अंतरों का अंतर सामान है अर्थात सार्वअंतर = 8 है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए दिया गया सूची A. P है |"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) किसी बेलन (cylinder) में उपस्थित हवा की मात्रा, जबकि वायु निकालने वाला पम्प प्रत्येक बार बेलन की"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हवा का ¼ भाग बाहर निकाल देता है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "माना बेलन में हवा की मात्रा 1 है |"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) प्रत्येक मीटर की खुदाई के बाद, एक कुआं खोदने में आई लागत, जबकि प्रथम मीटर खुदाई की लागत 150"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "रु० है और बाद में प्रत्येक खुदाई की लागत 50 रु० बढ़ती जाती है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "प्रथम मीटर का लागत = 150,"
+  },
+  {
+   "type": "text",
+   "text": "दुसरे मीटर खुदाई की लागत = 150 + 50 = 200"
+  },
+  {
+   "type": "text",
+   "text": "तीसरे मीटर खुदाई की लागत = 200 + 50 = 250"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखला",
+   "text": "150, 200, 250, 300...........................",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "जाँच",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "a = 150"
+  },
+  {
+   "type": "text",
+   "text": "d₁ = a₂ - a₁"
+  },
+  {
+   "type": "text",
+   "text": "= 200 - 150 = 50"
+  },
+  {
+   "type": "text",
+   "text": "d₂ = a₃ - a₂"
+  },
+  {
+   "type": "text",
+   "text": "= 250 - 200 = 50"
+  },
+  {
+   "type": "text",
+   "text": "d₃ = a₄ - a₃"
+  },
+  {
+   "type": "text",
+   "text": "= 300 - 250 = 50"
+  },
+  {
+   "type": "text",
+   "text": "सार्व अंतर = 50 यहाँ सार्व अंतर समान है इसलिए यह श्रृंखला A.P है |"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iv) खाते में प्रत्येक वर्ष का मिश्रधन, जबकि 10000 रु० की राशि 8 % वार्षिक की दर से चक्रवृद्धि ब्याज पर"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "जमा की जाती है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "पहले वर्ष की राशि = 10000"
+  },
+  {
+   "type": "text",
+   "text": "तीसरे वर्ष की राशि = 11664"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखखा",
+   "text": "10000, 10800, 11664.....................",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "स्पष्ट है कि इस श्रृंखला का सार्व अंतर समान नहीं है अत: A.P नहीं है |"
+  },
+  {
+   "type": "text",
+   "text": "Q2. दी हुई A.P के प्रथम चार पद लिखिए, जबकि प्रथम पद a और सार्व अंतर d निम्नलिखित हैं:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) a = 10, d = 10"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "a = 10"
+  },
+  {
+   "type": "text",
+   "text": "a₂ = a + d ⇒ 10 + 10 = 20"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = a + 2d ⇒ 10 + 2 × 10 = 30"
+  },
+  {
+   "type": "text",
+   "text": "a₄ = a + 3d ⇒ 10 + 3 × 10 = 40"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखखा",
+   "text": "10, 20, 30, 40......................",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "प्रथम चार पद",
+   "text": "10, 20, 30 और 40",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) a = –2, d = 0"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "a = –2"
+  },
+  {
+   "type": "text",
+   "text": "a₂ = a + d ⇒ –2 + 0 = –2"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = a + 2d ⇒ –2 + 2 × 0 = –2"
+  },
+  {
+   "type": "text",
+   "text": "a₄ = a + 3d ⇒ –2 + 3 × 0 = –2"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखखाद",
+   "text": "–2, –2......................",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "प्रथम चार पद",
+   "text": "–2, –2 और –2",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) a = 4, d = – 3"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "a = 4"
+  },
+  {
+   "type": "text",
+   "text": "a₂ = a + d ⇒ 4 + – 3 = 1"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = a + 2d ⇒ 4 + 2 × – 3 = –2"
+  },
+  {
+   "type": "text",
+   "text": "a₄ = a + 3d ⇒ 4 + 3 × – 3 = –5"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखखा",
+   "text": "4, 1, – 3, –5......................",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "प्रथम चार पद",
+   "text": "4, 1, – 3 और –5",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(v) a = – 1.25, d = – 0.25"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "a = – 1.25"
+  },
+  {
+   "type": "def",
+   "term": "a₂ = a + d ⇒",
+   "text": "1.25 + – 0.25 = - 1.5",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "a₃ = a + 2d ⇒",
+   "text": "1.25 + 2 × – 0.25 = –1.75",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "a₄ = a + 3d ⇒",
+   "text": "1.25 + 3 × – 0.25 = –2",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "श्रृंखखा",
+   "text": "– 1.25, - 1.5, –1.75, –2......................",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "प्रथम चार पद",
+   "text": "– 1.25, - 1.5, –1.75 और –2",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q4. निम्नलिखित में से कौन-कौन A.P हैं? यदि कोई A.P है, तो इसका सार्व अंतर ज्ञात कीजिए और इनके तीन पद लिखिए |"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) 3, 1, – 1, – 3,..."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "d₁ = a₂ - a₁"
+  },
+  {
+   "type": "text",
+   "text": "= 1 - 3 = - 2"
+  },
+  {
+   "type": "text",
+   "text": "d₂ = a₃ - a₂"
+  },
+  {
+   "type": "text",
+   "text": "= -1 - (1) = - 2"
+  },
+  {
+   "type": "text",
+   "text": "d₃ = a₄ - a₃"
+  },
+  {
+   "type": "text",
+   "text": "= -3 - (-1) = -3 + 1 = - 2"
+  },
+  {
+   "type": "text",
+   "text": "सार्व अंतर = - 2 चूँकि सार्व अंतर समान है इसलिए यह A.P है |"
+  },
+  {
+   "type": "heading",
+   "text": "इनके अगले तीन पद हैं",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "a₅ = a + 4d = 3 + 4×(- 2) = 3 - 8 = - 5"
+  },
+  {
+   "type": "text",
+   "text": "a₆ = a + 4d = 3 + 5×(- 2) = 3 - 10 = - 7"
+  },
+  {
+   "type": "text",
+   "text": "a₇ = a + 4d = 3 + 6×(- 2) = 3 - 12 = - 9 - 5, - 7, - 9"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) – 1.2, – 3.2, – 5.2, – 7.2,..."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "a = – 1.2"
+  },
+  {
+   "type": "text",
+   "text": "d₁ = a₂ - a₁"
+  },
+  {
+   "type": "text",
+   "text": "= –3.2 – (–1.2 )"
+  },
+  {
+   "type": "def",
+   "term": "=",
+   "text": "3.2 + 1.2 = – 2",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "d₂ = a₃ - a₂"
+  },
+  {
+   "type": "text",
+   "text": "= –5.2 – (–3.2 )"
+  },
+  {
+   "type": "def",
+   "term": "=",
+   "text": "5.2 + 3.2 = – 2",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "d₃ = a₄ - a₃"
+  },
+  {
+   "type": "text",
+   "text": "= –7.2 – (–5.2 )"
+  },
+  {
+   "type": "def",
+   "term": "=",
+   "text": "7.2 + 5.2 = – 2",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "सार्व अंतर =",
+   "text": "2 चूँकि सार्व अंतर समान है इसलिए यह A.P है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "इनके अगले तीन पद हैं",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "a₅ = a + 4d =",
+   "text": "1.2 + 4×(- 2) = – 1.2 - 8 = – 9.2",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "a₆ = a + 4d =",
+   "text": "1.2 + 5×(- 2) = – 1.2 - 10 = – 11.2",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "a₇ = a + 4d =",
+   "text": "1.2 + 6×(- 2) = – 1.2 - 12 = – 13.2",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "⇒",
+   "text": "9.2, – 11.2, – 13.2",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(iv) – 10, – 6, – 2,..."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "a = – 10"
+  },
+  {
+   "type": "text",
+   "text": "d₁ = a₂ - a₁"
+  },
+  {
+   "type": "text",
+   "text": "= –6 – (–10 )"
+  },
+  {
+   "type": "def",
+   "term": "=",
+   "text": "6 + 10 = 4",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "d₂ = a₃ - a₂"
+  },
+  {
+   "type": "text",
+   "text": "= –2 – (–6 )"
+  },
+  {
+   "type": "text",
+   "text": "= – 2 + 6 = 4"
+  },
+  {
+   "type": "text",
+   "text": "d₃ = a₄ - a₃"
+  },
+  {
+   "type": "text",
+   "text": "= 2 – (–2 )"
+  },
+  {
+   "type": "text",
+   "text": "= 2 + 2 = 4"
+  },
+  {
+   "type": "text",
+   "text": "सार्व अंतर = 4 चूँकि सार्व अंतर समान है इसलिए यह A.P है |"
+  },
+  {
+   "type": "heading",
+   "text": "इनके अगले तीन पद हैं",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "a₅ = a + 4d =",
+   "text": "10 + 4×(4) = – 10 + 16 = 6",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "a₆ = a + 4d =",
+   "text": "10 + 5×(4) = – 10 + 20 = 10",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "a₇ = a + 4d =",
+   "text": "10 + 6×(4) = – 10 + 24 = 14",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 6, 10, 14"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 5.2",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित सारणी में, रिक्त स्थानों को भरिए, जहाँ A.P का प्रथम पद a, सार्व अंतर d और शवाँ पद an"
+  },
+  {
+   "type": "heading",
+   "text": "है",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) a = 7, d = 3, n = 8 an =?"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "a₈ = 7 + (8 - 1)3"
+  },
+  {
+   "type": "text",
+   "text": "= 7 + 7 ×3 = 7 + 21"
+  },
+  {
+   "type": "text",
+   "text": "= 28"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(ii) a = - 18, n = 10, an = 0, d =?,"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "a₁₀ = - 18 + (10 - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "0 = -18 + 9d"
+  },
+  {
+   "type": "text",
+   "text": "9d = 18"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) d = -3, n = 18, an = -5, a =?"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "a₁₈ = a + (18 - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "-5 = a + 17(- 3)"
+  },
+  {
+   "type": "text",
+   "text": "-5 + 51 = a"
+  },
+  {
+   "type": "text",
+   "text": "a = 46"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iv) a = - 18.9, d = 2.5, an = 3.6 n =?"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "3.6 = - 18.9 + (n - 1)2.5"
+  },
+  {
+   "type": "text",
+   "text": "3.6 + 18.9 = (n - 1)2.5"
+  },
+  {
+   "type": "text",
+   "text": "(n - 1)2.5 = 22.5"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(v) a = 3.5, d = 0, n = 105, an =?"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1)d"
+  },
+  {
+   "type": "text",
+   "text": "= 3.5 + (105 - 1)0"
+  },
+  {
+   "type": "text",
+   "text": "= 3.5 + 0"
+  },
+  {
+   "type": "text",
+   "text": "= 3.5"
+  },
+  {
+   "type": "text",
+   "text": "Q2. निम्नलिखित में सही उत्तर चुनिए और उसका औचित्य दीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) A.P: 10, 7, 4,...................... का 30 वाँ पद है:",
+    "(A) 97 (B) 77 (C) –77 (D) – 87"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "a = 10, d = 7 - 10 = -3"
+  },
+  {
+   "type": "text",
+   "text": "30 वाँ पद =?"
+  },
+  {
+   "type": "text",
+   "text": "a₃₀ = a + 29d"
+  },
+  {
+   "type": "text",
+   "text": "= 10 + 29(-3)"
+  },
+  {
+   "type": "text",
+   "text": "= 10 - 87"
+  },
+  {
+   "type": "text",
+   "text": "= - 77"
+  },
+  {
+   "type": "text",
+   "text": "Correct Answer: (C) - 77"
+  },
+  {
+   "type": "text",
+   "text": "Correct Answer: (B) 22"
+  },
+  {
+   "type": "text",
+   "text": "Q3. निम्नलिखित समांतर श्रेढ़ी में, रिक्त खानों (boxes) के पदों को ज्ञात कीजिए |"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) a = 2, b =?, c = 26"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "Solution",
+   "text": "(ii) a₂ = 13,",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "∴ a + d = 13................ (1)"
+  },
+  {
+   "type": "text",
+   "text": "a₄ = 3"
+  },
+  {
+   "type": "text",
+   "text": "∴ a + 3d = 3.................(2) समी0 (2) में से (1) घटाने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 3d - (a + d) = 3 - 13"
+  },
+  {
+   "type": "text",
+   "text": "a + 3d - a - d = -10"
+  },
+  {
+   "type": "text",
+   "text": "2d = - 10"
+  },
+  {
+   "type": "text",
+   "text": "d = -5 d का मान समी0 (1) में रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + d = 13"
+  },
+  {
+   "type": "text",
+   "text": "a + (- 5) = 13"
+  },
+  {
+   "type": "text",
+   "text": "a = 13 + 5"
+  },
+  {
+   "type": "text",
+   "text": "a = 18"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = a + 2d = 18 + 2 (-5)"
+  },
+  {
+   "type": "text",
+   "text": "= 18 - 10 = 8"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "18, 13, 8, 3",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q4. A.P.: 3, 8, 13, 18,... का कौन सा पद 78 है?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "a = 3, d = 8 - 3 = 5, an = 78"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "78 = 3 + (n - 1) 5"
+  },
+  {
+   "type": "text",
+   "text": "78 - 3 = (n - 1) 5"
+  },
+  {
+   "type": "text",
+   "text": "75 = (n - 1) 5"
+  },
+  {
+   "type": "text",
+   "text": "n - 1 = 75/5"
+  },
+  {
+   "type": "text",
+   "text": "n - 1 = 15"
+  },
+  {
+   "type": "text",
+   "text": "n = 15 + 1"
+  },
+  {
+   "type": "text",
+   "text": "n = 16"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "16 वाँ पद 78 है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q5. निम्नलिखित समांतर श्रेढियों में से प्रत्येक श्रेढ़ी में कितने पद हैं?"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) 7, 13, 19,................., 205"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "a = 7, d = 13 - 7 = 6, an = 205"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "205 = 7 + (n - 1) 6"
+  },
+  {
+   "type": "text",
+   "text": "205 - 7 = (n - 1) 6"
+  },
+  {
+   "type": "text",
+   "text": "198 = (n - 1) 6"
+  },
+  {
+   "type": "text",
+   "text": "n - 1 = 33"
+  },
+  {
+   "type": "text",
+   "text": "n = 33 + 1"
+  },
+  {
+   "type": "text",
+   "text": "n = 34 इस श्रेढ़ी में 34 पद हैं |"
+  },
+  {
+   "type": "text",
+   "text": "इस श्रेढ़ी में 27 पद हैं |"
+  },
+  {
+   "type": "text",
+   "text": "Q6. क्या A.P., 11, 8, 5, 2... का एक पद - 150 है? क्यों?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "a = 11, d = 8 - 11 = - 3 और an = - 150"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "- 150 = 11 + (n - 1) - 3"
+  },
+  {
+   "type": "text",
+   "text": "- 150 - 11 = (n - 1) -3"
+  },
+  {
+   "type": "text",
+   "text": "- 161 = (n - 1) - 3"
+  },
+  {
+   "type": "text",
+   "text": "n - 1 = 53. 66"
+  },
+  {
+   "type": "text",
+   "text": "n = 53.66 + 1"
+  },
+  {
+   "type": "text",
+   "text": "n = 54.66 यहाँ n एक भिन्‍्नात्मक संख्या है जो n के लिए संभव नहीं है इसलिए - 150 दिए गए A.P का पद नहीं है |"
+  },
+  {
+   "type": "text",
+   "text": "Q7. उस A.P का 31वाँ पद ज्ञात कीजिए, जिसका 11वाँ पद 38 है और 16वाँ पद 73 है।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "31वाँ पद =?"
+  },
+  {
+   "type": "text",
+   "text": "a₁₁ = 38"
+  },
+  {
+   "type": "text",
+   "text": "⇒a + 10d = 38..................... (1)"
+  },
+  {
+   "type": "text",
+   "text": "a₁₆ = 73"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 15d = 73..................... (2) समी0 (2) में से (1) घटाने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 15d - (a + 10d ) = 73 - 38"
+  },
+  {
+   "type": "text",
+   "text": "a + 15d - a - 10d = 35"
+  },
+  {
+   "type": "text",
+   "text": "5d = 35"
+  },
+  {
+   "type": "text",
+   "text": "d = 7 समी0 (1) में d का मान 7 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 10d = 38"
+  },
+  {
+   "type": "text",
+   "text": "a = 10 (7) = 38"
+  },
+  {
+   "type": "text",
+   "text": "a = 38 - 70"
+  },
+  {
+   "type": "text",
+   "text": "a = - 32"
+  },
+  {
+   "type": "text",
+   "text": "अब, a₃₁ = a + 30d"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a₃₁ = - 32 + 30(7)"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a₃₁ = - 32 + 210"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a₃₁ = 178"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "31 वाँ पद 178 है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q8. एक A.P में 50 पद हैं, जिसका तीसरा पद 12 है और अंतिम पद 106 है। इसका 29वाँ पद ज्ञात कीजिए।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "A.P में 50 पद हैं |"
+  },
+  {
+   "type": "text",
+   "text": "अत: n = 50"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 2d = 12..................... (1) और अंतिम पद 106 है।"
+  },
+  {
+   "type": "text",
+   "text": "an = 106"
+  },
+  {
+   "type": "text",
+   "text": "या a₅₀ = 106"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 49d = 106..................... (2) समी0० (2) में से (1) घटाने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 49d - (a + 2d ) = 106 - 12"
+  },
+  {
+   "type": "text",
+   "text": "a + 49d - a - 2d = 94"
+  },
+  {
+   "type": "text",
+   "text": "47d = 94"
+  },
+  {
+   "type": "text",
+   "text": "d = 2 समी0 (1) में d का मान 2 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 2d = 12"
+  },
+  {
+   "type": "text",
+   "text": "a = 2(2) = 12"
+  },
+  {
+   "type": "text",
+   "text": "a = 12 - 4"
+  },
+  {
+   "type": "text",
+   "text": "a = 8"
+  },
+  {
+   "type": "text",
+   "text": "अब, a₂₉ = a + 28d"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a₂₉ = 8 + 28(2)"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a₂₉ = 8 + 56"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a₂₉ = 64"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "29 वाँ पद 64 है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q9. यदि किसी A.P के तीसरे और नाँवें पद क्रमशः 4 और -8 हैं, तो इसका कौन-सा पद शून्य होगा?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = 4"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 2d = 4..................... (1) और नौवा पद - 8 है।"
+  },
+  {
+   "type": "text",
+   "text": "a₉ = - 8"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 8d = - 8..................... (2) समी0० (2) में से (1) घटाने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 8d - (a + 2d ) = - 8 - 4"
+  },
+  {
+   "type": "text",
+   "text": "a + 8d - a - 2d = - 12"
+  },
+  {
+   "type": "text",
+   "text": "6d = - 12"
+  },
+  {
+   "type": "text",
+   "text": "d = - 2 समी0० (1) में d का मान 2 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 2d = 4"
+  },
+  {
+   "type": "text",
+   "text": "a = 2(-2) = 4"
+  },
+  {
+   "type": "text",
+   "text": "a = 4 + 4"
+  },
+  {
+   "type": "text",
+   "text": "a = 8"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "a = 8, और d = - 2 माना n वाँ पद शून्य है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "an = 0"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 0 = 8 + (n - 1) -2"
+  },
+  {
+   "type": "text",
+   "text": "⇒ - 8 = (n - 1) -2"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n - 1 = 4"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n = 4 + 1 = 5"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "5 वाँ पद शून्य है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Q10. किसी A.P का 17वाँ पद उसके 10 0वें पद से 7 अधिक है। इसका सार्व अंतर ज्ञात कीजिए।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि 17वाँ पद उसके 10 0वें पद से 7 अधिक है।"
+  },
+  {
+   "type": "text",
+   "text": "∴ a₁₇ - a₁₀ = 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 16d - (a + 9d) = 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒a + 16d - a - 9d = 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 7d = 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒ d = 1"
+  },
+  {
+   "type": "text",
+   "text": "सार्व अंतर = 1"
+  },
+  {
+   "type": "text",
+   "text": "Q11. A.P.: 3, 15, 27, 39,......... का कौन-सा पद उसके 54 वें पद से 132 अधिक होगा?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "a = 3, d = 15 - 3 = 12"
+  },
+  {
+   "type": "text",
+   "text": "a₅₄ = a + 53d"
+  },
+  {
+   "type": "text",
+   "text": "= 3 + 53(12)"
+  },
+  {
+   "type": "text",
+   "text": "= 3 + 636"
+  },
+  {
+   "type": "text",
+   "text": "= 639 वह पद जो 54 वें पद से 132 अधिक होगा"
+  },
+  {
+   "type": "text",
+   "text": "an = a₅₄ + 132"
+  },
+  {
+   "type": "text",
+   "text": "= 639 + 132"
+  },
+  {
+   "type": "text",
+   "text": "= 771"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 771 = 3 + (n - 1) 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 771 - 3 = (n - 1) 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 768 = (n - 1) 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n - 1 = 64"
+  },
+  {
+   "type": "text",
+   "text": "⇒n = 64 + 1 = 65"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "65 वाँ पद 54 वें पद से 132 अधिक है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q12. दो समांतर श्रेढियों का सार्व अंतर समान है। यदि इनके 100 पदों का अंतर 100 है, तो इनके 1000 4000वें पदों का अंतर क्या होगा?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "माना प्रथम A.P का प्रथम पद = a"
+  },
+  {
+   "type": "text",
+   "text": "और दुसरे A.P का प्रथम पद = a' है |"
+  },
+  {
+   "type": "text",
+   "text": "और सार्व अंतर d है [चूँकि सार्व अंतर समान है ] दिया है"
+  },
+  {
+   "type": "text",
+   "text": "प्रश्नानुसार,"
+  },
+  {
+   "type": "text",
+   "text": "a₁₀₀ - a'₁₀₀ = 100"
+  },
+  {
+   "type": "text",
+   "text": "a + 99d - (a' + 99d) = 100"
+  },
+  {
+   "type": "text",
+   "text": "a + 99d - a' - 99d = 100"
+  },
+  {
+   "type": "text",
+   "text": "a - a' = 100................ (1)"
+  },
+  {
+   "type": "text",
+   "text": "a₁₀₀₀ - a'₁₀₀₀ = a + 999d - (a' + 999d)"
+  },
+  {
+   "type": "text",
+   "text": "= a + 999d - a' - 999d"
+  },
+  {
+   "type": "text",
+   "text": "= a + a'"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि a + a' = 100 है समी0 (1) से इसलिए, 1000 पदों का अंतर भी 100 है |"
+  },
+  {
+   "type": "heading",
+   "text": "Q13. तीन अंकों वाली कितनी संख्याएँ 7 से विभाज्य हैं?",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "तीन अंको की संख्या 100.................. 999 के बीच होती है |"
+  },
+  {
+   "type": "heading",
+   "text": "अत: 7 से विभाज्य संख्यायें है",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "105, 112, 119,........................ 994 इससे हमें एक A.P प्राप्त होता है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ a = 105, d = 7 और an = 994"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 994 = 105 + (n - 1) 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 994 - 105 = (n - 1) 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 889 = (n - 1) 7"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n - 1 = 127"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n = 127 + 1 = 128"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "तीन अंकों वाली 7 से विभाज्य संख्या 128 हैं |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "Q14. 10 और 250 के बीच में 4 के कितने गुणज हैं?",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "10 और 250 के बीच 4 के गुणज के लिए A.P है |"
+  },
+  {
+   "type": "text",
+   "text": "12, 16, 20,........................ 248"
+  },
+  {
+   "type": "text",
+   "text": "∴ a = 12, d = 4 और an = 248"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 248 = 12 + (n - 1) 4"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 248 - 12 = (n - 1) 4"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 236 = (n - 1) 4"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n - 1 = 59"
+  },
+  {
+   "type": "text",
+   "text": "⇒ n = 59 + 1 = 60 10 और 250 के बीच 4 के गुणजों की संख्या 60 हैं |"
+  },
+  {
+   "type": "text",
+   "text": "Q15. n के किस मान के लिए, दोनों समांतर श्रेढियों 63, 65, 67,.......... और 3, 10, 17, .................. के n वें पद बराबर होंगे?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "प्रथम A.P: 63, 65, 67,.........."
+  },
+  {
+   "type": "text",
+   "text": "जिसमैं, a = 63, d = 65 - 63 = 2"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "= 63 + (n - 1) 2"
+  },
+  {
+   "type": "text",
+   "text": "= 63 + 2n - 2"
+  },
+  {
+   "type": "text",
+   "text": "= 61 + 2n.................... (1) दवितीय A.P: 3, 10, 17,.................."
+  },
+  {
+   "type": "text",
+   "text": "जिसमैं, a = 3, d = 10 - 3 = 7"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n - 1) d"
+  },
+  {
+   "type": "text",
+   "text": "= 3 + (n - 1) 7"
+  },
+  {
+   "type": "text",
+   "text": "= 3 + 7n - 7"
+  },
+  {
+   "type": "text",
+   "text": "= - 4 + 7n.................... (1) चूँकि n वाँ पद बराबर हैं, इसलिए (1) तथा (2) से"
+  },
+  {
+   "type": "text",
+   "text": "61 + 2n = - 4 + 7n"
+  },
+  {
+   "type": "text",
+   "text": "61 + 4 = 7n - 2n"
+  },
+  {
+   "type": "text",
+   "text": "5n = 65"
+  },
+  {
+   "type": "text",
+   "text": "n = 65/5"
+  },
+  {
+   "type": "text",
+   "text": "n = 13"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "दोनों A.P का 13 वाँ पद बराबर हैं |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q16. वह A.P ज्ञात कीजिए जिसका तीसरा पद 16 है और 7वाँ पद 5 5वें पद से 12 अधिक है।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "माना प्रथम पद = a, और सार्व अंतर = d तो,"
+  },
+  {
+   "type": "text",
+   "text": "a₃ = 16"
+  },
+  {
+   "type": "text",
+   "text": "० a + 2d = 16..................... (1)"
+  },
+  {
+   "type": "text",
+   "text": "a₇ - a₅ = 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 6d - (a + 4d) = 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ a + 6d - a - 4d = 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 2d = 12"
+  },
+  {
+   "type": "text",
+   "text": "⇒ d = 6 अब d का मान समीकरण (1) मैं रखने पर '"
+  },
+  {
+   "type": "text",
+   "text": "a + 2d = 16"
+  },
+  {
+   "type": "text",
+   "text": "a + 2(6) = 16"
+  },
+  {
+   "type": "text",
+   "text": "a + 12 = 16"
+  },
+  {
+   "type": "text",
+   "text": "a = 16 - 12"
+  },
+  {
+   "type": "text",
+   "text": "a = 4 a, a + d, a + 2d, a + 3d.................."
+  },
+  {
+   "type": "text",
+   "text": "⇒ 4, 4 + 6, 4 + 2(6), 4 + 3(6),..............."
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "अभीष्ट A.P: ⇒ 4, 10, 16, 22..............................",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Q17. A.P.: 3, 8, 13,..., 253 में अंतिम पद से 20वाँ पद ज्ञात कीजिए।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "दिया गया A.P.: 3, 8, 13,..., 253 है |"
+  },
+  {
+   "type": "text",
+   "text": "प्रथम पद की ओर से a = 3, d = 8 - 3 = 5"
+  },
+  {
+   "type": "text",
+   "text": "परन्तु अंतिम पद से a = 253, n = 20,"
+  },
+  {
+   "type": "text",
+   "text": "और सार्व अंतर d = - 5, [चूँकि अंतिम पद से d का मान ऋणात्मक हो जायेगा ]"
+  },
+  {
+   "type": "text",
+   "text": "a₂₀ = a + 19d"
+  },
+  {
+   "type": "text",
+   "text": "= 253 + 19(-5)"
+  },
+  {
+   "type": "text",
+   "text": "= 253 - 95"
+  },
+  {
+   "type": "text",
+   "text": "= 158"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "अंतिम पद से 20 वाँ पद 158 है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q18. किसी A.P. के चौथे और 8 8वें पदों का योग 24 है तथा छठे और 10 पदों का योग 44 है। इस A.P. के प्रथम तीन पद ज्ञात कीजिए।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "a₄ + a₈ = 24"
+  },
+  {
+   "type": "text",
+   "text": "या a + 3d + a + 7d = 24"
+  },
+  {
+   "type": "text",
+   "text": "या 2a + 10d = 24"
+  },
+  {
+   "type": "text",
+   "text": "या 2(a + 5d) = 24"
+  },
+  {
+   "type": "text",
+   "text": "या a + 5d = 12 ……………………. (1) इसीप्रकार,"
+  },
+  {
+   "type": "text",
+   "text": "A₆ + a₁₀ = 44"
+  },
+  {
+   "type": "text",
+   "text": "या a + 5d + a + 9d = 44"
+  },
+  {
+   "type": "text",
+   "text": "या 2a + 14d = 44"
+  },
+  {
+   "type": "text",
+   "text": "या 2(a + 7d) = 44"
+  },
+  {
+   "type": "text",
+   "text": "या a + 7d = 22 ……………………. (2) समीकरण (2) में से (1) घटाने पर"
+  },
+  {
+   "type": "def",
+   "term": "(a + 7d)",
+   "text": "(a + 5d) = 22 - 12",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "या a + 7d",
+   "text": "a - 5d = 10",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "या 2d = 10"
+  },
+  {
+   "type": "text",
+   "text": "या d = 5"
+  },
+  {
+   "type": "text",
+   "text": "समीकरण (1) में d = 5 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "a + 5(5) = 12"
+  },
+  {
+   "type": "text",
+   "text": "या a + 25 = 12"
+  },
+  {
+   "type": "text",
+   "text": "या a = 12 – 25"
+  },
+  {
+   "type": "text",
+   "text": "या a = - 13"
+  },
+  {
+   "type": "heading",
+   "text": "अत: A.P के प्रथम 3 पद है",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "-13, -13 + 5, -13 + 2(5) -13, - 8, - 3"
+  },
+  {
+   "type": "text",
+   "text": "Q19. सुब्बा राव ने 1995 में D 5000 के मासिक वेतन पद कार्य आरंभ किया और प्रत्येक वर्ष 200 की वेतन वृद्धि प्राप्त की। किस वर्ष में उसका वेतन D 7000 हो गया?"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "दिए गए सुचना से हमें एक A.P प्राप्त होता है",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "A.P: 5000, 5200, 5400, ………………….. 7000"
+  },
+  {
+   "type": "text",
+   "text": "a = 5000, d = 200, an = 7000"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n – 1)d"
+  },
+  {
+   "type": "text",
+   "text": "7000 = 5000 + (n – 1)200"
+  },
+  {
+   "type": "text",
+   "text": "7000 – 5000 = (n – 1)200"
+  },
+  {
+   "type": "text",
+   "text": "2000 = (n – 1)200"
+  },
+  {
+   "type": "text",
+   "text": "n - 1 = 20"
+  },
+  {
+   "type": "text",
+   "text": "n = 20 + 1"
+  },
+  {
+   "type": "text",
+   "text": "n = 21 वर्ष"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "21 वर्ष बाद उसका वेतन 7000 हो जायेगा |",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "1995 + 21 = 2016 में हो जायेगा |"
+  },
+  {
+   "type": "text",
+   "text": "Q20. रामकली ने किसी वर्ष के प्रथम सप्ताह में D 5 की बचत की और फिर अपनी साप्ताहिक बचत D 1.75 बढ़ाती गई। यदि n वें सप्ताह में उसकी साप्ताहिक बचत D 20.75 हो जाती है, तो n ज्ञात कीजिए।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "इस सुचना से एक A.P प्राप्त होती है",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "A.P: 5, 6.75, 8.50,..........................., 20.75"
+  },
+  {
+   "type": "text",
+   "text": "A = 5, d = 1.75, an = 20.75"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n – 1)d"
+  },
+  {
+   "type": "text",
+   "text": "20.75 = 5 + (n – 1)1.75"
+  },
+  {
+   "type": "text",
+   "text": "20.75 – 5 = (n – 1)1.75"
+  },
+  {
+   "type": "text",
+   "text": "15.75 = (n – 1)1.75"
+  },
+  {
+   "type": "text",
+   "text": "n - 1 = 9"
+  },
+  {
+   "type": "text",
+   "text": "n = 9 + 1"
+  },
+  {
+   "type": "text",
+   "text": "n = 10"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 5.3",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित समांतर श्रेढियों का योग ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) 2, 7, 12,..., 10 पदों तक",
+    "(ii) –37, –33, –29,..., 12 पदों तक",
+    "(iii) 0.6, 1.7, 2.8,..., 100 पदों तक"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) –37, –33, –29,..., 12 पदों तक"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "a = –37, d = –33",
+   "text": "(–37) = –33 + 37 = 4, n = 12",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) 0.6, 1.7, 2.8,..., 100 पदों तक"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "a = 0.6, d = 1.7 – 0.6 = 1.1, n = 100,"
+  },
+  {
+   "type": "text",
+   "text": "Q2. नीचे दिए हुए योग्फालों को ज्ञात कीजिये:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) 34 + 32 + 30 +... + 10",
+    "(iii) –5 + (–8) + (–11) +... + (–230)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) 7 + 10½ + 14 + ........ + 84"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "a = 7, d = 21/2 - 7 = 7/2, aₙ = 84"
+  },
+  {
+   "type": "text",
+   "text": "aₙ = a + (n - 1)d ⇒ 84 = 7 + (n - 1)(7/2) ⇒ 84 - 7 = (n - 1)(7/2) ⇒ 77 = (n - 1)(7/2) ⇒ n - 1 = 77 × 2/7 ⇒ n - 1 = 22 ⇒ n = 22 + 1 = 23"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) 34 + 32 + 30 +... + 10"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "a = 34, d = 32",
+   "text": "34 = -2, an = 10",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n -1)d"
+  },
+  {
+   "type": "text",
+   "text": "10 = 34 + (n – 1)-2"
+  },
+  {
+   "type": "text",
+   "text": "10 – 34 = (n – 1)-2"
+  },
+  {
+   "type": "text",
+   "text": "-24 = (n – 1)-2"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) –5 + (–8) + (–11) +... + (–230)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "a = –5, d = (–8)",
+   "text": "(–5) = –8 + 5 = –3, an = –230",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "an = a + (n -1)d"
+  },
+  {
+   "type": "text",
+   "text": "–230 = –5 + (n – 1)–3"
+  },
+  {
+   "type": "text",
+   "text": "–230 + 5 = (n – 1) –3"
+  },
+  {
+   "type": "text",
+   "text": "–225= (n – 1)–3"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली5.4",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q1..A.P: 121,117,113,...., का कौन -सा पद सबसे पहला ऋणात्मक पद होगा?"
+  },
+  {
+   "type": "def",
+   "term": "[संकेत",
+   "text": "an<0 के लिए n ज्ञात कीजिए | ]",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q2. किसी A.P. के तीसरे और सातवें पदों का योग 6 है और उनका गुणनफल 8 है | इस A.P. के प्रथम 16 पदों का योग ज्ञात कीजिए |"
+  },
+  {
+   "type": "text",
+   "text": "Q3. एक सीढ़ी के क्रमागत डंडे परस्पर 25 cm की दुरी पर हैं। (देखिए आकृति 5.7) |"
+  },
+  {
+   "type": "text",
+   "text": "डंडों की लंबाई एक समान रूप से घटती जाती है तथा सबसे निचले डंडे की लंबाई 45 cm है और सबसे ऊपर वाले डंडे की लंबाई 25 cm है | यदि ऊपरी और निचले डंडे के बीच की दुरी 2,1/2 m है, तो डंडों को बनाने के लिए लकड़ी की कितनी लंबाई की आवश्यकता होगी?"
+  },
+  {
+   "type": "def",
+   "term": "[संकेत",
+   "text": "डंडों की संख्या = 250/ 25 हैं |]",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q4. एक पंक्ति के मकानों को क्रमागत रूप से संख्या 1 से 49 तक अंकित किया गया है | दर्शाइए कि x का एक ऐसा मान है x से अंकित मकान से पहले के मकानों की संख्याओं का योग उसके बाद वाले मकानों की संख्याओं के योग के बराबर है | x का मान ज्ञात कीजिए |"
+  },
+  {
+   "type": "def",
+   "term": "[ संकेत",
+   "text": "Sx - 1 = S₄₉ - Sx है | ]",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q5. एक फुटबॉल के मैदान में एक छोटा चबूतरा है जिसमें 15 सीढीयाँ बनी हुई हैं | इन सीढीयों में से प्रत्येक की लंबाई 50m है वह ठोस कंक्रीट ( concrete) की बनी है प्रत्येक सीढ़ी में 1/4 m की चौड़ाई है और 1/2 m का फैलाव (चौड़ाई) है | (देखिए आकृति 5.8 )| इस चबूतरे को बनाने में लगी कंक्रीट का कुल आयतन परिकलित कीजिए |"
+  },
+  {
+   "type": "def",
+   "term": "[ संकेत",
+   "text": "पहली सीढ़ी को बनाने में लगी कंक्रीट का आयतन = 1/4 x 1/2 x 50m³ है |]",
+   "color": "red"
+  },
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "प्रश्नावली 5.1"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Solution"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "जाँच"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Solution"
+    }
+   ]
+  }
+ ]
+}

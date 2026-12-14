@@ -1,0 +1,56 @@
+{
+ "title": "A Homage to our Brave Soldiers",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This chapter, \"A Homage to our Brave Soldiers,\" teaches us about the importance of remembering and honouring the brave soldiers who fought for India's freedom and safety. The story begins with a trip to the National War Memorial in New Delhi. This large monument, near the famous India Gate, was built as a tribute to Indian soldiers. It took about a year to build and was opened by Prime Minister Narendra Modi in 2019. The monument is special because it has the names of over 26,000 soldiers who gave up their lives for our country, etched on 29,000 tablets."
+  },
+  {
+   "type": "text",
+   "text": "The chapter also explains about some medals that soldiers receive for their bravery. One of them is the Param Vir Chakra (PVC), which is the highest award for courage in India. The first PVC was awarded to Major Somnath Sharma, who fought bravely in the Battle of Badgam in 1947."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "A Homage to our Brave Soldiers",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "One of the most special parts of the monument is the Amar Jawan Jyoti, or the flame that never goes out. It's a symbol of the courage of our soldiers that never dies. It was first lit in 1972 at the India Gate but was later moved to the National War Memorial."
+  },
+  {
+   "type": "text",
+   "text": "The National War Memorial has four circles called Chakras. The Amar Chakra has an eternal flame, symbolising the soldiers' immortal spirit. The Veerta Chakra displays murals of battle actions showing the bravery of our soldiers. The Tyag Chakra has the names of the fallen heroes written in golden letters, reminding us of their sacrifices. Lastly, the Raksha Chakra symbolises the protection provided by these soldiers."
+  },
+  {
+   "type": "text",
+   "text": "The chapter makes us realise that war can be devastating and cause a lot of loss. But, it's also important to remember the brave people who sacrificed their lives so we could live in peace. Schools often encourage students to learn and share these stories of courage. Such an experience can inspire pride and respect for our country and our soldiers. It also encourages us to live lives that honour their sacrifices."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

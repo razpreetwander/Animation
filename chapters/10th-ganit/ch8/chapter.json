@@ -1,0 +1,555 @@
+{
+ "title": "पाठ 8. त्रिकोणमिति का परिचय",
+ "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 8.1",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. DABC में, जिसका कोण B समकोण है, AB = 24 cm और BC = 7 cm है | निम्न लिखित"
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "पाठ 8. त्रिकोणमिति का परिचय",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "का मान ज्ञात कीजिए",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) sin A, cos A",
+    "(ii) sin C, cos C"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "समकोण त्रिभुज DABC में,"
+  },
+  {
+   "type": "text",
+   "text": "AB = 24 cm, BC = 7 cm पाइथागोरस प्रमेय से,"
+  },
+  {
+   "type": "text",
+   "text": "AC² = AB² + BC²"
+  },
+  {
+   "type": "text",
+   "text": "= 24² + 7²"
+  },
+  {
+   "type": "text",
+   "text": "= 576 + 49"
+  },
+  {
+   "type": "text",
+   "text": "= 625"
+  },
+  {
+   "type": "text",
+   "text": "AC = √625 = 25 cm"
+  },
+  {
+   "type": "heading",
+   "text": "अब तत्रिकोणमितिय अनुपात लेने पर",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) sin A, cos A"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Q2. आकृति 8.13 में, tan P – cot R का मान ज्ञात कीजिए |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "PQ = 12 cm, PR = 13 cm"
+  },
+  {
+   "type": "text",
+   "text": "QR =? समकोण त्रिभुज DPQR में,"
+  },
+  {
+   "type": "text",
+   "text": "PQ = 12 cm, PR = 13 cm पाइथागोरस प्रमेय से,"
+  },
+  {
+   "type": "text",
+   "text": "PR² = PQ² + QR²"
+  },
+  {
+   "type": "text",
+   "text": "13² = 12² + QR²"
+  },
+  {
+   "type": "text",
+   "text": "169 = 144 + QR²"
+  },
+  {
+   "type": "text",
+   "text": "169 - 144 = QR²"
+  },
+  {
+   "type": "text",
+   "text": "QR² = 25"
+  },
+  {
+   "type": "text",
+   "text": "QR = √25 = 5 cm अब तत्रिकोणमितिय अनुपात लेने पर"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 8.2",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित के मान निकालिए:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) sin 60° cos 30° + sin 30° cos 60°"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: sin 60° cos 30° + sin 30° cos 60° सभी त्रिकॉणमितीय अनुपातों का मान रखने पर"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) 2 tan² 45° + cos² 30° – sin² 60°"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: 2 tan² 45° + cos² 30° – sin² 60°"
+  },
+  {
+   "type": "text",
+   "text": "Q2. सही विकल्प चुनिए और अपने विकल्प का औचित्य दीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(A) sin 60° (B) cos 60° (C) tan 60° (D) sin 30°",
+    "(iii) sin 2A = 2 sin A तब सत्य होता है, जबकि A बराबर है:",
+    "(A) 0° (B) 30° (C) 45° (D) 60°"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: sin 2A = 2 sin A"
+  },
+  {
+   "type": "heading",
+   "text": "⇒ 2 sin A cos A = 2 sin A [ sin 2x = 2 sin x cos x]",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "⇒ cos A = 2 sin A - 2 sin A"
+  },
+  {
+   "type": "text",
+   "text": "⇒ cos A = 0"
+  },
+  {
+   "type": "text",
+   "text": "∴ A = 0o विकल्प (A) सत्य है |"
+  },
+  {
+   "type": "text",
+   "text": "A का मान समीकरण (iii) मैं रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "A + B = 60°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 45° + B = 60°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ B = 60° - 45°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ B = 15°"
+  },
+  {
+   "type": "text",
+   "text": "A = 45°, B = 15°"
+  },
+  {
+   "type": "text",
+   "text": "Q4. बताइए कि निम्नलिखित में से कौन-कौन सत्य हैं या असत्य हैं | कारण सहित अपने उत्तर की पुष्टि कीजिए |"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) sin (A + B) = sin A + sin B.",
+    "(ii) θ में वृद्धि होने के साथ sin θ के मान में भी वृद्धि होती है |",
+    "(iii) θ में वृद्धि होने के साथ cos θ के मान में भी वृद्धि होती है |",
+    "(iv) θ के सभी मानों पर sin θ = cos θ",
+    "(v) A = 0° पर cot A परिभाषित नहीं है |"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) दिया गया कथन असत्य है |",
+    "(ii) दिया गया कथन सत्यय है |",
+    "(iii) दिया गया कथन असत्य है |",
+    "(iv) दिया गया कथन असत्य है |",
+    "(v) दिया गया कथन सत्यय है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 8.3",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित का मान निकालिए:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(iii) cos 48° - sin 42°"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: cos 48° - sin 42°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ sin(90° - 48°) - sin 42°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ sin 42° - sin 42° = 0"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) cosec 31° - sec 59°"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: cosec 31° - sec 59°"
+  },
+  {
+   "type": "heading",
+   "text": "⇒ sec (90° - 31°) - sec 59° [ cosec q = sec (90° - q) ]",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "⇒ sec 59° - sec 59° = 0"
+  },
+  {
+   "type": "text",
+   "text": "Q2. दिखाइए कि"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) tan 48° tan 23° tan 42° tan 67° = 1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) tan 48° tan 23° tan 42° tan 67° = 1"
+  },
+  {
+   "type": "text",
+   "text": "LHS = tan 48° tan 23° tan 42° tan 67°"
+  },
+  {
+   "type": "text",
+   "text": "= cot (90° - 48°) tan (90° - 23°) tan 42° tan 67°"
+  },
+  {
+   "type": "text",
+   "text": "= cot 42° cot 67° tan 42° tan 67°"
+  },
+  {
+   "type": "text",
+   "text": "= (cot 42° × tan 42°) (cot 67° × tan 67°)"
+  },
+  {
+   "type": "text",
+   "text": "= 1 × 1 [ cot A × tan A = 1 ]"
+  },
+  {
+   "type": "text",
+   "text": "= 1"
+  },
+  {
+   "type": "text",
+   "text": "LHS = RHS"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) cos 38° cos 52° – sin 38° sin 52° = 0"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) cos 38° cos 52° – sin 38° sin 52° = 0"
+  },
+  {
+   "type": "text",
+   "text": "LHS = cos 38° cos 52° sin 38° sin 52°"
+  },
+  {
+   "type": "def",
+   "term": "= sin (90° - 38°) cos 52°",
+   "text": "cos (90° - 38°) sin 52°",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= sin 52° cos 52° - cos 52° sin 52°"
+  },
+  {
+   "type": "text",
+   "text": "= sin 52° (cos 52° - cos 52°)"
+  },
+  {
+   "type": "text",
+   "text": "= sin 52° × 0"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "text",
+   "text": "LHS = RHS"
+  },
+  {
+   "type": "text",
+   "text": "Q3. यदि tan 2A = cot(A - 18°), जहाँ 2A एक न्यूनकोण है, तो A का मान ज्ञात कीजिए |"
+  },
+  {
+   "type": "text",
+   "text": "हल: tan 2A = cot(A - 18°),"
+  },
+  {
+   "type": "text",
+   "text": "⇒ cot (90° - 2A) = cot(A - 18°) दोनों पक्षों में तुलना करने पर"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 90° - 2A = A - 18°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 90° + 18° = A + 2A"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 3A = 108°"
+  },
+  {
+   "type": "text",
+   "text": "Q4. यदि tan A = cot B, तो सिद्ध कीजिए कि A + B = 90°"
+  },
+  {
+   "type": "text",
+   "text": "हल: tan A = cot B दिया है |"
+  },
+  {
+   "type": "text",
+   "text": "⇒ tan A = tan (90° - B) तुलना करने पर"
+  },
+  {
+   "type": "text",
+   "text": "⇒ A = 90° - B"
+  },
+  {
+   "type": "text",
+   "text": "⇒ A + B = 90° Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q5. यदि sec 4A = cosec(A - 20°), जहाँ 4A एक न्यूनकोण है, तो A का मान ज्ञात कीजिए |"
+  },
+  {
+   "type": "text",
+   "text": "हल: sec 4A = cosec(A - 20°)"
+  },
+  {
+   "type": "heading",
+   "text": "⇒ cosec (90° - 4A) = cosec(A - 20°) [ sec q = (90°- q) ]",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "तुलना करने पर"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 90° - 4A = A - 20°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 90° + 20° = A + 4A"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 5A = 110°"
+  },
+  {
+   "type": "text",
+   "text": "Q7. sin 67° + cos 75° को 0° और 45° के बीच के कोणों के त्रिकोणमितिय अनुपातों के पदों में व्यक्त कीजिए |"
+  },
+  {
+   "type": "text",
+   "text": "हल: sin 67° + cos 75°"
+  },
+  {
+   "type": "text",
+   "text": "⇒ cos (90° - 67°) + sin (90° - 75°)"
+  },
+  {
+   "type": "text",
+   "text": "⇒ cos 23° + sin 15°"
+  },
+  {
+   "type": "heading",
+   "text": "अभ्यास 8.4",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q4. सही विकल्प चुनिए और अपने विकल्प की पुष्टि कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 9 sec² A – 9 tan² A बराबर है:",
+    "(A) 1 (B) 9 (C) 8 (D) 0"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Correct Answer: (B) 9"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "9 sec² A",
+   "text": "9 tan² A = 9(sec² A – tan² A)",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "= 9 × 1 = 9"
+  },
+  {
+   "type": "heading",
+   "text": "(ii) (sec A + tan A) (1 – sin A) बराबर हैं",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(A) sec A (B) sin A (C) cosec A (D) cosA"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Correct Answer: (D) cosA"
+  },
+  {
+   "type": "text",
+   "text": "Q5. निम्नलिखित सर्वसमिका सिद्ध कीजिए, जहाँ वे कोण, जिनके ल्लिए व्यंजक परिभाषित है, न्यूनकोण है"
+  },
+  {
+   "type": "heading",
+   "text": ":",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "LHS = RHS proved",
+   "color": "blue"
+  },
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "प्रश्नावली 8.1"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "का मान ज्ञात कीज"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Solution"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "अब तत्रिकोणमितिय"
+    }
+   ]
+  }
+ ]
+}

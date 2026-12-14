@@ -1,0 +1,40 @@
+{
+ "title": "The Squirrel",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · POEM 1 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The writer noticed a squirrel on a tree munching on nuts. Its tail curved up then down, looking like a question mark. The squirrel's grey fur looked oversized on it, that's why the writer referred to it as an 'overcoat'. To eat its nut, the squirrel sat upright. The squirrel is a playful creature who enjoys interacting with people. Even if people ran around its tree, the squirrel wouldn't get scared. It loves to joke around and play games. To join in the fun, it would also run around the tree, but in the opposite direction."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Squirrel",
+   "color": "green"
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

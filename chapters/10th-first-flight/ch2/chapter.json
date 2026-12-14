@@ -1,0 +1,56 @@
+{
+ "title": "Nelson Mandela: Long Walk to Freedom",
+ "subtitle": "FIRST FLIGHT · GRADE 10 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This is a part of the life story of Nelson Mandela, who fought for the rights of black people in South Africa. He became the first black President of his country on 10th May 1994, after a long time of white people ruling over them. He won the elections with a lot of votes from the people who wanted a fair and free country."
+  },
+  {
+   "type": "text",
+   "text": "Many important and famous people from different countries came to see him become the President in a big place in Pretoria. He talked to them nicely and told his people that he would make sure that no one would be treated badly or unfairly because of their skin colour, religion, or where they came from. He said that everyone would be equal and respected by the government."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Nelson Mandela: Long Walk to Freedom",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "On that beautiful day, the people of South Africa sang two songs together - one that the white people liked and one that the black people liked. This made Mandela think of how the white people used to hurt and control the black people before. He felt sad for his people and said that this was very wrong and cruel. He also said that no one is born to hate someone else because of how they look or what they believe in. He said that people can learn to hate, but they can also learn to love, because love is more natural for humans than hate. He also said that being brave does not mean not being scared, but being able to face your fears."
+  },
+  {
+   "type": "text",
+   "text": "Mandela also said that every person has two important things to do in life. One is to take care of their family, like their parents, spouse and children, and the other is to take care of their country and their community. Everyone can do these things in different ways, depending on what they like and want. But it was hard to do both these things as a black person in South Africa before things changed for the better. When Mandela grew up, he saw that freedom was not real or lasting for the black people of his country. He saw that they were treated like slaves and not given justice by the white people."
+  },
+  {
+   "type": "text",
+   "text": "Mandela believed that freedom was for everyone and no one should be left out. But the black people of his country were suffering and not free at all. He also knew that the white people who took away their freedom were not really free either, because they were also trapped by their own wrong actions. So he wanted to free both the oppressed and the oppressor, because he knew that only then everyone could live in peace and harmony. In this part of his life story, we learned that brave men are not those who never feel afraid but the ones who know how to overcome fear. Mandela felt strongly that every person has a duty and a responsibility towards their own country and community."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "title": "Expert Detectives",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "The Enigma of Mr. Nath",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Nishad and his younger sister Maya, who's 10, were always curious about their neighbour, Mr. Nath. Once, their marbles rolled into his house, and Nishad had the chance to see Mr. Nath up close. To Nishad, he looked like a shady character on the run from the police. His face was marred by an ugly scar, and he didn't have any friends. Yet, Mr. Nath was a patient of their mom, who was a doctor. She described him as a kind man. People also call Nishad \"Seven\" because his name symbolises the seventh note in a musical scale."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Expert Detectives",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Kindhearted Nishad",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "The siblings spent a lot of time pondering their puzzling neighbour. They debated about his money, where he gets his food, and more. Nishad assumed that Mr. Nath didn't have much money, while Maya thought he was secretly rich and hid his money somewhere in his room. The scar on Mr. Nath's face particularly intrigued them - they wondered if he got it during a confrontation with the police. On their mom's birthday, Nishad went with her to her clinic and saw Mr. Nath there."
+  },
+  {
+   "type": "text",
+   "text": "Seeing Mr. Nath's thin, weak appearance worried Nishad. Later that day, Nishad decided to visit Mr. Nath and gifted him a chocolate bar. Nishad made friends with Ramesh, a boy who delivered food to Mr. Nath from a local restaurant. Ramesh revealed that Mr. Nath ate twice a day, drank tea in the morning and evening, and always paid in cash, including a tip. He would order two lunches on Sundays and had the same visitor every time, a chatty, tall, plump man with glasses, while Mr. Nath himself was more reserved. The kids were excited and speculated whether Mr. Nath could be a criminal."
+  },
+  {
+   "type": "heading",
+   "text": "Maya's Theories",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Their school was closed the day after summer break due to heavy rain, so they couldn't attend. Nishad was engrossed in his comic books when Maya shared her findings. She'd written down everything they knew about Mr. Nath and labelled them as \"facts\". But Nishad didn't agree with Maya's theory that Mr. Nath was a criminal."
+  },
+  {
+   "type": "text",
+   "text": "He felt sorry for Mr. Nath because he didn't have any friends. Maya, however, theorised that the visitor who came on Sundays might be his accomplice, who knew all of Mr. Nath's secrets and perhaps where his alleged stash of money was. The siblings had a disagreement, and Nishad was upset with Maya for calling Mr. Nath a criminal. Nishad was mainly curious about why Mr. Nath was so skinny and alone. He wanted to be his friend and wasn't swayed by Maya's theories."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "The Enigma of Mr"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Kindhearted Nish"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Maya's Theories"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

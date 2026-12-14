@@ -1,0 +1,56 @@
+{
+ "title": "Mijbil the Otter",
+ "subtitle": "FIRST FLIGHT · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This is a story about a writer, Gavin Maxwell, who got an otter as a pet. He was travelling to Basra with his friend to get their letters from Europe. He told his friend that he wanted an otter instead of a dog, because he missed his dog that died. His friend said he could get an otter from the marshes in Iraq. When they reached Basra, his friend got his letters quickly, but Maxwell had to wait for some days. Then he got a sack from two Arabs who said it was from his friend. He opened the sack and found an otter inside. He named the otter 'Mijbil' or 'Mij' for short."
+  },
+  {
+   "type": "text",
+   "text": "The otter was shy at first, but then it became friendly with Maxwell. It liked to play with water and learned how to turn on the tap in the bathroom. Maxwell was amazed by the games that Mij made up by itself. Then Maxwell had to go back to England with Mij. He could not take Mij on the British Airlines because they did not allow animals with people. So he booked another flight that let Mij travel with him. But they said Mij had to be in a box so that it did not bother other people on the flight. Maxwell got a box one hour before the flight and put Mij in it. He went to eat something and came back to see that Mij had made holes in the box and hurt himself. He cleaned the box and went to the airport just in time for the flight."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Mijbil the Otter",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "On the flight, he told an air hostess what happened and she said he could keep Mij on his lap instead of in the box. Maxwell was thankful for her kindness. But when he opened the box, Mij jumped out and ran away on the plane. This made a lot of noise and confusion on the flight. Many people were surprised to see Mij and did not know what it was. The air hostess caught Mij and gave it back to Maxwell. They reached London safely and Maxwell thanked the crew for their help."
+  },
+  {
+   "type": "text",
+   "text": "In London, Mij got used to his new home slowly. It played with marbles and balls. Maxwell also saw how Mij used his broken suitcase as a toy. Maxwell sometimes took Mij for walks and people in London guessed what Mij was. Some said Mij was a baby seal, beaver, or squirrel, and some even said Mij"
+  },
+  {
+   "type": "text",
+   "text": "was a hippo. The funniest thing that Maxwell heard was from a man who was digging a hole and asked him, \"Here, Mister - what is that supposed to be?\""
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

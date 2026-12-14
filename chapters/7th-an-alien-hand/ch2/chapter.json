@@ -1,0 +1,60 @@
+{
+ "title": "Bringing Up Kari",
+ "subtitle": "AN ALIEN HAND · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Kari was a baby elephant, who came to live with the writer when he was just five months old. He had a living space under a thatched roof held up by sturdy tree stumps. Kari was quite active and would bump into these stumps as he roamed around, but they always stayed strong."
+  },
+  {
+   "type": "text",
+   "text": "Kari loved his morning baths in the river. He would relax in the water for a long time, and when he was done, he'd make a happy noise. After bath time, the writer would leave Kari at the edge of the forest and head in to collect twigs for Kari's dinner. This took a while as the writer had to sharpen his tool, then climb trees to find the tastiest and softest twigs."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Bringing Up Kari",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Kari and the writer were best friends. Once, Kari even saved the writer from drowning in the river. Kari spotted a boy lying in the water, dove in, and brought the boy up. But the writer wasn't a good swimmer and got stuck in the river. Seeing this, Kari rushed into the water. The writer grabbed onto Kari's trunk, and Kari hauled both of them back to the river bank."
+  },
+  {
+   "type": "text",
+   "text": "Kari had some baby-like habits. Just like a baby, he needed to be told when he was being naughty. He loved bananas and started stealing them from a table inside the house. He would sneak his trunk in through a window, grab all the bananas, and then return to his area to eat them secretly. When the writer caught Kari and scolded him, Kari understood and stopped stealing. And just like babies, he was quick to learn. He learned commands like 'Mali' (to walk) and 'Dhat' (to sit) - the latter took him three weeks to learn, though."
+  },
+  {
+   "type": "text",
+   "text": "Teaching an elephant a master call is quite tough - it usually takes an elephant about five years to learn. But it's crucial, as it can save the trainer's life. When lost in the jungle, the trainer makes a unique sound in the elephant's ear. A well-trained elephant would recognize this and start pulling out trees, creating"
+  },
+  {
+   "type": "text",
+   "text": "a path and scaring away any other animals, even tigers. This way, they can find their way out of the forest."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

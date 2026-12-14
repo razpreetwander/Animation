@@ -1,0 +1,68 @@
+{
+ "title": "Chivvy",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · POEM 3 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "There's a storage place, or a shed, at the far end of the poet's backyard that he wants to check out one day. The shed's door has a spider's web on it, and its hinges are so old and rusty that they make a noise when the wind blows. The poet thinks about this shed often, especially when he's in bed. On one side of the shed, there's a dusty window with three broken pieces of glass. The poet feels like someone's always watching him from this window and is eager to find out who it could be."
+  },
+  {
+   "type": "text",
+   "text": "The poet's older brother tells him that there's a ghost living in the shed. His brother warns him that if he ever steps foot in there, this ghost would cut off his head. Even though his brother has warned him, the poet still wants to go into the shed and see what's inside. He thinks his brother is just making up stories about a ghost to keep the shed all to himself. The poet doesn't feel like someone's watching him anymore, and he doesn't hear any weird noises from the shed either. The spider that used to live on the shed door isn't there anymore. So, he's planning to go inside the shed soon."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Chivvy",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Let's look at the poem section by section:"
+  },
+  {
+   "type": "text",
+   "text": "In the first section, the poet talks about a shed in his backyard. The door is old and rusty and makes a noise in the wind. The poet often listens to this sound from his bed and dreams of opening the shed door one day."
+  },
+  {
+   "type": "text",
+   "text": "In the second section, the poet mentions a dusty window on the side of the shed. Three pieces of the window glass are broken. Each time he passes the shed, he feels like someone's watching him from inside. He wants to peek through this window one day."
+  },
+  {
+   "type": "text",
+   "text": "In the third section, the poet tells us that his brother warns him about a ghost living in the shed. His brother says that the ghost would chop off his head if he ever enters the shed. Despite these warnings, the poet wants to sneak a peek inside."
+  },
+  {
+   "type": "text",
+   "text": "In the last section, the poet says that he doesn't believe in the ghost story anymore. He thinks his brother has been lying to him to keep the shed for"
+  },
+  {
+   "type": "text",
+   "text": "himself. The poet doesn't feel watched or hear any strange noises, and the spider is gone too. He plans to go inside the shed soon, but not right away."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "title": "Gopal and the Hilsa Fish",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "Hilsa Fish Season and Gopal's Challenge",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "It was the time of year when Hilsa fish were abundant, and everyone was chatting about it. Fish sellers in the market only offered Hilsa fish, and even the royal court couldn't stop talking about Hilsa."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Gopal and the Hilsa Fish",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "The king grew irritated. He felt that no one, not even Gopal, who was known as the wisest man in his court, could stop the Hilsa fish chatter. So, he dared Gopal to buy a large Hilsa fish and bring it to the palace without anyone asking about it. Gopal agreed to the challenge."
+  },
+  {
+   "type": "heading",
+   "text": "Gopal's Plan in Action",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "A few days later, Gopal shaved half his beard, smeared ash on himself, and put on ragged clothes, making him look odd. His wife was shocked and pleaded with him not to leave the house like that. But Gopal kept repeating that he was going to buy a big Hilsa fish. She began to think Gopal had lost his mind. At the market, Gopal bought a large Hilsa fish and began his journey to the palace. No one paid attention to the fish; instead, everyone stared at Gopal's unusual appearance and strange behaviour. People called him a madman."
+  },
+  {
+   "type": "heading",
+   "text": "Gopal Triumphs",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "When he arrived at the palace, the guards tried to stop him. In response, Gopal began to sing and dance loudly. The king ordered his guards to bring Gopal before him. Everyone in the court was taken aback by Gopal's eccentric appearance. When the king asked Gopal why he was dressed so oddly, Gopal reminded him of the challenge. He told the king that from the market to the palace, no one had asked him about the Hilsa fish. The king couldn't help but laugh and admitted that Gopal had managed to do the impossible once again."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Hilsa Fish Seaso"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Gopal's Plan in "
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Gopal Triumphs"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

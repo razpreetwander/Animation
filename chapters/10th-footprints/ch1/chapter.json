@@ -1,0 +1,48 @@
+{
+ "title": "A Triumph of Surgery",
+ "subtitle": "FOOTPRINTS WITHOUT FEET · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is about a small dog named Tricki who had a rich owner, Mrs Pumphrey. She loved him so much that she gave him lots of yummy but unhealthy food many times a day. Because of this, Tricki became very fat and lazy. He could not run or play because he was too heavy. Mrs Pumphrey was worried that he was not moving at all and took him to a vet named Mr Herriot."
+  },
+  {
+   "type": "text",
+   "text": "Mr Herriot saw that Tricki was in bad shape and decided to take him to his hospital. He knew that Mrs Pumphrey was spoiling her dog too much and he needed a different environment. He put Tricki on a bed with other dogs and gave him normal food. At first, Tricki did not do anything or eat anything. But after two days, he went outside and made friends with the other dogs. He started to eat his food and also tried to get some more from the other dogs."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "A Triumph of Surgery",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Mr Herriot made sure that Tricki had a good diet and enough exercise. Slowly, Tricki became healthier and happier. He even fought with the other dogs for food. Mrs Pumphrey sent eggs and wine for Tricki to make him stronger, but Mr Herriot and his friends ate them instead. He felt bad for doing that, but he knew that Tricki did not need them. He called Mrs Pumphrey to tell her that Tricki was better and she came to pick him up. She was very happy to see her dog jumping on her and thanked Mr Herriot for saving him. She thought he did a great job with his surgery. The story shows how some rich people give their kids too many things that are not good for them and how they need to learn to live simply."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

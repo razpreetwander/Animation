@@ -1,0 +1,60 @@
+{
+ "title": "The School Boy",
+ "subtitle": "HONEYDEW · GRADE 8 · NCERT · POEM 5 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "In this poem, a school boy talks. He is a sad child. His childhood is ruined in the name of learning and teaching."
+  },
+  {
+   "type": "text",
+   "text": "Happy Morning The boy likes the morning. He is happy to see the trees and the birds. The far sound of the hunter's horn is nice. He wants to sing with the bird that sings high in the sky. In short, nature seems to be a good friend."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The School Boy",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Unhappy Morning But his morning hours are not happy. He lives a stressful life in the school. He does not like the books or the teacher's talk."
+  },
+  {
+   "type": "text",
+   "text": "Childhood The fun of childhood is in being free and happy like a bird. But a child is put in the school just like a bird is put in a cage. So the child is as sad as a caged bird."
+  },
+  {
+   "type": "text",
+   "text": "The Parents The parents should know their mistake. Taking away the child's joy and freedom means taking away the world's spring. It is like cutting off the buds and flowers from the plants. The world is a sad place without happy childhood."
+  },
+  {
+   "type": "text",
+   "text": "The Summer of Joy Without a happy childhood, we will have winter of sadness. The summer (heat) of joy will never be there."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "title": "The Invention of Vita-Wonk",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "Wonka-Vite and Its Effects",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Mr. Willy Wonka, who owns the chocolate factory, has come up with a new invention called Wonka-Vite. It's supposed to make people younger, but it's way too powerful. After taking it, people become a lot younger really fast. In fact, some people have vanished because they've become \"minus\" in age! One person turned 87 years \"minus\" and now has to wait for 87 years to be seen by others. So, Mr. Wonka needs to invent something else to fix these problems."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Invention of Vita-Wonk",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Creating Vita-Wonk",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Inside the chocolate factory, Mr. Wonka is trying to come up with a new formula that will make people older. He asked Charlie what the oldest thing in the world is, and Charlie said a tree. Mr. Wonka added that the Bristlecone pine trees on Wheeler Peak in Nevada, USA, are the longest living trees. To collect ingredients, Mr. Wonka travelled around the world using the Great Glass Elevator."
+  },
+  {
+   "type": "text",
+   "text": "He gathered sap from a 4000-year-old Bristlecone pine tree, toenail clippings from a 168-year-old Russian farmer, an egg from a 200-year-old tortoise, the tail of a 51-year-old horse, and more. After working with all these items for hours in his Inventing Room, he made a cup of a thick black liquid. He gave four drops of it to a 20-year-old Oompa-Loompa who was helping out. Charlie asked what happened next. Mr. Wonka explained that after a bit of shaking and wrinkling, the Oompa-Loompa turned 75 years old. So, Mr. Wonka told Charlie he had successfully created Vita-Wonk."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Wonka-Vite and I"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Creating Vita-Wo"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

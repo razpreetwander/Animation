@@ -1,0 +1,107 @@
+{
+ "title": "A Gift of Chappals",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "Mridu's Visit to Aunt Rukku Manni's Home",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Mridu is a young girl who lives with her grandparents, Tapi and Thatha, in Chennai. One afternoon, she went with Tapi to visit her aunt, Rukku Manni. There, she met her cousins Lalli, Ravi, and Meena. Everyone was delighted to see Mridu. In their backyard was a big bitter-berry bush, and Ravi showed Mridu a tiny kitten hiding inside an old football, busily drinking milk from a coconut shell."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "A Gift of Chappals",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "The Kitten's Story",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Meena told Mridu they'd found the kitten that morning, but they had to keep it a secret or their grandmother would move out. Ravi was frustrated because they were taught to be kind to animals, but when he tried, the adults yelled at them, calling the kitten dirty. He had to trick his grandmother into believing he was drinking the milk he was taking for the kitten."
+  },
+  {
+   "type": "text",
+   "text": "Ravi also told Mridu they'd named the kitten Mahendran, a more serious name than the cute ones usually given to kittens. The full name was Mahendravarma Pallava Poonai, M P Poonai for short. Ravi said the kitten was a fancy breed related to lions, like the ones in the emblems of Pallava kings. He even claimed it was a descendant of a statue of a lion he saw on a school trip to Mahabalipuram, and of the cat goddess, Bastet, from ancient Egypt."
+  },
+  {
+   "type": "heading",
+   "text": "The Strange Noise",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "While Ravi was bragging about his kitten, they heard a strange 'kreech' sound. The noise scared Mridu and the kitten, who jumped onto a tray of drying chili peppers. Ravi explained that the noise was Lalli learning to play the violin."
+  },
+  {
+   "type": "heading",
+   "text": "The Violin Lesson",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Mridu peeked out the window to see Lalli holding the violin awkwardly, with her teacher playing perfectly while Lalli struggled to hit the right notes. The"
+  },
+  {
+   "type": "text",
+   "text": "teacher was a bald man with a gold chain around his neck and a ring on his finger."
+  },
+  {
+   "type": "heading",
+   "text": "The Beggar's Visit",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "While they watched, Rukku Manni asked Ravi to send away a beggar who had been coming to their home for a week. The beggar was settling in for a nap under the neem tree in the garden when Ravi told him to leave. The beggar protested, saying it was too hot and his feet were blistered. The kids felt sorry for him and planned to give him some shoes."
+  },
+  {
+   "type": "heading",
+   "text": "The Missing Slippers",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Mridu remembered seeing a pair of old grey slippers at Ravi's house, and Ravi gave them to the beggar. When the beggar left with the slippers, the music teacher couldn't find his shoes anywhere. When Rukku Manni asked the kids about the missing slippers, Mridu confessed that they'd given them to the beggar. Rukku Manni solved the problem by giving the teacher a new pair of slippers."
+  },
+  {
+   "type": "heading",
+   "text": "Aunt Rukku Manni's Love",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "The teacher jokingly called Ravi a monkey, which upset Rukku Manni, and she sent him away. After he left, she brought the kids inside for some snacks. She worried about what she would tell her husband about his new slippers but decided she would take the blame herself."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Mridu's Visit to"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "The Kitten's Sto"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "The Strange Nois"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "The Violin Lesso"
+    }
+   ]
+  }
+ ]
+}

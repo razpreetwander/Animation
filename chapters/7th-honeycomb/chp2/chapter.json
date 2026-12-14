@@ -1,0 +1,84 @@
+{
+ "title": "The Rebel",
+ "subtitle": "HONEYCOMB · GRADE 7 · NCERT · POEM 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The poem \"The Rebel\" talks about a person who always wants to be different from others. This person, called the rebel, is not someone fighting for a political cause, but more like a young teenager trying to stand out. Every example in the poem just shows how this rebel likes to do the exact opposite of what everyone else is doing."
+  },
+  {
+   "type": "text",
+   "text": "If the rebel sees people with short hair, they would let their hair grow long. But if people have long hair, the rebel would cut theirs short. If everyone's talking during a class, the rebel would stay quiet. But if everyone's quiet, the rebel would cause a commotion."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Rebel",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "The rebel also acts differently in many other situations. They would refuse to wear a uniform when everyone else is wearing it, talk about dogs when surrounded by cat lovers, and would even talk about the need for rain on sunny days or the absence of sun on rainy days. The rebel's goal is to just not do what everyone else is doing."
+  },
+  {
+   "type": "text",
+   "text": "Let's take a look at each part of the poem:"
+  },
+  {
+   "type": "text",
+   "text": "In the first part, the poem talks about how the rebel would grow their hair long when everyone else has short hair and cut it short when everyone else has long hair."
+  },
+  {
+   "type": "text",
+   "text": "The second part tells us that the rebel doesn't speak when everyone else is talking during class, but would cause a disturbance when everyone else is quiet."
+  },
+  {
+   "type": "text",
+   "text": "In the third part, we learn that the rebel would wear vibrant clothes when everyone else is wearing a uniform, but would wear a uniform when everyone else is wearing colorful clothes."
+  },
+  {
+   "type": "text",
+   "text": "The fourth part tells us that the rebel would express love for cats around dog lovers and would say good things about dogs when they're with cat lovers."
+  },
+  {
+   "type": "text",
+   "text": "The fifth part talks about how the rebel would talk about the need for rain when everyone else is praising the sun, and miss the sun when everyone else is enjoying the rain."
+  },
+  {
+   "type": "text",
+   "text": "In the sixth part, it's shown that the rebel would read a book at home when everyone else goes to a meeting, and attend a meeting when everyone else is reading at home."
+  },
+  {
+   "type": "text",
+   "text": "In the seventh part, the poem highlights that the rebel would say \"no thank you\" when everyone else says \"yes please.\""
+  },
+  {
+   "type": "text",
+   "text": "Finally, in the last part, the poem says that while it might be good to have rebels around us, being a rebel might not be very fun, as they usually aren't accepted by society."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

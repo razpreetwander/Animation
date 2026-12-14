@@ -1,0 +1,48 @@
+{
+ "title": "Madam Rides the Bus",
+ "subtitle": "FIRST FLIGHT · GRADE 10 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This is a story about a young Tamil girl Valliammai, or Valli, who wanted to see the world outside her village. She was eight years old and had no friends to play with. So, she liked to stand at the door of her house and watch the street. She saw a bus that went from her village to the town nearby. She was curious about the bus and the people who travelled on it. She wanted to go on the bus and see the town. She listened to what people said about the bus and learned that it took six miles to go to the town. The ticket for one way was thirty paise. Valli started to save money to buy a ticket for the bus."
+  },
+  {
+   "type": "text",
+   "text": "Valli decided to go on the bus when her mother was sleeping in the afternoon. She waited for the bus on the road. When the bus came, she told the conductor that she wanted to go to town. The conductor was a friendly person and called her 'madam'. He told her to get on the bus and sit down. She got on the bus and saw that it was new and nice. The seats were soft and the ride was smooth. Valli liked to look at the green fields and trees outside the bus. She was happy and excited when she saw a young cow that ran across the road in front of the bus. The driver honked loudly as the cow passed by. Valli felt that her dream of going on the bus had come true."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Madam Rides the Bus",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Valli enjoyed seeing the beautiful things outside, but the bus became empty as people got off at their stops. The conductor asked her if she wanted to see the town, but she said she had no money left. She needed money to go back to her village. The conductor smiled at her answer. Valli stayed on the bus and bought another ticket from him to go back to her village. When the bus started again, she saw a dead cow on the road. It was the same cow that had run in front of her bus before. Valli felt sad and scared when she saw the blood on the cow. She learned something about life and death from this sight. The bus took her back to her village and she went home before anyone knew about her trip. She had gone on a big adventure by herself without telling anyone."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

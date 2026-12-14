@@ -1,0 +1,56 @@
+{
+ "title": "The Last Bargain",
+ "subtitle": "HONEYDEW · GRADE 8 · NCERT · POEM 4 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "The poem is about someone looking for work. But he wants to work without losing his freedom. The poet says that he got offers from the rich, the strong and the pretty. But he said no to them all. At last he met a sweet child. He said yes to him right away."
+  },
+  {
+   "type": "text",
+   "text": "The King’s Offer The first offer came from a king early in the morning. He had more strength than money. He offered the man his strength if the man worked for him. The man did not think that the king's strength was very good. So he said no to the king's offer."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Last Bargain",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "The Richman’s Offer The second offer came in the middle of the day when it was very hot. An old man offered him a lot of money if he worked for him. The man did not care much. The money did not make him want it. So he said no to that offer."
+  },
+  {
+   "type": "text",
+   "text": "The Beauty’s Offer Then it was evening. There was beauty everywhere. There were flowers on the bushes. A pretty girl came to the man. She smiled nicely. She offered to give the man her smiles if he worked for her. But the man saw that her smiles were hiding sadness. So he said no to her offer too."
+  },
+  {
+   "type": "text",
+   "text": "The Last Offer At last, the man came to where the sea was. There he saw a child playing with shells. The child offered to have him work for nothing. The man said yes because while playing with the child he was still free."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "art/ic_1.svg",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "art/ic_2.svg",
+     "label": "Key Events"
+    },
+    {
+     "icon": "art/ic_3.svg",
+     "label": "Characters"
+    },
+    {
+     "icon": "art/ic_4.svg",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+name: Build Visual Notes by Class (7th-12th Matrix)
+
+on:
+  push:
+    branches:
+      - notes
+    paths:
+      - 'sources/build_class_trigger.txt'
+      - '.github/workflows/build_classes.yml'
+
+jobs:
+  build-class:
+    name: Build Class ${{ matrix.cls }} Notes PDFs & ZIPs
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 5
+      matrix:
+        cls: ['7th', '8th', '10th', '11th', '12th']
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install system PDF tools (poppler-utils)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
+          fi
+
+      - name: Cache Playwright browsers & Python deps
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            .venv
+          key: aceyourexaam-notes-v2-${{ runner.os }}-${{ hashFiles('.github/workflows/notes.yml') }}
+
+      - name: Install Python dependencies & Chromium
+        run: |
+          if [ ! -x .venv/bin/playwright ]; then
+            python3 -m venv .venv
+            .venv/bin/pip install --upgrade pip -q
+            .venv/bin/pip install -q playwright pypdf reportlab Pillow
+            .venv/bin/playwright install chromium
+          fi
+          .venv/bin/playwright install-deps chromium
+
+      - name: Build Class ${{ matrix.cls }} Visual Notes PDFs, Contact Sheets & ZIPs
+        run: |
+          set -euo pipefail
+          .venv/bin/python scripts/build_notes.py build --class "${{ matrix.cls }}" --workers 4 --manifest-out "outputs/manifest_${{ matrix.cls }}.txt"
+          ls -lh outputs/
+
+      - name: Upload Class ${{ matrix.cls }} Artifact (PDFs + Sheets + Book ZIPs + Class All_Notes.zip)
+        uses: actions/upload-artifact@v4
+        with:
+          name: aceyourexaam-notes-${{ matrix.cls }}
+          path: |
+            outputs/**/*.pdf
+            outputs/**/*.sheet.jpg
+            outputs/**/*.zip
+            outputs/*.zip
+          if-no-files-found: error
+          retention-days: 30

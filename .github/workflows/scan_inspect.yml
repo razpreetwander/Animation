@@ -19,12 +19,15 @@ jobs:
             sources/7th BOOK_NOTES/हमारे अतीत -II (VII)
             sources/10th BOOK_NOTES/गणित (X)
 
-      - name: Install poppler & pillow
+      - name: Install poppler, qpdf & pillow
         run: |
           sudo apt-get update -qq
-          sudo apt-get install -y -qq poppler-utils python3-pil
+          sudo apt-get install -y -qq poppler-utils qpdf python3-pil
 
       - name: Render 57 scanned pages
+        env:
+          PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
+          PDF_PW_ALT: ${{ secrets.PDF_PASSWORD_ALT || '' }}
         run: python3 .github/scripts/render_scan_57.py
 
       - name: Upload scan inspection JPEGs

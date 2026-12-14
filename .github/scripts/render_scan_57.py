@@ -2,6 +2,7 @@
 """Render ONLY the 57 scanned image-only pages across Classes 7 & 10 into inspectable JPEGs."""
 from __future__ import annotations
 
+import os
 import pathlib
 import subprocess
 from PIL import Image, ImageDraw
@@ -9,6 +10,7 @@ from PIL import Image, ImageDraw
 ROOT = pathlib.Path('sources')
 OUT = pathlib.Path('scan_out')
 OUT.mkdir(exist_ok=True)
+PASSWORDS = [os.environ.get('PDF_PW', ''), os.environ.get('PDF_PW_ALT', ''), '']
 
 TARGETS = [
     ('7th BOOK_NOTES/सामाजिक एवं राजनीतिक जीवन (VII)/ch3.pdf', [1], 'c7_samajik_ch3'),
@@ -32,8 +34,18 @@ tmp = pathlib.Path('scan_tmp')
 tmp.mkdir(exist_ok=True)
 ganit_imgs: list[tuple[str, Image.Image]] = []
 
+
+def decrypt_pdf(src: pathlib.Path, dst: pathlib.Path) -> pathlib.Path:
+    for pw in PASSWORDS:
+        cmd = ['qpdf', f'--password={pw}', '--decrypt', str(src), str(dst)]
+        r = subprocess.run(cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        if r.returncode in (0, 3) and dst.exists():
+            return dst
+    return src
+
+
 for rel, pages, tag in TARGETS:
-    pdf = ROOT / rel
+    pdf = decrypt_pdf(ROOT / rel, tmp / f'{tag}.pdf')
     for p in pages:
         prefix = tmp / f'{tag}_p{p}'
         subprocess.run(['pdftoppm', '-jpeg', '-r', '160', '-f', str(p), '-l', str(p), str(pdf), str(prefix)], check=True)

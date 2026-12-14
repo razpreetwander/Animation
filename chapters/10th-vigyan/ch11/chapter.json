@@ -140,19 +140,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "मानव नेत्र तथा र"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "मानव नेत्र के वि"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "दृष्टि दोष तथा उ"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "दोष उत्पन्न होने"
     }
    ]

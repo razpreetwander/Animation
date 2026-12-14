@@ -298,19 +298,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "सेवाओं के प्रकार"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "बीमा"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "संचार"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "दूरसंचार सेवाएँ"
     }
    ]

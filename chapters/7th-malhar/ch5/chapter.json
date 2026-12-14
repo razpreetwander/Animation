@@ -803,19 +803,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "कहानी क्या कहती "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "बालक की आँखें — "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "पात्र — कौन कहाँ"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "लेखक से परिचय"
     }
    ]

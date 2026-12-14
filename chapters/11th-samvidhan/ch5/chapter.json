@@ -202,19 +202,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पुनरावृति नोटस"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "संसद के प्रमुख क"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "संसदीय नियंत्रण "
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "अन्य समितियां"
     }
    ]

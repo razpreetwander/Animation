@@ -170,19 +170,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "हमारी बदलती पृथ्"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "ज्वालामुखी"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "मुख्य स्थलाकृतिय"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

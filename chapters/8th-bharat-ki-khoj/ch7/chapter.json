@@ -173,19 +173,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ - 7 अंतिम दौ"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "गांधी जी के नेतृ"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "महत्त्वपूर्ण तथ्य"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

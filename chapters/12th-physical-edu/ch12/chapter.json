@@ -163,19 +163,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "मुख्य बिन्दु"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "उद्देश्य"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "परिधि प्रशिक्षण "
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "परिधि प्रशिक्षण "
     }
    ]

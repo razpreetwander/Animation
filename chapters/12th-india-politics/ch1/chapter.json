@@ -162,19 +162,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "भाग-2 पाठ-1"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "राज्यों का पुनर्"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "राज्य पुनर्गठन आ"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

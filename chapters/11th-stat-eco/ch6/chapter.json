@@ -463,19 +463,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "केन्द्रीय प्रवृत"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "(i) माध्य (Mean)"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "(ii) माध्यक या म"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "(iii) बहुलक (Mod"
     }
    ]

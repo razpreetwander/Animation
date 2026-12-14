@@ -719,19 +719,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "आर्थिक क्रियाएँ "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "गैर-आर्थिक क्रिय"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "सांख्यिकी (Stati"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "(1) बहुवचन सांख्"
     }
    ]

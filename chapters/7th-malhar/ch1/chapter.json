@@ -904,19 +904,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "कविता क्या कहती "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "पहला भाग — बेटे "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "दूसरा भाग — सुंद"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "तीसरा भाग — आखेट"
     }
    ]

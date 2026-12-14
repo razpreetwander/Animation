@@ -355,19 +355,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "लक्षण"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "वैद्यानिक निगम व"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "पीपीपी का प्रयोग"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

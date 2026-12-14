@@ -232,19 +232,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "संयुक्त राष्ट्र "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "अंतर्रोष्ट्रीय स"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "जैसे"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

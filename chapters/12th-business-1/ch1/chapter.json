@@ -256,19 +256,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ एक नज़र में"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "प्रभावपूर्णता बन"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "मुयक समय लागत"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "प्रबन्ध केके उद्"
     }
    ]

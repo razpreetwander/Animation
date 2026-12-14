@@ -686,19 +686,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "‘पद’ क्या होता ह"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "पहला पद — “बसो म"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "दूसरा पद — “बरसे"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "मीरा का जीवन — ज"
     }
    ]

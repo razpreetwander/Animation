@@ -91,19 +91,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "प्रश्नावली 11.1"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "निम्न में से प्र"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "प्रश्नावत्ली 11."
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "निम्न में से प्र"
     }
    ]

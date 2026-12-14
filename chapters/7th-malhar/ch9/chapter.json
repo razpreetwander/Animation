@@ -827,19 +827,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पहला बंद — पीपल "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "पक्षियों का संसा"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "लोभ नहीं — श्रम,"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "पक्षियों की सीधी"
     }
    ]

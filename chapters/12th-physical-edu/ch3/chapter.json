@@ -120,19 +120,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "मुख्य बिंदु"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "वेद व्यास के अनु"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "जीवन शैली संबंधि"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

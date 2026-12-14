@@ -246,19 +246,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "भाग-2 पाठ-4"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "भारत की विदेशी न"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "भारत-पाकिस्तान स"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "नीति"
     }
    ]

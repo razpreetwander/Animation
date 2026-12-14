@@ -140,19 +140,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पुनरावृति नोटस"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "स्मरणीय बिंदु"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "भारतीय संविधान म"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "संशोधन करने के त"
     }
    ]

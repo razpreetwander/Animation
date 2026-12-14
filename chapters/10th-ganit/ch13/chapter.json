@@ -621,19 +621,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "प्रश्नावली 13.1"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "प्रश्नावली 13.2"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "= 45(⅔ πr² + πr²"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "प्रश्नावली 13.3"
     }
    ]

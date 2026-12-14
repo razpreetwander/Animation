@@ -151,19 +151,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "स्मरणीय बिन्दु"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "योग केके तत्त्व "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "यौगिक क्रिया शुद"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "यौगिक क्रियाएँ क"
     }
    ]

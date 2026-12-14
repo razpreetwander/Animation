@@ -815,19 +815,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "कुं डलिया क्या ह"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "पहली कुं डलिया —"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "दूसरी कुं डलिया "
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "कवि से परिचय"
     }
    ]

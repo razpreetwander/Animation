@@ -94,19 +94,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "आँकड़ों के प्रस्"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "आँकड़ों का पाठ्य"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "एक अच्छी सारणी ग"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "त्वरित पुनरावृत्ति"
     }
    ]

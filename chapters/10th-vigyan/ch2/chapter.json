@@ -419,19 +419,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "अम्ल : (ACID)"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "क्षारक : (Base)"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "सूचक के प्रकार"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "अम्ल व क्षारों क"
     }
    ]

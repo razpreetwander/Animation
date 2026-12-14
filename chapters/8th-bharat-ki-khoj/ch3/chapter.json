@@ -525,19 +525,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ - 3"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "आर यों का आना"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "भारतीय संस्कृति "
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "उपनिषद्"
     }
    ]

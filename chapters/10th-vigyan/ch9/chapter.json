@@ -665,19 +665,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "आनुवंशिकता एवं ज"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "जनन के दौरान विभ"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "विभिन्नता के लाभ"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "मेंडल का योगदान"
     }
    ]

@@ -135,19 +135,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "जैसे"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "भारतीय सन्दर्भ म"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "सांप्रदायिकता"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "धर्मनिरपेक्षतावा"
     }
    ]

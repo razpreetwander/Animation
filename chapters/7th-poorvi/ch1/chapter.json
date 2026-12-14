@@ -488,19 +488,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "What Happens in "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "The People in th"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "What Jahnavi Ask"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "Word Help"
     }
    ]

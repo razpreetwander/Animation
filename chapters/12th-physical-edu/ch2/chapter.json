@@ -122,19 +122,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "मुख्य बिन्दु"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "बॉडी मास इंडेक्स"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "भार नियंत्रण हेत"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "पूरक आहार की अवश"
     }
    ]

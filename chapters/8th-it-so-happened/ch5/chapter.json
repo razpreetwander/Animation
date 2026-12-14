@@ -91,19 +91,19 @@
    "color": "blue",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "Core Idea"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "Key Events"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "Characters"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "Takeaway"
     }
    ]

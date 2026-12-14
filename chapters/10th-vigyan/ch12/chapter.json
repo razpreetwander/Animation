@@ -245,19 +245,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "प्रतीक"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "वोल्ट मीटर का प्"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "क्र- सं- अवयव"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "वे कारक जिन पर ए"
     }
    ]

@@ -209,19 +209,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ: 6"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "जनमत निर्माण में"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "राजनीतिक दलों के"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "चुनौतियां हैं"
     }
    ]

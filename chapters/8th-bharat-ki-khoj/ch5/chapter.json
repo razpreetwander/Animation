@@ -343,19 +343,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ - 5 नयी समस्"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "समन्वय और मिली-ज"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "रणजीत सिंह और जय"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "भारत की आर्थिक प"
     }
    ]

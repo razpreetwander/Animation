@@ -821,19 +821,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "लेख किस क्रम से "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "तर्क के मोड़ एक "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "गुल्लक का रूपक —"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "लेखक से परिचय"
     }
    ]

@@ -492,19 +492,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "महत्त्वपूर्ण-प्र"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "Short-answer que"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "महत्त्वपूर्ण-प्र"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "Longanswer quest"
     }
    ]

@@ -184,19 +184,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "व्यवसायिक वातावर"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "व्यावसायिक वाताव"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "व्यवसायिक पर्याव"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "भारत का आर्थिक व"
     }
    ]

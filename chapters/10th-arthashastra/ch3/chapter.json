@@ -158,19 +158,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "मुद्रा और साख"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "बैंकों की ऋण संब"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "ऋण की शर्ते"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "भारत में औपचारिक"
     }
    ]

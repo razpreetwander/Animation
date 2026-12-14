@@ -318,19 +318,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "इसके मुख्य लाभ न"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "इन जोखिमों से बच"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "सेवाओं के बाह्मक"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "बाह्यकरण सेवाओं "
     }
    ]

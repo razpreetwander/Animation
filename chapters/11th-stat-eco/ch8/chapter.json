@@ -490,19 +490,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "परिक्षेपण के माप"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "परास या विस्तार "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "विभिन्‍न श्रृंखख"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "Finding Range fo"
     }
    ]

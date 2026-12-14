@@ -343,19 +343,19 @@
    "color": "blue",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "Central Idea of "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "STANZA-WISE EXPL"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "Stanza 1"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "WORD MEANINGS"
     }
    ]

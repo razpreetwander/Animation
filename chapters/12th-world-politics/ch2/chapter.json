@@ -206,19 +206,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ-2 दो ध्रुवीय"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "शॉक शेरेपी की वि"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "पूर्व साम्यवादी "
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "मिखाइल गोबचिव की"
     }
    ]

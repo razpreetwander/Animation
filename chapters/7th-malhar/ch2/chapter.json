@@ -727,19 +727,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "कथा-क्रम — घटनाए"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "पिता की सीख — “द"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "पात्र — कौन कै स"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "एक ही सूचना, दो "
     }
    ]

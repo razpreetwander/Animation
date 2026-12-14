@@ -726,19 +726,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "• ऊर्जा की आवश्य"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "ऊर्जा के उत्ताम "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "इंधन"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "अच्छे इंधन के गु"
     }
    ]

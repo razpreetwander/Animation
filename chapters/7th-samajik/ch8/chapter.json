@@ -78,19 +78,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "कुरनूल में कपास "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "इरोड का कपड़ा बा"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "संयुक्त राज्य अम"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "बाजार में लाभ कम"
     }
    ]

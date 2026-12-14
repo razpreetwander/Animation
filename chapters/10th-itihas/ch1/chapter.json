@@ -372,19 +372,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "राष्ट्र की भावना"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "यूरोप के अन्य भा"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "नेपोलियन"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "यूरोप में राष्ट्"
     }
    ]

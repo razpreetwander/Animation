@@ -620,19 +620,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "ऑआँकड़ों के प्रक"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "प्राथमिक तथा द्व"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "प्राथमिक आँकड़ों"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "उपयुक्तता (Suita"
     }
    ]

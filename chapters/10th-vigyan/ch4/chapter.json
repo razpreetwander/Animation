@@ -620,19 +620,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "कार्बन एवं उनके "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "कार्बन में सह सं"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "कार्बन एवं उसके "
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "सहसंयोजी यौगिकों"
     }
    ]

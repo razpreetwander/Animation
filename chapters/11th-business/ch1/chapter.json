@@ -307,19 +307,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "व्यवसाय क उद्देश"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "व्यवसाय के आर्थि"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "समझा जा सकता है"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "प्राथमिक उद्योग"
     }
    ]

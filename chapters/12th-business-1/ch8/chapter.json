@@ -123,19 +123,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "नियंत्रण की प्रक"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "नियंत्रण की प्रक"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "नियंत्रण का महत्"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "नियंत्रण की सीमा"
     }
    ]

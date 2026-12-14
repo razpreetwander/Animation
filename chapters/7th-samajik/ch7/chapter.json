@@ -88,19 +88,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "साप्ताहिक बाजार "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "मोहल्ले की दुकान"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "मोहल्ले की दुकान"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "शॉपिंग काम्प्लेक"
     }
    ]

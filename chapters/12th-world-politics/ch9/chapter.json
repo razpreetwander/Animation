@@ -234,19 +234,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ-9 वैश्वीकरण"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "वैश्वीकरण के उदा"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "वैश्वीकरण के कार"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "वैश्वीकरण के राज"
     }
    ]

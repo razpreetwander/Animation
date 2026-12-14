@@ -50,19 +50,19 @@
    "color": "blue",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "The Enigma of Mr"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "Kindhearted Nish"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "Maya's Theories"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "Takeaway"
     }
    ]

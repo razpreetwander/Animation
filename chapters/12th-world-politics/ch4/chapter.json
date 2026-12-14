@@ -307,19 +307,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "पाठ-4 सत्ता के व"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "यूरोपीय संघ के ग"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "उद्देश्यों की प्"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "यूरोपीय संघ को त"
     }
    ]

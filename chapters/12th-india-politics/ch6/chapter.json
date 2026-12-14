@@ -311,19 +311,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "भाग-2 पाठ-6"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "राजनीतिक सन्दर्भ"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "नक्सलवादी आन्दोल"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "इनकी माँगे निम्न"
     }
    ]

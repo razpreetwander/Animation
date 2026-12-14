@@ -201,19 +201,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "अन्य समस्याएं"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "and Credit Ratin"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "इसके मुख्य कार्य"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "जिला औद्योगिक के"
     }
    ]

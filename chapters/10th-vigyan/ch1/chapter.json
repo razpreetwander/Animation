@@ -307,19 +307,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "उदाहरण"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "रासायनिक अभिक्रि"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "रासायनिक परिवर्त"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "रासायनिक अभिक्रि"
     }
    ]

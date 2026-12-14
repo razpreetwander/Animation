@@ -178,19 +178,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "विदेश व्यापार और"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "व्यापार अवरोधक त"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "विशेष आर्थिक क्ष"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "भारत में वैश्वीक"
     }
    ]

@@ -251,19 +251,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "उपभोक्ताओं केके "
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "व्यवसाय केके दृष"
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "उपभोक्ता संरक्षण"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "उपभोक्ता केके अध"
     }
    ]

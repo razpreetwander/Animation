@@ -190,19 +190,19 @@
    "color": "orange",
    "items": [
     {
-     "icon": "art/ic_1.svg",
+     "icon": "ic_1",
      "label": "मुख्य बिन्दु"
     },
     {
-     "icon": "art/ic_2.svg",
+     "icon": "ic_2",
      "label": "बच्चों में गामक "
     },
     {
-     "icon": "art/ic_3.svg",
+     "icon": "ic_3",
      "label": "भार प्रशिक्षण के"
     },
     {
-     "icon": "art/ic_4.svg",
+     "icon": "ic_4",
      "label": "भार प्रशिक्षण के"
     }
    ]

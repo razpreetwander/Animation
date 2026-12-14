@@ -1,0 +1,35 @@
+name: Inspect 57 Scanned Pages
+
+on:
+  push:
+    branches: [notes]
+    paths:
+      - '.github/scripts/render_scan_57.py'
+      - '.github/workflows/scan_inspect.yml'
+
+jobs:
+  render-57:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            .github/scripts/render_scan_57.py
+            sources/7th BOOK_NOTES/सामाजिक एवं राजनीतिक जीवन (VII)
+            sources/7th BOOK_NOTES/हमारे अतीत -II (VII)
+            sources/10th BOOK_NOTES/गणित (X)
+
+      - name: Install poppler & pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils python3-pil
+
+      - name: Render 57 scanned pages
+        run: python3 .github/scripts/render_scan_57.py
+
+      - name: Upload scan inspection JPEGs
+        uses: actions/upload-artifact@v4
+        with:
+          name: scan-57-previews
+          path: scan_out/*.jpg
+          retention-days: 3

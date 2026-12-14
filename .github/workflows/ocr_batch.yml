@@ -14,61 +14,31 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 8
+      max-parallel: 4
       matrix:
         batch:
-          - id: c7
+          - id: c9_ganit
+            langs: 'hin+eng'
             targets: |
-              7th BOOK_NOTES/विज्ञान (VII)
-              7th BOOK_NOTES/सामाजिक एवं राजनीतिक जीवन (VII)
-              7th BOOK_NOTES/हमारा पर्यावरण (VII)
-              7th BOOK_NOTES/हमारे अतीत -II (VII)
-          - id: c8
+              9th BOOK_NOTES/गणित (IX)
+          - id: c9_vigyan
+            langs: 'hin+eng'
             targets: |
-              8th BOOK_NOTES/भारत की खोज (VIII)
-              8th BOOK_NOTES/वसंत (VIII)
-              8th BOOK_NOTES/विज्ञान (VIII)
-              8th BOOK_NOTES/हमारे अतीत -III (VIII)
-          - id: c10_maths
+              9th BOOK_NOTES/विज्ञान (IX)
+          - id: c9_social
+            langs: 'hin'
             targets: |
-              10th BOOK_NOTES/गणित (X)
-          - id: c10_hindi
+              9th BOOK_NOTES/अर्थशास्त्र (IX)
+              9th BOOK_NOTES/भारत और समकालीन विश्व-1(IX)
+              9th BOOK_NOTES/लोकतांत्रिक राजनीति - 1(IX)
+              9th BOOK_NOTES/समकालीन भारत-1 (IX)
+          - id: c9_hindi
+            langs: 'hin'
             targets: |
-              10th BOOK_NOTES/आर्थिक विकास की समझ (X)
-              10th BOOK_NOTES/कृतिका (X)
-              10th BOOK_NOTES/क्षितिज-2 (X)
-              10th BOOK_NOTES/भारत और समकालीन विश्व-2 (X)
-              10th BOOK_NOTES/लोकतान्त्रिक राजनीति (X)
-              10th BOOK_NOTES/संचयन-2 (X)
-              10th BOOK_NOTES/समकालीन भारत-2 (X)
-              10th BOOK_NOTES/स्पर्श (X)
-          - id: c10_sci
-            targets: |
-              10th BOOK_NOTES/विज्ञान (X)
-          - id: c11
-            targets: |
-              11th BOOK_NOTES
-          - id: c12_a
-            targets: |
-              12th BOOK_NOTES/अंतरा (XII)
-              12th BOOK_NOTES/आरोह (XII)
-              12th BOOK_NOTES/भारत में सामाजिक परिवर्तन एवं विकास (XII)
-              12th BOOK_NOTES/भारतीय इतिहास के कुछ विषय-I (XII)
-              12th BOOK_NOTES/भारतीय इतिहास के कुछ विषय-II (XII)
-              12th BOOK_NOTES/भारतीय इतिहास के कुछ विषय-III (XII)
-              12th BOOK_NOTES/भारतीय समाज (XII)
-              12th BOOK_NOTES/भूगोल मे प्रयोगात्मक कार्य - 2 (XII)
-              12th BOOK_NOTES/मानव भूगोल के मूल सिद्धांत(XII)
-          - id: c12_b
-            targets: |
-              12th BOOK_NOTES/वितान (XII)
-              12th BOOK_NOTES/व्यवसाय अध्ययन-I (XII)
-              12th BOOK_NOTES/व्यवसाय अध्ययन-II (XII)
-              12th BOOK_NOTES/व्यष्टि अर्थशास्त्र (XII)
-              12th BOOK_NOTES/शारीरिक शिक्षा
-              12th BOOK_NOTES/समकालीन विश्व राजनीति(XII)
-              12th BOOK_NOTES/समष्टि अर्थशास्त्र एक परिचय (XII)
-              12th BOOK_NOTES/स्वतंत्र भारत में राजनीति-II (XII)
+              9th BOOK_NOTES/कृतिका (IX)
+              9th BOOK_NOTES/क्षितिज (IX)
+              9th BOOK_NOTES/संचयन (IX)
+              9th BOOK_NOTES/स्पर्श (IX)
 
     steps:
       - name: Checkout notes branch
@@ -105,7 +75,7 @@ jobs:
         env:
           TARGET_IN: ${{ matrix.batch.targets }}
           DPI_IN: '320'
-          LANGS_IN: 'hin'
+          LANGS_IN: ${{ matrix.batch.langs }}
           PSM_IN: '6'
           SAVE_JPG: 'false'
           SAVE_TSV: 'true'

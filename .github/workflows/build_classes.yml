@@ -8,6 +8,10 @@ on:
       - 'sources/build_class_trigger.txt'
       - '.github/workflows/build_classes.yml'
 
+permissions:
+  contents: write
+  actions: read
+
 jobs:
   build-class:
     name: Build Class ${{ matrix.cls }} Notes PDFs & ZIPs
@@ -16,7 +20,7 @@ jobs:
       fail-fast: false
       max-parallel: 5
       matrix:
-        cls: ['7th', '8th', '10th', '11th', '12th']
+        cls: ['9th']
     steps:
       - name: Checkout notes branch
         uses: actions/checkout@v4
@@ -69,3 +73,37 @@ jobs:
             outputs/*.zip
           if-no-files-found: error
           retention-days: 30
+
+  publish-9th-release:
+    name: Publish Class 9th Public Direct ZIPs Release
+    needs: build-class
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Download built aceyourexaam-notes-9th artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: aceyourexaam-notes-9th
+          path: dl
+
+      - name: Publish direct public ZIPs to GitHub Release notes-class-9th
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p release_zips
+          find dl -type f -name '*.zip' -exec cp {} release_zips/ \;
+          ls -lh release_zips/
+          TAG="notes-class-9th"
+          if gh release view "$TAG" -R "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" release_zips/*.zip --clobber -R "${{ github.repository }}"
+          else
+            gh release create "$TAG" release_zips/*.zip \
+              --target notes \
+              --title "AceYourExaam Visual Notes — Class 9th (Direct ZIPs)" \
+              --notes "Direct no-login public ZIP downloads for all 12 Class 9th NCERT books (121 chapters)." \
+              -R "${{ github.repository }}"
+          fi
+          gh release view "$TAG" -R "${{ github.repository }}" --json tagName,url,assets -q '.assets[] | "\(.name)\t\(.size)\t\(.url)"'

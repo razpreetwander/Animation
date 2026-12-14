@@ -1,34 +1,53 @@
 #!/usr/bin/env python3
-"""AceYourExaam Visual Notes — Universal Builder & Book ZIP Packager.
+"""AceYourExaam Visual Notes — Universal Builder & Class/Book ZIP Packager.
 
 Builds chapters/<book>/<ch>/chapter.json -> outputs/<book>/<ch>_notes.pdf,
-creates a single lightweight contact-sheet (<ch>_notes.sheet.jpg) from rendered pages,
-and packages book PDFs into outputs/<book>/<book>_notes.zip.
+creates a lightweight contact-sheet (<ch>_notes.sheet.jpg) from rendered pages,
+supports parallel Chromium workers (--workers), class-prefix filtering (--class),
+and packages per-book + class/all .zip archives.
 """
 from __future__ import annotations
 
 import argparse
-import json
+import os
 import subprocess
 import sys
 import zipfile
+from concurrent.futures import ProcessPoolExecutor, as_completed
 from pathlib import Path
-from PIL import Image, ImageDraw, ImageFont
+from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
 SKILL_SCRIPT = ROOT / 'skills' / 'hindi-visual-notes' / 'scripts' / 'make_notes.py'
 CHAPTERS = ROOT / 'chapters'
 OUTPUTS = ROOT / 'outputs'
 WORK = ROOT / 'work'
+CLASS_PREFIXES = ('7th-', '8th-', '10th-', '11th-', '12th-')
 
 
-def find_chapters(targets: list[str] | None = None, book: str | None = None) -> list[Path]:
+def match_class(book_slug: str, cls: str) -> bool:
+    if not cls or cls == 'all':
+        return True
+    if cls == '6th':
+        return not book_slug.startswith(CLASS_PREFIXES)
+    return book_slug.startswith(f'{cls}-')
+
+
+def find_chapters(
+    targets: list[str] | None = None,
+    book: str | None = None,
+    cls: str | None = None,
+) -> list[Path]:
     found: list[Path] = []
     seen: set[Path] = set()
 
     def add(p: Path) -> None:
         rp = p.resolve()
         if rp.is_file() and rp.name == 'chapter.json' and rp not in seen:
+            rel = rp.parent.relative_to(CHAPTERS) if rp.parent.is_relative_to(CHAPTERS) else Path(rp.parent.name)
+            b_slug = rel.parts[0] if len(rel.parts) >= 2 else 'notes'
+            if cls and not match_class(b_slug, cls):
+                return
             seen.add(rp)
             found.append(rp)
 
@@ -43,7 +62,6 @@ def find_chapters(targets: list[str] | None = None, book: str | None = None) -> 
                 if p.name == 'chapter.json':
                     add(p)
                 else:
-                    # Bubble changed art/*.svg or draw_art.py up to sibling chapter.json
                     for parent in [p.parent, *p.parents]:
                         if parent == ROOT or parent == parent.parent:
                             break
@@ -120,7 +138,6 @@ def build_chapter(ch_json: Path) -> tuple[Path, Path | None, str]:
     book = rel.parts[0] if len(rel.parts) >= 2 else 'notes'
     ch_name = rel.parts[-1]
 
-    # Run draw_art.py automatically if present so SVG diagrams are always fresh
     draw_art = ch_json.parent / 'draw_art.py'
     if draw_art.is_file():
         subprocess.run([sys.executable, str(draw_art)], cwd=str(ch_json.parent), check=True)
@@ -139,7 +156,12 @@ def build_chapter(ch_json: Path) -> tuple[Path, Path | None, str]:
     return pdf_out, sheet, book
 
 
-def package_zips(books: set[str], all_bundle: bool = True) -> list[Path]:
+def _build_one(ch_str: str) -> tuple[str, str | None, str]:
+    pdf, sheet, book = build_chapter(Path(ch_str))
+    return (str(pdf), str(sheet) if sheet else None, book)
+
+
+def package_zips(books: set[str], all_bundle: bool = True, cls: str = '') -> list[Path]:
     zips: list[Path] = []
     for book in sorted(books):
         b_dir = OUTPUTS / book
@@ -150,15 +172,21 @@ def package_zips(books: set[str], all_bundle: bool = True) -> list[Path]:
         with zipfile.ZipFile(zp, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             for pdf in pdfs:
                 z.write(pdf, arcname=pdf.name)
-        print(f'ZIP: {zp} ({len(pdfs)} PDFs, {zp.stat().st_size / 1024:.1f} KB)')
+        print(f'ZIP: {zp} ({len(pdfs)} PDFs, {zp.stat().st_size / 1024:.1f} KB)', flush=True)
         zips.append(zp)
     if all_bundle and len(books) > 1:
-        all_pdfs = sorted(OUTPUTS.rglob('*_notes.pdf'))
-        if all_pdfs:
-            azp = OUTPUTS / 'AceYourExaam_All_Notes.zip'
+        bundle_name = f'AceYourExaam_{cls}_All_Notes.zip' if cls and cls != 'all' else 'AceYourExaam_All_Notes.zip'
+        bundle_pdfs = []
+        for book in sorted(books):
+            bundle_pdfs.extend(sorted((OUTPUTS / book).glob('*_notes.pdf')))
+        if not cls or cls == 'all':
+            bundle_pdfs = sorted(OUTPUTS.rglob('*_notes.pdf'))
+        if bundle_pdfs:
+            azp = OUTPUTS / bundle_name
             with zipfile.ZipFile(azp, 'w', compression=zipfile.ZIP_DEFLATED) as z:
-                for pdf in all_pdfs:
+                for pdf in bundle_pdfs:
                     z.write(pdf, arcname=str(pdf.relative_to(OUTPUTS)))
+            print(f'MASTER ZIP: {azp} ({len(bundle_pdfs)} PDFs, {azp.stat().st_size / 1048576:.2f} MB)', flush=True)
             zips.append(azp)
     return zips
 
@@ -170,14 +198,16 @@ def main() -> int:
     b = sub.add_parser('build')
     b.add_argument('targets', nargs='*')
     b.add_argument('--book', default='')
+    b.add_argument('--class', dest='cls', default='')
     b.add_argument('--base', default='')
     b.add_argument('--head', default='')
+    b.add_argument('--workers', type=int, default=min(4, max(1, os.cpu_count() or 2)))
     b.add_argument('--no-zip', action='store_true')
     b.add_argument('--manifest-out', default='')
 
     args = ap.parse_args()
     raw_targets = list(args.targets)
-    if args.base and args.head and not raw_targets and not args.book:
+    if args.base and args.head and not raw_targets and not args.book and not args.cls:
         changed = git_changed_files(args.base, args.head)
         touched_books = []
         for c in changed:
@@ -188,32 +218,46 @@ def main() -> int:
                     touched_books.append(bdir)
         raw_targets = touched_books or changed
 
-    chapters = find_chapters(raw_targets or None, args.book or None)
+    chapters = find_chapters(raw_targets or None, args.book or None, args.cls or None)
     if not chapters:
         print('No chapter.json targets found to build.')
         return 0
 
+    print(f'Building {len(chapters)} chapters with {args.workers} worker(s)...', flush=True)
     rendered: list[Path] = []
     books: set[str] = set()
-    for ch in chapters:
-        print(f'\n=== Building Notes: {ch.relative_to(ROOT)} ===', flush=True)
-        pdf, sheet, book = build_chapter(ch)
-        rendered.append(pdf)
-        if sheet:
-            rendered.append(sheet)
-        books.add(book)
+    if args.workers <= 1 or len(chapters) <= 2:
+        for ch in chapters:
+            print(f'=== Building Notes: {ch.relative_to(ROOT)} ===', flush=True)
+            pdf, sheet, book = build_chapter(ch)
+            rendered.append(pdf)
+            if sheet:
+                rendered.append(sheet)
+            books.add(book)
+    else:
+        with ProcessPoolExecutor(max_workers=args.workers) as ex:
+            futs = {ex.submit(_build_one, str(ch)): ch for ch in chapters}
+            done_n = 0
+            for fut in as_completed(futs):
+                ch = futs[fut]
+                pdf_s, sheet_s, book = fut.result()
+                done_n += 1
+                rendered.append(Path(pdf_s))
+                if sheet_s:
+                    rendered.append(Path(sheet_s))
+                books.add(book)
+                if done_n % 10 == 0 or done_n == len(chapters):
+                    print(f'[{done_n}/{len(chapters)}] Built {ch.relative_to(ROOT)}', flush=True)
 
     if not args.no_zip:
-        rendered.extend(package_zips(books))
+        rendered.extend(package_zips(books, cls=args.cls))
 
     if args.manifest_out:
         mp = (ROOT / args.manifest_out).resolve()
         mp.parent.mkdir(parents=True, exist_ok=True)
         mp.write_text('\n'.join(str(p.relative_to(ROOT)) for p in rendered) + '\n', encoding='utf-8')
 
-    print('\n=== Built Outputs ===')
-    for p in rendered:
-        print(f'  {p.relative_to(ROOT)} ({p.stat().st_size / 1024:.1f} KB)')
+    print(f'\n=== Built Outputs: {len(rendered)} files across {len(books)} books ===')
     return 0
 
 

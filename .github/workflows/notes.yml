@@ -12,11 +12,15 @@ on:
   workflow_dispatch:
     inputs:
       target:
-        description: 'Optional chapter or book path (e.g. chapters/vigyan-vi/ch2). Blank = build all chapters'
+        description: 'Optional chapter or book path (e.g. chapters/7th-vigyan/ch1). Blank = build class/all'
         required: false
         default: ''
       book:
-        description: 'Optional book slug (e.g. vigyan-vi) or all'
+        description: 'Optional book slug (e.g. 7th-vigyan) or all'
+        required: false
+        default: ''
+      class:
+        description: 'Optional class filter (6th, 7th, 8th, 10th, 11th, 12th, or all)'
         required: false
         default: ''
       make_zip:
@@ -75,12 +79,14 @@ jobs:
       - name: Build Visual Notes PDFs, Previews & Book ZIPs
         run: |
           set -euo pipefail
-          CMD=(.venv/bin/python scripts/build_notes.py build --manifest-out outputs/manifest.txt)
+          CMD=(.venv/bin/python scripts/build_notes.py build --workers 4 --manifest-out outputs/manifest.txt)
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             TGT="${{ github.event.inputs.target || '' }}"
             BK="${{ github.event.inputs.book || '' }}"
+            CLS="${{ github.event.inputs.class || '' }}"
             [ -n "$TGT" ] && CMD+=("$TGT")
             [ -n "$BK" ] && CMD+=(--book "$BK")
+            [ -n "$CLS" ] && CMD+=(--class "$CLS")
           else
             BASE="${{ github.event.before || '' }}"
             if [ -n "$BASE" ] && [ "$BASE" != "0000000000000000000000000000000000000000" ]; then
@@ -95,7 +101,7 @@ jobs:
       - name: Upload Visual Notes PDFs, Contact Sheets & ZIPs
         uses: actions/upload-artifact@v4
         with:
-          name: aceyourexaam-notes-${{ github.run_number }}
+          name: aceyourexaam-notes-${{ github.event.inputs.class || github.run_number }}
           path: |
             outputs/**/*.pdf
             outputs/**/*.sheet.jpg
@@ -124,7 +130,7 @@ jobs:
           {
             echo "## AceYourExaam Visual Notes Build Summary"
             echo "- **Branch:** \`notes\`"
-            echo "- **Skill:** \`skills/hindi-visual-notes\`"
+            echo "- **Class:** \`${{ github.event.inputs.class || 'auto' }}\`"
             echo ""
             echo "### Built PDFs, Previews & ZIPs"
             find outputs -maxdepth 3 \( -name '*.pdf' -o -name '*.sheet.jpg' -o -name '*.zip' \) | sort | sed 's/^/- \`/;s/$/\`/' || true

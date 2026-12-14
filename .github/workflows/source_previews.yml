@@ -10,13 +10,13 @@ on:
   workflow_dispatch:
     inputs:
       book:
-        description: 'Book folder inside sources/6th BOOK_NOTES/ (or all)'
+        description: 'Path under sources/ (e.g. "10th BOOK_NOTES/गणित (X)" or book inside 6th BOOK_NOTES)'
         required: true
-        default: 'पृथ्वी हमारा आवास (VI)'
+        default: '7th BOOK_NOTES/विज्ञान (VII)'
       dpi:
-        description: 'Render DPI for pdftoppm (default 135)'
+        description: 'Render DPI for pdftoppm (default 125)'
         required: false
-        default: '135'
+        default: '125'
 
 jobs:
   extract-pages:
@@ -34,15 +34,17 @@ jobs:
       - name: Convert PDFs to non-blank JPG page images
         env:
           BOOK_IN: ${{ github.event.inputs.book || '' }}
-          DPI_IN: ${{ github.event.inputs.dpi || '120' }}
+          DPI_IN: ${{ github.event.inputs.dpi || '125' }}
           PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
+          PDF_PW_ALT: ${{ secrets.PDF_PASSWORD_ALT || '' }}
         run: |
           python3 - << 'EOF'
           import os, subprocess, tempfile
+          from concurrent.futures import ThreadPoolExecutor
           from pathlib import Path
           from PIL import Image, ImageStat
 
-          src_root = Path('sources/6th BOOK_NOTES')
+          src_root = Path('sources')
           book_in = os.environ.get('BOOK_IN', '').strip()
           req_books = []
           if book_in:
@@ -52,35 +54,33 @@ jobs:
                   b.strip() for b in Path('sources/extract_request.txt').read_text(encoding='utf-8').splitlines()
                   if b.strip() and not b.strip().startswith('#')
               ]
-          dpi = os.environ.get('DPI_IN', '120').strip() or '120'
-          pw = os.environ.get('PDF_PW', '')
+          dpi = os.environ.get('DPI_IN', '125').strip() or '125'
+          pws = [p for p in [os.environ.get('PDF_PW', ''), os.environ.get('PDF_PW_ALT', '')] if p]
           out_root = Path('source_pages')
           out_root.mkdir(parents=True, exist_ok=True)
 
-          if req_books == ['all']:
-              pdfs = sorted(src_root.rglob('*.pdf'))
-          else:
-              pdfs = []
-              for b in req_books:
-                  bdir = src_root / b
-                  assert bdir.is_dir(), f'Book directory not found: {bdir}'
-                  pdfs.extend(sorted(bdir.rglob('*.pdf')))
+          pdfs = []
+          for b in req_books:
+              cand = src_root / b
+              if not cand.exists():
+                  cand6 = src_root / '6th BOOK_NOTES' / b
+                  cand = cand6 if cand6.exists() else cand
+              assert cand.exists(), f'Source directory not found: {b}'
+              pdfs.extend(sorted(cand.rglob('*.pdf')))
 
           kept, skipped, locked = 0, 0, []
           with tempfile.TemporaryDirectory() as td:
               for pdf in pdfs:
                   rel = pdf.relative_to(src_root)
-                  book_name = rel.parts[0]
-                  ch_stem = pdf.stem
-                  dest_dir = out_root / book_name / ch_stem
+                  dest_dir = out_root / rel.parent / pdf.stem
                   dest_dir.mkdir(parents=True, exist_ok=True)
-                  tmp_pref = Path(td) / f'{ch_stem}'
-                  for old in Path(td).glob(f'{ch_stem}-*.png'):
+                  tmp_pref = Path(td) / f'{abs(hash(str(rel)))}_{pdf.stem}'
+                  for old in Path(td).glob(f'{tmp_pref.name}-*.png'):
                       old.unlink()
                   cmd_base = ['pdftoppm', '-r', dpi, '-png']
                   ok = False
                   attempts = [cmd_base + [str(pdf), str(tmp_pref)]]
-                  if pw:
+                  for pw in pws:
                       attempts.extend([
                           cmd_base + ['-upw', pw, str(pdf), str(tmp_pref)],
                           cmd_base + ['-opw', pw, str(pdf), str(tmp_pref)],
@@ -94,14 +94,14 @@ jobs:
                       locked.append(str(rel))
                       print(f'LOCKED/SKIP: {rel}')
                       continue
-                  for pg in sorted(Path(td).glob(f'{ch_stem}-*.png')):
+                  for pg in sorted(Path(td).glob(f'{tmp_pref.name}-*.png')):
                       im = Image.open(pg).convert('L')
                       st = ImageStat.Stat(im)
                       if st.stddev[0] < 2.0:
                           skipped += 1
                           continue
                       out_jpg = dest_dir / f'{pg.stem.split("-")[-1]}.jpg'
-                      Image.open(pg).convert('RGB').save(out_jpg, quality=88, optimize=True)
+                      Image.open(pg).convert('RGB').save(out_jpg, quality=85, optimize=True)
                       kept += 1
           print(f'Rendered {len(pdfs)} PDFs -> kept {kept} content pages, skipped {skipped} blank pages, locked {len(locked)}')
           if kept == 0 and locked:

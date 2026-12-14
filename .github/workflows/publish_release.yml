@@ -1,0 +1,51 @@
+name: Publish Direct ZIP Release (Classes 7th-12th)
+
+on:
+  push:
+    branches:
+      - notes
+    paths:
+      - '.github/workflows/publish_release.yml'
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  publish-release:
+    name: Publish Direct Public ZIPs Release
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Download built Class 7th-12th artifacts from Run 49224635197
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p dl release_zips
+          gh run download 49224635197 -R "${{ github.repository }}" -D dl
+          mapfile -t ZIPS < <(find dl -type f -name '*.zip' | sort)
+          echo "Found ${#ZIPS[@]} zip files:"
+          for z in "${ZIPS[@]}"; do
+            cp "$z" release_zips/
+          done
+          ls -lh release_zips/
+
+      - name: Create GitHub Release with Direct Public ZIP Links
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="notes-classes-7-12"
+          if gh release view "$TAG" -R "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" release_zips/*.zip --clobber -R "${{ github.repository }}"
+          else
+            gh release create "$TAG" release_zips/*.zip \
+              --target notes \
+              --title "AceYourExaam Visual Notes — Classes 7th to 12th (Direct ZIPs)" \
+              --notes "Direct no-login public ZIP downloads for all 54 NCERT books (538 chapters) built cleanly in Run #49224635197." \
+              -R "${{ github.repository }}"
+          fi
+          gh release view "$TAG" -R "${{ github.repository }}" --json tagName,url,assets -q '.assets[] | "\(.name)\t\(.size)\t\(.url)"'

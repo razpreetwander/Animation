@@ -15,9 +15,8 @@ jobs:
         with:
           sparse-checkout: |
             .github/scripts/render_scan_57.py
-            sources/7th BOOK_NOTES/सामाजिक एवं राजनीतिक जीवन (VII)
-            sources/7th BOOK_NOTES/हमारे अतीत -II (VII)
-            sources/10th BOOK_NOTES/गणित (X)
+            sources/9th BOOK_NOTES/गणित (IX)
+            sources/9th BOOK_NOTES/विज्ञान (IX)
 
       - name: Install poppler, qpdf & pillow
         run: |

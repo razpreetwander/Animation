@@ -1,0 +1,78 @@
+name: OCR Source PDFs (Tesseract Best Devanagari)
+
+on:
+  workflow_dispatch:
+    inputs:
+      targets:
+        description: 'Newline-separated paths under sources/ (folder or file)'
+        required: true
+      dpi:
+        description: 'Render DPI (default 280)'
+        required: false
+        default: '280'
+      langs:
+        description: 'Tesseract languages (default hin+eng)'
+        required: false
+        default: 'hin+eng'
+      save_jpg:
+        description: 'Also save preview JPGs alongside ocr.txt'
+        required: false
+        default: 'false'
+      artifact_name:
+        description: 'Artifact name suffix'
+        required: false
+        default: 'pilot'
+
+jobs:
+  ocr-source:
+    name: OCR Hindi/Math PDFs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Tesseract, poppler-utils, qpdf & Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils qpdf python3-pil
+          python3 -m pip install --quiet pillow
+
+      - name: Cache tessdata_best models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/tessdata_best
+          key: tessdata-best-hin-eng-san-v1
+
+      - name: Download tessdata_best hin/eng/san if missing
+        run: |
+          mkdir -p ~/.cache/tessdata_best
+          for lang in hin eng san; do
+            f="$HOME/.cache/tessdata_best/${lang}.traineddata"
+            if [ ! -s "$f" ]; then
+              curl -sL "https://github.com/tesseract-ocr/tessdata_best/raw/main/${lang}.traineddata" -o "$f"
+            fi
+          done
+          ls -lh ~/.cache/tessdata_best
+
+      - name: Run OCR on target PDFs
+        env:
+          TARGET_IN: ${{ github.event.inputs.targets }}
+          DPI_IN: ${{ github.event.inputs.dpi || '280' }}
+          LANGS_IN: ${{ github.event.inputs.langs || 'hin+eng' }}
+          SAVE_JPG: ${{ github.event.inputs.save_jpg || 'false' }}
+          PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
+          PDF_PW_ALT: ${{ secrets.PDF_PASSWORD_ALT || '' }}
+        run: python3 .github/scripts/ocr_source.py
+
+      - name: Upload OCR text artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-text-${{ github.event.inputs.artifact_name || github.run_number }}
+          path: ocr_text/
+          if-no-files-found: error
+          retention-days: 7

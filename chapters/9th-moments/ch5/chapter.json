@@ -1,0 +1,76 @@
+{
+ "title": "The Happy Prince",
+ "subtitle": "MOMENTS · GRADE 9 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is about a statue of the Happy Prince that was very beautiful and shiny. It was made of gold and jewels and it stood high above the city. One day, a little bird came to rest under the statue on his way to Egypt. He saw that the Happy Prince was crying because he could see the poor and unhappy people in the city."
+  },
+  {
+   "type": "text",
+   "text": "The Happy Prince told the bird that when he was alive, he lived in a palace and he was always happy. He did not know about the problems of his people. But after he died, his statue was put on a tall column and he could see everything. He felt sad for the people who were suffering."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Happy Prince",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "The statue of the Happy Prince had gold leaves all over his body, two sapphires for his eyes, and a big red ruby on his sword. The statue looked very splendid and everyone admired it. When the bird saw the tears in the Prince's eyes, he decided to help him make the people happy. The Prince was glad and asked the bird to be his messenger."
+  },
+  {
+   "type": "text",
+   "text": "First, the Prince asked the bird to take the ruby from his sword and give it to a poor woman who had a sick child and no money. The bird did as he was told. The Prince asked the bird to stay with him and help him more. Next, the Prince asked the bird to take one sapphire from his eye and give it to a poor writer who had no fire or food and could not finish his play. The bird did as he was told."
+  },
+  {
+   "type": "text",
+   "text": "Another day, the Prince saw a little girl who dropped her matches in the water and got beaten by her father. The Prince felt sorry for her and asked the bird to take his other sapphire from his eye and give it to her. The bird did not want to do it because it would make the Prince blind, but the Prince begged him. So the bird took the sapphire and gave it to the girl. Then, the bird stayed with the Prince who could not see anymore."
+  },
+  {
+   "type": "text",
+   "text": "Even though the Prince could not see, he still wanted to help his people. He asked the bird to take off his gold leaves one by one and give them to the poor"
+  },
+  {
+   "type": "text",
+   "text": "people. The bird did as he was told and took off all the gold leaves until the Happy Prince looked dull and grey. Then, winter came and it was very cold. The bird was tired and cold too, but he did not leave the Prince. He died at his feet from cold and hunger. At that moment, something inside the statue broke with a loud sound."
+  },
+  {
+   "type": "text",
+   "text": "It was the heart of the Prince that broke in two because he was sad for losing his friend, the bird. The statue was not beautiful or valuable anymore. It was old and ugly. When the Mayor and his helpers saw it, they took it down. They melted it in a fire, but they could not melt his heart. They threw it away with the dead bird."
+  },
+  {
+   "type": "text",
+   "text": "God saw what happened and sent an Angel to bring him two things from the city that were very precious. The Angel brought him the heart of the Prince and the dead bird. God welcomed them in His garden of Heaven and said that they were His most wonderful creations."
+  },
+  {
+   "type": "text",
+   "text": "This story teaches us that we should care for others who are in need and help them as much as we can."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

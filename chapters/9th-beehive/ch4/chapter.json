@@ -1,0 +1,71 @@
+{
+ "title": "A Truly Beautiful Mind",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "A Truly Beautiful Mind is a short story about Albert Einstein, who was a brilliant scientist. He was born on 14th March 1879 in Ulm, a city in Germany. He didn't talk until he was two-and-a-half years old. But when he started talking, he would say every word twice. His friends called him 'Brother Boring'. His mother thought he was a weirdo with a huge head. As a kid, Einstein liked playing with toys that moved, and when his sister, Maja, was born, he noticed that her toys were different and didn't have wheels."
+  },
+  {
+   "type": "text",
+   "text": "His school principal told his father that he had no hope for young Albert and thought he was stupid. When he was six years old, Einstein learned to play the violin because his mother wanted him to and became good at it. But he was not a bad student as he got good marks in almost every subject in school when his family lived in Munich. By the time he was fifteen years old, Einstein didn't like the school's rules, so he left it for good."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "A Truly Beautiful Mind",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "When Albert's parents moved to Milan, they left him with their relatives, and he continued his education in Switzerland where they spoke German. Soon after he finished school, he got into a university in Zurich. He felt that the university was more open to new ideas. He also loved physics and math and wanted to work in this field. In 1902, Albert got a job as a technical expert in the patent office in Bern, where he checked other people's inventions and secretly worked on his own ideas about the Theory of Relativity. While at the university, he met Mileva Maric, another student who was smart and clever. They fell in love and got married in January 1903 and had two sons. But their marriage didn't last long, and they got divorced in 1919. The same year, he married Elsa, his cousin."
+  },
+  {
+   "type": "text",
+   "text": "In 1905, Einstein published his paper called 'Special Theory of Relativity', which said that time and distance are not fixed. This led to the most famous formula, which shows the relationship between mass and energy, i.e., E = mc2. Later in 1915, he published his 'General Theory of Relativity', which gave a new explanation of gravity. In 1919, a solar eclipse proved that his 'Theory of Relativity' was right. His work was praised by newspapers as a \"scientific revolution\". Einstein won the Nobel Prize for Physics in 1921 for his works in"
+  },
+  {
+   "type": "text",
+   "text": "physics that are still important today. He was admired by the press for all the awards that he got for his scientific theory."
+  },
+  {
+   "type": "text",
+   "text": "In 1933, when the Nazis took over Germany, Einstein moved to the United States of America. He didn't want his science to be used for killing people, so he left Germany. Also, the discovery of nuclear fission in 1938 caused a lot of worry among American physicists. So, Einstein wrote a letter to the American President, Franklin D. Roosevelt, warning about the dangers of an atomic bomb."
+  },
+  {
+   "type": "text",
+   "text": "But in 1945, America made the atomic bomb secretly and dropped them on Hiroshima and Nagasaki. This made him very sad. He wrote a public letter to the United Nations to make a world government that could stop such huge destruction from happening again. In his last days, he got involved in politics, supporting democracy and world peace. In 1955, Einstein died at the age of"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "76. He is remembered as a great thinker; we also remember him as a scientific genius."
+   ]
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

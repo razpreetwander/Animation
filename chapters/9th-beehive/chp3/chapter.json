@@ -1,0 +1,40 @@
+{
+ "title": "Rain on the Roof",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · POEM 3 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This poem is called \"Rain on the Roof\" by Coates Kinney. It is about the poet's experience of listening to the sound of rain falling on the roof of his cottage. The poet describes how the rain creates a soothing and nostalgic atmosphere, and how it triggers his imagination and memory. The poet says that when the night is dark and cloudy, and the raindrops gently fall, he feels happy to lie on his bed and listen to the rain. He says that every sound of the rain has a connection with his heart, and that it makes him think of many things. He says that he starts to dream and remember different aspects of his life, and that these thoughts are woven together like a fabric. He says that he especially remembers his mother, who used to watch over him and his siblings when they were sleeping. He says that he feels her loving gaze on him as he listens to the rain. He says that the rain plays a beautiful song on the roof, which he enjoys listening to. The poem suggests that the rain has a calming and comforting effect on the poet, and that it helps him to recall his childhood and his mother. The poem also uses rhyme, repetition, and imagery to create a musical and vivid expression of the poet's feelings."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Rain on the Roof",
+   "color": "green"
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

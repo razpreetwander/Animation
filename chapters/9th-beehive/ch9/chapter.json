@@ -1,0 +1,52 @@
+{
+ "title": "I Were You",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "If I Were You is a play by Douglas James. It starts with a phone call of a writer, Gerrard, who was getting ready to leave his house to go to a rehearsal. After ending the phone call, he starts packing his travel bag. While he is busy with his work, he suddenly sees a stranger who has quietly come in from his right side. Gerrard sees that the unknown man looks like him a lot and has a gun in his hand. The stranger quickly tells Gerrard to put his hands up in the air. Gerrard, however, is not scared and stays calm at gunpoint. He starts talking to the stranger and asks his name nicely."
+  },
+  {
+   "type": "text",
+   "text": "The stranger starts asking Gerrard about his details. Gerrard asks him to talk in a comfortable way, so the stranger tells him to sit down on a chair. As they start talking again, he asks Gerrard if he lives alone and has a car. Gerrard says that he often travels because of his work. He always has one bag ready as sometimes he has to go out for some urgent work. Gerrard also tells the stranger that he often talks on the phone without meeting his people in person."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "I Were You",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Gerrard also wants to know about the stranger, and the stranger tells him that he is a criminal who steals jewellery. He also says that he killed a policeman, and he wants to take Gerrard's identity by killing him so that he can escape from the police. When Gerrard hears this, he thinks that the stranger is not very smart and he can trick him. Gerrard quickly makes up a story and says that he has a secret life of his own. He makes him believe that the police are also after Gerrard for a murder. He says that if the stranger kills him, the police will catch him anyway for Gerrard's crimes."
+  },
+  {
+   "type": "text",
+   "text": "The stranger believes Gerrard's story when Gerrard tells him to go to the garage and run away from the house through there. So, Gerrard opens the garage door and pushes the stranger inside, which is actually a cupboard and locks him up. Then, he calls the police and tells them about the criminal's location and gives him to them. This shows that Gerrard's quick thinking and alertness saved him from a dangerous situation."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

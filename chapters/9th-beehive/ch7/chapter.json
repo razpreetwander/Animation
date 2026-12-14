@@ -1,0 +1,56 @@
+{
+ "title": "Reach for the Top",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Part 1 of Reach for the Top is about Santosh Yadav, the first woman on Earth who has climbed the huge Mount Everest twice. The story is about a woman who was born in a society that does not treat girls and boys equally. She was born in a small village called Joniyawas, in the Rewari District of Haryana. She was the sixth child of her family, with five older brothers. Her parents were rich landowners, but they didn't care much about giving good education to their children. They sent them to the local village school. Santosh grew up in a strict environment, but she decided to break the rules and make her own path."
+  },
+  {
+   "type": "text",
+   "text": "She faced discrimination because she was a girl and she wanted to fight against it. When she was sixteen years old, her parents wanted her to get married, like other girls in her village. But she refused to do that. She told her parents clearly that she wanted to study more and make a name for herself in society. She also told them that if they didn't agree, she would pay for her own education by working part-time. Finally, they agreed to pay for her education. She got admission to a school in Delhi and passed the high school exams. Then she joined the Maharani College in Jaipur."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Reach for the Top",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "That's when her life changed. She joined a course at Uttarkashi's Nehru Institute of Mountaineering and went on an expedition. Every year after that, she went on an expedition to follow her new dream of climbing mountains. Her hard work paid off in 1992, when she climbed the mighty Mount Everest. She was only twenty years old then. She became the youngest woman to do that; she also saved another climber. She made history for India and herself by climbing it twice in her life. Santosh got one of the highest civilian awards, the Padma Shri, from the Indian government for this amazing achievement."
+  },
+  {
+   "type": "text",
+   "text": "In Part 2 of Reach for the Top chapter, we learn about Maria Sharapova, a famous Russian tennis player. This story shows how she became the world champion in women's tennis. She reached the number one position by working hard, training a lot and giving up many things in her personal life. In this story, Maria tells us how she started playing tennis at a young age and became the top player in women's tennis when she was only eighteen years old."
+  },
+  {
+   "type": "text",
+   "text": "Maria was born in Siberia in Russia and left her home town when she was nine years old to follow her dream of becoming a tennis star. She had to live away from her mother and moved to Florida with her father to continue her training. Her father worked hard to pay for her tennis training. She faced bullying because she was from another country, but she never gave up or listened to mean comments. Her will and determination helped her succeed and get good results from her practice sessions. Besides playing tennis, she likes fashion, singing and dancing. She says that money is one reason for playing tennis, but her main goal is to be and stay number one in the world of tennis."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

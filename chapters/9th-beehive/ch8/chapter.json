@@ -1,0 +1,68 @@
+{
+ "title": "Kathmandu",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "Kathmandu is a part of Vikram Seth's book 'Heaven Lake'. It tells what he saw when he visited the capital city of Nepal, Kathmandu. In his book, he tells about his long trip from China to India by crossing Tibet and Nepal. This story gives the readers a glimpse of his visit to Kathmandu and how he feels about it. He goes to two temples in the city, which are holy to Hindus and Buddhists."
+  },
+  {
+   "type": "text",
+   "text": "The first temple is a holy place for Hindus – the Pashupatinath temple, which only lets Hindu people in. The author sees that there is a lot of noise in the temple area among the tourists, priests, sellers, some animals and pilgrims. He also sees that the holy river Bagmati is dirty because people bathe in it, wash their clothes and throw used flowers into it."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Kathmandu",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Then, he goes to the holy place for Buddhists – the Baudhnath Stupa temple, which has a big white dome that makes him feel peaceful and calm. Outside the temple area, there are small shops run by Tibetan people who came from another country. The shopkeepers sell bags made of felt, clothes with Tibetan prints and jewellery made of silver. The author likes this place because it is quiet and safe."
+  },
+  {
+   "type": "text",
+   "text": "The author also notices that Kathmandu has a colourful and religious culture that has many small statues of gods and goddesses, which are decorated with flowers that attract many tourists. The city also has many old shops, sellers who sell postcards, people who sell fruits, and shops that sell things from Western countries like makeup, chocolates and more."
+  },
+  {
+   "type": "text",
+   "text": "But the city is also very loud with music playing on radios, cars honking and sellers shouting on the streets. He buys a bar of sweet candy, a corn-on-the-cob with spicy sauce and drinks some cold drinks to help him digest the food. He also reads some books like comics about love stories and Reader's Digest."
+  },
+  {
+   "type": "text",
+   "text": "After his fun trip in Kathmandu, he plans to go back to Delhi by taking a bus and train to Patna. Then he would take a boat ride by crossing Benaras to Allahabad and then go past Agra to reach Delhi. But he thinks that this would"
+  },
+  {
+   "type": "text",
+   "text": "be too tiring for him, so he books a Nepal Airlines ticket to go back to Delhi by air."
+  },
+  {
+   "type": "text",
+   "text": "Meanwhile, he sees a man who sells flutes near his hotel who has a pole with many flutes on it. The man keeps playing his flute beautifully with different tunes. This makes the author think about how the man is different from flute players of other cultures. He doesn't shout like other sellers to get customers, but he plays the instrument with care. This catches the author's attention, and he wonders why the flute is such a common instrument everywhere. He compares the flute sound to a human voice and realises how he has started paying attention to small things now."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

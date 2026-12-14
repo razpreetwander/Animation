@@ -1,0 +1,64 @@
+{
+ "title": "The Beggar",
+ "subtitle": "MOMENTS · GRADE 9 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is about a man who used to beg on the streets because he had no job. His name was Lushkoff and he was also a drunkard. He begged for money to buy food and drink. One day, he met a rich lawyer named Sergei and asked him for some work. He lied to him and said that he was a teacher who lost his job because of some bad people. He wore a dirty and torn coat and had red spots on his face."
+  },
+  {
+   "type": "text",
+   "text": "Sergei remembered that he had seen Lushkoff before and he had told him a different lie. He had said that he was a student who was kicked out of school. The lawyer was angry and wanted to call the police on Lushkoff for lying to people. Lushkoff was scared and told the truth. He said that he used to sing in a choir and was fired for drinking too much. He begged Sergei to give him some work so that he could earn some money."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Beggar",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Sergei asked him if he could cut wood for him at his house. Lushkoff said yes, and Sergei told his cook, Olga, to take him to the woodshed and let him cut wood. Olga looked at Lushkoff with disgust. Lushkoff was very weak from drinking, but he tried to cut wood as best as he could. Sergei felt sorry for him and thought that it was wrong to make him do hard work in the cold weather. After an hour, Olga told Sergei that the wood was cut. Sergei told her to give Lushkoff half a rouble for his work. Lushkoff would come once a month to cut wood and get paid."
+  },
+  {
+   "type": "text",
+   "text": "Later, Sergei moved to a new house and hired Lushkoff to help him move his furniture. Lushkoff was not drinking anymore and was polite and respectful. He worked well even though he was cold. Sergei offered him a better job and asked if he could write. Lushkoff said yes, and Sergei gave him a letter to send to a friend who needed some copying work done. Lushkoff did it, but he never came back to Sergei's house."
+  },
+  {
+   "type": "text",
+   "text": "Two years later, Sergei saw Lushkoff at a theatre buying a ticket. He looked clean and smart. Sergei was surprised by his change and asked him what he was doing. Lushkoff said that he was working as a notary and making"
+  },
+  {
+   "type": "text",
+   "text": "thirty-five roubles a month. Sergei was happy that he helped Lushkoff become a good person and showed him the right way."
+  },
+  {
+   "type": "text",
+   "text": "Lushkoff thanked Sergei for his kindness and for giving him work when he was a beggar. But he also said that he was more thankful to Olga, the cook, for her goodness. He told Sergei that she was the one who cut the wood for him and gave him the money. She was very nice to him even though she scolded him sometimes. She cried for him and told him to stop drinking. She made him want to change his life. She did good things for him and he never forgot her help. It teaches us that if we want to succeed in life, we have to work hard and change our bad habits with determination and courage."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

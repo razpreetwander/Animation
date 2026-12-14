@@ -22,7 +22,7 @@ SKILL_SCRIPT = ROOT / 'skills' / 'hindi-visual-notes' / 'scripts' / 'make_notes.
 CHAPTERS = ROOT / 'chapters'
 OUTPUTS = ROOT / 'outputs'
 WORK = ROOT / 'work'
-CLASS_PREFIXES = ('7th-', '8th-', '10th-', '11th-', '12th-')
+CLASS_PREFIXES = ('7th-', '8th-', '9th-', '10th-', '11th-', '12th-')
 
 
 def match_class(book_slug: str, cls: str) -> bool:

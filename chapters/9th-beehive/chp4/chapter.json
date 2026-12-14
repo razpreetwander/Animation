@@ -1,0 +1,40 @@
+{
+ "title": "The Lake Isle of Innisfree",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · POEM 4 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This poem is called \"The Lake Isle of Innisfree\" by William Butler Yeats, a famous Irish poet. It is about the poet's longing for a simple and peaceful life in a natural setting. The poet says that he wants to leave the city and go to Innisfree, a small island in a lake in Ireland. He says that he wants to build a small cabin there, and grow beans and keep bees. He says that he wants to live alone in the glade, where he can hear the sound of the bees. He says that he will find peace there, because peace comes slowly and gently in nature. He describes the beauty of nature in different times of the day, such as the morning, noon, and evening. He says that he can see the light, the color, and the birds in nature. He says that he wants to go to Innisfree, because he always hears the sound of the lake water in his heart. He says that even when he is in the city, on the road or on the pavement, he hears the lake water in his deep heart's core. The poem suggests that the poet is unhappy and restless in the city, and that he yearns for a simpler and quieter life in nature. The poem also uses rhyme, repetition, and imagery to create a lyrical and expressive tone of the poet's feelings."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "The Lake Isle of Innisfree",
+   "color": "green"
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

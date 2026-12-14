@@ -1,0 +1,2859 @@
+{
+ "title": "पाठ 2. बहपद",
+ "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 2.1",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित व्यंजकों में कौन-कौन एक चर में बहुपद हैं और कौन-कौन नहीं हैं? कारण के साथ उत्तर दीजिए:"
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "पाठ 2. बहपद",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) 4x² – 3x + 7",
+    "(ii) y² + √2"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "(iii)3√t + t√2"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) y +2/y",
+    "(v) x¹⁰ + y³ + t⁵⁰"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 4x² – 3x + 7"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यह एक चर में बहुपद है क्योंकि चर घात एक प्राकृत संख्या है |"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) y² + √2"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यह एक चर में बहुपद है क्योंकि चर घात एक प्राकृत संख्या है |"
+  },
+  {
+   "type": "text",
+   "text": "(iii)3√t + t√2 यह एक चर में बहुपद नहीं है क्योंकि चर का घात एक भिन्नात्मक संख्या है कोई प्राकृत संख्या नहीं है |"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(iv) y +2/y"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यह एक चर में बहुपद नहीं है |"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(v) x¹⁰ + y³ + t ⁵⁰"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यह एक चर में बहुपद नहीं है | बल्कि यह तीन चर में बहुपद है |"
+  },
+  {
+   "type": "text",
+   "text": "Q2. निम्नलिखित में से प्रत्येक में x² का गुणांक लिखिए |"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 2 + x² + x",
+    "(ii) 2 – x² + x3 (",
+    "iii) π/2 x² + x",
+    "(iv) √2x −1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) 2 + x² + x"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "x² का गुणांक = 1"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) 2 – x² + x3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "x2 का गुणांक = –1"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) π/2 x2 + x"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "x2 का गुणांक = π/2"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) √2x −1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "x2 का गुणांक = 0 [ [क्योंकि यहाँ x2 नहीं है इसलिए इसका गुणांक शून्य होगा |]"
+  },
+  {
+   "type": "text",
+   "text": "Q3. 35 घात के द्विपद का और 100 घात के एकपदी का एक-एक उदाहरण दीजिए |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "text",
+   "text": "35 घात का एक द्विपदी"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 2x³⁵ + 5y"
+  },
+  {
+   "type": "def",
+   "term": "Note",
+   "text": "gud! का अर्थ दो पदों वाला व्यंजक जैसे - x + 5, 3a - 2b, 3t + 7 आदि.",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "100 घात का एक एकपदी"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 3y¹⁰⁰"
+  },
+  {
+   "type": "def",
+   "term": "Note",
+   "text": "एकपदी का अर्थ एक पद वाला व्यंजक जैसे- 3x, 5t, y, 3xy आदि.",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q4. निम्नलिखित बहुपदों में से प्रत्येक के घात लिखिए:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) 5x³ + 4x² + 7x",
+    "(ii) 4 – y²",
+    "(iii) 5t – √7",
+    "(iv) 3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) 5x³ + 4x² + 7x"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: बहुपद का घात = 3"
+  },
+  {
+   "type": "def",
+   "term": "[नोट",
+   "text": "बहुत का घात ज्ञात करने के लिए सभी घातों में से सबसे बड़ी घात को चुना जाता है |]",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) 4 – y ²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: बहुपद का घात = 2"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) 5t – √7"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: बहुपद का घात = 1"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) 3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: बहुपद का घात = 0 ो ईै"
+  },
+  {
+   "type": "def",
+   "term": "[नोट",
+   "text": "चूँकि यहाँ कोई चर नहीं है इसलिए बहुपद का घात शून्य (0) है |]",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q5. निम्नलिखित को रैखिक, द्विघात और त्रिघात बहुपद में वर्गीकृत कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) x ² + x",
+    "(ii) x – x³",
+    "(iii) y + y² + 4",
+    "(iv) 1 + x",
+    "(v) 3t",
+    "(vi) r²",
+    "(vii) 7x²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) x ² + x"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: द्विघात बहुपद"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(ii) x – x³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: त्रिघात बहुपद"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iii) y + y² + 4"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: द्विघात बहुपद"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(iv) 1 + x"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: रैखिक बहुपद"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(v) 3t"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: रैखिक बहुपद"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(vi) r²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: द्विघात बहुपद"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(vii) 7x²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "उत्तर: त्रिघात बहुपद"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 2.2",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "प्र.1. निम्नलिखित पर बहुपद 5x – 4x² + 3 के मान ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) x = 0 (ii) x = –1 (iii) x = 2"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) p(x) = 5x - 4x² + 3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "बहुपद p(x) में x = 0 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "P(0) = 5(0) - 4(0)² + 3"
+  },
+  {
+   "type": "text",
+   "text": "= 0 - 0 + 3"
+  },
+  {
+   "type": "text",
+   "text": "= 3"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "बहुपद का मान 3 है |",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) p(x) = 5x - 4x² + 3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "बहुपद p(x) में x = -1 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "P(1) = 5(-1) - 4(-1)² + 3"
+  },
+  {
+   "type": "text",
+   "text": "= - 5 - 4 + 3"
+  },
+  {
+   "type": "text",
+   "text": "= - 9 + 3"
+  },
+  {
+   "type": "text",
+   "text": "= - 6"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "बहुपद का मान - 6 है |",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(iii) p(x) = 5x - 4x² + 3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "बहुपद p(x) में x = 2 रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "P(2) = 5(2) - 4(2)² + 3"
+  },
+  {
+   "type": "text",
+   "text": "= 10 -16 + 3"
+  },
+  {
+   "type": "text",
+   "text": "= - 3"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "बहुपद का मान - 3 है |",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q2. निम्नलिखित बहुपदों में से प्रत्येक के लिए p(0), p(1) और p(2) ज्ञात कीजिए |"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) p(y) = y² – y + 1",
+    "(ii) p(t) = 2 + t + 2t ² – t ³",
+    "(iii) p(x) = x³",
+    "(iv) p(x) = (x – 1) (x + 1)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) p(y) = y² - y + 1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "P(0) के लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(0) = (0)²- 0 + 1"
+  },
+  {
+   "type": "text",
+   "text": "=1 P(1) के P(l) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(1) = (1)²- 1 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 1 - 1 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 1 P(2) के P(2) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(2) = (2)²- 2 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 4 - 2 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 3"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) p(t) = 2 + t + 2t²- t³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "P(0) के P(0) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(0) = 2 + 0 + 2(0)²- (0)³"
+  },
+  {
+   "type": "text",
+   "text": "= 2 P(1) के P(l) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(1) = 2 + 1 + 2(1)² - (1)³"
+  },
+  {
+   "type": "text",
+   "text": "= 4 P(2) के P(2) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(2) = 2 + 2 + 2(2)²- (2)³"
+  },
+  {
+   "type": "text",
+   "text": "= 4 + 8 - 8"
+  },
+  {
+   "type": "text",
+   "text": "= 4"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iii) p(x) = x³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "P(0) के P(0) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(0)=(0)³ =0 P(1) के P(l) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(1)=(1)³ =1 P(2) के P(2) लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(2)=(2)³=8"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) P(x) = (x – 1) (x + 1)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "P(0) के लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(0)= (0-1) (0+1)=(-1) (1) =-1 P(1) के लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(1)= (1-1) (1+1) =0(1) =0 P(2) के लिए"
+  },
+  {
+   "type": "text",
+   "text": "P(2)= (2-1) (2+1)=1(3) =3"
+  },
+  {
+   "type": "text",
+   "text": "Q3. सत्यापित कीजिए कि दिखाए गए मान निम्नलिखित स्थितियों में संगत बहुपद के शुन्यक हैं:"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) P(x) = 3x + 1"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "p(x) = 0, अत",
+   "text": "दिया गया x का मान बहुपद का LIF है |",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) P(x) = 5x - π"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= 5 - π"
+  },
+  {
+   "type": "heading",
+   "text": "∵ P(x) ≠ 0",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "∴ x के लिए दिया गया मान P(x) का शुन्यक नहीं है |"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) P(x) = x2 - 1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Q4. निम्नलिखित स्थितियों में से प्रत्येक स्थिति मेंबहुपद का शुन्यक ज्ञात कीजिए: (ii) P(x) = x – 5"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iii) Px) = 2x + 5",
+    "(iv) P(x) = 3x – 2",
+    "(v) P(x) = 3x",
+    "(vi) P(x) = ax, a ≠ 0"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल (i):"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) P(x) = x + 5"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "⇒ x + 5 = 0"
+  },
+  {
+   "type": "text",
+   "text": "⇒ x = - 5 बहुपद का शुन्यक - 5 हैं |"
+  },
+  {
+   "type": "text",
+   "text": "हल (ii):"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) P(x) = x – 5"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "⇒ x – 5 = 0"
+  },
+  {
+   "type": "text",
+   "text": "⇒ x = 5 बहुपद का शुन्यक 5 है |"
+  },
+  {
+   "type": "text",
+   "text": "बहुपद का शुन्यक - 5/2 है |"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) P(x) = 3x - 2"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "3x - 2 = 0 ≠ बहुपद का शुन्यक 2/3 है |"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 2.3",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Q1. x³ + 3x² + 3x + 1 को निम्नलिखित से भाग देने पर शेषफल ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) x + 1",
+    "(ii) x - ½",
+    "(iii) x",
+    "(iv) x + θ",
+    "(v) 5 + 2x"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) x³ + 3x² + 3x + 1 को x + 1 से भाग देने पर"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "भाग देने पर शेषफल 0 है | Ans.",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iii) x³ + 3x² + 3x + 1 को x से भाग देने पर"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "भाग देने पर शेषफल 1 है | Ans.",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "हल: (iv) x³ + 3x² + 3x + 1 को x + π से भाग देने पर",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "अत: भाग देने पर शेषफल - π³ + 3π² - 3π + 1 है | Ans.",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "हल: (v) x³ + 3x² + 3x + 1 को 5 + 2x से भाग देने पर"
+  },
+  {
+   "type": "text",
+   "text": "Q2. x³ - ax² + 6x - a को x - a से भाग देने पर शेषफल ज्ञात कीजिए |"
+  },
+  {
+   "type": "text",
+   "text": "हल: p(x) = x³ - ax² + 6x - a और g(x) = x - a है |"
+  },
+  {
+   "type": "text",
+   "text": "g(x) = x - a का शुन्यक"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "x - a = 0 x = a",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "शेषफल प्रमेय से p(x) को x - a से भाग देने पर शेषफल प्रमेय द्वारा शेषफल p(a) प्राप्त होगा |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, p(a) = (a)³ - a(a)² + 6(a) - a"
+  },
+  {
+   "type": "text",
+   "text": "= a³ - a³ + 6a - a"
+  },
+  {
+   "type": "text",
+   "text": "= 5a"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "शेषफल 5a है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 2.4",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q1. बताइए कि निम्नलिखित बहुपदों में से किस बहुपद का एक गुणनखंड x + 1 है |"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) x³ + x² + x + 1",
+    "(ii) x⁴ + x³ + x² + x + 1",
+    "(iii) x⁴ + 3x³ + 3x² + x + 1",
+    "(iv) x³ - x³ - (2 + √2)x + √2"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) p(x) = x³ + x² + x + 1"
+  },
+  {
+   "type": "text",
+   "text": "माना g(x) = x + 1 = 0"
+  },
+  {
+   "type": "text",
+   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) म x = -1 रखने पर p(x) = x³ + x² + x + 1 p(-1) = (-1)³ + (-1)² + (-1) + 1",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= - 1 + 1 - 1 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि p(-1) = 0 इसलिए -1 p(x) का शुन्यक है और x + 1 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) p(x) = x⁴ + x³ + x² + x + 1"
+  },
+  {
+   "type": "text",
+   "text": "माना g(x) = x + 1 = 0"
+  },
+  {
+   "type": "text",
+   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) म x = -1 रखने पर p(x) = x⁴ + x³ + x² + x + 1 p(-1) = (-1)⁴ + (-1)³ + (-1)² + (-1) + 1",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "= 1 - 1 + 1 - 1 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 1"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि p(-1) = 1 इसलिए -1 p(x) का शुन्यक नहीं है इसलिए गुणनखंड प्रमेय से x + 1 p(x) का एक गुणनखंड नहीं है |"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iii) p(x) = x⁴ + 3x³ + 3x² + x + 1"
+  },
+  {
+   "type": "text",
+   "text": "माना g(x) = x + 1 = 0"
+  },
+  {
+   "type": "text",
+   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) म x = -1 रखने पर p(x) = x⁴ + 3x³ + 3x² + x + 1 p(-1) = (-1)⁴ + 3(-1)³ + 3(-1)² + (-1) + 1",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "= 1 - 3 + 3 - 1 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 1"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि p(-1) = 1 इसलिए -1 p(x) का शुन्यक नहीं है अत: गुणनखंड THT से x + 1 p(x) का एक गुणनखंड नहीं है |"
+  },
+  {
+   "type": "text",
+   "text": "माना g(x) = x + 1 = 0"
+  },
+  {
+   "type": "text",
+   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) म x = -1 रखने पर इसलिए -1 p(x) का शुन्यक नहीं है अत: गुणनखंड प्रमेय से x + 1 p(x) का एक गुणनखंड नहीं है |",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q2. गुणनखंड प्रमेय लागु करके बताइए कि निम्नलिखित स्थितियों में से प्रत्येक स्थिति में g(x), p(x) का एक"
+  },
+  {
+   "type": "heading",
+   "text": "गुणनखंड है या नहीं",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) p(x) = 2x³ + x² – 2x – 1, g(x) = x + 1",
+    "(ii) p(x) = x³ + 3x² + 3x + 1, g(x) = x + 2",
+    "(iii) p(x) = x³ – 4x² + x + 6, g(x) = x – 3"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) p(x) = 2x³ + x² – 2x – 1, g(x) = x + 1 g(x) का शुन्यक => x + 1 = 0"
+  },
+  {
+   "type": "text",
+   "text": "अत: x = - 1"
+  },
+  {
+   "type": "text",
+   "text": "गुणनखंड प्रमेय लागु करने पर यदि p(-1) = 0, तो गुणनखंड है अथवा नहीं |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) = 2x³ + x² – 2x – 1 fear है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "अब, p(-1) = 2(-1)³ + (-1)² – 2(-1) – 1"
+  },
+  {
+   "type": "text",
+   "text": "= 2 (-1) + 1 + 2 - 1"
+  },
+  {
+   "type": "text",
+   "text": "= - 2 + 1 + 2 - 1"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि p(-1) = 0 है इसलिए -1 p(x) का एक शुन्यक है अत: गुणनखंड प्रमेय से x + 1 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) p(x) = x³ + 3x² + 3x + 1, g(x) = x + 2 g(x) का शुन्यक => x + 2 = 0"
+  },
+  {
+   "type": "text",
+   "text": "अत: x = - 2"
+  },
+  {
+   "type": "text",
+   "text": "गुणनखंड प्रमेय लागु करने पर यदि p(-2) = 0, तो गुणनखंड है अथवा नहीं |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) = x³ + 3x² + 3x + 1 दिया है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "अब, p(-2) = (-2)³ + 3(-2)² + 3(-2) + 1"
+  },
+  {
+   "type": "text",
+   "text": "= -8 + 12 - 6 + 1"
+  },
+  {
+   "type": "text",
+   "text": "= 13 - 14"
+  },
+  {
+   "type": "text",
+   "text": "= - 1"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि p(-2) = - 1 है इसलिए -2 p(x) का एक शुन्यक नहीं है अत: गुणनखंड प्रमेय से x + 2 p(x) का एक गुणनखंड भी नहीं है |"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iii) p(x) = x³ – 4x² + x + 6, g(x) = x – 3 g(x) का शुन्यक => x - 3 = 0"
+  },
+  {
+   "type": "text",
+   "text": "अत: x = 3"
+  },
+  {
+   "type": "text",
+   "text": "गुणनखंड प्रमेय लागु करने पर यदि p(3) = 0, तो गुणनखंड है अथवा नहीं |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(x) = x³ – 4x² + x + 6 दिया है |",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "अब, p(3) = (3)³ - 4(3)² + 3 + 6"
+  },
+  {
+   "type": "text",
+   "text": "= 27 - 36 + 3 + 6"
+  },
+  {
+   "type": "text",
+   "text": "= 36 - 36"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि p(3) = 0 है इसलिए 3 p(x) का एक शुन्यक है अत: गुणनखंड प्रमेय से x - 3 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "Q3. k का मान ज्ञात कीजिए जबकि निम्नलिखित स्थितियों में से प्रत्येक स्थिति में (x - 1), p(x) का एक गुणनखंड"
+  },
+  {
+   "type": "heading",
+   "text": "हो",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) p(x) = x² + x + k",
+    "(ii) p(x) = 2x² + kx + √2",
+    "(iii) p(x) = kx² – √2x + 1",
+    "(iv) p(x) = kx² – 3x + k"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) p(x) = x² + x + k x - 1 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए x - 1 = 0 => x = 1"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "1 p(x) का शुन्यक है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए p(1) = 0"
+  },
+  {
+   "type": "text",
+   "text": "अब p(x) = x² + x + k = 0 p(1) = (1)² + (1) + k = 0"
+  },
+  {
+   "type": "text",
+   "text": "1 + 1 + k = 0"
+  },
+  {
+   "type": "text",
+   "text": "2 + k = 0 k = - 2"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) p(x) = 2x² + kx + √2 चूँकि x - 1 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए x - 1 = 0 => x = 1"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "1 p(x) का शुन्यक है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए p(1) = 0"
+  },
+  {
+   "type": "text",
+   "text": "अब p(x) = 2x² + kx + √2 = 0 p(1) = 2(1)² + k(1) + √2 = 0"
+  },
+  {
+   "type": "text",
+   "text": "2 + k + √2 = 0 k = - 2 - √2 k = - (2 + √2)"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iii) p(x) = kx² – √2x + 1 चूँकि x - 1 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए x - 1 = 0 => x = 1"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "1 p(x) का शुन्यक है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए p(1) = 0"
+  },
+  {
+   "type": "def",
+   "term": "अब p(x) = kx²",
+   "text": "√2x + 1 = 0 p(1) = k(1)² - √2(1) + 1 = 0 k - √2 + 1 = 0 k = √2 - 1",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iv) p(x) = kx² – 3x + k चूँकि x - 1 p(x) का एक गुणनखंड है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए x - 1 = 0 => x = 1"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "1 p(x) का शुन्यक है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए p(1) = 0"
+  },
+  {
+   "type": "def",
+   "term": "अब p(x) = kx²",
+   "text": "3x + k = 0 p(1) = k(1)² - 3(1) + k = 0 k - 3 + k = 0",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "2k - 3 = 0"
+  },
+  {
+   "type": "text",
+   "text": "2k = 3 k = 3/2"
+  },
+  {
+   "type": "text",
+   "text": "Q4. गुणनखंड ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 12x² – 7x + 1",
+    "(ii) 2x² + 7x + 3",
+    "(iii) 6x² + 5x – 6",
+    "(iv) 3x² – x – 4"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) 12x² – 7x + 1"
+  },
+  {
+   "type": "text",
+   "text": "=> 12x² - 3x - 4x + 1"
+  },
+  {
+   "type": "text",
+   "text": "=> 3x(4x - 1) - 1(4x - 1)"
+  },
+  {
+   "type": "text",
+   "text": "=> (4x - 1) (3x - 1)"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) 2x² + 7x + 3"
+  },
+  {
+   "type": "text",
+   "text": "=> 2x² + 6x + x + 3"
+  },
+  {
+   "type": "text",
+   "text": "=> 2x(x + 3) + 1(x + 3)"
+  },
+  {
+   "type": "text",
+   "text": "=> (x + 3) (2x + 1)"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iii) 6x² + 5x – 6"
+  },
+  {
+   "type": "text",
+   "text": "=> 6x² + 9x - 4x - 6"
+  },
+  {
+   "type": "text",
+   "text": "=> 3x(2x + 3) - 2(2x + 3)"
+  },
+  {
+   "type": "text",
+   "text": "=> (2x + 3) (3x - 2)"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iv) 3x² – x – 4"
+  },
+  {
+   "type": "text",
+   "text": "=> 3x² - 4x + 3x - 4"
+  },
+  {
+   "type": "text",
+   "text": "=> x(3x - 4) + 1(3x - 4)"
+  },
+  {
+   "type": "text",
+   "text": "=> (3x - 4) (x + 1)"
+  },
+  {
+   "type": "text",
+   "text": "Q5. गुणनखंड ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) x³ – 2x² – x + 2",
+    "(ii) x³ – 3x² – 9x – 5",
+    "(iii) x³ + 13x² + 32x + 20",
+    "(iv) 2y³ + y² – 2y – 1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) x³ – 2x² – x + 2 बहुपद का संभावित शुन्यक हैं - ±1 और ±2"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "बहुपद x³ – 2x² – x + 2 में x = 1 रखने पर p(x) = (1)³ - 2(1)² - (1) + 2",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= 1 - 2 - 1 + 2"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "def",
+   "term": "चूँकि p(x) = 0 है, अत",
+   "text": "1 p(x) का शुन्यक है इसलिए x - 1 p(x) का एक गुणनखंड है |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "पहली विधि",
+   "text": "x - 1 से x³ – 2x² – x + 2 में भाग देने पर",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "x³ – 2x² – x + 2 = (x - 1) (x² - x - 2) [चूँकि p(x) = g(x) × q(x) ]",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) (x² - 2x + x - 2)"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) [x(x - 2) + 1(x - 2)]"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) (x - 2) (x + 1)"
+  },
+  {
+   "type": "def",
+   "term": "नोट",
+   "text": "चूँकि यह त्रिघात बहुपद है इसलिए इसके तीन शुन्यक होंगे और तीन गुणनखंड होंगे |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "दूसरी विधि",
+   "text": "हम यहाँ पर x - 1 से भाग की लंबी प्रक्रिया न अपनाकर गुणनखंड विधि से अन्य गुणनखंड प्राप्त कर सकते हैं | चूँकि एक गुणनखंड x - 1 प्राप्त है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "x³",
+   "text": "2x² – x + 2 = x²(x -1) - x² - x + 2",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "= x²(x -1) - x(x - 1) - 2x + 2"
+  },
+  {
+   "type": "text",
+   "text": "= x²(x -1) - x(x - 1) - 2(x - 1)"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) (x² - x - 2)"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) (x² - 2x + x - 2)"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) [x(x - 2) + 1(x - 2)]"
+  },
+  {
+   "type": "text",
+   "text": "= (x - 1) (x - 2) (x + 1)"
+  },
+  {
+   "type": "heading",
+   "text": "तीसरी विधि: हमें बहुपद का संभावित शुन्यक ±1 और ±2 ज्ञात है",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "औ p(x) में x = 1, - 1, 2 और - 2 रखने पर p(1) = 0 है | अत: x - 1 एक गुणनखंड है |"
+  },
+  {
+   "type": "def",
+   "term": "अब p(-1) = x³",
+   "text": "2x² – x + 2",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= (-1)³ - 2(-1)² -(-1) + 2"
+  },
+  {
+   "type": "text",
+   "text": "= -1 - 2 + 1 + 2"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "p(-1) = 0 है अत: x + 1 एक गुणनखंड है |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "अब p(2) = x³",
+   "text": "2x² – x + 2",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= (2)³ - 2(2)² -(2) + 2"
+  },
+  {
+   "type": "text",
+   "text": "= 8 - 8 - 2 + 2"
+  },
+  {
+   "type": "def",
+   "term": "= 0 p(2) = 0 है अत",
+   "text": "x - 2 p(x) का एक गुणनखंड है |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "अब p(-2) = x³",
+   "text": "2x² – x + 2",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "= (-2)³ - 2(-2)² -(-2) + 2"
+  },
+  {
+   "type": "text",
+   "text": "= -8 - 8 + 2 + 2"
+  },
+  {
+   "type": "def",
+   "term": "= -16 + 4 = -12 p(-2) ≠ 0 अत",
+   "text": "- 2 p(x) का शुन्यक नहीं है |",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "x³ – 2x² – x + 2 के गुणनखंड है (x - 1) (x + 1) (x - 2) उत्तर",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) x³ – 3x² – 9x – 5 बहुपद का संभावित शुन्यक ± 1 और ±5 है |"
+  },
+  {
+   "type": "def",
+   "term": "बहुपद में x = -1 रखने पर p(-1) = x³",
+   "text": "3x² – 9x – 5",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "= (-1)³",
+   "text": "3(-1)² – 9(-1) – 5",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "= -1 – 3 + 9 – 5"
+  },
+  {
+   "type": "text",
+   "text": "= 9 – 9"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "x = -1 p(x) का शुन्यक है इसलिए x + 1 एक गुणनखंड है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "x³",
+   "text": "3x² – 9x – 5 = x²(x + 1) - 4x² - 9x - 5",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "= x²(x + 1) - 4x(x + 1) - 5x - 5"
+  },
+  {
+   "type": "text",
+   "text": "= x²(x + 1) - 4x(x + 1) - 5(x + 1)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) (x² - 4x - 5)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) (x² - 5x + x - 5)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) [x(x - 5) +1(x - 5)]"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) (x - 5) (x + 1)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "त्रिघात बहुपद के गुणनखंड (x + 1), (x - 5) और (x + 1) है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iii) x³ + 13x² + 32x + 20 बहुपद का संभावित शुन्यक ±1, ±2, ±4, ±5, ±10 और ±20 हैं |"
+  },
+  {
+   "type": "text",
+   "text": "बहुपद में x = - 1 रखने पर p(x) = x³ + 13x² + 32x + 20"
+  },
+  {
+   "type": "text",
+   "text": "= (-1)³ + 13(-1)² + 32(-1) + 20"
+  },
+  {
+   "type": "text",
+   "text": "= -1 + 13 + - 32 + 20"
+  },
+  {
+   "type": "text",
+   "text": "= 33 - 33"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "def",
+   "term": "चूँकि p(-1) = 0 है अत",
+   "text": "x + 1 बहुपद का एक गुणनखंड है |",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "x³ + 13x² + 32x + 20 = x²(x + 1) + 12x² + 32x + 20"
+  },
+  {
+   "type": "text",
+   "text": "= x²(x + 1) + 12x(x + 1) + 20x + 20"
+  },
+  {
+   "type": "text",
+   "text": "= x²(x + 1) + 12x(x + 1) + 20(x + 1)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) (x² + 12x + 20)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) (x² + 10x + 2x + 20)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) [(x(x + 10) + 2(x + 10)]"
+  },
+  {
+   "type": "text",
+   "text": "= (x + 1) (x + 10) (x + 2)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "त्रिघात बहुपद के गुणनखंड (x + 1), (x + 10) और (x + 2) है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "हल: (iv) 2y³ + y² – 2y – 1"
+  },
+  {
+   "type": "text",
+   "text": "= y²(2y + 1) -1(2y + 1)"
+  },
+  {
+   "type": "text",
+   "text": "= (y² - 1) (2y + 1)"
+  },
+  {
+   "type": "text",
+   "text": "= (y + 1) ( y - 1) (2y + 1) औ बहुपद के गुणनखंड (y + 1), ( y - 1) और (2y + 1)T |"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 2.5",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "उपयोगी बीजगणितीय सर्वसमिकाएँ",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(1) (x + y)² = x² + 2xy + y²",
+    "(2) (x - y)² = x² - 2xy + y²",
+    "(3) x² - y² = (x + y) (x - y)",
+    "(4) (x + a) (x + b) = x² + (a + b)x + ab",
+    "(5) (x + y)³ = x³ + 3x²y + 3xy² + y³",
+    "(6) (x - y)³ = x³ - 3x²y + 3xy² - y³",
+    "(7) x³ + y³ = (x + y) (x² - xy + y²)",
+    "(8) x³ - y³ = (x - y) (x² + xy + y²)",
+    "(9) (x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx",
+    "(10) x³ + y³ + z³ - 3xyz = ( x + y + z) (x² + y² + z² - xy - yz - zx)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "अभ्यास 2.5",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q1. उपयुक्त सर्वसमिकाओं को प्रयोग करके निम्नलिखित गुणनफल ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) (x + 4) (x + 10)",
+    "(ii) (x + 8) (x – 10)",
+    "(iii) (3x + 4) (3x – 5)",
+    "(v) (3 – 2x) (3 + 2x)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) (x + 4) (x + 10)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "सर्वसमिका (x + a) (x + b) = x² + (a + b)x + ab का प्रयोग करने पर"
+  },
+  {
+   "type": "text",
+   "text": "(x + 4) (x + 10) = x² + (4 + 10)x + (4)(10)"
+  },
+  {
+   "type": "text",
+   "text": "= x² + 14x + 40"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) (x + 8) (x – 10)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "सर्वसमिका (x + a) (x + b) = x² + (a + b)x + ab का प्रयोग करने पर",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "(x + 8) (x",
+   "text": "10) = x² + [8 + (-10)]x + (8)(-10)",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "= x² - 2x - 80"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iii) (3x + 4) (3x – 5)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "सर्वसमिका (x + a) (x + b) = x² + (a + b)x + ab का प्रयोग करने पर",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "(3x + 4) (3x",
+   "text": "5) = (3x)² + [4 + (-5)]3x + (4)(-5)",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= 9x² - 3x - 20"
+  },
+  {
+   "type": "text",
+   "text": "सर्वसमिका (x + y) (x - y) = x2 - y2 का प्रयोग करने पर"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(v) (3 – 2x) (3 + 2x)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "सर्वसमिका (x + y) (x - y) = x2 - y2 का प्रयोग करने पर"
+  },
+  {
+   "type": "def",
+   "term": "(3",
+   "text": "2x) (3 + 2x) = (3)² - (2x)²",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "= 9 - 4x²"
+  },
+  {
+   "type": "text",
+   "text": "Q2. सीधे गुना किये बिना निम्नलिखित गुणनफलों के मान ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) 103 × 107",
+    "(ii) 95 × 96",
+    "(iii) 104 × 96"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 103 × 107 = (100 + 3) (100 + 7)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "सर्वसमिका (x + a) (x + b) = x2 + (a + b)x + ab का प्रयोग करने पर"
+  },
+  {
+   "type": "text",
+   "text": "(100 + 3) (100 + 7) = (100)² + (3 + 7)100 + 3×7"
+  },
+  {
+   "type": "text",
+   "text": "=10000 + 1000 + 21"
+  },
+  {
+   "type": "text",
+   "text": "= 11021"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(ii) 95 × 96 = (90 + 5) (90 + 6)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "सर्वसमिका (x + a) (x + b) = x2 + (a + b)x + ab का प्रयोग करने पर"
+  },
+  {
+   "type": "text",
+   "text": "(90 + 5) (90 + 6) = (90)² + (5 + 6)90 + 5×6"
+  },
+  {
+   "type": "text",
+   "text": "=8100 + 990 + 30"
+  },
+  {
+   "type": "text",
+   "text": "= 9120"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(iii) 104 × 96 = (100 + 4) (100 - 4)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "सर्वसमिका (x + y) (x - y) = x2 - y2 का प्रयोग करने पर (100)² - (4)²"
+  },
+  {
+   "type": "text",
+   "text": "=10000 - 16"
+  },
+  {
+   "type": "text",
+   "text": "= 9984"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "3. उपयुक्त सर्वसमिकाओं को प्रयोग करके निम्नलिखित का गुणनखंड कीजिए:",
+    "(i) 9x² + 6xy + y²",
+    "(ii) 4y² – 4y + 1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) 9x² + 6xy + y²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (3x)² + 2.3x.y + (y)² [ ∵ x² + 2xy + y² = (x + y)²]"
+  },
+  {
+   "type": "text",
+   "text": "∴ = (3x + y)²"
+  },
+  {
+   "type": "text",
+   "text": "= (3x + y) (3x + y)"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(ii) 4y² - 4y + 1"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (2y)² - 2.2y.1 + (1)² [ ∵ x² - 2xy + y² = (x - y)²]"
+  },
+  {
+   "type": "text",
+   "text": "∴ = (2y - 1)²"
+  },
+  {
+   "type": "text",
+   "text": "= (2y - 1) (2y - 1)"
+  },
+  {
+   "type": "text",
+   "text": "[ ∵ x² - y² = (x + y) (x - y) ]"
+  },
+  {
+   "type": "text",
+   "text": "Q4. उपयुक्त सर्वसमिकाओं को प्रयोग करके निम्नलिखित में से प्रत्येक का प्रसार कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) (x + 2y + 4z)²",
+    "(ii) (2x – y + z)²",
+    "(iii) (–2x + 3y + 2z)²",
+    "(iv) (3a – 7b – c)²",
+    "(v) (–2x + 5y – 3z)²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) (x + 2y + 4z)²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यहाँ माना कि a = x, b = 2y, c = 4z और a, b तथा c का मान सर्वसमिका"
+  },
+  {
+   "type": "text",
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "∴ (x + 2y + 4z)² = (x)² + (2y)² + (4z)² + 2(x)(2y) + 2(2y)(4z) + 2(4z)(x)"
+  },
+  {
+   "type": "text",
+   "text": "= x² + 4y² + 16z² + 4xy + 16yz + 8zx"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) (2x – y + z)²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यहाँ माना कि a = 2x, b = - y, c = z और a, b तथा c का मान सर्वसमिका"
+  },
+  {
+   "type": "text",
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर"
+  },
+  {
+   "type": "def",
+   "term": "∴ (2x",
+   "text": "y + z)² = (2x)² + (- y)² + (z)² + 2(2x)(- y) + 2(- y)(z) + 2(z)(2x)",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "= 4x² + y² + z² - 4xy - 2yz + 4zx"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iii) (–2x + 3y + 2z)²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यहाँ माना कि a = - 2x, b = 3y, c = 2z और a, b तथा c का मान सर्वसमिका"
+  },
+  {
+   "type": "text",
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर ∴ (–2x + 3y + 2z)²"
+  },
+  {
+   "type": "def",
+   "term": "= (",
+   "text": "2x)² + (3y)² + (2z)² + 2(–2x)(3y) + 2(3y)(2z) + 2(2z)(–2x)",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "= 4x² + 9y² + 4z²",
+   "text": "12xy + 12yz – 8zx",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iv) (3a – 7b – c)²"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "यहाँ माना कि x = 3a, y =",
+   "text": "7b, z = – cऔर x, y तथा z का मान सर्वसमिका",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "(x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx 22अपें रखने पर",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "∴ (3a – 7b – c)²"
+  },
+  {
+   "type": "def",
+   "term": "= (3a)² + (",
+   "text": "7b)² + (– c)² + 2(3a)(– 7b) + 2(– 7b)(– c) + 2(– c)(3a)",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "= 9a² + 49b² + c²",
+   "text": "42ab + 14bc – 6ac",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(v) (–2x + 5y – 3z)²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "यहाँ माना कि a = - 2x, b = 5y, c = –3z और a, b तथा c का मान सर्वसमिका"
+  },
+  {
+   "type": "text",
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर"
+  },
+  {
+   "type": "text",
+   "text": "∴ (–2x + 5y – 3z)²"
+  },
+  {
+   "type": "def",
+   "term": "= (",
+   "text": "2x)² + (5y)² + (– 3z)² + 2(–2x)(5y) + 2(5y)(– 3z) + 2(– 3z)(–2x)",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "= 4x² + 25y² + 9z²",
+   "text": "20xy – 30yz + 12zx",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q5. गुणनखंड कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) 4x² + 9y² + 16z² + 12xy – 24yz – 16xz"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) 4x² + 9y² + 16z² + 12xy – 24yz – 16xz"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (2x)² + (3y)² + (4z)² + 2(2x)(3y) + 2(3y)(4z) + 2(4z)(2x)"
+  },
+  {
+   "type": "text",
+   "text": "[∵ a² + b² + c² + 2ab + 2bc + 2ca = (a + b + c)² ]"
+  },
+  {
+   "type": "text",
+   "text": "= (2x + 3y + 4z)²"
+  },
+  {
+   "type": "text",
+   "text": "= (2x + 3y + 4z) (2x + 3y + 4z)"
+  },
+  {
+   "type": "text",
+   "text": "Q6. निम्नलिखित घनों को विस्तारित रूप में लिखिए:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) (2x + 1)³",
+    "(ii) (2a – 3b)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) (2x + 1)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (a + b)³ = a³ + 3a²b + 3ab² + b³]"
+  },
+  {
+   "type": "text",
+   "text": "(2x + 1)³ = (2x)³ + 3(2x)²(1) + 3(2x)(1)² + (1)³"
+  },
+  {
+   "type": "text",
+   "text": "= 8x³ + 12x² + 6x + 1"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(ii) (2a – 3b)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (x - y)3 = x3 - 3x2y + 3xy2 - y3]"
+  },
+  {
+   "type": "text",
+   "text": "(2a - 3b)³ = (2a)³ - 3(2a)²(3b) + 3(2a)(3b)² - (3b)³"
+  },
+  {
+   "type": "text",
+   "text": "= 8a³ - 36a²b + 54ab² - 27b³"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (a + b)3 = a3 + 3a2b + 3ab2 + b3]"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (a - b)3 = a3 - 3a2b + 3ab2 - b3]"
+  },
+  {
+   "type": "text",
+   "text": "Q7. उपयुक्त सर्वसमि का प्रयोग कर निम्नलिखित का मान ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) (99)³",
+    "(ii) (102)³",
+    "(iii) (998)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) (99)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (100 - 1)³"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (a - b)3 = a3 - 3a2b + 3ab2 - b3]"
+  },
+  {
+   "type": "text",
+   "text": "(100 - 1)³ = (100)³ - 3(100)²(1) + 3(100)(1)² - (1)³"
+  },
+  {
+   "type": "text",
+   "text": "= 1000000 - 30000 + 300 - 1"
+  },
+  {
+   "type": "text",
+   "text": "= 1000300 - 30001"
+  },
+  {
+   "type": "text",
+   "text": "= 970299"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(ii) (102)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (100 + 2)³"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (a + b)3 = a3 + 3a2b + 3ab2 + b3]"
+  },
+  {
+   "type": "text",
+   "text": "(100 + 2)³ = (100)³ + 3(100)²(2)+ 3(100)(2)² + (2)³"
+  },
+  {
+   "type": "text",
+   "text": "= 1000000 + 60000 + 1200 + 8"
+  },
+  {
+   "type": "text",
+   "text": "= 1061208"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iii) (998)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (1000 - 2)³"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से (a - b)3 = a3 - 3a2b + 3ab2 - b3]"
+  },
+  {
+   "type": "text",
+   "text": "(1000 - 2)³ = (1000)³ - 3(1000)²(2)+ 3(1000)(2)² - (2)³"
+  },
+  {
+   "type": "text",
+   "text": "= 1000000000 - 6000000 + 12000 - 8"
+  },
+  {
+   "type": "text",
+   "text": "= 1000012000 - 6000008"
+  },
+  {
+   "type": "text",
+   "text": "= 994011992"
+  },
+  {
+   "type": "text",
+   "text": "Q8. निम्नलिखित का गुणनखंड कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 8a³ + b3 + 12a²b + 6ab²",
+    "(ii) 8a² – b² – 12a²b + 6ab²",
+    "(iii) 27 – 125a³ – 135a + 225a²",
+    "(iv) 64a³ – 27b³ – 144a²b + 108ab²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) 8a³ + b3 + 12a²b + 6ab²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (2a)³ +(b)³ + 3(2a)²(b) + 3(2a)(b)²"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से x3 + y3 + 3x2y + 3xy2 = (x + y)3 ]"
+  },
+  {
+   "type": "text",
+   "text": "= (2a)³ +(b)³ + 3(2a)²(b) + 3(2a)(b)² = (2a + b)³"
+  },
+  {
+   "type": "text",
+   "text": "= (2a + b)(2a + b)(2a + b)"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) 8a² – b² – 12a²b + 6ab²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (2a)³ - (b)³ - 3(2a)²(b) + 3(2a)(b)²"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+  },
+  {
+   "type": "text",
+   "text": "= (2a)³ - (b)³ - 3(2a)²(b) + 3(2a)(b)² = (2a - b)³"
+  },
+  {
+   "type": "text",
+   "text": "= (2a - b)(2a - b)(2a - b)"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iii) 27 – 125a³ – 135a + 225a²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (3)³ - (5a)³ - 3(3)²(5a) + 3(3)(5a)²"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+  },
+  {
+   "type": "text",
+   "text": "= (3)³ - (5a)³ - 3(3)²(5a) + 3(3)(5a)²= (3 - 5a)³"
+  },
+  {
+   "type": "text",
+   "text": "= (3 - 5a)(3 - 5a)(3 - 5a)"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iv) 64a³– 27b³ – 144a²b + 108ab²"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (4a)³ - (3b)³ - 3(4a)²(3b) + 3(4a)(3b)²"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+  },
+  {
+   "type": "text",
+   "text": "= (4a)³ - (3b)³ - 3(4a)²(3b) + 3(4a)(3b)² = (4a - 3b)³"
+  },
+  {
+   "type": "text",
+   "text": "= (4a - 3b)(4a - 3b)(4a - 3b)"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+  },
+  {
+   "type": "text",
+   "text": "Q9. सत्यापित कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) x³ + y³ = (x + y) (x² – xy + y²)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "text",
+   "text": "RHS = (x + y) (x² – xy + y²)"
+  },
+  {
+   "type": "def",
+   "term": "= x(x²",
+   "text": "xy + y²) + y (x² – xy + y²)",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "= x³",
+   "text": "x²y + xy² + x²y – xy² + y³",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "= x³ + y³"
+  },
+  {
+   "type": "text",
+   "text": "∵ LHS = RHS सत्यापित"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(ii) x³ – y³ = (x – y) (x² + xy + y²)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "text",
+   "text": "RHS = (x - y) (x² + xy + y²) x(x² + xy + y²) - y(x² + xy + y²)"
+  },
+  {
+   "type": "def",
+   "term": "= x³ + x²y + xy²",
+   "text": "x²y – xy² – y³",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "= x³ – y³"
+  },
+  {
+   "type": "text",
+   "text": "∵ LHS = RHS सत्यापित |"
+  },
+  {
+   "type": "text",
+   "text": "Q10. निम्नलिखित में से प्रत्येक का गुणनखंड ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) 27y³ + 125z³",
+    "(ii) 64m³ – 343n³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) 27y³ + 125z³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (3y)³ + (5z)³"
+  },
+  {
+   "type": "text",
+   "text": "[ [सर्वसमिका के प्रयोग से x3 + y3 = (x + y) (x2 – xy + y2) ]"
+  },
+  {
+   "type": "text",
+   "text": "(3y)³ + (5z)³ = (3y + 5y) [(3y)² - (3y)(5z) + (5z)²]"
+  },
+  {
+   "type": "text",
+   "text": "= (3y + 5y) (9y² - 15yz + 25z²)"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(ii) 64m³ – 343n³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) 64m³ – 343n³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "= (4m)³ – (7n)³"
+  },
+  {
+   "type": "def",
+   "term": "[ [सर्वसमिका के प्रयोग से x3",
+   "text": "y3 = (x – y) (x2 + xy + y2) ]",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "(4m)³",
+   "text": "(7n)³ = (4m – 7n) [(4m)² + (4m)(7n) + (7n)²]",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "= (4m",
+   "text": "7n) (16m² + 28mn + 49n ²)",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Q11. गुणनखण्ड ज्ञात कीजिए: 27x³ + y³ + z³ – 9xyz"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "text",
+   "text": "= (3x)³ + (y)³ + (z)³ - 9xyz"
+  },
+  {
+   "type": "text",
+   "text": "∵ x³ + y³ + z³ - 3xyz = (x + y + z) (x² + y² + z ² - xy - yz - zx)"
+  },
+  {
+   "type": "heading",
+   "text": "सर्वसमिका के प्रयोग से",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "= (3x + y + z) (3x)² + (y)² + (z)² - (3x)(y) - (y)(z) - (z)(3x)"
+  },
+  {
+   "type": "text",
+   "text": "= (3x + y + z) (9x² + y² + z² - 3xy - yz - 3zx)"
+  },
+  {
+   "type": "text",
+   "text": "Q12. सत्यापित कीजिए:"
+  },
+  {
+   "type": "text",
+   "text": "x³ + y³ + z³ - 3xyz =½ (x + y + z) [(x -y)² + (y - z)² + (z - x)²]"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "text",
+   "text": "LHS = ½(x + y + z) [x² - 2xy + y² + y² - 2yz + z² + z² - 2xz + x²]"
+  },
+  {
+   "type": "text",
+   "text": "= ½(x + y + z) (2x² + 2y² + 2z² - 2xy - 2yz - 2xz)"
+  },
+  {
+   "type": "text",
+   "text": "= ½ × 2(x + y + z)(x² + y² + z² - xy - yz - xz)"
+  },
+  {
+   "type": "text",
+   "text": "= (x + y + z)(x² + y² + z² - xy - yz - xz)"
+  },
+  {
+   "type": "text",
+   "text": "= x3 + y3 + z3 - 3xyz [ [सर्वसमिका के प्रयोग से ]"
+  },
+  {
+   "type": "text",
+   "text": "LHS = RHS"
+  },
+  {
+   "type": "text",
+   "text": "Q13. यदि x + y + z = 0 हो, तो दिखाइए कि x³ + y³ + z³ = 3xyz है |"
+  },
+  {
+   "type": "text",
+   "text": "हल: x + y + z = 0 दिया है |"
+  },
+  {
+   "type": "heading",
+   "text": "x³ + y³ + z³ - 3xyz = ( x + y + z) (x² + y² + z² - xy - yz - zx)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "= (0) (x² + y² + z² - xy - yz - zx)"
+  },
+  {
+   "type": "text",
+   "text": "= 0"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "x³ + y³ + z³ - 3xyz = 0",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "या x³ + y³ + z³ = 3xyz सत्यापित"
+  },
+  {
+   "type": "text",
+   "text": "Q14. वास्तव में घनों का परिकलन किए बिना निम्नलिखित में से प्रत्येक का मान ज्ञात कीजिए:"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) (–12)³ + (7)³ + (5)³",
+    "(ii) (28)³ + (–15)³ + (–13)³"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) (–12)³ + (7)³ + (5)³"
+  },
+  {
+   "type": "text",
+   "text": "प्रश्न 13. में हमने एक सर्वसमीका प्राप्त किया था कि यदि x + y + z = 0 हो तो x³ + y³ + z³ = 3xyz है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "इस सर्वसमिका Hx x = -12, y = 7 और z = 5 रखने पर",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि - 12 + 7 + 5 => -12 + 12 = 0"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "x + y + z = 0 है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "अब, x³ + y³ + z³ = 3xyz [x, y, और z का मान रखने पर ]"
+  },
+  {
+   "type": "text",
+   "text": "=> (-12)³ + (7)³ + (5)³ = 3 × (-12) × 7 × 5"
+  },
+  {
+   "type": "text",
+   "text": "= - 1260"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) (28)3 + (–15)3 + (–13)3"
+  },
+  {
+   "type": "text",
+   "text": "28 + (-15) + (-13) = 28 - 28 = 0"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि x + y + z = 0 है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए x³ + y³ + z³ = 3xyz"
+  },
+  {
+   "type": "text",
+   "text": "अब, (28)3 + (–15)3 + (–13)3 = 3 × 28 × (-15) × (-13)"
+  },
+  {
+   "type": "text",
+   "text": "= 133380"
+  },
+  {
+   "type": "text",
+   "text": "Q15. नीचे दिए गए आयातों, जिनमें उनके क्षेत्रफल दिए गए है, में से प्रत्येक की लंबाई और चौड़ाई के लिए संभव व्यंजक दीजिये |"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) क्षेत्रफल: 25a² - 35a + 12",
+    "(ii) क्षेत्रफल: 35y² + 13y - 12"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) क्षेत्रफल: 25a² - 35a + 12"
+  },
+  {
+   "type": "text",
+   "text": "क्षेत्रफल = लंबाई × चौड़ाई"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "25a2 - 35a + 12 के दो गुणनखंड होंगे जिसमें एक लंबाई होगा और दूसरा चौड़ाई होगा |",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "गुणनखंड करने पर",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "25a2 - 35a + 12 = 25a2 + 15a + 20a + 12"
+  },
+  {
+   "type": "text",
+   "text": "= 5a(5a + 3) + 4(5a + 3)"
+  },
+  {
+   "type": "text",
+   "text": "= (5a + 3) (5a + 4) चूँकि (5a + 3) < (5a + 4) है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "लंबाई = 5a + 4 और चौड़ाई = 5a + 3 उत्तर",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) क्षेत्रफल: 35y² + 13y - 12 गुणनखंड करने पर"
+  },
+  {
+   "type": "text",
+   "text": "35y² + 13y - 12 = 35y² + 28y - 15y - 12"
+  },
+  {
+   "type": "text",
+   "text": "= 7y(5y + 4) - 3(5y + 4)"
+  },
+  {
+   "type": "text",
+   "text": "= (5y + 4) (7y - 3)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "लंबाई = 5y + 4 और चौड़ाई = 7y - 3",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q16. घनाभों (cuboids), जिनके आयतन नीचे दिए गए हैं कि, विमाओं के लिए संभव व्यंजक क्या हैं?"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) आयतन: 3x³ - 12x",
+    "(ii) आयतन: 12ky² + 8ky - 20k"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल: (i) आयतन: 3x³ - 12x गुणनखंड करने पर"
+  },
+  {
+   "type": "text",
+   "text": "आयतन = 3x³ - 12x"
+  },
+  {
+   "type": "text",
+   "text": "= 3x(x - 4)"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि आयतन = L × B × H"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "L = 3, B = x और H = x - 4 L=3,B=x3RH=x-43W",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "हल: (ii) आयतन: 12ky² + 8ky - 20k"
+  },
+  {
+   "type": "text",
+   "text": "आयतन = 12ky² + 8ky - 20k"
+  },
+  {
+   "type": "text",
+   "text": "= 4k(3y² + 2y - 5)"
+  },
+  {
+   "type": "text",
+   "text": "= 4k(3y² + 5y - 3y - 5)"
+  },
+  {
+   "type": "text",
+   "text": "= 4k[y(3y + 5) - 1(3y + 5)]"
+  },
+  {
+   "type": "text",
+   "text": "= 4k(3y + 5) (y - 1)"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि आयतन = L × B × H"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "L = 4k, B = (3y + 5) और H = (y - 1) उत्तर",
+   "color": "blue"
+  },
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "प्रश्नावली 2.1"
+    },
+    {
+     "icon": "ic_2",
+     "label": "प्रश्नावली 2.2"
+    },
+    {
+     "icon": "ic_3",
+     "label": "∵ P(x) ≠ 0"
+    },
+    {
+     "icon": "ic_4",
+     "label": "प्रश्नावली 2.3"
+    }
+   ]
+  }
+ ]
+}

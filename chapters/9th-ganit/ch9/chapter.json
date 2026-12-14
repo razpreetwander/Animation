@@ -1,0 +1,1126 @@
+{
+ "title": "पाठ 9. समान्तर चतुर्भुज और त्रिभुजों के क्षेत्रफल",
+ "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 9.1",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. निम्नलिखित आकृतियों में से कौन-सी आकृतियाँ एक ही आधार और एक ही समांतर रेखाओं के बीच स्थित हैं? ऐसी स्थिति में, उभयनिष्ठ आधार और दोनों समांतर रेखाएँ लिखिए।"
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "पाठ 9. समान्तर चतुर्भुज और त्रिभुजों के क्ष...",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) हल: यह आकृति एक ही आधार CD और एक हसमातर रेखाओं AB || CD के मध्य स्थित है |",
+    "(ii) हल: यह आकृति एक ही आधार और एक ही समांतर रेखाओं के बीच स्थित नहीं हैं||",
+    "(iii) हल: यह आकृति एक ही आधार QR और एक ही समान्तर रेखाओं PS || QR के मध्य स्थित है |",
+    "(iv) हल: यह आकृति एक ही आधार और एक ही समांतर रेखाओं के बीच स्थित नहीं हैं||",
+    "(v) हल: यह आकृति एक ही आधार और एक ही समांतर रेखाओं के बीच स्थित नहीं हैं||",
+    "(vi) हल: यह आकृति एक ही आधार और एक ही समांतर रेखाओं के बीच स्थित नहीं हैं||"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 9.2",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमेय",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "प्रमेय 9.1: सिद्ध कीजिए कि एक ही आधार और एक ही समांतर रेखाओं के बिच स्थित समान्तर चतुर्भुज क्षेत्रफल में बराबर होते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "||gm ABCD और ||gm EFCD एक ही आधार CD और AB || CD के मध्य स्थित है |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "ar(ABCD) = ar(EFCD)"
+  },
+  {
+   "type": "heading",
+   "text": "उपपति",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "ΔADE तथा ΔBCF में"
+  },
+  {
+   "type": "text",
+   "text": "AD = BC (||gm के सम्मुख भुजा बराबर होते हैं)"
+  },
+  {
+   "type": "text",
+   "text": "∠DAE = ∠CBF (संगत कोण)"
+  },
+  {
+   "type": "text",
+   "text": "∠AED = ∠BFC (संगत कोण) ASA सर्वांगसमता नियम से ΔADE ≅ ΔBCF"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(ADE) = ar(BCF)........ (i) (सर्वागसम त्रिभुज क्षेत्रफल में बराबर होते हैं ) अब, दोनों तरफ ar(EBCD) जोड़ने पर ar(ADE) + ar(EBCD) = ar(BCF) + ar(EBCD)",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "ar(ABCD) = ar(EFCD) Proved"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 9.2",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "E, F, G और H क्रमश: समांतर चतुर्भुज ABCD कि भुजाओं के मध्य-बिंदु हैं |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar(EFGH) = (1/2) ar(ABCD)",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "E को G से मिलाया |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "E तथा G क्रमशः AB तथा CD के मध्य बिंदु है और AB || CD है | इसलिए AEGD और EBCG भी समांतर चतुर्भुज हैं | अब, ΔGEH तथा ||gm AEGD एक ही आधार GE तथा AD || GE के मध्य स्थित है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "अतः ar(GEH) = (1/2) ar(AEGD) ........... (i) (एक ही आधार और एक ही समांतर रेखाओं के मध्य स्थित त्रिभुज समांतर चतुर्भुज का आधा होता है |) इसीप्रकार, ΔGEF तथा ||gm EBCD एक ही आधार GE तथा BC || GE के मध्य स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "अतः ar(GEF) = (1/2) ar(EBCD) ........... (ii)"
+  },
+  {
+   "type": "heading",
+   "text": "समीकरण (i) तथा (ii) जोड़ने पर",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "ar(GEH) + ar(GEF) = (1/2) ar(AEGD) + (1/2) ar(EBCD)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "या ar(EFGH) = (1/2) ar(ABCD) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q3. P और Q क्रमश: समांतर चतुर्भुज ABCD की भुजाओं DC और AD पर स्थित बिंदु है | दर्शाइए ar (APB) = ar (BQC) है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "P और Q क्रमश: समांतर चतुर्भुज ABCD की भुजाओं DC और AD पर स्थित बिंदु है |",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "ar(APB) = ar(BQC)"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "ΔAPB तथा ||gm ABCD एक ही आधार AB तथा AB || CD के मध्य स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "Q4. P समांतर चतुर्भुज ABCD के अभ्यंतर में स्थिति कोई बिंदु है | दर्शाइए कि"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समांतर चतुर्भुज है जिसके अभ्यंतर P कोई बिंदु है |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "P बिंदु से होकर AB के समांतर GH खिंचा और AD के समान्तर EF खिंचा |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "AB || GH रचना से और AB = GH है इसलिए ABHG एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "इसी प्रकार DCHG भी एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "अब ΔAPB तथा ||gm ABHG एक ही आधार AB तथा AB || GH के मध्य स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "Q5. PQRS और ABRS समांतर चतुर्भुज है तथा X भुजा BR पर स्थित कोई बिंदु है | दर्शाइए कि:"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "PQRS और ABRS समांतर चतुर्भुज है तथा X भुजा BR पर स्थित कोई बिंदु है |",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "||gm PQRS तथा ||gm ABRS एक ही आधार SR तथा SR|| PB के मध्य स्थित हैं |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए प्रमेय 9.1 से ar(PQRS) = ar(ABRS)........ (i) Proved अब, ΔAXS तथा ||gm ABRS एक ही आधार AS तथा AS || BR के मध्य स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "Q6. एक किसान के पास समांतर चतुर्भुज (PQRS) के रूप का एक खेत था। उसने RS पर स्थित कोई बिन्दु A लिया और उसे P और Q से मिला दिया। खेत कितने भागों में विभाजित हो गया है? इन भागों के आकार क्या हैं? वह किसान खेत में गेहूँ और दालें बराबर-बराबर भागों में अलग-अलग बोना चाहती है। वह ऐसा कैसे करे?"
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 9.3",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q1. ΔABC की एक मध्यिका AD पर स्थित E कोई बिंदु है | दर्शाइए कि ar(ABE) = ar(ACE) है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ΔABC की एक मध्यिका AD पर स्थित E कोई बिंदु है |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar(ABE) = ar(ACE)",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "B तथा C E को मिलाया |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ΔABC मैं, AD ΔABC कि एक माध्,यिका है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए ar(ABD) = ar(ACD)............. (i) (त्रिभुज कि माध्यिका उसे दो बराबर क्षेत्रफल वाले त्रिभुजों में बाँटता है ) अब, ΔBEC में, ED भी ΔBEC कि एक माध्यिका है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए ar(BED) = ar(CED)............. (ii) समीकरण (i) में से (ii) घटाने पर ar(ABD) - ar(BED) = ar(ACD) - ar(CED)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ABE) = ar(ACE) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q3. दर्शाइए कि समांतर चतुर्भुज के दोनों विकर्ण उसे बराबर क्षेत्रफलों वाले चार त्रिभुजों में बाँटते हैं।"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समांतर चतुर्भुज है जिसके दो विकर्ण AC तथा BD हैं | जो एक दुसरे को बिंदु O पर प्रतिच्छेद करते है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "ar(AOB) = ar(BOC) = ar(COD) = ar(AOD)"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "ΔABC की भुजा AC का O मध्य-बिंदु है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए OB एक माध्,िका है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(AOB) = ar(BOC)....... (i) (त्रिभुज कि माध्यिका उसे दो बराबर क्षेत्रफल वाले त्रिभुजों में बाँटता है ) इसीप्रकार, ΔACD की भुजा AC का O मध्य-बिंदु है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए OD एक माध्धिका है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(AOD) = ar(COD)....... (ii)",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "अब और ΔBCD मैं",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "भुजा BD की मध्य-बिंदु O है अत",
+   "text": "OC एक माध्यिका है |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(BOC) = ar(COD)....... (iii) समीकरण (i), (ii) तथा (iii) से हमें प्राप्त होता है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "ar(AOB) = ar(BOC) = ar(COD) = ar(AOD) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q4. ABC और ABD एक ही आधार AB पर बने दो त्रिभुज हैं | यदि रेखाखंड CD रेखाखंड AB से बिंदु O पर"
+  },
+  {
+   "type": "text",
+   "text": "समद्‌विभाजित होता है, तो दर्शाइए कि ar(ABC) = ar(ABD)"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABC और ABD एक ही आधार AB पर बने दो त्रिभुज हैं और रेखाखंड CD रेखाखंड AB से बिंदु O पर समदृविभाजित होता है |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar(ABC) = ar(ABD)",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "DACD में भुजा CD को AB समद्‌विभाजित करता है जिसका मध्य-बिंदु O है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "AO त्रिभुज कि एक माध्यिका है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए ar(AOC) = ar(AOD)...... (i) (त्रिभुज कि माध्यिका उसे दो बराबर क्षेत्रफल वाले त्रिभुजों में बाँटता है ) इसीप्रकार, DBCD में OB एक माध्यिका है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(BOC) = ar(BOD).......... (ii) समी० (i) तथा (ii) जोड़ने पर ar(AOC) + ar(BOC) = ar(AOD) + ar(BOD)",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ABC) = ar(ABD) Proved"
+  },
+  {
+   "type": "text",
+   "text": "या FE || BC तथा FE = BD [ चूँकि D BC का मध्य-बिंदु है ]"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "BDEF एक समांतर चतुर्भुज है | Proved (i) (यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म बराबर और समांतर हो तो वह समांतर चतुर्भुज होता है |)",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) DF समांतर चतुर्भुज BDEF का विकर्ण है इसलिए"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "ar(BDF) = ar(DEF).... (i) इसीप्रकार, DCEF भी समान्तर चतुर्भुज है और DE इसका विकर्ण है |"
+  },
+  {
+   "type": "text",
+   "text": "ar(CED) = ar(DEF).... (ii) और AEDF भी समान्तर चतुर्भुज है और FE इसका विकर्ण है |"
+  },
+  {
+   "type": "text",
+   "text": "तो ar(AEF) = ar(DEF).... (iii) समीकरण (i), (ii) और (iii) से ar(AEF) = ar(BDF) = ar(DEF) = ar(CED)..... (vi)"
+  },
+  {
+   "type": "text",
+   "text": "अब ar(AEF) + ar(BDF) + ar(DEF) + ar(CED) = ar(ABC)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(DEF) + ar(DEF) + ar(DEF) + ar(DEF) = ar(ABC) समी० (vi)"
+  },
+  {
+   "type": "text",
+   "text": "या 4 ar(DEF) = ar(ABC)"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(iii) ar(BDF) + ar(DEF) + ar(AEF) + ar(CED) = ar(ABC)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "या ar(BDF) + ar(DEF) + ar(BDF) + ar(DEF) = ar(ABC)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(BDEF) + ar(BDEF) = ar(ABC)"
+  },
+  {
+   "type": "text",
+   "text": "या 2 ar(BDEF) = ar(ABC)"
+  },
+  {
+   "type": "text",
+   "text": "Q6. चतुर्भुज ABCD के विकर्ण AC और BD परस्पर बिंदु O पर इस प्रकार प्रतिच्छेद करते हैं कि OB = OD है |"
+  },
+  {
+   "type": "text",
+   "text": "यदि AB = CD है, तो दर्शाइए कि"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) ar (DOC) = ar (AOB)",
+    "(ii) ar (DCB) = ar (ACB)",
+    "(iii) DA || CB या ABCD एक समांतर चतुर्भुज है |"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "चतुर्भुज ABCD के विकर्ण AC और BD परस्पर बिंदु O पर इस प्रकार प्रतिच्छेद करते हैं कि OB = OD है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "यदि AB = CD है |"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) ar (DOC) = ar (AOB)",
+    "(ii) ar (DCB) = ar (ACB)",
+    "(iii) DA || CB या ABCD एक समांतर चतुर्भुज है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण: ΔDOC तथा ΔAOB में",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "CD = AB (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "OD = OB (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "∠COD = ∠AOB (शीर्षाभिमुख कोण) इसलिए, SAS सर्वगसमता नियम से"
+  },
+  {
+   "type": "text",
+   "text": "ΔDOC = ΔAOB"
+  },
+  {
+   "type": "text",
+   "text": "∠DCO = ∠BAO...... (i) BY CPCT"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि ΔDOC = ΔAOB इसलिए ar (DOC) = ar (AOB)....(ii) Proved (सर्वागसम त्रिभुज क्षेत्रफल में बराबर होते है ) समी० (ii) दोनों तरफ ar(BOC) जोड़ने पर ar (DOC) + ar(BOC) = ar (AOB) + ar(BOC)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(DCB) = ar (ACB) Proved समी० (i) से"
+  },
+  {
+   "type": "text",
+   "text": "∠DCO = ∠BAO...... (एकांतर कोण)"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, CD || AB और CD = AB दिया है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ABCD एक समांतर चतुर्भुज है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "(सम्मुख भुजाओं के एक युग्म बराबर और समांतर हो तो वह समांतर चतुर्भुज होता है) इसलिए DA || CB या ABCD एक समांतर चतुर्भुज है | Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q7. बिंदु D और E क्रमश: DABC कि भुजाओं AB और AC पर इस प्रकार स्थित हैं कि ar(DBC) = ar(EBC) है | दर्शाइए कि DE || BC है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "बिंदु D और E क्रमश: DABC कि भुजाओं AB और AC पर इस प्रकार स्थित हैं कि ar(DBC) = ar(EBC) है |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "DE || BC"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "ΔDBC और ΔEBC एक ही आधार BC और क्षेत्रफल में बराबर है क्योंकि",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "ar(DBC) = ar(EBC) दिया है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "प्रमेय 9.3 से DE || BC Proved",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q8. XY त्रिभज ABC की भुजा BC के समांतर एक रेखा है | यदि BE || AC और CF || AB रेखा XY से क्रमशः: E और F पर मिलती है, तो दर्शाइए कि:"
+  },
+  {
+   "type": "text",
+   "text": "ar(ABE) = ar(ACF)"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "XY त्रिभुज ABC की भुजा BC के समांतर एक रेखा है | यदि BE || AC और CF || AB रेखा XY से क्रमश: E और F पर मिलती है |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "ar(ABE) = ar(ACF)"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "E तथा F को A से मिलाया |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "BC || XY और BE || AC दिया है, इसलिए BCYE एक समांतर चतुर्भुज है |",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "इसीप्रकार BC || XY और CE || AB दिया है अत: BCFX भी समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "अब समांतर चतुर्भुज BCYE तथा BCFX एक ही आधार BC और BC||XY के मध्य-स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए प्रमेय 9.1 से ar(BCYE) = ar(BCFX)............ (1) (एक ही आधार और एक ही समांतर रेखाओं के मध्य स्थित समान्तर चतुर्भुज क्षेत्रफल में बराबर होते है |) ΔABE और ||gm BCYE एक ही आधार BE और BE || AC के मध्य-स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "Q9. समान्तर चतुर्भुज ABCD की एक भुजा AB को एक बिंदु P तक बढाया गया है | A से होकर CP के समांतर खिंची गई रेखा बढाई गई CB को Q पर मिलती है और फिर समांतर चतुर्भुज PBQR को पूरा किया गया है | दर्शाइए"
+  },
+  {
+   "type": "text",
+   "text": "कि ar(ABCD) = ar(PBQR) है |"
+  },
+  {
+   "type": "def",
+   "term": "[संकेत",
+   "text": "AC और PQ को मिलाइए | अब ar(ACQ) और ar(APQ) कि तुलना कीजिये |]",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD तथा PBQR समांतर चतुर्भुज है |",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "जहाँ AQ || CP है |"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar(ABCD) = ar(PBQR)",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "||gm ABCD का AC एक विकर्ण है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "ΔACQ तथा ΔAPQ एक ही आधार AQ तथा CP || AQ के मध्य स्थित है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(ACQ) = ar(APQ).......... (3) (एक ही आधार और एक ही समांतर रेखाओं मध्य स्थित त्रिभुज क्षेत्रफल में बराबर होते हैं |) समीकरण (3) में दोनों तरफ ar(ABQ) घटाने पर ar(ACQ) - ar(ABQ) = ar(APQ) - ar(ABQ)",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ABC) = ar(PBQ)"
+  },
+  {
+   "type": "text",
+   "text": "Q10. एक समलंब ABCD, जिसमें AB || DC हैं, के विकर्ण AC और BD परस्पर O पर प्रतिच्छेद करते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "दर्शाइए कि ar(AOD) = ar(BOC) है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "एक समलंब ABCD, जिसमें AB || DC हैं, के विकर्ण AC और BD परस्पर O पर प्रतिच्छेद करते हैं |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar(AOD) = ar(BOC)",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण: ΔACD तथा ΔBCD एक ही आधार DC तथा AB || DC",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "के बीच स्थित है | अत",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "ar(ACD) = ar(BCD)............ (1) (एक ही आधार और एक ही समांतर रेखाओं मध्य स्थित त्रिभुज क्षेत्रफल में बराबर होते हैं |) दोनों तरफ ar(COD) घटाने पर ar(ACD) - ar(COD) = ar(BCD) - ar(COD)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(AOD) = ar(BOC) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q11. ABCDE एक पंचभुज है| B से होकर AC के समांतर खिंची गई रेखा बढाई गई DC को F पर मिलती है |"
+  },
+  {
+   "type": "heading",
+   "text": "दर्शाइए कि",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) ar(ACB) = ar(ACF)",
+    "(ii) ar(AEDF) = ar(ABCDE)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCDE एक पंचभुज है| B से होकर AC के समांतर खिंची गई रेखा बढाई गई DC को F पर मिलती है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) ar(ACB) = ar(ACF)",
+    "(ii) ar(AEDF) = ar(ABCDE)"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "AC || BF दिया है | ΔACB और ΔACF एक ही आधार AC तथा AC || BF के बीच स्थित है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(ACB) = ar(ACF)........ (1) Proved (एक ही आधार और एक ही समांतर रेखाओं मध्य स्थित त्रिभुज क्षेत्रफल में बराबर होते हैं |) अब दोनों तरफ ar(ACDE) जोड़ने पर ar(ACB) + ar(ACDE) = ar(ACF) + ar(ACDE)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ABCDE) = ar(AEDF)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(AEDF) = ar(ABCDE) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q12. गाँव के एक निवासी इतवारी के पास एक चतुर्भुजाकार भूखंड था। उस गाँव की ग्राम पंचायत ने उसके भूखंड के एक कोने से उसका कुछ भाग लेने का निर्णय लिया ताकि वहाँ एक स्वास्थ्य केन्द्र का निर्माण कराया जा सके। इतवारी इस प्रस्ताव को इस प्रतिबन्ध्‌ के साथ स्वीकार कर लेता है कि उसे इस भाग के बदले उसी भूखंड के संलग्न एक भाग ऐसा दे दिया जाए कि उसका भूखंड त्रिभुजाकार हो जाए। स्पष्ट कीजिए कि इस प्रस्ताव को किस प्रकार कार्यान्वित किया जा सकता है।"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक चतुर्भुज है | ar(BEC) स्वास्थ्य केंद्र के लिए भूखंड है |",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "ar(ABCD) = ar(PCD)"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "A को C से मिलाया और AB के बढ़े हुए भाग P बिंदु से AC || PB खिंचा |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ΔACP तथा ΔACB एक ही आधार AC तथा AC || PB के बीच स्थित है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(ACP) = ar(ACB).......... (1) (एक ही आधार और एक ही समांतर रेखाओं मध्य स्थित त्रिभुज क्षेत्रफल में बराबर होते हैं |) ar(AEC) दोनों तरफ घटाने पर ar(ACP) - ar(AEC) = ar(ACB) - ar(AEC)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "या ar(AEP) = ar(BEC)....... (2)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(BEC) स्वास्थ्य केंद्र है और ar(AEP) के बदले मिला भूखंड है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "अब समीकरण (2) मैं दोनों तरफ ar(AECD) जोड़ने पर ar(BEC) + ar(AECD) = ar(AEP) + ar(AECD)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ABCD) = ar(PCD) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q13. ABCD एक समलंब है, जिसमें AB || DC है और AC के समांतर एक रेखा AB को X पर और BC को Y पर प्रतिच्छेद करती है | सिद्ध कीजिए कि ar (ADX) = ar (ACY) है |"
+  },
+  {
+   "type": "def",
+   "term": "[ संकेत",
+   "text": "CX को मिलाइए ]",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समलंब है, जिसमें AB || DC है और AC के समांतर एक रेखा AB को X पर और BC को Y पर प्रतिच्छेद करती है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar (ADX) = ar (ACY)",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "CX और AY को मिलाया |",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "ΔADX तथा ΔACX एक ही आधार AX और AB || DC के मध्य स्थित है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(ADX) = ar(ACX)................... (1) (एक ही आधार और एक ही समांतर रेखाओं मध्य स्थित त्रिभुज क्षेत्रफल में बराबर होते हैं |) अब ΔACY तथा ΔACX एक ही आधार AC तथा AC || XY के बीच स्थित है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ar(ACY) = ar(ACX).................. (2) समीकरण (1) तथा (2) से हमें प्राप्त होता है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "ar (ADX) = ar (ACY) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q14. दी गई आकृति में, AP || BQ || CR है | सिद्ध कीजिए कि ar(AQC) = ar(PBR) है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "दी गई आकृति में, AP || BQ || CR है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ar(AQC) = ar(PBR)",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण: AP || BQ दिया है | अत: ΔABQ तथा ΔPQB एक ही आधार BQ",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "तथा AP || BQ के मध्य स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ ar(ABQ) = ar(PQB)........ (1) (एक ही आधार और एक ही समांतर रेखाओं मध्य स्थित त्रिभुज क्षेत्रफल में बराबर होते हैं |) इसीप्रकार, BQ || CR दिया है और ΔBQC तथा ΔBQR एक ही आधार BQ तथा BQ || CR के बीच स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ ar(BQC) = ar(BQR)........ (2) समीकरण (1) तथा (2) जोड़ने पर ar(ABQ) + ar(BQC) = ar(PQB) + ar(BQR)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(AQC) = ar(PBR) Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q15. चतुर्भुज ABCD के विकर्ण AC और BD परस्पर बिंदु O पर इस प्रकार प्रतिच्छेद करते हैं कि ar (AOD) = ar (BOC) है | सिद्ध कीजिए कि ABCD एक समलंब है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "चतुर्भुज ABCD के विकर्ण AC और BD परस्पर बिंदु O पर इस प्रकार प्रतिच्छेद करते हैं",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "कि ar (AOD) = ar (BOC) है |"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "ABCD एक समलंब है |"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ar (AOD) = ar (BOC)................ (1) (दिया है) समीकरण (1) मैं दोनों तरफ ar(COD) जोड़ने पर ar (AOD) + ar(COD) = ar (BOC) + ar(COD)",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ACD) = ar(BCD)"
+  },
+  {
+   "type": "text",
+   "text": "अब ΔACD तथा ΔBCD एक ही आधार CD और ar(ACD) = ar(BCD) है | अत: प्रमेय 9.3 से ये दोनों त्रिभुज अवश्य ही एक ही समांतर रेखाओं के मध्य स्थित है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए AB || DC है |"
+  },
+  {
+   "type": "def",
+   "term": "चतुर्भुज ABCD में AB || DC है अत",
+   "text": "ABCD एक समलंब है |",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "Proved",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q16. दी गई आकृति में, ar(DRC) = ar(DPC) है और ar(BDP) = ar(ARC) है | दर्शाइए कि दोनों चतुर्भुज ABCD और DCPR समलंब है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ar(DRC) = ar(DPC) है और ar(BDP) = ar(ARC) है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "चतुर्भुज ABCD और DCPR समलंब है |",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "ar(ARC) = ar(BDP) ……… (1) (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "और ar(DRC) = ar(DPC)...... (2) (दिया है) समीकरण (1) में से समीकरण (2) घटाने पर ar(ARC) - ar(DRC) = ar(BDP) - ar(DPC)"
+  },
+  {
+   "type": "text",
+   "text": "या ar(ADC) = ar(BCD)....... (3) अब ΔADC और ΔBCD एक ही आधार DC और क्षेत्रफल में बराबर हैं समी० (3) से अत: प्रमेय 9.3 से (एक ही आधार और क्षेत्रफल में बराबर त्रिभुज एक ही समांतर रेखाओं के मध्य-स्थित होते हैं||)"
+  },
+  {
+   "type": "def",
+   "term": "इसलिए, AB || CD है अत",
+   "text": "ABCD एक समलंब है | अब ΔDRC और ΔDPC एक ही आधार DC और समी० (2) से क्षेत्रफल में बराबर हैं | अत: प्रमेय 9.3 से DC || RP है इसलिए DCPR एक समलंब है |",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "चतुर्भुज ABCD और DCPR समलंब है | Proved",
+   "color": "red"
+  },
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "प्रश्नावली 9.1"
+    },
+    {
+     "icon": "ic_2",
+     "label": "प्रश्नावली 9.2"
+    },
+    {
+     "icon": "ic_3",
+     "label": "प्रमेय"
+    },
+    {
+     "icon": "ic_4",
+     "label": "सिद्ध करना है"
+    }
+   ]
+  }
+ ]
+}

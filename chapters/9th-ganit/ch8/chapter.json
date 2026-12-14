@@ -1,0 +1,1752 @@
+{
+ "title": "पाठ 8. चतुर्भुज",
+ "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 8.1",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q1. एक चतुर्भुज के कोण 3: 5: 9:13 के अनुपात में हैं | इस चतुर्भुज के सभी कोण ज्ञात कीजिए |"
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "पाठ 8. चतुर्भुज",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "माना ∠A = 3x,"
+  },
+  {
+   "type": "text",
+   "text": "∠B = 5x,"
+  },
+  {
+   "type": "text",
+   "text": "∠C = 9x और"
+  },
+  {
+   "type": "text",
+   "text": "∠D = 13x,"
+  },
+  {
+   "type": "text",
+   "text": "∴∠A + ∠B + ∠C + ∠D = 360o (किसी चतुर्भुज के चारों कोणों का योग 360० होता है )"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 3x + 5x + 9x + 13x = 360o"
+  },
+  {
+   "type": "text",
+   "text": "⇒ 30x = 360o"
+  },
+  {
+   "type": "text",
+   "text": "अत: सभी कोण"
+  },
+  {
+   "type": "text",
+   "text": "∠A = 3x = 3 × 12o = 36o"
+  },
+  {
+   "type": "text",
+   "text": "∠B = 5x = 5 × 12o = 60o"
+  },
+  {
+   "type": "text",
+   "text": "∠C = 9x = 9 × 12o = 108o"
+  },
+  {
+   "type": "text",
+   "text": "∠D = 13x = 13 × 12o = 156o"
+  },
+  {
+   "type": "text",
+   "text": "Q2. यदि एक समांतर चतुर्भुज के विकर्ण बराबर हों, तो दर्शाइए कि वह एक आयत है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समांतर चतुर्भुज है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "जिसके विकर्ण AC = BD है |"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ABCD एक आयत है |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ΔABD तथा ΔABC में",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "AD = BC (समांतर चतुर्भुज की सम्पुख भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "AB = AB (उभयनिष्ट)"
+  },
+  {
+   "type": "text",
+   "text": "BD = AC (दिया है) SSS सर्वांगसमता नियम से ΔABD ≅ ΔABC"
+  },
+  {
+   "type": "text",
+   "text": "∴ ∠A = ∠B (By CPCT) …… (1) चूँकि ABCD एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ AD || BC और AB एक तिर्यक रेखा है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "∠A + ∠B = 180o (अंत: आसन्न कोणों का योग)",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "⇒∠A + ∠A = 180o..समीo (1) से"
+  },
+  {
+   "type": "text",
+   "text": "⇒2∠A = 180o"
+  },
+  {
+   "type": "text",
+   "text": "⇒∠A = 90o (वह समांतर चतुर्भुज जिसकी एक कोण समकोण हो आयत कहलाता है)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ABCD एक आयत है | proved",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q3. दर्शाइए कि यदि एक चतुर्भुज के विकर्ण परस्पर समकोण पर समद्धिभाजित करें, तो वह एक समचतुर्भुज होता है।"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक चतुर्भुज है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "जिसके विकर्ण AC तथा BD एक दुसरे को बिंदु O"
+  },
+  {
+   "type": "text",
+   "text": "पर समद्धिभाजित करते हैं | जहाँ ∠COD = 90o है"
+  },
+  {
+   "type": "text",
+   "text": "और AO = CO तथा BO = DO है |"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ABCD एक आयत है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ΔAOB तथा ΔCOD में",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "AO = CO (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "BO = DO (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "∠AOB = ∠COD (शिषभिमुख कोण)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SAS सर्वांगसमता नियम से ΔAOB ≅ ΔCOD",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "∴ AB = CD (By CPCT) …… (1)"
+  },
+  {
+   "type": "text",
+   "text": "तथा ∠BAO = ∠DCO (एकांतर कोण) (By CPCT) “ AB || CD......... (2) (एकांतर कोण बराबर हो तो रेखाएँ समांतर होती है ) समीo (1) तथा (2) से ABCD एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "(यदि किसी चतुर्भुज की सम्पुख भुजाओं का एक युग्म बराबर एवं THR हो तो वह समान्तर चतुर्भुज होता है |)"
+  },
+  {
+   "type": "text",
+   "text": "+ AD = BC........... (3) (समांतर चतुर्भुज की सम्मुख भुजा बराबर होती है) अब ΔAOD तथा ΔCOD में"
+  },
+  {
+   "type": "text",
+   "text": "AO = CO (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "DO = DO (उभयनिष्ठ)"
+  },
+  {
+   "type": "text",
+   "text": "∠AOD = ∠COD (90o प्रत्येक)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SAS सर्वांगसमता नियम से ΔAOD ≅ ΔCOD",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "∴ AD = CD (By CPCT) …… (4) समीo (1), (3) तथा (4) से हम पाते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "AB = BC = CD = AD"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ABCD एक समचतुर्भुज है | (Proved) (वह THR चतुर्भुज जिसकी प्रत्येक भुजा बराबर हो समचतुर्भुज होता है |)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q4. दर्शाइए कि एक वर्ग के विकर्ण बराबर होते हैं और परस्पर समकोण पर समद्धिभाजित करते हैं |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक वर्ग है जिसके विकर्ण AC तथा BD एक दुसरे को बिंदु O पर प्रतिच्छेद करते है |",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) AO = CO तथा BO = DO",
+    "(ii) AOB = 90o"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ΔAOB तथा ΔCOD में",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "AB = CD (वर्ग की भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "∠BAO = ∠DCO (एकांतर कोण)"
+  },
+  {
+   "type": "text",
+   "text": "∠AOB = ∠COD (शिषभिमुख कोण)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ASA सर्वांगसमता नियम से ΔAOB ≅ ΔCOD",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "∴ AO = CO तथा BO = DO (By CPCT)........... (1)"
+  },
+  {
+   "type": "def",
+   "term": "पुन",
+   "text": "ΔAOB तथा ΔBOC में",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "AB = BC (वर्ग की भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "BO = BO (उभयनिष्ठ)"
+  },
+  {
+   "type": "text",
+   "text": "AO = CO समीo (1) से"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SSS सर्वांगसमता नियम से ΔAOB ≅ ΔBOC",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "LAOB =COB (By CPCT)........... (2)",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "अब ∠AOB + ∠COB = 180o (रैखिक TH)"
+  },
+  {
+   "type": "text",
+   "text": "⇒∠AOB + ∠AOB = 180o समी0 (2) से"
+  },
+  {
+   "type": "text",
+   "text": "⇒2∠AOB = 180o"
+  },
+  {
+   "type": "text",
+   "text": "⇒∠AOB = 90o Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q5. दर्शाइए कि यदि एक चतुर्भुज के विकर्ण बराबर हो और परस्पर समद्धिभाजित करें, तो वह एक वर्ग होता है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एकचतुर्भुज है जिसमें विकर्ण AC = BD है और एक",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "दुसरे को बिंदु O पर प्रतिच्छेद करते है | जहाँ AO = CO तथा BO = DO है | िै"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "ABCD एक वर्ग है |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "ΔAOB तथा ΔCOD में",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "AO = CO (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "BO = DO (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "∠AOB = ∠COD (शिषभिमुख कोण)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SAS सर्वांगसमता नियम से ΔAOB ≅ ΔCOD",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "+ AB = CD (By CPCT) …… (1)"
+  },
+  {
+   "type": "text",
+   "text": "तथा ∠BAO = ∠DCO (एकांतर कोण) (By CPCT) ∴ AB || CD......... (2) (एकांतर कोण बराबर हो तो रेखाएँ समांतर होती है ) समीo (1) तथा (2) से ABCD एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "(यदि किसीचतुभुज की सम्मुख भुजाओं का एक युग्म बराबर एवं समान्तर हो तो वह JAR चतुर्भुज होता है |)"
+  },
+  {
+   "type": "text",
+   "text": "+ AD = BC........... (3) (समांतर चतुर्भुज की सम्मुख भुजा बराबर होती है) अब ΔAOD तथा ΔCOD में"
+  },
+  {
+   "type": "text",
+   "text": "AO = CO (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "DO = DO (उभयनिष्ठ)"
+  },
+  {
+   "type": "text",
+   "text": "∠AOD = ∠COD (90o प्रत्येक)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SAS सर्वांगसमता नियम से ΔAOD ≅ ΔCOD",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "+ AD = CD (By CPCT) …… (4) समीo (1), (3) तथा (4) से हम पाते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "AB = BC = CD = AD........... (5) अब, ΔABD तथा ΔABC में"
+  },
+  {
+   "type": "text",
+   "text": "AD = BC (वर्ग की सम्मुख भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "AB = AB (उभयनिष्ठ)"
+  },
+  {
+   "type": "text",
+   "text": "BD = AC (दिया है) SSS सर्वांगसमता नियम से ΔABD ≅ ΔABD"
+  },
+  {
+   "type": "text",
+   "text": "∴ ∠A = ∠B (By CPCT) …… (6) चूँकि ABCD एक वर्ग है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ AD || BC और AB एक तिर्यक रेखा है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "∠A + ∠B = 180o (अंत: आसन्न कोणों का योग)",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "⇒∠A + ∠A = 180o..समीo (6) से"
+  },
+  {
+   "type": "text",
+   "text": "⇒2∠A = 180o"
+  },
+  {
+   "type": "text",
+   "text": "⇒∠A = 90o.......... (7) समीo (5) तथा (7) से स्पष्ट है कि ABCD एक वर्ग है | Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q6. समांतर चतुर्भुज ABCD का विकर्ण AC कोण A को समद्धविभाजित करता है | दर्शाइए कि"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) यह 2CC को भी समद्विभाजित करता है |",
+    "(ii) ABCD एक समचतुर्भुज है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समांतर चतुभुज है जिसका विकर्ण AC कोण A को समद्धिभाजित करता है |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) AC, ∠C को भी समद्धिभाजित करता है |",
+    "(ii) ABCD एक समचतुर्भुज है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) ΔABC तथा ΔDAC में,"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "∠BAC = ∠BAC (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "∠B = ∠D (समांतर चतुर्भुज के सम्पुख कोण बराबर होते है )"
+  },
+  {
+   "type": "text",
+   "text": "AC = AC (उभयनिष्ठ)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ASA सर्वांगसमता नियम से ΔABC ≅ ΔDAC",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "∴ ∠BCA = ∠DCA (By CPCT)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "विकर्ण AC, 2cC को समद्धविभाजित करता है |",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) पुन: AB = AD (By CPCT)............................... (1)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "चूँकि ABCD एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ AB = CD (समांतर चतुर्भुज की सम्पुख भुजा )......(2) और"
+  },
+  {
+   "type": "text",
+   "text": "BC = AD (समांतर चतुर्भुज की सम्पुख भुजा )......(3) समीकरण (1), (2) तथा (3) से"
+  },
+  {
+   "type": "text",
+   "text": "AB = BC = CD = AD"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ABCD एक समचतुर्भुज है | (Proved)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "Q7. ABCD एक समचत भुज है | दर्शाइए कि AC कोणों A और C दोनों को समद्धिभाजित करता है तथा विकर्ण BD कोणों B तथा D दोनों को समद्धिभाजित करता है |"
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समचतुर्भुज चतुर्भुज है |",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) AC, ∠A तथा ∠C को भी समद्धिभाजित करता है |",
+    "(ii) BD, ∠B तथा ∠D को भी समद्धविभाजित करता है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) ΔABC तथा ΔADC में,"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AB = AD (समचतुर्भुज की भुजाएँ)"
+  },
+  {
+   "type": "text",
+   "text": "∠B = ∠D (समचतुर्भुज के सम्मुख कोण बराबर होते है )"
+  },
+  {
+   "type": "text",
+   "text": "AC = AC (उभयनिष्ठ)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SAS सर्वांगसमता नियम से ΔABC ≅ ΔADC",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "+.BAC =.DAC (By CPCT)................ (1)"
+  },
+  {
+   "type": "text",
+   "text": "+.BCA =.DCA (By CPCT)................(2) समीo (1) तथा (2) से विकर्ण AC, ∠A तथा ∠C को समद्धिभाजित करता है |"
+  },
+  {
+   "type": "text",
+   "text": "इसी प्रकार हम"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(ii) BD, ८8B तथा ८0D को भी समद्विभाजित करता है |"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "को भी सिद्ध कर सकते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "Q8. ABCD एक आयत है जिसमें विकर्ण AC दोनों कोण A और C को समद्धविभाजित करता है | दर्शाइए कि:"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) ABCD एक वर्ग है |",
+    "(ii) विकर्ण BD दोनों कोण B और D को समद्धविभाजित करता है"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक आयत है जिसमें विकर्ण AC दोनों कोण A और C को समद्धविभाजित करता है |",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) ABCD एक वर्ग है |",
+    "(ii) विकर्ण BD दोनों कोण B और D को समद्धिभाजित करता है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "िै",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) चूँकि ABCD एक आयत है |"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "∴ AB = CD.................. (1) आयत की आयत सम्मुख भुजा"
+  },
+  {
+   "type": "text",
+   "text": "और AD = BC.................. (2) आयत की सम्पुख भुजा अब, ΔABC तथा ΔACD में,"
+  },
+  {
+   "type": "text",
+   "text": "∠BAC = ∠DAC (दिया है ) चूँकि AC कोण A और C को समद्विभाजित करता है |"
+  },
+  {
+   "type": "text",
+   "text": "AC = AC (उभयनिष्ठ)"
+  },
+  {
+   "type": "text",
+   "text": "∠B = ∠D (प्रत्येक 90o ) आयत के कोण A.A.S सर्वांगसमता नियम से ΔABC ≅ ΔACD"
+  },
+  {
+   "type": "text",
+   "text": "∴ AB = AD..................... (3) (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग) समीकरण (1), (2) और (3) से"
+  },
+  {
+   "type": "text",
+   "text": "AB = BC = CD = AD चूँकि ABCD एक आयत है और इसकी प्रत्येक भुजा बराबर भी है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "ABCD एक वर्ग है | Proved",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(ii) ΔABD तथा ΔCBD में,"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AB = BC (वर्ग की भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "BD = BD (उभयनिष्ठ)"
+  },
+  {
+   "type": "text",
+   "text": "∠A = ∠C (प्रत्येक 90o ) वर्ग के कोण S.A.S सर्वांगसमता नियम से ΔABD ≅ ΔCBD Δ ∠"
+  },
+  {
+   "type": "text",
+   "text": "Q9. समांतर चतुर्भुज ABCD के विकर्ण BD पर दो बिंदु P और Q इस प्रकार स्थित हैं कि DP = BQ है। दर्शाइए कि"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) Δ APD = Δ CQB",
+    "(ii) AP = CQ",
+    "(iii) Δ AQB = Δ CPD",
+    "(iv) AQ = CP",
+    "(v) APCQ एक समान्तर चतुर्भुज है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समांतर चतुर्भुज है और DP = BQ है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) Δ APD ≅ Δ CQB",
+    "(ii) AP = CQ",
+    "(iii) Δ AQB ≅ Δ CPD",
+    "(iv) AQ = CP",
+    "(v) APCQ एक THR चतुर्भुज है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रणाम",
+   "color": "green"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) Δ APD तथा Δ CQB में"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AD = BC (समांतर चतुर्भुज की सम्मुख भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "DP = BQ (दिया है )"
+  },
+  {
+   "type": "text",
+   "text": "∠ADP = ∠CBQ (एकांतर अत: कोण)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "S.A.S सर्वांगसमता नियम से ∴ Δ APD ≅ Δ CQB",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) अत: AP = CQ................... (1) (By CPCT / /सर्वागसम त्रिभुज के संगत भाग)",
+    "(iii) Δ AQB तथा Δ CPD में"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AB = DC (समांतर चतुर्भुज की सम्मुख भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "BQ = DP (दिया है )"
+  },
+  {
+   "type": "text",
+   "text": "∠ABQ = ∠CDP (एकांतर अत: कोण)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "S.A.S सर्वांगसमता नियम से ∴ Δ AQB ≅ Δ CPD",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iv) अत: AQ = CP................... (2) (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग)",
+    "(v) समीo (1) तथा (2) से"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "APCQ एक THR चतुर्भुज है |"
+  },
+  {
+   "type": "heading",
+   "text": "Q10. ABCD एक समांतर चतुर्भज है तथा AP और CQ",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "शीर्षों A और C से विकर्ण BD पर क्रमशः लम्ब हैं। दर्शाइए कि"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(i) Δ APB = Δ CQD",
+    "(ii) AP = CQ"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समांतर चतुर्भज है तथा AP और CQ शीर्षों A और C से विकर्ण BD पर क्रमशः लम्ब हैं।",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) Δ APB ≅ Δ CQD",
+    "(ii) AP = CQ"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) Δ APB तथा Δ CQD में,"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AB = CD (समांतर चतुर्भुज की सम्पुख भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "∠ABP = ∠CDQ (एकांतर अत: कोण)"
+  },
+  {
+   "type": "text",
+   "text": "∠APB = ∠CQD (प्रत्येक 90o) अत:, ASA सर्वांगसमता नियम से Δ APB ≅ Δ CQD"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(ii) इसलिए, AP = CQ (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग)"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "Q11. ΔABC और ΔDEF में, AB = DE, AB||DF, BC = EF और BC||EF है | शीर्षों A, B और C को"
+  },
+  {
+   "type": "def",
+   "term": "क्रमश",
+   "text": "शीर्षों D, E और F से जोड़ा जाता है | दर्शाइए कि",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) चतुर्भुज ABED एक समांतर चतुर्भुज है।",
+    "(ii) चतुर्भुज BEFC एक समांतर चतुर्भुज है।",
+    "(iii) AD || CF और AD = CF है|"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "(iv चतुर्भुज ACFD एक समांतर चतुर्भुज है।"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(v) AC = DF है |",
+    "(vi) Δ ABC = Δ DEF है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ΔABC और ΔDEF में, AB = DE, AB||DF, BC = EF और BC||EF है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "blue"
+  },
+  {
+   "type": "list",
+   "color": "blue",
+   "items": [
+    "(i) चतुर्भुज ABED एक समांतर चतुर्भुज है।",
+    "(ii) चतुर्भुज BEFC एक समांतर चतुर्भुज है।",
+    "(iii) AD || CF और AD = CF है|"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "(iv चतुर्भुज ACFD एक समांतर चतुर्भुज है।"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(v) AC = DF है |",
+    "(vi) Δ ABC ≅ Δ DEF है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(i) चतुर्भुज ABED में"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AB = DE और AB||DF दिया है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ चतुर्भुज ABED एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "( यदि किसी चतुर्भुज की सम्पुख भुजाओं का एक युग्म बराबर और समांतर हो तो वह समांतर चतुर्भुज होता है ) अब, चूँकि ABED एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ AD = BE और AD|| BE.........(1) (समांतर चतुर्भुज की TART भुजा बराबर और समांतर होती है)"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "(ii) इसीप्रकार से, चतुर्भुज BEFC में"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "BC = EF और BC||EF दिया है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ चतुभुज BEFC एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "CF = BE और CF||BE........... (2) (समांतर चतुर्भुज की सम्मुख)",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(iii) समीo (1) तथा (2) से"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AD || CF और AD = CF है|"
+  },
+  {
+   "type": "text",
+   "text": "(चूँकि सम्पुख भुजाओं का एक TH बराबर और समांतर है) ∴ -चतुर्भुज ACFD एक समांतर चतुर्भुज है।"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, AC = DF और AC||DF.......... (3)"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(vi) Δ ABC और Δ DEF में,"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AB = DE (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "BC = EF (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "AC = DF (समीo 3 से) िे S.S.S सर्वांगसमता नियम से Δ ABC ≅ Δ DEF Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q12. ABCD एक समलम्ब है, जिसमें AB || DC और AD = BC है | दर्शाइए कि"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) ()2A=2B A = ()2A=2B B",
+    "(ii) 2C=2D C = (ii)2C=2D D",
+    "(iii) Δ ABC = Δ BAD",
+    "(iv) विकर्ण AC = विकर्ण BD है |"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Solution",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समलम्ब है,",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "जिसमें AB || DC और AD = BC है |"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(i) ∠ A = ∠ B",
+    "(ii) ∠ C = ∠ D",
+    "(iii) Δ ABC ≅ Δ BAD",
+    "(iv) विकर्ण AC = विकर्ण BD है |"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "AD के समांतर CE खिंचा |",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "AB || DC....................... (1) दिया है |",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "AD || CE...................... (2) रचना से [चूँकि सम्मुख भुजाओं का प्रत्येक युग्म समांतर हो तो वो समांतर चतुर्भुज होता है] |] समीकरण (1) तथा (2) से AECD एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ AD = CE.............. (3) [समांतर चतुर्भुज AECD की सम्पुख भुजा]"
+  },
+  {
+   "type": "text",
+   "text": "जबकि, AD = BC................... (4) दिया है |"
+  },
+  {
+   "type": "text",
+   "text": "समीo (3) तथा (4) से"
+  },
+  {
+   "type": "text",
+   "text": "BC = CE"
+  },
+  {
+   "type": "text",
+   "text": "2222 = £33............... (5) (बराबर भुजाओं के सम्मुख कोण... ) AB || CD दिया है और BC एक तिर्यक रेखा है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ ∠2 = ∠5.............. (6) [अंत: एकांतर कोण] समीo (5) तथा (6) से हमें प्राप्त होता है |"
+  },
+  {
+   "type": "text",
+   "text": "∠3 = ∠5................... (7) अब DBEC में,"
+  },
+  {
+   "type": "text",
+   "text": "बहिष्कोंण ∠1 = ∠3 + ∠4"
+  },
+  {
+   "type": "text",
+   "text": "या ∠1 = ∠5 + ∠4 समीo (7) से"
+  },
+  {
+   "type": "text",
+   "text": "या ∠B = ∠ECD............ (8) चूँकि, AECD एक समांतर चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "∴ ∠A = ∠ECD............... (9) [समांतर चतुर्भुज के सम्मुख कोण] समीo (8) और (9) से"
+  },
+  {
+   "type": "text",
+   "text": "2#A = 28...B.........(10) Proved (i)"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) पुन:, ८0D = ८६E [समांतर चतुर्भुज के सम्मुख कोण]"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "या 4DD = <3......... (11)3......... (11) समीo (7) और (11) से"
+  },
+  {
+   "type": "text",
+   "text": "∠D = ∠5"
+  },
+  {
+   "type": "text",
+   "text": "या ∠D = ∠C proved(ii) औ"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iii) Δ ABC और Δ BAD में"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AD = BC (दिया है)"
+  },
+  {
+   "type": "text",
+   "text": "AB = AB (उभयनिष्ट भुजा')"
+  },
+  {
+   "type": "text",
+   "text": "∠A = ∠B समीo (10) से"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "SAS सर्वांगसमता नियम से Δ ABC ≅ Δ BAD",
+   "color": "orange"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "(iv) विकर्ण AC = विकर्ण BD (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग)"
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "प्रश्नावली 8.2",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Q1. ABCD एक चतुर्भुज है जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं | AC उसका एक विकर्ण है | दर्शाइए कि"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक चतुर्भुज है जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "(यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है)."
+  },
+  {
+   "type": "text",
+   "text": "इसलिए PQRS एक UTR चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "Q2. ABCD एक समचतुर्भुज है और P, Q, R और S क्रमशः भुजाओं AB, BC, CD और DA के मध्य-बिंदु है। दर्शाइए कि चतुर्भुज PQRS एक आयत है।"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समचतुर्भुज है और P, Q, R और S क्रमशः भुजाओं AB, BC, CD और DA के मध्य-बिंदु है।",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "PQRS एक आयत है |"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "त्रिभुज ADC में",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "AD तथा CD का मध्यबिंदु क्रमश",
+   "text": "S तथा R है | (दिया है ) (यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है).",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए PQRS एक THR चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "चूँकि ABCD एक समचतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, ∠AOD = 90०"
+  },
+  {
+   "type": "text",
+   "text": "या ∠MON = 90० (समचतुर्भुज के विकर्ण एक दुसरे को समकोण पर समद्धिभाजित करते हैं!) अब SR || AC और SP || BD है तो SMON भी एक समान्तर चतुर्भुज है |"
+  },
+  {
+   "type": "heading",
+   "text": "इसलिए ∠MSN = ∠MON = 90० (समांतर चतुर्भुज के सम्मुख कोण बराबर होते हैं)",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "या ∠PSR = 90०"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "PQRS एक आयत है | Proved",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "Q3. ABCD एक आयत है, जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं | दर्शाइए कि चतुर्भुज PQRS एक समचतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक आयत है, जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "PQRS एक समचतुर्भुज है |"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "A को C से मिलाया |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "त्रिभुज ADC में",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "AD तथा CD का मध्यबिंदु क्रमश",
+   "text": "S तथा R है | (दिया है )",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "मध्य-बिंदु प्रमेय से (यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है).",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए PQRS एक THR चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "अब, चूँकि ABCD एक आयत है |"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, AB || CD या SQ || CD...(i) (क्योंकि S तथा Q AD तथा BC के मध्य-बिंदु है |) इसीप्रकार AD || PR...... (ii)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "समीकरण (i) तथा (ii) से DSOR एक THR चतुर्भुज है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, ∠SOR = ∠D (IHR चतुर्भुज कि सम्पुख भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "जबकि, ∠D = 90० (आयत का प्रत्येक कोण)"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए ∠SOR = 90० चूँकि PQRS एक समांतर चतुभुज है जिसके विकर्ण समकोण पर प्रतिच्छेद करते हैं |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "PQRS एक समचतुर्भुज है | (वह समांतर चतुर्भुज जिसके विकर्ण समकोण पर प्रतिच्छेद करते हैं समचतुर्भुज कहलाता है |)",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Q4. ABCD एक समलंब है, जिसमें AB || DC है। साथ ही, BD एक विकर्ण है और E भुजा AD का मध्य-बिंदु है। E से होकर एक रेखा AB के समांतर खींची गई है, जो BC को F पर प्रतिच्छेद करती है। दशाइएकि F भुजा BC का मध्य-बिंदु है।"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक समलंब है, जिसमें AB || DC है।",
+   "color": "red"
+  },
+  {
+   "type": "text",
+   "text": "साथ ही, BD एक विकर्ण है और E भुजा AD का मध्य-बिंदु है। E से होकर एक रेखा AB के समांतर खींची गई है, जो BC को F पर प्रतिच्छेद करती है।"
+  },
+  {
+   "type": "text",
+   "text": "सिद्ध करना है: CF = BF"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "D को B से मिलाया जो EF को G पर प्रतिच्छेद करता है |",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "DABD में, AB || EF..... (i) (दिया है) और E भुजा AD का मध्य-बिंदु है |"
+  },
+  {
+   "type": "text",
+   "text": "(किसी न्रिभज की एक भुजा के मध्य-बिंदु से दूसरी भुजा के समांतर खिंची गई रेखा तीसरी भुजा को समद्धिभाजित करती है)"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "मध्य-बिंदु प्रमेय 8.10 से इसलिए बिंदु G भुजा BD का मध्य-बिंदु है |.... (i) अब AB || CD....... (ii) (दिया है) समीकरण (i) तथा (ii) से CD || EF और बिंदु G भुजा BD का मध्य-बिंदु है [समीकरण (i) से]",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "मध्य-बिंदु प्रमेय 8.10 से DBCD में F भुजा BC का मध्य-बिंदु है |",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए CF = BF proved"
+  },
+  {
+   "type": "text",
+   "text": "Q5. एक समांतर चतुर्भुज ABCD में E और F क्रमश: भुजाओं AB और CD के मध्य-बिंदु हैं | दर्शाइए कि रेखाखंड AF और EC विकर्ण BD को समत्रिभाजित करते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "एक समांतर चतुर्भुज ABCD HE E और F",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "क्रमश",
+   "text": "भुजाओं AB और CD के मध्य-बिंदु हैं |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "DP = PQ = QB",
+   "color": "purple"
+  },
+  {
+   "type": "heading",
+   "text": "प्रमाण",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "DABP में, E भुजा AB का मध्य-बिंदु है और AF||EC दिया है |"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "मध्य-बिंदु प्रमेय 8.10 से Q भुजा PB का मध्य-बिंदु है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "PQ = QB.......... (i) (किसी त्रिभुज की एक भुजा के मध्य-बिंदु से दूसरी भुजा के समांतर खिंची गई रेखा तीसरी भुजा को समद्धविभाजित करती है) अब, DCDQ में, F भुजा CD का मध्य-बिंदु है और AF||EC दिया है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "मध्य-बिंदु प्रमेय 8.10 से P भुजा DQ का मध्य-बिंदु है |",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, DP = PQ........ (ii) समीकरण (i) तथा (ii) से"
+  },
+  {
+   "type": "text",
+   "text": "DP = PQ = QB Proved"
+  },
+  {
+   "type": "text",
+   "text": "Q6. Tee कि किसी चतुर्भुज की सम्मुख भुजाओं के मध्य-बिंदुओं को मिलाने वाले रेखाखंड परस्पर समद्धिभाजित करते ह।"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABCD एक चतुर्भुज है जिसके भुजाएँ AB, BC, CD और DA का मध्य-बिंदु क्रमश:",
+   "color": "purple"
+  },
+  {
+   "type": "text",
+   "text": "P, Q, R और S है |"
+  },
+  {
+   "type": "def",
+   "term": "सिद्ध करना है",
+   "text": "विकर्ण PR और SQ एक दुसरे को समद्विभाजित करते हैं |",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "रचना",
+   "text": "P, Q, R और S को मिलाया और A को C से मिलाया |",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "िी ओे ोईी औ ो",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "(यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है)."
+  },
+  {
+   "type": "text",
+   "text": "इसलिए PQRS एक THR चतुर्भुज है |"
+  },
+  {
+   "type": "text",
+   "text": "अब चूँकि PQRS एक समांतर चतुर्भुज है तो इसके विकर्ण PR और SQ एक दुसरे को समद्धविभाजित करते हैं |"
+  },
+  {
+   "type": "text",
+   "text": "(समांतर चतुर्भुज के विकर्ण एक दुसरे को समद्धिभाजित करते है |)"
+  },
+  {
+   "type": "text",
+   "text": "Q7. ABC एक त्रिभुज है जिसका कोण C समकोण है | कर्ण AB के मध्य-बिंदु M से होकर BC के समांतर खिंची गई रेखा AC को D पर प्रतिच्छेद करती है | दर्शाइए कि"
+  },
+  {
+   "type": "text",
+   "text": "हल:"
+  },
+  {
+   "type": "def",
+   "term": "दिया है",
+   "text": "ABC एक त्रिभुज है जिसका कोण C समकोण है | कर्ण AB के मध्य-बिंदु M से होकर BC के समांतर खिंची गई रेखा AC को D पर प्रतिच्छेद करती है |",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "सिद्ध करना है",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "प्रमाण",
+   "text": "(i) DABC में M भुजा AB का मध्य-बिंद है और MD || BC है |",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "मध्य-बिंदु प्रमेय 8.10 से (किसी त्रिभुज की एक भुजा के मध्य-बिंदु से दूसरी भुजा के समांतर खिंची गई रेखा तीसरी भुजा को समद्धविभाजित करती है) इसलिए, D भुजा AC का मध्य-बिंदु है |",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "अत",
+   "text": "AD = CD........ (i)",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(ii) MD || BC दिया है और AC एक तिर्यक रेखा है |"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "इसलिए ∠ADM = ∠ACB (संगत कोण)"
+  },
+  {
+   "type": "text",
+   "text": "या ∠ADM = 90° [चूँकि ∠ACB = 90°] अतः MD ⊥ AC है |"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "(iii) ΔADM तथा ΔCDM में"
+   ]
+  },
+  {
+   "type": "text",
+   "text": "AD = CD ....... समी० (i) से"
+  },
+  {
+   "type": "text",
+   "text": "MD = MD (उभयनिष्ठ भुजा)"
+  },
+  {
+   "type": "text",
+   "text": "∠ADM = ∠CDM (प्रत्येक 90°)"
+  },
+  {
+   "type": "heading",
+   "text": "SAS सर्वांगसमता नियम से",
+   "color": "red"
+  },
+  {
+   "type": "heading",
+   "text": "ΔADM ≅ ΔCDM",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "इसलिए, MA = CM .... (ii) By CPCT नियम से"
+  },
+  {
+   "type": "text",
+   "text": "अब MA + MB = AB"
+  },
+  {
+   "type": "text",
+   "text": "या MA + MA = AB [चूँकि MA = MB]"
+  },
+  {
+   "type": "text",
+   "text": "या 2 MA = AB"
+  },
+  {
+   "type": "text",
+   "text": "या MA = (1/2) AB"
+  },
+  {
+   "type": "text",
+   "text": "या CM = MA = (1/2) AB समी० (ii) से"
+  },
+  {
+   "type": "icons",
+   "color": "orange",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "प्रश्नावली 8.1"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Solution"
+    },
+    {
+     "icon": "ic_3",
+     "label": "सिद्ध करना है"
+    },
+    {
+     "icon": "ic_4",
+     "label": "प्रमाण"
+    }
+   ]
+  }
+ ]
+}

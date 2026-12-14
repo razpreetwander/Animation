@@ -1,0 +1,40 @@
+{
+ "title": "A Legend of the Northland",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · POEM 5 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This poem is called \"A Legend of the Northland\" by Phoebe Cary, an American poet. It is about a story that people tell in the Northland, a cold and snowy region where the days are short and the nights are long in winter. The people who live there use reindeer to pull their sledges, and dress their children in funny, furry clothes that make them look like bear's cubs. The story is about a little woman who was very selfish and refused to share her cakes with Saint Peter, who was one of the apostles of Jesus Christ. Saint Peter used to live in the world below, and walked around it, preaching the gospel. One day, he came to the door of the woman's cottage, where she was making cakes and baking them on the hearth. He was faint with fasting, because he had not eaten anything for a long time. He asked her politely to give him one of her cakes, but she was too greedy to do so. She made a very small cake for him, but when she saw it baking, she thought it was too large to give away. She made another cake, and still a smaller one, but they all looked too big for her. She finally took a tiny scrap of dough, and rolled it flat and thin as a wafer, which is a thin and crisp biscuit. But she could not part with that either, because she said that her cakes seemed too small when she ate them herself, but too large to give away. She put all her cakes on the shelf, and did not offer any to Saint Peter. Saint Peter was angry with her, because he was hungry and faint, and he thought that she was too selfish to live in a human form. He said that she did not deserve to have food, shelter, and fire to keep her warm. He cursed her to become a woodpecker, a bird that has to bore holes in the hard, dry wood to find food. He also made her clothes turn black as coal in the flame, except for her red cap on her head, which was left the same. The woman went up through the chimney without saying a word, and flew out of the top as a woodpecker. The poem says that she still lives in the trees till this very day, boring and boring for food. The poem suggests that the woman was punished for her greed and selfishness, and that we should be generous and kind to others. The poem also uses rhyme, rhythm, and repetition to create a humorous and moral tone of the story."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "A Legend of the Northland",
+   "color": "green"
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

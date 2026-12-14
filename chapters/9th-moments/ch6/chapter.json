@@ -1,0 +1,60 @@
+{
+ "title": "Weathering the Storm in Ersama",
+ "subtitle": "MOMENTS · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is about a terrible storm that hit a place called Orissa in India on October 27th, 1999. The story tells us how a brave young man named Prashant survived the storm and helped many other people. Prashant had gone to a small town near the sea called Ersama to visit his friend."
+  },
+  {
+   "type": "text",
+   "text": "The storm was very strong and it killed many people and destroyed many houses. Prashant had to stay on the roof of his friend's house for two nights because there was water everywhere. It was very cold and rainy. When the rain stopped, he saw that everything was ruined. There were dead animals and people floating in the water. Prashant was very worried about his family and wanted to go back to his village, Kalikuda."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "Weathering the Storm in Ersama",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "He could not find his family at first, but later he found them at a place where the Red Cross was helping people. Prashant was sad to see how many people were suffering from the storm. They had no food or shelter. They only had some green coconuts from a fallen tree. So he decided to help them by getting food and cleaning the place. He also helped the injured people and the orphans."
+  },
+  {
+   "type": "text",
+   "text": "After five days, a helicopter came and dropped some food for the people. But it did not come again. So Prashant and his friends made a plan to get the helicopter's attention. They asked some children to lie on the ground with empty plates on their stomachs. The plan worked and the helicopter came back with more food and things."
+  },
+  {
+   "type": "text",
+   "text": "Prashant did not stop helping the people. He made a shelter for the orphans and found new families for them. He also encouraged women to work for food and organised games for children. Prashant was a hero for many people who were affected by the storm. They thanked him for helping them. He did a great job of serving others."
+  },
+  {
+   "type": "text",
+   "text": "This story teaches us that we should work together to help people when there is a disaster instead of waiting for the government to help us."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "title": "My Childhood",
+ "subtitle": "BEEHIVE · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "My Childhood is a part of \"Wings of Fire\", the life story of Dr. A.P.J. Abdul Kalam. This chapter tells about his childhood and some events from his early days. He was born in a middle-class Tamil Muslim family in the island town of Rameswaram. His family had his parents, three brothers and a sister. His parents worked hard and were nice people who always helped others. He and his siblings grew up in their old house."
+  },
+  {
+   "type": "text",
+   "text": "Kalam's father lived simply and gave his family everything they needed. His parents didn't go to school, but they treated everyone equally; many strangers would eat with them regularly. Kalam says that his parents taught him and his siblings to be self-disciplined and honest. His family was secular and they joined in the celebrations of Hindus. He also says that he heard many stories from the Ramayana and about Prophet Muhammad from his mother and grandmother. All this shows that his family believed in secularism and never stopped him from making friends with children of other religions."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "My Childhood",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Friendship was very important for Kalam when he was growing up in Rameswaram. He had three close friends – Ramanadha Sastry, Aravindan and Sivaprakasan who came from strict Hindu Brahmin families. He and his friends didn't care about each other's religion or caste. When they grew up, he and his friends did different jobs. Ramanadha Sastry became a priest of the Rameswaram temple; Aravindan started a business of transport for pilgrims, and Sivaprakasan became a contractor for catering services in the Southern Railways."
+  },
+  {
+   "type": "text",
+   "text": "One day, when Kalam was in fifth grade, a new teacher came to his class and saw him wearing a cap that showed he was a Muslim. The teacher didn't like that Kalam, a Muslim, was sitting next to Ramanandha, a Hindu priest's son. He asked Kalam to sit at the back of the class and this made his friend Ramanandha cry. This incident stayed in Kalam's mind. Later, they told their families about this incident. Ramanandha's father called the teacher and told him not to spread hate or inequality among young children. He asked the teacher to say sorry for his bad behaviour towards the children. He also said"
+  },
+  {
+   "type": "text",
+   "text": "that he would have to leave the job if he didn't say sorry. The young teacher said sorry and changed his behaviour and started treating everyone equally."
+  },
+  {
+   "type": "text",
+   "text": "Kalam also mentioned that his science teacher, Sivasubramania Iyer, was an orthodox Hindu Brahmin but he was fair to all his students. Once, he invited Kalam to his house for lunch. But Mr Iyer's wife was very traditional and she didn't want to serve Kalam or let him sit in her kitchen to eat. Mr Iyer didn't care about his wife's bad behaviour. He served the food to young Kalam and sat with him and ate. His wife watched all this from behind the kitchen door. After finishing the food, his science teacher invited Kalam for dinner again next weekend. This time, Mr Iyer's wife served Kalam with her own hands and let him sit in her kitchen."
+  },
+  {
+   "type": "text",
+   "text": "As Kalam was growing up, the Second World War ended, and the Indian people started fighting for freedom. The whole country was filled with hope to make India free at any cost. Soon, Kalam asked his father if he could leave Rameswaram and go to Ramanathapuram to study more. His father said that children come to this world and get the love of their parents and relatives. But this love doesn't mean that they can force their thoughts and decisions on their children."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

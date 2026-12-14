@@ -1,0 +1,68 @@
+{
+ "title": "A House Is Not a Home",
+ "subtitle": "MOMENTS · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "hero": "art/hero.svg",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "This story is about a boy who had a hard time moving to a new school and a new house. The boy's name is Zan and he is the author of the story. He tells us about a real event that changed his life when he was a teenager. He moved to a new school and felt lonely and different. He missed his old school and his old friends. He went to see them often and they told him to join some clubs or sports in his new school to make new friends."
+  },
+  {
+   "type": "text",
+   "text": "One Sunday, he was doing his homework at his dining table with his cat on his papers. His mom was making a fire in the fireplace to keep them warm. It was a cold day. Suddenly, he saw smoke coming from the ceiling. The smoke filled the room and they ran outside. They saw that their roof was on fire."
+  },
+  {
+   "type": "figure",
+   "svg": "art/concept_map.svg",
+   "width": 64,
+   "caption": "A House Is Not a Home",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Zan was scared and ran to his neighbours to call the fire department. His mom ran back into the house to get some important papers and pictures of his dad who had died. Zan was worried about his mom and his cat. The firefighters came and rescued his mom but they could not find his cat. Zan thought his cat was dead and he cried a lot."
+  },
+  {
+   "type": "text",
+   "text": "The fire destroyed their house. They had to go to his grandparents' house to stay. Zan went to school the next day wearing the same clothes and borrowed shoes. He felt ashamed and sad. He wished he could go back to his old school, his old house and his old life."
+  },
+  {
+   "type": "text",
+   "text": "After school, he went to see his burned house with some kids from his new school. He saw that everything was ruined by the fire or the water. He had lost everything except what his mom had saved. He was very sad, especially for his cat."
+  },
+  {
+   "type": "text",
+   "text": "But something good happened at his new school. Everyone heard about the fire and they wanted to help him. They gave him notebooks, clothes, school supplies and other things. Zan felt touched by their kindness and he started to make friends with them. They were nice to him and he did not feel lonely anymore."
+  },
+  {
+   "type": "text",
+   "text": "A month later, Zan went to see his old house again with his new friends. They were rebuilding it. Then, a woman came up to him with a cat in her arms. It was his cat! She had found it after the fire and took care of it until she found Zan. Zan was so happy and thankful to the woman for bringing back his cat. He hugged her and cried with joy. His friends also hugged him and his cat and they were all happy together. Zan thought that it was a great day in his life. He was grateful for everything - his life, his friends and the woman who saved his cat. He felt that he could overcome the bad things that happened to him."
+  },
+  {
+   "type": "text",
+   "text": "This story teaches us that we should be brave when we face problems in life and not give up hope. We can find help and support from other people who care about us."
+  },
+  {
+   "type": "icons",
+   "color": "blue",
+   "items": [
+    {
+     "icon": "ic_1",
+     "label": "Core Idea"
+    },
+    {
+     "icon": "ic_2",
+     "label": "Key Events"
+    },
+    {
+     "icon": "ic_3",
+     "label": "Characters"
+    },
+    {
+     "icon": "ic_4",
+     "label": "Takeaway"
+    }
+   ]
+  }
+ ]
+}

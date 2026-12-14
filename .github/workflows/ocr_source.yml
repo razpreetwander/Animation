@@ -1,11 +1,19 @@
 name: OCR Source PDFs (Tesseract Best Devanagari)
 
 on:
+  push:
+    branches:
+      - notes
+    paths:
+      - 'sources/ocr_request.txt'
+      - '.github/workflows/ocr_source.yml'
+      - '.github/scripts/ocr_source.py'
   workflow_dispatch:
     inputs:
       targets:
         description: 'Newline-separated paths under sources/ (folder or file)'
-        required: true
+        required: false
+        default: ''
       dpi:
         description: 'Render DPI (default 280)'
         required: false
@@ -61,7 +69,7 @@ jobs:
 
       - name: Run OCR on target PDFs
         env:
-          TARGET_IN: ${{ github.event.inputs.targets }}
+          TARGET_IN: ${{ github.event.inputs.targets || '' }}
           DPI_IN: ${{ github.event.inputs.dpi || '280' }}
           LANGS_IN: ${{ github.event.inputs.langs || 'hin+eng' }}
           SAVE_JPG: ${{ github.event.inputs.save_jpg || 'false' }}

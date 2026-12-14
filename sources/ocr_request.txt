@@ -1,0 +1,9 @@
+#dpi=300
+#langs=hin+eng
+#save_jpg=true
+7th BOOK_NOTES/सामाजिक एवं राजनीतिक जीवन (VII)/ch3.pdf
+8th BOOK_NOTES/विज्ञान (VIII)/ch1.pdf
+10th BOOK_NOTES/विज्ञान (X)/ch1.pdf
+10th BOOK_NOTES/गणित (X)/ch1.pdf
+10th BOOK_NOTES/स्पर्श (X)/ch1.pdf
+11th BOOK_NOTES/अंतरा (XI)/ch1.pdf

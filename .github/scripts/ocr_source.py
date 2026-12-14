@@ -94,7 +94,27 @@ def main() -> int:
     save_jpg = os.environ.get('SAVE_JPG', 'false').lower() == 'true'
     workers = int(os.environ.get('WORKERS_IN', '4').strip() or '4')
 
-    req = [b.strip() for b in raw_in.splitlines() if b.strip() and not b.strip().startswith('#')]
+    if not raw_in and (SRC_ROOT / 'ocr_request.txt').is_file():
+        lines = (SRC_ROOT / 'ocr_request.txt').read_text(encoding='utf-8').splitlines()
+        req = []
+        for l in lines:
+            s = l.strip()
+            if not s:
+                continue
+            if s.startswith('#save_jpg=true'):
+                save_jpg = True
+                continue
+            if s.startswith('#dpi='):
+                dpi = int(s.split('=', 1)[1])
+                continue
+            if s.startswith('#langs='):
+                langs = s.split('=', 1)[1].strip()
+                continue
+            if s.startswith('#'):
+                continue
+            req.append(s)
+    else:
+        req = [b.strip() for b in raw_in.splitlines() if b.strip() and not b.strip().startswith('#')]
     pdfs: list[Path] = []
     for rp in req:
         cand = SRC_ROOT / rp

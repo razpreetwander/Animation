@@ -33,14 +33,12 @@ def _decrypt_cmd_for(pdf: Path, dec_pdf: Path) -> Path:
 
 
 def _normalize_ink(png_path: Path) -> None:
-    """Turn colored ink (red/blue/purple/green text) into sharp dark grayscale on white background."""
+    """Darken saturated colored text (red/blue/green) into crisp dark grayscale while preserving anti-aliasing."""
+    from PIL import ImageChops
     im = Image.open(png_path).convert('RGB')
     r, g, b = im.split()
-    # Minimum channel makes saturated red/blue/green dark while keeping white/light-tint backgrounds bright!
-    from PIL import ImageChops
     dark = ImageChops.darker(ImageChops.darker(r, g), b)
-    # Contrast stretch: >210 -> white (255), <145 -> proportional black
-    lut = [255 if i > 210 else (0 if i < 65 else int((i - 65) * 255 / 145)) for i in range(256)]
+    lut = [255 if i > 232 else i for i in range(256)]
     dark.point(lut).save(png_path)
 
 
@@ -57,6 +55,10 @@ def ocr_one_pdf(args: tuple[str, int, str, int, bool, bool]) -> tuple[str, bool,
     with tempfile.TemporaryDirectory() as td:
         tdp = Path(td)
         dec_pdf = _decrypt_cmd_for(pdf, tdp / 'dec.pdf')
+        # Check if scanned (no extractable text) -> use hin+eng automatically
+        txt_probe = subprocess.run(['pdftotext', str(dec_pdf), '-'], capture_output=True).stdout
+        eff_langs = 'hin+eng' if (langs == 'hin' and len(txt_probe.strip()) < 40) else langs
+
         pref = tdp / 'pg'
         r = subprocess.run(['pdftoppm', '-r', str(dpi), '-png', str(dec_pdf), str(pref)], capture_output=True, text=True)
         if r.returncode != 0:
@@ -90,7 +92,7 @@ def ocr_one_pdf(args: tuple[str, int, str, int, bool, bool]) -> tuple[str, bool,
                     'tesseract', str(png), str(out_base),
                     '--tessdata-dir', str(TESS_DIR),
                     '--oem', '1', '--psm', str(psm),
-                    '-l', langs,
+                    '-l', eff_langs,
                     '-c', 'tessedit_create_tsv=1',
                     '-c', 'tessedit_create_txt=0',
                 ],

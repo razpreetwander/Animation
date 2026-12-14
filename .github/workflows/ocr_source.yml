@@ -1,27 +1,19 @@
 name: OCR Source PDFs (Tesseract Best Devanagari)
 
 on:
-  push:
-    branches:
-      - notes
-    paths:
-      - 'sources/ocr_request.txt'
-      - '.github/workflows/ocr_source.yml'
-      - '.github/scripts/ocr_source.py'
   workflow_dispatch:
     inputs:
       targets:
         description: 'Newline-separated paths under sources/ (folder or file)'
-        required: false
-        default: ''
+        required: true
       dpi:
-        description: 'Render DPI (default 280)'
+        description: 'Render DPI (default 300)'
         required: false
-        default: '280'
+        default: '300'
       langs:
-        description: 'Tesseract languages (default hin+eng)'
+        description: 'Tesseract languages (default hin)'
         required: false
-        default: 'hin+eng'
+        default: 'hin'
       save_jpg:
         description: 'Also save preview JPGs alongside ocr.txt'
         required: false
@@ -65,13 +57,12 @@ jobs:
               curl -sL "https://github.com/tesseract-ocr/tessdata_best/raw/main/${lang}.traineddata" -o "$f"
             fi
           done
-          ls -lh ~/.cache/tessdata_best
 
       - name: Run OCR on target PDFs
         env:
           TARGET_IN: ${{ github.event.inputs.targets || '' }}
-          DPI_IN: ${{ github.event.inputs.dpi || '280' }}
-          LANGS_IN: ${{ github.event.inputs.langs || 'hin+eng' }}
+          DPI_IN: ${{ github.event.inputs.dpi || '300' }}
+          LANGS_IN: ${{ github.event.inputs.langs || 'hin' }}
           SAVE_JPG: ${{ github.event.inputs.save_jpg || 'false' }}
           PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
           PDF_PW_ALT: ${{ secrets.PDF_PASSWORD_ALT || '' }}

@@ -1,0 +1,123 @@
+name: OCR Batch Matrix (Classes 7-12)
+
+on:
+  push:
+    branches:
+      - notes
+    paths:
+      - 'sources/ocr_batch_trigger.txt'
+      - '.github/workflows/ocr_batch.yml'
+
+jobs:
+  ocr-matrix:
+    name: OCR ${{ matrix.batch.id }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      max-parallel: 8
+      matrix:
+        batch:
+          - id: c7
+            targets: |
+              7th BOOK_NOTES/विज्ञान (VII)
+              7th BOOK_NOTES/सामाजिक एवं राजनीतिक जीवन (VII)
+              7th BOOK_NOTES/हमारा पर्यावरण (VII)
+              7th BOOK_NOTES/हमारे अतीत -II (VII)
+          - id: c8
+            targets: |
+              8th BOOK_NOTES/भारत की खोज (VIII)
+              8th BOOK_NOTES/वसंत (VIII)
+              8th BOOK_NOTES/विज्ञान (VIII)
+              8th BOOK_NOTES/हमारे अतीत -III (VIII)
+          - id: c10_maths
+            targets: |
+              10th BOOK_NOTES/गणित (X)
+          - id: c10_hindi
+            targets: |
+              10th BOOK_NOTES/आर्थिक विकास की समझ (X)
+              10th BOOK_NOTES/कृतिका (X)
+              10th BOOK_NOTES/क्षितिज-2 (X)
+              10th BOOK_NOTES/भारत और समकालीन विश्व-2 (X)
+              10th BOOK_NOTES/लोकतान्त्रिक राजनीति (X)
+              10th BOOK_NOTES/संचयन-2 (X)
+              10th BOOK_NOTES/समकालीन भारत-2 (X)
+              10th BOOK_NOTES/स्पर्श (X)
+          - id: c10_sci
+            targets: |
+              10th BOOK_NOTES/विज्ञान (X)
+          - id: c11
+            targets: |
+              11th BOOK_NOTES
+          - id: c12_a
+            targets: |
+              12th BOOK_NOTES/अंतरा (XII)
+              12th BOOK_NOTES/आरोह (XII)
+              12th BOOK_NOTES/भारत में सामाजिक परिवर्तन एवं विकास (XII)
+              12th BOOK_NOTES/भारतीय इतिहास के कुछ विषय-I (XII)
+              12th BOOK_NOTES/भारतीय इतिहास के कुछ विषय-II (XII)
+              12th BOOK_NOTES/भारतीय इतिहास के कुछ विषय-III (XII)
+              12th BOOK_NOTES/भारतीय समाज (XII)
+              12th BOOK_NOTES/भूगोल मे प्रयोगात्मक कार्य - 2 (XII)
+              12th BOOK_NOTES/मानव भूगोल के मूल सिद्धांत(XII)
+          - id: c12_b
+            targets: |
+              12th BOOK_NOTES/वितान (XII)
+              12th BOOK_NOTES/व्यवसाय अध्ययन-I (XII)
+              12th BOOK_NOTES/व्यवसाय अध्ययन-II (XII)
+              12th BOOK_NOTES/व्यष्टि अर्थशास्त्र (XII)
+              12th BOOK_NOTES/शारीरिक शिक्षा
+              12th BOOK_NOTES/समकालीन विश्व राजनीति(XII)
+              12th BOOK_NOTES/समष्टि अर्थशास्त्र एक परिचय (XII)
+              12th BOOK_NOTES/स्वतंत्र भारत में राजनीति-II (XII)
+
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install Tesseract, poppler-utils, qpdf & Pillow
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr poppler-utils qpdf python3-pil
+          python3 -m pip install --quiet pillow
+
+      - name: Cache tessdata_best models
+        uses: actions/cache@v4
+        with:
+          path: ~/.cache/tessdata_best
+          key: tessdata-best-hin-eng-san-v1
+
+      - name: Download tessdata_best hin/eng/san if missing
+        run: |
+          mkdir -p ~/.cache/tessdata_best
+          for lang in hin eng san; do
+            f="$HOME/.cache/tessdata_best/${lang}.traineddata"
+            if [ ! -s "$f" ]; then
+              curl -sL "https://github.com/tesseract-ocr/tessdata_best/raw/main/${lang}.traineddata" -o "$f"
+            fi
+          done
+
+      - name: Run OCR for ${{ matrix.batch.id }}
+        env:
+          TARGET_IN: ${{ matrix.batch.targets }}
+          DPI_IN: '320'
+          LANGS_IN: 'hin'
+          PSM_IN: '6'
+          SAVE_JPG: 'false'
+          SAVE_TSV: 'true'
+          WORKERS_IN: '4'
+          PDF_PW: ${{ secrets.PDF_PASSWORD || '' }}
+          PDF_PW_ALT: ${{ secrets.PDF_PASSWORD_ALT || '' }}
+        run: python3 .github/scripts/ocr_source.py
+
+      - name: Upload ${{ matrix.batch.id }} OCR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ocr-batch-${{ matrix.batch.id }}-${{ github.run_number }}
+          path: ocr_text/
+          if-no-files-found: error
+          retention-days: 7

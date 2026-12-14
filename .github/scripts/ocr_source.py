@@ -84,15 +84,22 @@ def ocr_one_pdf(args: tuple[str, int, str, int, bool, bool]) -> tuple[str, bool,
             _normalize_ink(png)
             w_px, h_px = Image.open(png).size
 
-            tsv_raw = subprocess.run(
+            out_base = tdp / f'ocr_{idx}'
+            t_res = subprocess.run(
                 [
-                    'tesseract', str(png), 'stdout',
+                    'tesseract', str(png), str(out_base),
                     '--tessdata-dir', str(TESS_DIR),
                     '--oem', '1', '--psm', str(psm),
-                    '-l', langs, 'tsv',
+                    '-l', langs,
+                    '-c', 'tessedit_create_tsv=1',
+                    '-c', 'tessedit_create_txt=0',
                 ],
                 env=env, capture_output=True, text=True,
-            ).stdout
+            )
+            tsv_file = out_base.with_suffix('.tsv')
+            if t_res.returncode != 0 or not tsv_file.is_file():
+                return (str(rel), False, 0, f'tesseract failed p{idx}: {t_res.stderr.strip()[:160]}')
+            tsv_raw = tsv_file.read_text(encoding='utf-8', errors='replace')
             words = []
             lines_map: dict[tuple[int, int, int], list[str]] = {}
             for line in tsv_raw.splitlines()[1:]:

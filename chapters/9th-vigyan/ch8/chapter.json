@@ -1,89 +1,89 @@
 {
- "title": "पाठ 8. गति",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 8. Motion",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-प्रश्नोत्तर",
+   "text": "Chapter Questions and Answers",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "पृष्ठ संख्या 112",
+   "text": "Page number 112",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 8. गति",
+   "caption": "Chapter 8. Motion",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1: चाल और वेग में अंतर बताइए |"
+   "text": "Q1: Distinguish between speed and velocity."
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: किस अवस्था में किसी वस्तु के औसत वेग का परिमाण उसकी औसत चाल के बराबर होगा?"
+   "text": "Q2: Under what condition(s) is the magnitude of average velocity of an object equal to its average speed?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: एक गाड़ी का ओडोमीटर क्या मापता है?"
+   "text": "Q3: What does the odometer of an automobile measure?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 4: जब वस्तु एकसमान गति में होती है तब इसका मार्ग कैसा दिखाई पड़ता है?"
+   "text": "Q4: What does the path of an object look like when it is in uniform motion?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 5: एक प्रयोग के दौरान, अंतरिक्षयान से एक सिग्नल को पृथ्वी पर पहुँचने में 5 मिनट का समय लगता है | पृथ्वी पर स्थित स्टेशन से उस अंतरिक्षयान की दुरी कया है?"
+   "text": "Q5: During an experiment, a signal from a spaceship reached the ground station in five minutes. What was the distance of the spaceship from the ground station?"
   },
   {
    "type": "text",
-   "text": "(सिग्नल की चाल = प्रकाश की चाल = 3 x 10⁸ m s⁻¹) पृष्ठ संख्या 114"
+   "text": "(Speed of the signal = speed of light = 3 × 10⁸ m s⁻¹) Page number 114"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1: आप किसी वस्तु के बारे में कब कहैँगे कि,"
+   "text": "Q1: When will you say a body is in:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) वह एकसमान त्वरण से गति में है?",
-    "(ii) वह असमान त्वरण से गति में है?"
+    "(i) uniform acceleration?",
+    "(ii) non-uniform acceleration?"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: एक बस की गति 5 s में 80 km h⁻¹ से घटकर 60 km h⁻¹ हो जाती है | बस का त्वरण ज्ञात कीजिये |"
+   "text": "Q2: A bus decreases its speed from 80 km h⁻¹ to 60 km h⁻¹ in 5 s. Find the acceleration of the bus."
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: एक रेलगाड़ी स्टेशन से चलना प्रारंभ करती है और एकसमान त्वरण के साथ चलते हुए 10 मिनट मैं 40 km h⁻¹ की चाल प्राप्त करती है | इसका त्वरण ज्ञात कीजिये |"
+   "text": "Q3: A train starting from a railway station and moving with uniform acceleration attains a speed of 40 km h⁻¹ in 10 minutes. Find its acceleration."
   },
   {
    "type": "heading",
-   "text": "पृष्ठ संख्या 118",
+   "text": "Page number 118",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1: किसी वस्तु के एकसमान व असमान गति के लिए समय- ग्राफ की प्रकृति कया होती है?"
+   "text": "Q1: What is the nature of the distance-time graphs for uniform and non-uniform motion of an object?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: किसी वस्तु की गति के विषय में आप क्या कह सकते है, जिसका-समय ग्राफ समय अक्ष के समानांतर एक सरल रेखा है?"
+   "text": "Q2: What can you say about the motion of an object whose distance-time graph is a straight line parallel to the time axis?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: किसी वस्तु की गति के विषय में आप क्या कह सकते हैं, जिसका चाल-समय ग्राफ समय अक्ष के समानान्तर एक सरल रेखा है?"
+   "text": "Q3: What can you say about the motion of an object if its speed-time graph is a straight line parallel to the time axis?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 4: वेग-समय ITH के नीचे से मापी गई राशि FAT होती है?"
+   "text": "Q4: What is the quantity which is measured by the area occupied below the velocity-time graph?"
   },
   {
    "type": "icons",
@@ -91,19 +91,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-प्रश्नोत्"
+     "label": "Chapter Questions and Answers"
     },
     {
      "icon": "ic_2",
-     "label": "पृष्ठ संख्या 112"
+     "label": "Page number 112"
     },
     {
      "icon": "ic_3",
-     "label": "पृष्ठ संख्या 118"
+     "label": "Page number 118"
     },
     {
      "icon": "ic_4",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     }
    ]
   }

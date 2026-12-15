@@ -1,75 +1,75 @@
 {
- "title": "पाठ – 01 ईंटें, मनके तथा अस्थियाँ (हड़प्पा सभ्यता)",
- "subtitle": "BHARATIYA ITIHAS PART I · GRADE 12 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter – 01 Bricks, Beads and Bones (The Harappan Civilisation)",
+ "subtitle": "THEMES IN INDIAN HISTORY PART I · GRADE 12 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु-"
+   "text": "Points to Remember:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. हड़प्पा संस्कृति की सिंधु नदी की घाटी में फैले होने के कारण सिंधु घाटी की सभ्यता भी कहते हैं। पुरातात्विक संस्कृति शब्द का प्रयोग पुरावस्तुओं के ऐसे समूह के लिए करते है जो एक विशिष्ट शैली के होते है और सामान्यतया एक साथ, एक विशेष भौगोलिक क्षेत्र तथा काल– काल-खण्ड से संबंधित पाए जाते हैं।",
-    "2. हड़प्पा सभ्यता का नामकरण- हड़प्पा नामक स्थान जहाँ यह संस्कृति पहली बार खोजी गई थी उसी के नाम पर किया गया है।",
-    "3. हड़प्पा संस्कृति के दो प्रसिद्ध केन्द्र हड़प्पा और मोहनजोदड़ो हैं।",
-    "4. हड़प्पा सभ्यता की खोज 1921-22 में दया राम साहनी, रखालदास बनर्जी और सर जॉन मार्शल के नेतृत्व में हुई।",
-    "5. हड़प्पा सभ्यता का काल (विकसित सभ्यता) 2600 ईसा पूर्व और 1900 ईसा पूर्व के बीच माना जाता है।",
-    "6. सिंधु घाटी सभ्यता की सबसे, विशिष्ट पुरावस्तु - मुहर - यह सेलखड़ी नामक पत्थर से बनाई जाती थी।",
-    "7. हड़प्पा सभ्यता की जानकारी के प्रमुख स्रोत- मदृभाण्ड, भौतिक अवशेष, आभूषण, औजार, मोहरें, इमारतें, खुदाई में मिले सिक्के इत्यादि।",
-    "8. हड़प्पाई संस्कृति के प्रमुख क्षेत्र- अफगानिस्तान, जम्मू, ब्लूचिस्तान (पाकिस्तान), गुजरात, राजस्थान, पश्चिमी उत्तर प्रदेश।",
-    "9. इसके प्रमुख स्थल - नागेश्वर, बालाकोट, चन्हदड़ो, कोटदीजी, धौलावीरा, लोथल, कालीबंगन, बनावली, राखीगढ़ी इत्यादि।",
-    "10. यह एक नगरीय सभ्यता थी। इसकी सबसे प्रमुख विशेषता इसकी नगर निर्माण योजना है।",
-    "11. हड़प्पा स्थलों से मिले अनाज के दानों में - गेहूं, जौ, दाल, सफेद चना तथा तिल शामिल हैं |",
-    "12. हड़प्पा सभ्यता के प्रमुख जानवर - भेंड़, बकरी, भैंस तथा सूअर। वृषभ (बैल) का प्रयोग – कृषि कार्य में खेत जोतने के लिए किया जाता था।",
-    "13. हड़प्पा सभ्यता की बस्तियाँ दो भागों में विभाजित थीं - दुर्ग और निचला शहर",
-    "14. हड़प्पा सभ्यता में सड़कों तथा गलियों को लगभग एक ग्रिड, पद्धति पर बनाया गया था और ये एक दूसरे को समकोण पर काटती थीं।",
-    "15. जल निकास प्रणाली अनूठी थी घरो के गन्दे पानी की नालियों को गली की नालियों से जोड़ा गया था। नालियां पक्की ईटो से बनाई गयी थी।",
-    "16. निचला शहर आवासीय भवनो के उदाहरण प्रस्तुत करता है तथा दुर्ग पर बनी संरचनाओं का प्रयोग संभवतः विशिष्ट सार्वजनिक प्रयोजनों के लिए किया जाता था।",
-    "17. नहरें, कुएं, जलाशय - सिंचाई के प्रमुख स्रोत थे।",
-    "18. विशाल स्नानागर - एक आयताकार जलाशय है। जो चारों ओर से एक गलियारे से घिरा हुआ है। जलाशय के तल तक जाने के लिए सीढ़ियां बनी थीं।",
-    "19. हड़प्पा सभ्यता के शवाधनों में आमतौर पर मृतकों को गर्तों में दफनाया गया था। उनके साथ मृदभाण्ड और अवशेष मिले हैं।",
-    "20. आभूषणों व मनकों को तौलने के लिए - बाँट का प्रयोग होता था। यह चर्ट नामक पत्थर से बनाये जाते थे।",
-    "21. मनकों के निर्माण में प्रयुक्त पदार्थों - कार्नीलियन (सुन्दर लाल रंग का) जैस्पर, स्फटिक, क्वार्ट्ज तथा सेलखड़ी जैसे पत्थर - तांबा, काँसा तथा सोने जैसी, धातुएँ तथा शंख फ्यॉन्स और पकी मिट्टी, सभी का प्रयोग मनके बनाने में होता था। इनके आकार"
+    "1. The Harappan culture is also called the Indus Valley Civilisation because it spread across the valley of the Indus River. Archaeologists use the term 'culture' for a group of objects, distinctive in style, that are usually found together within a specific geographical area and period of time.",
+    "2. Naming of the Harappan Civilisation: It is named after Harappa, the place where this culture was first discovered.",
+    "3. The two famous centres of the Harappan culture are Harappa and Mohenjodaro.",
+    "4. The Harappan Civilisation was discovered in 1921–22 under the leadership of Daya Ram Sahni, Rakhaldas Banerji, and Sir John Marshall.",
+    "5. The period of the Harappan Civilisation (Mature Harappan culture) is dated between 2600 BCE and 1900 BCE.",
+    "6. The most distinctive artefact of the Indus Valley Civilisation: the Harappan seal—it was made of a stone called steatite.",
+    "7. Major sources of information about the Harappan Civilisation: pottery, material remains, ornaments, tools, seals, buildings, coins found in excavations, etc.",
+    "8. Major regions of the Harappan culture: Afghanistan, Jammu, Baluchistan (Pakistan), Gujarat, Rajasthan, and western Uttar Pradesh.",
+    "9. Its major sites: Nageshwar, Balakot, Chanhudaro, Kot Diji, Dholavira, Lothal, Kalibangan, Banawali, Rakhigarhi, etc.",
+    "10. It was an urban civilisation. Its most prominent feature is its town planning.",
+    "11. Grains found at Harappan sites include wheat, barley, lentil, chickpea, and sesame.",
+    "12. Major animals of the Harappan Civilisation: sheep, goat, buffalo, and pig. The bull was used for ploughing fields in agricultural work.",
+    "13. Settlements of the Harappan Civilisation were divided into two sections: the Citadel and the Lower Town.",
+    "14. In the Harappan Civilisation, roads and streets were laid out along an approximate grid pattern, intersecting one another at right angles.",
+    "15. The drainage system was unique; domestic wastewater drains were connected to the street drains. The drains were built of baked bricks.",
+    "16. The Lower Town provides examples of residential buildings, while structures built on the Citadel were probably used for special public purposes.",
+    "17. Canals, wells, and water reservoirs were the main sources of irrigation.",
+    "18. The Great Bath is a rectangular tank surrounded by a corridor on all four sides. Steps were built leading down to the bottom of the tank.",
+    "19. In burials at Harappan sites, the dead were generally laid in pits. Pottery and other remains have been found with them.",
+    "20. Weights were used to weigh jewellery and beads. These were made of a stone called chert.",
+    "21. Materials used in making beads: stones like carnelian (of a beautiful red colour), jasper, crystal, quartz, and steatite; metals like copper, bronze, and gold; and shell, faience, and terracotta (burnt clay) were all used to make beads. Their shapes"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 01 ईंटें, मनके तथा अस्थियाँ (हड़प्पा ...",
+   "caption": "Chapter – 01 Bricks, Beads and Bones (Harappan .",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जैसे- चक्राकार, बेलनाकार, गोलाकार तथा खंडित होते थे।"
+   "text": "included disc-shaped, cylindrical, spherical, and segmented."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "22. मुहरों और मुद्रांकनों का प्रयोग- लंबी दूरी के संपर्कों को सुविधाजनक बनाने के लिए होता था।",
-    "23. हड़प्पा में पाई जाने वाली लिपि को पढ़ने में विद्वान अभी तक असमर्थ है।",
-    "24. हड़प्पा की लिपि वर्णमालीय थी। इसमें चिन्हों की संख्या लगभग 375 से 400 के बीच थी तथा संभवतः दाई से बाई और लिखी जाती थी।",
-    "25. हड़प्पा सभ्यता का विनाश - जलवायु परिवर्तन वनों की कटाई, बाढ़, नदियों का सूख जाना मार्ग बदलन, भूकम्प, बाहरी आक्रमण इत्यादि कारण हुआ।"
+    "22. Use of seals and sealings: These were used to facilitate long-distance communication.",
+    "23. Scholars have so far been unable to decipher the script found at Harappa.",
+    "24. The Harappan script was alphabetical. It had about 375 to 400 signs and was probably written from right to left.",
+    "25. Decline of the Harappan Civilisation: It occurred due to factors such as climate change, deforestation, floods, drying up or shifting of rivers, earthquakes, external invasions, etc."
    ]
   },
   {
    "type": "text",
-   "text": "महत्त्वपूर्ण बिन्दु हड़प्पा सभ्यता का काल पूर्व हड़प्पा 2600 ई. पू. से पहले परिपक्क हड़प्पा 2600 ई. पू. से 1900 ई. पू. तक"
+   "text": "Important Points: Chronology of the Harappan Civilisation — Early Harappan: before 2600 BCE; Mature Harappan: from 2600 BCE to 1900 BCE."
   },
   {
    "type": "text",
-   "text": "उत्तर हड़प्पा 1900 ई. पू. के बाद हड़प्पा सभ्यता का विस्तार"
+   "text": "Late Harappan: after 1900 BCE. Extent of the Harappan Civilisation:"
   },
   {
    "type": "text",
-   "text": "उत्तरी छोर मॅाडा दक्षिणी छोर दैमाबाद पूव छोर आलमगीरपुर पचमी छोर सुकागेदडोर हड़प्पा सभ्यता की विषेशताएँ बस्तियो के दो भाग थे 1. दुर्ग 2. निचला शहर पूर्व नियोजित जल निकास व्यवस्था। हड़प्पा स्थलों से मिले शवाधानों में आमतौर पर मृतको को गर्तों में दफनाया जाता था। मुहरों के द्वारा सुदूर क्षेत्रों के साथ संपर्क संभव हुआ। विनिमय बाट के द्वारा किए जाते थे। बाट चर्ट नामक पत्थर से बनाए जाते थे। ये घनाकार होते थे और इनपर कुछ भी अंकित नहीं होता था।"
+   "text": "Northernmost point: Manda; Southernmost point: Daimabad; Easternmost point: Alamgirpur; Westernmost point: Sutkagendor. Features of the Harappan Civilisation: Settlements were divided into two sections: 1. Citadel, 2. Lower Town. Pre-planned drainage system. In burials at Harappan sites, the dead were generally laid in pits. Contact with distant regions was made possible through seals. Exchanges were carried out using weights. Weights were made of a stone called chert. They were cubical and bore no markings."
   },
   {
    "type": "text",
-   "text": "कुछ पुरातत्वबिदों को यह मानना था कि हड़प्पाई समाज का कोई शासक नही था, जबकि दूसरे पुरातत्वबिद का यह मानना था कि वहाँ कोई एक शासक के बजाए कई शासक होते थे। सड़कों तथा गलियों को लगभग एक “ग्रिड' पद्धति में बनाया गया था और ये एक दूसरे को समकोण पर काटती थीं। शिल्प कार्यों में मनके बनाना, शंख की कटाई, धातुकर्म, मुहर निर्माण तथा बाट बनाना सम्मिलित थे।"
+   "text": "Some archaeologists were of the opinion that Harappan society had no rulers, whereas other archaeologists believed that there was no single ruler but several rulers. Roads and streets were laid out along an approximate 'grid' pattern, intersecting at right angles. Craft production included bead-making, shell-cutting, metal-working, seal-making, and weight-making."
   },
   {
    "type": "icons",
@@ -77,19 +77,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

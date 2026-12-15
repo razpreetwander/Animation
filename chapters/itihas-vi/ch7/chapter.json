@@ -1,79 +1,79 @@
 {
- "title": "पाठ-7 एक अनोखा सम्राट जिसने युद्ध का त्याग किया",
+ "title": "Chapter 7: Ashoka, The Emperor Who Gave Up War",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "मौर्य साम्राज्य :-",
-   "text": "मौर्य साम्राज्य की स्थापना चन्द्रगुप्त मौर्य ने 2300 साल पहले की थी। चाणक्य या कौटिल्य ने चन्द्रगुप्त की सहायता की इस साम्राज्य में तथा वह चन्द्रगुप्त के मंत्री भी थे चाणक्य ने अर्थशास्त्र की रचना की है। नगरों में व्यपारी ,सरकारी अधिकारी और शिल्पकार रहा करते थे। गांव में किसान पशुपालक थे मध्य भारत के ज्यादातर इलाके जंगलो में संग्राहण और शिकार करके जीविका चलाते थे मैगास्थनीज एक राजदूत बनकर आया था जो यूनानी राजा सेल्यूकस निकेटर का राजदूत था इन की प्रसिद्ध पुस्तक है - इंडिका।",
+   "term": "The Mauryan Empire:",
+   "text": "The Mauryan empire was founded by Chandragupta Maurya more than 2,300 years ago. Chandragupta was supported by a wise man named Chanakya or Kautilya, who was also his minister. Many of Chanakya's ideas were written down in a book called the Arthashastra. Merchants, officials and craftspersons lived in cities, while farmers and herders lived in villages. In areas such as central India, there were forests where people gathered forest produce and hunted animals for food. Megasthenes was an ambassador who was sent to the court of Chandragupta by the Greek ruler of West Asia named Seleucus Nicator; his famous book is Indica.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "साम्राज्य की राजधानी",
+   "text": "Capital of the Empire",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "पाटलिपुत्र",
-    "उज्जैन",
-    "तक्षिला"
+    "Pataliputra",
+    "Ujjain",
+    "Taxila"
    ]
   },
   {
    "type": "def",
-   "term": "प्रशासन –",
-   "text": "साम्राज्य बड़ा होने के कारण अलग-अलग हिस्सों पर अलग-अलग ढंग से शासन किया जाता था ।",
+   "term": "Administration:",
+   "text": "As the empire was so large, different parts were ruled differently.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "पाटलिपुत्र –",
-   "text": "इसके आसपास के इलाकों पर सम्राट का सीधा नियंत्रण था इसका अर्थ हुआ गांव व शहरों के किसान, पशुपालक, शिल्पकार, व्यापारियों से कर इकट्ठा करने के लिए राजा अधिकारियों की नियुक्ति करता था।",
+   "term": "Pataliputra:",
+   "text": "The area around Pataliputra was under the direct control of the emperor. This meant that officials were appointed to collect taxes from farmers, herders, craftspersons and traders, who lived in villages and towns in the area.",
    "color": "green"
   },
   {
    "type": "figure",
    "svg": "art/maurya_admin.svg",
-   "caption": "मौर्य साम्राज्य की प्रशासन व्यवस्था",
+   "caption": "Administrative system of the Mauryan Empire",
    "color": "blue",
    "width": 84
   },
   {
    "type": "def",
-   "term": "तक्षशिला उज्जैन –",
-   "text": "छोटे क्षेत्रों या प्रांतों पर इन स्थानों से नियंत्रण रखा जाता था तथा कुछ हद तक पाटलिपुत्र से इन पर नियंत्रण रखा जाता था तथा इन स्थानों पर राजकुमारों को राज्यपाल बनाकर भेजा जाता था।",
+   "term": "Taxila and Ujjain:",
+   "text": "Other areas or provinces were ruled from provincial capitals such as Taxila and Ujjain. Although there was some amount of control from Pataliputra, royal princes were often sent as governors.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अन्य इलाकों में सिर्फ नदियों और मार्गों पर नियंत्रण रखा जाता था तथा वहां से उन्हें संसाधन भेंट के रूप में मिलते थे उदाहरण के लिए उत्तर-पश्चिम से कंबल।, दक्षिण भारत से सोना कीमती पत्थर।"
+   "text": "In other vast areas, the Mauryas tried to control roads and rivers, and collected whatever resources were available as tax and tribute. For example, the north-west was important for blankets, and south India for its gold and precious stones."
   },
   {
    "type": "def",
-   "term": "अशोक सम्राट :-",
-   "text": "अशोक मौर्य वंश के सबसे प्रसिद्ध शासक थे। वह ऐसे शासक थे जिन्होंने अभिलेखों द्वारा जनता तक अपने संदेश पहुँचाने की कोशिश की अशोक के ज़्यादातर अभिलेख प्राकृत भाषा और ब्रह्मी लिपि में हैं।",
+   "term": "Emperor Ashoka:",
+   "text": "Ashoka was the most famous Mauryan ruler. He was the first ruler who tried to take his message to the people through inscriptions. Most of Ashoka's inscriptions were in Prakrit and were written in the Brahmi script.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अशोक का कलिंग युद्ध :-",
-   "text": "कलिंग तटवर्ती उड़ीसा का प्राचीन नाम है। अशोक ने कलिंग को जीतने के लिए एक युद्ध लड़ा। लेकिन युद्धजनित हिंसा और खून-खराबा देखकर उन्हें युद्ध से वितृष्णा हो गई। उन्होंने निर्णय किया कि वे भविष्य में कभी युद्ध नहीं करेंगे।",
+   "term": "Ashoka's war in Kalinga:",
+   "text": "Kalinga is the ancient name of coastal Orissa. Ashoka fought a war to conquer Kalinga. However, he was so horrified when he saw the violence and bloodshed that he decided not to fight any more wars.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अशोक का धम्म क्या था :-",
-   "text": "अशोक के धम्म में किसी देवता की पूजा अथवा किसी कर्मकांड की आवश्यकता नहीं थी उन्हें लगता था कि जैसे पिता अपने बच्चों को अच्छे व्यवहार की शिक्षा देते है वैसे ही यह उनका कर्तव्य था की अपनी प्रजा को निर्देश दें। वे बुध के उपदेशों से भी प्रेरित हुए थे। अशोक ने धम्म के विचरों को प्रसारित करने के लिए सीरिया , मिस्र , ग्रीस तथा श्रीलंका में भी दूत भेजे।",
+   "term": "What was Ashoka's dhamma:",
+   "text": "Ashoka's dhamma did not involve worship of a god, or performance of a sacrifice. He felt that just as a father tries to teach his children, he had a duty to instruct his subjects. He was also inspired by the teachings of the Buddha. Ashoka sent messengers to spread ideas about dhamma to other lands, such as Syria, Egypt, Greece and Sri Lanka.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/kalinga_dhamma.svg",
-   "caption": "कलिंग युद्ध से अशोक के धम्म तक",
+   "caption": "From the Kalinga War to Ashoka's Dhamma",
    "color": "green",
    "width": 84
   },
@@ -83,15 +83,15 @@
    "items": [
     {
      "icon": "ashoka_pillar",
-     "label": "अशोक स्तंभ"
+     "label": "Ashoka Pillar"
     },
     {
      "icon": "arthashastra_book",
-     "label": "चाणक्य अर्थशास्त्र"
+     "label": "Chanakya's Arthashastra"
     },
     {
      "icon": "dharma_wheel",
-     "label": "धम्म चक्र"
+     "label": "Dhamma Chakra"
     }
    ]
   }

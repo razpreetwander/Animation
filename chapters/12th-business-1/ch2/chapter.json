@@ -1,210 +1,210 @@
 {
- "title": "(भाग-1) पाठ-2 प्रबंध केके सिद्धांत",
+ "title": "(Part-1) Chapter 2 – Principles of Management",
  "subtitle": "BUSINESS STUDIES I · GRADE 12 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "प्रबंध के सिद्धांत आधारभूत सत्य का कथन होते हैं जो प्रबन्धकीय निर्णयों एवं कार्यो का मार्गदर्शन करते हैं। ये उन घटनाओं के अवलोकन एवं विश्लेषण के आधार पर बनाए है जिनका प्रबन्धकों द्वारा वास्तविक कार्य व्यवहार में सामना किया जाता है। ये महज व्यवहारों से सम्बन्धित होते है अतः ये विज्ञान के सिद्धान्तों से भिन्न होते है। ये प्रबन्ध तकनीकों से भी भिन्न होते है। जहाँ तकनीकें कार्य करने के तरीकों से सम्बन्धित है वहीं सिद्धान्त कार्यों हेतु मार्गदर्शन करते है तथा निर्णयों में सहायक होते है।"
+   "text": "Principles of management are statements of fundamental truth that guide managerial decisions and actions. They are formulated on the basis of observation and analysis of events faced by managers in actual work practice. They relate merely to human behaviour; hence, they differ from the principles of science. They also differ from management techniques: while techniques relate to methods of doing work, principles provide guidance for actions and assist in decision-making."
   },
   {
    "type": "heading",
-   "text": "प्रबंध केके सिद्धांतों की प्रकृति",
+   "text": "Nature of Principles of Management",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-1) पाठ-2 प्रबंध केके सिद्धांत",
+   "caption": "(Part-1) Chapter 2 – Principles of Management",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सार्व प्रयुक्तः- सार्वभौमिक होते है क्योंकि इन्हें सभी प्रकार के संगठनो में प्रयोग किया जाता है।",
-    "2. सामान्य मार्गदर्शन:- ये कार्य करने के लिए दिशा निर्देश होते है परंतु ये पूर्वनिर्मित समाधान नहीं बताते है क्योंकि वास्तविक व्यावसायिक स्थितियाँ जटिल एवं गत्यात्मक होती है।",
-    "3. व्यवहार एवं शोध द्वारा निर्मित:- ये सिद्धांत अनुभवों एवं तथ्यों के अवलोकन के आधार पर विकसित किए जाते है।",
-    "4. लोचशील:- ये लोचशील होते है जिन्हें परिस्थितियों के अनुरूप संशोधित करके प्रयोग किया जा सकता है क्योंकि यह कठोर एवं दृढ़ नहीं होते।",
-    "5. मुख्यतः व्यावहारिक:- इनकी प्रकृति मुख्य रूप से व्यावहारिक होती है क्योंकि इनका उद्देश्य प्राणियों के जटिल व्यवहार को प्रभावित करना होता है।",
-    "6. कारण एवं परिणाम का संबंध:- इनके द्वारा कारण एवं प्रभाव में संबंध स्थापित किया जाता है तथा ये निर्णयों के परिणामों को बताते है।"
+    "1. Universal applicability: They are universal because they are used in all types of organisations.",
+    "2. General guidelines: These are guidelines to action, but they do not provide readymade solutions because real business situations are complex and dynamic.",
+    "3. Formed by practice and experimentation: These principles are developed on the basis of experience and observation of facts.",
+    "4. Flexible: They are flexible and can be modified and applied according to circumstances, as they are not rigid or absolute.",
+    "5. Mainly behavioural: Their nature is mainly behavioural because their objective is to influence the complex behaviour of human beings.",
+    "6. Cause and effect relationship: They establish a relationship between cause and effect and indicate the outcomes of decisions."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रबंध केके सिद्धांतों का महत्त्व",
+   "text": "Significance of Principles of Management",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. प्रबंधकों को वास्तविकता का उपयोगी सूक्ष्म ज्ञान प्रदान करना:- प्रबंध के सिद्धांत विवेकपूर्ण तरीके से प्रबन्धकीय निर्णय लेने एवं इनका क्रियान्वयन करने में मार्गदर्शन करते है, यह प्रबन्धकों को अंतदृष्टि प्रदान कर, समस्याओं को समझने को सहायता करते है तथा प्रबन्धकीय कार्यक्षमता को बढ़ाते है।",
-    "2. संसाधनों का अनुकूलतम उपयोग:- प्रबंध के सिद्धांत मानवीय एवं भौतिक संसाधनों में समन्वय प्रदान करते हुए इनका अनुकूलतम उपयोग संभव बनाते है।",
-    "3. वैज्ञानिक निर्णय:- प्रबंधकीय सिद्धांतों पर आधारित निर्णय वास्तविक संतुलित एवं समुचित होते है।",
-    "4. परिवर्तनशील वातावरण की आवश्यकताओं को संतुष्ट करना:- प्रबंधकीय सिद्धांत प्रभावपूर्ण नेतृत्व द्वारा तकनीकी परिवर्तनों को अपनाने में सहायक होते है।",
-    "5. सामाजिक उत्तरदायित्वों को पूरा करना:- प्रबन्ध के सिद्धांतों व्यावसायिक उद्देश्य के साथ-साथ सामाजिक"
+    "1. Providing managers with useful insights into reality: Principles of management guide managers in taking and implementing managerial decisions judiciously; they provide insights to managers, help in understanding problems, and enhance managerial efficiency.",
+    "2. Optimum utilisation of resources: Principles of management make possible the optimum utilisation of human and physical resources by providing coordination among them.",
+    "3. Scientific decisions: Decisions based on managerial principles are realistic, balanced, and sound.",
+    "4. Meeting changing environment requirements: Managerial principles help in adopting technological changes through effective leadership.",
+    "5. Fulfilling social responsibilities: Principles of management, along with business objectives, guide in fulfilling social"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तरदायित्वो को पूरा करने मार्गदर्शन करते है। उदारण के लिए, समानता एवं कर्मचारियों के पारिश्रमिक का सिद्धांत।"
+   "text": "responsibilities. For example, the principles of equity and remuneration of employees."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "6. प्रबन्धकीय प्रशिक्षण, शिक्षा, शोध:- प्रंबंध के सिद्धांत प्रबंधकीय अध्ययन में अनुसंधान और विकास करने के लिए आधार के रूप में कार्य करते है।"
+    "6. Management training, education, and research: Principles of management serve as a basis for conducting research and development in management studies."
    ]
   },
   {
    "type": "text",
-   "text": "फेयोल केके प्रबंध केके सिद्धांत: -"
+   "text": "Fayol's Principles of Management:"
   },
   {
    "type": "def",
-   "term": "फेयोल की पृष्ठभूमि",
-   "text": "- हेनरी फेयोल (1841-1925) ने खान इंजीनियरिंग की डिग्री प्राप्त कर एक कोयला खान कम्पनी में इंजीनियर के रूप में कार्य आरम्भ किया। 1888 में वे मुख्य कार्यपालक के पद पर पहुँच गए। उस समय कंपनी दिवालियापन की स्थिति में थी, उन्होंने चुनौती स्वीकार की और प्रबंधकीय तकनीकों को लागू कर, शक्तिशाली वित्तीय पृष्ठभूमि प्रदान की। निम्न योगदानों के कारण, उन्हें साधारण प्रबंध का जनक माना जाता है।",
+   "term": "Fayol's Background",
+   "text": "- Henri Fayol (1841–1925) obtained a degree in mining engineering and started working as an engineer in a coal mining company. In 1888, he reached the position of Chief Executive. At that time, the company was on the verge of bankruptcy; he accepted the challenge and, by applying managerial techniques, provided a strong financial foundation. Due to his contributions, he is regarded as the Father of General Management.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कार्य का विभाजन:- कार्य को छोटे-छोटे भागों में बाटँकर व्यक्तियों को उनकी योग्यता, क्षमता एवं अनुभवों के आधार पर दिया जाता है। बार-बार एक ही कार्य को करने से कर्मचारी उसमें विशिष्टता प्राप्त कर लेता है, परिणामस्वरूप उसकी कार्यक्षमता एवं कुशलता बढ़ती है।",
-    "2. अधिकार एवं उत्तरदायित्व: अधिकार एवं उत्तरदायित्व सह-सम्बन्धित है। अधिकार का आशय निर्णय लेने की शक्ति से है तथा उत्तरदायित्व का आशय कार्य के सम्बन्ध में दायित्व से है। अधिकार एवं उत्तरदायित्व के बीच संतुलन का सामंजस्य होना चाहिए। उत्तरदायित्व के बिना अधिकार नकारात्मक परिणाम ला सकता है तथा अधिकार के बिना उत्तरदायित्व से श्रमिक कार्य नहीं कर सकता।",
-    "3. अनुशासन:- अधीनस्थों द्वारा संगठन के साधारण नियमों के पालन करने को अनुशासन कहते है अनुशासन के लिए सभी स्तरों पर अच्छे पर्यवेक्षकों, उचित एवं स्पष्ट नियमों एवं दण्ड के उचित उपयोग की आवश्यकता होती है।",
-    "4. आदेश की एकता:- इस सिद्धांत के अनुसार अधीनस्थ को केवल एक वरिष्ठ से आदेश प्राप्त होने चाहिए तथा उसी के प्रति उसे जवाब देय होना चाहिए। उससे उत्तरदायित्व निर्धारण में भी सहायता मिलता है।",
-    "5. निर्देश की एकता:- यह सिद्धांत कार्य की एकता तथा समन्वय को सुनिश्चित करता है। इसके अनुसार समान गतिविधियों को एक ही समूह में रखना चाहिए तथा उनके कार्य की एक ही योजना होनी चाहिए।",
-    "6. सामूहिक हित सेसे व्यक्तिगत हित का महत्त्व होना:- व्यावसायिक उद्यम व्यक्तिगत कर्मचारियों से अधिक महत्त्वपूर्ण होता है इसलिए व्यावसायिक संगठन के हित को व्यक्तियों के निजी हितो में ऊपर माना जाना चाहिए।",
-    "7. कर्मचारियों का परिश्रमिक:- इस सिद्धांत के अनुसार कर्मचारियों को उचित वेतन दिया जाना चाहिए जो उन्हें कम से कम एक उपयुक्त रहन-सहन का स्तर उपलब्ध करा सके।",
-    "8. केन्द्रीयकरण एवं विकेन्द्रीकरण:- केन्द्रीयकरण के अन्तर्गत सभी महत्त्वपूर्ण निर्णय उच्च प्रबंधकों द्वारा किए जाते है जबकि विकेंद्रीकरण के अंतर्गत निर्णय लेने का अधिकार निम्न स्तर तक फैला होता है। इनके बीच उचित संतुलन होना चाहिए क्योंकि कोई भी संगठन पूर्णतया कन्द्रीकृत या विकेन्द्रीकत नहीं हो सकता।",
-    "9. सोपान श्रृंखला:- यह प्राधिकार की रेखा है जो आदेश की श्रृंखला तथा संदेशवाहन की श्रृंखला के रूप में कार्य करती है। उच्च स्तर से दिये गये निर्देश तथा आदेश मध्य स्तर के माध्यम से निम्न स्तर पर पहुँचते है। इस श्रृंखला का उपयोग करने से संगठन में आदेश की एकता आती है तथा दोहरे आदेशों के भ्रम से छुटकारा मिलता है इस श्रृंखला का उल्लंघन नहीं करना चाहिए परन्तु आवश्यकता पड़ने पर एक स्तर पर कार्यरत कर्मचारी समतल पट्टी के द्वारा संपर्क कर सकते है।",
-    "10. उचित व्यवस्था:- सही व्यक्ति को सही कार्य पर लगाना चाहिए तथा सही वस्तु को सही स्थान पर रखा जाना चाहिए।",
-    "11. समता:- कर्मचारियों के साथ न्याय, उदारता, मैत्रीपूर्ण एवं समानता का व्यवहार करना चाहिए जिससे इनका अधिकतर योगदान प्राप्त हो सके। प्रबंधकों को कर्मचारियों के साथ जाति, धर्म या लिंक के आधार पर भेद नही करना चाहिए।",
-    "12. कर्मचारियों केके कार्यकाल में स्थायित्व:- इस सिद्धांत के अनुसार कर्मचारियों के कार्यकाल में स्थायित्व होना चाहिए। उन्हें बार-बार पद से नहीं हटाया जाना चाहिए तथा उन्हें कार्य की सुरक्षा का विश्वास दिलाया जाना चाहिए ताकि उनका अधिकतम योगदान मिल सके।",
-    "13. पहल:- पहल का आशय कोई कार्य किये जाने की आज्ञा लेने से पूर्व कुछ करने से लगाया जाता है कर्मचारियों को सभी स्तरों पर सम्बन्धित कार्य के बारे में पहल करने की अनुमति होनी चाहिए। इससे वे प्रेरित एवं संतुष्ट होते है।",
-    "14. सहयोग की भावना:- इसका आशय सामूहिक प्रयासों में तालमेल तथा परस्पर समझदारी से है इससे कर्मचारियों में सुदूढ़ता आती है। इसे उचित संदेशवाहन एवं समन्वय से प्राप्त किया जा सकता है।"
+    "1. Division of work: Work is divided into small parts and assigned to individuals on the basis of their qualification, capability, and experience. By doing the same work repeatedly, an employee attains specialisation in it, and consequently their efficiency and skill increase.",
+    "2. Authority and responsibility: Authority and responsibility are correlated. Authority means the power to make decisions, and responsibility means the obligation regarding the task. There should be a balance and harmony between authority and responsibility. Authority without responsibility may yield negative results, and responsibility without authority prevents a worker from performing the task.",
+    "3. Discipline: Obedience to the general rules of the organisation by subordinates is called discipline. Discipline requires good supervisors at all levels, clear and fair rules, and proper application of penalties.",
+    "4. Unity of command: According to this principle, a subordinate should receive orders from only one superior and be accountable to that superior alone. It also helps in fixing responsibility.",
+    "5. Unity of direction: This principle ensures unity of action and coordination. According to it, similar activities should be placed in one group and there should be a single plan of action for them.",
+    "6. Subordination of individual interest to general interest: A business enterprise is more important than individual employees; therefore, the interest of the business organisation should be considered above the personal interests of individuals.",
+    "7. Remuneration of employees: According to this principle, employees should be paid fair wages that can provide them with at least a reasonable standard of living.",
+    "8. Centralisation and decentralisation: Under centralisation, all important decisions are made by top managers, whereas under decentralisation, decision-making authority extends down to the lower levels. There should be an appropriate balance between them, because no organisation can be completely centralised or completely decentralised.",
+    "9. Scalar chain: It is the line of authority that acts as a chain of command and a chain of communication. Instructions and orders given from the top level reach the lower level through the middle level. Using this chain brings unity of command in the organisation and eliminates the confusion of dual orders. This chain should not be violated; however, when necessary, employees working at the same level may communicate through a gang plank.",
+    "10. Order: The right person should be placed on the right job, and the right thing should be placed at the right place.",
+    "11. Equity: Employees should be treated with justice, kindness, friendliness, and equality so that their maximum contribution can be obtained. Managers should not discriminate against employees on the basis of caste, religion, or gender.",
+    "12. Stability of tenure of personnel: According to this principle, there should be stability of tenure of the employees. They should not be removed from their positions frequently, and they should be given a sense of job security so that they can give their maximum contribution.",
+    "13. Initiative: Initiative means taking the first step to do something self-motivated before asking for permission. Employees at all levels should be allowed to take initiative regarding their related work. This motivates and satisfies them.",
+    "14. Espirit de Corps: This refers to harmony in collective efforts and mutual understanding, which brings strength to employees. This can be achieved through proper communication and coordination."
    ]
   },
   {
    "type": "heading",
-   "text": "टेलर का वैज्ञानिक प्रबंध",
+   "text": "Taylor's Scientific Management",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "एफ. डब्लू टेलर (1856-1915) मिडवेल स्टील वर्क्स में कम समय में ही एक मशीनमैन से मुख्य अभियन्ता के पद तक पहुँचे (1878-1884)। उन्होंने यह जाना कि कर्मचारी अपनी क्षमता से कम कार्य कर रहे है तथा दोनों पक्षों प्रबंधकों एवं श्रमिकों की एक-दूसरे के प्रति नकारात्मक सोच है। इसलिए विभिन्न प्रयोगों के आधार पर उन्होंने \"वैज्ञानिक प्रबंध\" को विकसित किया। उन्होंने अंगूठे के नियम को अपनाने के बजाय वैज्ञानिक एवं व्यवस्थित नियमों पर बल दिया। इसलिए उन्हें \"वैज्ञानिक प्रबंध का जनक\" माना जाता है।"
+   "text": "F.W. Taylor (1856–1915) progressed from a machine operator to chief engineer in a short time at Midvale Steel Works (1878–1884). He observed that employees were working below their capacity and that both parties, managers and workers, had a negative mindset towards each other. Therefore, based on various experiments, he developed \"Scientific Management\". Instead of adopting the rule of thumb, he emphasized scientific and systematic rules. Therefore, he is considered the \"Father of Scientific Management\"."
   },
   {
    "type": "text",
-   "text": "वैज्ञानिक प्रबन्ध ठीक से यह जानने की कला है की आप अपने कर्मचारियों से क्या करवाना चाहते है तथा कैसे कार्य को सार्वत्तिम एवं न्यूनतम लागत पर करते है। वैज्ञानिक प्रबंध का शाब्दिक अर्थ प्रबंध को वैज्ञानिक ढंग से करना है। अर्थात प्रबंध की रूणिवादी विचारधाराओं को छोड़कर आधुनिक वैज्ञानिक विचारधाराओ का प्रयोग करना ही वैज्ञानिक प्रबंध है।"
+   "text": "Scientific management is the art of knowing exactly what you want your employees to do and seeing that they do it in the best and cheapest way. The literal meaning of scientific management is performing management in a scientific manner. That is, discarding the conservative ideologies of management and applying modern scientific ideologies is scientific management."
   },
   {
    "type": "heading",
-   "text": "वैज्ञानिक प्रबंध केके सिद्धांतः",
+   "text": "Principles of Scientific Management:",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. विज्ञान न कि अंगूठा टेक शासन:- इस सिद्धांत के अनुसार निर्णय तथ्यों पर आधारित होने चाहिए न कि अंगूठा टेक नियमों पर अर्थात्‌ संगठन में किये जाने वाले प्रत्येक कार्य, वैज्ञानिक जाँच पर आधारित होना चाहिए न कि अंतदृष्टि व निजी विचार पर।",
-    "2. सहयोग न कि टकराव:- इस सिद्धांत के अनुसार प्रबन्ध एवं श्रमिकों में विश्वास एवं समझदारी होनी चाहिए। उन्हें एक-दूसरे के प्रति सकारात्मक सोच विकसित करनी चाहिए जिससे वे एक टीम के रूप में कार्य कर सके।",
-    "3. मानसिक क्रांति- इसके द्वारा श्रमिकों व प्रबंधकों को एक-दूसरे के प्रति सोच को बदलने पर जोर दिया गया है। जिसे संगठन में परस्पर विश्वास की भावना उत्पन्न हो सके तथा उत्पादन को बढ़ाया जा सके। दोनों पक्षों को लाभ के बंटवारे की अपेक्षा लाभ में वृद्धि की बात सोचनी चाहिए।",
-    "4. सहयोग न कि व्यक्तिवाद:- यह सिद्धांत मधुरता, न कि विवाद का संशोधित रूप है। इसके अनुसार संगठन में श्रमिकों एवं प्रबंधकों के बीच सहयोग होना चाहिए जिससे कार्य को सरलता से किया जा सके।",
-    "5. अधिकतम्‌ कार्यक्षमता एवं श्रमिकों का विकास:- टेलर ने अनुसार श्रमिकों का चयन कार्य की आवश्यकता के अनुसार, क्षमता एवं योग्यता को ध्यान में रखकर किया जाना चाहिए तथा उनकी कार्यक्षमता एवं कुशलता बढ़ाने हेतु उन्हें उचित प्रशिक्षण दिया जाना चाहिए। इससे कम्पनी एवं श्रमिकों की खुशहाली बढ़ेगी।"
+    "1. Science, not Rule of Thumb: According to this principle, decisions should be based on facts rather than rule-of-thumb rules, meaning every work done in the organization should be based on scientific investigation rather than intuition and personal judgment.",
+    "2. Harmony, not Discord: According to this principle, there should be trust and understanding between management and workers. They should develop a positive mindset towards each other so that they can work as a team.",
+    "3. Mental Revolution: This emphasizes changing the mindset of workers and managers towards each other, so that a spirit of mutual trust can be generated in the organization and production can be increased. Both parties should think about increasing profits rather than sharing profits.",
+    "4. Cooperation, not Individualism: This is an extension of the principle of harmony, not discord. According to this, there should be cooperation between workers and managers in the organization so that work can be done smoothly.",
+    "5. Maximum Efficiency and Development of Workers: According to Taylor, the selection of workers should be done according to job requirements, keeping capacity and qualifications in mind, and they should be given proper training to increase their efficiency and skill. This will increase the prosperity of the company and the workers."
    ]
   },
   {
    "type": "heading",
-   "text": "वैज्ञानिक प्रबंध की तकनीकें",
+   "text": "Techniques of Scientific Management",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. क्रियात्मक फौरमैनशिप:- इसका उद्देश्य विशेषज्ञ फोरमैन नियुक्त करके श्रमिकों के पर्यवेक्षण की गुणवत्ता बढ़ाता है। उनके अनुसार नियोजन को निष्पादन से अलग रखना चाहिए तथा नियन्त्रण हेतु आठ फोरमैन होने चाहिए। जिनमें से चार नियोजन विभाग तथा चार उत्पादन विभाग के अधीन होने चाहिए। इन सभी के द्वारा प्रत्येक श्रमिक का पर्यवेक्षण करना चाहिए जिससे श्रमिकों के कार्य की गुणवत्ता बढ़ सके।"
+    "1. Functional Foremanship: Its objective is to improve the quality of supervision of workers by appointing expert foremen. According to him, planning should be separated from execution, and there should be eight foremen for control, four under the planning department and four under the production department. All of them should supervise each worker so that the quality of work can be improved."
    ]
   },
   {
    "type": "heading",
-   "text": "कारखाना प्रबंधक",
+   "text": "Factory Manager",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "नियोजन अधकारीउपादनअधकारी"
+   "text": "Planning In-charge / Production In-charge"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. निर्देश कार्ड क्लर्क 1. गति नायक",
-    "2. मार्ग / कार्यक्रम म क्लर्क 2. टोली नायक",
-    "3. समय एवं लागत क्लर्क 3. मरम्मत नायक",
-    "4. अनुशासक 4. निरीक्षण \\मिक/"
+    "1. Instruction Card Clerk \n 1. Speed Boss",
+    "2. Route Clerk \n 2. Gang Boss",
+    "3. Time and Cost Clerk \n 3. Repair Boss",
+    "4. Disciplinarian \n 4. Inspector"
    ]
   },
   {
    "type": "heading",
-   "text": "नियोजन विभाग",
+   "text": "Planning Department",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. निर्देश कार्ड क्लर्क:- कार्य के साधारण अनुदेशों को देने के लिए उत्तरदायी है।",
-    "2. कार्यक्रम म / मार्ग क्लर्क:- कार्य को करने के लिए चरणों के क्रम को निश्चित करता है।",
-    "3. समय एवम लागत क्लर्क:- कार्य के समय तथा लागत को निर्धारित करता है।",
-    "4. अनुशासक:- व्यवस्थित और क्रमबद्ध ढंग से कार्य के निष्पादन के लिए उत्तरदायी है।"
+    "1. Instruction Card Clerk: Responsible for issuing general instructions for work.",
+    "2. Route Clerk: Determines the sequence of steps to perform the work.",
+    "3. Time and Cost Clerk: Determines the time and cost of the work.",
+    "4. Disciplinarian: Responsible for orderly and systematic execution of work."
    ]
   },
   {
    "type": "heading",
-   "text": "1. उत्पादन विभाग",
+   "text": "Production Department",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. गति नायक:- कार्य के समय पर पूरा होने को सुनिश्चित करता है।",
-    "2. टोली नायक:- सभी मशीनों, उपकरणों और दूसरे संसाधनों की व्यवस्था करता है।",
-    "3. मरम्मत नायक:- मशीनों एवं उपकरणों को कार्य करने की स्थिति में रखता।",
-    "4. निरीक्षक:- उत्पादन के गुणवत्ता नियन्त्रण का निरिक्षण करता है।",
-    "2. कार्य का मानकीकरण एवं सरलीकरण:- कार्य के मानकीकरण का आशय मानक उपकरणों, विधियाँ, प्रक्रियाओ को अपनाने तथा आकार, प्रकार, गुण, वचन, मापों आदि को निर्धारित करने से है। इससे संसाधनो की बर्बादी कम होती है तथा कार्य की गुणवत्ता बढ़ती है। कार्य को उत्पाद की अनावश्यक विविधताओं को समाप्त करके सरल बनाया जा सकता है।",
-    "3. विधि अध्ययन:- यह एक कार्य को करने की विधियों से सम्बन्धित होता है। इसके अन्तर्गत उत्पादन की सम्पूर्ण प्रक्रिया का अध्ययन किया जाता है जिससे कार्य को करने की सर्वोत्तम विधि का पता लगाया का सके।",
-    "4. गति अध्ययन:- इसके अंतर्गत श्रमिकों की गतिविधियों का अध्ययन किया जाता है ताकि अनावश्यक गतियों को कम करके समय की बर्बादी रूप जाए तथा कार्यक्षमता एवं उत्पादकता बढ़े।",
-    "5. समय अध्यय:- यह तकनीक कार्य को करने में लगने वाले मानक समय का निर्धारण करती है। इसका उद्देश्य-श्रम लागत का अनुमान लगाना, वांछित श्रमिकों की संख्या का निर्धारण करना एवं उपयुक्त प्रेरणा योजना का निर्धारण करना है।",
-    "6. थकन अध्ययन:- इससे यह तय किया जाता है कि मध्यान्तर कितनी बार एवं कितने समय के लिए हो ताकि कर्मचारी उचित प्रकार से कार्य कर सके।",
-    "7. विभेदात्मक कार्य मजदूरी प्रणाली:- यह मजदूरी भुगतान की ऐसी विधि है जिसमे श्रमिकों को उनकी कार्यक्षमता के अनुसार भुगतान किया जाता है। मानक स्तर तक या अधिक कार्य करने वाले श्रमिकों को अधिक तथा मानक स्तर से कार्य करने वाले श्रमिकों को कम पारिश्रमिक मिलता है।"
+    "1. Speed Boss: Ensures timely completion of work.",
+    "2. Gang Boss: Arranges all machines, tools, and other resources.",
+    "3. Repair Boss: Keeps machines and equipment in working condition.",
+    "4. Inspector: Inspects the quality control of production.",
+    "2. Standardization and Simplification of Work: Standardization of work refers to adopting standard equipment, methods, and processes, and determining size, type, quality, weight, measurements, etc. This reduces resource wastage and increases work quality. Work can be simplified by eliminating unnecessary product varieties.",
+    "3. Method Study: This relates to the methods of performing a task. Under this, the entire production process is studied to find out the best method of performing the task.",
+    "4. Motion Study: Under this, the movements of workers are studied so that unnecessary motions can be minimized to prevent time wastage and increase efficiency and productivity.",
+    "5. Time Study: This technique determines the standard time taken to perform a task. Its objective is to estimate labor cost, determine the required number of workers, and formulate suitable incentive schemes.",
+    "6. Fatigue Study: This determines how often and for how long rest intervals should be so that employees can work properly.",
+    "7. Differential Piece Wage System: This is a method of wage payment in which workers are paid according to their efficiency. Workers producing up to or more than the standard level get higher remuneration, while workers producing below the standard level get lower remuneration."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- मानक कार्य 10 इकाइयाँ, मजदूरी दर रु. 50/- प्रति इकाई जो 10 या ज्यादा इकाईयों का उत्पादन करे तथा रु. 40/- प्रति इकाई जो 10 से कम इकाइयों का उत्पादन करें। श्रमिक A ने 11 इकाइयों का उत्पादन किया, उसे 550 रु,. मजदूरी प्राप्त होगी। (11 50) श्रमिक B ने 9 इकाइयों का उत्पादन किया, उसे 360 रु. मजदूरी प्राप्त होगी। (9 40) परिणामस्वरूप अकुशल मजदूर भी अधिक कार्य के लिए अभिप्रेरित होंगे।"
+   "text": "Example: Standard output is 10 units, wage rate is Rs. 50/- per unit for those producing 10 or more units, and Rs. 40/- per unit for those producing less than 10 units. Worker A produced 11 units, so wages received will be Rs. 550 (11 × 50). Worker B produced 9 units, so wages received will be Rs. 360 (9 × 40). Consequently, inefficient workers will also be motivated to work harder."
   },
   {
    "type": "heading",
-   "text": "टेलर तथा फेयॅाल केके योगदान का तुलनात्मक अध्ययन",
+   "text": "Comparative Study of Contributions of Taylor and Fayol",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "(Comparative Study of Contribution of Taylor and Fayol) टेलर तथा फेयॅाल के सिद्धांत एक दूसरे के पूरक है जैसे-"
+   "text": "(Comparative Study of Contribution of Taylor and Fayol) Taylor's and Fayol's principles are complementary to each other, such as:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. दोनों ही प्रत्येक कार्य के व्यावहारिक पक्ष पर बल देते है।",
-    "2. दोनों प्रबन्ध तथा श्रमिकों के बीच अच्छे संबंधों पर बल देते है।",
-    "3. दोनों के सिद्धांतों का मुख्य उद्देश्य कुशलता को अधिकतम करना है।",
-    "4. दोनों व्यक्तिगत हित की बजाय संगठनात्मक हित को अधिक महत्त्व देते है। टेलर तथा फेयॅाल केके सिद्धांतों में कुछ मतभेद भी हैहै, जैसे- आधार टेलर (Taylor) फेयॅाल (Fayol)"
+    "1. Both emphasize the practical aspect of every work.",
+    "2. Both emphasize good relations between management and workers.",
+    "3. The main objective of both principles is to maximize efficiency.",
+    "4. Both give more importance to organizational interest than individual interest. There are also some differences between Taylor's and Fayol's principles, such as: Basis | Taylor | Fayol"
    ]
   },
   {
@@ -215,39 +215,39 @@
    "type": "list",
    "color": "red",
    "items": [
-    "1. संदर्भ टेलर ने अपने सिद्धांत तथा तकनीकें निम्न स्तर फेयॅाल के सिद्धांत उच्च स्तर को ध्यान में रखकर बनाए को ध्यान में रखकर दिए। जाते है।",
-    "2. केन्द्र टेलर ने श्रमिकों की उत्पादकता को बढ़ाने पर फेयॅाल ने संगठन के कुछ प्रशासन पर ध्यान केन्द्रित ध्यान केन्द्रित किया।",
-    "3. आदेश टेलर ने इस सिद्धांत का अनुसरण नही किया की एकता और कार्यात्मक फोरमैनशिप पर बल दिया। फेयॅाल के सिद्दांत का अनुसरण किया।",
-    "4. लागू टेलर की तकनीकें हम लोचशील होती है तथा फेयॅाल के सिद्धांत अधिक लोचशील होते है तथा ये होना इन्हें विशेष स्थितियों में लागू किया जाता है। सार्वभौमिक रूप से लागू होते है।",
-    "5. टेलर एक वैज्ञानिक थे और इन्हें वैज्ञानिक प्रबन्ध फेयॅाल एक पेशेवर थे तथा इन्हें सामान्य प्रबंध के व्यक्तित्व के जन्मदाता के रूप में जाना जाता है। जन्मदाता के रूप में जाना जाता है।",
+    "1. Perspective: Taylor developed his principles and techniques keeping the lower level in mind, whereas Fayol's principles are given keeping the higher level in mind.",
+    "2. Focus: Taylor focused on increasing workers' productivity, whereas Fayol focused on overall administration of the organization.",
+    "3. Unity of Command: Taylor did not follow this principle and emphasized functional foremanship, whereas Fayol strictly followed the principle of unity of command.",
+    "4. Applicability: Taylor's techniques are less flexible and applied in special situations, whereas Fayol's principles are more flexible and universally applicable.",
+    "5. Personality: Taylor was a scientist and is known as the father of scientific management, whereas Fayol was a practitioner/professional and is known as the father of general management.",
     "6."
    ]
   },
   {
    "type": "heading",
-   "text": "मानवत",
+   "text": "Human Element",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "तत्व टेलर ने मानव तत्व की तुलना में उत्पादन में कि फेयॅाल ने समता, पहल-क्षमता तथा कार्यकाल [कं में कि वृद्धि को अधिक महत्त्व दिया। स्थायित्व जैसे सिद्धांतों सिद्धांतों में मे मानव तत्व को महत्त्व दिया।"
+   "text": "Taylor gave more importance to increase in production compared to the human element, whereas Fayol gave importance to the human element through principles like equity, initiative, and stability of tenure."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "7. वर्णन टेलर के योगदान को वैज्ञानिक प्रबंध के रूप में फेयॅाल के योगदान को प्रशासन की सामान्य विचारधारा व्यक्त किया गया है। के रूप में व्यक्त किया गया है।",
-    "8. रचना का फेयॅाल के सिद्धांत सिद्धांत निजी अनुभवों अनुभवों पर आधारित है।"
+    "7. Expression: Taylor's contribution is expressed as scientific management, whereas Fayol's contribution is expressed as general theory of administration.",
+    "8. Basis of Creation: Fayol's principles are based on personal experiences."
    ]
   },
   {
    "type": "heading",
-   "text": "आधार",
+   "text": "Basis",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "टेलर का र्य विभिन्न अवलोकनों तथा परी पर आधारित है।"
+   "text": "Taylor's work is based on various observations and experiments."
   },
   {
    "type": "icons",
@@ -255,19 +255,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रबंध केके सिद्"
+     "label": "Principles of Management"
     },
     {
      "icon": "ic_2",
-     "label": "प्रबंध केके सिद्"
+     "label": "Principles of Management"
     },
     {
      "icon": "ic_3",
-     "label": "टेलर का वैज्ञानि"
+     "label": "Taylor's Scientific Management"
     },
     {
      "icon": "ic_4",
-     "label": "वैज्ञानिक प्रबंध"
+     "label": "Business Environment"
     }
    ]
   }

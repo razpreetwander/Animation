@@ -1,114 +1,114 @@
 {
- "title": "पाठ - 8 स्थानीय शासन",
- "subtitle": "BHARAT KA SAMVIDHAN · GRADE 11 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 8 - Local Governments",
+ "subtitle": "INDIAN CONSTITUTION AT WORK · GRADE 11 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 8 स्थानीय शासन",
+   "caption": "Chapter 8 - Local Governments",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "स्थानीय शासन",
-   "text": "गांव और जिला स्तर के शासन को स्थानीय शासन कहते है। यह आम आदमी का सबसे नजदीक का शासन है। इसमें जनता की प्रतिदिन की समस्याओं का समाधान बहुत तेजी से तथा कम खर्च में हो जाता है। लोकतंत्र का अर्थ है सार्थक भागीदारी तथा जवाबदेही। जीवंत और मजबूत स्थानीय शासन सक्रिय भागीदारी और उद्देश्यपूर्ण जवाबदेही को सुनिश्चित करता है। जो काम स्थानीय स्तर पर किए जा सकते हैं वे काम स्थानीय लोगों तथा उनके प्रतिनिधियों के हाथ में रहने चाहिए। आम जनता राज्य, सरकार या केन्द्र सरकार से कहीं ज्यादा स्थानीय शासन से परिचित होती है।",
+   "term": "Local Government",
+   "text": "Local government is government at the village and district level. It is government closest to the common people. In it, day-to-day problems of the people are resolved very quickly and at minimum cost. Democracy is about meaningful participation and accountability. Strong and vibrant local governments ensure both active participation and purposeful accountability. Tasks that can be performed locally should be left in the hands of the local people and their representatives. Common citizens are much more familiar with local government than with the state or central government.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "भारत में स्थानीय शासन का विकास",
-   "text": "प्राचीन भारत में अपना शासन खुद चलाने वाले समुदाय, ‘सभा’ के रूप में मैजूद थे। आधुनिक समय में निर्वाचित निकाय सन् 1882 के बाद आस्तित्व में आए। उस वक्त उन्हें ‘मुकामी बोर्ड” कहा जाता था। 1919 के भारत सरका अधिनियम के बनने पर अनेक प्रांतो में गग्रम पंचायते बनी। जब संविधान बना तो स्थानीय शासन का विषय प्रदेशों को सौंप दिया गया। संविधान के नीति निर्देशक सिद्धांतों में भी इसकी चर्चा है।",
+   "term": "Growth of Local Government in India",
+   "text": "In ancient India, self-governing village communities existed in the form of 'sabhas'. In modern times, elected local government bodies were created after 1882, when they were called 'local boards'. Following the Government of India Act 1919, village panchayats were established in a number of provinces. When the Constitution was made, the subject of local government was assigned to the States, and it was also mentioned in the Directive Principles of State Policy.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "स्वतंत्र भारत में स्थानीय शासन",
-   "text": "संविधान के 73 वें और 74 वें संशोधन के बाद स्थानीय शासन को मजबूत आधार मिला। इससे पहले 1952 का ‘सामुदायिक विकास कार्यक्र म” इस क्षेत्र में एक अन्य प्रयास था इस पृष्ठभूमि में ग्रामीण विकास कार्यक्रम म के तहत एक त्रिस्तरीय पंचायती राज व्यवस्था की शुरूआत की सिफारिश की गई। ये निकाय वित्तीय मदद के लिए प्रदेश तथा केन्द्रीय सरकार पर बहुत ज्यादा निर्भर थे। सन् 1987 के बाद स्थानीय शासन की संस्थाओं के गहन पुनरावलोकन की शुरूआत हुई। सन् 1989 में पी.के. थुगन समिति ने स्थानीय शासन के निकायों को संवैधानिक दजी प्रदान करने की सिफारिश की। संविधान का 73वां और 74 वां संशोधन: सन् 1992 में ससंद ने 73वां और 74 वां संविधान संशोधन पारित किया। 73वां संशोधन गांव के स्थानीय शासन से जुड़ा है। इसका संबंध पंचायती राज व्यवस्था से है। 74वां संशोधन शहरी स्थानीय शासन से जुड़ा है। 73वां संशोधन- 73 वें संविधान संशोधन के कुछ प्रावधान",
+   "term": "Local Governments in Independent India",
+   "text": "Local government got a strong boost after the 73rd and 74th Constitutional Amendments. Earlier, the 'Community Development Programme' of 1952 was another effort in this area; in this background, a three-tier Panchayati Raj system of local government was recommended for the rural areas. These bodies were very much dependent on the state and central governments for financial assistance. After 1987, a thorough review of the functioning of local government institutions was initiated. In 1989, the P.K. Thungon Committee recommended constitutional recognition for the local government bodies. 73rd and 74th Amendments: In 1992, the 73rd and 74th Constitutional Amendments were passed by Parliament. The 73rd Amendment is about rural local governments, which are linked to Panchayati Raj Institutions, while the 74th Amendment made provisions relating to urban local governments. 73rd Amendment—some provisions of the 73rd Constitutional Amendment:",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) त्रिस्तरीय ढांचा: अब सभी प्रदेशों में पंचायती राज व्यवस्था का त्रि-स्तरीय ढांचा है।",
-    "(2) चुनावः पंचायती राज संस्थाओं के तीनों स्तरों के चुनाव सीधे जनता करती है। हर निकाय की अवधि पांच साल की होती है।"
+    "(1) Three-Tier Structure: All States now have a uniform three-tier Panchayati Raj structure.",
+    "(2) Elections: All the three levels of Panchayati Raj institutions are elected directly by the people. The term of each Panchayat body is five years."
    ]
   },
   {
    "type": "heading",
-   "text": "(3) आरक्षण",
+   "text": "(3) Reservations",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "- महिलाओं के लिए एक तिहाई सीटें आरक्षित - अनुसूचित जाति तथा अनुसूचित जन जाति के लिए उनकी जनसंख्या के अनुपात में आरक्षण का प्रावधान है। - यदि प्रदेश की सरकार चाहे तो अन्य पिछड़ा वर्ग (ओ.बी.सी) को भी सीट में आरक्षण दे सकती है। इस आरक्षण का लाभ हुआ कि आज महिलाएं सरपंच के पद पर कार्य कर रही है भारत के अनेक प्रदेशों के आदिवासी जनसंख्या वाले क्षेत्रों को 73 वें संविधान के प्रावधानों से दूर रखा गया परन्तु सन् 1996 में एक अलग कानून बना कर पंचायती राज के प्रावधानों में, इन क्षेत्रों को भी शामिल कर लिया गया।"
+   "text": "- One-third of the positions in all panchayat institutions are reserved for women. - Reservations for Scheduled Castes and Scheduled Tribes are provided at all the three levels in proportion to their population. - If the States find it necessary, they can also provide for reservations for the Other Backward Classes (OBCs). A major benefit of this reservation is that today many women are working as Sarpanch. Many states in India with large tribal populations were kept away from the provisions of the 73rd Amendment, but in 1996, a separate Act was passed extending the provisions of the Panchayat system to these areas."
   },
   {
    "type": "def",
-   "term": "राज्य चुनाव आयुक्त",
-   "text": "प्रदेशों के लिए यह जरूरी है कि वे एक राज्य चुनाव आयुक्त नियुक्त करें। इस चुनाव आयुक्त की जिम्मेदारी पंचायती राज संस्थाओं के चुनाव कराने की होगी।",
+   "term": "State Election Commissioner",
+   "text": "The State government is required to appoint a State Election Commissioner who would be responsible for conducting elections to the Panchayati Raj institutions.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "राज्य वित्त आयोग",
-   "text": "प्रदेशों की सरकार के लिए जरुरी है कि वो हर पांच वर्ष पर एक प्रादेशिक वित्त आयोग बनायें। यह आयोग प्रदेश में मौजूद स्थानीय शायन की संस्थाओं की आर्थिक स्थिति की जानकारी रखेगा।",
+   "term": "State Finance Commission",
+   "text": "The State government is also required to appoint a State Finance Commission once in five years. This Commission would examine the financial position of the local governments in the State.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "74वां संशोधन",
-   "text": "74 वें संशोधन का संबंध शहरी स्थानीय शासन से है अर्थात्‌ नगरपालिका से।",
+   "term": "74th Amendment",
+   "text": "The 74th Amendment deals with urban local bodies or Nagarpalikas.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "शहरी इलाका",
-   "text": "(1) ऐसे इलाके में कम से कम 5000 की जनसंख्या हो (2) कामकाजी पुरूषों में कम से कम 75% खेती बाड़ी से अलग काम करते हो (3) जनसंख्या का घनत्व कम से कम 400 व्यक्ति प्रति वर्ग किलोमीटर हो। विशेष: अनेक रूपों में 74 वें संविधान संशोधन में 73वे संशोधन का दोहराव है। लेकिन यह संशोधन शहरी क्षेत्रों से संबंधित है। 73 वें संशोधन के सभी प्रावधान मसालन प्रत्यक्ष चुनाव, आरक्षण विषयों का हस्तांतरण, प्रादेशिक चुनाव आयुक्त और प्रादेशिक वित्त आयोग 74 वें संशोधन में शामिल है तथा नगर पालिकाओं पर लागू होते हैं। 73 वें और 74 वें संशोधन का क्रियान्वयन: (1994-2016) इस अवधि में प्रदेशों में स्थानीय निकायों के चुनाव कम से कम 4 से 5 बार हो चुके है। में निरंतर भारी बढोतरी हुई है। महिलाओं की शक्ति और आत्म विश्वास में काफी वृद्धि हुई है।",
+   "term": "Urban Area",
+   "text": "(1) A minimum population of 5,000; (2) At least 75% of the male working population engaged in non-agricultural occupations; and (3) A density of population of at least 400 persons per sq. km. Note: In many ways the 74th Amendment is a repetition of the 73rd Amendment, except that it applies to urban areas. All the provisions of the 73rd Amendment relating to direct elections, reservations, transfer of subjects, State Election Commission, and State Finance Commission are incorporated in the 74th Amendment and thus apply to Nagarpalikas. Implementation of 73rd and 74th Amendments (1994–2016): During this period, most states have had at least 4 to 5 rounds of elections to these local bodies, with a continuous and significant increase in participation. There has been a marked increase in the power and confidence of women.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "विषयों का स्थानांतरण",
-   "text": "संविधान के संशोधन ने 29 विषय को स्थानीय शासन के हवाले किया है। ये सारे विषय स्थानीय विकास तथा कल्याण की जरूरतो से संबंधित है।",
+   "term": "Transfer of Subjects",
+   "text": "The amendment transferred 29 subjects to the local governments; all these subjects are related to functions linked to local welfare and development needs.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "स्थानीय शासन के विषय- स्थानीय शासन के समक्ष समस्याएं- धन का अभाव जनता का जागरूक ना होना आयसे अधिक खर्च करना वित्तीय मदद के लिए सरकारों पर निर्भर"
+   "text": "Subjects of Local Government; Problems before Local Governments: shortage of funds, lack of awareness among people, expenditure exceeding income, dependence on governments for financial assistance."
   },
   {
    "type": "heading",
-   "text": "स्थानीय शासन की आवश्यकता",
+   "text": "Need for Local Government",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सरकार का र्यभार कम होता है उनके समय व शक्ति की बचत होती है। स्थानीय शासन में लोगों को स्वयं अपने कार्यों के प्रबंधन का अवसर मिलता है और उनमें जिम्मेदारी की भावना आती है। स्थानीय स्तर पर आपसी संबंधो में सुधार आता है। स्थानीय निकायों द्वारा नवीन योजनाओं की अच्छी जानकारी प्राप्त होती है। स्थानीय समस्याओं का समाधान कम खर्च व कम समय में कर पाते है। स्थानीय शासन का अर्थ है स्थानीय लोगों द्वारा स्वयं अपना शासन चलाना। स्थानीय शासन के निर्वाचित निकाय सन् 1882 के बाद अस्तित्व में आए। महात्मा गांधी ने सत्ता के विकेंद्रीकरण के लिए ग्राम पंचायतों को मजबूत और स्वालम्बी बनाने पर जोर दिया था।"
+   "text": "It reduces the workload of the government and saves their time and energy. In local government, people get an opportunity to manage their own affairs and develop a sense of responsibility. Mutual relations at the local level improve. Local bodies provide better awareness of new schemes. Local problems can be solved at lower cost and in less time. Local government means governance by the local people themselves. Elected bodies of local government came into existence after 1882. Mahatma Gandhi strongly pleaded for decentralisation of economic and political power and for making village panchayats strong and self-reliant."
   },
   {
    "type": "text",
-   "text": "स्थानीय विकास में जनता की भागीदारी के लिए सन् 1952 में सामुदायिक विकास कार्यक्रम म की शुरूआत की गई।"
+   "text": "To promote people's participation in local development, the Community Development Programme was started in 1952."
   },
   {
    "type": "text",
-   "text": "संविधान में स्थानीय शासन को उचित महत्व नही मिला- देश-विभाजन के कारण संविधान का झुकाव केन्द्र को मजबूत बनाने में रहा। नेहरू जी अति-स्थानीयता को राष्ट्र की एकता और अखण्डता के लिए खतरा मानते थे। स्थानीय शासन का उद्देश्य अच्छा है लेकिन ग्रामीण भारत में जाति व्यवस्था, गुटबाजी व अन्य बुराईयों के कारण इसे लागू करना ठीक नही समझा। 73 वें और 74 वें संविधान संशोधन द्वारा पंचायती राज संस्थाओं को संवैधानिक दर्जा प्रदान किया गया।"
+   "text": "Why local government did not receive adequate importance in the Constitution: Due to the turmoil due to the Partition, the Constitution had a strong unitary inclination. Nehru himself looked upon extreme localism as a threat to unity and integration of the nation. While the objective of local government is noble, due to casteism, factionalism, and other evils in rural India, it was not considered appropriate to implement it fully at that time. Constitutional status was accorded to Panchayati Raj institutions through the 73rd and 74th Constitutional Amendments."
   },
   {
    "type": "text",
-   "text": "ये संशोधन सन् 1992 में संसद में पारित हुए तथा सन् 1993 में लागू हुआ। सभी पंचायती संस्थाओं में एक तिहाई सीटें महिलाओं के लिए आरक्षित की गई है। स्थानीय विकास तथा कल्याण की जरूरतों से संबंधित 29 विषयों को संविधान की 11 वीं अनुसूची मं दर्ज कर स्थानीय शासन के हवाले किया गया है। पंचायती राज संस्थाओं का त्रिस्तरीय ढाँचा अपनाया गया है। इन संस्थाओं के लिए अलग से राज्य चुनाव आयुक्त तथा राज्य वित्त आयोग की व्यवस्था की गयी है।"
+   "text": "These amendments were passed by Parliament in 1992 and came into force in 1993. One-third of the seats in all panchayat institutions have been reserved for women. Twenty-nine subjects related to local development and welfare needs were listed in the 11th Schedule of the Constitution and transferred to local governments. A three-tier structure of Panchayati Raj institutions has been adopted. Separate provisions have been made for a State Election Commissioner and a State Finance Commission for these institutions."
   },
   {
    "type": "icons",
@@ -116,19 +116,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "(3) आरक्षण"
+     "label": "(3) Reservations"
     },
     {
      "icon": "ic_4",
-     "label": "स्थानीय शासन की "
+     "label": "Local Government"
     }
    ]
   }

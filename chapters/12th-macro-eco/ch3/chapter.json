@@ -1,146 +1,146 @@
 {
- "title": "पाठ - 3 मुद्रा और बैंकिंग",
+ "title": "Chapter 3 - Money and Banking",
  "subtitle": "MACROECONOMICS · GRADE 12 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- विनिमय मानव जीवन में बहुत महत्त्वपूर्ण है। इसका कारण उसकी असीमित इच्छाएँ हैं जिनकी पूर्ति वह स्वयं नहीं कर सकता। एक व्यक्ति का अपनी इच्छाओं की पूर्ति के लिए औरों पर निर्भर होना अन्तर्निभरता को जन्म देता है। जब आवश्यकताओं में अधिक विविधता नहीं पाई जाती थी तो वस्तुओं को प्रत्यक्ष रूप से वस्तुओं के रूप में विनिमय कर लिया जाता था। परन्तु जैसे-जैसे आवश्यकताएँ बढ़ी यह असंभव होने लगा और मुद्रा का जन्म हुआ। नोट और सिक्कों के अतिरिक्त ऋण मुद्रा का भी सृजन होने लगा। वर्तमान युग तो मुद्रा कार्ड के रूप में प्लास्टिक मुद्रा का युग बन गया है।"
+   "text": "Points to Remember - Exchange is very important in human life. The reason is human's unlimited wants, which one cannot satisfy on one's own. An individual's dependence on others to satisfy their wants gives rise to interdependence. When there was not much diversity in wants, goods were exchanged directly for goods. However, as wants increased, this became impossible and money came into existence. Besides notes and coins, credit money also began to be created. The present era has become the era of plastic money in the form of money cards."
   },
   {
    "type": "text",
-   "text": "वस्तु विनियम प्रणाली तथा इसकी सीमाएँ जब वस्तुओं का प्रत्यक्ष रूप से वस्तुओं के रूप में विनिमय होता है तो इसे वस्तु विनिमय प्रणाली कहा जाता है। इसकी मुख्य सीमाएँ इस प्रकार हैं- आवश्कताओं के दोहरे संयोग का अभाव मूल्य की सामान्य इकाई का अभाव भविष्य में किये जाने वाले भुगतानों की प्रणाली का अभाव मूल्य संचय प्रणाली का अभाव मुद्रा का अर्थ एवं रूप प्रो. वाकर (Prof Walker) के अनुसार, मुद्रा वह है जो मुद्रा का र्य करें।"
+   "text": "Barter System and its Limitations: When goods are exchanged directly for goods, it is called the barter system. Its main limitations are as follows: lack of double coincidence of wants, lack of a common unit of value, lack of a system of deferred payments, and lack of a system of store of value. Meaning and Forms of Money: According to Prof. Walker, money is what money does."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 3 मुद्रा और बैंकिंग",
+   "caption": "Chapter 3 - Money and Banking",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "\"इसके अनुसार कोई भी वस्तु जो मुद्रा का कार्य संपन्न करे, वह मुद्रा कहलाती है।\" प्रो. काउथर (Prof Crowther) के शब्दों में, \"कोई भी वस्तु जो सामान्यतः विनिमय के माध्यम के रूप में स्वीकार की जाती है और साथ ही मूल्य के मापन और मूल्य संचय का र्य करती है, मुद्रा के रूप में परिभाषित की जा सकती हैं।"
+   "text": "\"According to this, any commodity that performs the functions of money is called money.\" In the words of Prof. Crowther, \"Anything that is generally acceptable as a means of exchange and at the same time acts as a measure and a store of value can be defined as money.\""
   },
   {
    "type": "text",
-   "text": "मुद्रा के रूप आदेश मुद्रा और न्यास मुद्रा पूर्ण-कार्य मुद्रा तथा साख मुद्रा विस्तृत मुद्रा तथा संकुचित मुद्रा उच्च शक्तिशाली मुद्रा मुद्रा के कार्य प्राथमिक कार्य विनिमय का माध्यम मुद्रा का मापदण्ड अथवा मूल्य की इकाई गौण कार्य स्थगित/ /भविष्य भुगतानों का मान मूल्य का संचय मुद्रा की माँग प्रो,. केन्ज (Prof."
+   "text": "Forms of Money: Fiat Money and Fiduciary Money, Full-bodied Money and Credit Money, Broad Money and Narrow Money, High Powered Money. Functions of Money — Primary Functions: Medium of Exchange, Measure of Value or Unit of Value; Secondary Functions: Standard of Deferred Payments, Store of Value. Demand for Money: According to Prof."
   },
   {
    "type": "text",
-   "text": "Keynes) के अनुसार मुद्रा की माँग तीन उद्देश्यों के लिए की जाती है- सौदे के लिए मुद्रा की माँग सतर्कता के लिए मुद्रा की माँग सट्े के लिए मुद्रा की माँग मुद्रा की पूर्ति मुद्रा की पूर्ति से तात्पर्य एक निश्चित समय पर देश में लोगों के पास कुल मुद्रा के स्टॉक से हैं। यह एक स्टॉक अवधारणा हैं। यह ध्यान देने योग्य हैं कि मुद्रा की पूर्ति में केवल उस स्टॉक को शामिल किया जाता है, जो सामान्य जनता के पास होता है न कि उसे जो मुद्रा के उत्पादक हैं।"
+   "text": "Keynes, money is demanded for three motives: Transaction demand for money, Precautionary demand for money, and Speculative demand for money. Supply of Money: Supply of money refers to the total stock of money held by the people of a country at a given point of time. It is a stock concept. It is noteworthy that only that stock is included in money supply which is held by the general public and not by the producers of money."
   },
   {
    "type": "text",
-   "text": "मुद्रा के उत्पादक वे हैं जो मुद्रा की पूर्ति करते हैं। देश की सरकार केन्द्रीय बैंक वाणिज्यिक बैंक मुद्रा की पूर्ति के भारत में चार वैकल्पिक माप हैं जैसे M1, M2, M3, और M4।"
+   "text": "The producers of money are those who supply money: the government of the country, the central bank, and commercial banks. In India, there are four alternative measures of money supply, namely M1, M2, M3, and M4."
   },
   {
    "type": "text",
-   "text": "M1 = जनता के पास करेंसी (C) + माँग जमा (DD) + रिजर्व बैंक के पास जमाएँ (OD)"
+   "text": "M1 = Currency with the Public (C) + Demand Deposits (DD) + Other Deposits with the Reserve Bank (OD)"
   },
   {
    "type": "text",
-   "text": "M2 = M1 + डाकघर बचत बैंक में जमा राशियाँ"
+   "text": "M2 = M1 + Savings deposits with Post Office Savings Banks"
   },
   {
    "type": "text",
-   "text": "M3 = M1 + बैंकों के पास शुद्ध अवधि जमाएँ"
+   "text": "M3 = M1 + Net time deposits with banks"
   },
   {
    "type": "text",
-   "text": "M4 = M3 + डाकघर बचत संगठनों के पास समस्त जमा राशियाँ (राष्ट्रीय बचत पत्रों के अतिरिक्त) बैंक एव बैंकिंग की परिभाषा साधारण शब्दों में, बैंक को ऐसी संस्था के रूप में परिभाषित किया जा सकता है जो मुद्रा तथा साख का व्यवसाय करती हैं। प्रो."
+   "text": "M4 = M3 + Total deposits with Post Office savings organisations (excluding National Savings Certificates). Definition of Bank and Banking: In simple words, a bank can be defined as an institution that deals in money and credit. In the words of Prof."
   },
   {
    "type": "text",
-   "text": "केन्ट (Prof Kent) के शब्दों में, \"बैंक एक ऐसी संस्था है जिसका मुख्य कार्य सामान्य जनता की अस्थायी निष्क्रिय मुद्रा को एकत्रित करके पुनः उसको व्यय के लिए दूसरों को ऋण के रूप में देता है।\" भारतीय बैंकिंग कम्पनी अधिनियम 1949 के अनुसार, \"बैंकिंग से अभिप्राय उधार देने या निवेश करने के लिए जनता से ऐसी जमाएँ स्वीकार करना है जो कि माँगने पर या अन्य प्रकार से शोध्य हों और जी चैक, ड्राफ्ट, आदेश या अन्य किसी प्रकार से निकाली जा सकती हैं।\" सभी बैंक वित्तीय संस्थाएँ होते हैं परन्तु सभी वित्तीय संस्थाएँ बैंक नहीं होती।"
+   "text": "Kent, \"A bank is an organisation whose principal operations are concerned with the accumulation of the temporarily idle money of the general public for the purpose of advancing to others for expenditure.\" According to the Indian Banking Companies Act, 1949, \"Banking means the accepting, for the purpose of lending or investment, of deposits of money from the public, repayable on demand or otherwise, and withdrawable by cheque, draft, order or otherwise.\" All banks are financial institutions, but all financial institutions are not banks."
   },
   {
    "type": "text",
-   "text": "बैंक के प्रकार वाणिज्यिक बैंक कृषि बैंक भू-विकास बैंक औद्योगिक बैंक सहकारी बैंक विनिमय बैंक केन्द्रीय बैंक व्यावसायिक बैंक का अर्थ व्यापारिक बैंक वह वित्तीय संस्था है जो मुद्रा तथा साख में व्यापार करती है। व्यावसायिक बैंक ऋण प्रदान करने के उद्देश्य से जनता से जमाएँ स्वीकार करते हैं तथा अपने लिए लाभ का सृजन करती हैं।"
+   "text": "Types of Banks: Commercial Banks, Agricultural Banks, Land Development Banks, Industrial Banks, Co-operative Banks, Exchange Banks, Central Bank. Meaning of Commercial Bank: A commercial bank is a financial institution that deals in money and credit. Commercial banks accept deposits from the public for the purpose of lending and generate profit for themselves."
   },
   {
    "type": "text",
-   "text": "व्यावसायिक बैंकों द्वारा साख निर्माण / मुद्रा निर्माण साख निर्माण से तात्पर्य बैंकों की उस शक्ति से है जिसके द्वारा वे प्राथमिक जमाओं का विस्तार करते हैं। बैंकों द्वारा साख सृजन की प्रक्रिया तथा वैधानिक आरक्षित अनुपात (LRR) में विपरीत सम्बन्ध होता है। जमा गुणक या साख गुणक"
+   "text": "Credit Creation / Money Creation by Commercial Banks: Credit creation refers to the power of banks by which they expand primary deposits. There is an inverse relationship between the process of credit creation by banks and the Legal Reserve Ratio (LRR). Deposit Multiplier or Credit Multiplier"
   },
   {
    "type": "text",
-   "text": "जमा सृजन = प्रारंभिक जमा सृजन"
+   "text": "Deposit Creation = Initial Deposit × Deposit Multiplier"
   },
   {
    "type": "text",
-   "text": "शुद्ध/निवल/निवल साख का सृजन = जमा सृजन - प्रारंभिक जमा वाणिज्यिक बैंक का अर्थ व कार्य वाणिज्यिक बैंक एक ऐसी संस्था है जो लाभ कमाने के उद्देश्य से साधारण जनता से जमा स्वीकार करने और निवेश या उपभोग के लिए ऋण देने का र्य करती हैं। वाणिज्यिक बैंक के मुख्य कार्य निम्नलिखित हैं- जमा स्वीकार करना ऋण देना साख निर्माण नकद कोषों का हस्तांतरण नकद संग्रह करना तथा भुगतान करना लॉकर्स उपलब्ध कराना साख निर्माण की प्रक्रिया वाणिज्यिक बैंक अपने जमाओं में से एक वैधानिक आरक्षित कोष अपने पास रखकर बाकी राशि में से ऋण देता है। इस प्रक्रिया में वे ऋण का सृजन करते हैं जो प्रारंभिक जमाओं का कई गुना होता है। मान्यताएँ यह एकल बैंक अर्थव्यवस्था हैं। सभी मुद्रा बैंक द्वारा अंतरित होती है।"
+   "text": "Net Credit Creation = Deposit Creation - Initial Deposit. Meaning and Functions of a Commercial Bank: A commercial bank is an institution that performs the function of accepting deposits from the general public and advancing loans for investment or consumption with the aim of earning profit. The main functions of a commercial bank are as follows: accepting deposits, advancing loans, credit creation, transfer of cash funds, collecting and making payments, and providing lockers. Process of Credit Creation: A commercial bank keeps a legal reserve out of its deposits and lends the remaining amount. In this process, it creates credit that is several times the initial deposits. Assumptions: It is a single-bank economy. All money is routed through the bank."
   },
   {
    "type": "text",
-   "text": "वैधानिक आरक्षित कोष (LRR) = नकद आरक्षित कोष (CRR) + साविधिक तरलता कोष (SLR) = 20% है। नीचे दी गई तालिका साख निर्माण की प्रक्रिया को दर्शाती हैं चर कोष ऋण जमा राशि ⁝ 1000 ⁝ 102.4 ⁝ 409.6 ⁝"
+   "text": "Legal Reserve Ratio (LRR) = Cash Reserve Ratio (CRR) + Statutory Liquidity Ratio (SLR) = 20%. The table below shows the process of credit creation: Round, Reserves, Loans, Deposits: . 1000 . 102.4 . 409.6 ."
   },
   {
    "type": "text",
-   "text": "मान लो कोई व्यक्ति बैंक में ₹1000 जमा करता है। बैंक इसमें से ₹ 2000 (LRR = 20%) अपने पास जमाकर्ताओं की माँग पूर्ति के लिए रख लेता है तथा ₹ 800 का ऋण दे देता है। यह ₹ 800 भी बैंक के पास खाते के रूप में रहते हैं। जिसने ऋण लिया है वह भी भुगतान चैक आदि से करेंगा अतः बैंक इसका भी केवल 20% अपने पास रखकर जो 160 के बराबर हैं बाकी 640 का ऋण दे देता हैं यह प्रक्रिया इसी प्रकार चलती रहती है।"
+   "text": "Suppose a person deposits ₹1000 in a bank. Out of this, the bank keeps ₹200 (LRR = 20%) with itself to meet the demands of depositors and advances a loan of ₹800. This ₹800 also remains with the bank in the form of an account. Whoever has taken the loan will also make payments through cheque, etc.; therefore, the bank keeps only 20% of this as well, which equals ₹160, and lends out the remaining ₹640. This process continues in the same manner."
   },
   {
    "type": "text",
-   "text": "अतः बैंक द्वारा सूजित कुल ऋण = 1000 + 800 + 640 + 512"
+   "text": "Thus, total credit created by the bank = 1000 + 800 + 640 + 512"
   },
   {
    "type": "text",
-   "text": "= P.D + (P,D) (L.RR) + P.D (1 - LBR)² + P.D (LRR)³..."
+   "text": "= P.D + (P,D) (L.RR) + P.D (1 - LBR)² + P.D (LRR)³."
   },
   {
    "type": "text",
-   "text": "= (P. 1) (1 + (1 - LRR) + (1 - L.RR)² + (1 - L. RR)³... यह एक ज्यामितिय वृद्धि है। अतः"
+   "text": "= (P.D) (1 + (1 - LRR) + (1 - LRR)² + (1 - LRR)³ .). This is a geometric progression. Therefore,"
   },
   {
    "type": "text",
-   "text": "= ₹ 5000 करोड़ साख निर्माण का सूत्र"
+   "text": "= ₹5000 crore. Formula for Credit Creation"
   },
   {
    "type": "text",
-   "text": "जहाँ CCC = Credit Creation Capacity - साख निर्माण क्षमता"
+   "text": "Where CCC = Credit Creation Capacity"
   },
   {
    "type": "text",
-   "text": "P.D = Primary Deposits - प्राथमिक जमाएँ"
+   "text": "P.D = Primary Deposits"
   },
   {
    "type": "text",
-   "text": "LRR = Legal Reserve Ratio - वैधानिक आरक्षित कोष केन्द्रीय बैंक का अर्थ और कार्य केन्द्रीय बैंक देश का सर्वोच्च बैंक हैं जो देश की संपूर्ण बैंकिंग प्रणाली को नियंत्रित करता है। केन्द्रीय बैंक की कोई मानक परिभाषा नहीं हैं। इसकी परिभाषा इसके द्वारा सम्पन्न कार्यों के आधार पर दी जाती हैं। भारत में भारतीय रिजर्व बैंक (RBI) केन्द्रीय बैंक का र्य करता हैं।"
+   "text": "LRR = Legal Reserve Ratio. Meaning and Functions of the Central Bank: The central bank is the apex bank of a country that controls the entire banking system of the nation. There is no standard definition of a central bank; its definition is given on the basis of the functions performed by it. In India, the Reserve Bank of India (RBI) performs the functions of a central bank."
   },
   {
    "type": "text",
-   "text": "केन्द्रीय बैंक के कार्य निम्नलिखित हैं नोट जारी करने पर एकाधिकार सरकार का बैंकर तथा सलाहकार बैंकों का बैंक तथा पर्यवेक्षी अंतिम ऋणदाता देश में विदेशी मुद्रा कोषों का संरक्षक साख मुद्रा का नियंत्रक समाशोधन गृह कार्य केन्द्रीय बैंक और वाणिज्यिक बैंक में अंतर केन्द्रीय बैंक देश का सर्वोच्च बैंक होने के नाते संपूर्ण बैंकिंग व्यवस्था पर नियंत्रण रखता है, वाणिज्यिक बैंक बैंकिंग व्यवस्था का एक अंग मात्र होते हैं जो केन्द्रीय बैंकों के आदेशों का पालन करते हैं।"
+   "text": "The functions of a central bank are as follows: Monopoly of note issue; Banker and advisor to the government; Bankers' bank and supervisor; Lender of the last resort; Custodian of foreign exchange reserves of the country; Controller of credit money; Clearing house function. Difference between Central Bank and Commercial Bank: Being the apex bank of the country, the central bank controls the entire banking system, whereas commercial banks are merely a part of the banking system that follow the directives of the central bank."
   },
   {
    "type": "text",
-   "text": "केन्द्रीय बैंक का मुख्य उद्देश्य लोकहित होता है, जबकि वाणिज्यिक बैंक का मुख्य उद्देश्य लाभार्जन होता है। केन्द्रीय बैंक आम जनता से प्रत्यक्ष रूप से व्यवसाय नहीं करता। यह केवल बैंकों और सरकार से व्यवसाय करता है, जबकि वाणिज्यिक बैंक आम जनता से प्रत्यक्ष रूप से व्यवसाय करते हैं। केन्द्रीय बैंक के पास नोट जारी करने का एकाधिकार होता है, वाणिज्यिक बैंक के पास ऐसे कोई अधिकार नहीं होते। केन्द्रीय बैंक सभी देशों में एक ही होता हैं वाणिज्यिक बैंक अनेक हो सकते हैं।"
+   "text": "The main objective of the central bank is public welfare, whereas the main objective of a commercial bank is profit earning. The central bank does not deal directly with the general public; it deals only with banks and the government, whereas commercial banks deal directly with the general public. The central bank has the monopoly of issuing notes, whereas commercial banks have no such rights. There is only one central bank in every country, whereas there can be many commercial banks."
   },
   {
    "type": "text",
-   "text": "केन्द्रीय बैंक सदैव एक सरकारी संस्था होती है, जबकि बैंक एक सरकारी संस्था भी हो सकती हैं और गैर सरकारी भी।"
+   "text": "A central bank is always a government institution, whereas a commercial bank can be either a government institution or a non-government institution."
   },
   {
    "type": "text",
-   "text": "रेपो दर वह ब्याज दर जिस पर केन्द्रीय बैंक व्यावसायिक बैंकों को अल्पकाल के लिए ऋण प्रदान करता है, रेपो दर कहलाता है।"
+   "text": "Repo Rate: The rate of interest at which the central bank provides short-term loans to commercial banks is called the repo rate."
   },
   {
    "type": "text",
-   "text": "रिवर्स रेपो दर वह दर जिस पर व्यवसायिक बैंक कोन्द्रीय बैंक को पास अपना अतिरिक्त फंड जमा करते हैं।"
+   "text": "Reverse Repo Rate: The rate at which commercial banks deposit their surplus funds with the central bank."
   },
   {
    "type": "text",
-   "text": "नकद आरक्षित अनुपात (CRR) प्रत्येक व्यापारिक बैंक को अपने पास कुल जमा राशियों का एक न्यूनतम अनुपात केन्द्रीय बैंक के पास कानूनन जमा करना होता है। इसे नकद आरक्षित अनुपात कहते हैं।"
+   "text": "Cash Reserve Ratio (CRR): Every commercial bank is legally required to deposit a minimum proportion of its total deposits with the central bank. This is called the Cash Reserve Ratio."
   },
   {
    "type": "text",
-   "text": "वैधानिक तरलता अनुपात (SLR) SLR से अभिप्राय वाणिज्यिक बैंकों की तरल परिसंपतियों से है जो उन्हें अपनी कुल जमाओं के न्यूनतम प्रतिशत के रूप में अपने पास रखने की आवश्यकता होती है।"
+   "text": "Statutory Liquidity Ratio (SLR): SLR refers to the liquid assets of commercial banks that they are required to maintain with themselves as a minimum percentage of their total deposits."
   },
   {
    "type": "text",
-   "text": "खुले बाज़ार की क्रियाएँ (Open Market Operations) देश के ंद्रीय बैंक (रिजर्व बैंक) द्वारा खुले बाजार में प्रतिभूतियों (seeurities) के खरीदने अथवा बेचने से संबधित क्रिया को खुले बाजार की क्रिया कहते हैं। जब रिजर्व बैंक (केंद्रीय बैंक) बाजार में प्रतिभूतियों को बेचना प्रारंभ करता हैं तो वाणिज्य बैंकों के नकदी कोषों में कमी आ जाती है, इसके परिणामस्वरूप साख की उपलब्धता को कम कर देती है।"
+   "text": "Open Market Operations: The activity related to buying or selling of securities in the open market by the central bank of the country (Reserve Bank) is called open market operations. When the Reserve Bank (central bank) begins selling securities in the market, the cash reserves of commercial banks decline, which consequently reduces the availability of credit."
   },
   {
    "type": "text",
-   "text": "बैंक दर (Bank Rate) जिस दर पर देश का केंद्रीय बैंक वाणिज्य बैंकों को ऋण देता है या वाणिज्य बैंकों की प्रथम श्रेणी के विनिमय बिलों व सरकारी प्रतिभूतियों पर कटौती काटता है, उसे बैंक दर या कटौती कहा जाता है।"
+   "text": "Bank Rate: The rate at which the central bank of a country lends to commercial banks or discounts first-class bills of exchange and government securities of commercial banks is called the bank rate or discount rate."
   },
   {
    "type": "icons",
@@ -148,19 +148,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

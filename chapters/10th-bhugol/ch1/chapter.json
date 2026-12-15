@@ -1,343 +1,343 @@
 {
- "title": "पाठ - 1 : संसाधन एवं विकास",
- "subtitle": "SAMKALIN BHARAT II · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 1 : Resources and Development",
+ "subtitle": "CONTEMPORARY INDIA II (GEOGRAPHY) · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "इस अध्याय में विषय"
+   "text": "Topics in this chapter"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "संसाधन",
-    "संसाधनों का वर्गीकरण -* उत्पत्ति के आधार पर -+ समाप्यता के आधार पर -* स्वामित्व के आधार पर -* विकास के स्तर के आधार पर",
-    "संसाधनों का विकास",
-    "संसाधन नियोजन",
-    "भू-संसाधन -+ भारत में भू-संसाधन",
-    "भारत में भू-उपयोग प्रारूप",
-    "भूमि निम्नीकरण और संरक्षण उपाय",
-    "मृदा-संसाधन",
-    "मृदाओं का वर्गीकरण -* जलोढ़ मृदा -२ काली मृदा - लाल और पीली मृदा -* लैटराईट मृदा -+ मरुस्थली मृदा -* वन मृदा",
-    "मृदा अपरदन और संरक्षण"
+    "Resources",
+    "Classification of Resources: - On the basis of origin - On the basis of exhaustibility - On the basis of ownership - On the basis of the status of development",
+    "Development of Resources",
+    "Resource Planning",
+    "Land Resources - Land Resources in India",
+    "Land Use Pattern in India",
+    "Land Degradation and Conservation Measures",
+    "Soil as a Resource",
+    "Classification of Soils: - Alluvial Soils - Black Soil - Red and Yellow Soils - Laterite Soil - Arid Soils - Forest Soils",
+    "Soil Erosion and Soil Conservation"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 : संसाधन एवं विकास",
+   "caption": "Chapter - 1 : Resources and Development",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "संसाधन"
+   "text": "Resources"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "हमारे पर्यावरण में उपलब्ध प्रत्येक वस्तु जो हमारी आवश्यकताओं को पूरा करने में उपयोग की जाती है और जिसको बनाने के लिए तकनीक उपलब्ध है, जो आर्थिक रूप से संभाव्य तथा सांस्कृतिक रूप से मान्य है, एक संसाधन कहलाता है।"
+    "Everything available in our environment which can be used to satisfy our needs, provided it is technologically accessible, economically feasible, and culturally acceptable, can be termed as a 'Resource'."
    ]
   },
   {
    "type": "text",
-   "text": "संसाधनों का वर्गीकरण"
+   "text": "Classification of Resources"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "संसाधनों का वर्गीकरण इस प्रकार किया जा सकता है- -* उत्पत्ति के आधार पर- जैव संसाधन, अजैव संसाधन -+ समाप्यता के आधार पर - नवीकरणीय संसाधन, अनवीकरणीय संसाधन -* स्वामित्व के आधार पर - व्यक्तिगत संसाधन, सामुदायिक स्वामित्व वाले संसाधन, राष्ट्रीय संसाधन -* विकास के स्तर के आधार पर- संभावी संसाधन, विकसित संसाधन, भंडार, संचित कोष उत्पत्ति के आधार पर",
-    "जैव संसाधन- जिन संसाधनों की प्राप्ति जीव मंडल से होती है तथा जिनमें जीवन व्याप्त हैं, जैव संसाधन कहलाते हैं जैसे- मनुष्य, वनस्पतिजात, प्राणिजात, मत्स्य जीवन, पशुधन आदि।",
-    "अजैव संसाधन- निर्जीव वस्तुओं से बने सारे संसाधन अजैव संसाधन कहलाते हैं। जैसे-चट्टानें और धातुएं।"
+    "Resources can be classified in the following ways: - On the basis of origin – biotic and abiotic - On the basis of exhaustibility – renewable and non-renewable - On the basis of ownership – individual, community, national, and international - On the basis of the status of development – potential, developed, stock, and reserves. On the basis of origin:",
+    "Biotic Resources: These are obtained from the biosphere and have life, such as human beings, flora and fauna, fisheries, livestock, etc.",
+    "Abiotic Resources: All those things which are composed of non-living things are called abiotic resources, for example, rocks and metals."
    ]
   },
   {
    "type": "text",
-   "text": "समाप्यता के आधार पर"
+   "text": "On the basis of exhaustibility"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "नवीकरणीय संसाधन- वे संसाधन जिन्हें भौतिक, रासायनिक या ंत्रिक प्रक्रियाओं द्वारा नवीकृत या पुनः उत्पन्न किया जा सकता है, नवीकरणीय संसाधन कहलाते हैं। जैसे- सौर तथा पवन उर्जा, जल, वन या वन्यजीवन।",
-    "अनवीकरणीय संसाधन- वे संसाधन जो एक बार प्रयोग करने के बाद खत्म हो जाते हैं। इन संसाधनों के बनने में लाखों वर्ष लग जाते हैं। जैसे- तेल, कोयला इत्यादि।"
+    "Renewable Resources: The resources which can be renewed or reproduced by physical, chemical, or mechanical processes are known as renewable resources, for example, solar and wind energy, water, forests, and wildlife.",
+    "Non-Renewable Resources: These resources get exhausted after single use. These resources take millions of years in their formation, for example, oil, coal, etc."
    ]
   },
   {
    "type": "text",
-   "text": "स्वामित्व के आधार पर"
+   "text": "On the basis of ownership"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "व्यक्तिगत संसाधन- जिन संसाधनों का स्वामित्व निजी व्यक्तियों के हाथों में होता है| जैसे- भूखंड, घरों व अन्य जायदाद के"
+    "Individual Resources: Resources owned privately by individuals, for example, plots, houses, and other property"
    ]
   },
   {
    "type": "text",
-   "text": "मालिक निजी व्यक्ति होते हैं।"
+   "text": "are owned by private individuals."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "सामुदायिक स्वामित्व वाले संसाधन- जिन संसाधनों का स्वामित्व समुदाय के सभी सदस्यों को उपलब्ध होते हैं, जैसे- सार्वजनिक पार्क, पिकनिक स्थल और खेल के मैदान पूरे समुदाय के लिए उपलब्ध होते हैं।",
-    "राष्ट्रीय संसाधन- देश में पाए जाने वाले सारे संसाधन राष्ट्रीय संसाधन कहलाते हैं | तकनीकी तौर से सभी संसाधन राष्ट्र के होते हैं।",
-    "अंतर्राष्ट्रीय संसाधन- तट रेखा से 200 किमी. की दूरी (अपवर्जक आर्थिक क्षेत्र) से परे खुले महासागरीय संसाधनों को अंतर्राष्ट्रीय संसाधन कहा जाता है। इन संसाधनों को अंतर्राष्ट्रीय संस्थाओं की सहमति के बिना उपयोग नहीं किया जा सकता है।"
+    "Community Owned Resources: There are resources which are accessible to all the members of the community, such as public parks, picnic spots, and playgrounds available to all people living there.",
+    "National Resources: All the resources found in the country are called national resources. Technically, all the resources belong to the nation.",
+    "International Resources: The oceanic resources beyond 200 km of the Exclusive Economic Zone from the coastline belong to open ocean and are called international resources. No individual country can utilise these without the concurrence of international institutions."
    ]
   },
   {
    "type": "text",
-   "text": "विकास के स्तर के आधार पर"
+   "text": "On the basis of the status of development"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "संभावी संसाधन- वैसे संसाधन जो किसी प्रदेश में विद्यमान होते हैं परन्तु इनका उपयोग नहीं किया गया है। उदहारणस्वरुप, भारत के पश्चिमी भाग, राजस्थान एवं गुजरात में पवन और सौर उर्जा संसाधनों की अपार सम्भावना है।",
-    "विकसित संसाधन- वैसे संसाधन जिनका सर्वेक्षण किया जा चुका है और जिनके उपयोग की गुणवत्ता और मात्रा निर्धारित की जा चुकी है, विकसित संसाधन कहलाते हैं।",
-    "भंडार- संसाधन जिनका सर्वेक्षण किया जा चुका है परन्तु प्रौद्योगिकी के अभाव में जिनका उपयोग नहीं किया जा सकता है। उदहारण के लिए, जल दो ज्वलनशील गैसों, हाइड्रोजन और आक्सीजन का यौगिक है जिसे उर्जा के मुख्य स्रोत के रूप में उपयोग किया जा सकता है लेकिन तकनीकी ज्ञान के अभाव में ऐसा संभव नहीं है।",
-    "संचित कोष- वैसे संसाधन जो भंडार का ही एक हिस्सा है और जिनका उपयोग उपलब्ध तकनीक द्वारा किया जा सकता है परन्तु जिनका उपयोग अभी तक शुरू नहीं किया गया है। जैसे- बाँधों में जल, वन आदि संचित कोष है।"
+    "Potential Resources: Resources which are found in a region, but have not been utilised. For example, the western parts of India, particularly Rajasthan and Gujarat, have enormous potential for the development of wind and solar energy.",
+    "Developed Resources: Resources which are surveyed and their quality and quantity have been determined for utilisation are called developed resources.",
+    "Stock: Resources that have been surveyed and have the potential to satisfy human needs, but human beings do not have the appropriate technology to access these. For example, water is a compound of two inflammable gases, hydrogen and oxygen, which can be used as a rich source of energy, but we do not have the required technical know-how to use them for this purpose.",
+    "Reserves: Reserves are the subset of the stock, which can be put into use with the help of existing technical know-how, but their use has not been started yet. For example, water in dams, forests, etc. are reserves."
    ]
   },
   {
    "type": "text",
-   "text": "संसाधनों का विकास"
+   "text": "Development of Resources"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "मानव अस्तित्व के लिए संसाधन अत्यन्त महत्त्वपूर्ण है।",
-    "ऐसा विश्वास किया जाता था कि संसाधन प्रकृति की देन है इसलिए मानव द्वारा इसका अंधाधुंध उपयोग किया गया जिसके फलस्वरूप निम्नलिखित मुख्य समस्याएँ पैदा हो गयी हैं- -३ कुछ व्यक्तियों के लालचवश संसाधनों का हास। -+ समाज के कुछ ही लोगों के हाथों में संसाधनों का संचय, जिसमे समाज के दो हिस्सों संसाधन संपन्न अमीर तथा संसाधनहीन यानि गरीब के बीच संसाधनों का बँट जाना। - संसाधनों के अंधाधुध शोषण ने वैश्विक पारिस्थितिकी संकट को पैदा किया है जैसे- भूमंडलीय तापन, ओजोन परत अवक्षय, पर्यावरण प्रदूषण और भूमि-निम्नीकरण आदि।",
-    "मानव जीवन की गुणवत्ता और वैश्विक शांति के लिए समाज में संसाधनों का न्यायसंगत बँटवारा आवश्यक हो गया है।",
-    "संसाधनों के सही उपयोग के लिए हमें सतत आर्थिक विकास करने की आवश्यकता है।",
-    "सतत आर्थिक विकास का तात्पर्य ऐसे विकास है जो पर्यावरण को बिना नुकसान पहुंचाए हो और वर्तमान विकास की प्रक्रिया भविष्य की पीढ़ियों की आवश्यकता की उपेक्षा ना करे।"
+    "Resources are vital for human survival.",
+    "It was believed that resources are free gifts of nature. As a result, human beings used them indiscriminately, which led to the following major problems: - Depletion of resources for satisfying the greed of a few individuals. - Accumulation of resources in a few hands, which in turn divided the society into two segments, i.e., haves and have-nots, or rich and poor. - Indiscriminate exploitation of resources has led to global ecological crises such as global warming, ozone layer depletion, environmental pollution, and land degradation.",
+    "An equitable distribution of resources has become essential for a sustained quality of life and global peace.",
+    "For the proper use of resources, we need sustainable economic development.",
+    "Sustainable economic development means 'development should take place without damaging the environment, and development in the present should not compromise with the needs of the future generations.'"
    ]
   },
   {
    "type": "text",
-   "text": "संसाधन नियोजन संसाधन नियोजन एक जटिल प्रक्रिया है जिसमें निम्नलिखित सोपान हैं- (क) देश के विभिन्न प्रदेशों में संसाधनों की पहचान कर उनकी तालिका बनाना। इस कार्य में क्षेत्रीय सर्वेक्षण, मानचित्र बनाना और संसाधनों का गुणात्मक एवं मात्रात्मक अनुमान लगाना व मापन करना शामिल होते हैं। (ख) संसाधन विकास योजनाएँ लागू करने के लिए उपयुक्त प्रौद्योगिकी, कौशल और संस्थागत नियोजन ढाँचा तैयार करना। (ग) संसाधन विकास योजनाओं और राष्ट्रीय विकास योजना में समन्वय स्थापित करना।"
+   "text": "Resource Planning: Resource planning is a complex process which involves: (a) Identification and inventory of resources across the regions of the country. This involves surveying, mapping, and qualitative and quantitative estimation and measurement of the resources. (b) Evolving a planning structure endowed with appropriate technology, skill, and institutional set up for implementing resource development plans. (c) Matching the resource development plans with overall national development plans."
   },
   {
    "type": "text",
-   "text": "भू-संसाधन"
+   "text": "Land Resources"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "भूमि एक महत्वपूर्ण प्राकृतिक संसाधन है। -? प्राकृतिक वनस्पति, वन्य-जीवन, मानव जीवन, आर्थिक क्रियाएँ, परिवहन तथा संचार व्यवस्थाएं भूमि पर ही आधारित हैं।",
-    "भूमि एक सीमित संसाधन हैं इसलिए हमें इसका उपयोग सावधानी और योजनाबद्ध तरीके से करना चाहिए।"
+    "Land is a natural resource of utmost importance. - It supports natural vegetation, wildlife, human life, economic activities, transport, and communication systems.",
+    "Land is an asset of a finite magnitude; therefore, it is important to use the available land for various purposes with careful planning."
    ]
   },
   {
    "type": "text",
-   "text": "भारत में भूमि-संसाधन"
+   "text": "Land Resources in India"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "लगभग 43 प्रतिशत भू-क्षेत्र मैदान हैं जो कृषि और उद्योग के विकास के लिए सुविधाजनक हैं।",
-    "लगभग 30 प्रतिशत भू-क्षेत्र पर विस्तृत रूप से पर्वत स्थित हैं जो बारहमासी नदियों के प्रवाह को सुनिश्चित करते हैं, पर्यटन विकास के लिए अनुकूल परिस्थितियाँ प्रदान करता है और पारिस्थितिकी के लिए महत्त्वपूर्ण है।",
-    "लगभग 27 प्रतिशत हिस्सा पठारी क्षेत्र है जिसमें खनिजों, जीवाश्म ईंधन और वनों का अपार संचय कोष है।"
+    "About 43 percent of the land area is plain, which provides facilities for agriculture and industry.",
+    "Mountains account for about 30 percent of the total surface area of the country and ensure perennial flow of some rivers, provide facilities for tourism, and ecological aspects.",
+    "About 27 percent of the area of the country is the plateau region, which possesses rich reserves of minerals, fossil fuels, and forests."
    ]
   },
   {
    "type": "text",
-   "text": "भारत में भू-उपयोग प्रारूप भू-उपयोग को निर्धारित करने वाले तत्व हैं- -+ भौतिक कारक जैसे- भू-आकृति, जलवायु और मृदा के प्रकार। - मानवीय कारक में जैसे-जनसंख्या-घनत्व, प्रौद्योगिक क्षमता, संस्कृति और परम्पराएँ इत्यादि शामिल हैं।"
+   "text": "Land Use Pattern in India: The use of land is determined by: - Physical factors such as topography, climate, and soil types. - Human factors such as population density, technological capability, and culture and traditions, etc."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "भारत का कुल भौगोलिक क्षेत्रफल 32.8 लाख वर्ग किमी. है, परन्तु इसके 93 प्रतिशत भाग के ही भू-उपयोग आंकड़ें उपलब्ध हैं क्योंकि पूर्वात्तर प्रान्तों असम को छोड़कर अन्य प्रान्तों के सूचित क्षेत्र के बारे में जानकारी उपलब्ध नहीं हैं। -* इसके अलावा जम्मू और कश्मीर में पाकिस्तान और चीन अधिकृत क्षेत्रों के भूमि उपयोग का सर्वेक्षण भी नहीं हुआ है।"
+    "Total geographical area of India is 32.8 lakh sq. km. Land use data, however, is available only for 93 percent of the total geographical area because the land use reporting for most of the north-east states except Assam has not been done fully. - Moreover, some areas of Jammu and Kashmir occupied by Pakistan and China have also not been surveyed."
    ]
   },
   {
    "type": "text",
-   "text": "भूमि-निम्नीकरण और संरक्षण उपाय"
+   "text": "Land Degradation and Conservation Measures"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "कुछ मानव क्रियाओं जैसे वनोन्मूलन, अतिपशुचारण, खनन ने भूमि के निम्नीकरण में मुख्य भूमिका निभाई है।"
+    "Some human activities such as deforestation, overgrazing, and mining have contributed significantly to land degradation."
    ]
   },
   {
    "type": "heading",
-   "text": "• भूमि निम्नीकरण को रोकने के उपाय",
+   "text": "• Measures to control land degradation",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "-* वनारोपण -* चरागाहों का उचित प्रबंधन -* पशुचारण नियंत्रण - रेतीले टीलों को कांटेदार झाड़ियाँ द्वारा स्थिरीकरण -* बंजर भूमि का उचित प्रबंधन -* खनन नियंत्रण मृदा संसाधन"
+   "text": "- Afforestation - Proper management of grazing - Control on overgrazing - Stabilisation of sand dunes by growing thorny bushes - Proper management of wastelands - Control of mining activities. Soil as a Resource"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "मृदा अथवा मिट्टी सबसे महत्वपूर्ण नवीकरणीय प्राकृतिक संसाधन है।",
-    "यह पौधों के विकास का माध्यम है जो पृथ्वी पर विभिन्न प्रकार के जीवों का पोषण करती है। मृदा का वर्गीकरण मृदा बनने की प्रक्रिया को निर्धारित करने वाले तत्वों, उनके रंग, गहराई, गठन, आयु व रासायनिक और भौतिक गुणों के आधार पर भारत की मृदाओं को निम्नलिखित प्रकारों में बाँटा जा सकता है-"
+    "Soil is the most important renewable natural resource.",
+    "It is the medium of plant growth and supports different types of living organisms on the earth. Classification of Soils: On the basis of the factors responsible for soil formation, colour, thickness, texture, age, chemical and physical properties, the soils of India are classified into the following types:"
    ]
   },
   {
    "type": "heading",
-   "text": "• जलोढ़ मृदा",
+   "text": "• Alluvial Soils",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "- संपूर्ण उत्तरी मैदान जलोढ़ मृदा से बना है। - पूर्वी तटीय मैदान विशेषकर महानदी, गोदावरी, कृष्णा और कावेरी नदियों के डेल्टे भी जलोढ़ मृदा से बने हैं | -+ अधिकतम उपजाऊ होने के कारण जलोढ़ मृदा वाले क्षेत्रों में गहन कृषि की जाती है जिससे यहाँ जनसंख्या घनत्व भी अधिक है। -+ अधिकतर जलोढ़ मृदाएँ पोटाश, फास्फोरस और चूनायुक्त होती हैं, जो इसे गन्ने, चावल, गेंहूँ और अन्य अनाजों और दलहन फसलों की खेती के लिए उपयुक्त बनाती हैं।"
+   "text": "- The entire northern plains are made of alluvial soil. - It is also found in the eastern coastal plains particularly in the deltas of the Mahanadi, the Godavari, the Krishna, and the Kaveri rivers. - Due to its high fertility, regions of alluvial soils are intensively cultivated and densely populated. - Mostly these soils contain adequate proportion of potash, phosphorus, and lime, which are ideal for the growth of sugarcane, paddy, wheat, and other cereal and pulse crops."
   },
   {
    "type": "heading",
-   "text": "• काली मृदा",
+   "text": "• Black Soil",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "-+ इन मृदाओं का रंग काला है और इन्हें ‘रेगर’ मृदाएँ भी कहा जाता है। -* काली मृदा कपास की खेती के लिए उचित समझी जाती है और इसे काली कपास मृदा के नाम से भी जाना जाता है। - ये मृदाएँ महाराष्ट्र, सौराष्ट्र, मालवा, मध्य प्रदेश और छत्तीसगढ़ के पत्थर पर पाई जाती हैं और दक्षिण-पूर्वी दिशा में गोदावरी और कृष्णा नदियों की घाटियों तक फैली है। -* काली मृदा बहुत महीन कणों अर्थात्‌ मृत्तिका से बनी हैं।"
+   "text": "- These soils are black in colour and are also known as regur soils. - Black soil is ideal for growing cotton and is also known as black cotton soil. - These soils are found in the plateaus of Maharashtra, Saurashtra, Malwa, Madhya Pradesh, and Chhattisgarh, and extend in the south-east direction along the Godavari and the Krishna valleys. - The black soils are made up of extremely fine, i.e., clayey material."
   },
   {
    "type": "text",
-   "text": "-* इनकी नमी धारण करने की क्षमता बहुत होती है। -+ ये मृदाएँ कैल्सियम कार्बोनेट, मैग्रीशियम, पोटाश और चूने जैसे पौष्टिक तत्वों से परिपूर्ण होती हैं।"
+   "text": "- They are well-known for their capacity to hold moisture. - In addition, they are rich in soil nutrients such as calcium carbonate, magnesium, potash, and lime."
   },
   {
    "type": "heading",
-   "text": "• लाल और पीली मृदा",
+   "text": "• Red and Yellow Soils",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "-3 लाल मृदा दक्कन पठार के पूर्वी और दक्षिणी हिस्सों में रवेदार आग्रेय चट्टानों पर कम वर्ष वाले भागों में विकसित हुई हैं। -+ लाल और पीली मृदाएँ उड़ीसा, छत्तीसगढ़, मध्य गंगा मैदान के दक्षिणी छोर पर और पश्चिमी घाट क्षेत्रों में पहाड़ी पद पर पाई जाती है। -* इन मृदाओं का लाल रंग रवेदार आग्रेय और रूपांतरित चट्टानों में लौह धातु के प्रसार के कारण होता है।"
+   "text": "- Red soil develops on crystalline igneous rocks in areas of low rainfall in the eastern and southern parts of the Deccan plateau. - Yellow and red soils are also found in parts of Odisha, Chhattisgarh, southern parts of the middle Ganga plain, and along the piedmont zone of the Western Ghats. - These soils develop a reddish colour due to diffusion of iron in crystalline and metamorphic rocks."
   },
   {
    "type": "heading",
-   "text": "• लेटराइट मृदा",
+   "text": "• Laterite Soil",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "-२ लेटराइट मृदा उच्च तापमान और अत्यधिक वर्षा वाले क्षेत्रों में विकसित होती है। - ये मृदाएँ मुख्य तौर पर कर्नाटक, केरल, तमिलनाडु, मध्य प्रदेश और उड़ीसा तथा असम के पहाड़ी क्षेत्र में पाई जाती है।"
+   "text": "- Laterite soil develops under tropical and subtropical climate with high temperature and heavy rainfall. - These soils are mainly found in Karnataka, Kerala, Tamil Nadu, Madhya Pradesh, and the hilly areas of Odisha and Assam."
   },
   {
    "type": "text",
-   "text": "-* इस मृदा पर अधिक मात्रा में खाद और रासायनिक उर्वरक डालकर ही खेती की जा सकती है। -* इस मृदा में ह्यूमस की मात्रा कम पाई जाती है क्योंकि अत्यधिक तापमान के कारण जैविक पदार्थों को अपघटित करने वाले बैक्टीरिया नष्ट हो जाते हैं।"
+   "text": "- This soil is suitable for cultivation with adequate doses of manures and chemical fertilisers. - Humus content of the soil is low because most of the microorganisms, particularly the decomposers like bacteria, get destroyed due to high temperature."
   },
   {
    "type": "heading",
-   "text": "• मरूस्थली मृदा",
+   "text": "• Arid Soils",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "- ये मृदाएँ मुख्यतः पश्चिमी राजस्थान में पाई जाती हैं। -* इस मृदा को सही तरीके से सिंचित करके कृषि योग्य बनाया जा सकता है। - शुष्क जलवायु और उच्च तापमान के कारण जलवाष्प दर अधिक है और मृदाओं में हूमस और नमी की मात्रा कम होती है। -3 नमक की मात्रा अधिक पाए जाने के कारण झीलों से जल वाष्पीकृत करके खाने का नमक भी बनाया जाता है।"
+   "text": "- These soils are mainly found in western Rajasthan. - After proper irrigation these soils become cultivable. - Due to the dry climate and high temperature, evaporation is faster and the soil lacks humus and moisture. - In some areas the salt content is very high and common salt is obtained by evaporating the water from lakes."
   },
   {
    "type": "heading",
-   "text": "• वन मृदा",
+   "text": "• Forest Soils",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "- ये मृदाएँ आमतौर पर पहाड़ी और पर्वतीय क्षेत्रों में पाई जाती हैं जहाँ पर्याप्त वर्षा-वन उपलब्ध है। -* इन मृदाओं के गठन में पर्वतीय पर्यावरण के अनुसार बदलाव आता है। - नदी घाटियों में ये मृदाएँ दोमट और सिल्टदार होती हैं, परन्तु ऊपरी ढालों पर इनका गठन मोटे कणों का होता है। - नदी घाटियों के निचले क्षेत्रों, विशेषकर नदी सोपानों और जलोढ़ पंखों, आदि में ये मृदाएँ उपजाऊ होती हैं।"
+   "text": "- These soils are generally found in the hilly and mountainous areas where sufficient rain forests are available. - The soil texture varies according to the mountain environment where they are formed. - They are loamy and silty in valley sides and coarse-grained in the upper slopes. - In the lower parts of the valleys particularly on the river terraces and alluvial fans, these soils are fertile."
   },
   {
    "type": "text",
-   "text": "मृदा अपरदन और संरक्षण"
+   "text": "Soil Erosion and Soil Conservation"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "मृदा अपरदन के प्राकृतिक कारक: पवन, हिमनदी और जल मृदा अपरदन के प्राकृतिक तत्व हैं।",
-    "मानवीय कारक: जैसे- वनोन्मूलन, अतिपशुचारण, निर्माण और खनन आदि मृदा अपरदन के मानवीय कारक हैं।"
+    "Natural agents of soil erosion: Wind, glacier, and water are natural agents of soil erosion.",
+    "Human factors: Deforestation, overgrazing, construction, and mining, etc., are human factors of soil erosion."
    ]
   },
   {
    "type": "heading",
-   "text": "• मृदा संरक्षण के उपाय",
+   "text": "• Measures of soil conservation",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "-* सोपान अथवा सीढ़ीदार कृषि -* पट्टी कृषि - पेड़ों को कतार में लगाकर रक्षक मेखला बनाना"
+   "text": "- Step or terrace cultivation - Strip cropping - Planting lines of trees to create shelter belts"
   },
   {
    "type": "heading",
-   "text": "सारांश",
+   "text": "Summary",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. भारत में संसाधन नियोजन:- तीन सोपान –"
+    "1. Resource Planning in India: Three steps –"
    ]
   },
   {
    "type": "text",
-   "text": "(क) देश के विभिन्न प्रदेशों में संसाधनों की पहचान कर उनकी तालिका बनाना। (ख) संसाधन विकास योजनाएँ लागू करने के लिए उपयुक्त प्रौद्योगिकी, कौशल और संस्थागत नियोजन ढाँचा तैयार करना। (ग) संसाधन विकास योजनाओं और राष्ट्रीय विकास योजना में समन्वय स्थापित करना।"
+   "text": "(a) Identification and inventory of resources across the regions of the country. (b) Evolving a planning structure endowed with appropriate technology, skill, and institutional set up for implementing resource development plans. (c) Matching the resource development plans with overall national development plans."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. भारत में भू-उपयोग प्रारूप: -"
+    "2. Land Use Pattern in India: -"
    ]
   },
   {
    "type": "text",
-   "text": "भारत का भौगोलिक क्षेत्रफल 32.8 लाख वर्ग कि.मी.। 93 प्रतिशत भाग के ही भू-उपयोग के आंकड़े उपलब्ध। असम को छोड़कर अन्य प्रांतों के सूचित क्षेत्र के बारे में जानकारी नहीं। जम्मू और कश्मीर में पाकिस्तान और चीन अधिकृत क्षेत्रों के भूमि उपयोग का सर्वेक्षण नहीं हुआ। स्थाई चरागाहों के अंतर्गत भूमि में कमी आई। परती भूमि - जिस भूमि पर दो - तीन सालों में एक फसल ही ली जाती है। शुद्ध बोया गया क्षेत्र - एक वर्ष में बोया गया कुल क्षेत्र। पंजाब और हरियाणा में शुद्ध बोया गया क्षेत्र सबसे अधिक।"
+   "text": "Total geographical area of India is 32.8 lakh sq. km. Land use data is available only for 93 percent of the total area. Information about the reporting area of states other than Assam is not available. Land use in areas of Jammu and Kashmir occupied by Pakistan and China has not been surveyed. The land under permanent pasture has decreased. Fallow land – land left uncultivated so that only one crop is taken in two to three years. Net sown area – total area sown once in a year. Net sown area is highest in Punjab and Haryana."
   },
   {
    "type": "text",
-   "text": "अरूणाचल प्रदेश मिजोरम, मणिपुर और अंडमान निकोबार में कम शुद्ध बोया गया क्षेत्र। भारत में 54 प्रतिशत भाग पर खेती। भारत में राष्ट्रीय वन नीति 1952 में। बंजर भूमि-पहाड़ी चट्टानें, सूखी और मरूस्थलीय भूमि। गैर कृषि प्रयोजनों में बस्तियाँ, सड़के, रेल लाईन, उद्योग। भू-संसाधनों का निम्नीकरण - लंबे समय तक लगातार भूमि संरक्षण और प्रबंधन की अवहेलना करने एवं लगातार भू- उपयोग के कारण।"
+   "text": "Net sown area is very low in Arunachal Pradesh, Mizoram, Manipur, and Andaman Nicobar Islands. About 54 percent of the total reporting area in India is under cultivation. National Forest Policy in India was formulated in 1952. Wasteland includes rocky, arid, and desert areas. Land put to non-agricultural uses includes settlements, roads, railways, and industry. Degradation of land resources is caused by continuous use of land over a long period of time without taking appropriate measures to conserve and manage it."
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित प्रश्नों के उत्तर दें",
+   "text": "Answer the following questions",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. संसाधन नियोजन के तीन सोपान कौन से है? विवेचना करें।",
-    "2. भारत में संपूर्ण भू-उपयोग के आंकडें उपलब्ध क्यों नहीं हैं?",
-    "3. स्थाई चरागाहों के अंतर्गत भूमि कम क्यों हो रही है?",
-    "4. शुद्ध बोया गया क्षेत्र किसे कहते हैं? भारत के कौन से क्षेत्र में शुद्ध बोया गया क्षेत्र अधिक है?",
-    "5. बंजर भूमि में कौन सा क्षेत्र आता है?",
-    "6. भू-संसाधनों के निम्नीकरण के मुख्य दो कारणों का विवरण दें।"
+    "1. What are the three steps of resource planning? Discuss.",
+    "2. Why is complete land use data not available in India?",
+    "3. Why is the land under permanent pastures decreasing?",
+    "4. What is meant by net sown area? In which region of India is the net sown area high?",
+    "5. Which areas come under wasteland?",
+    "6. Describe the two main causes of degradation of land resources."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर"
+   "text": "Ans."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. (क) देश के विभिन्न प्रदेशों में संसाधनों की पहचान कर उनकी तालिका बनाना।"
+    "1. (a) Identification and inventory of resources across the regions of the country."
    ]
   },
   {
    "type": "text",
-   "text": "(ख) संसाधन विकास योजनाएँ लागू करने के लिए उपयुक्त प्रौद्योगिकी, कौशल और संस्थागत नियोजन ढाँचा तैयार करना। (ग) संसाधन विकास योजनाओं और राष्ट्रीय विकास योजना में समन्वय स्थापित करना।"
+   "text": "(b) Evolving a planning structure endowed with appropriate technology, skill, and institutional set up for implementing resource development plans. (c) Matching the resource development plans with overall national development plans."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. भारत में कुल 93% भू- उपयोग के आंकड़े उपलब्ध है क्योंकि पूर्वोत्तर प्रांतों असम को छोड़कर अन्य प्रांतों के सूची क्षेत्रों के बारे में जानकारी उपलब्ध नहीं है। इसके अलावा जम्मू कश्मीर में पाकिस्तान एवं चीन अधिकृत क्षेत्रों के भूमि उपयोग का सर्वेक्षण भी नहीं हुआ है।"
+    "2. In India, land use data is available for only 93% of the total area because land use reporting for most of the north-eastern states except Assam has not been done. Moreover, areas of Jammu and Kashmir occupied by Pakistan and China have also not been surveyed."
    ]
   },
   {
@@ -346,19 +346,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• भूमि निम्नीकरण"
+     "label": "• Land Degradation"
     },
     {
      "icon": "ic_2",
-     "label": "• जलोढ़ मृदा"
+     "label": "• Alluvial Soils"
     },
     {
      "icon": "ic_3",
-     "label": "• काली मृदा"
+     "label": "• Black Soil"
     },
     {
      "icon": "ic_4",
-     "label": "• लाल और पीली मृ"
+     "label": "• Red and Yellow Soil"
     }
    ]
   }

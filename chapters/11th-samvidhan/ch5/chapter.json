@@ -1,200 +1,200 @@
 {
- "title": "पाठ - 5 विधायिका",
- "subtitle": "BHARAT KA SAMVIDHAN · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 5 - Legislature",
+ "subtitle": "INDIAN CONSTITUTION AT WORK · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिंदु- लोकतंत्रीय शासन में विधायिका का महत्व बहुत अधिक होता है। भारत में संसदीय शासन प्रणाली अपनायी गयी है जो कि बिट्रिश प्रणाली पर आधारित है। सरकार के तीन अंग होते है विधायिका, कार्यपालिका तथा न्यायपालिका। विधायिका का चुनाव जनता द्वारा होता है। इसलिए यह जनता का प्रतिनिधि बनकर कानून का निर्माण करती है। इसकी बहस, विरोध, प्रदशन, बहिर्गमन, सर्वसम्मति, सरोकार और सहयोग आदि अत्यंत जीवंत बनाय रखती है।"
+   "text": "Points to Remember: In a democratic system of governance, the legislature holds immense importance. India has adopted a parliamentary system of government based on the British system. There are three organs of government: Legislature, Executive, and Judiciary. The legislature is elected by the people; therefore, it makes laws as the representative of the people. Debates, protests, demonstrations, walkouts, unanimity, concern, and cooperation keep it very vibrant."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 विधायिका",
+   "caption": "Chapter 5 - Legislature",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "संविधान के अनुच्छेद 76 के अनुसार भारतीय संसद में दो सदनों के साथ-साथ राष्ट्रपति को भी सम्मिलित किया जाता है। द्वि-सदनात्मक राष्ट्रीय विधायिका से अभिप्राय समाज के सभी वर्गों और देश के सभी क्षेत्रें को समुचित प्रतिनिधित्व दे सकें। दूसरा लाभ संसद के प्रत्येक निर्णय पर दूसरे सदन में पुनर्विचार हो। भारतीय संसद का ऊपरी सदन राज्य सभा है। इसमें अधिकतम 250 सदस्य होते हैं जिनमें 12 राष्ट्रपति द्वारा मनोनीत और 238 राज्यों द्वारा अप्रत्यक्ष चुनाव द्वारा निर्वाचित होते है।"
+   "text": "According to Article 79 of the Constitution, the Indian Parliament consists of the President and the two Houses. A bicameral national legislature ensures that all sections of our society and all geographical regions of the country get adequate representation. Another advantage is that every decision taken by one House goes to the other House for its reconsideration. The upper House of the Indian Parliament is the Rajya Sabha. It has a maximum strength of 250 members, of whom 12 are nominated by the President and 238 are indirectly elected by the states."
   },
   {
    "type": "text",
-   "text": "इनका निर्वाचन 6 वर्ष के लिए किया जाता है। राज्य सभा एक स्थायी सदन है। प्रत्येक 2 वर्ष बाद इसके एक तिहाई सदस्यों का चुनाव होता है। अमेरिका के द्वितीय सदन (सीनेट) में प्रत्येक राज्य को समान प्रतिनिधित्व दिया गया है भारत में अधिक जनसंख्या वाले राज्य को अधिक व कम जनसंख्या वाले राज्य को कम प्रतिनिधित्व दिया गया है। राज्य सभा को प्रतिनिधि को योग्यता"
+   "text": "They are elected for a term of 6 years. The Rajya Sabha is a permanent House; every two years, one-third of its members complete their term and elections are held for those one-third seats only. In the second chamber of the USA (Senate), every state has equal representation, whereas in India states with larger populations get more representatives than states with smaller populations. Qualifications for a member of the Rajya Sabha:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. वह भारत का नागरिक हो।",
-    "2. 30 वर्ष की आयु का हो।"
+    "1. He/she must be a citizen of India.",
+    "2. He/she must have completed 30 years of age."
    ]
   },
   {
    "type": "text",
-   "text": "1951 के जन-प्रतिनिधि कानून के अनुसार राज्य सभा या लोकसभा के उम्मीदवार का नाम किसी-न किसी संसदीय निर्वाचक-क्षेत्र में पंजीकृत अवश्य हो।"
+   "text": "According to the Representation of the People Act, 1951, a candidate for the Rajya Sabha or the Lok Sabha must have his/her name registered in any parliamentary constituency."
   },
   {
    "type": "text",
-   "text": "राज्य सभा की शक्तियां व कार्य वित्तीय शक्तियां वित्त विधेयक पर राज्य सभा 14 दिन तक विचार कर सकती है। संविधान-संशोधन संबंधी शक्तियां प्रशासनिक शक्तियों - मंत्रियों से उनके विभागों कें संबंध में प्रश्न, राज्य सभा में भी पूछे जा सकते है।"
+   "text": "Powers and Functions of the Rajya Sabha: Financial Powers—the Rajya Sabha can consider a money bill for up to 14 days. Constitutional Amendment Powers. Administrative Powers—questions regarding ministries and their departments can also be asked in the Rajya Sabha."
   },
   {
    "type": "def",
-   "term": "अन्य शक्तियां",
-   "text": "चुनाव, महाभियोग, आपात स्थिति की घोषणा, न्यायाधीश को उसके पद से हटाया जाना इत्यादि पर दोनों सदनों पर अनुमति जरूरी है।",
+   "term": "Other Powers",
+   "text": "Approval of both Houses is necessary for elections (of the President and Vice-President), impeachment, proclamation of emergency, removal of judges from office, etc.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "लोकसभा भारतीय संसद का निम्न सदन है। इसमें अधिकतम 250 सदस्य हो सकते है। वर्तमान में इसमें 543 निर्वाचित सदस्यों के साथ-साथ एग्लों इंडियन समुदाय के दो मनोनित सदस्यों का चुनाव प्रत्यक्ष जनता द्वारा किया जाता है। इसका कार्यकाल 5 वर्ष निर्धारित है परंतु इसे समय से पहले भी भंग किया जा सकता है। भारत में संसदीय शासन प्रणाली होने के कारण लोकसभा अधिक शक्तिशाली है क्योंकि इसके सदस्यों का निर्वाचन प्रत्यक्ष रूप से होता है। इसे कार्यपालिका को हटाने की शक्ति भी प्राप्त है।"
+   "text": "The Lok Sabha is the lower House of the Indian Parliament. It can have a maximum of 552 members. Currently, it consists of 543 members directly elected by the people along with two nominated members from the Anglo-Indian community. Its tenure is fixed at 5 years, although it can be dissolved even before the completion of its term. Owing to the parliamentary system of government in India, the Lok Sabha is more powerful because its members are directly elected. It also has the power to remove the executive."
   },
   {
    "type": "heading",
-   "text": "संसद के प्रमुख कार्य",
+   "text": "Main Functions of Parliament",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. कानून बनाना",
-    "2. कार्यपालिका पर नियंत्रण",
-    "3. वित्तीय कार्य: बजट पारित करना",
-    "4. संविधान संशोधन",
-    "5. निर्वाचन संबंधी कार्य",
-    "6. न्यायिक कार्य",
-    "7. प्रतिनिधित्व",
-    "8. बहस का मंच लोक सभा की विशेष शक्तियां:- धन विधेयक प्रस्तुत करना उसे संशोधित व अस्वीकार कर सकती है। मंत्रिपरिषद्‌ केवल लोकसभा के प्रति उत्तरदायी है।"
+    "1. Legislative Function (Law-making)",
+    "2. Control of Executive",
+    "3. Financial Function: Passing the budget",
+    "4. Constitutional Amendments",
+    "5. Electoral Functions",
+    "6. Judicial Functions",
+    "7. Representation",
+    "8. Debating Function. Special Powers of the Lok Sabha: Can introduce, amend, or reject Money Bills. The Council of Ministers is responsible only to the Lok Sabha."
    ]
   },
   {
    "type": "text",
-   "text": "विधेयक - प्रस्तावित कानून का प्रारूप"
+   "text": "Bill: A draft of a proposed law."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सरकारी विधेयक- जो मंत्रियों द्वारा पेश किये जाते है।",
-    "1. धन विधेयक",
-    "2. साधारण विधेयक",
-    "3. संविधान संशोधन विधेयक",
-    "2. गैर सरकारी विधेयक- संसद का अन्य कोई सदस्य पेश करता है।",
-    "1. साधारण विधेयक",
-    "2. संविधान संशोधन विधेयक"
+    "1. Government Bill: Introduced by a Minister.",
+    "1. Money Bill",
+    "2. Ordinary Bill",
+    "3. Constitution Amendment Bill",
+    "2. Private Member's Bill: Introduced by any other member of Parliament.",
+    "1. Ordinary Bill",
+    "2. Constitution Amendment Bill"
    ]
   },
   {
    "type": "text",
-   "text": "प्रक्रिया: -"
+   "text": "Procedure:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. प्रथम वाचन",
-    "2. द्वितीय वाचन (समिति स्तर)",
-    "3. समिति की रिपोर्ट पर चर्चा",
-    "4. तृतीय वाचन",
-    "5. दूसरे सदन में प्रक्रिया",
-    "6. राष्ट्रपति की स्वीकृति"
+    "1. First Reading",
+    "2. Second Reading (Committee stage)",
+    "3. Discussion on Committee Report",
+    "4. Third Reading",
+    "5. Procedure in the other House",
+    "6. Assent of the President"
    ]
   },
   {
    "type": "heading",
-   "text": "संसदीय नियंत्रण के साधन",
+   "text": "Instruments of Parliamentary Control",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. बहस और चर्चा: प्रश्न काल, शून्य काल, स्थगन प्रस्ताव",
-    "2. कानूनो की स्वीकृति या अस्वीकृति",
-    "3. वित्तीय नियंत्रण",
-    "4. अविश्वास प्रस्ताव, निन्‍्दा प्रस्ताव संसदीय समितियाँ:- ‘समिति’ एक छोटी संख्या है जिसे विशेष कार्य सौंपा जाता है ये विभिन्न मामलों पर विचार विमर्श करती हैं और प्रशासनिक कार्यों पर निगरानी रखती है।"
+    "1. Deliberation and discussion: Question Hour, Zero Hour, Adjournment Motion",
+    "2. Approval and refusal of laws",
+    "3. Financial control",
+    "4. No-Confidence Motion, Censure Motion. Parliamentary Committees: A 'committee' is a small body entrusted with specific tasks; they deliberate on various matters and keep a watch on administrative activities."
    ]
   },
   {
    "type": "text",
-   "text": "समितियां-"
+   "text": "Committees:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. वित्तीय समितियां-",
-    "1. लोक लेखा समिति:- भारत सरकार के विभिन्न विभागां का खर्च नियमानुसार हुआ है या नहीं।",
-    "2. प्राकलन समिति:- खर्च में किफायत किस तरह की जा सकती है।",
-    "3. लोक उपक्रम समिति:- सरकारी उद्योगों की रिपोर्ट की जांच करती है कि उद्योग का व्यवसाय कुशलता पूर्वक चलाये जा रहे है या नही।",
-    "2. विभागीय स्थायी समितियां - यह कृषि, वाणिज्य उद्योग, गृह मंत्रलय इत्यादि संबंधित विद्यायकों की जांच करती है।"
+    "1. Financial Committees:",
+    "1. Public Accounts Committee: Examines whether the expenditure of various departments of the Government of India has been incurred according to rules.",
+    "2. Estimates Committee: Suggests how economies can be effected in expenditure.",
+    "3. Committee on Public Undertakings: Examines reports of public sector undertakings to see whether they are being run efficiently.",
+    "2. Departmentally Related Standing Committees: Examine bills related to agriculture, commerce and industry, home affairs, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "3. अन्य समितियां",
+   "text": "3. Other Committees",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "नियमन समिति- विशेषाधिकार समिति- कार्य-मंत्रणा समिति- आश्वासन समिति"
+   "text": "Rules Committee, Privileges Committee, Business Advisory Committee, Committee on Government Assurances"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. तदर्थ समितियों - विशिष्ट विषयों की जांच-पड़ताल करने तथा रिपोर्ट देने के लिए समय-समय पर गठन किया जाता है। बोफोर्स समझौतो से संबंधित संयुक्त समिति। समितियों द्वारा दिये गए सुझावों को संसद शायद ही नामंजूर करती है।"
+    "4. Ad-hoc Committees: Constituted from time to time to inquire into and report on specific subjects, such as the Joint Parliamentary Committee on the Bofors deal. Parliament rarely rejects the suggestions made by these committees."
    ]
   },
   {
    "type": "text",
-   "text": "संसद स्वयं को किस प्रकार नियंत्रित करती है।"
+   "text": "How does Parliament regulate itself?"
   },
   {
    "type": "text",
-   "text": "संसद का सार्थक व अनुशासित होना। सदन का अध्यक्ष विधायिका की कार्यवाही के मामले में सर्वोच्च अधिकारी होता है। दल बदल निरोधक कानून द्वारा 1985 में 52 वां संशोधन किया गया। 91 वें संविधान संशोधन द्वारा दुबारा संशोधित किया गया।"
+   "text": "Making Parliament meaningful and disciplined. The presiding officer of the legislature is the final authority in matters of regulating the business of the legislature. The Anti-Defection Law was enacted through the 52nd Amendment in 1985 and was subsequently modified by the 91st Constitutional Amendment."
   },
   {
    "type": "text",
-   "text": "यदि कोई सदस्य अपने दल के नेतृत्व के आदेश के बावजूद सदन में उपस्थित न हो या दल के निर्देश के विपरीत सदन में मतदान करे अथवा स्वेच्छा से दल की सदस्यता से त्यागपत्र दे उसे ‘दलबदल’ कहा जाता है। अध्यक्ष उसे सदन की सदस्यता के अयोग्य ठहरा सकता है। भारतीय संघात्मक सरकार में 29 राज्य 7 केन्द्र प्रशासित इकाइयों मिलकर भारत में संघीय शासन की स्थापना करती है। दिल्ली को राष्ट्रीय राजधानी क्षेत्र का दर्जा किया गया है। भारत के प्रत्येक राज्य में विधान मंडल की व्यवस्था एक समान नहीं है। कुछ राज्यों में एक सदनीय तथा कुछ राज्यों में द्वि-सदनीय व्यवस्था है। राज्यों में कानून निर्माण का र्य विधानमण्डलों को दिया गया है।"
+   "text": "If a member remains absent in the House when asked by the party leadership to remain present, or votes against the instructions of the party, or voluntarily leaves the membership of the party, it is deemed as 'defection'. The presiding officer can disqualify such a member from the membership of the House. In the Indian federal system, 29 states and 7 Union Territories together constitute the federal government in India. Delhi has been given the status of the National Capital Territory. The structure of the State Legislature is not uniform across all states in India; some states have a unicameral legislature while others have a bicameral legislature. The power to make laws in the states has been vested in the State Legislatures."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निम्न सदन को विधान सभा",
-    "2. उच्च सदन को विधान परिषद्‌ कहा जाता है।"
+    "1. The lower House is called the Legislative Assembly (Vidhan Sabha).",
+    "2. The upper House is called the Legislative Council (Vidhan Parishad)."
    ]
   },
   {
    "type": "def",
-   "term": "द्विसदनीय राज्य",
-   "text": "जम्मू और कश्मीर, उत्तर प्रदेश, बिहार, महाराष्ट्र व कर्नाटक है। बाकी सभी राज्य एक सदनीय है।",
+   "term": "Bicameral States",
+   "text": "Jammu and Kashmir, Uttar Pradesh, Bihar, Maharashtra, and Karnataka have bicameral legislatures. All other states are unicameral.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "1. विधान सभा की शक्तियाँ",
+   "text": "1. Powers of the Legislative Assembly",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) विधायी कार्यशक्ति",
-    "(ii) वित्तीय शक्तियां",
-    "(iii) कार्यपालिका शक्तियां",
-    "(iv) चुनाव संबंधी कार्य",
-    "(v) संविधान संशोधन संबंधी शक्तियाँ",
-    "2. विधान परिषद की शक्तियाँ",
-    "(i) विधायी शक्तियां",
-    "(ii) वित्तीय शक्तियां",
-    "(iii) कार्यपालिका शक्तियां दोनों सदन राज्य विधान पालिका के आवश्यक अंग होते हुए भी संविधान ने विधानसभा को बहुत शक्तिशाली व प्रभावशाली स्थिति प्रदान की है।"
+    "(i) Legislative powers",
+    "(ii) Financial powers",
+    "(iii) Executive powers",
+    "(iv) Electoral functions",
+    "(v) Powers regarding Constitutional Amendments",
+    "2. Powers of the Legislative Council",
+    "(i) Legislative powers",
+    "(ii) Financial powers",
+    "(iii) Executive powers. Even though both Houses are essential parts of the State Legislature, the Constitution has conferred a much stronger and more effective position upon the Legislative Assembly."
    ]
   },
   {
@@ -203,19 +203,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "संसद के प्रमुख क"
+     "label": "Main Functions of Parliament"
     },
     {
      "icon": "ic_3",
-     "label": "संसदीय नियंत्रण "
+     "label": "Parliamentary Control"
     },
     {
      "icon": "ic_4",
-     "label": "अन्य समितियां"
+     "label": "Other Committees"
     }
    ]
   }

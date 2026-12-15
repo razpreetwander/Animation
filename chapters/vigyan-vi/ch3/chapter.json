@@ -1,5 +1,5 @@
 {
- "title": "पाठ-3 तंतु से वस्त्र",
+ "title": "Chapter 3: Fibre to Fabric",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,8 +8,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "तंतु :-",
-     "text": "एक प्रकार से रेशे होते है जिससे तागे या धागे बनाये जाते हैं।",
+     "term": "Fibre:",
+     "text": "These are thin strands from which yarns or threads are made.",
      "color": "blue"
     },
     {
@@ -26,23 +26,35 @@
    "blocks": [
     {
      "type": "def",
-     "term": "प्राकृतिक तंतु :-",
-     "text": "जो तंतु पादपों या जंतुओं से प्राप्त होते है उन्हें प्राकृतिक तंतु कहते है।",
+     "term": "Natural fibres:",
+     "text": "The fibres that are obtained from plants or animals are called natural fibres.",
      "color": "green"
     },
     {
      "type": "heading",
-     "text": "पादपों से प्राप्त तंतु :- कपास , रुई , जुट , पटसन आदि ।",
+     "text": "Fibres obtained from plants: Cotton, cotton wool, jute, etc.",
      "color": "green"
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "cotton_plant", "label": "कपास" },
-      { "icon": "cotton_boll", "label": "रुई" },
-      { "icon": "jute_bundle", "label": "जुट" },
-      { "icon": "patsan_stem", "label": "पटसन" }
+      {
+       "icon": "cotton_plant",
+       "label": "Cotton"
+      },
+      {
+       "icon": "cotton_boll",
+       "label": "Cotton wool"
+      },
+      {
+       "icon": "jute_bundle",
+       "label": "Jute"
+      },
+      {
+       "icon": "patsan_stem",
+       "label": "Jute fibre"
+      }
      ]
     }
    ]
@@ -52,21 +64,33 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "जंतुओं से प्राप्त तंतु :- ऊन तथा रेशम आदि।",
+     "text": "Fibres obtained from animals: Wool and silk, etc.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "ऊन भेड़ , बकरी , याक , खरगोश प्राप्त होता है।"
+     "text": "Wool is obtained from sheep, goat, yak, and rabbit."
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "sheep", "label": "भेड़" },
-      { "icon": "goat", "label": "बकरी" },
-      { "icon": "yak", "label": "याक" },
-      { "icon": "rabbit", "label": "खरगोश" }
+      {
+       "icon": "sheep",
+       "label": "Sheep"
+      },
+      {
+       "icon": "goat",
+       "label": "Goat"
+      },
+      {
+       "icon": "yak",
+       "label": "Yak"
+      },
+      {
+       "icon": "rabbit",
+       "label": "Rabbit"
+      }
      ]
     }
    ]
@@ -76,7 +100,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "रेशमी तन्तु रेशम-कीट कोकून से खींचा जाता है।"
+     "text": "Silk fibre is drawn from the cocoon of the silkworm."
     },
     {
      "type": "figure",
@@ -92,35 +116,44 @@
    "blocks": [
     {
      "type": "def",
-     "term": "संश्लिष्ट तंतु :-",
-     "text": "रासायनिक पदार्थों द्वारा बनाये गए तंतु को संश्लिष्ट तंतु कहते है।",
+     "term": "Synthetic fibres:",
+     "text": "Fibres made from chemical substances are called synthetic fibres.",
      "color": "purple"
     },
     {
      "type": "text",
-     "text": "जैसे :- पुलिएस्टर , नायलॉन , और एक्रिलिक संश्लिष्ट तंतुओं के उदाहरण है।"
+     "text": "For example: Polyester, nylon, and acrylic are examples of synthetic fibres."
     },
     {
      "type": "icons",
      "color": "purple",
      "items": [
-      { "icon": "polyester", "label": "पुलिएस्टर" },
-      { "icon": "nylon", "label": "नायलॉन" },
-      { "icon": "acrylic", "label": "एक्रिलिक" }
+      {
+       "icon": "polyester",
+       "label": "Polyester"
+      },
+      {
+       "icon": "nylon",
+       "label": "Nylon"
+      },
+      {
+       "icon": "acrylic",
+       "label": "Acrylic"
+      }
      ]
     }
    ]
   },
   {
    "type": "def",
-   "term": "पादप तंतु :-",
-   "text": "जो तंतु पादपों से प्राप्त होता है।",
+   "term": "Plant fibres:",
+   "text": "Fibres that are obtained from plants.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "उई :-",
-   "text": "रुई एक प्राकृतिक तंतु जो पौधों से प्राप्त होता है।",
+   "term": "Cotton wool:",
+   "text": "Cotton wool is a natural fibre obtained from plants.",
    "color": "green"
   },
   {
@@ -128,12 +161,12 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "कपास की फसल :- काली मृदा तथा जलवायु उष्ण में होती है।",
+     "text": "Cotton crop: Grown in black soil and warm climate.",
      "color": "green"
     },
     {
      "type": "text",
-     "text": "कपास पादप के फल ( कपास गोलक ) के पूर्ण परिपक्व होने के बाद कपास बॉलों से कपास हस्त चयन द्वारा प्राप्त किया जाता है।"
+     "text": "After maturing, the fruits of the cotton plant (cotton bolls) burst open, and cotton is usually picked by hand from the cotton bolls."
     },
     {
      "type": "figure",
@@ -144,13 +177,13 @@
     },
     {
      "type": "def",
-     "term": "कपास ओटना :-",
-     "text": "कपास से बीजों को कंकतन द्वारा पृथक किया जाता है इस प्रक्रिया को कपास ओटना कहते हैं।",
+     "term": "Ginning of cotton:",
+     "text": "Fibres are separated from the seeds by combing. This process is called ginning of cotton.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "आजकल कपास ओटने के लिए मशीनों का उपयोग भी किया जाता है।"
+     "text": "Nowadays, machines are also used for ginning."
     }
    ]
   },
@@ -161,10 +194,10 @@
      "type": "list",
      "color": "green",
      "items": [
-      "पटसन तंतु को पटसन पादप के तने से प्राप्त किया जाता है।",
-      "भारत में इसकी खेती वर्षा-ऋतू में की जाती है।",
-      "भारत में पटसन को प्रमुख रूप से पश्चिम बंगाल , बिहार तथा असम में उगाया जाता है।",
-      "फसल कटाई के पश्चात पादपों के तने को कुछ दिनों तक जल में डुबाकर रखते हैं।"
+      "Jute fibre is obtained from the stem of the jute plant.",
+      "In India, it is cultivated during the rainy season.",
+      "In India, jute is mainly grown in West Bengal, Bihar, and Assam.",
+      "After harvesting, the stems of the harvested plants are immersed in water for a few days."
      ]
     },
     {
@@ -176,8 +209,8 @@
     },
     {
      "type": "def",
-     "term": "पृथक :-",
-     "text": "पटसन-तंतुओं से हाथों द्वारा पृथक कर दिया जाता है।",
+     "term": "Separation:",
+     "text": "The jute fibres are separated from the stems by hand.",
      "color": "orange"
     }
    ]
@@ -187,8 +220,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "कताई :-",
-     "text": "रेशों से तागा बनाने की प्रक्रिया को कताई कहते है। इस प्रक्रिया में , रुई के एक पुंज से रेशों को खींचकर ऐंठते हैं जिससे रेशे पास-पास आ जाते है और तागा बन जाता है।",
+     "term": "Spinning:",
+     "text": "The process of making yarn from fibres is called spinning. In this process, fibres from a mass of cotton wool are drawn out and twisted. This brings the fibres together to form a yarn.",
      "color": "blue"
     },
     {
@@ -205,19 +238,19 @@
    "blocks": [
     {
      "type": "def",
-     "term": "तकली :-",
-     "text": "कताई के लिए एक सरल युक्ति ‘ हस्त तकुआ ‘ का उपयोग किया जाता है तकली कहते है।",
+     "term": "Hand spindle:",
+     "text": "A simple device used for spinning is a hand spindle, also called a takli.",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "चरखा :-",
-     "text": "हाथ से प्रचलित कताई में उपयोग होने वाली एक अन्य युक्ति चरखा है।",
+     "term": "Spinning wheel:",
+     "text": "Another hand-operated device used for spinning is the spinning wheel.",
      "color": "purple"
     },
     {
      "type": "text",
-     "text": "तागो की कताई का कार्य कताई मशीनों की सहायता से किया जाता है।"
+     "text": "Spinning of yarn on a large scale is done with the help of spinning machines."
     }
    ]
   },
@@ -226,13 +259,13 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "तागो से वस्त्र बनाने की विधियाँ :- बुनाई तथा बंधाई",
+     "text": "Methods of making fabric from yarn: Weaving and knitting",
      "color": "red"
     },
     {
      "type": "def",
-     "term": "बुनाई :-",
-     "text": "तागो के दो सेंटो को आपस में व्यवस्थित करके वस्त्र बनाने की प्रक्रिया को बुनाई कहते है।",
+     "term": "Weaving:",
+     "text": "The process of arranging two sets of yarns together to make a fabric is called weaving.",
      "color": "red"
     },
     {
@@ -244,11 +277,11 @@
     },
     {
      "type": "text",
-     "text": "वस्त्रों की बुनाई करघों पर की जाती है। करघे या तो हस्तप्रचालित होते है अथवा विधुतप्रचालित।"
+     "text": "Weaving of fabric is done on looms. The looms are either hand-operated or power-operated."
     },
     {
      "type": "text",
-     "text": "बुनाई तथा बंधाई का उपयोग विभिन्न प्रकार के वस्त्रों के निर्माण में किया जाता है। ये वस्त्रों का उपयोग पहनने की विविध वस्तुओं को बनाने में होता है।"
+     "text": "Weaving and knitting are used for making different kinds of fabric. These fabrics are used for a variety of clothing items."
     }
    ]
   }

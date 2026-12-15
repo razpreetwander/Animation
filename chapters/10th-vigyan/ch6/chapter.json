@@ -1,626 +1,626 @@
 {
- "title": "जैव प्रक्रम",
+ "title": "Life Processes",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "स्वपोषी पोषण",
+   "text": "Autotrophic Nutrition",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्वपोषी पोषण हरे पौधों मे तथा कुछ जीवाणुओं जो प्रकाश संश्लेषण कर सकते हैं, में होता है।"
+   "text": "Autotrophic nutrition occurs in green plants and some bacteria that can perform photosynthesis."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "जैव प्रक्रम",
+   "caption": "Life Processes",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "स्वपोषी पोषण",
+   "text": "Autotrophic Nutrition",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "पोषण का वह तरीका जिसमें जीव अपने आस-पास के वातावरण में उपस्थित सरल अजैव पदाथों जैसे CO₂, पानी और सूर्य के प्रकाश से अपना भोजन स्वयं बनाता है।"
+   "text": "The mode of nutrition in which an organism makes its own food from simple inorganic materials present in its surrounding environment such as CO₂, water and sunlight."
   },
   {
    "type": "text",
-   "text": "उदाहरण : हरे पौधे।"
+   "text": "Example: Green plants."
   },
   {
    "type": "heading",
-   "text": "विषमपोषी पोषण",
+   "text": "Heterotrophic Nutrition",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "पोषण का वह तरीका जिसमें जीव अपना भोजन स्वयं नहीं बना सकता, बल्कि अपने भोजन के लिए अन्य जीवों पर निर्भर होता है।"
+   "text": "The mode of nutrition in which an organism cannot make its own food, but depends on other organisms for its food."
   },
   {
    "type": "text",
-   "text": "उदाहरण : मानव व अन्य जीव। वे सभी प्रक्रम जो संयुक्त रूप से जीव के अनुरक्षण का कार्य करते है, जैव प्रक्रम कहलाते हैं।"
+   "text": "Example: Humans and other organisms. All the processes which together perform the maintenance job of an organism are called life processes."
   },
   {
    "type": "heading",
-   "text": "पोषण श्वसन वहन उत्सर्जन",
+   "text": "Nutrition, Respiration, Transportation, Excretion",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "पोषण",
+   "text": "Nutrition",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "भोजन ग्रहण करना, पचे भोजन का अवशोषण एवं शरीर द्वारा अनुरक्षण के लिए उसका उपयोग, पोषण कहलाता है। पोषण के आधार पर जीवों को दो समूह में बाँटा जा सकता है।"
+   "text": "Taking in food, absorption of digested food and its utilisation by the body for maintenance is called nutrition. On the basis of nutrition, organisms can be divided into two groups."
   },
   {
    "type": "heading",
-   "text": "पोषण",
+   "text": "Nutrition",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "प्रकाश संश्लेषण",
+   "text": "Photosynthesis",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "यह वह प्रक्रम है जिसमें स्वपोषी बाहर से लिए पदाथों को ऊर्जा संचित रूप में परिवर्तित कर देता है। ये पदार्थ कार्बन डाइआॉक्साइड तथा जल के रूप में लिए जाते हैं, जो सूर्य के प्रकाश तथा क्लोरो- फिल की उपस्थिति में कार्बोहाइड्रेट में परिवर्तित कर दिए जाते हैं।"
+   "text": "It is the process by which autotrophs convert substances taken in from the outside into stored forms of energy. This material is taken in the form of carbon dioxide and water, which is converted into carbohydrates in the presence of sunlight and chlorophyll."
   },
   {
    "type": "text",
-   "text": "2 2 6 12 6 2 2 6CO +12H O C H O + 6O + 6H O → क्लारे ािे फल सूर्य का प्रकाश"
+   "text": "6CO₂ + 12H₂O —(Chlorophyll, Sunlight)→ C₆H₁₂O₆ + 6O₂ + 6H₂O"
   },
   {
    "type": "heading",
-   "text": "प्रकाश संश्लेषण के लिए आवश्यक कच्ची सामग्री",
+   "text": "Raw materials essential for photosynthesis",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "सूर्य का प्रकाश",
-    "क्लोरोफिल",
-    "कार्बन डाइआॉक्साइड - स्थलीय पौधे इसे वायुमण्डल से प्राप्त करते हैं।",
-    "जल - स्थलीय पौधे, जड़ों द्वारा मिट्टी से जल का अवशोषण करते हैं।"
+    "Sunlight",
+    "Chlorophyll",
+    "Carbon dioxide - Terrestrial plants obtain it from the atmosphere.",
+    "Water - Terrestrial plants absorb water from the soil through roots."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रकाश संश्लेषण के दौरान निम्नलिखित घटनाएं होती हैं",
+   "text": "The following events occur during photosynthesis",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "क्लोरोफिल द्वारा प्रकाश ऊर्जा को अवशेषित करना ।",
-    "प्रकाश ऊर्जा को रासायनिक ऊर्जा में रूपांतरित करना तथा जल अणुओं का हाइड्रोजन तथा आॉक्सीजन में अपघटन।",
-    "कार्बन डाईआॉक्साइड का कार्बोहाइड्रेट में अपचयन।"
+    "Absorption of light energy by chlorophyll.",
+    "Conversion of light energy to chemical energy and splitting of water molecules into hydrogen and oxygen.",
+    "Reduction of carbon dioxide to carbohydrates."
    ]
   },
   {
    "type": "heading",
-   "text": "रंध्र (Stomata)",
+   "text": "Stomata",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पत्ती की सतह पर जो सूक्ष्म छिद्र होते हैं, उन्हें रंध्र (Stomata) कहते हैं।"
+   "text": "The tiny pores present on the surface of leaves are called stomata."
   },
   {
    "type": "heading",
-   "text": "रंध्र के प्रमुख कार्य",
+   "text": "Main functions of stomata",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "प्रकाश संश्लेषण के लिए गैसों का अधिकांश आदान-प्रदान इन्हीं छिद्रों के द्वारा होता है।",
-    "वाष्पोत्सर्जन प्रक्रिया में जल (जल वाष्प के रूप में) रंध्र द्वारा निकल जाता है।"
+    "Most of the gaseous exchange for photosynthesis takes place through these pores.",
+    "In the process of transpiration, water (in the form of water vapour) is lost through stomata."
    ]
   },
   {
    "type": "def",
-   "term": "चित्र",
-   "text": "रंध्र-पत्ती की सतह पर सूक्ष्म छिद्र श्वसन गैसों के विनिमय और वाष्पोत्सर्जन के लिए खुलते-बंद होते हैं।",
+   "term": "Diagram",
+   "text": "Stomata - tiny pores on the surface of the leaf open and close for exchange of respiratory gases and transpiration.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "I. अमीबा में पोषण",
+   "text": "I. Nutrition in Amoeba",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्राणीसमपोषण (Holozoic) इसमें जीव संपूर्ण भोज्य पदार्थ का अंतर्ग्रहण करते हैं तथा उनका पाचन शरीर के अंदर होता है।"
+   "text": "Holozoic: In this, organisms take in whole food material and digest it inside their body."
   },
   {
    "type": "text",
-   "text": "उदाहरण : अमीबा, मानव।"
+   "text": "Example: Amoeba, humans."
   },
   {
    "type": "heading",
-   "text": "मृतजीवी पोषण",
+   "text": "Saprophytic Nutrition",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "(Saprophytic) मृतजीवी अपना भोजन मृतजीवों के शरीर व सड़े-गले कार्बनिक पदाथों से प्राप्त करते हैं।"
+   "text": "Saprophytes obtain their food from the bodies of dead organisms and decaying organic matter."
   },
   {
    "type": "text",
-   "text": "उदाहरण : फफूंदी, कवक।"
+   "text": "Example: Mould, fungi."
   },
   {
    "type": "heading",
-   "text": "परजीवी पोषण",
+   "text": "Parasitic Nutrition",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "(Parasitic) परजीवी, अन्य जीवों के शरीर के अंदर या बाहर रहकर, उनको बिना मारे, उनसे अपना पोषण प्राप्त करते हैं।"
+   "text": "Parasites live inside or outside the body of other organisms and derive nutrition from them without killing them."
   },
   {
    "type": "text",
-   "text": "उदाहरण : अमरबेल, जूँ, फीताकृमि।"
+   "text": "Example: Cuscuta, lice, tapeworms."
   },
   {
    "type": "heading",
-   "text": "विषमपोषी पोषण (Hetrotrophic Nutrition)",
+   "text": "Heterotrophic Nutrition",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विषमपोषी पोषण"
+   "text": "Heterotrophic Nutrition"
   },
   {
    "type": "heading",
-   "text": "II. पैरामीशियम में पोषण",
+   "text": "II. Nutrition in Paramoecium",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "पैरामीशियम पक्ष्याभ भोजन एक विशिष्ट स्थान से (कोशिका की पूरी सतह ही ग्रहण किया जाता है।"
+   "text": "Paramoecium: Cilia — food is taken in at a specific spot only (the entire surface of the cell"
   },
   {
    "type": "heading",
-   "text": "को ढके होते हैं)",
+   "text": "is covered by them).",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अमीबा भोजन को अपने पादाभ की सहायता से घेर लेता है खाद्य रिक्तिका खाद्य रिक्तिका में जटिल पदार्थ का विघटन सरल पदाथों में किया जाता है।"
+   "text": "Amoeba surrounds food with the help of its pseudopodia → Food vacuole → Inside the food vacuole, complex substances are broken down into simpler ones."
   },
   {
    "type": "text",
-   "text": "बचा हुआ अपच कोशिका की सतह की ओर गति करता है।"
+   "text": "The remaining undigested material moves to the surface of the cell."
   },
   {
    "type": "text",
-   "text": "ये पदार्थ शरीर से बाहर निष्कासित कर दिया जाता है।"
+   "text": "This material is thrown out of the body."
   },
   {
    "type": "heading",
-   "text": "मनुष्य में पोषण",
+   "text": "Nutrition in Human Beings",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अतंग्रहण पाचन अवशोषण स्वांगीकरण बहिःक्षेपण आहार नाल मूल रूप से मुंह से गुदा तक विस्तारित एक लंबी नली है।"
+   "text": "Ingestion, Digestion, Absorption, Assimilation, Egestion. The alimentary canal is basically a long tube extending from the mouth to the anus."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. मुंह → भोजन का अंत ग्रहण ↓ दाँत → भोजन को चबाना ↓ जिह्वा → भोजन को लार के साथ पूरी तरह मिलाना ↓ लार ग्रंथि → लार ग्रंथि से निकलने वाले रस को लार रस या ↓ लार कहते हैं। स्टार्च लार एमिलेस एंजाइम माल्टोस शर्करा",
-    "2. भोजन ग्रसिका → मुंह से आमाशय तक भोजन, ग्रसिका की क्रमाकुंचक गति (Peristaltic ↓ movement) द्वारा ले जाया जाता है।"
+    "1. Mouth → Ingestion of food ↓ Teeth → Chewing of food ↓ Tongue → Mixing food thoroughly with saliva ↓ Salivary glands → The juice secreted by salivary glands is called salivary juice or ↓ saliva. Starch —(Salivary amylase enzyme)→ Maltose sugar",
+    "2. Oesophagus → From the mouth, food is taken to the stomach by the peristaltic movement ↓ of the oesophagus."
    ]
   },
   {
    "type": "text",
-   "text": "(ग्रसिका की मासपेशियों का संकुचन और शिथिलन) मानव पाचन तंत्र"
+   "text": "(Contraction and relaxation of muscles of the oesophagus) Human Digestive System"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "3. आमाशय → जठर ग्रंथियां"
+    "3. Stomach → Gastric glands"
    ]
   },
   {
    "type": "text",
-   "text": "पेप्सिन हाइड्रोक्लोरिक श्लेष्मा अम्ल पाचक एंजाइम (अम्लीय माध्यम (आमाशय के (प्रोटीन का तैयार करता है आंतरिक अस्तर पाचन करता है) जो कि पेप्सिन की अम्ल से की क्रिया में रक्षा करता है) सहायक होता है।)"
+   "text": "Pepsin: Digestive enzyme (digests proteins) | Hydrochloric acid: Creates an acidic medium which facilitates the action of pepsin | Mucus: Protects the inner lining of the stomach from the acid."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "4. क्षुद्रांत्र →",
-    "(i) आंत रस परिवर्तित करता है कार्बोहाइड्रेड वसा प्रोटीन"
+    "4. Small intestine →",
+    "(i) Intestinal juice converts: Carbohydrates, Fats, Proteins"
    ]
   },
   {
    "type": "text",
-   "text": "ग्लूकोज वसा अम्ल अमीनो अम्ल ग्लिसरॉल"
+   "text": "Glucose, Fatty acids, Amino acids, Glycerol"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) यकृत तथा अग्न्याशय से स्रावण प्राप्त करती है।",
-    "(a) यकृत → पित्तरस → पित्त लवण वसा पित्त लवण वसा"
+    "(ii) Receives secretions from the liver and pancreas.",
+    "(a) Liver → Bile juice → Bile salts; Fats —(Bile salts)→ Fats"
    ]
   },
   {
    "type": "text",
-   "text": "(बड़ी गोलिकाओं) इमल्सीकरण (छोटी गोलिकाओं)"
+   "text": "(Large globules) —Emulsification→ (Small globules)"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(b) अग्न्याशय → अग्न्याशयिक रस"
+    "(b) Pancreas → Pancreatic juice"
    ]
   },
   {
    "type": "text",
-   "text": "ऐमिलेस एंजाइम ट्रिपिसन एंजाइम लाइपेज एंजाइम प्रोटीन ट्रिपिसन पेपटोन्स वसा लाइपेज वसा अम्ल स्टार्च एमिलेस ग्लूकोज"
+   "text": "Amylase enzyme, Trypsin enzyme, Lipase enzyme: Proteins —(Trypsin)→ Peptones; Fats —(Lipase)→ Fatty acids; Starch —(Amylase)→ Glucose"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iii) दार्ध रोम → अवशोषण का सतही"
+    "(iii) Villi → Increase the surface"
    ]
   },
   {
    "type": "text",
-   "text": "(Villi) क्षेत्रफल बढ़ा देते हैं।"
+   "text": "area for absorption."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "5. बृहद्रांत्र → जल का अवशोषण, वर्ज्य पदार्थ गुदा द्वारा शरीर से बाहर कर दिया जाता है।"
+    "5. Large intestine → Absorption of water; waste material is removed from the body via the anus."
    ]
   },
   {
    "type": "text",
-   "text": "आॉक्सीजन की अनुपस्थिति आॉक्सीजन का अभाव आॉक्सीजन की उपस्थिति"
+   "text": "Absence of oxygen | Lack of oxygen | Presence of oxygen"
   },
   {
    "type": "heading",
-   "text": "श्वसन",
+   "text": "Respiration",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "पोषण प्रक्रम के दौरान ग्रहण की गई खाद्य सामग्री का उपयोग कोशिकाओं में होता हैं जिससे विभिन्न जैव प्रक्रमों के लिए ऊर्जा प्राप्त होती है। ऊर्जा उत्पादन के लिए कोशिकाओं में भोजन के विखंडन को कोशिकीय श्वसन कहते हैं।"
+   "text": "The food material taken in during the process of nutrition is used in cells to provide energy for various life processes. The breakdown of food in cells to release energy is called cellular respiration."
   },
   {
    "type": "heading",
-   "text": "भिन्न पथों द्वारा गलूकोज का विखंडन",
+   "text": "Breakdown of glucose by various pathways",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ग्लूकोज C₆H₁₂O₆ (6C) कोशिका द्रव्य में"
+   "text": "Glucose C₆H₁₂O₆ (6C) in cytoplasm"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(3C) पायरूवेट + ऊर्जा"
+    "(3C) Pyruvate + Energy"
    ]
   },
   {
    "type": "text",
-   "text": "इथेनॉल + कार्बनडाइआॉक्साइड + लैक्टिक अम्ल + ऊर्जा कार्बन डाइआॉक्साइड + ऊर्जा, जैसे यीस्ट किण्वन (हमारी पेशी कोशिका में) जल + ऊर्जा (माइटोकॉन्ड्रिया में) अवायवी श्वसन"
+   "text": "Ethanol + Carbon dioxide + Energy (as in yeast fermentation); Lactic acid + Energy (in our muscle cells); Carbon dioxide + Water + Energy (in mitochondria). Anaerobic respiration"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "आॉक्सीजन की अनुपस्थिति में होता है।",
-    "ग्लूकोज का अपूर्ण उपचयन होता है, जिसमें एथेनॉल, लैक्टिक अम्ल, कार्बन डाइआॉक्साइड और ऊर्जा मुक्त होती है।",
-    "यह केवल कोशिका द्रव्य में होता है।",
-    "कम ऊर्जा उत्पन्न होती है। (2ATP)"
+    "Takes place in the absence of oxygen.",
+    "Incomplete oxidation of glucose takes place, releasing ethanol, lactic acid, carbon dioxide and energy.",
+    "It takes place only in the cytoplasm.",
+    "Less energy is produced (2 ATP)."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : यीस्ट।"
+   "text": "Example: Yeast."
   },
   {
    "type": "heading",
-   "text": "वायवीय श्वसन",
+   "text": "Aerobic Respiration",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "आॉक्सीजन की उपस्थिति में होता है।",
-    "ग्लूकोज का पूर्ण उपचयन होता है, कार्बनडाइआॉक्साइड, पानी और ऊर्जा मुक्त होती है।",
-    "यह कोशिका द्रव्य व माइटोकान्ड्रिया में होता है।",
-    "अधिक ऊर्जा उत्पन्न होती है। (36ATP)"
+    "Takes place in the presence of oxygen.",
+    "Complete oxidation of glucose takes place, releasing carbon dioxide, water and energy.",
+    "It takes place in the cytoplasm and mitochondria.",
+    "More energy is produced (36 ATP)."
    ]
   },
   {
    "type": "text",
-   "text": "उदारहण : मानव।"
+   "text": "Example: Humans."
   },
   {
    "type": "heading",
-   "text": "श्वसन",
+   "text": "Respiration",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "मानव श्वसन तंत्र",
+   "text": "Human Respiratory System",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "नासाद्वार ↓ ग्रसनी ↓ कंठ ↓ श्वास नली ↓ श्वसनी ↓ श्वसनिका ↓ फुफ्फुस (फेफड़े) ↓ कूपिका कोश ↓ रुधिर वाहिकाएं"
+   "text": "Nostrils ↓ Pharynx ↓ Larynx ↓ Trachea ↓ Bronchi ↓ Bronchioles ↓ Lungs ↓ Alveolar sac ↓ Blood vessels"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "अंत श्वसन : सांस द्वारा वायुमंडल से गैसों को अंदर ले जाना है।",
-    "उच्छवसन : फेफड़ों से वायु या गैसों को बाहर निकालना।",
-    "स्थलीय जीव : श्वसन के लिए वायुमंडल से आॉक्सीजन का उपयोग करते हैं।",
-    "जो जीव जल में रहते हैं : वे जल में विलेय आॉक्सीजन का उपयोग करते हैं। कूपिका, रक्त व उत्ताकों के बीच गैसों का आदान-प्रदान",
-    "1. वायु (O₂ से समृद्ध) (कूपिका) → रक्त वाहिका → O₂, RBC में हीमोग्लोबिन के साथ मिलकर HbO₂ बनाती है। ↓ CO₂ का उत्पादन (उत्तक में) ← ग्लूकोज का आॉक्सीकरण (उत्तक में) ← धमनी द्वारा O₂ उत्तकों में पहुंचती है।",
-    "2. CO₂ (उत्तकों में) → CO₂ रक्त वाहिका में → CO₂ का रक्त में विसरण ↓ CO₂ का मोचन (नासाद्वार ← CO₂ का कूपिका कोश में विसरण ← रक्त वाहिका द्वारा कूपिका में विसरण द्वारा बाहर)"
+    "Inhalation: Taking in gases from the atmosphere through breathing.",
+    "Exhalation: Expelling air or gases from the lungs.",
+    "Terrestrial organisms: Use oxygen from the atmosphere for respiration.",
+    "Organisms that live in water: They use oxygen dissolved in water. Exchange of gases between alveoli, blood and tissues",
+    "1. Air (rich in O₂) (Alveoli) → Blood vessel → O₂ combines with haemoglobin in RBC to form HbO₂. ↓ Production of CO₂ (in tissue) ← Oxidation of glucose (in tissue) ← O₂ reaches tissues through artery.",
+    "2. CO₂ (in tissues) → CO₂ into blood vessel → Diffusion of CO₂ into blood ↓ Release of CO₂ (out through nostrils ← Diffusion of CO₂ into alveolar sac ← Diffusion into alveoli by blood vessel)"
    ]
   },
   {
    "type": "heading",
-   "text": "संवहन",
+   "text": "Transportation",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "मनुष्य में भोजन, आॉक्सीजन व अन्य आवश्यक पदाथों की निरंतर आपूर्ति करने वाला तंत्र, संवहन तंत्र कहलाता है।"
+   "text": "The system in humans that ensures continuous supply of food, oxygen and other essential substances is called the transportation system."
   },
   {
    "type": "heading",
-   "text": "उच्छवसन",
+   "text": "Exhalation",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "वृक्षीय गुहा अपने मूल आकार में वापिस आ जाती है।",
-    "पसलियों की पेशियां शिथिल हो जाती हैं।",
-    "वक्ष अपने स्थान पर वापस आ जाता है।",
-    "गुहा में वायु का दाब बढ़ जाता है और वायु"
+    "The thoracic cavity returns to its original shape.",
+    "The muscles of the ribs relax.",
+    "The chest returns to its original position.",
+    "Air pressure in the cavity increases and air"
    ]
   },
   {
    "type": "text",
-   "text": "(कार्बन डाइआॉक्साइड) फेफड़ों से बाहर हो जाती है।"
+   "text": "(carbon dioxide) moves out of the lungs."
   },
   {
    "type": "heading",
-   "text": "अंतः श्वसन",
+   "text": "Inhalation",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अंतः श्वसन के दौरान"
+   "text": "During inhalation"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "वृक्षीय गुहा फैलती है।",
-    "पसलियों से संलग्न पेशियां सिकुड़ती हैं।",
-    "वक्ष ऊपर और बाहर की ओर गति करता है।",
-    "गुहा में वायु का दाब कम हो जाता है और वायु फेफड़ों में भरती है। मानव श्वसन क्रिया"
+    "The thoracic cavity expands.",
+    "The muscles attached to the ribs contract.",
+    "The chest moves upwards and outwards.",
+    "Air pressure in the cavity decreases and air fills the lungs. Mechanism of human breathing"
    ]
   },
   {
    "type": "text",
-   "text": "मानव संवहन तंत्र के मुख्य अवयव इस प्रकार हैं हृदय रक्त नलिकाएं (धमनी व शिरा) वहन माध्यम (रक्त व लसीका) रक्त ठोस अवयव द्रवीय अवयव पीले रंग का तरल पदार्थ (रुधिर कणिकाएं) (प्लाज्मा) जिसमें 90% जल होता है तथा"
+   "text": "The main components of the human transportation system are: Heart, Blood vessels (Arteries and Veins), Transport medium (Blood and Lymph). Blood: Solid components (Blood corpuscles) and Liquid component (Plasma) — a yellow-coloured fluid containing 90% water and"
   },
   {
    "type": "def",
-   "term": "शेष अवयव जैविक",
-   "text": "प्लाज्मा लाल रक्त श्वेत रक्त रक्त प्रोटीन जैसे एलब्यूमिन, ग्लोब्यूलिन कणिकाएं कणिकाएं प्लेटलैट्स अजैविकः खनिज तत्व O₂, CO₂ का वहन, शरीर को रक्त का हीमोग्लोबिन (Hb) रोग-मुक्त थक्का रक्त को लाल करने में बनाने में रंग देता है। सहायक सहायक धमनी",
+   "term": "remaining components are organic",
+   "text": "Plasma: proteins like albumin, globulin; Inorganic: mineral elements. Red Blood Corpuscles: transport O₂, CO₂; Haemoglobin (Hb) gives red colour to blood. White Blood Corpuscles: help keep the body disease-free. Blood Platelets: help in clotting of blood. Artery",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "आॉक्सीकृत रुधिर को हृदय से शरीर के विभिन्न अंगों तक ले जाती है। अपवाद फुफ्फुस-धमनी।",
-    "धमनी की भित्ति मोटी व अधिक लचीली होती है।",
-    "वाल्व नहीं होते।",
-    "ये सतही नहीं होती, उत्तकों के नीचे पाई जाती हैं। (Deep seated) शिरा",
-    "शिराएं विभिन्न अंगों से अनॉक्सीकृत रुधिर एकत्र करके वापस हृदय में लाती हैं। अपवाद फुफ्फुस-शिरा",
-    "शिरा की भित्ति कम मोटी व कम लचीली होती है।",
-    "वाल्व होते हैं।",
-    "ये सतही होती हैं। (Superficial) रक्त वाहिका"
+    "Carries oxygenated blood from the heart to various organs of the body. Exception: Pulmonary artery.",
+    "The wall of an artery is thick and more elastic.",
+    "Valves are absent.",
+    "They are not superficial; they are found beneath the tissues (deep-seated). Vein",
+    "Veins collect deoxygenated blood from various organs and bring it back to the heart. Exception: Pulmonary vein.",
+    "The wall of a vein is less thick and less elastic.",
+    "Valves are present.",
+    "They are superficial. Blood vessel"
    ]
   },
   {
    "type": "def",
-   "term": "चित्र",
-   "text": "मानव शरीर में रुधिर परिसंचरण दर्शाने के लिए रेखाचित्र",
+   "term": "Diagram",
+   "text": "Schematic diagram showing blood circulation in the human body",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "मानव हृदय एक पम्प की तरह होता है जो सारे शरीर में रुधिर का परिसंचरण करता है।",
-    "अलिंद की अपेक्षा निलय की पेशीय भित्ति मोटी होती है क्योंकि निलय को पूरे शरीर में अधिक रक्तचाप से रुधिर भेजना होता है।"
+    "The human heart is like a pump that circulates blood throughout the entire body.",
+    "The muscular wall of the ventricles is thicker than that of the atria because the ventricles have to pump blood to the whole body at higher pressure."
    ]
   },
   {
    "type": "heading",
-   "text": "चित्र : मानव हृदय की अनुप्रस्थ काट",
+   "text": "Figure: Sectional view of the human heart",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हृदय में उपस्थित वाल्व रुधिर प्रवाह को उल्टी दिशा में रोकना सुनिश्चित करते हैं।"
+   "text": "Valves present in the heart ensure that blood does not flow backwards."
   },
   {
    "type": "def",
-   "term": "लसीका",
-   "text": "एक तरल उत्तक है, जो रुधिर प्लाज्मा की तरह ही है; लेकिन इसमें अल्पमात्र में प्रोटीन होते हैं। लसीका वहन में सहायता करता है।",
+   "term": "Lymph",
+   "text": "is a fluid tissue similar to blood plasma, but contains less protein. Lymph helps in transportation.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "पादपों में परिवहन",
+   "text": "Transportation in Plants",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जाइलम फ्लोएम"
+   "text": "Xylem, Phloem"
   },
   {
    "type": "def",
-   "term": "जाइलम",
-   "text": "पादप तंत्र का एक अवयव है, जो मृदा से प्राप्त जल और खनिज लवणों का वहन करता है जबकि फ्लोएम पत्तियों द्वारा प्रकाश संश्लेषित उत्पादों को पौधे के अन्य भागों तक वहन करता है। जड़ व मृदा के मध्य आयन साद्रण में अंतर के चलते जल मृदा से जड़ों में प्रवेश कर जाता है तथा इसी के साथ एक जल स्तंभ निर्माण हो जाता है, जो कि जल को लगातार ऊपर की ओर धकेलता है। यही दाब जल को ऊँचे वृक्ष के विभिन्न भागों तक पहुचाता है। यही जल पादप के वायवीय भागों द्वारा वाष्प के रूप में वातावरण में विलीन हो जाता है, यह प्रकम वाष्पोत्सर्जन कहलाता है। इस प्रकम द्वारा पौधों को निम्न रूप से सहायता मिलती है।",
+   "term": "Xylem",
+   "text": "is a component of the plant system that transports water and mineral salts obtained from the soil, whereas phloem transports products of photosynthesis from the leaves to other parts of the plant. Due to the difference in concentration of ions between the root and the soil, water moves into the root from the soil and creates a column of water that steadily pushes water upwards. This pressure delivers water to different parts of a tall tree. This water is lost in the form of vapour into the atmosphere from the aerial parts of the plant; this process is called transpiration. This process helps plants in the following ways:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जल के अवशोषण एवं जड़ से पत्तियों तक जल तथा विलेय खनिज लवणों के उपरिमुखी गति में सहायक।",
-    "पौधों में ताप नियमन में भी सहायक है।"
+    "Helps in the absorption and upward movement of water and dissolved mineral salts from roots to leaves.",
+    "Also helps in temperature regulation in plants."
    ]
   },
   {
    "type": "heading",
-   "text": "भोजन तथा दूसरे पदाथों का स्थानांतरण (पौधों में)",
+   "text": "Translocation of food and other substances (in plants)",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "प्रकाश संश्लेषण के विलेय उत्पादों का वहन स्थानांतरण कहलाता है। जो कि फ्लोएम ऊतक द्वारा होता है।",
-    "स्थानांतरण पत्तियों से पौधों के शेष भागों में उपरिमुखी तथा अधोमुखी दोनों दिशाओं में होता है।",
-    "फ्लोएम द्वारा स्थानातरण ऊर्जा के प्रयोग से पूरा होता है। अतः सुक्रोज फ्लोएम ऊतम में"
+    "The transport of soluble products of photosynthesis is called translocation, which takes place through phloem tissue.",
+    "Translocation takes place from leaves to the remaining parts of the plant in both upward and downward directions.",
+    "Translocation by phloem is achieved using energy. Thus, sucrose into phloem tissue"
    ]
   },
   {
    "type": "text",
-   "text": "ए-टी-पी- ऊर्जा से परासरण बल द्वारा स्थानांतरित होता है।"
+   "text": "is transferred using ATP energy by osmotic force."
   },
   {
    "type": "heading",
-   "text": "मानव में उत्सर्जन",
+   "text": "Excretion in Human Beings",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "वह जैव प्रकम जिसमें जीवों में उपापचयी क्रियाओं में जनित हानिकारक नाइट्रोजन युक्त पदाथों का निष्कासन होता है, उत्सर्जन कहलाता है। एक कोशिकीय जीव इन अपशिष्ट पदाथों को शरीर की सतह से जल में विसरित कर देते हैं।"
+   "text": "The biological process in which harmful nitrogenous substances generated during metabolic activities in organisms are removed is called excretion. Unicellular organisms remove these wastes by diffusing them from the body surface into water."
   },
   {
    "type": "heading",
-   "text": "मानव उत्सर्जन तंत्र में उपसिथत अंग निम्न प्रकार के हैं",
+   "text": "The organs present in the human excretory system are as follows",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) एक जोड़ा वृक्क (Kidney)",
-    "(2) एक जोड़ा मूत्रवाहिनी (Ureter)",
-    "(3) एक मूत्रशय (Bladder)",
-    "(4) एक मूत्र मार्ग (Urethera)",
-    "वृक्क में मूत्र बनने के बाद मूत्रवाहिनी से होता हुआ मूत्रशय में एकत्रित होता है।",
-    "मूत्र बनने का उद्देश्य रुधिर में से वर्ज्य (हानिकारक अपशिष्ट) पदाथों को छानकर बाहर करना है।"
+    "(1) A pair of kidneys",
+    "(2) A pair of ureters",
+    "(3) A urinary bladder",
+    "(4) A urethra",
+    "After urine is formed in the kidneys, it passes through the ureters and collects in the urinary bladder.",
+    "The purpose of forming urine is to filter out waste (harmful waste) substances from the blood."
    ]
   },
   {
    "type": "heading",
-   "text": "वृक्क में मूत्र निर्माण प्रक्रिया",
+   "text": "Process of urine formation in the kidney",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वृक्क की संरचनात्मक व क्रियात्मक इकाई वृक्काणु (Nephron) कहलाती है। वृक्काणु के मुख्य भाग इस प्रकार हैं।"
+   "text": "The structural and functional unit of the kidney is called the nephron. The main parts of a nephron are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. कोशिका गुच्छ (ग्लोमेरुलस) : यह पतली भित्ति वाला रुधिर कोशिकाओं का गुच्छा होता है।",
-    "2. बोमन संपुट",
-    "3. नलिकाकार भाग",
-    "4. संग्राहक वाहिनी"
+    "1. Glomerulus: It is a cluster of thin-walled blood capillaries.",
+    "2. Bowman's capsule",
+    "3. Tubular part",
+    "4. Collecting duct"
    ]
   },
   {
    "type": "heading",
-   "text": "वृक्क में उत्सर्जन की क्रियाविधि",
+   "text": "Mechanism of excretion in the kidney",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "चित्र",
-   "text": "वृक्काणु की रचना",
+   "term": "Diagram",
+   "text": "Structure of a nephron",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कोशिका गुच्छ निस्यंदन : जब वृक्क-धमनी की शाखा वृक्काणु में प्रवेश करती है, तब जल, लवण, ग्लूकोज, अमीनों अम्ल व अन्य नाइट्रोजनी अपशिष्ट पदार्थ, कोशिका गुच्छ में से छनकर वोमन संपुट में आ जाते हैं।",
-    "2. वर्णात्मक पुन : अवशोषण : वृक्काणु के नलिकाकार भाग में, शरीर के लिए उपयोगी पदाथों, जैसे ग्लूकोज, अमीनो अम्ल, लवण व जल का पुनः अवशोषण होता है।",
-    "3. नलिका स्रावण : यूरिया, अतिरिक्त जल व लवण जैसे उत्सर्जी पदार्थ वृक्काणु के नलिकाकार भाग के अंतिम सिरे में रह जाते हैं व मूत्र का निर्माण करते हैं। वहां से मूत्र संग्राहक वाहिनी व मूत्रवाहिनी से होता हुआ मूत्रशय में अस्थायी रूप से संग्रहित रहता है तथा मूत्रशय के दाब द्वारा मूत्रमार्ग से बाहर निकलता है।"
+    "1. Glomerular filtration: When a branch of the renal artery enters the nephron, water, salts, glucose, amino acids and other nitrogenous wastes get filtered out from the glomerulus into Bowman's capsule.",
+    "2. Selective reabsorption: In the tubular part of the nephron, substances useful for the body, such as glucose, amino acids, salts and water, are reabsorbed.",
+    "3. Tubular secretion: Excretory substances like urea, excess water and salts remain in the terminal end of the tubular part of the nephron and form urine. From there, urine passes through the collecting duct and ureter to be temporarily stored in the urinary bladder, and is expelled through the urethra by the pressure of the bladder."
    ]
   },
   {
    "type": "heading",
-   "text": "कृत्रिम वृक्क (Artificial Kidney)",
+   "text": "Artificial Kidney",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "कृत्रिम वृक्क (अपोहन)",
-   "text": "यह एक ऐसी युक्ति है जिसके द्वारा रोगियों के रुधिर में से कृत्रिम वृक्क की मदद से नाइट्रोजन युक्त अपशिष्ट पदाथों का निष्कासन किया जाता है।",
+   "term": "Artificial Kidney (Haemodialysis)",
+   "text": "It is a device by which nitrogenous waste substances are removed from the blood of patients with the help of an artificial kidney.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्राय",
-   "text": "एक स्वस्थ व्यस्क में प्रतिदिन 180 लीटर आरंभिक निस्यंदन वृक्क में होता है। जिसमें से उत्सर्जित मूत्र का आयतन 1-2 लीटर है। शेष निस्यंदन वृक्कनलिकाओं में पुनअवशोषित हो जाता है।",
+   "term": "Usually",
+   "text": "In a healthy adult, 180 litres of initial filtrate is formed daily in the kidneys, out of which the volume of excreted urine is 1-2 litres. The remaining filtrate is reabsorbed in the kidney tubules.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "पादप में उत्सर्जन",
+   "text": "Excretion in Plants",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "वाष्पोत्सर्जन प्रक्रिया द्वारा पादप अतिरिक्त जल से छुटकारा पाते हैं।",
-    "बहुत से पादप अपशिष्ट पदार्थ कोशिकीय रिक्तिका में संचित रहते हैं।",
-    "अन्य अपशिष्ट पदार्थ (उत्पाद) रेजिन तथा गोंद के रूप में पुराने जाइलम में संचित रहते हैं।",
-    "पादप कुछ अपशिष्ट पदाथों को अपने आसपास मृदा में उत्सर्जित करते हैं।"
+    "Plants get rid of excess water by the process of transpiration.",
+    "Many plant waste products are stored in cellular vacuoles.",
+    "Other waste products are stored as resins and gums in old xylem.",
+    "Plants excrete some waste substances into the soil around them."
    ]
   },
   {
@@ -629,19 +629,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "स्वपोषी पोषण"
+     "label": "Autotrophic Nutrition"
     },
     {
      "icon": "ic_2",
-     "label": "स्वपोषी पोषण"
+     "label": "Autotrophic Nutrition"
     },
     {
      "icon": "ic_3",
-     "label": "विषमपोषी पोषण"
+     "label": "Heterotrophic Nutrition"
     },
     {
      "icon": "ic_4",
-     "label": "पोषण श्वसन वहन उ"
+     "label": "Nutrition, Respiration, Transportation, Excretion"
     }
    ]
   }

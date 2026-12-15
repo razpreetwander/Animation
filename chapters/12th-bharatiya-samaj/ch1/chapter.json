@@ -1,74 +1,74 @@
 {
- "title": "[खण्ड-]] पाठ-1 भारतीय समाज - एक परिचय",
+ "title": "[Section I] Chapter 1: Introducing Indian Society",
  "subtitle": "INDIAN SOCIETY · GRADE 12 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "समाज के बारे में पूर्व जानकारी अथवा समाज के साथ गहरा जुड़ाव सामाजिक अध्ययन की एक शाखा समाजशास्त्रा के लिए लाभप्रद तथा अलाभप्रद दोनों ही रहे हैं। इसका लाभ यह है की छात्र समाजशास्त्र से सामान्यतः भयभीत नहीं रहते-वे सोचते हैं की इस विषय का ज्ञान उनके लिए कठिन नहीं हो सकता। इसका अलाभकारी पहलु यह है की कभी-कभी समाज के विषय मे पूर्व जानकारी समस्या का कारण बन जाती है।"
+   "text": "Prior knowledge about society or a deep association with society has been both beneficial and detrimental for sociology, a branch of social studies. The advantage is that students are generally not intimidated by sociology—they feel that knowledge of this subject cannot be difficult for them. The detrimental aspect is that prior knowledge about society sometimes creates problems."
   },
   {
    "type": "text",
-   "text": "समाजशास्त्र का ज्ञान प्राप्त करने के क्रम मे हमे समाज के बारे में अपनी पूर्व जानकारी को भुला देने अथवा मिटा देने की आवशयकता होती है। समाजशास्त्र हमें इस बात की शिक्षा प्रदान करता है कि विश्व को सकारात्मक दृष्टी से न केवल स्वयं की बल्कि दूसरों की दृष्टि से भी किस प्रकार से देखें। भारतीय समाज तथा उसकी संरचना की समझ से एक सामाजिक मानचित्र की प्राप्ति होती हैं, जिस पर आप स्वयं को एक भौगौलिक मानचित्र की तरह अवस्थित कर सकते हैं।"
+   "text": "In the process of acquiring sociological knowledge, we need to unlearn or erase our prior understandings about society. Sociology educates us on how to view the world positively, not just from our own perspective but also from the viewpoints of others. Understanding Indian Society and its structure yields a social map upon which you can locate yourself, much like a geographical map."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "[खण्ड-]] पाठ-1 भारतीय समाज - एक परिचय",
+   "caption": "[Section I] Chapter 1: Introducing Indian Society",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "समाजशास्त्र आपका या अन्य लोगों का स्थान निर्धारित करने में मदद करने एवं विभिन्न सामाजिक समूहों के स्थानों का वर्णन करने के अलावा और भी बहुत कुछ कर सकता है। समाजशास्त्र 'व्यक्तिगत परेशानियों' तथा 'सामाजिक मुद्दों' के बीच कड़ी तथा संबंधों का खाका खींचने में सहायक सिद्ध हो सकता है। व्यक्तिगत परेशानियों से यहाँ तात्पर्य उन निजी कष्टों, परेशानियों तथा संदर्भों से हैं, जो हर किसी के जीवन में निहित होते हैं।"
+   "text": "Sociology can do much more than help determine your or other people's positions and describe the locations of various social groups. Sociology can assist in drawing connections and mapping relationships between 'personal troubles' and 'public issues'. Personal troubles refer here to private distresses, worries, and contexts inherent in everyone's life."
   },
   {
    "type": "text",
-   "text": "नई तथा पुरानी पीढ़ियों के बीच 'पीढ़ियों का अंतराल' अथवा 'संघर्ष' एक सामाजिक परिघटना हैं, जो कई समाजों में काफी दिनों से समान रूप से रही है। बेरोजगारी अथवा परिवर्तनशील व्यावसायिक संरचना में परिवर्तन का प्रभाव भी एक सामाजिक मुद्दा रहा है, जिससे विभिन्न वर्गों के लाखों लोग प्रभावित रहे हैं। एक सामाजिक परिदृश्य आपको इस बात की शिक्षा देता है कि किस प्रकार से सामाजिक खाका तैयार करें।"
+   "text": "The 'generational gap' or 'conflict' between older and younger generations is a social phenomenon that has consistently persisted across many societies for a long time. Unemployment or changes in the shifting occupational structure are also public issues affecting millions of people across various classes. A sociological perspective teaches you how to construct a social blueprint."
   },
   {
    "type": "text",
-   "text": "भारत के अंतर्गत औपनिवेशिक शासनकाल में भारी कीमत चुकाकर राजनीतिक, आर्थिक तथा प्रशासनिक एकीकरण किया गया। औपनिवेशिक शोषण तथा प्रभुत्व ने भारतीय समाज को कई प्रकार से संत्रस्त किया, लेकिन इसके विरोधाभासस्वरूप उपनिवेशवाद ने अपने शत्रु राष्ट्रवाद को भी जन्म दिया। ऐतिहासिक रूप से, भारतीय राष्ट्रवाद ने ब्रिटिश औपनिवेशिक काल में ही अपना आकार ग्रहण किया। औपनिवेशिक शासन काल के प्रभुत्व के अनुभवों ने विभिन्न समुदाय के लोगों में एकता तथा ऊर्जा का संचार किया।"
+   "text": "In India, political, economic, and administrative integration was achieved at a heavy cost during the colonial rule. Colonial exploitation and dominance afflicted Indian society in numerous ways, but paradoxically, colonialism also birthed its nemesis: nationalism. Historically, Indian nationalism took shape during the British colonial period. Experiences of colonial dominance infused unity and energy among people of diverse communities."
   },
   {
    "type": "text",
-   "text": "उपनिवेशवाद ने दो नए वर्गों तथा संप्रदायों को जन्म दिया, जिसने भावी इतिहास में अपनी महत्वपूर्ण भूमिका का निर्वहन किया। भारतीय समाज बहुलतावादी समाज है। इसमें भाषा, क्षेत्र, धर्म, जाति तथा रीति-रिवाजों की विभिन्नताएँ हैं। भारतीय समाज आधुनिकीकरण की तरफ बढ़ रहा है। भारतीय आधुनिकीकरण मॉडल के मुख्य मूल्य हैं-समाजवाद, साम्राज्यवाद, धर्मनिरपेक्षता, औद्योगीकरण, प्रजातंत्र, व्यक्तिगत स्वतंत्रता तथा मूलभूत अधिकार।"
+   "text": "Colonialism gave rise to two new classes and communities that played a significant role in future history. Indian society is a pluralistic society, characterized by diversities in language, region, religion, caste, and customs. Indian society is moving toward modernization. The core values of the Indian modernization model are socialism, secularism, industrialization, democracy, individual liberty, and fundamental rights."
   },
   {
    "type": "text",
-   "text": "भारत में स्थापित लोकतंत्र जो कि समानता, स्वतंत्रता तथा सार्वमौमिक मताधिकार पर आधारित है, ने भारतीय समाज के परंपरागत ढाँचे को परिवर्तित किया है। औपनिवेशिक काल में एक नई जागरूकता का भाव पैदा हुआ। इस काल में भारतीय लोग समान उद्देश्यों की पूर्ति के लिए एक-दूसरे के साथ हुए। इससे कई प्रकार के आर्थिक, राजनीतिक तथा प्रशासनिक परिवर्तन के आधुनिक रूप सामने आए। ब्रिटिश शासनकाल में परिवर्तन की विभिन्न प्रक्रियाएँ प्रारंभ हुई। इनमें से कुछ पूरी तरह से बाह्य थीं, जबकि कुछ आंतरिक थीं।"
+   "text": "Democracy established in India—based on equality, liberty, and universal adult suffrage—has transformed the traditional framework of Indian society. A new sense of awareness was engendered during the colonial period, during which Indians united for common objectives, bringing forth modern forms of economic, political, and administrative changes. Various processes of transformation began during British rule, some of which were entirely external while others were internal."
   },
   {
    "type": "text",
-   "text": "बाह्य प्रक्रियाओं में शामिल थे- पश्चिमीकरण, आधुनिकीकरण, धर्मनिरपेक्षता, औद्योगीकरण इत्यादि, जबकि संस्कृतिकरण तथा नगरीकरण आंतरिक प्रक्रियाएँ थीं। आधुनिकीकरण तथा पश्चिमीकरण हमारे ब्रिटेन के साथ संबंधों का परिणाम था।"
+   "text": "External processes included westernization, modernization, secularism, industrialization, etc., whereas Sanskritization and urbanization were internal processes. Modernization and westernization were the results of our relations with Britain."
   },
   {
    "type": "text",
-   "text": "उत्पादन में यांत्रिक तकनीक, व्यापार में बाज़ार पद्धति, परिवहन तथा संचार साधनों का विकास, नौकरशाही पर आधारित लोक सेवा की अवधारणा, औपचारिक तथा लिखित कानून, आधुनिक सैन्य संगठन, पृथक प्रशिक्षित विधिक पद्धति तथा आधुनिक औपचारिक शिक्षा पद्धति आदि महत्वपूर्ण कदम थे, जिन्होंने आधुनिकीकरण की पृष्ठभूमि तैयार की। ब्रिटिश उपनिवेशवादी अपने हितों के दृष्टिगत ही सारे कदम उठा रहे थे। परंपरा तथा आधुनिकता ने भारतीय समाज में ढेर सारी समस्याएँ पैदा कर दीं।"
+   "text": "Mechanical techniques in production, market systems in trade, the development of transport and communication networks, the concept of a bureaucracy-based civil service, formal and written laws, modern military organizations, a separate trained legal system, and modern formal education systems were crucial steps that laid the groundwork for modernization. British colonialists pursued all measures with an eye on their own interests. Tradition and modernity generated numerous problems within Indian society."
   },
   {
    "type": "text",
-   "text": "राजा राम मोहन राय, ईश्वरचंद्र विद्यासागर, केशव चंद्र सेन, दयानंद सरस्वती, रानाडे, तिलक तथा महात्मा गाँधी कुछ ऐसे प्रख्यात नाम थे जिन्होंने सती प्रथा, विधवा पुनर्विवाह पर प्रतिबंध, अस्पृश्यता जैसी सामाजिक बुराइयों को खत्म करने की दिशा में सामाजिक सुधार आदोलन चलाए। क्योंकि भारत में समाजशास्त्र का उस समय व्यवस्थित रूप से विकास नहीं हुआ था, अत: इसमें भारतीय गाँवों का चित्रण ब्रिटिश नीतियों के अनुरूप किया गया। गाँव भारतीय समाज तथा संस्कृति के स्तंभ रहे हैं।"
+   "text": "Raja Ram Mohan Roy, Ishwar Chandra Vidyasagar, Keshub Chunder Sen, Dayanand Saraswati, Ranade, Tilak, and Mahatma Gandhi were prominent figures who spearheaded social reform movements to eradicate social evils such as sati, bans on widow remarriage, and untouchability. Because sociology had not yet systematically developed in India at that time, the portrayal of Indian villages was tailored to British policies. Villages have remained the pillars of Indian society and culture."
   },
   {
    "type": "text",
-   "text": "इसी बात को ध्यान में रखते हुए ईस्ट इंडिया कपनी ने भी भारतीय गाँवों का अध्ययन करने का विचार किया। भारतीय समाज का प्रथम अध्ययन बी०एच० पॉवेल ने सन् 1892 में अपनी किताब 'भारतीय ग्रामीण समुदाय' (The Indian Village Community) के द्वारा किया। प्रथम विश्वयुद्ध के बाद, भारतीय गाँवों में गरीबी तथा भारतीय स्वतंत्रता आदोलन ने भी कई विद्वानों का ध्यान गाँवों की तरफ आकृष्ट किया।"
+   "text": "Keeping this in mind, the East India Company resolved to study Indian villages. The first systematic study of Indian society was conducted by B.H. Baden-Powell in 1892 through his book 'The Indian Village Community'. Following the First World War, rural poverty in India and the Indian independence movement drew the attention of many scholars toward villages."
   },
   {
    "type": "text",
-   "text": "सर चाल्स मेटकॉफ, सर जार्ज वुडवर्ड, बडेन पॉवेल तथा फ्रांसिस वुचनैन ने ईस्ट इंडिया कंपनी की तरफ से मद्रास, मैसूर, बिहार इत्यादि के विभिन्न गाँवों तथा शहरों का अध्ययन तथा सर्वेक्षण करने के बाद एक विस्तृत रिपोर्ट तैयार किया। इसके बाद हरबर्ट रिसले, डी. एवट्सन सी.वी. लुकास, डब्लू जार्ज ब्रिग्स तथा विलियम क्रूक ने भारत की ग्रामीण समस्याओं को समझने का प्रयास किया। मध्यम वर्ग पश्चिमी शिक्षा में रच-बस गया, कितु उसी मध्यम वर्ग ने औपनिवेशिक शासन को चुनौती भी दी।"
+   "text": "Sir Charles Metcalfe, Sir George Woodward, Baden-Powell, and Francis Buchanan prepared detailed reports after studying and surveying various villages and towns in Madras, Mysore, Bihar, etc., on behalf of the East India Company. Subsequently, Herbert Risley, D. Ibbetson, C.V. Lucas, W. George Briggs, and William Crooke attempted to understand India's rural problems. The middle class became well-versed in Western education, yet it was this same middle class that challenged colonial rule."
   },
   {
    "type": "text",
-   "text": "विभिन्न प्रकार के सामाजिक तथा सांस्कृतिक समुदायों का गठन क्षेत्रीय तथा राष्ट्रीय स्तर पर किया गया, जिसने भारतीय परंपरा तथा संस्कृति की रक्षा करने का प्रयास किया। उपनिवेशवाद के कारण बाद में नए समुदायों तथा वर्गों का उदय हुआ, जिन्होंने आगे चलकर इतिहास में महत्वपूर्ण भूमिका निभाई। शहरी मध्यमवर्ग ने राष्ट्रवाद का बिगुल बजाया तथा भारतीय स्वतंत्रता आंदोलन का सूत्रपात किया। समाजशास्त्र आपको 'स्ववाचक' अथवा 'आत्मवाचक' बनने की शिक्षा देता है।"
+   "text": "Various social and cultural communities were formed at regional and national levels to protect Indian tradition and culture. Colonialism later spawned new communities and groups that subsequently played pivotal roles in history. The urban middle class sounded the bugle of nationalism and inaugurated the Indian freedom movement. Sociology teaches you to become 'self-reflexive'."
   },
   {
    "type": "text",
-   "text": "अर्थात्‌ यह स्वयं को देखने तथा आत्मनिरीक्षण करने की शिक्षा देता हैं, परंतु इस आत्मनिरीक्षण में समीक्षा अधिक तथा आत्ममुग्धता कम होनी चाहिए। एक तुलनात्मक सामाजिक मानचित्र आपको समाज में आपके निर्धारित स्थान के बारे में बता सकता है। समाजशास्त्र समाज में विद्यमान विभिन्न प्रकार के समूहों तथा सामूहिकताओं तथा उनके व्यापक प्रभाव के बारे में हमें बताता है; जैसे-राष्ट्र, एक-दूसरे के साथ संबंध तथा व्यक्ति के जीवन के संदर्भ में उसका अर्थ।"
+   "text": "That is, it teaches self-examination and introspection, though this introspection should feature more critique and less narcissism. A comparative social map can inform you about your designated place in society. Sociology informs us about various groups and collectivities existing in society and their broad impacts, such as nations, mutual relations, and their significance in an individual's life."
   },
   {
    "type": "text",
-   "text": "समाजशास्त्र व्यक्तिगत परेशानियों तथा समाजिक मुद्दों के बीच कड़ी तथा संबंध स्थापित करने हेतु खाका तैयार करने में सहायता करता है। व्यक्तिगत परेशानियों में निजी कष्ट, समस् या संदर्भ होते हैं, जबकि सामाजिक मुद्दों में पीढ़ियों का अंतराल, बेरोजगारी, सांप्रदायिकता, जातिवाद, लैंगिक असमानता इत्यादि शामिल होते हैं।"
+   "text": "Sociology helps build a framework for establishing links and relationships between personal troubles and social issues. Personal troubles involve private hardships, problems, or contexts, whereas social issues encompass generational gaps, unemployment, communalism, casteism, gender inequality, etc."
   },
   {
    "type": "icons",
@@ -76,19 +76,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

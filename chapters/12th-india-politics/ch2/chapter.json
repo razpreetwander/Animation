@@ -1,118 +1,118 @@
 {
- "title": "पुनरावृति नोटस",
+ "title": "Revision Notes",
  "subtitle": "POLITICS IN INDIA II · GRADE 12 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "भाग-2 पाठ-2",
+   "text": "Part-2 Chapter-2",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "एक दल के प्रभुत्व का दौर"
+   "text": "Era of One-Party Dominance"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति नोटस",
+   "caption": "Revision Notes",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "प्रभुत्व या प्रधानता का अर्थ",
+   "text": "Meaning of Dominance or Supremacy",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. भारतीय नेताओं की स्वतन्त्रता आंदोलन के समय से ही लोकतंत्र में गहरी प्रतिबद्धता (आस्था) थी। इसलिए भारत ने आजादी के बाद लोकतंत्र का रास्ता अपनाया जबकि लगभग उसी समय आजाद हुए कई देशों में अलोकतांत्रिक शासन व्यवस्था कायम हुई।",
-    "2. 26 जनवरी 1950 को संविधान लागू होने के समय देश में अंतरिम सरकार थी। अब संविधान के अनुसार नयी सरकार के लिए चुनाव करवाने थे। जनवरी 1950 में चुनाव आयोग का गठन किया गया। सुकुमार सेन पहले चुनाव आयुक्त बने।",
-    "3. स्वतंत्रता के पश्चात्‌ हमारे नेताओं ने लोकतांत्रिक राजनीति को चुना, जिसमें राजनीतिक गतिविधि का उद्देश्य जनहित का फैसला करना होता था।",
-    "4. परिणामस्वरूप, भारत का चुनाव आयोग जनवरी 1950 में अस्तित्व में आया तथा सुकुमार सेन भारत के प्रथम चुनाव आयुक्त बने। इस आयोग को निष्पक्ष व स्वतन्त्र चुनाव करवाने के लिए सबसे पहले चुनावी क्षेत्रों का सीमांकन करने व मतदाता सूची तैयार करने की आवश्यकता पड़ी।",
-    "5. 1952 का आम चुनाव पूरी दुनिया में लोकतंत्र के इतिहास में मील का पत्थर साबित हुआ, जिसने स्वस्थ प्रतियोगिता व निष्पक्ष परिणामों को सामने रखा और अब यह दलील दे पाना संभव नहीं रहा कि लोकतांत्रिक चुनाव गरीबी अथवा अशिक्षा के माहौल में नहीं कराए जा सकते।",
-    "6. 1952 के चुनावों में त्रावाणकोर-कोचीन (केरल), मद्रास और उड़ीसा राज्यों को छोड़कर, कांग्रेस ने समस्त राज्यों में बड़ी जीत हासिल की। भारतीय राष्ट्रीय कांग्रेस का पूरे देश में प्रभुत्व था, क्योंकि इसे स्वाधीनता संग्राम की विरासत हासिल थी, इसमें लोकप्रिय व सबसे करिश्माई नेता थे तथा समाज के हर वर्ग के लोग इसमें शामिल थे।",
-    "7. कांग्रेस की स्थापना 1885 में डॉ० ए०ओ० ह्यूम ने लोगों की समस्याएँ हल करने के लिए की थी, जो बाद में राजनीतिक दल में बदल गई, जिसने समाज के हर वर्ग के लोगों को अपनी पार्टी में जगह दी। स्वतन्त्रतापूर्व तो कई संगठन व दल अपने-अपने स्वरूप के साथ कांग्रेस में सम्मिलित थे।",
-    "8. कांग्रेस के गठबंधन स्वभाव ने काफी गुटों को अपनी पार्टी में आने को प्रोत्साहित किया, जो कि या तो आदर्शवादिता या व्यक्तिगत इच्छाओं पर आधारित थे।",
-    "9. 1950 के दशक में विपक्षी दलों को लोकसभा या विधानसभा में कहने भर की प्रतिनिधित्व मिला, जिसने सिर्फ लोकतांत्रिक चरित्र को बनाए रखा। इन दलों ने कांग्रेस पार्टी की नीतियों की आलोचना की, जिसने शासक दल पर अंकुश रखा तथा शक्ति संतुलन को भी बदला गया।",
-    "10. सोशलिस्ट पार्टी की जड़ों को आजादी से पहले के उस वक्त में ढूँढ़ा जा सकता है, जब भारतीय राष्ट्रीय कांग्रेस जनआदोलन चला रही थी तथा इसे आचार्य नरेन्द्रदेव ने 1934 में बनाया था। बाद में 1948 में, इसने सोशलिस्ट पार्टी के नाम से अलग"
+    "1. Indian leaders had a deep commitment to democracy right from the time of the freedom movement. Therefore, India adopted the path of democracy after Independence, whereas non-democratic regimes were established in many countries that became independent around the same time.",
+    "2. At the time the Constitution came into force on 26 January 1950, there was an interim government in the country. Now elections had to be held for a new government according to the Constitution. The Election Commission was constituted in January 1950. Sukumar Sen became the first Chief Election Commissioner.",
+    "3. After Independence, our leaders chose democratic politics, in which the objective of political activity was to decide on the public interest.",
+    "4. Consequently, the Election Commission of India came into existence in January 1950, and Sukumar Sen became the first Chief Election Commissioner of India. To conduct free and fair elections, this Commission first needed to delimit constituencies and prepare the electoral rolls.",
+    "5. The 1952 general election proved to be a milestone in the history of democracy across the world, presenting healthy competition and fair results, and now it was no longer possible to argue that democratic elections could not be conducted in an environment of poverty or illiteracy.",
+    "6. In the 1952 elections, leaving aside the states of Travancore-Cochin (Kerala), Madras, and Orissa, the Congress achieved a huge victory in all states. The Indian National Congress had dominance throughout the country because it possessed the legacy of the freedom struggle, had the most popular and charismatic leaders, and included people from every section of society.",
+    "7. The Congress was founded in 1885 by Dr. A.O. Hume to solve people's problems, which later transformed into a political party that gave space to people from every section of society in its party. Before Independence, several organisations and parties were merged within the Congress with their respective forms.",
+    "8. The coalition nature of the Congress encouraged many factions to join the party, which were based either on idealism or on personal ambitions.",
+    "9. In the 1950s, opposition parties received only nominal representation in the Lok Sabha or state assemblies, which sustained the democratic character. These parties criticised the policies of the Congress party, which kept a check on the ruling party and also shifted the balance of power.",
+    "10. The roots of the Socialist Party can be traced back to the pre-Independence period when the Indian National Congress was leading the mass movement, and it was formed by Acharya Narendra Dev in 1934. Later in 1948, it formed a separate"
    ]
   },
   {
    "type": "text",
-   "text": "पार्टी बनाई, जिसने लोकतांत्रिक समाजवाद के सिद्धांत पर काम किया और पूँजीवाद की आलोचना की।"
+   "text": "party named the Socialist Party, which worked on the principle of democratic socialism and criticised capitalism."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "11. 1920 के दशक के शुरुआती सालों में भारत के विभिन्न हिस्सों में साम्यवादी समूह उभरे, जो देश की विभिन्न समस्याओं को साम्यवाद से सुलझाना चाहते थे। कम्युनिस्ट पार्टी प्राथमिक रूप से आधुनिक व धर्मनिरपेक्ष थी।",
-    "12. भारतीय जनसंघ का गठन 1951 में हुआ था व इसके संस्थापक श्यामा प्रसाद मुखर्जी थे, जिन्होंने 'एक देश, एक संस्कृति और एक राष्ट्र' के विचार पर जोर दिया। जनसंघ ने भारत और पाकिस्तान को एक करके 'अखंड भारत' बनाने की बात कही।",
-    "13. कांग्रेस के नागपुर अधिवेशन के बाद 1959 में स्वतंत्र पार्टी बनाई गई थी, जो कि सरकार का अर्थव्यवस्था में कम-से-कमतर हस्तक्षेप, जमीन की हदबंदी, खाद्यान्न के व्यापार, सरकारी अधिग्रहण और सहकारी खेती के पक्ष में थी। इस पार्टी का नेतृत्व सी० राजगोपालाचारी, के०एम० मुंशी, एन० जी० रंगा और मीनू मसानी जैसे नेता कर रहें थे।"
+    "11. In the early years of the 1920s, communist groups emerged in different parts of India, wanting to solve the various problems of the country through communism. The Communist Party was primarily modern and secular.",
+    "12. The Bharatiya Jana Sangh was formed in 1951, and its founder was Shyama Prasad Mukherjee, who emphasised the idea of 'one country, one culture, and one nation'. The Jana Sangh spoke of uniting India and Pakistan to create Akhand Bharat.",
+    "13. After the Nagpur Session of the Congress, the Swatantra Party was formed in 1959, which favoured minimal government intervention in the economy and opposed land ceilings, state takeover of foodgrain trade, and cooperative farming. This party was led by leaders such as C. Rajagopalachari, K.M. Munshi, N.G. Ranga, and Minoo Masani."
    ]
   },
   {
    "type": "text",
-   "text": "अक्टूबर 1951 से फरवरी 1952 तक प्रथम आम चुनाव हुए। पहले तीन आम चुनावों में भारतीय राष्ट्रीय कांग्रेस का प्रभुत्व रहा। भारत में एक पार्टी का प्रभुत्व (कांग्रेस का) दुनिया के अन्य देशों में एक पार्टी के प्रभुत्व से इस प्रकार भिन्न रहा। मैक्सिको में PRI की स्थापना 1929 में हुई, जिसने मैक्सिको में 60 वर्षों तक शासन किया। परन्तु इसका रूप परिपूर्ण तानाशाही का था। म्यांमार, बेलारूस और इरीड्रिया जैसे देशों में एक पार्टी का प्रभुत्व कानूनी और सैन्य उपायों से कायम हुआ।"
+   "text": "The first general elections were held from October 1951 to February 1952. The Indian National Congress dominated the first three general elections. One-party dominance in India (of the Congress) differed from one-party dominance in other countries of the world in this way: in Mexico, the PRI was founded in 1929 and ruled Mexico for 60 years, but its form was one of complete dictatorship. In countries like Myanmar, Belarus, and Eritrea, one-party dominance was established through legal and military measures."
   },
   {
    "type": "text",
-   "text": "भारत में एक पार्टी का प्रभुत्व लोकतंत्र एवं स्वतंत्र निष्पक्ष चुनावों के होते हुए रहा है। कांग्रेस की प्रकृति एक सामाजिक और विचारधारात्मक गठबंधन की है। कांग्रेस में किसान और उद्योगपति, शहर के बाशिंदे और गाँव के निवासी, मज़दूर और मालिक एवं मध्य, निम्न और उच्च वर्ग तथा जाति सबको जगह मिली। कांग्रेस ने अपने अंदर क्रांतिकारी और शांतिवादी, कजरवेटिव और रेडिकल, गरमपंथी और नरमपंथी, दक्षिणपंथी, वामपंथी और हर धारा के मध्यमागियों की समाहित किया।"
+   "text": "One-party dominance in India existed alongside democracy and free and fair elections. The nature of the Congress is that of a social and ideological coalition. In the Congress, peasants and industrialists, urban dwellers and village residents, workers and owners, and middle, lower, and upper classes and castes all found a place. The Congress accommodated within itself revolutionaries and pacifists, conservatives and radicals, extremists and moderates, rightists, leftists, and centrists of every stream."
   },
   {
    "type": "text",
-   "text": "कांग्रेस के गठबंधनी स्वभाव ने विपक्षी दलों के सामने मुश्किल खड़ी की और कांग्रेस को असाधारण ताकत दी। चुनावी प्रतिस्पर्धा के पहले दशक में कांग्रेस ने शासक-दल की भूमिका निभायी और विपक्षी की भी। इसी कारण भारतीय राजनीति के इस कालखंड को कांग्रेस-प्रणाली कहा जाता है। किसी एक पार्टी का लम्बे समय तक राजसत्ता पर कब्जा रखना एक दलीय प्रणाली की शुरूआत 1952-67 तक हालांकि भारत में बहुदलीय प्रणाली को अपनाया गया था फिर भी लगातार तीन आम चुनावों में कांग्रेस का सत्ता पर कब्जा बरकरार रहा।"
+   "text": "The coalition character of the Congress posed difficulties for the opposition parties and gave the Congress extraordinary strength. In the first decade of electoral competition, the Congress played the role of both the ruling party and the opposition. For this reason, this period of Indian politics is called the Congress system. The prolonged control of state power by a single party marked the beginning of a one-party dominant system from 1952 to 1967; although a multi-party system was adopted in India, the Congress retained control over power in three consecutive general elections."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. एक दलीय प्रभुत्व के प्रभाव",
-    "2. नयाक पूजा या व्यक्तित्व पूजा",
-    "3. कमजोर विपक्षी दल",
-    "4. राजनीतिक स्थिरता",
-    "5. सत्ता का केन्द्रीकरण"
+    "1. Effects of one-party dominance",
+    "2. Hero worship or personality cult",
+    "3. Weak opposition parties",
+    "4. Political stability",
+    "5. Centralisation of power"
    ]
   },
   {
    "type": "heading",
-   "text": "चुनाव आयोग की चुनौतियाँ",
+   "text": "Challenges Before the Election Commission",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "स्वतंत्र और निष्पक्ष चुनाव करवानां चुनाव क्षेत्रों का सीमांकन मतदाता सूचि बनाने के मार्ग में बाधाएं अधिकारियों और चुनावकर्मियों को प्रशिक्षित करना कम साक्षरता के चलते मतदान की विशेष पद्धति के बारे में सोचना भारत में एक दल (कांग्रेस) के प्रभुत्व के कारण- जनसाधारण में कांग्रेस की पहचान व पकड़ आजादी की लड़ाई में कांग्रेस की भूमिका पण्डित नेहरू जैसे प्रभावशाली व्यक्तित्व मजबूत संगठन और विभिन्न विचारधाराओं का समावेश पामर ने कांग्रेस को छाता संगठन कहा तो बी. आर."
+   "text": "Conducting free and fair elections; delimitation of constituencies; obstacles in preparing the electoral rolls; training officers and polling staff; thinking of a special method of voting in view of low literacy. Reasons for one-party (Congress) dominance in India: recognition and hold of the Congress among the general public; role of the Congress in the freedom struggle; influential personalities like Pandit Nehru; strong organisation and inclusion of various ideologies. Palmer called the Congress an umbrella organisation, while B.R."
   },
   {
    "type": "text",
-   "text": "अम्बेडकर ने इसकी तुलना ‘सराय’ से की मुख्य विपक्षी पार्टियां- स्वतंत्र पार्टी 1959 भारत जनसंघ 1951 कम्यूनिस्ट व सोशलिस्ट पार्टी (1948) केरल बंगाल व बिहार में कम्यूनिस्ट पार्टी ऑफ इण्डिया का फी प्रभाव रहा। 1964 में इस पार्टी का विभाजन हुआ। सोशलिस्ट पार्टी का निर्माण आचार्य नरेन्द्र देव ने 1948 में किया। पार्टी लोकतांत्रिक समाजवाद की विचारधारा में विश्वास रखती थी।"
+   "text": "Ambedkar compared it to an 'inn'. Major opposition parties: Swatantra Party (1959), Bharatiya Jana Sangh (1951), Communist and Socialist Party (1948). The Communist Party of India had considerable influence in Kerala, Bengal, and Bihar. This party split in 1964. The Socialist Party was formed by Acharya Narendra Dev in 1948. The party believed in the ideology of democratic socialism."
   },
   {
    "type": "text",
-   "text": "कांग्रेस व्यापक अर्थों में एक सामाजिक व विचारधारात्मक गठबंधन थी जिसमें हर हित समूह को समाहित करने की क्षमता थी।"
+   "text": "In a broad sense, the Congress was a social and ideological coalition that had the capacity to accommodate every interest group."
   },
   {
    "type": "text",
-   "text": "आधुनिक युग में मतदान के तरीकों में परिवर्तन आया है। आज E.V.M. (Electronic Voting Machine) का प्रयोग मतदान के लिये किया जाता है साथ ही मतदान की आयु भी 21 वर्ष से घटाकर 18 वर्ष कर दी गई है। भारत में अब संगठित विरोधी दल (विपक्षी दल) पाया जाता है।"
+   "text": "In the modern era, changes have come in the methods of voting. Today, the EVM (Electronic Voting Machine) is used for voting, and the voting age has also been reduced from 21 years to 18 years. An organised opposition party is now found in India."
   },
   {
    "type": "heading",
-   "text": "प्रमुख विपक्षी दल",
+   "text": "Major Opposition Parties",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "दल का नाम स्थापना/विवरण प्रमुख नेता प्रमुख नीतियाँ समाजवादी तथा 1948 में कांग्रेस से मेहता, एम.एन.जोशी, राम लोकतांत्रिक समाजवाद में विश्वास 1934 में कांग्रेस का एक गुट जय प्रकाश नारायण अशोक अलग नया दल बना। मनोहर लोहिया आदि 1935 में कांग्रेस में एक भारतीय साम्यवादी | कांग्रेस से अलग और 1964 पी.सी.जोशी अजय घोष समूह, दिसम्बर 1941 में... ए.के.गोपाल, एस.ए.डॉग, उत्पादन के साधनों पर सरकार का नियंत्रण, में चीन युद्ध के कारण ई.एम.एस."
+   "text": "Party Name | Establishment/Details | Prominent Leaders | Main Policies. Socialist Party: A faction of the Congress in 1934; separated from the Congress in 1948 to form a new party | Leaders: Jayaprakash Narayan, Asoka Mehta, M.N. Joshi, Ram Manohar Lohia, etc. | Policy: Belief in democratic socialism. Communist Party of India: A group within the Congress in 1935; separated from the Congress in December 1941 and split in 1964 due to the war with China | Leaders: P.C. Joshi, Ajoy Ghosh, A.K. Gopalan, S.A. Dange, E.M.S."
   },
   {
    "type": "text",
-   "text": "नम्बूदरीपाद आदि मजदूरो हितो का समर्थन, यूएसए एवं पश्चिमी देशों विभाजन। का विरोध। सार्वजनिक वितरण प्रणाली मजबूत, कृषको व वतं पाट अगस्त 1959 के.एम.मुशी, एन.जी., रंगा, बाज़ार, गुट निरपेक्षता की आलोचना, यूएसए से सी."
+   "text": "Namboodiripad, etc. | Policies: Government control over means of production, support for workers' interests, opposition to the USA and Western countries, strong public distribution system, support for farmers. Swatantra Party (August 1959) | Leaders: K.M. Munshi, N.G. Ranga, C. | Policies: Free market, criticism of non-alignment, ties with the USA,"
   },
   {
    "type": "text",
-   "text": "राजगोपालाचारी, सरकार का कम हस्तक्षेप, मुक्त अर्थव्यवस्था मुक्त मीनू मसानी आदि मित्रता, तिब्बत की आजादी भारतीय जनसंघ 1951 मधोक, अटल बिहारी श्यामा प्रसाद मुखर्जी, दीन दयाल उपाध्याय, बलराज वाजपेयी लाल कृष्ण आडवाणी आदि अखण्ड भारत, एकात्मक शासन, हिन्दी राष्ट्र भाषा, अनुच्छेद 370 का विरोध, समान नागरिक सहिता, परमाणु हथियार निर्माण, सरकार का कम हस्तक्षेप (एक देश, एक संस्कृति, एकराष्र)"
+   "text": "Rajagopalachari, Minoo Masani, etc. | Policies: Minimal government intervention, free economy, friendship with the USA, independence of Tibet. Bharatiya Jana Sangh (1951) | Leaders: Shyama Prasad Mukherjee, Deendayal Upadhyaya, Balraj Madhok, Atal Bihari Vajpayee, Lal Krishna Advani, etc. | Policies: Akhand Bharat, unitary governance, Hindi as the national language, opposition to Article 370, Uniform Civil Code, production of nuclear weapons, minimal government intervention (one country, one culture, one nation)."
   },
   {
    "type": "icons",
@@ -120,19 +120,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "भाग-2 पाठ-2"
+     "label": "Part-2 Chapter-2"
     },
     {
      "icon": "ic_2",
-     "label": "प्रभुत्व या प्रध"
+     "label": "Dominance or Supremacy"
     },
     {
      "icon": "ic_3",
-     "label": "चुनाव आयोग की चु"
+     "label": "Challenges of the Election Commission"
     },
     {
      "icon": "ic_4",
-     "label": "प्रमुख विपक्षी द"
+     "label": "Major Opposition Parties"
     }
    ]
   }

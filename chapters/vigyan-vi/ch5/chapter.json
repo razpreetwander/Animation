@@ -1,5 +1,5 @@
 {
- "title": "पाठ-5 पदार्थों का पृथक्करण",
+ "title": "Chapter 5: Separation of Substances",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,29 +8,41 @@
    "blocks": [
     {
      "type": "def",
-     "term": "मिश्रण:-",
-     "text": "दो या दो से अधिक तत्व या यौगिक उनके मिलने से बनता है मिश्रण कहलाता है।",
+     "term": "Mixture:",
+     "text": "A substance formed by combining two or more elements or compounds is called a mixture.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "हवा एक मिश्रण है इसमें कई गैस मिले हुए है जैसे ऑक्सीजन, नाइट्रोजन, हाइड्रोजनआदि"
+     "text": "Air is a mixture; it has several gases mixed in it, such as oxygen, nitrogen, hydrogen, etc."
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "air", "label": "हवा (मिश्रण)" },
-      { "icon": "water", "label": "जल" },
-      { "icon": "salt", "label": "नमक" },
-      { "icon": "stone_chaff", "label": "पत्थर व भूसा" }
+      {
+       "icon": "air",
+       "label": "Air (mixture)"
+      },
+      {
+       "icon": "water",
+       "label": "Water"
+      },
+      {
+       "icon": "salt",
+       "label": "Salt"
+      },
+      {
+       "icon": "stone_chaff",
+       "label": "Stones and husk"
+      }
      ]
     }
    ]
   },
   {
    "type": "heading",
-   "text": "पृथक्करण की विधियाँ :-",
+   "text": "Methods of separation:",
    "color": "green"
   },
   {
@@ -38,22 +50,34 @@
    "blocks": [
     {
      "type": "def",
-     "term": "हस्त चयन :-",
-     "text": "किसी मिश्रण से हानिकारक तथा अन उपयोगी पदार्थों का हाथ से चुनकर अलग करना हस्त चयन पृथक्करण कहलाता है।",
+     "term": "Handpicking:",
+     "text": "Picking out harmful and non-useful substances from a mixture by hand is called handpicking separation.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "जैसे:- गेहूँ , चावल तथा दाल से पत्थर तथा भूसे को पृथक करना।"
+     "text": "For example: Separating stones and husk from wheat, rice, and pulses."
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "wheat", "label": "गेहूँ" },
-      { "icon": "rice", "label": "चावल" },
-      { "icon": "dal", "label": "दाल" },
-      { "icon": "stone_chaff", "label": "पत्थर व भूसा" }
+      {
+       "icon": "wheat",
+       "label": "Wheat"
+      },
+      {
+       "icon": "rice",
+       "label": "Rice"
+      },
+      {
+       "icon": "dal",
+       "label": "Pulses"
+      },
+      {
+       "icon": "stone_chaff",
+       "label": "Stones and husk"
+      }
      ]
     }
    ]
@@ -67,19 +91,19 @@
      "items": [
       {
        "svg": "art/handpick.svg",
-       "text": "**हस्त चयन :-** हाथ से चुनकर अलग करना।"
+       "text": "**Handpicking:** Picking out and separating by hand."
       },
       {
        "svg": "art/threshing.svg",
-       "text": "**थ्रेशिंग :-** सूखे पौधों की डंडियाँ अनाज को पृथक करने को थ्रेशिंग कहते हैं। जैसे :– बैलों की सहायता और मशीनों का उपयोग किया जाता हैं।"
+       "text": "**Threshing:** The process used to separate grain from stalks of dried plants is called threshing. For example, bullocks and machines are used for this."
       },
       {
        "svg": "art/winnowing.svg",
-       "text": "**निष्पावन :-** पवन अथवा वायु के झोंकों द्वारा किसी मिश्रण के अवयव को पृथक करने की विधि निष्पावन कहलाती है। जैसे :- किसान भूसे से अनाज इसी विधि से अलग करते हैं।"
+       "text": "**Winnowing:** The method of separating components of a mixture by wind or by blowing air is called winnowing. For example, farmers separate grain from husk using this method."
       },
       {
        "svg": "art/sieving.svg",
-       "text": "**चालन :–** चालन द्वारा आटे से अशुद्धियों को पृथक करना चालन कहते हैं। जैसे :- रेत से कंकड़ तथा पत्थर से पृथक करना।"
+       "text": "**Sieving:** Separating impurities from flour using a sieve is called sieving. For example, separating pebbles and stones from sand."
       }
      ]
     }
@@ -92,9 +116,9 @@
      "type": "list",
      "color": "blue",
      "items": [
-      "**अवसादन :-** किसी तरल मिश्रण में भारी ठोस पदार्थों के नीचे बैठने की प्रक्रिया को अवसादन कहते हैं। जैसे :- जल की तली में भारी कण नीचे बैठ जाते हैं।",
-      "**निस्तारण :-** रेत और जल के मिश्रण में , रेत के भारी कण तली में बैठ जाते हैं निस्तारण विधी द्वारा जल को पृथक किया जाता है। जैसे :- जल में महीन कण को अलग करना ।",
-      "**निस्यंदन :-** मिश्रण पदार्थ में ठोस या द्रव्य को अलग करने की विधि को निस्यंदन कहते हैं। जैसे :- रेतीले जल से स्वच्छ जल को प्राप्त करना।"
+      "**Sedimentation:** When the heavier component in a mixture settles after water is added to it, the process is called sedimentation. For example, heavy particles settle down at the bottom of water.",
+      "**Decantation:** In a mixture of sand and water, the heavier sand particles settle at the bottom and the water is separated by decantation. For example, separating fine particles from water.",
+      "**Filtration:** The method of separating solid particles from a liquid in a mixture is called filtration. For example, obtaining clean water from sandy water."
      ]
     },
     {
@@ -113,8 +137,8 @@
      "type": "list",
      "color": "orange",
      "items": [
-      "**वाष्पन :-** जल को उसके वाष्प में परिवर्तन करने की प्रक्रिया को वाष्पन कहते हैं। जैसे :-सूर्य के प्रकाश से जल गर्म होकर वाष्पन द्वारा धीरे-धीरे वाष्प में बदलने लगता है।",
-      "**नमक :-** सूर्य के प्रकाश से जल गर्म होकर वाष्पन द्वारा धीरे-धीरे वाष्प में बदलने लगता है। कुछ समय बाद जल वाष्पित हो जाता है तथा ठोस लवण नीचे बच जाते हैं जिसमें लवणों के मिश्रण का शोधन करके साधारण नमक प्राप्त किया जाता हैं।"
+      "**Evaporation:** The process of conversion of water into its vapour is called evaporation. For example, water heated by sunlight slowly changes into vapour through evaporation.",
+      "**Salt:** Heated by sunlight, seawater slowly changes into vapour through evaporation. After some time, the water evaporates completely, leaving behind solid salts. Common salt is obtained from this mixture of salts by further purification."
      ]
     },
     {
@@ -131,19 +155,19 @@
    "blocks": [
     {
      "type": "def",
-     "term": "संतृप्त विलयन :-",
-     "text": "जिस विलयन में कोई पदार्थ और अधिक न घुल सके वह उस पदार्थ का संतृप्त विलयन होता है।",
+     "term": "Saturated solution:",
+     "text": "A solution in which no more of a substance can be dissolved is called a saturated solution of that substance.",
      "color": "purple"
     },
     {
      "type": "def",
-     "term": "विलेय :-",
-     "text": "कुछ पदार्थ जल में घुल जाते है। जैसे :- पानी और नमक ।",
+     "term": "Soluble:",
+     "text": "Some substances dissolve in water. For example: Water and salt.",
      "color": "red"
     },
     {
      "type": "text",
-     "text": "किसी पदार्थ के विलयन को गर्म करने पर उसमें और अधिक पदार्थ घोल जा सकता है।"
+     "text": "More of a substance can be dissolved in a solution by heating it."
     }
    ]
   }

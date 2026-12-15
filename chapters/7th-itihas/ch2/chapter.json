@@ -1,102 +1,102 @@
 {
- "title": "पाठ - 2 नए राजा और उनके राज्य",
- "subtitle": "HAMARE ATEET II · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2 - New Kings and Kingdoms",
+ "subtitle": "OUR PASTS II (HISTORY) · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "सातवीं-बारहवीं शताब्दियों के प्रमुख राजवंश:- पाल, गुर्जर-प्रतिहार,राष्ट्रकुट,चालुक्य वंश, पल्लव वंश, चौहान चोल वंश आदि।"
+   "text": "Major dynasties of the seventh to twelfth centuries: Pala, Gurjara-Pratihara, Rashtrakuta, Chalukya dynasty, Pallava dynasty, Chahamana (Chauhan), Chola dynasty, etc."
   },
   {
    "type": "def",
-   "term": "नए राजवंशो का उदय",
-   "text": "सातवीं सदी आते-आते उपमहा.ीप के विभिन्‍न भागों में बड़े भूस्वामी और योद्धा-सरदार अस्तित्व में आ चुके थे। राजा लोग प्राय: उन्हें अपने मातहत या सामंत के रूप में मान्यता देते थे।",
+   "term": "The Emergence of New Dynasties",
+   "text": "By the seventh century, there were big landlords or warrior chiefs in different regions of the subcontinent. Existing kings often acknowledged them as their subordinates or samantas.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 2 नए राजा और उनके राज्य",
+   "caption": "Chapter 2 - New Kings and Kingdoms",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उसे उम्मीद की जाती थी कि वे राजा या स्वामी के लिंए उपहार लाएँ उनके दरबार में हाज़िरी लगाएँ और उन्हें सैन्य सहायता प्रदान करें। अधिक सत्ता और संपदा हासिल करने पर सामंत अपने-आप को महासामंत, महामंडलेश्वर (पूरे मंडल का महान स्वामी ) इत्यादि घोषित कर देते थे कभी-कभी वे अपने स्वामी के आधिपत्य से स्वतंत्र हो जाने का दवा भी करते थे।"
+   "text": "They were expected to bring gifts for their kings or overlords, be present at their courts, and provide them with military support. As samantas gained power and wealth, they declared themselves to be maha-samanta, mahamandaleshvara (the great lord of a 'circle' or region), and so on. Sometimes they asserted their independence from their overlords."
   },
   {
    "type": "text",
-   "text": "इस तरह का एक उदाहरण दक्कन में राष्ट्रकूटों का था। शुरुआत में वे कर्नाटक के चालुक्य राजाओं के अधीनस्स्थ थे।"
+   "text": "One such instance was that of the Rashtrakutas in the Deccan. Initially they were subordinate to the Chalukyas of Karnataka."
   },
   {
    "type": "def",
-   "term": "राज्यों में प्रशासन",
-   "text": "नए राजाओं में से कइयों ने महाराजाधघिराज (राजाओं के राजा ) त्रिमुवन-चक्रवर्तिन न (तीन मुवनों का स्वामी ) और ऐसी तरह की अन्य भारी-भरकम साथ-ही साथ किसान, व्यापारी तथा ब्राह्मणों के संगठनों के साथ अपनी सत्ता की साझेदारी करते थे।",
+   "term": "Administration in the Kingdoms",
+   "text": "Many of these new kings adopted high-sounding titles such as maharaja-adhiraja (great king, overlord of kings), tribhuvana-chakravartin (lord of the three worlds), and so on, while often sharing power with associations of peasants, traders, and Brahmanas.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रशस्तियाँ और भूमि-अनुदान",
-   "text": "प्रशस्तियों में ऐसे ब्यौरे होते हैं, जो शब्दश: सत्य नहीं भी हो सकते। लेकिन ये प्रशस्तियाँ हमें बताती हैं की शासक खुद को कैसा दर्शाना चाहते थे मिसाल के लिए शूरवीर , विजयी योद्धा के रूप में। ये विद्वान ब्राह्मणों.ारा रची गई थी, जो अकसर प्रशासन में मदद करते थे।",
+   "term": "Prashastis and Land Grants",
+   "text": "Prashastis contain details that may not be literally true. But they tell us how rulers wanted to depict themselves — as valiant, victorious warriors, for example. These were composed by learned Brahmanas, who occasionally helped in the administration.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "राजा लोग प्राय",
-   "text": "ब्राह्मणों को भूमि अनुदान से पुरस्कृत करते थे। ये ताप्र पत्रों पर अभिलिखित होते थे, जो भूमि पाने वाले को दिए जाते थे। धन के लिए युद्ध:- प्रत्येक शासक राजवंश का आधार कोई क्षेत्र-विशेष था। वे टरसरे क्षेत्रों पर भी नियंत्रण करने का प्रयास करते थे। एक विशेष रूप से वांछनीय क्षेत्र था -गंगा घाटी में कन्नौज नगर।",
+   "term": "Kings often",
+   "text": "rewarded Brahmanas by grants of land. These were recorded on copper plates, which were given to those who received the land. Warfare for Wealth: Each ruling dynasty was based in a specific region. At the same time, they tried to control other areas. One particularly prized area was the city of Kanauj in the Ganga valley.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "गुर्जर-प्रतिहार,राष्ट्रकूट और पाल वंशों के शासक सदियों तक कन्नौज के ऊपर नियंत्रण को लेकर आपस में लड़ते रहे। चूँकि इस लंबी चली लड़ाई में तीन पक्ष थे, इसलिए इतिहासकारों ने प्राय: इसकी चर्चा ‘ त्रिपक्षीय संघर्ष ‘ के रूप में की है। अफ़गानिस्तान के ग़जनी का सुल्तान महमूद 997-1030 तक शासन किया और अपने नियंत्रण का विस्तार मध्य एशिया के भागों, ईरान और उपमहा.ीप के उत्तर-पश्चिमी हिस्से तक किया। वह लगभग हर साल उपमहा.ीप पर हमला करता था।"
+   "text": "For centuries, rulers belonging to the Gurjara-Pratihara, Rashtrakuta, and Pala dynasties fought for control over Kanauj. Because there were three 'parties' in this long-drawn conflict, historians often describe it as the 'tripartite struggle'. Sultan Mahmud of Ghazni, Afghanistan, ruled from 997 to 1030, and extended control over parts of Central Asia, Iran, and the north-western part of the subcontinent. He raided the subcontinent almost every year."
   },
   {
    "type": "def",
-   "term": "निशाना थे",
-   "text": "संपन्न मंदिर, जिनमें गुजरात का सोमनाथ मंदिर भी शामिल था। महमूद जो धन उठा ले गया, इसका बहुत बड़ा हिस्सा ग़जनी में एक वैभवशाली राजधानी के निर्माण में खर्च हुआ।",
+   "term": "His targets were",
+   "text": "wealthy temples, including that of Somnath, Gujarat. Much of the wealth Mahmud carried away was used to create a splendid capital city at Ghazni.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अल-बेरुनी",
-   "text": "किताब अल-हिन्द में सुल्तान महमूद का लेखा-जोखा लिंखा है। चाहमानों (चौहान) पृथ्वीराज चौहान ने जिसने सुल्तान मुहम्मद गोरी नामक अफ़गान शासक को 1191 में हराया, लेकिन टूसरे ही साल 1192 में उसके हाथों हार गया।",
+   "term": "Al-Biruni",
+   "text": "wrote an account of Sultan Mahmud in the Kitab al-Hind. Among the Chahamanas (Chauhans), Prithviraj Chauhan defeated an Afghan ruler named Sultan Muhammad Ghori in 1191, but lost to him the very next year, in 1192.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "चोल राज्य",
-   "text": "कावेरी डेल्टा में मुट्दरियार नाम से प्रसिद्ध एक छोटे-से मुखिया परिवार की सत्ता थी। वे कांचीपुरम के पल्‍्लव राजाओं के मातहत थे। उरइयार के चोलवंशीय प्राचीन मुखिया परिवार के विजयालय ने नौवीं सदी के मध्य में मुट्दरियारों को हरा कर डेल्टा पर कब्ज़ा जमाया। उसने वहाँ तंजावूर शहर और निशुम्मसुदिनी देवी का मंदिर बनवाया।",
+   "term": "The Chola Kingdom",
+   "text": "A minor chiefly family known as the Muttaraiyar held power in the Kaveri delta. They were subordinate to the Pallava kings of Kanchipuram. Vijayalaya, who belonged to the ancient chiefly family of the Cholas from Uraiyur, captured the delta from the Muttaraiyar in the middle of the ninth century. He built the town of Thanjavur and a temple for goddess Nishumbhasudini there.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "दक्षिण और उत्तर के पांड्यन और पल्लव के इलाके इस राज्य का हिस्सा बना लिंए गए। राजराज प्रथम जो सबसे शक्तिशाली चोल शासक माना जाता है, 985 में राजा बना और उसी ने इनमें से ज़्यादातर क्षेत्रों पर अपने नियंत्रण का विस्तार किया। राजराज के पुत्र राजेंद्र प्रथम ने उसकी नीतियों को जारी रखा। उरैयूर से तंजावूर तक।"
+   "text": "The Pandyan and the Pallava territories to the south and north were made part of this kingdom. Rajaraja I, considered the most powerful Chola ruler, became king in 985 and expanded control over most of these areas. Rajaraja's son Rajendra I continued his policies. From Uraiyur to Thanjavur."
   },
   {
    "type": "def",
-   "term": "भव्य मंदिर और कांस्य मूर्ति कला",
-   "text": "राजराज और राजेंद्र प्रथम.ारा बनवाए गए तंजावूर और गंगैकोंडचोलपुरम के बड़े मंदिर स्थापत्य और मूर्ति कला के दृष्टि से एक चमत्कार हैं। चोल मंदिर अक्सर अपने आस-पास विकसित होने वाली बस्तियों के ंद्र बन गए। ये शिल्प-उत्पादन के ंद्र थे। मंदिर सिर्फ़ पूजा-आराधना के स्थान नहीं थे -वे आर्थिक क, सामाजिक और सांस्कृतिक जीवन के ंद्र भी थे।",
+   "term": "Grand Temples and Bronze Sculpture",
+   "text": "The grand temples at Thanjavur and Gangaikondacholapuram built by Rajaraja and Rajendra I are marvels of architecture and sculpture. Chola temples frequently became the centres of settlements that developed around them. They served as hubs of craft production. Temples were not merely places of worship; they were also the centre of economic, social, and cultural life.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "कृषिं और सिं चाई",
-   "text": "चोलो की कई उपलब्धियाँ कृषि में हुए नए विकासों के माध्यम से संभव हुई।",
+   "term": "Agriculture and Irrigation",
+   "text": "Many achievements of the Cholas became possible due to new advances in agriculture.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "साम्राज्य का प्रशासन",
-   "text": "किसानों की बस्तियाँ जो ‘ उर ‘ कहलाती थीं, सिंचित खेती के बहुत समृद्ध हो गई थीं। इस तरह के गाँवो के समूह को ‘ नाड, कहा जाता था। ग्राम परिषद और नाड, न्याय करने और कर वसूलने जैसे कई प्रशासकीय कार्य करते थे। वेल्लाल जाति के धनी किसानों को केंद्रीय चोल सरकार की देख-रेख में ‘ नाड, ‘ के काम-काज में अच्छा नियंत्रण हासिल था।",
+   "term": "Administration of the Empire",
+   "text": "Peasant settlements known as 'ur' became very prosperous through irrigated cultivation. Groups of such villages were called 'nadu'. The village council and the nadu carried out several administrative duties, such as administering justice and collecting taxes. Wealthy peasants of the Vellala caste held considerable control over the functioning of the nadu under the supervision of the central Chola administration.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उनमें से कई धनी भूस्वामियों को चोल राजाओं ने सम्मान के रूप में ‘ मुवेदवेलन ‘ (तीन राजाओं को अपनी सेवाएँ प्रदान करने वाला वेलन या किसान ), ‘ अरइयार ‘ (प्रधान ) जैसी उपाधियाँ दी और उन्हें केंद्र में महत्वपूर्ण राजकीय पद सौंपे। ब्रह्मणों को समय-समय पर भूमि-अनुदान या ब्रहमदेय प्राप्त हुआ।"
+   "text": "As marks of honour, the Chola kings conferred titles on several wealthy landowners, such as 'muvendavelan' (a velan or peasant offering his services to three kings) and 'araiyar' (chief), and entrusted them with important royal positions at the centre. From time to time, Brahmanas received land grants known as brahmadeya."
   },
   {
    "type": "text",
-   "text": "परिणामस्वरूप कावेरी घाटी और दक्षिण भारत के दरसरे हिस्सों में ढेरों ब्रह्मण बस्तियाँ अस्तित्व में आई। ‘ नगरम ‘ के नाम से ज्ञात व्यापारियों के संघ भी अक्सर शहरों में प्रशासनिक कार्य संपादित करते थे।"
+   "text": "Consequently, numerous Brahmana settlements came into existence in the Kaveri valley and in other parts of South India. Associations of merchants known as 'nagarams' also frequently carried out administrative responsibilities in towns."
   },
   {
    "type": "icons",
@@ -104,19 +104,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

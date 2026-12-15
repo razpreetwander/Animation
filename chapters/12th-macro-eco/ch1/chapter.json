@@ -1,30 +1,30 @@
 {
- "title": "पाठ - 1 परिचय",
+ "title": "Chapter - 1 Introduction",
  "subtitle": "MACROECONOMICS · GRADE 12 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- अर्थशास्त्रियों ने आर्थिक सिद्धांत को मोटे रूप में दो शाखाओं में बाँटा है-व्यष्टिगत-अर्थशास्त्र और समष्टिगत-अर्थशास्त्र। यदि हम किसी देश की अर्थव्यवस्था को संपूर्ण रूप से देखें तो हम पाएँगे कि अर्थव्यवस्था में सभी वस्तुओं और सेवाओं के निर्गत के स्तरों में एक साथ संचलन की प्रवृत्ति होती है। यदि किसी अर्थव्यवस्था के विभिन्न उत्पादन इकाइयों से समस्त निर्गत का स्तर, कीमत स्तर या रोजगार का स्तर एक- दूसरे से निकट संबंधित हो, तो संपूर्ण अर्थव्यवस्था का विश्लेषण कार्य अपेक्षाकृत आसान हो जाता है।"
+   "text": "Points to Remember – Economists have broadly divided economic theory into two branches: Microeconomics and Macroeconomics. If we view a country's economy as a whole, we find that the output levels of all goods and services in the economy have a tendency to move together. If the aggregate output level, price level, or employment level from different producing units of an economy are closely related to one another, then the task of analysing the entire economy becomes relatively easy."
   },
   {
    "type": "text",
-   "text": "समष्टि अर्थशास्त्र का उद्धव विश्व में 1930 से पहले परंपरावादी अर्थशास्त्रियों की विचारधारा प्रचलित व मान्य थी कि 'अर्थव्यवस्था में सदा पूर्ण रोजगार की स्थिति पाई जाती है।' परंतु 1929-33 की विश्वव्यापी महामंदी की घटना ने परंपरावादी मान्यता को चूर-चूर कर दिया। मंदी के कारण अमेरिका व अन्य विकसित देशों के उत्पादन आय व रोजगार में आई भारी गिरावट का परंपरावादी जवाब नहीं दे सके। मंदी की ऐसी गंभीर स्थिति ने अर्थशास्त्रियों को व्यष्टि की बजाय समष्टि स्तर पर सोचने को मजबूर कर दिया।"
+   "text": "Emergence of Macroeconomics: Before 1930, the prevalent and accepted ideology of classical economists across the world was that 'full employment always prevails in the economy.' However, the Great Depression of 1929–33 shattered this classical assumption. Classical economists could not explain the steep fall in output, income, and employment in the USA and other developed countries caused by the depression. Such a severe depression compelled economists to think at the macro level instead of the micro level."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 परिचय",
+   "caption": "Chapter - 1 Introduction",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "तभी 1936 में इंग्लैंड के प्रसिद्ध अर्थशास्त्री जे. एम. केन्स ने अपनी पुस्तक 'रोजगार ब्याज और मुद्रा का सामान्य सिद्धांत' प्रकाशित की जिसमें उन्होंने परंपरावादी सिद्धांत की आलोचना करते हुए एक नया वैकल्पिक सिद्धांत प्रतिपादित किया। जिसे केन्स का सिद्धांत या (समष्टि सिद्धांत) कहते हैं। अतः जे. एम. केन्स को समष्टि अर्थशास्त्र का पिता कहा जाता है।"
+   "text": "Then, in 1936, the renowned English economist J. M. Keynes published his book 'The General Theory of Employment, Interest and Money', in which he criticised classical theory and propounded a new alternative theory, called Keynesian theory or Macroeconomic theory. Hence, J. M. Keynes is called the father of Macroeconomics."
   },
   {
    "type": "text",
-   "text": "समष्टि अर्थशास्त्र की वर्तमान पुस्तक का संदर्भ इस पुस्तक में हम प्रायः पूँजीवादी अर्थव्यवस्था की कार्यप्रणाली का ही अध्ययन करेंगे। अतः इससे विकासशील देशों की कार्यप्रणाली को पूर्ण रूप से शामिल करना संभव नहीं होगा। समष्टि अर्थशास्त्र में अर्थव्यवस्था को परिवार, फर्म, सरकार और बाह्य क्षेत्रक इन चार क्षेत्रकों के संयोग के रूप में देखा जाता है।"
+   "text": "Context of the Present Book of Macroeconomics: In this book, we shall mostly study the functioning of a capitalist economy. Therefore, it will not be possible to fully encompass the functioning of developing countries. In Macroeconomics, the economy is viewed as a combination of four sectors: households, firms, government, and the external sector."
   },
   {
    "type": "icons",
@@ -32,19 +32,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,316 +1,316 @@
 {
- "title": "पाठ-5 ई-बिजनेस एवं सेवाओं का ब्राह्मकरण",
+ "title": "Chapter-5 E-Business and Outsourcing of Services",
  "subtitle": "BUSINESS STUDIES · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "पिछले दशक और उसके बाद व्यवसाय करने के तरीकों में अनेक मूलभूत परिवर्तन हुए हैं। व्यवसाय करने के तरीके को व्यवसाय पद्धति कहा जाता है और उभरते का अर्थ है कि यह परिवर्तन अब बने रहेंगे। व्यवसाय की यह नई पद्धतियाँ नया व्यवसाय नहीं वरन् यह तो व्यवसाय करने के नये तरीके हैं। ई- व्यवसाय - ई व्यवसाय को ऐसे उद्योग, व्यापार और वाणिज्य क संचालन क रूप मं परिभाषित किया जा सकता है, जिसमें हम कप्यूटर नेटवर्क का प्रयोग करते हैं।"
+   "text": "In the last decade and beyond, many fundamental changes have taken place in the ways of doing business. The manner of conducting business is called the mode of business, and 'emerging' means that these changes are here to stay. These new modes of business are not new businesses; rather, they are new ways of doing business. E-Business - E-business may be defined as the conduct of industry, trade, and commerce using computer networks."
   },
   {
    "type": "text",
-   "text": "ई-व्यवसाय बनाम ई-कॉमर्स - ई-व्यवसाय, ई-कॉमर्स से अधिक विस्तृत/व्यापक/ विस्तृत/व्यापक शब्द हैं। ई. व्यवसाय में ई-कॉमर्स भी सम्मिलित है। ई-कॉमर्स एक फर्म के अपने ग्राहकों और पूर्तिकताओं के साथ इंटरनेट पर पारस्परिक संपर्क को सम्मिलित करता है। ई-व्यवसाय न केवल ई-कॉमर्स वरन् व्यवसाय द्वारा इलेक्ट्रानिक माध्यम द्वारा संचालित किए गए अन्य कार्य जैसे उत्पादन, स्टॉक, प्रबंध, उत्पाद विकास, लेखांकन एवं वित्त और मानव संसाधन को भी सम्मिलित करता है।"
+   "text": "E-Business vs. E-Commerce - E-business is a wider term than e-commerce. E-business includes e-commerce. E-commerce covers a firm's interactions with its customers and suppliers over the internet. E-business includes not only e-commerce but also other functions conducted electronically by a business such as production, inventory management, product development, accounting and finance, and human resources."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-5 ई-बिजनेस एवं सेवाओं का ब्राह्मकरण",
+   "caption": "Chapter-5 E-Business and Outsourcing of Services",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अर्थ - आज जबकि इंटरनेट का जमाना है, दुनिया का आधुनिक व्यापार -धीरे इंटरनेट के साथ जुड़ने लगा है। इससे व्यापार की एक नई धारणा प्रचलन में आई हैं जिसे ई-कॉमर्स/ई-बिजनेस/ई-बिजनेस कहा जाता है। आज हम इंटरनेट पर अपनी दुकान खोलकर दुनिया भर के इंटरनेट उपभोक्ताओं तक पहुँचा सकते हैं। इंटरनेट उपभोक्ता घर बैठे ही माल का आदेश दे सकते हैं, माल की सुपुर्दगी ले सकते हैं और भुगतान भी कर सकते हैं"
+   "text": "Meaning - Today, in the era of the internet, modern business across the world is gradually becoming connected with the internet. This has brought a new concept of business into practice called e-commerce / e-business. Today, by opening a shop on the internet, we can reach internet consumers all over the world. Internet consumers can order goods, take delivery of goods, and make payments while sitting at home."
   },
   {
    "type": "def",
-   "term": "ई-बिजनेस का क्षेत्र",
-   "text": "ई-बिजनेस के क्षेत्र में निम्नलिखित को सम्मिलित किया जाता है:-",
+   "term": "Scope of E-Business",
+   "text": "The scope of e-business includes the following:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. B2B कॉमर्स - Business to Business कॉमर्स इसक अंतर्गत इलेक्ट्रानिक व्यवहारों को करने वाले दोनों पक्ष में व्यावसायिक इकाईयां होती हैं। उदाहरण के लिए दोनों फर्मों में से एक उत्पादन करने वाली और दूसरी कच्चा माल सप्लाई करने वाली हो सकती है। उदाहरण - मारुती उद्योग लि. कार बनाने के लिए पुर्ज जैसे-टायर, सीट, दरवाजे आदि दूसरी कम्पनी से लेने।",
-    "2. B2C कॉमर्स - Business to Customer कॉमर्स:- इसके अंतर्गत एक पक्ष फर्म होती है और दूसरा ग्राहक। ग्राहक घर बैठे ही इंटरनेट पर अपनी मनपंसद वस्तुओं की जानकारी प्राप्त कर सकता है, आदेश दे सकता है, कुछ मदों को प्राप्त कर सकता है और भुगतान भी कर सकता है और दूसरी और फर्म किसी भी समय यह जान सकती है कि ग्राहकों का सन्तुष्टि स्तर क्या है? आजकल कॉल सेन्टर के माध्यम से यह जानकारियां उपलब्ध हो जाती हैं।",
-    "3. Intra B कॉमर्स - withing Business कॉमर्स - इसके अंतर्गत व्यावसायिक क्रिया में सम्मिलित दोनों पक्ष एक ही व्यवसाय के दो व्यक्ति अथवा विभाग होते हैं उदाहरण के लिए एक फर्म का विपणन विभाग इंटरनेट के माध्यम से लगातार उत्पादन विभाग के संपर्क में रहता है ताकि ग्राहकों की इच्छानुसार उत्पादन किया जा सके।",
-    "4. C2C कॉमर्स - customer to customer - इसके अंतर्गत व्यावसायिक क्रिया में सम्मिलित दोनों पक्ष एक ही व्यवसाय के दो व्यक्ति अथवा विभाग होते हैं। उदाहरण के लिए एक फर्म का विपणन विभाग इंटरनेट के माध्यम से लगातार उत्पादन विभाग के संपर्क में रहता है ताकि ग्राहकों की इच्छानुसार उत्पादन किया जा सके।",
-    "5. C2B कॉमर्स - यह उपभोक्ताओं को शॉपिंग की स्वतंत्रता देता हैं। उपभोक्ता कॉल सेंटर पर टोल फ्री नंबर के द्वारा पूछताछ कर सकते हैं।",
-    "6. C2E कॉमर्स - इसके अन्तर्गत कम्पनी कर्मचारियों की भर्ती इंटरव्यू (साक्षात्कार), चयन और प्रशिक्षण आदि प्रक्रिया आसानी से पूरी कर सकती है।"
+    "1. B2B Commerce - Business-to-Business Commerce: Under this, both parties conducting electronic transactions are business firms. For example, one of the two firms may be a manufacturer and the other a supplier of raw materials. Example: Maruti Udyog Ltd. procuring components such as tyres, seats, doors, etc., from other companies for manufacturing cars.",
+    "2. B2C Commerce - Business-to-Customer Commerce: Under this, one party is a firm and the other is a customer. Sitting at home, the customer can obtain information about desired products on the internet, place orders, receive certain items, and make payments, while on the other hand, the firm can find out at any time what the satisfaction level of its customers is. Nowadays, this information is available through call centres.",
+    "3. Intra-B Commerce - Within-Business Commerce: Under this, both parties involved in the business activity are two individuals or departments of the same business. For example, the marketing department of a firm stays in continuous contact with the production department via the internet so that production can be carried out according to customer preferences.",
+    "4. C2C Commerce - Customer-to-Customer: Under this, both parties involved in the business activity are two individuals or departments of the same business. For example, the marketing department of a firm stays in continuous contact with the production department via the internet so that production can be carried out according to customer preferences.",
+    "5. C2B Commerce - It gives consumers the freedom of shopping. Consumers can make enquiries on a toll-free number at call centres.",
+    "6. C2E Commerce - Under this, a company can easily complete processes such as recruitment, interview, selection, and training of employees."
    ]
   },
   {
    "type": "text",
-   "text": "ई-कॉमर्स क लाभ"
+   "text": "Benefits of E-Commerce"
   },
   {
    "type": "heading",
-   "text": "इसके मुख्य लाभ निम्नलिखित है",
+   "text": "Its main benefits are as follows:",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. विश्व सतर पर पहुँच - जो व्यवसायी ई-बिजनेस से जुड़ जाते हैं उनके बाजार का विस्तार होता है। नये-नये ग्राहक संपर्क में आते हैं जिससे बिक्री में वृद्धि होती हैं।",
-    "2. मध्यस्थ व्यापारियों का लुप्त होना - इससे थोक और फुटकर व्यापारी लुप्त होते हैं। अधिकतर ग्राहक उत्पादकों से सीधे सम्पर्क स्थापित करने लगे हैं जिससे उपभोक्ताओं को कम मूल्य पर माल प्राप्त होता है।",
-    "3. सरल वितरण प्रक्रिया - ई-कॉमर्स के अंतर्गत अनेक सेवाएं एवं सूचनाएं कम्प्यूटर पर ही प्राप्त हो जाती है। जिससे वितरण प्रक्रिया सरल हो गई है और लागत में भी कमी आई है।",
-    "4. स्थापना लागत का कम होना - इसके अंतर्गत बड़े शोरूम या बड़ी जमीन की जरूरत नहीं होती। सिर्फ कम्प्यूटर और इंटरनेट से काम चल सकता है।",
-    "5. नये उत्पादकों को लाने में आसानी - इसके माध्यम से कोई भी नया उत्पाद- बाजार में लाया जा सकता है। इंटरनेट पर इसी पूरी जानकारी-उपलब्ध करा कर उपभोक्ताओं को घर बैठे उत्पादों के बारें में पूरी जानकारी उपलब्ध करा दी जाती हैं।",
-    "6. समय की बचत - घर बैठे उपभोक्ताओं को समान मिल जाता है जिससे उन्हें बाजार में घूमना नहीं पड़ता |"
+    "1. Global Reach - Businesspersons who connect with e-business experience an expansion of their market. New customers come into contact, which increases sales.",
+    "2. Disappearance of Middlemen - Through this, wholesalers and retailers are eliminated. Most customers have started establishing direct contact with producers, enabling consumers to obtain goods at lower prices.",
+    "3. Simple Distribution Process - Under e-commerce, many services and pieces of information are received directly on the computer, which has simplified the distribution process and also reduced costs.",
+    "4. Lower Set-up Cost - Under this, there is no need for a big showroom or large land. Work can be carried out merely with a computer and the internet.",
+    "5. Ease in Launching New Products - Through this, any new product can be brought to the market. By making complete information available on the internet, consumers are provided full details about products while sitting at home.",
+    "6. Time Saving - Consumers receive goods while sitting at home, so they do not have to roam around the market."
    ]
   },
   {
    "type": "text",
-   "text": "ई-कॉमर्स के लिए आवश्यक संसाधन"
+   "text": "Resources Required for E-Commerce"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कम्प्यूटर सिस्टम (computer system ): कम्प्यूटर सिस्टम का होना ई-कॉमर्स की पहली आवश्यकता है। कम्प्यूटर के द्वारा ही इंटरनेट से जुढ़ा जा सकता है।",
-    "2. इंटरनेट कनेक्शन (Internet connection): इंठरनेट कनेक्शन लेना बहुत जरूरी है और आजकल यह घर बैठे ही बड़ी आसानी से लिया जा सकता है।",
-    "3. वेब पेज बनाना - ई-कॉमर्स में वेब पेज का सर्वाधिक महत्व है। इसे होम पेज के नाम से भी जाना जाता है। जिस उत्पाद को इंटरनेट पर प्रदर्शित करना होता है। उसे वेब पेज पर दशति हैं।",
-    "4. ऑनलाइन व्यवहार (Online Transaction): ऑन लाइन व्यवहार का अर्थ है इंटरनेट के माध्यम से माल के बारें में जानकारी प्राप्त करना, आदेश देना, सूचनाओं व सेवाओं का क्रय-विक्रय संभव हैं।"
+    "1. Computer System: Having a computer system is the first requirement of e-commerce. One can connect to the internet only through a computer.",
+    "2. Internet Connection: Taking an internet connection is very essential, and nowadays it can be obtained very easily while sitting at home.",
+    "3. Creating a Web Page - A web page holds the greatest importance in e-commerce. It is also known as the home page. The product that has to be displayed on the internet is shown on the web page.",
+    "4. Online Transaction: Online transaction means obtaining information about goods, placing orders, and buying and selling information and services through the internet."
    ]
   },
   {
    "type": "text",
-   "text": "कुछ ई-व्यवसाय प्रयोग ई-अधिप्रात्ति ई-बोली/ई-निलामी ई-संचार/ ई-संवर्धन ई-सुपुर्दगी ई-व्यापार ई-व्यवयास की सीमाएँ"
+   "text": "Some E-Business Applications: e-Procurement, e-Bidding / e-Auction, e-Communication / e-Promotion, e-Delivery, e-Trading. Limitations of E-Business:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. अल्प मानवीय स्पर्श-इसमें अंतरव्यक्ति पारस्परिक संपर्क की गर्माहट का अभाव होता है।",
-    "2. आदेश प्राप्ति और आदेश पूरा करने की गति के मध्य असमरूपता-सूचना माउस क्लिक करने मात्र से की प्रवाहित हो सकती है, परंतु वस्तुओं की भौतिक सुपुर्दगी में समय ले ही लेती हैं।",
-    "3. ई-व्यवसाय के पक्षों में तकनीकी क्षमता और सामश्र्य की आवश्यकता-ई. व्यवसाय में सभी पक्षों की कम्प्यूटर के संसार से उच्च कोटि के परिचय की आवश्यकता होती है",
-    "4. पक्षों की आनामता और उन्हें ढूँढ़ पाने की अक्षमता के कारण जोखिम में वृद्धि-पक्षों की पहचान करना मुश्किल है अतः लेन-देन जोखिम पूर्ण हो सकते हैं।",
-    "5. जन प्रतिरोध- नई तकनीक के साथ समायोजन की प्रक्रिया एवं कार्य करने के नए तरीके तनाव व असुरक्षा की भावना पैदा करते हैं।",
-    "6. नैतिक पतन - कम्पनियाँ अपने कर्मचारियों की कम्प्यूटर फाईलों, ई-मेल खातों आदि पर अनैतिक तरह से नजर रखते हैं। सीमाओं के बावजूद भी ई-कॉमर्स एक साधन हैं।"
+    "1. Low Personal Touch - It lacks the warmth of interpersonal contact.",
+    "2. Incongruence between Order Taking and Order Fulfilment Speed - Information can flow at the mere click of a mouse, but the physical delivery of goods takes time.",
+    "3. Need for Technology Capability and Competence of Parties to E-Business - E-business requires a high degree of familiarity of all parties with the world of computers.",
+    "4. Increased Risk due to Anonymity and Inability to Trace Parties - It is difficult to identify the parties, so transactions can be risky.",
+    "5. People Resistance - The process of adjustment to new technology and new ways of working creates feelings of stress and insecurity.",
+    "6. Ethical Fallouts - Companies unethically keep an eye on the computer files, e-mail accounts, etc., of their employees. Despite limitations, e-commerce is an effective tool."
    ]
   },
   {
    "type": "text",
-   "text": "पारंपरिक व्यवसाय व ई-व्यवसाय में अंतर आधार पारंपरिक ई-व्यवसाय 1 निमाणमुकल सरल 2 भौतिक उपथतिआवयक है आवयकनह 3 चालन लागत उच लागत निन लागत 4 ाहक से संपकपरोय 5 आतंरक संचार ककृति लंबी तकाल 6 आदेश की श्रंखला. के कारण लंबा सीधे आदेश व संचार के कारण समतल संगठनात्मक ढांचे का आकार 7 लम्बाई व्यवसाय प्रक्रिया चक्र लंबा होता है | व्यवसाय प्रक्रिया चक्र छोटा होता है | व्यावसायिक चक्र की 8 बहुत अधिक कम अंतर वैयक्तिक स्पर्श के अवसर 9 बहुत अधिक कम उत्पादों के भौतिक पूर्व तिचयन के अवसर 10 वैवीकरणम आसानी कम बहतअधकयकि साइबर े सीमा है |"
+   "text": "Difference between Traditional Business and E-Business | Basis | Traditional Business | E-Business | 1. Ease of formation: Difficult | Simple | 2. Physical presence: Required | Not required | 3. Operating cost: High cost | Low cost | 4. Contact with customers: Direct | Indirect | 5. Nature of internal communication: Long | Instant | 6. Shape of organisational structure: Tall due to chain of command | Flat due to direct command and communication | 7. Length of business cycle: The business process cycle is long | The business process cycle is short | 8. Opportunity for interpersonal touch: Very high | Less | 9. Opportunity for physical pre-sampling of products: Very high | Less | 10. Ease of globalisation: Less | Very high because cyberspace has no boundaries"
   },
   {
    "type": "text",
-   "text": "11 सरकारी संरण कम हो रहा है बहतअधक 12 मानव पूँजी की प्रकृति द अर्धकुशल यहाँ तक कि अकुशल मानवश्रम | तकनीकी एवं पेशेवर रूप से योग्य कर्मियों की की आवश्यकता होती है | आवश्यकता होती है |"
+   "text": "11. Government patronage: Decreasing | Very high. 12. Nature of human capital: Semi-skilled and even unskilled manpower is needed | Technically and professionally qualified personnel are needed."
   },
   {
    "type": "text",
-   "text": "13 लेन-देन जोखिम आमने सामने संपर्क एवं लेन-देन होने के अधिक दुरी एवं पक्षों की अनामता के कारण कारण कम जोखिम | उच्च जोखिम ई-लेनदेनों की सुरक्षा एवं बचाव ई-व्यवसाय जोखिम"
+   "text": "13. Transaction risk: Low risk due to face-to-face contact and transactions | High risk due to greater distance and anonymity of parties. Security and Safety of E-Transactions: E-Business Risks"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. लेन-देन जोखिम i. विक्रेता इस बात के मना कर सकता है ग्राहक ने उसे कभी आदेश प्रेषित किया था व ग्राहक यह मना कर सकता है कि उसने कभी विक्रेता को आदेश प्रेषित किया था- लेन-देन चूक ii. वस्तुओं की सुपुर्दगी गलत पते पर हो जाना या आदेश से अलग वस्तुओं की सुपुर्दगी होना - सुपुर्दगी की चूक iii. विक्रेता पूर्ति की गई वस्तुओं के लिए भुगतान प्राप्त नहीं कर पाया हो जबकि ग्राहक का दावा हो कि उसने भुगतान कर दिया है-भुगतान संबंधी चूक"
+    "1. Transaction Risks: i. The seller may deny that the customer ever sent them an order, or the customer may deny that they ever sent an order to the seller - Default on order taking/giving. ii. Delivery of goods at the wrong address or delivery of goods different from the order - Default on delivery. iii. The seller could not receive payment for the goods supplied while the customer claims to have made the payment - Default on payment."
    ]
   },
   {
    "type": "heading",
-   "text": "इन जोखिमों से बचने हेतु",
+   "text": "To avoid these risks:",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "पंजीकरण के समय पहचान और पते की जाँच द्वारा और आदेश स्वीकृति एवं भुगतान वसूली के लिए एक प्राधिकार प्राप्त कर बचा जा सकता है। सुप्रतिष्ठित खरीदारी स्थानों से ही खरीदारी करें।"
+   "text": "These can be avoided by verifying identity and address at the time of registration and obtaining an authorisation for order acceptance and payment collection. Shop only from well-reputed shopping sites."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. डाटा संग्रहण एवं प्रसारण जोखिम - सूचना अगर गलत हाथों में चली जाए तो बहुत जोखिम हो सकता है। 'वायरस' व हैकिंग' से भी बहुत नुकसान हो सकता है। इससे बचाव के लिए एंटीवायरस व क्रिप्टोग्राफी का प्रयोग करना चाहिए |",
-    "3. बौद्धिक संपदा एवं निजिता पर खतरे के जोखिम - ऑनलाइन लेन देनों के दौरान डाटा अन्य लोगों को भी पहुँचाए जा सकते हैं जोकि इसका गलत इस्तेमाल कर नुकसान पहुँचा सकते हैं।"
+    "2. Data Storage and Transmission Risks - There can be great risk if information falls into the wrong hands. 'Viruses' and 'hacking' can also cause huge damage. To protect against this, anti-virus software and cryptography should be used.",
+    "3. Risks of Threat to Intellectual Property and Privacy - During online transactions, data may also be passed on to other people who may misuse it and cause harm."
    ]
   },
   {
    "type": "text",
-   "text": "भुगतान विधि (Payment Mechanism) इंटरनेट से खरीदी गई वस्तुओं का भुगतान निम्न तरीकी से हो सकता है।"
+   "text": "Payment Mechanism - Payment for goods purchased through the internet can be made in the following ways:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. सुपुर्दगी के समय भुगतान (cash on Delivery) - वस्तुओं की सुपुर्दगी के समय Cash अथवा Check से भुगतान किया जा सकता है।",
-    "2. Net Banking Transfer - इसमें ग्राहक Electronic Fund Transfer पद्धति द्वारा इंटरनेट के जरिए फर्म के खाते में पैसे जा करवा सकता है। Example इंटरनेट सॉफ्टवेयर बनाने वाली एक मशहूर कम्पनी नेटस्केप केलिफोर्निया के सनीवेल स्थित अपने कार्यालय के मुख्य कम्प्यूटर पर लगभग हर मिनट दुनिया के अलग-अलग हिस्सों से साफ्टवेयर के ऑर्डर प्राप्त करती रहती है। क्रेता ऑर्डर के साथ ही अपना क्रेडिट कार्ड का नंबर भी लिखते हैं। कपनी अपने कार्यलय से ही इलैक्ट्रानिक ढंग से सॉफ्टवेयर की सुपुर्दगी दे देती है और तुरंत ही भुगतान भी प्राप्त कर लेती हैं।",
-    "3. डेबिट और क्रेडिट कार्ड द्वारा - ग्राहक बैंक द्वारा जारी किये गऐ डेबिट एवं क्रेडिट कार्ड से भुगतान भी कर सकते हैं सिर्फ उन कार्डों का नम्बर और बैंक का नाम ऑन लाइन देना होता है। व्यावसायिक सौदों की सुरक्षा - निम्न तरीकों से हम ई-कॉमर्स में होने वाले व्यवसायिक सौदों की सुरक्षा कर सकते हैं। i. वस्तु की सुपुर्दगी से पहले विवरण - ग्राहकों द्वारा वस्तु की सुपुर्दगी पहले क्रेडिट कार्ड नम्बर, कार्ड जारीकर्ता की जानकारी वैधता, की तिथि आदि का विवरण ऑन लाइन देना आवश्यक है। ii. एंटी वायरस प्रोग्राम - डाटा फाइल, फोल्डर तथा कम्प्यूटर को वायरस से बचाने के लिए एंटी वायरस प्रोग्राम डालना तथा समय पर अपडेट करना | iii. साइबर क्राइम सेल - सरकार द्वारा हैंकिग के केस देखने तथा हैकरों के खिलाफ कार्यवाही के लिए विशेष क्राइम सेल स्थापित करना।"
+    "1. Cash on Delivery - Payment can be made in cash or by cheque at the time of delivery of goods.",
+    "2. Net Banking Transfer - In this, the customer can deposit money into the firm's account over the internet through the Electronic Funds Transfer system. Example: Netscape, a famous internet software company, receives software orders almost every minute from different parts of the world on the main computer at its office in Sunnyvale, California. Buyers also write their credit card number along with the order. The company delivers the software electronically right from its office and also receives payment immediately.",
+    "3. Debit and Credit Cards - Customers can also make payments through debit and credit cards issued by banks; only the card number and the name of the bank need to be given online. Security of Business Transactions - We can secure business transactions in e-commerce in the following ways: i. Details before delivery of goods - Customers are required to give details such as credit card number, card issuer information, validity date, etc., online before delivery of goods. ii. Anti-virus Programme - Installing and timely updating anti-virus programmes to protect data files, folders, and computers from viruses. iii. Cyber Crime Cell - Setting up of special crime cells by the government to look into hacking cases and take action against hackers."
    ]
   },
   {
    "type": "text",
-   "text": "सेवाओं का ब्राह्मयकरण व्यवसाय को कुशलतापूर्वक चलाने के लिए अनेक क्रियाएं करनी होती हैं, जैसे उत्पादन, क्रय-विक्रय, वित्तीय प्रबन्ध, विज्ञापन, पत्र- व्यवहार आदि | जब व्यवसाय का पैमाना छोटा था तो व्यवसायी ये सभी क्रियाएं करने के लिए संगठन के अंदर ही इंतजाम कर लेते थे लेकिन व्यवसाय का पैमाना बढ़ने के साथ अब यह काम काफी कठिन हो गया है। अतः आज अनेक क्रियाओं को करने में आने वाजली कठिनाई को दूर करने तथा विशिष्टीकरण के लाभ प्राप्त करने के लिए इन सेवाओं को संगठन के बाहर से प्राप्त किया जाने लगा है। इसे सेवाओं का बाह्ययकरण कहते हैं।"
+   "text": "Outsourcing of Services: To run a business efficiently, several activities have to be performed, such as production, buying and selling, financial management, advertising, correspondence, etc. When the scale of business was small, businessmen used to arrange for all these activities within the organisation itself, but with the increase in the scale of business, this task has now become quite difficult. Therefore, today, to overcome the difficulties faced in performing various activities and to obtain the benefits of specialisation, these services have started being sourced from outside the organisation. This is called outsourcing of services."
   },
   {
    "type": "text",
-   "text": "सेवाओं को ब्राह्मकरण की आवश्यकता"
+   "text": "Need for Outsourcing of Services"
   },
   {
    "type": "heading",
-   "text": "सेवाओं के बाह्मकरण की आवश्यकता निम्नलिखित कारणों से होती है",
+   "text": "The need for outsourcing of services arises due to the following reasons:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. अच्छी क्वालिटी की सेवाएँ प्राप्त करना - यदि कोई कम्पनी सभी क्रियाओं को स्वयं ही पूरा करने की कोशिश करती हैं, तो सेवाओं की क्वालिटी पर विपरीत प्रभाव पड़ने की पूरी संभावना रहती है। इस कठिनाई से बचने के लिए सेवाओं का बाह्यकरण आवश्यक होता है।",
-    "2. सेवाओं में स्थाई विनियोग से बचना - यदि कोई कपंनी ये सेवाएं संगठन के अंदर ही उपलब्ध करती है तो उसे उनके लिए अलग-अलग विभागों की स्थापना करनी होगी जिस पर भारी स्थाई विनियोग करना पड़ता है। अत: ऐसा न्याय संगत लगता है कि इन सेवाओं को कम्पनी के बाहर से ही प्राप्त कर लिया जाए।",
-    "3. व्यवसाय को सुविधापूर्वक ढंग से चलाना - सेवाओं के बाहयकरण की आवश्यकता व्यवसाय को सुविधापूर्वक तरीके से चलाने के लिए होती है। व्यवसायी का ध्यान अनेक छोटी-छोटी क्रियाओं से हटकर मुख्य क्रिया की ओर केन्द्रित हो जाता है।"
+    "1. Obtaining good quality services - If a company tries to perform all activities on its own, there is every possibility that the quality of services will be adversely affected. To avoid this difficulty, outsourcing of services is necessary.",
+    "2. Avoiding fixed investment in services - If a company provides these services within the organisation itself, it will have to establish separate departments for them, which requires heavy fixed investment. Therefore, it seems reasonable to obtain these services from outside the company.",
+    "3. Running the business smoothly - Outsourcing of services is needed to run the business smoothly and conveniently. The businessman's attention shifts away from many minor activities and becomes focused on the core activity."
    ]
   },
   {
    "type": "heading",
-   "text": "बाह्यकरण सेवाओं के विषय क्षेत्र",
+   "text": "Scope of Outsourcing Services",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "आधुनिक सेवाओं के विषय क्षेत्र आधुनिकव्यवसाय में अनेक प्रकार की बाह्यय सेवाओं का प्रयोग किया जाता है। इनमें से मुख्य निम्नलिखित हैं"
+   "text": "Scope of modern services: Various types of outsourcing services are used in modern business. The main ones among them are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. वित्तीय सेवाएं - वित्तीय सेवाओं का अभिप्राय ऐसी बाह्य सेवाओं से है जो किसी न किसी रूप में कपनी की वित्त प्रबन्ध में सहायता करती है।",
-    "2. विज्ञापन सेवाएं - अधिक बिक्री के लिए विापन अति-आवश्यक है यदि इस काम के लिए किसी विज्ञापन एजेंसी की सहायता ले ली जाए तो कम लागत पर बढ़िया काम हो जाता है।",
-    "3. पत्रवाहक सेवाएं - इन सेवाओं के द्वारा कम्पनी उपभोक्ताओं को वस्तु पत्र, पार्सल आदि भेजती है।",
-    "4. ग्राहक सहायता सेवाएं - ये कम्पनियाँ ग्राहकों को घर पर माल की सुपुर्दगीं, विक्रय के बाद सेवा प्रदान करती है। प्रायः टी.बी. फ्रिज, वाशिंग मशीन आदि के निर्माता इन सेवाओं का प्रयोग करते हैं।"
+    "1. Financial services - Financial services refer to those external services that assist the company in financial management in one way or another.",
+    "2. Advertising services - Advertising is essential for higher sales. If the help of an advertising agency is taken for this work, quality work is done at a lower cost.",
+    "3. Courier services - Through these services, the company sends letters, parcels, goods, etc. to consumers.",
+    "4. Customer support services - These companies provide home delivery of goods and after-sales service to customers. Generally, manufacturers of TVs, refrigerators, washing machines, etc. use these services."
    ]
   },
   {
    "type": "text",
-   "text": "ब्राह्मस्त्रोतिकरण"
+   "text": "Outsourcing"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. बाह्यस्त्रोतिकरण में संविदा बाहर प्रदान करना सम्मिलित है।",
-    "2. सामान्यतः गैर मुख्य व्यावसायिक गांतिविधयों का ही बाहास्त्रोतिकरण हो रहा है।",
-    "3. प्रक्रियाओं का बाह्यस्त्रोतिकरण आबद्ध इकाई अथवा तृतीय पक्ष का हो सकता है।"
+    "1. Outsourcing involves contracting out.",
+    "2. Generally, non-core business activities are outsourced.",
+    "3. Processes may be outsourced to a captive unit or a third party."
    ]
   },
   {
    "type": "text",
-   "text": "बाह्यस्त्रोतिकरण की आवश्यकता"
+   "text": "Need for Outsourcing"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. ध्यान केंद्रित करना - इसमें कपंनी अपने मुख्य कार्य पर ध्यान लगा सकती है व बाकी कार्य का बाह्यस्त्रोतिकरण कर सकती है।",
-    "2. उत्कृष्टता की खोज - इसमें दोहरा फायदा है - एक जो कार्य फर्म स्वयं करती है उसपर ध्यान लगाकर उत्कृष्टता हासिल करके व जिस कार्य का बाह्स्त्रोतिकरण, निष्पादन में सर्वश्रेष्ठ फर्म को किया, वह भी कार्य उत्कृष्ट कोर्ट का होगा |",
-    "3. लागत की कमी - कार्य को बाह्यस्त्रोतिकरण से हर कार्य को उस फर्म को दिया गया जिसे विशिष्टिकरण हासिल है व वह फर्म उस कार्य को बड़े पैमाने पर काफी फर्मों के लिए करती है जिससे लागत में कमी व काम उत्कृष्ट किस्म का होता है।",
-    "4. गठजोड़ द्वारा विकास - जब दूसरों से सेवाएं ग्रहण करेंगे तो उस क्षेत्र में पूंजी निवेश की आवश्यकता नहीं पड़ेगी व कम लागत वं उत्कृष्ट गुणवत्ता सेवाओं का लाभ प्राप्त होगा। अत: व्यवसाय का विकास होगा।",
-    "5. आर्थिक विकास को प्रोत्साहन - वह देश जहाँ बाह्मस्त्रोतिकरण किया गया है में उद्यमशीलता, रोजगार एवं निर्यात को प्रोत्साहन मिलता है।"
+    "1. Focusing of attention - In this, the company can focus on its core activity and outsource the remaining activities.",
+    "2. Quest for excellence - It has a dual benefit: first, the firm achieves excellence by focusing on the work it does itself, and second, the work outsourced to a firm that is best in performance will also be of superior quality.",
+    "3. Cost reduction - By outsourcing work, each task is given to a firm that specialises in it, and that firm performs the task on a large scale for many firms, resulting in cost reduction and superior quality work.",
+    "4. Growth through alliance - When services are obtained from others, there will be no need for capital investment in that area, and benefits of low cost and superior quality services will be obtained. Thus, the business will grow.",
+    "5. Fillip to economic development - Entrepreneurship, employment, and exports are encouraged in the country to which outsourcing is done."
    ]
   },
   {
    "type": "text",
-   "text": "बाह्यस्त्रोतिकरण के सरोकार"
+   "text": "Concerns over Outsourcing"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. गोपनीयता - बाह्यस्त्रोीतीकरण बहुत सारी महत्वपूर्ण सूचना एवं जानकारी की हिस्सेदाहरी पर निर्भर करता है जिससे पक्ष के हितों को हानि पहुँच सकती है।",
-    "2. परिश्रम खरीदारी - व्यावसायिक फर्म जो बाह्यस्त्रोतिकरण करवाती है, अपनी लागतें कम करने का प्रयत्न करती हैं व मेजबान देश की निम्न मानव संसाधन लागत का अधिकतम लाभ उठाने की कोशिश करती हैं।",
-    "3. नैतिक सरोकार - दूसरे देशों में सख्त कानून न होने की वजह से बाल मजदूरी व लिंग के आधार पर कम मजदूरी देकर अपनी लागत कम करना नैतिक नहीं है।",
-    "4. ग्रहदेशों में विरोध - कार्य बाहर सौंपने से ग्रह देश में बेरोजगारी की समस्या बढ़ती है जिससे ग्रहदेश में विरोध पनप सकता है।"
+    "1. Confidentiality - Outsourcing depends on sharing a great deal of vital information and knowledge, which may harm the interests of the party.",
+    "2. Sweat-shopping - Business firms that outsource try to reduce their costs and seek maximum advantage from the low manpower costs of the host country.",
+    "3. Ethical concerns - In the absence of strict laws in other countries, reducing costs by using child labour and paying lower wages on the basis of gender is not ethical.",
+    "4. Resentment in the home countries - Contracting work out increases the problem of unemployment in the home country, which may give rise to resentment there."
    ]
   },
   {
    "type": "heading",
-   "text": "BPO की अवधारणा",
+   "text": "Concept of BPO",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "BPO- Business Process Outsourcing BPO का अर्थ व्यवसाय की बाहय प्रक्रिया है। इसके अन्तर्गत किसी समस्या के हल करने का एक पूर्व निर्धारित मार्ग दिया होता है। इसमें प्रक्रिया विशेषज्ञता (Process Expertise) पर ध्यान केन्द्रित किया जाता है। BPO क्षेत्र में नौकरी प्राप्त करने के लिए ज्ञान और तीव्र प्रवाह अंग्रेजी बोलना आना जरुरी है।"
+   "text": "BPO (Business Process Outsourcing) refers to outsourcing of business processes. Under this, a predetermined path for solving a problem is provided. It focuses on process expertise. To get a job in the BPO sector, knowledge and fluent English speaking skills are required."
   },
   {
    "type": "text",
-   "text": "BPO के अन्तर्गत आने वाली सेवाएँ"
+   "text": "Services covered under BPO"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. फैक्टरिंग सुविधा",
-    "2. सौदागर बैंकिंग सेवाएँ",
-    "3. विज्ञान सेवाएँ",
-    "4. कोरियन सेवाएँ",
-    "5. ग्राहक सहायता सेवाएँ आदि |"
+    "1. Factoring services",
+    "2. Merchant banking services",
+    "3. Advertising services",
+    "4. Courier services",
+    "5. Customer support services, etc."
    ]
   },
   {
    "type": "text",
-   "text": "ज्ञान प्रक्रिया बाह्मकरण KPO का अभिप्राय व्यवसाय को सफलतापूर्वक व न्यूनतम लागतों पर चलाने के लिए उच्च-स्तरीय ज्ञान वाले कार्य संगठन के बाहर से उपलब्ध करने से है। जहाँ BPO के अंतर्गत प्रक्रिया विशेषज्ञता पर ध्यान केन्द्रित किया जाता है वहीं दूसरी ओर KPO के अंतर्गत ज्ञान विशेषज्ञता पर ध्यान केन्द्रित किया जाता है।"
+   "text": "Knowledge Process Outsourcing (KPO) refers to obtaining high-end knowledge-based work from outside the organisation to run the business successfully and at minimum costs. While BPO focuses on process expertise, KPO focuses on knowledge expertise."
   },
   {
    "type": "text",
-   "text": "KPO की आवश्यकता - आज के प्रतियोगितावादी वातावरण में कम्पनिया अधिक ध्यान उच्च प्राथमिकता वाले क्षेत्रों पर दे रही हैं। कम्पनियां यह महसूस कर रही है कि कम महत्वपूर्ण क्रियाओं को संगठन के बाहर से पूरा करवा कर केवल लागतों में कमी व कुशलता में वृद्धि ही नहीं होती बल्कि कम्पनी का सारा ध्यान व शक्ति मुख्य क्रियाओं की ओर संचालित हो जाता है।"
+   "text": "Need for KPO - In today's competitive environment, companies are paying greater attention to high-priority areas. Companies are realising that getting less important activities done from outside the organisation not only reduces costs and increases efficiency, but also directs the company's entire focus and energy towards core activities."
   },
   {
    "type": "text",
-   "text": "KPO का क्या अर्थ है? KPO को क्षेत्र"
+   "text": "What is meant by KPO? Scope of KPO"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. यह BPO का अगला कदम है।",
-    "2. यह प्रक्रिया विशेषज्ञता की अपेक्षा ज्ञान विशेषज्ञत पर ध्यान केन्द्रित करता है।",
-    "3. यह कम महत्वपूर्ण क्रियाओं की सेवाएं प्रदान करता है।",
-    "4. इस क्पित मिनियपहुँने केलएकईपू-निवार मार्ग नाह है।",
-    "5. यह क्षेत्र शिक्षित लोगों को एक वैकल्पिक कैरियर उपलब्ध कराता है।"
+    "1. It is the next step of BPO.",
+    "2. It focuses on knowledge expertise rather than process expertise.",
+    "3. It provides services for less important activities.",
+    "4. There is no predetermined path to arrive at a decision in this.",
+    "5. This sector provides an alternative career to educated people."
    ]
   },
   {
    "type": "text",
-   "text": "BPO के अन्तर्गत आने वाली सेवाएँ"
+   "text": "Services covered under BPO"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. शोध एवं विकास",
-    "2. व्यावसायिक एवं तकनीकी विश्लेषण",
-    "3. सजीव चित्र एवं डिजाइन",
-    "4. व्यावसायिक एवं विपणन शोध आदि।"
+    "1. Research and development",
+    "2. Business and technical analysis",
+    "3. Animation and design",
+    "4. Business and marketing research, etc."
    ]
   },
   {
    "type": "text",
-   "text": "स्मार्ट कार्ड एवं स्वाचालित टेलर मशरन (ATM) स्मार्ट कार्ड - इसका अभिप्राय एक अति लघु टेम्पर प्रूफ उपकरण से है जिसमें एक माइक्रोप्रोसेसर/मेमोरी/मेमोरी चिप लगी होती है तो उपयोगकर्ता का डेटा स्टोर करने के काम आती है। जैसे Credit Card, Sim Chip for CellularPhones उपयोगिता-"
+   "text": "Smart Card and Automated Teller Machine (ATM): Smart Card - It refers to a very small tamper-proof device containing a microprocessor/memory chip used to store user data, such as a Credit Card or SIM chip for cellular phones. Utility:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. बैंकिंग व रीटेल के लिए - समार्ट बैंकिंग कार्ड से हम शॉपिंग, बिल भुगतान आदि कर सकते हैं।",
-    "2. इलेक्ट्रानिक पर्स के रूप में - कागजी नोट रखने की जरूरत नहीं पड़ती क्योंकि भुगतान के समय स्मार्ट कार्ड इस्तेमाल को सकता है जिससे सफर इत्यादि में सुरक्षा रहती है।",
-    "3. यह बहुत सा डाटा स्टोर कर सकती है।",
-    "4. पूर्ण सुरक्षा - यह टेम्पर पूफ है अतः डेटा से छेड़छाड़ नहीं की जा सकती।",
-    "5. आसान प्रयोग - यह उपभोक्ता अनुकूल है इसे आसानी से कोई भी प्रयोग कर सकता है।"
+    "1. For banking and retail - With a smart banking card, we can do shopping, bill payments, etc.",
+    "2. As an electronic purse - There is no need to carry paper currency notes because a smart card can be used at the time of payment, which ensures safety during travel, etc.",
+    "3. It can store a large amount of data.",
+    "4. Complete security - It is tamper-proof, so data cannot be tampered with.",
+    "5. Easy to use - It is user-friendly and anyone can use it easily."
    ]
   },
   {
    "type": "text",
-   "text": "स्वाचालित टेलर मशीन (ATM) इसका अभिप्राय बैंक के एक विशेष इलेक्ट्रानिक कार्यालय से है जो ग्राहों को बिना बैंक प्रतिनिधि की मदद से ही आधारभूत बैंकिंग व्यवहारों को पूरा करने की अनुमति प्रदान करता है। उपयोगिता -"
+   "text": "Automated Teller Machine (ATM): It refers to a special electronic outlet of a bank that allows customers to complete basic banking transactions without the assistance of a bank representative. Utility:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. यह मशीन 24x7 आधार पर काम करती है।",
-    "2. इसने बैंक का फी काम कम कर दिया है।",
-    "3. ATM के माध्यम से धन निकालने व जमा करवाने के अतिरिक्त भी अनेक कार्य जैसे बिल भुगतान, मोबाइल रिचार्ज आदि हो सकता है।",
-    "4. यह बैंकों द्वारा बहुत जगह पर खोले गए है ताकि कार्ड धारक को आसानी रहे।"
+    "1. This machine operates on a 24x7 basis.",
+    "2. It has significantly reduced the workload of banks.",
+    "3. Besides withdrawing and depositing money, many other tasks such as bill payment, mobile recharge, etc. can be done through an ATM.",
+    "4. These have been installed by banks at many places for the convenience of cardholders."
    ]
   },
   {
@@ -319,19 +319,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "इसके मुख्य लाभ न"
+     "label": "Its main benefits are"
     },
     {
      "icon": "ic_2",
-     "label": "इन जोखिमों से बच"
+     "label": "Protection from these risks"
     },
     {
      "icon": "ic_3",
-     "label": "सेवाओं के बाह्मक"
+     "label": "Outsourcing of services"
     },
     {
      "icon": "ic_4",
-     "label": "बाह्यकरण सेवाओं "
+     "label": "Outsourcing services"
     }
    ]
   }

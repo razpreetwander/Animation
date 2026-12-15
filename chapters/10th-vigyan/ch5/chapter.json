@@ -1,57 +1,57 @@
 {
- "title": "तत्वों का आवर्त वर्गीकरण • हमारे आस-पास के पदार्थ तत्व, मिश्रण एवं यौगिक के रूप में उपस्थित रहते हैं। • तत्व—ऐसे पदार्थ जो एक ही प्रकार के अणुओं से मिलकर बने हैं, तत्व कहलाते हैं।",
+ "title": "Periodic Classification of Elements • Matter around us is present in the form of elements, mixtures and compounds. • Elements: Substances made up of only one type of atoms are called elements.",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "उदाहरण— सोडियम, सोना, मैग्नीशियम।"
+   "text": "Examples: Sodium, Gold, Magnesium."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "अभी तक 118 तत्व ज्ञत हैं।"
+    "So far, 118 elements are known."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "तत्वों का आवर्त वर्गीकरण • हमारे आस-पास के ...",
+   "caption": "Periodic Classification of Elements • Matter around us.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "वर्गीकरण की आवश्यकता क्यों",
+   "text": "Why is classification needed?",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "तत्व को सुव्यवस्थित ढंग से पढ़ने के लिए तथा उनके अध्ययन को आसान बनाने हेतु उनको वर्गीकृत किया गया।",
-    "डॉबेराइनर के त्रिक—जब तत्वों को उनके बढ़ते हुए परमाणु भार के अनुसार क्रमवार लगाया जाए तो तीन तत्वों के समूह प्राप्त होते हैं जिन्हें त्रिक कहा गया। त्रिक के मध्य तत्व का परमाणु भार अन्य दो तत्वों के परमाणु भार का माध्य होता है।"
+    "Elements were classified to study them systematically and to make their study easier.",
+    "Dobereiner's Triads: When elements were arranged in order of increasing atomic weights, groups of three elements were obtained, called triads. The atomic weight of the middle element of the triad was the mean of the atomic weights of the other two elements."
    ]
   },
   {
    "type": "heading",
-   "text": "उदाहरण—",
+   "text": "Example:",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "तत्व",
+   "text": "Element",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "परमाणु भार",
+   "text": "Atomic weight",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "कैल्शियम Ca",
+   "text": "Calcium Ca",
    "color": "green"
   },
   {
@@ -60,7 +60,7 @@
   },
   {
    "type": "heading",
-   "text": "स्ट्रांशियम Sr",
+   "text": "Strontium Sr",
    "color": "blue"
   },
   {
@@ -69,46 +69,46 @@
   },
   {
    "type": "heading",
-   "text": "बेरियम Ba",
+   "text": "Barium Ba",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "137.3 सीमाएँ—उस समय तक ज्ञत तत्वों में केवल तीन त्रिक ही ज्ञत कर सके थे।"
+   "text": "137.3 Limitations: Only three triads could be identified from the elements known at that time."
   },
   {
    "type": "heading",
-   "text": "डॉबेराइनर त्रिक Li Ca Cl",
+   "text": "Dobereiner's Triads: Li Ca Cl",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Na Sr Br K Ba I न्यूलैंड्स का अष्टक सिद्धान्त—न्यूलैंड्स ने तत्वों को बढ़ते परमाणु भार के क्रम में व्यवस्थित किया तो पाया कि प्रत्येक आँठवें तत्व के गुण पहले तत्व के समान थे।"
+   "text": "Na Sr Br K Ba I Newlands' Law of Octaves: Newlands arranged the elements in order of increasing atomic weights and found that every eighth element had properties similar to the first element."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "इसकी तुलना संगीत के अष्टक से की गई तथा इसीलिए इसे अष्टक का सिद्धान्त कहा गया।",
-    "उदाहरण—लिथियम एवं सोडियम धातु के गुण समान हैं।"
+    "This was compared to musical octaves, and hence it was called the Law of Octaves.",
+    "Example: The properties of lithium and sodium metals are similar."
    ]
   },
   {
    "type": "heading",
-   "text": "सीमायें—(1) यह नियम केवल कैल्शियम धातु (हल्के तत्वों तक) लागू होता है",
+   "text": "Limitations: (1) This law was applicable only up to calcium (lighter elements).",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(2) नए तत्वों के गुण इस सारणी से मेल नहीं खाते थे।",
-    "(3) सारणी में तत्वों को समंजित करने के लिए न केवल दो तत्वों को एक साथ रख दिया बल्कि असमान तत्वों जिनके गुणों में कोई समानता नहीं थी, एक स्थान में रख दिया।"
+    "(2) Properties of new elements did not fit into this table.",
+    "(3) In order to fit elements into his table, he not only placed two elements in the same slot, but also put unlike elements having no similarity in properties under the same column."
    ]
   },
   {
    "type": "heading",
-   "text": "Sa सा Re रे ga गा ma मा pa पा da धा ni नि",
+   "text": "Sa Re Ga Ma Pa Da Ni",
    "color": "green"
   },
   {
@@ -117,145 +117,145 @@
   },
   {
    "type": "heading",
-   "text": "मेन्डेलीफ की आवर्त सारणी",
+   "text": "Mendeleev's Periodic Table",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "तत्वों के भौतिक तथा रासायनिक गुण इनके परमाणु द्रव्यमानों के आवर्त फलन हैं।",
-    "मेन्डेलीफ की आवर्त सारणी तत्वों के रासायनिक गुणधमों पर आधारित है।",
-    "इसमें आठ ऊर्ध्वाधर स्तम्भ हैं जिन्हें समूह कहते हैं तथा 7 क्षैतिज पक्तियाँ हैं जिन्हें आवर्त कहते हैं।"
+    "The physical and chemical properties of elements are a periodic function of their atomic masses.",
+    "Mendeleev's Periodic Table is based on the chemical properties of elements.",
+    "It contains eight vertical columns called groups and 7 horizontal rows called periods."
    ]
   },
   {
    "type": "heading",
-   "text": "मेण्डेलीफ की आवर्त सारणी की उपलब्धियाँ",
+   "text": "Achievements of Mendeleev's Periodic Table",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) अज्ञत तत्वों के लिए रिक्त स्थान छोड़े गये; जैसे—स्कैडियम (Sc), गैलियम (Ga) तथा"
+    "(1) Gaps were left for undiscovered elements, such as Scandium (Sc), Gallium (Ga) and"
    ]
   },
   {
    "type": "heading",
-   "text": "जर्मेनियम (Ge)",
+   "text": "Germanium (Ge).",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(2) समान गुणधर्म वाले तत्वों को एक साथ स्थान मिल गया।",
-    "(3) पिछली व्यवस्था को छेड़े बिना ही, अक्रिय गैसों का पता लगने पर इन्हें अलग समूह में रखा जा सकता था। सीमाएँ—(1) समस्थानिकों की स्थिति स्पष्ट नहीं की।",
-    "(2) हाइड्रोजन का स्थान निश्चित न होना।",
-    "(3) कुछ तत्वों का परमाणु द्रव्यमानों के अनुसार अनुचित क्रम।"
+    "(2) Elements with similar properties were placed together.",
+    "(3) When inert gases were discovered, they could be placed in a separate group without disturbing the existing order. Limitations: (1) Position of isotopes was not explained.",
+    "(2) No fixed position for hydrogen.",
+    "(3) Irregular order of atomic masses of some elements."
    ]
   },
   {
    "type": "heading",
-   "text": "तत्वों का आवर्त वर्गीकरण",
+   "text": "Periodic Classification of Elements",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सारणी 5.4 मेन्डेलीफ की आवर्त सारणी",
+   "text": "Table 5.4 Mendeleev's Periodic Table",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Group I II III IV V VI VII VIII आॉक्साइड हाइड्राइड R2O RH RO RH² R2O³ RH⁴ RO³ RH⁴ R2O⁵ RH³ RO³ RH² R2O⁷ RH RO⁴ आवर्त – A B A B A B A B A B A B A B संक्रमण श्रेणी series H 1.008 Li 6.939 Be 9.012 B 10.81 C 12.011 N 14.007 O 15.999 F 18.998 Na 22.99 Mg 24.31 Al 29.98 St 28.09 P 30.974 S 32.06 Cl 35.453 4 प्रथम श्रेणी द्वितीय श्रेणी K 39.102 Cu 63.54 Ca 40.08 Zn 65.37 Sc 44.96 Ga 69.72 Ti 47.90 Ge 72.59 V 50.94 As 74.92 Cr 50.20 Se 78.96 Mn 54.94 Br 79.909 Fe Ce Ni 55.85 58.93 58.71 5 प्रथम श्रेणी द्वितीय श्रेणी Rb 85.47 Ag 107.87 Sr 87.62 Cd 112.40 Y 88.91 In 114.82 Zr 91.22 Sn 118.69 Nb 92.91 Sb 121.75 Mo 95.94 Te 127.60 Tc 99 I 126.90 Ru Rh Pd 101.07 102.91 106.4 6 प्रथम श्रेणी द्वितीय श्रेणी Cs 132.90 Au 196.97 Ba 137.34 Hg 200.59 La 138.91 Tl 204.37 Hf 178.49 Pb 207.19 Ta 180.95 Bi 208.98 W 183.85 Os Ir Pt 190.2 192.2 195.09"
+   "text": "Group I II III IV V VI VII VIII Oxide Hydride R₂O RH RO RH₂ R₂O₃ RH₃ RO₂ RH₄ R₂O₅ RH₃ RO₃ RH₂ R₂O₇ RH RO₄ Period – A B A B A B A B A B A B A B Transition series H 1.008 Li 6.939 Be 9.012 B 10.81 C 12.011 N 14.007 O 15.999 F 18.998 Na 22.99 Mg 24.31 Al 26.98 Si 28.09 P 30.974 S 32.06 Cl 35.453 4 First series Second series K 39.102 Cu 63.54 Ca 40.08 Zn 65.37 Sc 44.96 Ga 69.72 Ti 47.90 Ge 72.59 V 50.94 As 74.92 Cr 52.00 Se 78.96 Mn 54.94 Br 79.909 Fe Co Ni 55.85 58.93 58.71 5 First series Second series Rb 85.47 Ag 107.87 Sr 87.62 Cd 112.40 Y 88.91 In 114.82 Zr 91.22 Sn 118.69 Nb 92.91 Sb 121.75 Mo 95.94 Te 127.60 Tc 99 I 126.90 Ru Rh Pd 101.07 102.91 106.4 6 First series Second series Cs 132.90 Au 196.97 Ba 137.34 Hg 200.59 La 138.91 Tl 204.37 Hf 178.49 Pb 207.19 Ta 180.95 Bi 208.98 W 183.85 Os Ir Pt 190.2 192.2 195.09"
   },
   {
    "type": "heading",
-   "text": "आधुनिक आवर्त सारणी",
+   "text": "Modern Periodic Table",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "तत्व के परमाणु द्रव्यमान की तुलना में उसका परमाणु संख्या अधिक आधारभूत गुणधर्म है।",
-    "आधुनिक आवर्त नियम के अनुसार—सितत्वों के गुणधर्म उसकी परमाणु संख्या का आवर्त फलन होते हैं।”"
+    "Atomic number of an element is a more fundamental property than its atomic mass.",
+    "According to the Modern Periodic Law: \"Properties of elements are a periodic function of their atomic number.\""
    ]
   },
   {
    "type": "heading",
-   "text": "तत्वों का आवर्त वर्गीकरण",
+   "text": "Periodic Classification of Elements",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "मेन्डेलीफ की आर्वत सारणी के दोष आधुनिक",
+   "text": "The defects of Mendeleev's Periodic Table were removed by the Modern",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "आवर्त सारणी द्वारा दूर हो गए—(1) समस्थानिकों की स्थिति स्पष्ट की गई। (समान परमाणु संख्या वाले तत्व एक स्थान पर समान समूह में रखा गया।)"
+   "text": "Periodic Table: (1) The position of isotopes was explained (elements with the same atomic number were placed in the same group at one place)."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(2) कोबाल्ट जिसकी परमाणु संख्या 27 है वह निकल (परमाणु संख्या 28) से पहले आएगा।",
-    "(3) परमाणु संख्या सदैव पूर्ण संख्या होती है, अतः हाइड्रोजन व हीलियम के बीच में कोई तत्व नहीं आएगा। परमाणु संख्या—परमाणु संख्या को ‘Z’ से निरूपित किया जाता है। परमाणु संख्या अणु के केन्द्र में पाए जाने वाले प्रोटॉन की संख्या के बराबर होते हैं।",
-    "आधुनिक आवृत सारणी में 18 ऊर्ध्व स्तंभ हैं जिन्हें ‘समूह’ कहा जाता है तथा 7 क्षैतिज"
+    "(2) Cobalt with atomic number 27 comes before nickel (atomic number 28).",
+    "(3) Atomic number is always a whole number, hence there is no element between hydrogen and helium. Atomic number: Atomic number is denoted by 'Z'. Atomic number is equal to the number of protons present in the nucleus of an atom.",
+    "In the Modern Periodic Table, there are 18 vertical columns called 'groups' and 7 horizontal"
    ]
   },
   {
    "type": "heading",
-   "text": "पंक्तियाँ है जिन्हें आवर्त कहा जाता है",
+   "text": "rows called 'periods'.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "किसी भी आवर्त में पाए जाने सभी तत्वों में कोशों की संख्या समान होती है। उदाहरण—Li (2, 1), Be (2, 2); B-(2, 3); C (2, 4), N(2, 5) इन सभी तत्वों में कोशों की संख्या समान है।",
-    "एक समूह के सभी तत्वों में संयोजी इलेक्ट्रानों की संख्या समान होती है। उदाहरण — समूह 1 → H – 1 Li – 2, 1 N – 2, 8, 1, K – 2, 8, 8, 1",
-    "सभी तत्वों में संयोजी इलेक्ट्रानों की संख्या (1) समान है।",
-    "समूह में नीचे जाने पर कोशों की संख्या बढ़ती जाती है।",
-    "किसी विशेष आवर्त में पाए जाने वाले तत्वों की संख्या इस बात पर निर्भर करती है कि किस प्रकार इलेक्ट्रान विभिन्न कोशों में भरे जाते हैं।",
-    "विभिन्न कोशों में भरे जाने वाले इलेक्ट्रानों की संख्या के आधार पर आवर्त में तत्वों की संख्या बता सकते हैं।",
-    "किसी कोश में इलैक्ट्रानों की अधिकतम संख्या सूत्र 2n2 द्वारा निरूपित की जाती है जहाँ n दिए गए कोश की संख्या को दर्शाता है।"
+    "All elements present in any period have the same number of shells. Example: Li (2, 1), Be (2, 2), B (2, 3), C (2, 4), N (2, 5) — all these elements have the same number of shells.",
+    "All elements in a group have the same number of valence electrons. Example: Group 1 → H – 1, Li – 2, 1, Na – 2, 8, 1, K – 2, 8, 8, 1",
+    "All elements have the same number of valence electrons (1).",
+    "The number of shells increases as we go down a group.",
+    "The number of elements present in a particular period depends on how electrons are filled into various shells.",
+    "We can tell the number of elements in a period based on the number of electrons filled in different shells.",
+    "The maximum number of electrons in a shell is represented by the formula 2n², where n denotes the number of the given shell."
    ]
   },
   {
    "type": "heading",
-   "text": "उदाहरण—",
+   "text": "Example:",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "K कोश (n = 1) → 2 × (1)² = 2 तत्व प्रथम आवर्त में दो तत्व हैं। L कोश (n = 2) → 2 × (2)² = 8 तत्व प्रथम आवर्त में दो तत्व हैं।"
+   "text": "K shell (n = 1) → 2 × (1)² = 2 elements; the first period has two elements. L shell (n = 2) → 2 × (2)² = 8 elements; the second period has eight elements."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "आवर्त सारणी में तत्वों की स्थिति उनकी रासायनिक क्रियाशीलता को बताती है।",
-    "संयोजकता इलेक्ट्रानों द्वारा, तत्व द्वारा निर्मित आबंध का प्रारूप तथा संख्या निर्धारित होती है।"
+    "The position of elements in the periodic table tells us about their chemical reactivity.",
+    "The type and number of bonds formed by an element are determined by its valence electrons."
    ]
   },
   {
    "type": "heading",
-   "text": "आधुनिक आवर्त सारणी की प्रवृति",
+   "text": "Trends in the Modern Periodic Table",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) संयोजकता—परमाणु के सबसे बाहरी कोश में उपस्थित इलैक्ट्रानों की संख्या संयोजकता कहलाती है। समूह में ऊपर से नीचे जाने पर संयोजकता समान रहती है परन्तु आवर्त में बाएँ से दाएँ जाने पर पहले 1 से 4 तक बढ़ती है उसके बाद घटकर 0 हो जाती है।"
+    "(1) Valency: The number of electrons present in the outermost shell of an atom determines its valency. On moving from top to bottom in a group, valency remains the same, while on moving from left to right in a period, it first increases from 1 to 4 and then decreases to 0."
    ]
   },
   {
    "type": "heading",
-   "text": "तीसरा आवर्त",
+   "text": "Third period",
    "color": "orange"
   },
   {
@@ -264,7 +264,7 @@
   },
   {
    "type": "heading",
-   "text": "संयोजकता",
+   "text": "Valency",
    "color": "purple"
   },
   {
@@ -275,13 +275,13 @@
    "type": "list",
    "color": "blue",
    "items": [
-    "परमाणु साइज—परमाणु साइज से परमाणु की त्रिज्या का पता चलता है। एक परमाणु के केन्द्र से बाह्यत्तम कोश की दूरी ही परमाणु साइज है।",
-    "आवर्त में बाएँ से दाएँ जाने पर परमाणु साइज या त्रिज्या घटती है क्योंकि नाभिकीय आवेश में क्रमिक वृद्धि होती है।"
+    "Atomic size: Atomic size refers to the radius of an atom. The distance from the centre of an atom to its outermost shell is the atomic size.",
+    "On moving from left to right in a period, atomic size or radius decreases because nuclear charge gradually increases."
    ]
   },
   {
    "type": "heading",
-   "text": "IIIrd आवर्त",
+   "text": "3rd Period",
    "color": "red"
   },
   {
@@ -290,7 +290,7 @@
   },
   {
    "type": "heading",
-   "text": "त्रिज्या (pm)",
+   "text": "Radius (pm)",
    "color": "green"
   },
   {
@@ -301,12 +301,12 @@
    "type": "list",
    "color": "blue",
    "items": [
-    "समूह में ऊपर से नीचे आने पर परमाणु त्रिज्या बढ़ती है क्योंकि नए कोशों की संख्या बढ़ती है जिससे कि नाभिक और बाह्तम कोश की दूरी बढ़ती जाती है।"
+    "On moving from top to bottom in a group, atomic radius increases because the number of new shells increases, which increases the distance between the nucleus and the outermost shell."
    ]
   },
   {
    "type": "heading",
-   "text": "समूह I",
+   "text": "Group I",
    "color": "blue"
   },
   {
@@ -315,226 +315,226 @@
   },
   {
    "type": "heading",
-   "text": "परमाणु त्रिज्या (pm) K 231",
+   "text": "Atomic radius (pm) K 231",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Rb 244 CS 270 धात्विक गुण—धात्विक गुण का अर्थ है किसी तत्व के परमाणु द्वारा इलेक्ट्रान त्यागने की क्षमता।"
+   "text": "Rb 244, Cs 270. Metallic character: Metallic character means the tendency of an atom of an element to lose electrons."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "धातुएँ आवर्त सारणी में बाएँ तरफ हैं।",
-    "आवर्त में बाएँ से दाएँ जाने पर धात्विक गुण कम हो जाता है क्योंकि इलेक्ट्रॉनों पर नाभिकीय आवेश बढ़ता है, इलेक्ट्रॉन त्यागने की प्रवृत्ति घट जाती है।",
-    "धातु इलेक्ट्रॉन खोते हैं और धनात्मक आयन बनाते हैं। अतः धातु वैद्युत धनात्मक तत्व कहलाते हैं।",
-    "समूह में ऊपर से नीचे आने पर धात्विक गुण बढ़ता है। क्योंकि संयोजकता इलेक्ट्रॉनों पर नाभिकीय आवेश घटता है तथा बाहरी इलेक्ट्रॉन सुगमतापूर्वक निकल जाते हैं।"
+    "Metals are on the left side of the periodic table.",
+    "On moving from left to right in a period, metallic character decreases because the nuclear charge on the electrons increases, reducing the tendency to lose electrons.",
+    "Metals lose electrons and form positive ions. Therefore, metals are called electropositive elements.",
+    "On moving from top to bottom in a group, metallic character increases because the effective nuclear charge on valence electrons decreases and the outermost electrons are lost easily."
    ]
   },
   {
    "type": "heading",
-   "text": "तत्वों का आवर्त वर्गीकरण",
+   "text": "Periodic Classification of Elements",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "अधात्विक गुणधर्म",
+   "text": "Non-metallic Properties",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "अधातुएँ वैद्युत ऋणात्मक होती हैं। वे इलेक्ट्रॉनों को ग्रहण करती हैं।",
-    "अधातुएँ, आवर्त सारणी में दाएँ ओर पाई जाती हैं।",
-    "आवर्त में बाएँ से दाएँ जाने पर अधात्विक गुण बढ़ता है क्योंकि प्रभावी नाभिकीय आवेश बढ़ने के कारण इलेक्ट्रान ग्रहण करने की प्रवृत्ति बढ़ जाती है।",
-    "समूह में ऊपर से नीचे आने पर अधात्विक गुण कम होता जाता है क्योंकि प्रभावी नाभिकीय आवेश कम हो जाता है जिससे इलेक्ट्रॉन अपनाने की क्षमता कम हो जाती है।",
-    "आवर्त सारण्ी के मध्य में उपधातु या अर्द्धधातुएँ पाई जाती हैं। ये कुछ गुण धातुओं के तथा कुछ गुण अधातुओं के दर्शाते हैं।",
-    "धातु आक्साइड क्षारीय प्रकृति के होते हैं जबकि अधातु आक्साइड अम्लीय प्रकृति के होते हैं।"
+    "Non-metals are electronegative. They gain electrons.",
+    "Non-metals are found on the right side of the periodic table.",
+    "On moving from left to right in a period, non-metallic character increases because due to an increase in effective nuclear charge, the tendency to gain electrons increases.",
+    "On moving from top to bottom in a group, non-metallic character decreases because the effective nuclear charge decreases, reducing the ability to accept electrons.",
+    "Metalloids or semi-metals are found in the middle of the periodic table. They show some properties of metals and some properties of non-metals.",
+    "Metal oxides are basic in nature whereas non-metal oxides are acidic in nature."
    ]
   },
   {
    "type": "heading",
-   "text": "क्र- गुण आवर्त में कारण",
+   "text": "S. Property | Across a period | Reason",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "समूह में कारण",
+   "text": "Down a group | Reason",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "सं",
+   "text": "No.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "परिवर्तन",
+   "text": "Variation",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "परिवर्तन",
+   "text": "Variation",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. परमाणु कम होता है प्रभावी नाभिकीय बढ़ता है नए कोशों के जुड़ने"
+    "1. Atomic | Decreases | Effective nuclear | Increases | Addition of new shells"
    ]
   },
   {
    "type": "heading",
-   "text": "साइज",
+   "text": "Size",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "आवेश बढ़ जाता है",
+   "text": "charge increases",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "के कारण, बाहरी"
+   "text": "due to which, outer"
   },
   {
    "type": "heading",
-   "text": "जिससे नाभिक एवं",
+   "text": "so that the nucleus and",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "कोश तथा नाभिक के",
+   "text": "shell and the nucleus",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "इलेक्ट्रान के बीच",
+   "text": "between electrons",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "बीच की दूरी बढ़ती",
+   "text": "distance between increases",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "परस्पर आकर्षण",
+   "text": "mutual attraction",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "जाती है।"
+   "text": "goes on."
   },
   {
    "type": "heading",
-   "text": "बढ़ता है फलस्वरूप",
+   "text": "increases, consequently",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "इलेक्ट्रान व नाभिक",
+   "text": "electron and nucleus",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "के मध्य दूरी घटती है",
+   "text": "distance between them decreases",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. धात्विक कम होता प्रभावी नाभिकीय बढ़ता जाता प्रभावी नाभिकीय"
+    "2. Metallic | Decreases | Effective nuclear | Increases | Effective nuclear"
    ]
   },
   {
    "type": "heading",
-   "text": "गुण",
+   "text": "character",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "जाता है आवेश बढ़ने के कारण है",
+   "text": "continues; due to increase in charge",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "आवेश कम हो जाता",
+   "text": "charge decreases",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "संयोजन इलेक्ट्रान",
+   "text": "valence electrons",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "है तथा संयोजी",
+   "text": "and valence",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "त्यागने की प्रवृति",
+   "text": "tendency to lose",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "इलेक्ट्रान त्यागने की",
+   "text": "of losing electrons",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "घट जाती है। क्षमता बढ़ जाती है।"
+   "text": "decreases. Capacity increases."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. अधात्विक बढ़ता जाता प्रभावी नाभिकीय कम हो प्रभावी नाभिकीय"
+    "3. Non-metallic | Increases | Effective nuclear | Decreases | Effective nuclear"
    ]
   },
   {
    "type": "heading",
-   "text": "गुण",
+   "text": "character",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "है",
+   "text": "are",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "आवेश बढ़ने के जाता है आवेश कम होने के",
+   "text": "due to increase in charge; continues; due to decrease in charge",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "के कारण इलेक्ट्रान",
+   "text": "due to which electrons",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "कारण इलेक्ट्रान",
+   "text": "reason electrons",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "ग्रहण करने की प्रवृति",
+   "text": "tendency to gain",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "अपनाने की क्षमता",
+   "text": "capacity to accept",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "बढ़ जाती है। कम हो जाती है।"
+   "text": "increases. decreases."
   },
   {
    "type": "icons",
@@ -542,19 +542,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "वर्गीकरण की आवश्"
+     "label": "Need for classification"
     },
     {
      "icon": "ic_2",
-     "label": "उदाहरण—"
+     "label": "Example:"
     },
     {
      "icon": "ic_3",
-     "label": "तत्व"
+     "label": "Element"
     },
     {
      "icon": "ic_4",
-     "label": "परमाणु भार"
+     "label": "Atomic weight"
     }
    ]
   }

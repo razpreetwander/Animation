@@ -1,75 +1,75 @@
 {
- "title": "पाठ-11 जंतुओं और पादप में परिवहन",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 11 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-11 Transportation in Animals and Plants",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 11 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "सभी जीवों को जीवित रहने के लिए भोजन, जल और ऑक्सीजन की आवश्यकता होती है। जंतुओं की कोशिका पोषण, परिवहन, उत्सर्जन, में भूमिका निभाती है।"
+   "text": "All organisms need food, water and oxygen for survival. Animal cells play a role in nutrition, transport, and excretion."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "परिसंचरण तंत्र:- हृदय और रक्त वाहिनियाँ संयुक्त रूप से हमारे शरीर का परिसंचरण तंत्र बनाती हैं।",
-    "रक्त:- रक्त तरल पदार्थ है, जो रक्त वाहिनियों में प्रवाहित होता है।",
-    "प्लाज़्मा:- रक्त एक तरल से बना है जिसे प्लैज्मा कहते हैं।",
-    "हीमोग्लोबिंन:- लाल रक्त की कोशिका होती है, जिनमें एक लाल वर्णक होता है, जिसे हीमोग्लोबिन कहते हैं। हीमोग्लोबिन के कारण ही रक्त का रंग लाल होता है।",
-    "श्वेत रक्‍त कोशिकाएँ:- ये कोशिकाएँ उन रोगाणुओं को नष्ट करती हैं, जो हमारे शरीर में प्रवेश कर जाते हैं।",
-    "प्लेटलेट्स:- रक्त का थकक्‍का बन जाना उसमें एक अन्य प्रकार की कोशिकाओं की उपस्थिति के कारण होता है।",
-    "रक्त वाहिनियाँ:- जो रक्त को शरीर में एक स्थान से दूसरे स्थान ले जाती हैं। रक्त इस ऑक्सीजन का परिवहन शरीर के अन्य भागों में करता है।",
-    "रक्त वाहिनियाँ दो प्रकार:- धमनी और शिरा",
-    "धमनियाँ:- हृदय से ऑक्सीजन समृद्ध रक्त को शरीर के सभी भागों में ले जाती हैं।",
-    "शिराएँ:- वे रक्त वाहिनियाँ, जो कार्बन डाइऑक्साइड समृद्ध रक्त को शरीर के सभी भागों से वापस हृदय में ले जाती।",
-    "नाड़ी स्पंद:- हदय की धड़कन के कारण धमनियों में होने वाली हलचल को नाड़ी या नब्ज्ज कहते हैं।",
-    "स्पंदन दर:- प्रति मिनट स्पंदो की संख्या स्पंदन दर कहलाती है। स्वस्थ वयस्क व्यक्ति की स्पंदन दर"
+    "Circulatory System: The heart and blood vessels together form the circulatory system of our body.",
+    "Blood: Blood is the fluid which flows in blood vessels.",
+    "Plasma: Blood is composed of a fluid called plasma.",
+    "Haemoglobin: There are red blood cells which contain a red pigment called haemoglobin. Blood appears red because of haemoglobin.",
+    "White Blood Cells: These cells fight against germs that enter our body.",
+    "Platelets: Clotting of blood occurs because of the presence of another type of cells in it.",
+    "Blood Vessels: Those that carry blood from one place to another in the body. Blood transports oxygen to other parts of the body.",
+    "Two types of blood vessels: Arteries and Veins",
+    "Arteries: Carry oxygen-rich blood from the heart to all parts of the body.",
+    "Veins: The blood vessels which carry carbon dioxide-rich blood from all parts of the body back to the heart.",
+    "Pulse: The throbbing movement in the arteries caused by the beating of the heart is called the pulse.",
+    "Pulse Rate: The number of beats per minute is called the pulse rate. The pulse rate of a healthy adult is"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-11 जंतुओं और पादप में परिवहन",
+   "caption": "Chapter-11 Transportation in Animals and Plants",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "सामान्यतः",
-   "text": "72 से 80 स्पंदन प्रति मिनट होती है।",
+   "term": "Generally",
+   "text": "72 to 80 beats per minute.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "हृदय:- जो रक्त द्वारा पदार्थों के परिवहन के लिए पंप के रूप में कार्य करता है। यह निरंतर धड़कता रहता है। हदय चार कक्षों में बँटा होता है।",
-    "ऊपरी दो कक्ष अलिन्द कहलाते है।",
-    "निचले दो कक्ष निलय कहलाते है।",
-    "कक्षों के बीच का विभाजन:– ये दीवार ऑक्सीजन समृद्ध रक्त और कार्बन डाइऑक्साइड से समृद्ध को परस्पर मिलने नहीं देती हैं।",
-    "स्टेथॉस्कोप:- चिकित्सक आपके हृदय स्पंद को मापने के लिए स्टेथॉस्कोप नामक यंत्र का उपयोग करते हैं। रक्त परिसंचरण की खोज विलियम हार्वे (1578-1657) ने किया।",
-    "उत्सर्जन:- सजीवों द्वारा कोशिकाओं में निर्मित होने वाले अपशिष्ट पदार्थों को बाहर निकालने के प्रक्रम को उत्सर्जन कहते हैं। उत्सर्जन में भाग लेने वाले सभी अंग मिलकर उत्सर्जन तंत्र बनाते हैं।",
-    "मानव उत्सर्जन तंत्र:- रक्त में उपस्थित अपशिष्ट पदार्थों को शरीर से बाहर निकाला जाना चाहिए।"
+    "Heart: Which acts as a pump for the transport of substances by blood. It beats continuously. The heart is divided into four chambers.",
+    "The upper two chambers are called the atria.",
+    "The lower two chambers are called the ventricles.",
+    "Partition between chambers: This wall prevents the mixing of oxygen-rich blood and carbon dioxide-rich blood.",
+    "Stethoscope: Doctors use an instrument called a stethoscope to measure your heartbeat. Blood circulation was discovered by William Harvey (1578-1657).",
+    "Excretion: The process of removal of waste materials produced in the cells of living organisms is called excretion. All the organs participating in excretion form the excretory system.",
+    "Human Excretory System: The waste materials present in the blood have to be removed from the body."
    ]
   },
   {
    "type": "text",
-   "text": "(रक्त को छानने की व्यवस्था की आवश्यकता होती हैं। यह व्यवस्था गुर्दों में उपस्थित रक्त कोशिकाओं द्वारा उपलब्ध की जाती है। उपयोगी पदार्थों को रक्त में पुनः अवशोषित कर लिया जाता है। जल में घुल हुए अपशिष्ट पदार्थ मूत्र के रूप में पृथक कर लिए जाते है।"
+   "text": "A mechanism to filter the blood is required. This mechanism is provided by the blood capillaries present in the kidneys. Useful substances are reabsorbed back into the blood. The waste materials dissolved in water are separated as urine."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "मूत्रमार्ग:- मूत्राशय से एक पेशीय नली जुड़ी होती है, जिसे मूत्रमार्ग कहते हैं।",
-    "मुत्ररन्ध:- जिससे मूत्र शरीर से बाहर निकाल दिया जाता है।",
-    "वयस्क व्यक्ति सामान्यतः: 24 घण्टे में 1 से 1.8 लीटर मूत्र करता है। मूत्र में 95% जल, 2.5% यूरिया, और 2.5% अन्य अपशिष्ट उत्पाद होते हैं। लवण और यूरिया जल के साथ स्वेद (पसीने) के रूप में शरीर से बाहर निकाल दिए जाते हैं। पक्षी, कीट, और छिपकली अर्घ घन (सेमी सॉलिड ) रूप में यूरिक अम्ल का उत्सर्जन करते हैं।",
-    "पादपों में पदार्थों का परिवहन:- पादप मूलों द्वारा जल और पोषक तत्व मृदा से अवशशोषित होते हैं।",
-    "जल और खनिंजों का परिवहन:- पादप मूलों (जड़ो) द्वारा जल और खनिजों को अवशोषित करते हैं। मूलों में मुलरोम होते हैं।",
-    "ऊतक:- किसी जीव में किसी कार्य विशेष को संपादित करता है।",
-    "जाइलम:- जल और पोषक तत्वों के परिवहन के लिए पादपों में संवहन ऊतक होता है।",
-    "फ्लोएम:- भोजन को पादप के सभी भागों में संवहन ऊतक द्वारा किया जाता है।",
-    "जाइलम और फ्लोएम पादपों में पदार्थों का परिवहन करते हैं।",
-    "बाष्पोत्सर्जन:- पादप वाष्पोत्सर्जन के प्रक्रम द्वारा बहुत अधिक जल निर्मुक्त करते हैं।",
-    "पादप मृदा से खनिज पोषक तत्व और जल अवशोषित करते हैं।"
+    "Urethra: A muscular tube is connected to the urinary bladder, which is called the urethra.",
+    "Urinary opening: Through which urine is passed out of the body.",
+    "An adult human normally passes 1 to 1.8 litres of urine in 24 hours. Urine contains 95% water, 2.5% urea, and 2.5% other waste products. Salts and urea are removed from the body with water in the form of sweat. Birds, insects, and lizards excrete uric acid in semi-solid form.",
+    "Transport of Substances in Plants: Plants absorb water and nutrients from the soil through roots.",
+    "Transport of Water and Minerals: Plants absorb water and minerals through roots. Roots have root hairs.",
+    "Tissue: Performs a specific function in an organism.",
+    "Xylem: Plants have vascular tissue for the transport of water and nutrients.",
+    "Phloem: Food is transported to all parts of the plant by the vascular tissue.",
+    "Xylem and phloem transport substances in plants.",
+    "Transpiration: Plants release a lot of water through the process of transpiration.",
+    "Plants absorb mineral nutrients and water from the soil."
    ]
   },
   {
@@ -78,19 +78,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,167 +1,167 @@
 {
- "title": "पाठ - 2 : भारतीय अर्थव्यवस्था के क्षेत्रक",
- "subtitle": "ARTHASHASTRA · GRADE 10 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 2 : Sectors of the Indian Economy",
+ "subtitle": "ECONOMICS · GRADE 10 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अर्थव्यवस्था के क्षेत्रक",
+   "text": "Sectors of the Economy",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्राथमिक क्षेत्र",
-   "text": "जब हम प्राकृतिक संसाधनों जैसे कृषि खनन और मत्स्य आदि उद्योग का उपयोग करके किसी वस्तु का उत्पादन करते है तो इसे प्राथमिक क्षेत्रक की गतिविधियाँ कहते है। खनन,लकड़ी काटना या लबरिंग और मत्स्य, पशुपालन आदि ऐसे ही कुछ प्राथमिक गतिविधियां है।",
+   "term": "Primary Sector",
+   "text": "When we produce a good by using natural resources such as agriculture, mining, and fishing, etc., these are called activities of the primary sector. Mining, logging or lumbering, fishing, animal husbandry, etc. are some such primary activities.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 2 : भारतीय अर्थव्यवस्था के क्षेत्रक",
+   "caption": "Chapter - 2 : Sectors of the Indian Economy",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "द्वितीयक क्षेत्रक",
-   "text": "प्राकृतिक उत्पादों को विनिर्माण प्रणाली के जरिए अन्य रूपों में परिवर्तित करना द्वितीयक क्षेत्र की गतिविधियां होती हैं। इसे औद्योगिक क्षेत्रक भी कहा जाता है। चीनी उद्योग कागज उद्योग आदि प्राथमिक गतिविधियों पर निर्भर करते हैं।",
+   "term": "Secondary Sector",
+   "text": "Transforming natural products into other forms through ways of manufacturing comprises the activities of the secondary sector. It is also called the industrial sector. The sugar industry, paper industry, etc. depend on primary activities.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "तृतीयक क्षेत्रक",
-   "text": "यह क्षेत्रक वस्तु व सेवाओं का उत्पादन नहीं करता बल्कि प्राथमिक और द्वितीयक क्षेत्रक की उत्पादन प्रक्रिया में सहायकता करता है। इसे सेवा क्षेत्रक भी कहते है। जैसे बैंक, शिक्षा आदि।",
+   "term": "Tertiary Sector",
+   "text": "This sector does not produce goods on its own, rather it aids in the production process of the primary and secondary sectors. It is also called the service sector, such as banking, education, etc.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सकल घरेलू उत्पाद:-( G.D.P) सकल घरेलू उत्पाद का अर्थ है कि किसी विशेष वर्ष में प्रत्येक क्षेत्रक द्वारा उत्पादित अंतिम वस्तुओं और सेवाओं का योग फल।"
+   "text": "Gross Domestic Product (GDP):- Gross Domestic Product means the sum of all final goods and services produced by each sector during a particular year."
   },
   {
    "type": "text",
-   "text": "उत्पादन में तृतीयक क्षेत्रक का बढ़ता महत्व: - किसी भी देश में अनेक सेवाओं जैसे अस्पताल परिवहन बैंक, डाक तार आदि की आवश्यकता होती है। कृषि एवं उद्योग के विकास में परिवहन व्यापर भण्डारण जैसी सेवाओं का विकास होता है। आय बढ़ने से कई सेवाओं जैसे रेस्तरा, पर्यटन, शापिंग निजी अस्पताल तथा विद्यालय आदि की मांग शुरू कर देते है। सूचना और संचार प्रौद्योगिकी पर आधारित कुछ नवीन सेवाएँ महत्वपूर्ण एवं अपरिहार्य हो गई है।"
+   "text": "Rising Importance of the Tertiary Sector in Production:- In any country, several services such as hospitals, transport, banks, post and telegraph, etc. are required. With the development of agriculture and industry, services like transport, trade, and storage develop. As income levels rise, people start demanding many services such as restaurants, tourism, shopping, private hospitals, and schools, etc. Certain new services based on information and communication technology have become important and essential."
   },
   {
    "type": "def",
-   "term": "अल्प बेरोजगारी",
-   "text": "जब किसी काम में जितने लोगो की जरूरत हो उससे ज्यादा लोग काम में लगे हो और वह अपनी उत्पादन क्षमता से कम योग्यता से काम कर रहे है। प्रच्छन्न तथा छुपी बेरोजगारी भी कहते है।",
+   "term": "Underemployment",
+   "text": "When more people are engaged in a job than required, and they are working below their productive capacity, it is also called disguised or hidden unemployment.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम 2005 100 दिन के रोजगार की सरकार की ओर से गारंटी। सरकार रोजगार उपलब्ध कराने में असफल रहती है तो वह लोगों को बेरोजगारी भत्ता देगी।"
+   "text": "National Rural Employment Guarantee Act 2005: A guarantee of 100 days of employment by the government. If the government fails to provide employment, it will give unemployment allowances to the people."
   },
   {
    "type": "text",
-   "text": "संगठित क्षेत्रक रोजगार की अवधि नियमित होती है। सरकार द्वारा पंजीकृत होते है। सरकारी नियमों एवं विनियमों का अनुपालन होता है। इसकी कुछ औपचारिक प्रक्रिया एवं कार्यविधि है।"
+   "text": "Organised Sector: The terms of employment are regular. They are registered by the government. Government rules and regulations are followed. It has some formal processes and procedures."
   },
   {
    "type": "heading",
-   "text": "असंगठित क्षेत्रक",
+   "text": "Unorganised Sector",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "छोटी और बिखरी इकाइयाँ, अधिकांशत",
-   "text": "सरकारी नियंत्रण से बाहर रहती है। नियम-विनियम तो होते है परंतु उनका अनुपालन नहीं होता है। रोजगार सुरक्षित नहीं होता।",
+   "term": "Small and scattered units, mostly",
+   "text": "It remains outside the control of the government. There are rules and regulations, but these are not followed. Employment is not secure.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. क्या आप मानते है आर्थिक गतिविधियों का प्राथमिक, द्वितीयक एवं तृतीयक क्षेत्र में विभाजन की उपयोगिता है? व्याख्या कीजिए।",
-    "2. तृतीयक क्षेत्रक अन्य क्षेत्रकों से भिन्न कैसे है? सोदाहरण व्याख्या कीजिए।",
-    "3. प्रच्छन्न बेरोजगारी से क्या अभिप्राय है? शहरी और ग्रामीण क्षेत्रों से इसकी एक-एक उदाहरण दें।",
-    "4. ‘‘भारतीय अर्थव्यवस्था के विकास में तृतीयक क्षेत्रक कोई महत्वपूर्ण भूमिका नहीं निभा रहा है।’’ क्या आप इससे सहमत है? तर्क सहित उत्तर दें।",
-    "5. संगठित और असंगठित क्षेत्रकों की रोजगार परिस्थितियों की तुलना करें।",
-    "6. रा. ग्रा.रा.गा.अ.रा.गा.अ 2005 के उद्देयों की व्याख्या कीजिए।"
+    "1. Do you think the classification of economic activities into primary, secondary and tertiary is useful? Explain.",
+    "2. How is the tertiary sector different from other sectors? Illustrate with examples.",
+    "3. What do you understand by disguised unemployment? Give one example each from the urban and rural areas.",
+    "4. \"Tertiary sector is not playing any significant role in the development of Indian economy.\" Do you agree? Give reasons in support of your answer.",
+    "5. Compare the employment conditions prevailing in the organised and unorganised sectors.",
+    "6. Explain the objectives of NREGA 2005."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. रोजगार की परिस्थितियों के आधार पर आती गतिविधियां निम्नलिखित क्षेत्रों में विभाजित की जाती हैं",
-    "१. प्राथमिक क्षेत्रक",
-    "२. द्वितीयक क्षेत्रक"
+    "1. On the basis of employment conditions, economic activities are divided into the following sectors:",
+    "1. Primary Sector",
+    "2. Secondary Sector"
    ]
   },
   {
    "type": "text",
-   "text": "३.तरृतियक क्षेत्रक उत्पादों के आधार पर उद्योगों को हम निम्नलिखित वर्गों में विभाजित कर सकते हैं:- (१) प्राथमिक क्षेत्रक- प्रकृति द्वारा प्रदान की गई वस्तुओं का प्रयोग के लिए एकत्रित करने से सम्बंधित विभिन्न कार्यों को प्राथमिक क्षेत्र की गतिविधियां कर कहते हैं खनन लकड़ी काटना या लंबरिंग और मत्स्य ग्रहण आदि ऐसे ही कुछ प्राथमिक गतिविधियां हैं।"
+   "text": "3. Tertiary Sector. On the basis of products, we can divide industries into the following categories:- (1) Primary Sector - Various activities related to collecting goods provided by nature for use are called primary sector activities. Mining, logging or lumbering, and fishing, etc. are some such primary activities."
   },
   {
    "type": "text",
-   "text": "(२) द्वितीयक क्षेत्रक -- वे गतिविधियां जो कच्चे मार्ग अथवा प्राथमिक उत्पादों को मानव के लिए उपयोगी वस्तु में बदलती है द्वितीयक गतिविधियां कहलाते हैं। उदाहरण के लिए चीनी उद्योग, कागज उद्योग आदि प्राथमिक गतिविधियों पर निर्भर करते हैं।"
+   "text": "(2) Secondary Sector -- Those activities that transform raw materials or primary products into goods useful for humans are called secondary activities. For example, the sugar industry, paper industry, etc. depend on primary activities."
   },
   {
    "type": "text",
-   "text": "(३) तृतीयक क्षेत्रक -- वे गतिविधियां जिनकी विविध क्रिया आधुनिक उद्योगों को सफलतापूर्वक चलाने के लिए अत्यंत आवश्यक होते हैं तृतीयक क्षेत्र की गतिविधियां कहलाते हैं। तृतीयक क्षेत्रक उद्योगों के उदाहरण हैं -- यातायात,संचार, बैंक,शिक्षा आदि।"
+   "text": "(3) Tertiary Sector -- Those activities whose diverse functions are extremely essential for successfully running modern industries are called tertiary sector activities. Examples of tertiary sector industries are -- transport, communication, banking, education, etc."
   },
   {
    "type": "text",
-   "text": "तृतीयक क्षेत्रक में वस्तुओं का नहीं वन सेवाओं का निर्माण किया जाता है राष्ट्रीय आय का मुख्य आधार ये त्रिती क्षेत्र ही है चाहे रोजगार का मुख्य आधार अभी भी कृषि या प्राथमिक क्षेत्रक हैं।"
+   "text": "In the tertiary sector, not goods, rather services are produced. This tertiary sector is the main basis of national income, even though the main basis of employment is still agriculture or the primary sector."
   },
   {
    "type": "text",
-   "text": "2 तृतीयक क्षेत्र में अनेक क्रियाएं होती हैं जैसे कि यातायात,संचार, बैंक,शिक्षा,संचार,बैंक,शिक्षा आदि।इस क्षेत्र में किसी भी वस्तु का निर्माण नहीं किया जाता। तृतीय क्षेत्र को सेवा क्षेत्र भी कहते हैं।"
+   "text": "2. In the tertiary sector, many activities take place such as transport, communication, banking, education, etc. No good is manufactured in this sector. The tertiary sector is also called the service sector."
   },
   {
    "type": "text",
-   "text": "तृतीयक क्षेत्र में एक प्रकार के वे लोग हैं जो प्राथमिक और विषय क्षेत्र को से संबंधित सेवाओं में लगे हुए हैं जैसे- यातायात, संचार,व्यापार, बैंकिंग, स्टोरेज आदि गतिविधियों में और कुछ ऐसे लोग भी हैं जिनका संबंध प्राथमिक और द्वितीय क्षेत्र की गतिविधियों से सीधे नहीं होता वे उत्पादन में कोई सहायता नहीं करते ऐसे लोगों में व्यक्ति को सेवाएं उपलब्ध कराने वाले लोग जैसे शिक्षक डॉक्टर धोबी नाई मोची एवं वकील आदि सम्मिलित हैं या फिर प्रशासनिक कार्य में लगे हुए लोग होते हैं।"
+   "text": "In the tertiary sector, on one hand there are people engaged in services related to the primary and secondary sectors, such as activities like transport, communication, trade, banking, storage, etc.; and on the other hand, there are also people who are not directly connected with the activities of the primary and secondary sectors and do not assist in production. Such people include those who provide personal services, such as teachers, doctors, washermen, barbers, cobblers, and lawyers, etc., or people engaged in administrative work."
   },
   {
    "type": "text",
-   "text": "इस प्रकार तृतीयक क्षेत्र प्राथमिक और द्वितीय क्षेत्र से भिन्न है।"
+   "text": "Thus, the tertiary sector is different from the primary and secondary sectors."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. जब किसी जब एक विशेष कार्य को करने के लिए आवश्यकता से अधिक लोग काम करते हैं तो वैसी बेरोजगारी को प्रच्छन्न बेरोजगारी कहा जाता है।",
-    "4. जिन गतिविधियों के द्वारा चीजों के निर्माण की अपेक्षा सेवाओं का निर्माण होता है उसे कहा तृतीयक जाता है। इस बात में कोई भी संदेह नहीं कि भारत में विकास प्रक्रिया से जीडीपी तृतीयक क्षेत्र की हिस्सेदारी में वृद्धि होती है। रोजगार के क्षेत्र में तैंतीस क्षेत्री हिस्सेदारी को इतनी अधिक नहीं हो सकी है। सन 2000 में रोजगार के क्षेत्र में प्राथमिक क्षेत्र की हिस्सेदारी 60% थी, द्वितीय क्षेत्र की भागीदारी 18% और तृतीयक क्षेत्र की 22%। इसलिए यह कहना उचित नहीं कि भारतीय अर्थव्यवस्था के विकास में तीसरे क्षेत्र कोई महत्वपूर्ण भूमिका नहीं निभा रहा है।"
+    "3. When more people than required work to perform a particular task, such unemployment is called disguised unemployment.",
+    "4. Activities through which services are produced rather than goods are called tertiary activities. There is no doubt that with the development process in India, the share of the tertiary sector in GDP has increased. However, the share of the tertiary sector in employment has not increased to the same extent. In 2000, the share of the primary sector in employment was 60%, the secondary sector was 18%, and the tertiary sector was 22%. Therefore, it is not correct to say that the tertiary sector is not playing an important role in the development of the Indian economy."
    ]
   },
   {
    "type": "text",
-   "text": "5.(१) वे क्षेत्र जो सरकारी नियंत्रण में होता है और जहाँ पर हर काम नियमानुसार होता है उसे संगठित क्षेत्र कहते हैं।"
+   "text": "5. (1) The sector that is under government control and where every work is done according to rules is called the organized sector."
   },
   {
    "type": "text",
-   "text": "(२) वह क्षेत्र जहाँ नौकरी नियमित नहीं होती है और उन पर सरकार का भी कोई नियंत्रण नहीं होता उसे संगठित क्षेत्र कहते हैं।"
+   "text": "(2) The sector where jobs are not regular and there is no government control over them is called the unorganized sector."
   },
   {
    "type": "text",
-   "text": "संगठित क्षेत्र और असंगठित क्षेत्र की कार्यविधियां:--"
+   "text": "Working conditions in the organized and unorganized sectors:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "१. संगठित क्षेत्र जबकि विशेष नियमों का पालन होता है जिसके कारण श्रमिकों के हितों की रक्षा हो जाती है परंतु असंगठित क्षेत्र में ऐसे किसी विशेष कानूनों का पालन नहीं किया जाता।",
-    "२. संगठित क्षेत्रों में श्रमिकों को उचित वेतन और वह भी ठीक समय पर मिल जाता है परन्तु असंगठित क्षेत्र में ऐसा कम ही होता है।",
-    "३. जबकि संगठित क्षेत्रों में श्रमिकों की नौकरी प्रायः पक्की होती है और वही असंगठित क्षेत्रों में नहीं।"
+    "1. In the organized sector, special rules are followed which protect the interests of workers, whereas in the unorganized sector, no such special laws are followed.",
+    "2. In the organized sector, workers get fair wages and that too on time, but in the unorganized sector, this rarely happens.",
+    "3. While jobs in the organized sector are generally secure, they are not secure in the unorganized sector."
    ]
   },
   {
    "type": "text",
-   "text": "[. जबकि संगठित क्षेत्र को में श्रमिकों को सरकारी नियमों के अंतर्गत वेतन के अतिरिक्त भविष्य निधि चिकित्सा है और अन्य भत्ते तथा वेतन से ही छुट्टियां मिल जाती हैं वहां प्रायः असंगठित क्षेत्र में ऐसा कुछ नहीं होता।"
+   "text": "4. While workers in the organized sector get provident fund, medical benefits, other allowances, and paid leaves under government rules, generally nothing of the sort happens in the unorganized sector."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "५. जबकि संगठित क्षेत्र में रिटायर होने के पश्चात पेंशन आदि मिल जाती है वहीं असंगठित क्षेत्र में ऐसा कुछ नहीं होता।",
-    "6. ग्रामीण क्षेत्रों में रोजगार के अवसर बढ़ाने तथा श्रमिकों की साधारण अवस्था को सुधारने के लिए केंद्रीय सरकार ने 2005 को यह अधिनियम पास किया। यह अधिनियम राष्ट्रीय ग्रामीण रोजगार गारंटी अधिनियम के नाम से जाना जाता है। इसके अनुसार केवल देश के 200 जिलों में ग्रामीण क्षेत्रों में रहने वाले श्रमिकों को यह विश्वास दिलाया गया कि काम न मिलने पर उन्हें वर्ष में 100 दिन के रोजगार के लिए गारंटी दी जाती है। यदि श्रमिकों को वर्ष भर में 100 का काम नहीं मिलेगा तो सरकार उनकी पूर्ति करेगी और उन्हें बेरोजगारी भत्ता देगी इस अधिनियम के अंतर्गत सरकार उस प्रकार के कामों को वरीयता देगी जिससे भविष्य में भूमि से उत्पादन बढ़ाने में सहायता मिलेगी।"
+    "5. While post-retirement pension etc. is available in the organized sector, nothing of the sort is available in the unorganized sector.",
+    "6. To increase employment opportunities in rural areas and improve the general condition of workers, the Central Government passed this Act in 2005. This Act is known as the Mahatma Gandhi National Rural Employment Guarantee Act. According to this, workers living in rural areas of selected districts were assured of a guarantee of 100 days of employment in a year if work is not provided. If workers do not get 100 days of work in a year, the government will provide unemployment allowance. Under this Act, the government gives preference to those types of works which help in increasing agricultural production in the future."
    ]
   },
   {
@@ -170,19 +170,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अर्थव्यवस्था के "
+     "label": "Economics"
     },
     {
      "icon": "ic_2",
-     "label": "असंगठित क्षेत्रक"
+     "label": "Unorganised Sector"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,139 +1,139 @@
 {
- "title": "पाठ-1 पादपों में पोषण",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-1 Nutrition in Plants",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "पोषक",
-   "text": "भोजन का प्रमुख कार्य स्वस्थ शरीर के विकास हेतु आवश्यक पोषक तत्व प्रदान करना है, जो शरीर के विकास एवं विभिन्‍न क्रियाओं के संचालन हेतु अतिआवश्यक है।",
+   "term": "Nutrients",
+   "text": "The main function of food is to provide essential nutrients for the growth of a healthy body, which are extremely necessary for the development of the body and carrying out various functions.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "भोजन कई रासायनिक पदार्थों के सम्मिश्रण से बना होता है"
+    "Food is made up of a mixture of several chemical substances"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-1 पादपों में पोषण",
+   "caption": "Chapter-1 Nutrition in Plants",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "1.वसा"
+   "text": "1. Fats"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. प्रोटीन"
+    "2. Proteins"
    ]
   },
   {
    "type": "text",
-   "text": "3.विटामिन"
+   "text": "3. Vitamins"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "4. कार्बोहाइड्रेट"
+    "4. Carbohydrates"
    ]
   },
   {
    "type": "text",
-   "text": "5.खनिज लवण"
+   "text": "5. Minerals"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "पोषण:- सजीवों द्वारा भोजन ग्रहण करने एवं इसके उपयोग की विधि को पोषण कहते हैं।",
-    "स्वपोषी:- जिसमें जीव अपना भोजन स्वयं संश्लेषित करते हैं ऐसे पादपों को स्वपोषी कहते हैं।"
+    "Nutrition :- Nutrition is the mode of taking food by an organism and its utilisation by the body.",
+    "Autotrophs :- Plants in which organisms synthesise their own food are called autotrophs."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "पेड़- पौधे",
+   "term": "For example",
+   "text": "Plants and trees",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "विषमपोषी:- विषमपोषी वह होता है जो अपना भोजन स्वयं नहीं बनाता है अर्थात्‌ दुसरो पर निर्भर रहता है।"
+    "Heterotrophs :- Heterotrophs are organisms that do not make their own food, i.e., they depend on others."
    ]
   },
   {
    "type": "text",
-   "text": "जैसे:– मानव और कोई भी जानवर।"
+   "text": "For example :- Humans and any animals."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "विषमपोषी पोषण दो प्रकार के होते है।",
-    "1. मृतजीवी:- जीव किसी मृत एवं विघटित पदार्थों से पोषक तत्व प्राप्त करते हैं, मृतजीवी पोषण कहलाती है।"
+    "Heterotrophic nutrition is of two types.",
+    "1. Saprotrophic :- When organisms take in nutrients from dead and decaying matter, it is called saprotrophic nutrition."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "मशरूम, कवक और फंजाई आदि।",
+   "term": "For example",
+   "text": "Mushrooms, fungi, etc.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. परजीवी:- जीव अपना भोजन अन्य जीवों (परपोषी) के बनाए भोजन पर निर्भर रहते हैं, परजीवी पोषण कहलाती है।"
+    "2. Parasitic :- When organisms depend for their food on the food prepared by other organisms (hosts), it is called parasitic nutrition."
    ]
   },
   {
    "type": "text",
-   "text": "जैसे:- अमरबेल"
+   "text": "For example :- Cuscuta"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "कीटमभक्षी:- ऐसे पादप भी है, जो कीटों को पकड़ते हैं तथा उन्हें पचा जाते है ऐसे कीटमभक्षी पादप कहलाते हैं।",
-    "प्रकाश संश्लेषण:- हरे पौधें अपना भोजन सूर्य के प्रकाश और क्लोरोफिल की उपस्थिति में स्वंय बनाते हैं। इस प्रक्रिया को प्रकाश संश्लेषण कहते हैं।"
+    "Insectivorous :- There are also plants which trap insects and digest them; such plants are called insectivorous plants.",
+    "Photosynthesis :- Green plants make their own food in the presence of sunlight and chlorophyll. This process is called photosynthesis."
    ]
   },
   {
    "type": "heading",
-   "text": "• प्रकाश संश्लेषण के दौरान होने वाली अभिंक्रिया का समीकरण",
+   "text": "• Equation of the reaction occurring during photosynthesis",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "कार्बन डाइऑक्साइड + जल (+ सूर्य के प्रकाश + क्लोरोफिल) - कार्बोहाइड्रेट + ऑक्सीजन"
+   "text": "Carbon dioxide + Water (+ Sunlight + Chlorophyll) -> Carbohydrate + Oxygen"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "सभी जीवों के लिए सूर्य ऊर्जा का चरम स्रोत है।",
-    "खाद्य फैक्ट्री:– केवल पादप ही ऐसे जीव हैं, जो जल, कार्बनडाइऑक्साइड एवं खनिज की सहायता से अपना भोजन बना सकते हैं।",
-    "पादपों में खाद्य पदार्थों का संश्लेषण उनकी पत्तियों में होता है।",
-    "रन्ध्र:- पत्तियों की स्तनों पर छोटे-छोटे छिद्र पाए जाते है जिससे गैसों का आदान-प्रदान होता है। ऐसे छिद्रों को रन्ध्र कब्ते है।",
-    "क्लोरोफिंल:- पत्तियों में एक हरा वर्णक होता है जिसे क्लोरोफिल कहते हैं।",
-    "खाद्य संश्लेषण:- हरे पादप प्रकाश संश्लेषण प्रक्रम द्वारा अपना खाद्य स्वयं संश्लेषित करते हैं।",
-    "हरे पादप कार्बन डाइऑक्साइड, जल एवं खनिज जैसे सरल रासायनिक पदार्थों का उपयोग खाद्य संश्लेषण के लिए करते हैं।",
-    "शैवाल:- आपने गीली दीवारों पर, तालाब अथवा ठहरे हुए जलाशय में हरे अवपंकी ( काई जैसे पादप ) देखें होंगे। ये सामान्यतः कुछ जीवों की वृद्धि के कारण बनते हैं, जिन्हें शैवाल कहते हैं।",
-    "राइजोबियम:- वायुमण्डलीय नाइट्रोजन को विलय पदार्थों में परिवर्तित कर देते हैं।"
+    "The sun is the ultimate source of energy for all living organisms.",
+    "Food Factories :- Only plants are organisms that can make their own food with the help of water, carbon dioxide and minerals.",
+    "The synthesis of food in plants occurs in their leaves.",
+    "Stomata :- Tiny pores are present on the surface of leaves through which exchange of gases takes place. Such pores are called stomata.",
+    "Chlorophyll :- The leaves have a green pigment called chlorophyll.",
+    "Food Synthesis :- Green plants synthesise their own food by the process of photosynthesis.",
+    "Green plants use simple chemical substances like carbon dioxide, water and minerals for the synthesis of food.",
+    "Algae :- You may have seen slimy, green patches on wet walls, in ponds or in stagnant water bodies. These are generally formed by the growth of certain organisms called algae.",
+    "Rhizobium :- It converts atmospheric nitrogen into soluble substances."
    ]
   },
   {
    "type": "text",
-   "text": "ये चना, मटर, मूँग, सेम तथा अन्य फलीदार पादपों की जड़ो में रहते हैं तथा उन्हें नाइट्रोजन की आपूर्ति करते हैं।"
+   "text": "They live in the roots of gram, peas, moong, beans and other leguminous plants and provide them with nitrogen."
   },
   {
    "type": "icons",
@@ -141,19 +141,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• प्रकाश संश्लेष"
+     "label": "• Photosynthesis"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

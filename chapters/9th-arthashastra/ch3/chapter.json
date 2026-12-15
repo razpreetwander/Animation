@@ -1,163 +1,163 @@
 {
- "title": "पाठ 3. निर्धनता: एक चुनौती",
- "subtitle": "ARTHASHASTRA · GRADE 9 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 3. Poverty as a Challenge",
+ "subtitle": "ECONOMICS · GRADE 9 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न - निर्धनता से क्या तात्पर्य है?"
+   "text": "Q. What is meant by poverty?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 3. निर्धनता: एक चुनौती",
+   "caption": "Chapter 3. Poverty as a Challenge",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - निर्धनता या गरीबी एक अवस्था है जिसमें जीवन जीने के लिए न्युनतम उपयोग रोटी, कपड़ा, मकान, शिक्षा और स्वास्थ्य जैसी मानवीय आवश्यकताओं को प्राप्त करने में असमर्थता या आभाव को निर्धनता कहते हैं।"
+   "text": "Ans. Poverty is a condition in which a person is unable to obtain or lacks the minimum basic human needs for living, such as food, clothing, shelter, education, and health."
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्रधानमंत्री रोजगार योजना का प्रारंभ कब किया गया तथा इसके प्रमुख दो उद्देश्यों का उल्लेख कीजिए।"
+   "text": "Q. When was the Prime Minister Rozgar Yojana launched and mention its two main objectives."
   },
   {
    "type": "text",
-   "text": "उत्तर - प्रधानमंत्री रोजगार योजना का आरंभ 2 फरवरी 2006 को 200 जिलों में लागू किया गया।"
+   "text": "Ans. It was launched on 2 February 2006 in 200 districts."
   },
   {
    "type": "text",
-   "text": "इसके दो प्रमुख उदेश्य निम्नलिखित है।"
+   "text": "Its two main objectives are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. भारत में कोई भी व्यक्ति निर्धन न हो।",
-    "2. इस योजना के अंर्तगत पढ़े लिखे शिक्षित बेरोजगारो को धन मुहइयाँ करा कर रोजगार के अवसर प्रदान करना ताकि बेरोजगारी कम हो।"
+    "1. No person in India should remain poor.",
+    "2. Under this scheme, to reduce unemployment by providing funds and employment opportunities to educated unemployed youth."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - भारत में गरीबी के चार प्रमुख कारणों का वर्णन कीजिए।"
+   "text": "Q. Describe four major causes of poverty in India."
   },
   {
    "type": "text",
-   "text": "उत्तर - भारत मे गरीबी के निम्न कारण है:-"
+   "text": "Ans. The causes of poverty in India are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. निरंतर बढ़ती हुई जनसंख्या:- जनसंख्या मे बेतहासा वृद्धि भारत मे गरीबी का प्रमुख कारण है।",
-    "2. निरक्षरता:- निंरक्षरता के कारण शहरो मे या गाँवो मे कारीगर, मजदूर और किसानो का हर कोई शोषण करता है और उचित मजदूरी नही मिल पाती है।",
-    "3. बेरोजगारी:-- भारत मे गरीबी का प्रमुख कारणां0 में से बेरोजगारी एक है।",
-    "4. सामाजिक कारण:- शादी ब्याह या त्यौहारो के अवसर पर लोग कर्ज लेकर फजूल में खर्च करते है और कर्ज मे डूबते चले जाते है।"
+    "1. Rapidly growing population: The massive increase in population is a major cause of poverty in India.",
+    "2. Illiteracy: Due to illiteracy, artisans, labourers, and farmers in cities or villages are exploited by everyone and do not get fair wages.",
+    "3. Unemployment: Unemployment is one of the major causes of poverty in India.",
+    "4. Social factors: On occasions like weddings or festivals, people borrow money and spend extravagantly, falling deeper into debt."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्न - भारत में सबसे निर्धन राज्य कौन सा है?",
+   "text": "Q. Which is the poorest state in India?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर - उठिसा।"
+   "text": "Ans. Odisha."
   },
   {
    "type": "text",
-   "text": "प्रश्न - स्कूल के बच्चो के लिए दोपहर भोजन की योजना का क्या उद्देश्य है?"
+   "text": "Q. What is the objective of the mid-day meal scheme for school children?"
   },
   {
    "type": "text",
-   "text": "उत्तर - दोपहर भोजन योजना का मुख्य उद्देश्य निम्न है:- ; /पद्ध _. विद्यार्थियो की उपस्थिति को सुनिश्चित बनाया जा सके। ; /पपद्ध उनकी पोषण स्थिति मे सुधार लाया जा सके।"
+   "text": "Ans. The main objectives of the mid-day meal scheme are as follows: (i) To encourage attendance and retention of children in schools. (ii) To improve their nutritional status."
   },
   {
    "type": "text",
-   "text": "प्रश्न - भारत में निर्धनता प्रमुख कारणों का वर्णन कीजिए।"
+   "text": "Q. Describe the major causes of poverty in India."
   },
   {
    "type": "text",
-   "text": "उत्तर - भारत में निर्धनता प्रमुख कारण निम्न है। ;।पद्ध जनसंख्या में उच्च दर से वृद्धि। ; पपद्ध शोषण - निरक्षरता के कारण कारीगर, मजदूर और किसानों का हर कोई शोषण करता है जिससे उचित मजदूरी नहीं मिल पाती और निर्धनता बढता ही जाता है। ; /पपपद्ध भूमी संसाधनों में कमी और बेरोजगारी। ;:पअद्ध समाजिक, सांकृतिक और आर्थिक कारक भी निर्धनता के प्रमुख कारण रहे है। जैसे - त्योहारों, धार्मिक अनुष्ठानों तथा शादी विवाहों में औकात से अधिक खर्च करना। ; अद्ध अधिक ऋणयग्रसता।"
+   "text": "Ans. The major causes of poverty in India are as follows: (i) High rate of population growth. (ii) Exploitation - Due to illiteracy, artisans, labourers, and farmers are exploited by everyone, so they do not get fair wages and poverty keeps increasing. (iii) Lack of land resources and unemployment. (iv) Social, cultural, and economic factors have also been major causes of poverty, such as spending beyond one's means on festivals, religious ceremonies, and weddings. (v) High level of indebtedness."
   },
   {
    "type": "text",
-   "text": "प्रश्न - निर्धनता उन्मुलन के लिए सरकार द्वारा किए गए प्रयासों का वर्णन करे।"
+   "text": "Q. Describe the efforts made by the government for poverty alleviation."
   },
   {
    "type": "text",
-   "text": "उत्तर - निर्धनता उन्मुलन के लिए सरकार द्वारा किए गए प्रयास निम्नलिखित है। ; पद्ध राष्ट्रीय ग्रामीण रोजगार गारंटी योजना अधिनियम। ; पपद्ध राष्ट्रीय काम के बदले भोजन योजना। ; पपपद्ध. प्रधानमंत्री रोजगार योजना। ; पअद्ध. स्वर्ण जयंती ग्रामीण स्वरोजगार योजना। ; अद्ध _ प्रधानमंत्री ग्रामोदय योजना। ; अपद्ध अंत्योदय अन्न योजना।"
+   "text": "Ans. The efforts made by the government for poverty alleviation are as follows: (i) National Rural Employment Guarantee Act. (ii) National Food for Work Programme. (iii) Prime Minister Rozgar Yojana. (iv) Swarnajayanti Gram Swarozgar Yojana. (v) Pradhan Mantri Gramodaya Yojana. (vi) Antyodaya Anna Yojana."
   },
   {
    "type": "text",
-   "text": "उपरोक्त सभी योजनाएँ सरकार द्वारा निर्धनता उन्मलन के लिए चलाए गए है जो गरीब, बेरोजगार पिछडे लोगों को रोजगार एवं स्वरोजगार उपलब्ध कराते है। इनका उद्दैश्य गरीब लोगों को निर्धनता रेखा से उपर लाना है।"
+   "text": "All the above schemes have been launched by the government for poverty alleviation, which provide employment and self-employment to poor, unemployed, and backward people. Their objective is to bring poor people above the poverty line."
   },
   {
    "type": "text",
-   "text": "प्रश्न - राष्ट्रीय ग्रामीण रोजगार गारंटी योजना अधिनियम 2005 की मुख्य विशेषताएँ कया है?"
+   "text": "Q. What are the main features of the National Rural Employment Guarantee Act 2005?"
   },
   {
    "type": "text",
-   "text": "उत्तर - राष्ट्रीय ग्रामीण रोजगार गारंटी योजना अधिनियम 2005 की मुख्य विशेषताएँ निम्न है। ; पद्ध 200 जिलों में प्रत्येक परिवार को साल में 100 दिन के रोजगार की गारंटी है। ; पपद्ध यह योजना एक तिहाई रोजगारी महिलाओं के लिए आरक्षित है। ; पपपद्ध केन्द्र सरकार राष्ट्रीय रोजगार गारंटी कोष भी स्थापित करेगी। ;:पअद्ध अगर 15 दिन के अंदर रोजगार मुहैया नहीं कराई गई तो बेरोजगारी भत्ता भी मिलेगा।"
+   "text": "Ans. The main features of the National Rural Employment Guarantee Act 2005 are as follows: (i) It provides 100 days of assured employment every year to every rural household in 200 districts. (ii) One-third of the proposed jobs would be reserved for women. (iii) The central government will also establish National Employment Guarantee Funds. (iv) Under the programme, if an applicant is not provided employment within 15 days, he/she will be entitled to a daily unemployment allowance."
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न:1: भारत में निर्धनता रेखा का आकलन कैसे किया जाता है?"
+   "text": "Q1. Describe how the poverty line is estimated in India."
   },
   {
    "type": "text",
-   "text": "प्रश्न2: क्या आप समझते हैं कि निर्धनता आकलन का वर्त्तमान तरीका सही है?"
+   "text": "Q2. Do you think that present methodology of poverty estimation is appropriate?"
   },
   {
    "type": "text",
-   "text": "प्रश्न3: भारत में 1973 से निर्धनता की प्रवृतियों की चर्चा करें |"
+   "text": "Q3. Describe poverty trends in India since 1973."
   },
   {
    "type": "text",
-   "text": "प्रश्न4: भारत में निर्धनता में अंतर- राज्य असमानताओं का एक विवरण प्रस्तुत करें |"
+   "text": "Q4. Discuss the major reasons for poverty in India."
   },
   {
    "type": "text",
-   "text": "प्रश्न5: उन सामाजिक और आर्थिक समूहों की पहचान करें जो भारत मैं निर्धनता के समक्ष निरुपाय हैं |"
+   "text": "Q5. Identify the social and economic groups which are most vulnerable to poverty in India."
   },
   {
    "type": "text",
-   "text": "प्रश्न6: भारत में अंतर्राज्यीय निर्धनता में विभिन्‍्नता के कारण बताइए |"
+   "text": "Q6. Give an account of interstate disparities of poverty in India."
   },
   {
    "type": "text",
-   "text": "प्रश्न7: वैश्विक निर्धनता की प्रवृतियों की चर्चा करें |"
+   "text": "Q7. Describe global poverty trends."
   },
   {
    "type": "text",
-   "text": "प्रश्न8: निर्धनता उन्मूलन की वर्त्तमान सरकारी रणनीति की चर्चा करें |"
+   "text": "Q8. Describe current government strategy of poverty alleviation."
   },
   {
    "type": "text",
-   "text": "प्रश्न 9: निम्नलिखित प्रश्नों का संक्षेप में उत्तर दे:"
+   "text": "Q9. Answer the following questions briefly:"
   },
   {
    "type": "text",
-   "text": "(क) मानव निर्धनता से आप क्या समझते हैं?"
+   "text": "(a) What do you understand by human poverty?"
   },
   {
    "type": "text",
-   "text": "(ख) निर्धनों में भी सबसे निर्धन कौन हैं?"
+   "text": "(b) Who are the poorest of the poor?"
   },
   {
    "type": "text",
-   "text": "(ग) राष्ट्रिय ग्रामीण रोज़गार गारंटी अधिनियम, 2005 की मुख्य विशेषताएँ क्या हैं?"
+   "text": "(c) What are the main features of the National Rural Employment Guarantee Act 2005?"
   },
   {
    "type": "icons",
@@ -165,19 +165,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्न - भारत"
+     "label": "Q. India"
     },
     {
      "icon": "ic_3",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_4",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     }
    ]
   }

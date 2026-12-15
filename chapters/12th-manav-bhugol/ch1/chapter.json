@@ -1,64 +1,64 @@
 {
- "title": "पाठ - 1 मानव भूगोल: प्रकृतिएवं विषय क्षेत्र",
+ "title": "Chapter 1 - Human Geography: Nature and Scope",
  "subtitle": "HUMAN GEOGRAPHY · GRADE 12 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र भूगोल- पृथ्वी का मानव आवास के रूप में अध्ययन"
+   "text": "Concept Map: Geography as the Study of Earth as Human Home"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 मानव भूगोल: प्रकृतिएवं विषय क्षेत्र",
+   "caption": "Chapter 1 - Human Geography: Nature and Scope",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) भुँतिक भूगोल- विभिन्न प्रदेशों के भौतिक पर्यावरण का अध्ययन",
-    "(ii) \"मानव भूगोल- भौतिक पर्यावरण और मानव जगत के अंतर्सबंधों का अध्ययन"
+    "(i) Physical Geography - Study of physical environments of various regions",
+    "(ii) Human Geography - Study of inter-relationships between physical environment and human world"
    ]
   },
   {
    "type": "text",
-   "text": "मानव भूगोल की प्रकृति मानव भूगोल का विषय क्षेत्र अध्ययन के उपागम मानव भूगोल मानव केन्द्त्रित विज्ञान है | मानव भूगोल मानव पारिस्थितिकी हैं | मानव भूगोल के तत्त्व पार्थिव एकता से सम्बंधित सम्बंधित हैं हैं | मानव भूगोल क्षेत्रीय भिन्नताओं पर आधारित है |"
+   "text": "Nature of human geography, scope of human geography, approaches to study, human geography is a human-centered science. Human geography is human ecology. Elements of human geography are related to terrestrial unity. Human geography is based on regional variations."
   },
   {
    "type": "heading",
-   "text": "जनसंख्या एवं क्षमता का अध्ययन",
+   "text": "Study of population and capacity",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रदेश संसाधनों के उपयोग व नियोजन का अध्ययन सांस्कृतिक वातावरण का अध्ययन वातावरण समायोजना का अध्ययन वातावरण समायोजना का लिक अनुक्रमण पारथतिकय उपागम क्षेत्रीय सास उपागम व्यवहार परक उपागम कल्याणपरक स्क उपागम तंत्र उपाग अवधारणा मानचित्र संक्षेप में जानिएः-"
+   "text": "Study of resource use and regional planning, study of cultural environment, study of environmental adjustment, environmental adaptation link sequence, ecological approach, regional science approach, behavioral approach, welfare approach, systems approach. Concept Map Overview:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. ज्योग्राफी (Geography) का शाब्दिक अर्थ है, पृथ्वी का वर्णन करना तथा उसके बदलते रूप का वर्णन।",
-    "2. भूगोल को ज्ञान की शाखाओं की जननी कहा जाता है।",
-    "3. भूगोल की दो शाखाएँ हैं: भौतिक भूगोल तथा मानव भूगोल।",
-    "4. मानव भूगोल मनुष्य तथा उसके पर्यावरण के पारस्परिक रिश्तों का बोध कराता है।",
-    "5. अनेक भूवैज्ञानिकों ने इस विषय (मानव भूगोल) पर अनेक परिभाषाएं दी हैं।",
-    "6. भूगोल की इस शाखा (मानव भूगोल) का अध्ययन 19 9वीं शताब्दी के अंत में चार्ल्स डार्विन की पुस्तक ‘origin of species’ के प्रकाशन के समय हुआ। लोगों की इस विषय में जिज्ञासा भी बढ़ी।",
-    "7. रैटजेल जिन्हें आधुनिक मानव भूगोल का जनक भी कहा जाता है। इन्होंने अपनी पुस्तक ‘Anthropogeographie’ में लिखा है कि मानव को जीवित रहने के लिए वातावरण से सहयोग प्राप्त करना अनिवार्य है।",
-    "8. ऐलेन सी सैम्पल, रैटजेल की एक अमेरिकी शिष्या के अनुसार मानव भूगोल अस्थिर पृथ्वी तथा क्रियाशील मानव के बदलते रिश्तों का बोध कराता है।",
-    "9. प्रकृति के नियमों को समझ कर ही मानव ने प्रोद्योगिकी का विकास किया और प्रकृति को अपने अनुसार ढाल लिया | इसे ही संभावनावाद कहा गया |",
-    "10. मानव भूगोल के फ्रांसीसी वैज्ञानिक (Vidal-de-La-Balache) ने अपनी परिभाषा में मनुष्य तथा पर्यावरण के संबंध के बारे में बाताया।",
-    "11. नव निश्चय वाद जिसे आधुनिक निश्चय वाद तथा वैज्ञानिक निश्चयवाद भी कहा जाता है इसके प्रवर्तक आस्ट्रेलिया के महान भूगोलवेत्ता ग्रिफिथटेलर हैं।",
-    "12. नवनिश्चयवाद प्रकृति पर पूर्ण निर्भरता एवं प्रकृति के अतिदोहन दोनोका निषेध करता है एवं मध्य मार्ग को अपनाने का समर्थक है |",
-    "13. ग्रिफिथ टेलर महोदय ने नव-निश्चयवाद ग्रिफिथटेलर हैं।",
-    "14. प्राचीन समय से लेकर आज तथा मानव अध्ययन के क्षेत्र एवं उपागमों में परिवर्तन होता रहा है।",
-    "15. मानव भूगोल के अन्तर्गत कई क्षेत्र एवं उपक्षेत्र शामिल है जैसे सामाजिक भूगोल, राजनीतिक भूगोल, आर्थिक भूगोल आदि।"
+    "1. The literal meaning of Geography is describing the Earth and its changing form.",
+    "2. Geography is called the mother of all branches of knowledge.",
+    "3. There are two main branches of geography: Physical Geography and Human Geography.",
+    "4. Human geography provides an understanding of the reciprocal relationship between human beings and their environment.",
+    "5. Many geographers have given various definitions of this subject (Human Geography).",
+    "6. The study of this branch of geography (Human Geography) gained momentum in the late 19th century around the time of the publication of Charles Darwin's book 'Origin of Species', which also increased people's curiosity in this subject.",
+    "7. Ratzel, also known as the father of modern human geography, wrote in his book 'Anthropogeographie' that it is mandatory for humans to receive cooperation from the environment to survive.",
+    "8. According to Ellen C. Semple, an American disciple of Ratzel, human geography provides an understanding of the changing relationships between the unstable earth and active humanity.",
+    "9. By understanding the laws of nature, humans developed technology and adapted nature according to their needs. This came to be known as Possibilism.",
+    "10. French geographer Vidal de la Blache explained the relationship between humans and environment in his definition.",
+    "11. Neo-determinism, also called modern determinism and scientific determinism, was propounded by the great Australian geographer Griffith Taylor.",
+    "12. Neo-determinism rejects both complete dependence on nature and over-exploitation of nature, and supports adopting a middle path.",
+    "13. Griffith Taylor propounded Neo-determinism.",
+    "14. From ancient times to the present, the scope and approaches of human study have been continuously changing.",
+    "15. Several fields and sub-fields are included under human geography, such as social geography, political geography, economic geography, etc."
    ]
   },
   {
@@ -67,19 +67,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "जनसंख्या एवं क्ष"
+     "label": "Population and Capacity"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

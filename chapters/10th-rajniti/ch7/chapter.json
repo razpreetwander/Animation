@@ -1,114 +1,114 @@
 {
- "title": "पुनरावृति Notes",
- "subtitle": "LOKTANTRIK RAJNITI · GRADE 10 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Revision Notes",
+ "subtitle": "DEMOCRATIC POLITICS II (CIVICS) · GRADE 10 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ - 7",
+   "text": "Chapter 7",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लोकतंत्र के परिणाम"
+   "text": "Outcomes of Democracy"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति Notes",
+   "caption": "Revision Notes",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "1. लोकतंत्र शासन सबसे बेहतर है क्योंकि",
+   "text": "1. Democratic rule is best because",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "लोकतन्त्र नागरिकों में समानता के भाव को बढ़ावा देता है। लोकतन्त्र व्यक्ति की गरिमा को बढ़ावा देता है। लोकतन्त्र बेहतर फैसले लेने कि ताकत देता है। लोकतन्त्र टकरावों को टालने का तरीका प्रदान करता है। लोकतंत्र मे गलतियों को सुधारने की गुंजाईश होती है। लोकतन्त्र ही बुनियादी संविधान होता है, जिसमें सरकार के निर्माण और चुनाव की क्रिया का वर्णन होता है। लोकतंत्र में नागरिकों को अधिकारों की सुरक्षा कि गारंटी होती है। लोकतंत्र मे सभी सामाजिक, आर्थिक और राजनीतिक समस्याओं का समाधान किया जाता है।"
+   "text": "Democracy promotes a sense of equality among citizens. Democracy promotes individual dignity. Democracy provides the strength to make better decisions. Democracy provides a way to resolve conflicts. Democracy provides room to correct mistakes. Democracy is the basic constitution itself, which describes the formation and election procedure of the government. Democracy guarantees the protection of citizens' rights. Democracy resolves all social, economic, and political problems."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. लोकतान्त्रिक शासन उत्तरदायी, ज़िम्मेदार और वैध शासन होता है:-"
+    "2. Democratic rule is a responsive, responsible, and legitimate government:"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तरदायी सरकार:- यह लोकतन्त्र ही है जो एक उत्तरदायी सरकार को संभव बनाता है। ऐसी सरकार कायदे-कानूनो को मानती है और लोगों के लिये जवाबदेह होती है।क्योंकि यह लोगों की सरकार है, लोगों के द्वारा बनाई गई है तथा लोगों के लिए है। लोगों द्वारा चुने गए प्रतिनिधि लोगों के प्रति उत्तरदायी है, अगर लोग उनके कामों से खुश नहीं है,तो लोग अगले अाम चुनाव मे अपने नेता बदल सकते हैं। हर काम का उत्तर देना जनप्रतिनिधियों के लिए जरूरी है।"
+   "text": "Responsive Government: It is democracy alone that makes a responsive government possible. Such a government follows rules and laws and is accountable to the people. Because it is a government of the people, made by the people, and for the people. Representatives elected by the people are accountable to them; if people are not happy with their work, they can change their leaders in the next general elections. Answering for every action is necessary for people's representatives."
   },
   {
    "type": "def",
-   "term": "जिम्मेदार सरकार",
-   "text": "लोकतान्त्रिक सरकार में लोगों को यह जानने का अधिकार है कि जो निणय सरकार दवारा लिये गये हैं,क्या, हैं,क्या वे निर्णय पूरे कायदे कानूनों के अनुसार लिए गए हैं। ऐसी पारदर्शिता गैर लोकतांत्रिक देशों में देखने को नहीं मिलती हैं।",
+   "term": "Responsible Government",
+   "text": "In a democratic government, people have the right to know whether the decisions taken by the government have been made according to proper rules and laws. Such transparency is not seen in non-democratic countries.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "वैध सरकार",
-   "text": "यह वैध शासन व्यवस्था है। यह सुस्त हो सकती है, कम कार्यकुशल हो सकती है, उसमें भ्रष्टाचार हो सकता है,लेकिन यह लोगों की जरूरतों को अनदेखा नहीं कर सकती। इसी कारण पूरी दुनिया में लोकतान्त्रिक सरकार के विचार के प्रति जबरदस्त समर्थन का भाव है। लोग अपने द्वारा चुने गए प्रतिनिधियों का शासन चाहते हैं।",
+   "term": "Legitimate Government",
+   "text": "This is a legitimate system of governance. It may be slow, less efficient, and may have corruption, but it cannot ignore the needs of the people. For this reason, there is tremendous worldwide support for the idea of democratic government. People want the rule of representatives chosen by themselves.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. लोकतंत्र की परिभाषा दो।",
-    "2. लोकतंत्र किस प्रकार सरकार के अन्य रूपों से बेहतर है।",
-    "3. लोकतंत्र किस तरह उत्तरदायी, जिम्मेवार और वैध सरकार का गठन करता है?",
-    "4. लोकतांत्रिक व्यवस्था राजनीतिक समानता पर आधारित होती है। इस कथन की पृष्टि करो।"
+    "1. Give a definition of democracy.",
+    "2. How is democracy better than other forms of government?",
+    "3. How does democracy form a responsive, responsible, and legitimate government?",
+    "4. Democratic systems are based on political equality. Substantiate this statement."
    ]
   },
   {
    "type": "heading",
-   "text": "उतर",
+   "text": "Answer",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. साधारण शब्दों में लोकतंत्र से बात कर रहे है जनता द्वारा जनता के लिए जनता का शासन।",
-    "2. लोकतंत्र सरकार के अन्य रुपो से बेहतर है क्योंकि:--",
-    "१. लोगों द्वारा चुने गए सदस्य ही देश का शासन की बागडोर संभालते हैं,और,और सारे प्रमुख फैसले वे स्वयं करते हैं।",
-    "२. लोकतंत्र में चुनाव निष्पक्ष और स्वतंत्र रूप से होते हैं और चुनाव द्वारा लोग जब चाहे मौजूदा शासकों को बदल सकते हैं।",
-    "३. लोकतंत्र की तीसरी विशेषता यह है कि इसमें सभी लोगों को सार्वभौमिक वयस्क मताधिकार के नियमों के अनुसार सामान रूप से वोट देने का अधिकार उपलब्ध होता है।"
+    "1. In simple terms, democracy is government of the people, by the people, for the people.",
+    "2. Democracy is better than other forms of government because:",
+    "1. Members elected by the people take the reins of governance of the country, and all major decisions are made by them themselves.",
+    "2. Elections are held in a free and fair manner in a democracy, and through elections, people can replace existing rulers whenever they want.",
+    "3. The third feature of democracy is that all people are given an equal right to vote according to the rules of universal adult franchise."
    ]
   },
   {
    "type": "text",
-   "text": "(चुनाव द्वारा चुनी गई सरकार संविधान द्वारा निश्चित बुनियादी कानूनों और नागरिक अधिकारों की सीमा में रहते हुए काम करती है ।"
+   "text": "4. A government elected through elections works within the limits of basic laws and civil rights defined by the constitution."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. लोकतंत्र लोगों का शासन होता है, लोगों द्वारा निर्मित होता है,और लोगों की भलाई के लिए काम करता है। इस कथन में लोकतंत्र की बुनियादी विशेषता है छिपी हुई है।"
+    "5. Democracy is the rule of the people, created by the people, and works for the welfare of the people. This statement encapsulates the fundamental feature of democracy."
    ]
   },
   {
    "type": "text",
-   "text": "यह लोकतंत्र ही है जो एक उत्तरदायी सरकार की स्थापना को संभव बनाता है ऐसी सरकार कायदे कानूनों को मानती है और लोगों के प्रति जवाबदेह होती है जिस दिन ऐसी सरकार का विधान मंडल में बहुमत समाप्त हो जाता है उसी दिन उसे त्याग पत्र देना पड़ता है।"
+   "text": "It is democracy that makes the establishment of a responsive government possible; such a government respects rules and laws and is accountable to the people. The day such a government loses its majority in the legislature, it has to resign on that very day."
   },
   {
    "type": "text",
-   "text": "यह लोकतंत्र है जिसमें सरकार जिम्मेदारी से काम करती है और लोगों के हितों का ध्यान रखती है। लोकतंत्र ही है जो संभव बनाता है कि लोग सूचना के अधिकार के अंतर्गत सरकार तथा उसके कामकाज के बारे में जानकारी प्राप्त कर सकें लोकतंत्र में ही विरोधी राजनीतिक दल स्वतंत्रता से सरकार की नीतियों की आलोचना करके उसे अधिक पारदर्शी और जिम्मेदार बना सकते हैं।"
+   "text": "It is in democracy that the government works responsibly and takes care of the interests of the people. Democracy makes it possible for people to obtain information about the government and its functioning under the Right to Information Act. Only in a democracy can opposition political parties freely criticize government policies to make it more transparent and responsible."
   },
   {
    "type": "text",
-   "text": "लोकतंत्र ही सरकार की वैधता को संभव बनाता है। जब कोई सरकार अल्पमत में आ जाती हैं तो एकदम उसे त्याग पत्र देना पड़ता है क्योंकि तब उसकी वैधता समाप्त हो जाती है। अगली सरकार तभी अस्टतित्व में आती है जब वह अगले चुनावों में अपना बहुमत प्राप्त कर लेती है। बिना लोगों का विश्वास प्राप्त किये कोई भी नई सरकार बन ही नहीं सकती। यही चुनाव प्रक्रिया सरकार की वैधता पर मुहर लगती है। जो केवल लोकतंत्र में ही संभव है।"
+   "text": "Democracy makes the legitimacy of the government possible. When a government falls into a minority, it immediately has to resign because its legitimacy then ends. The next government comes into existence only when it secures its majority in the next elections. No new government can be formed without gaining the trust of the people. This electoral process puts a stamp of legitimacy on the government, which is possible only in a democracy."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "4. लोकतांत्रिक देशों में सभी राजनीतिक दलों को चुनावों में, चुनावों से पहले, चुनावों के बाद स्वतंत्रता से कार्य करने की आज्ञा होती है।लोग शांति देशों में सरकार का विरोध करना है।किसी को डराया धमकाया नहीं जाता और न ही उन्हें जेल जाने का डरावा ही दिया जाता है। लोकतांत्रिक देश में कोई भी नागरिक किसी भी पद के लिए खड़ा हो सकता है और ऊचे से ऊंचा पद पर प्राप्त कर सकता है।साधारण परिवारों के लोग जैसे श्री लाल बहादुर शास्त्री, डॉक्टर एपीजे अब्दुल कलाम जैसे लोग प्रधानमंत्री राषट्रपति पर के पद पर आसीन हो सकते हैं।"
+    "4. In democratic countries, all political parties are allowed to function freely during elections, before elections, and after elections. Opposing the government is peaceful in democratic countries; no one is threatened or intimidated, nor are they threatened with imprisonment. In a democratic country, any citizen can stand for any post and attain the highest positions. Ordinary people like Shri Lal Bahadur Shastri and Dr. A.P.J. Abdul Kalam can ascend to the posts of Prime Minister and President."
    ]
   },
   {
@@ -117,19 +117,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ - 7"
+     "label": "Chapter 7"
     },
     {
      "icon": "ic_2",
-     "label": "लोकतंत्र शासन सब"
+     "label": "Democratic rule is all"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

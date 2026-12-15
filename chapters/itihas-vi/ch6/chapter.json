@@ -1,146 +1,146 @@
 {
- "title": "पाठ-6 नए प्रश्न नए विचार",
+ "title": "Chapter 6: New Questions and Ideas",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "गौतम बुद्ध –",
-   "text": "बचपन का नाम – सिद्धार्थ -जन्म स्थान -563 ई.पू लुम्बिनी ( -कुल – शाक्य, प्रथम उपदेश – कुशीनगर, ज्ञान प्रप्ति – बोधगया (35 वर्ष )- जीवन क अंत – 483 ई.पू कुशीनगर",
+   "term": "Gautama Buddha:",
+   "text": "Childhood name – Siddhartha; Birth – 563 BCE at Lumbini; Clan – Sakya; First sermon – Sarnath (Kushinagar in source notes); Enlightenment – Bodh Gaya (at age 35); Death – 483 BCE at Kushinagar.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "ज्ञान प्राप्ति :-",
-   "text": "बुजुर्ग , बीमार , मृत , साधु जिसके कारण 29 वर्ष की आयु में ज्ञान की खोज में उन्होंने घर के सुखों को छोड़ दिया। अनेक वर्षो तक भ्रमण करते रहे। 35 वर्ष की आयु बोधगया में निरजंना नदी के तट पर पीपल के वृक्ष के नीचे बुद्ध को ज्ञान प्राप्त हुआ। इसके बाद वे बुद्ध के रूप में जाने गए। पहली बार सारनाथ में अपना उपदेश कौडिन्य व उनके सथियो को दिया।",
+   "term": "Enlightenment:",
+   "text": "Seeing an old man, a sick person, a dead body and an ascetic, he left the comforts of his home at the age of 29 in search of knowledge. He wandered for several years and finally gained enlightenment at the age of 35 under a peepal tree at Bodh Gaya on the banks of the Niranjana River. After that, he was known as the Buddha or the Wise One. He then went to Sarnath, where he taught for the first time to Kaundinya and his companions.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "गौतम बुद्ध के शिष्य –",
-   "text": "आनन्द और उपालि थे बुद्ध ने अपनी शिक्षा सामान्य लोगों को प्राकृत भाषा में दी बुद्ध ने अंतिम लक्ष्य ” निर्वाण ” की प्रप्ति बताते है। सारनाथ में स्तूप का निर्माण किया गया।",
+   "term": "Disciples of Gautama Buddha:",
+   "text": "Ananda and Upali were his disciples. The Buddha taught ordinary people in the Prakrit language. He stated that the ultimate goal is the attainment of 'Nirvana'. A stupa was built at Sarnath.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "प्रमुख शिक्षा –",
+   "text": "Main teachings:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. जीवन कष्टों व दुखो से भरा है और यह इच्छा व लालसाओं के कारण होता है।",
-    "2. इस लालसा को उन्होंने तृष्णा कहा है।",
-    "3. इसका समाधान आत्मसयम है , हमारे कर्म के परिणाम चाहे अच्छे हो या बुरे हमारे वर्तमान जीवन के साथ साथ बाद के जीवन को भी प्रभावित करते है।"
+    "1. Life is full of suffering and unhappiness, which is caused because we have cravings and desires.",
+    "2. He described this constant craving as thirst or tanha.",
+    "3. The solution is moderation and self-restraint. The results of our actions (called karma), whether good or bad, affect us both in this life and the next."
    ]
   },
   {
    "type": "heading",
-   "text": "बौद्ध ग्रन्थ",
+   "text": "Buddhist Texts",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "विनयपिटक –",
-   "text": "जीवन की घटनाएँ । सुतपिटक– संघ के नियम। अभिहम्मपिटक – आध्यातिमक विचार",
+   "term": "Vinaya Pitaka (rules of the Sangha):",
+   "text": "Life events; Sutta Pitaka – teachings/events; Abhidhamma Pitaka – philosophical and spiritual ideas.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "उपनिषद –",
-   "text": "यह उत्तर वैदिक ग्रन्थ था तथा उपनिषद का अर्थ होता है “गुरु के समीप बैठना “ यह बातचीत का संकलन है। इसके अंतर्गत विभिन्न विचारको चिंतको के द्वारा मृत्यु के बाद के खोज में ढूंढे गए उत्तर है।",
+   "term": "Upanishads:",
+   "text": "These were part of the later Vedic texts. Upanishad literally means 'approaching and sitting near', and the texts contain conversations between teachers and students. They record answers sought by various thinkers regarding life after death.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "जैन धर्म",
+   "text": "Jainism",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "जैन शब्द संस्कृत के जिन शब्दों से बना है जिसका अर्थ ” विजेता ” होता है। महावीर जैन का जन्म – 540 ई.पू कुण्डग्राम वैशाली (बिहार) में हुआ था उन्होंने जम्भिक ग्राम में प्रथम उपदेश – राजगृह में दिया था जीवन क अंत – 468 ई.पू।"
+   "text": "The word Jaina comes from the Sanskrit term Jina, meaning 'conqueror'. Mahavira was born in 540 BCE at Kundagrama near Vaishali (Bihar). He gained enlightenment at Jrimbhikagrama, gave his first sermon at Rajagriha, and passed away in 468 BCE."
   },
   {
    "type": "text",
-   "text": "पावापुरी राजगृह बचपन का नाम था – वर्द्ध मान महावीर जैन धर्म के संस्थापक ऋषभदेव थे और 24 वें महावीर जैन यह वज्जि संघ के लिच्छवि कुल के क्षत्रिय राजकुमार थे। 30 वर्ष की आयु में उन्होंने घर छोड़ दिया। बारह वर्ष तक उन्होंने कठिन व एकाकी जीवन व्यतीत किया। इसके बाद उन्हें ज्ञान प्राप्त हुआ। महावीर ने अपनी शिक्षा प्राकृत में दी। त्रिरत्त्न :- सम्यक घ्यान , सम्यक दर्शन , सम्यक आचारण जैन दिगम्बर और स्वेताम्बर।"
+   "text": "Pawapuri, Rajagriha; Childhood name – Vardhamana. The founder of Jainism was Rishabhadeva, and Mahavira was the 24th Tirthankara. He was a Kshatriya prince of the Lichchhavis, a group that was part of the Vajji sangha. At the age of 30, he left home and lived a hard and lonely life for twelve years, after which he attained enlightenment. Mahavira taught in Prakrit. Three Jewels: Right Knowledge, Right Faith, Right Conduct. Jains were divided into Digambara and Shvetambara."
   },
   {
    "type": "figure",
    "svg": "art/buddha_mahavira.svg",
-   "caption": "गौतम बुद्ध व वर्द्धमान महावीर — तुलना",
+   "caption": "Gautama Buddha and Vardhamana Mahavira — Comparison",
    "color": "purple",
    "width": 84
   },
   {
    "type": "heading",
-   "text": "जैन धर्म की शिक्षाएँ",
+   "text": "Teachings of Jainism",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. अहिंसा के नियम का कड़ाई से पालन किसी भी जीव की हत्या नहीं करनी चाहिए",
-    "2. भोजन के लिए भिक्षा मांग कर सादा जीवन बिताना चोरी नहीं करना ब्रह्मचर्य का पालन करना होता है",
-    "3. मुख्यता व्यापारियों ने जैन धर्म का समर्थन किया",
-    "4. कई शताब्दियों तक इनकी शिक्षाएं मौखिक रही परंतु पंद्रह सौ वर्ष पूर्व गुजरात में वल्लभी नामक स्थान पर लिखी गई थी।"
+    "1. Follow very strictly the rules of ahimsa, which means not hurting or killing living beings.",
+    "2. Lead a simple life, begging for food, not stealing, and observing celibacy.",
+    "3. Jainism was supported mainly by traders.",
+    "4. The teachings of Mahavira and his followers were transmitted orally for several centuries, and were written down at a place called Valabhi in Gujarat about 1,500 years ago."
    ]
   },
   {
    "type": "def",
-   "term": "संघ :-",
-   "text": "महावीर तथा बुद्ध दोनों का ही मानना था की घर का त्याग करने पर ही सच्चे ज्ञान की प्रप्ति हो सकती है। विनयपिटक में संघ में रहने वाले भिक्षुओ के लिए नियम बनाए गए थे। संघ में ब्राह्मण , क्षत्रिय , व्यापारी , मजदूर , प्रवेश ले सकते थे।",
+   "term": "The Sangha:",
+   "text": "Both Mahavira and the Buddha felt that only those who left their homes could gain true knowledge. The rules made for the Buddhist sangha were written down in a book called the Vinaya Pitaka. All men could join the sangha — Brahmins, Kshatriyas, merchants, and labourers.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "विहार :–",
-   "text": "जैन तथा बौद्ध भिक्खु पुरे साल एक स्थान से दूसरे स्थान घूमते हुए उपदेश दिया करते थे।परंतु वर्षा ऋतु में यह संभव नहीं था इसलिए इन्हें निवास स्थान की आवश्यकता पड़ी तो उनके अनुयायियों ने कुछ उद्यान बनाएं विहार दान द्वारा प्राप्त भूमि पर बनाए गए थे इनमें लोग भोजन दबा वस्त्र लेकर आते थे और उसके बदले में उन्हें उपदेश दिया जाता था",
+   "term": "Monasteries (Viharas):",
+   "text": "Both Jaina and Buddhist monks went from place to place throughout the year, teaching people. The only time they stayed in one place was during the rainy season, when it was very difficult to travel. Then, their supporters built temporary shelters in gardens, and later permanent shelters called viharas were built on donated land. People brought food, medicines and clothes for the monks and nuns, and received teachings in return.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "आश्रम व्यवस्था –",
+   "text": "The System of Ashramas:",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जैन बौद्ध धर्म जब इतने फैल रहे थे तब ब्राह्मण ने आश्रम व्यवस्था का विकास किया"
+   "text": "Around the time when Jainism and Buddhism were becoming popular, Brahmins developed the system of ashramas."
   },
   {
    "type": "heading",
-   "text": "आश्रम अर्थात जीवन के चरण",
+   "text": "Ashrama means a stage of life.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "ब्रह्मचार्य –",
-   "text": "ब्राह्मण क्षत्रिय वैश्य से यह आशा की जाती थी वह सादा जीवन बिताएं तथा वेदों का अध्ययन करें",
+   "term": "Brahmacharya:",
+   "text": "Brahmins, Kshatriyas and Vaishyas were expected to lead simple lives and study the Vedas during the early years of their life.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "गृहस्थ –",
-   "text": "विवाह करने के पश्चात इस आश्रम में प्रवेश हो जाता था",
+   "term": "Grihastha:",
+   "text": "Then they had to marry and live as householders.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "वानप्रस्थ –",
-   "text": "जंगल में रहकर साधना करना",
+   "term": "Vanaprastha:",
+   "text": "Then they had to live in the forest and meditate.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "सन्यास –",
-   "text": "सब त्याग कर सन्यासी बन जाए",
+   "term": "Sannyasa:",
+   "text": "Finally, they had to give up everything and become renouncers.",
    "color": "green"
   },
   {
    "type": "figure",
    "svg": "art/ashramas_cycle.svg",
-   "caption": "आश्रम व्यवस्था (जीवन के चार चरण)",
+   "caption": "The System of Ashramas (Four Stages of Life)",
    "color": "blue",
    "width": 84
   },
@@ -150,19 +150,19 @@
    "items": [
     {
      "icon": "bodhi_tree",
-     "label": "बोधगया (पीपल)"
+     "label": "Bodh Gaya (Peepal tree)"
     },
     {
      "icon": "stupa_dome",
-     "label": "सारनाथ स्तूप"
+     "label": "Sarnath Stupa"
     },
     {
      "icon": "jain_gems",
-     "label": "जैन त्रिरत्न"
+     "label": "Jaina Three Jewels"
     },
     {
      "icon": "vihara_hall",
-     "label": "बौद्ध-जैन विहार"
+     "label": "Buddhist and Jaina Viharas"
     }
    ]
   }

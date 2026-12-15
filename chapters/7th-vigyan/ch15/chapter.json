@@ -1,122 +1,122 @@
 {
- "title": "पाठ-15 प्रकाश",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 15 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-15 Light",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 15 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "प्रकाश:- हम प्रकाश के बिना वस्तुएं नहीं देख सकते हैं। प्रकाश वस्तुओं को। देखने में सहायता करता है। जो वस्तुएं स्वयं प्रकाश उत्सर्जित करती हैं, उन्हें दीप्त वस्तुएं कहते हैं।"
+    "Light: We cannot see objects without light. Light helps us to see objects. Objects that emit light on their own are called luminous objects."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "जैसे-सूर्य, तारे, जुगनू, विद्युत का बल्ब आदि।",
+   "term": "For example",
+   "text": "Such as the Sun, stars, fireflies, electric bulbs, etc.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-15 प्रकाश",
+   "caption": "Chapter-15 Light",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "पारदर्शी वस्तु:- जिस वस्तु के आर-पार देख सकते हैं, उस वस्तु को पारदर्शी वस्तु कहते हैं"
+    "Transparent Object: An object through which we can see across is called a transparent object."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "शीश, काँच, पानी आदि।",
+   "term": "For example",
+   "text": "Mirror pane, glass, water, etc.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "अपारदर्शी वस्तु:- जिस वस्तु को आर-पार नहीं देख सकते, उस वस्तु को अपारदर्शी वस्तु कहते हैं।"
+    "Opaque Object: An object through which we cannot see across is called an opaque object."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "दीवार, लकड़ी, पुस्तक आदि।",
+   "term": "For example",
+   "text": "Wall, wood, book, etc.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "पारभासी वस्तु:- जिन वस्तुओं के आर-पार देख तो सकते हैं परंतु बहुत स्पष्ट नहीं, ऐसी वस्तुओं को पारभासी वस्तुएं कहते हैं।"
+    "Translucent Object: Objects through which we can see across, but not very clearly, are called translucent objects."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "धुआँ, कोहरा, और तेल लगा कागज़ आदि।",
+   "term": "For example",
+   "text": "Smoke, fog, and oiled paper, etc.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "दर्पण:- वह वस्तु जिसमें किसी वस्तु का प्रतिबिंब बनता है दर्पण कहलाता है।"
+    "Mirror: An object in which an image of an object is formed is called a mirror."
    ]
   },
   {
    "type": "text",
-   "text": "दर्पण दो प्रकार के होते है।"
+   "text": "Mirrors are of two types."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. समतल दर्पण:- जिस दर्पण की परावर्तन सतह समतल होती है, उसे समतल दर्पण कहते हैं। जैसे:-इसका उपयोग घरों में चेहरा देखने के काम आता है।",
-    "2. गोलीय दर्पण:- गोलीय दर्पण कांच के खोखले गोले का भाग होता है, जिसकी एक सतह पर पॉलिश की जाती है।"
+    "1. Plane Mirror: A mirror whose reflecting surface is flat is called a plane mirror. For example, it is used in homes to see one's face.",
+    "2. Spherical Mirror: A spherical mirror is a part of a hollow sphere of glass, one surface of which is polished."
    ]
   },
   {
    "type": "text",
-   "text": "गोलीय दर्पण दो प्रकार के होते है।"
+   "text": "Spherical mirrors are of two types:"
   },
   {
    "type": "heading",
-   "text": "1.अवतल दर्पण",
+   "text": "1. Concave mirror",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. उतल दर्पण",
-    "प्रकाश का परावर्तन:- दर्पण द्वारा प्रकाश की दिशा का यह परिवर्तन प्रकाश का परावर्तन कहलाता है।",
-    "समतल दर्पण:- जिस दर्पण की परावर्तन सतह समतल होती है, उसे समतल दर्पण कहते हैं।"
+    "2. Convex mirror",
+    "Reflection of Light: This change in direction of light by a mirror is called reflection of light.",
+    "Plane Mirror: A mirror whose reflecting surface is flat is called a plane mirror."
    ]
   },
   {
    "type": "text",
-   "text": "जैसे:-इसका उपयोग घरों में चेहरा देखने के काम आता है। A M B U L A N C E ( पीछे का दृश्य दिखाने वाला दर्पण ) स्पष्ट पढ़ सकते है।"
+   "text": "For example, it is used in homes to see one's face. A M B U L A N C E can be clearly read (in the rear-view mirror)."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "गोलीय दर्पण:- गोलीय दर्पण कांच के खोखले गोले का भाग होता है, जिसकी एक सतह पर पॉलिश की जाती है।",
-    "गोलीय दर्पण दो प्रकार के होते है।",
-    "अवतल दर्पण:- इस दर्पण में परावर्तक सतह अंदर की ओर से उभरा हुआ रहता है। अवतल दर्पण का उपयोग गाड़ी के हेडलाइट एवं सर्च लाइट में उत्तल दर्पण का प्रयोग किया जाता है।",
-    "उत्तल दर्पण:- इस दर्पण में परावर्तक सतह बाहर की ओर से उभरा हुआ रहता है। उत्तल दर्पण का उपयोग इसका उपयोग गाड़ी में चालक की सीट के पीछे के दृश्य को देखने में किया जाता है।",
-    "लेंस:- यह बहुत छोटे प्रिंट को पढ़ने के लिए उपयोग किया जाता है। लेंसों का उपयोग व्यापक रूप में चश्मों, टूरबीनों, सूक्ष्मदर्शियों में किया जाता है। लेंस पारदर्शी होते है,इनमें प्रकाश गुजर सकता है।",
-    "उत्तल लेंस:- जो किनारों की अपेक्षा बीच में मोटे प्रतीत होते है।",
-    "अवतल लेंस:- जो किनारों की अपेक्षा बीच मे पतले होते है।",
-    "सूर्य का प्रकाश:- वर्षा के पश्चात, जब सूर्य आकाश में क्षितिज के पास होता है। इंद्रधनुष आकाश में अनेक रंगों के एक बड़े धनुष के रूप में दिखलाई देता है।",
-    "इंद्रधनुष में सात वर्ण होते है। लाल, नारंगी, पीला, नीला, जमुनी, तथा बैंगनी।",
-    "प्रिज़्म सूर्य के प्रकाश की एक किरणपुंज को सात वर्णों में विभक्त कर देता है।"
+    "Spherical Mirror: A spherical mirror is a part of a hollow sphere of glass, one surface of which is polished.",
+    "Spherical mirrors are of two types:",
+    "Concave Mirror: In this mirror, the reflecting surface is curved inwards. Concave mirrors are used in vehicle headlights and searchlights.",
+    "Convex Mirror: In this mirror, the reflecting surface bulges outwards. Convex mirrors are used in vehicles to view the traffic behind the driver's seat.",
+    "Lens: It is used to read very small print. Lenses are widely used in spectacles, telescopes, and microscopes. Lenses are transparent, and light can pass through them.",
+    "Convex Lens: Those which appear thicker in the middle than at the edges.",
+    "Concave Lens: Those which appear thinner in the middle than at the edges.",
+    "Sunlight: After rain, when the sun is near the horizon in the sky, a rainbow appears in the sky as a large bow of many colours.",
+    "There are seven colours in a rainbow: red, orange, yellow, green, blue, indigo, and violet.",
+    "A prism splits a beam of sunlight into seven colours."
    ]
   },
   {
@@ -125,19 +125,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अवतल दर्पण"
+     "label": "Concave mirror"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

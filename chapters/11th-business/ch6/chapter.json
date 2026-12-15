@@ -1,77 +1,77 @@
 {
- "title": "पाठ-6 व्यवसाय का सामाजिक उत्तदायित्व एवं व्यावसायिक नैतिकता",
+ "title": "Chapter 6: Social Responsibilities of Business and Business Ethics",
  "subtitle": "BUSINESS STUDIES · GRADE 11 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "सामाजिक दायित्व की अवधारणा - व्यवसाय समाज का एक अंग है। व्यवसाय को उन सभी बातों का पालन करना चाहिए जो समाज के लिए जरूरी है। व्यवसाय के सामाजिक उत्तरदायित्व का अर्थ उन नीतियों का अनुसरण करना उन निर्णयों को लेना अथवा उन कार्यों को करना है जो समाज के लक्ष्यों एवं मूल्यों की दृष्टि से वांछनीय हैं। व्यावसायिक इकाईयों को सामाजिक आकांक्षओं को ध्यान में रखते हुए व्यावसायिक क्रियाएँ करनी चाहिए। सामाजिक दायित्व के पक्ष में तर्क - व्यवसाय को आधुनिक धारणा व्यवसाय के सामाजिक उत्तदायित्व की मान्यता को समर्थन देती है। इसके पक्ष में निम्नलिखित तर्क दिए गए हैं।"
+   "text": "Concept of Social Responsibility: Business is a part of society. Business should follow all those things that are necessary for society. Social responsibility of business refers to its obligation to take those decisions and perform those actions which are desirable in terms of the objectives and values of our society. Business units should conduct business activities keeping social aspirations in mind. Arguments for Social Responsibility: The modern concept of business supports the recognition of social responsibility of business. The following arguments are given in its favour:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. अस्तित्व एवं वृद्धि के लिए - व्यवसाय का अस्तित्व वस्तुओं एवं सेवाओं द्वारा मानव जाति की सृंतश्टि के लिए उपलब्ध कराने पर निर्भर करता है। व्यवसाय की उन्नति एवं विकास तभी संभव है। जब समाज को वस्तुएं एवं सेवाएं लगातार उपलब्ध होती रहें।",
-    "2. फर्म का दीर्घकालीन हित - एक फर्म लम्बे समय तक अधिकतम लाभ तभी कमा सकती है जब उसका एक लक्ष्य समाज सेवा करना भी हो।",
-    "3. सरकारी नियमों से बचाव - यदि व्यवसाय का सामाजिक दायित्वों की पूर्ति की तरफ कोई ध्यान नहीं जाता है तो सरकार को हस्तक्षेप करना पड़ता है। इससे व्यवसाय की स्वतंत्रता समाप्त होती है। इसीलिए व्यवसाय को स्वेच्छा से समाज के प्रति अपना जिम्मेदारी पूरी करनी चाहिए।",
-    "4. सार्वजनिक छवि - यदि व्यवसाय अपने सामाजिक दायित्व को पूरा करता है तो उसकी सार्वजनिक छवि सुधरेगी जिससे उसकी सफलता को बढ़ावा मिलेगा |",
-    "5. पर्यावरण को साफ-सुथरा रखना: उद्योगों से पर्यावरण दूषित होता है। इस प्रदूषण से जनता के स्वास्थ्य पर प्रभाव पड़ता है उद्योगों को इस प्रदूषण से जनता के स्वास्थ्य की रक्षा करनी चाहिए।",
-    "6. व्यापारिक गतिविधियों के लिए बेहतर वातावरण - जो व्यवसाय लोगों के जीवन की गुणवत्ता के प्रति जागरूक होता है। उसे अपना व्यवसाय चलाने के लिए परिमाण स्वरूप अच्छा समाज मिलता है।"
+    "1. Justification for existence and growth - The existence of business depends on providing goods and services for the satisfaction of human beings. Progress and growth of business is possible only when goods and services continue to be made available to society.",
+    "2. Long-term interest of the firm - A firm can earn maximum profit in the long run only when serving society is also one of its goals.",
+    "3. Avoidance of government regulation - If business pays no attention to fulfilling its social responsibilities, the government has to intervene. This curtails the freedom of business. Therefore, business should voluntarily fulfil its responsibility towards society.",
+    "4. Public image - If a business fulfils its social responsibility, its public image will improve, which will promote its success.",
+    "5. Keeping the environment clean: Industries pollute the environment. This pollution affects the health of the public; industries must protect public health from this pollution.",
+    "6. Better environment for business activities - A business that is conscious of people's quality of life gets, as a result, a better society in which to conduct its business."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-6 व्यवसाय का सामाजिक उत्तदायित्व एवं व्...",
+   "caption": "Chapter 6: Social Responsibilities of Business and.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सामाजिक उत्तरदायित्व के विपक्ष मे तक"
+   "text": "Arguments against Social Responsibility"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. लाभ बढ़ाने के उद्देश्य का उल्लंघन - व्यवसाय का मुख्य उद्देश्य अधिकतम कमाना होता है इसे अपने साधन एवं शक्तियां सामाजिक दायित्वों को पूरा करने में व्यर्थ नहीं करना चाहिए।",
-    "2. उपभोक्ताओं पर अनुचित भार - व्यवसाय द्वारा सामाजिक दायित्व को पूरा करने में बहुत -सा खर्च आता है। यह खर्च अंत में व्यवसाय के ग्राहकों को भरना पड़ता है।",
-    "3. सामाजिक कौशन की कमी - व्यवसायिक फर्मों के प्रबन्धकों में सामाजिक समस्या से निपटने के लिए आवश्यक कौशन की कमी होती है। इसलिए सामाजिक समस्या का समाधान अन्य विशिष्ट एजेन्सियों द्वारा किया जाना चाहिए |",
-    "4. जन समर्थन का अभाव - जन समुदाय द्वारा व्यवसाय का सामाजिक कार्यक्रमों का हस्तक्षेप पसंद नहीं किया जाता है। इसलिए कोई भी व्यावसायिक उपक्रम जनता विश्वास के अभाव एवं सहयोग के बिना सामाजिक समस्याओं को सुलझा नहीं सकता एवं सफलतापूर्वक कार्य नहीं कर सकता। विभिन्न हित समूहों के प्रति व्यवसाय का सामाजिक दायित्व – व्यवसाय का समुदाय के साथ रहता है। विभिन्न समूहों के प्रति व्यवसाय की जिम्मेदारियां निम्नलिखित हैं।"
+    "1. Violation of profit maximisation objective - The primary objective of business is to earn maximum profit; it should not waste its resources and energy in fulfilling social responsibilities.",
+    "2. Burden on consumers - Fulfilling social responsibility involves huge expenditure by the business. Ultimately, this cost has to be borne by the customers of the business.",
+    "3. Lack of social skills - Managers of business firms lack the necessary skills to deal with social problems. Therefore, social problems should be solved by other specialised agencies.",
+    "4. Lack of public support - The general public does not like business involvement or interference in social programmes. Therefore, no business enterprise can solve social problems and function successfully without public confidence and cooperation. Social Responsibility of Business towards Various Interest Groups - Business interacts with society. The responsibilities of business towards various groups are as follows:"
    ]
   },
   {
    "type": "text",
-   "text": "विभिन्न वर्गों के व्यवसाय का सामाजिक उत्तरदायित्व"
+   "text": "Social Responsibility of Business towards Different Groups"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. मालिकों अथवा निवेशकों के प्रति उत्तरदायित्व i. स्वामियों अथवा अंशधारियों के निवेश पर उचित एवं नियमित प्रतिफल सुनिश्चित करना। ii. निवेश किए गए कोषों की सुरक्षा सुनिश्चित करना। iii. कम्पनी की प्रति एवं वित्तीय स्थिति की पूर्ण जानकारी निवेशकों को देते रहना | iv. व्यावसायिक सम्पतियों की सुरक्षा करना। v. व्यवसाय में सभी प्रकार के निवेशकों के हितों की रक्षा करना।",
-    "2. कर्मचारियों के प्रति उत्तरदायित्व i. उचित पारिश्रमिक देना ii. काम करने लिए स्वच्छ वातावरण तैयार करना। iii. व्यक्तिगत प्रतिष्ठा का आदर करना | iv. नौकरी की सुरक्षा प्रदान करना।",
-    "3. उपभोक्ताओं को प्रति उतदायित्व i. अच्छी क्वालिटी की वस्तुएं उचित मूल्य पर उपलब्ध कराना। ii. ग्राहकों की रूचि के अनुसार वस्तुएं उपलब्ध कराना। iii. वस्तुओं की नियमित आपूर्ति सुनिश्चित करना। iv. उपभोक्ताओं की शिकायतों का शीघ्र तथा सावधानीपूर्वक निपटारा करना |"
+    "1. Responsibility towards the shareholders or owners i. To ensure a fair and regular return on the investment of owners or shareholders. ii. To ensure the safety of the funds invested. iii. To keep investors fully informed about the progress and financial position of the company. iv. To safeguard business assets. v. To protect the interests of all types of investors in the business.",
+    "2. Responsibility towards the workers i. To pay fair wages/remuneration. ii. To create a clean and good working environment. iii. To respect the personal dignity of workers. iv. To provide job security.",
+    "3. Responsibility towards the consumers i. To supply good quality goods at reasonable prices. ii. To provide goods according to the tastes and preferences of customers. iii. To ensure regular supply of goods. iv. To handle consumer complaints promptly and carefully."
    ]
   },
   {
    "type": "text",
-   "text": "v. विक्रय के बाद सेवा प्रदान करना तथा मुनाफाखोरी व मिलावट आदि बुराईयों से दूर रहना।"
+   "text": "v. To provide after-sales service and stay away from malpractices like profiteering and adulteration."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "4. सरकार के प्रति उत्तरदायित्व i. सरकार को समय-समय पर करो का भुगतान ईमानदारी से करना। ii. सरकार द्वारा बनाए गए नियमों तथा कानूनों का निष्ठा से पालन करना। iii. अनैतिक उपायों द्वारा सरकारी तंत्र का लाभ न उठाना |",
-    "5. समुदाय के प्रति उत्तरदायित्व i. रोजगार के अवसर उपलब्ध कराना | ii. वातावरण को दूषित होने से बचाना। iii. समाज को उन्नति की तरफ ले जाने वाले कार्यक्रमों में सहयोग देना।"
+    "4. Responsibility towards the government i. To pay taxes to the government honestly and on time. ii. To abide faithfully by the rules and laws enacted by the government. iii. Not to take undue advantage of government machinery through unethical means.",
+    "5. Responsibility towards the community i. To generate employment opportunities. ii. To protect the environment from getting polluted. iii. To cooperate in programmes aimed at the upliftment and progress of society."
    ]
   },
   {
    "type": "text",
-   "text": "व्यवसाय एवं वातावरण सरंक्षण वातावरण का अर्थ - मनुष्य के आस-पास के प्राकृतिक तथा मानव निर्मित वातावरण को ही पर्यावरण या वातावरण कहते हैं। ये वातावरण प्राकृतिक संसाधनों से भरपूर है और जो मानव जीवन के लिए उपयोगी हैं। वातावरण प्रदूषण का अर्थ - वातावरण प्रदूषण वह होता है जिससे भौतिक, रासायनिक व जैविक लक्षणों द्वारा हवा, भूमि तथा जल में बदलाव आता है। वातावरण के प्रदूषण के साथ व्यवसाय को जोड़ा जा सकता है, क्योंकि वातावरण को दूषित करने में व्यवसाय की महत्वपूर्ण भूमिका निभाता है।"
+   "text": "Business and Environmental Protection: Meaning of Environment - The natural and man-made surroundings around human beings are called environment. This environment is rich in natural resources that are useful for human life. Meaning of Environmental Pollution - Environmental pollution refers to the injection of harmful substances into the environment that causes physical, chemical, and biological changes in air, land, and water. Business can be linked with environmental pollution because business plays a major role in polluting the environment."
   },
   {
    "type": "text",
-   "text": "इसलिए व्यावसायिक फर्मों, के लिए यह अवश्यक है कि अपने चारों ओर के वातावरण की सुरक्षा के लिए उचित कदम उठाए। पर्यावरण प्रदूषण के कारण बहुत से औद्योगिक संगठन (1) वायु (2) जल, (3) भूमि तथा (4) ध्वनि प्रदूषण के लिए उत्तरदायी है। इनकी व्याख्या नीचे की गई है"
+   "text": "Therefore, it is essential for business firms to take appropriate steps to protect the environment around them. Causes of environmental pollution: Many industrial organisations are responsible for (1) air, (2) water, (3) land, and (4) noise pollution. These are explained below:"
   },
   {
    "type": "heading",
@@ -82,52 +82,52 @@
    "type": "list",
    "color": "blue",
    "items": [
-    "1. वायु प्रदूषण - मोटर वाहनों द्वारा छोड़ी गई कार्बन मोनोऑक्साइड तथा कारखानों से निकला हुआ धुआं वायु प्रदूषण फैलता है इससे हमारी पृथ्वी के ऊपर ओजोन परत में भी छिद्र हो गया है जिससे पृथ्वी गर्म हो जाती है तो कि खतरनाक हैं",
-    "2. जल प्रदूषण - औद्योगिक कचरे को नदियों एवं झीलों में बहा दिया जाता है प्रदूषण के कारण प्रतिवर्ष हजारों पशुओं की मृत्यु हो जाती है और यह मानव के लिए गंभीर चेतावनी है।",
-    "3. भूमि प्रदूषण - इस प्रदूषण का कारण कचरे को भूमि के अन्दर दबा देने से हैं। इसके कारण भूमि की गुणवत्ता तो नष्ट होती ही है, भूमि की उर्वरा शक्ति कम हो जाती है।",
-    "4. ध्वनि प्रदूषण - कुछ कारखाने बहुत अधिक शोर पैदा करते हैं। अधिक शोरगुल रहने से लोग अनेक बीमारियों का शिकार हो जाते हैं, जैसे, मानसिक रोग, दिल रोग, बहरे हो जाना आदि।"
+    "1. Air pollution - Carbon monoxide emitted by motor vehicles and smoke coming out of factories spread air pollution. This has also created a hole in the ozone layer above the earth, causing the earth to heat up, which is dangerous.",
+    "2. Water pollution - Industrial waste is discharged into rivers and lakes. Due to pollution, thousands of animals die every year, and this is a serious warning for human beings.",
+    "3. Land pollution - Dumping of toxic wastes on land causes land pollution. This not only damages the quality of land, but also reduces the fertility of the land.",
+    "4. Noise pollution - Some factories produce excessive noise. Living amidst excessive noise causes people to suffer from many diseases, such as mental disorders, heart disease, deafness, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रदूषण नियंत्रण की आवश्यकता"
+   "text": "Need for Pollution Control"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. स्वास्थ्य संबंधी आशंकाओं को कम करना - कैंसर, हृदय एवं फेफड़ों संबंधित बीमारियां हमारे समाज में मृत्यु का प्रमुख कारण है तथा ये बीमारियां वातावरण में दूषित तत्वों के कारण हैं। प्रदूषण नियंत्रण द्वारा इन भंयकर बीमारियों को कम किया जा सकता"
+    "1. Reduction of health hazards - Cancer, heart, and lung diseases are major causes of death in our society, and these diseases are caused by pollutants in the environment. Pollution control measures can check the seriousness of such diseases."
    ]
   },
   {
    "type": "text",
-   "text": "है।"
+   "text": "and cuts it."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "2. सुरक्षा संकटों को कम करना - सर्दियों में वायु प्रदूषण के कारण कोहरा उत्पन्न होता है। स्पष्ट दिखाई न देने के कारण अनेक वायु रेल एवं सड़क दुर्घटनाएं होती है। दुर्घटनाओं की संभावना को कम करने के लिए वायु प्रदूषण को नियंत्रित करना आवश्यक है।",
-    "3. आर्थिक हानियों को नियंत्रित करना - प्रदूषण के कारण देश को बहुत-सी आर्थिक हानियां पहुचती है जैसे कि ताजमहल प्रदूषण के कारण अपनी सुंदरता को खो रहा है। पर्यावरण के प्रदूषण को नियंत्रित करने का मामला अत्यन्त गंभीर है।"
+    "2. Reduced risk of liability / safety hazards - In winters, fog/smog occurs due to air pollution. Due to poor visibility, many air, rail, and road accidents occur. To reduce the possibility of accidents, it is necessary to control air pollution.",
+    "3. Cost savings / controlling economic losses - Pollution causes huge economic losses to the country, for example, the Taj Mahal is losing its beauty due to pollution. The matter of controlling environmental pollution is extremely serious."
    ]
   },
   {
    "type": "text",
-   "text": "पर्यावरण के सरंक्षण में व्यवसाय की भूमिका औद्योगिक संगठन द्वारा ऐसी तकनीक प्रयोग की जानी चाहिए जिसमें औद्योगिक कचरा कम हो तथा पर्यावरण को नुकसान न पहुंचाए । जहाँ तक हो सके औद्योगिक कचरे का पुनः प्रयोग किया जाना चाहिए। प्रदूषण का कम करने के लिए संयंत्र एवं मशीनरी का आधुनिकीकरण किया जाना चाहिए। व्यावसायिक गृहों को प्रदूषण की रोकथाम के लिए बनाए गए नियमों एवं कानूनों का पालन करना चाहिए। पर्यावरण की सुरक्षा के लिए सकारात्मक कदम उठाए जाने चाहिए। इनमें वृक्षारोपण, नदियों की सफाई एवं वन्य जीवन की सुरक्षा समिमलित है।"
+   "text": "Role of Business in Environmental Protection: Industrial organisations should use such technology that produces less industrial waste and does not harm the environment. As far as possible, industrial waste should be recycled and reused. Plant and machinery should be modernised to minimise pollution. Business houses should comply with the rules and laws enacted for the prevention of pollution. Positive steps should be taken to protect the environment. These include plantation of trees, cleaning of rivers, and conservation of wildlife."
   },
   {
    "type": "text",
-   "text": "व्यवसायिक नैतिकता से अभिप्राय उन नैतिक सिद्धान्तों से है जिनके आधार पर व्यवसाय किया जाना चाहिए। ये सिद्धान्त अच्छा कार्य करने के लिए प्रेरित करते हैं। इसका अर्थ है कि यह सोचना कि हम गलत कर रहे हैं या ठीक। एक व्यावसायिक इकाई को चाहि कि वह मूल्य वसूल करें, सही तौल कर दें, ग्राहकों से अच्छा व्यवहार करें। व्यावसायिक नैतिकता की तत्व"
+   "text": "Business Ethics refers to the moral principles on the basis of which business should be conducted. These principles motivate us to do good work. It means thinking about whether what we are doing is right or wrong. A business unit should charge fair prices, give accurate weights, and behave well with customers. Elements of Business Ethics:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. उच्चस्तरीय प्रबन्ध की प्रतिबद्धता - उच्चस्तरीय प्रबन्ध को नैतिकता के व्यवहार के विषय में संगठन में समझाने की भूमिका बड़ी महत्वपूर्ण होती है। परिणामों को प्राप्त करने के लिए उच्चस्तरीय प्रबन्धकों को निश्चित रूप से नैतिक व्यवहार के लिए वचनबद्ध होना चाहिए।",
-    "2. सामान्य कोड का प्रकाशन - ये वे उद्यम हैं निके पास प्रभावी नैतिक कार्यक्रम म हैं। वे सभी संगठनों के लिए नैतिक सिद्धान्तों को लिखित प्रलेखों के रूप में परिभाषित करते हैं जिन्हें कोर्ड कहा जाता है जैसे ईमानदारी, कानून पालन, बाजार की उचित विक्रय प्रणाली आदि।",
-    "3. अनुपालन तंत्र की स्थापना - यह निश्चित करने के लिए कि वास्तविक निर्णय तथा कार्य का निरूपण फर्म के नैतिक स्तरों के अनुसार किया जाता है उचित यन्त्र निर्माण कला की स्थापना करनी चाहिए। जैसे की भर्ती तथा भाड़े पर श्रम लेने के लिए नैतिक मूल्यों की ओर ध्यान देना।",
-    "4. प्रत्येक स्तर पर कर्मचारियों को सम्मिलित करना - व्यवसाय को नैतिकता का वास्तविक रूप देने के लिए कर्मचारियों को प्रत्येक स्तर पर सुशलता किया जाना चहिए ताकि उनकी संबंद्धता नैतिक कार्यक्रमों में भी हो सके |",
-    "5. परिणामों का मापन - यद्यपि यह बहुत ही कठिन कार्य है कि नैतिक कार्यक्रमों का माप किया जाए लेकिन फिर भी फर्म कुछ मानक स्थापित करके ऐसा कर सकती हैं |"
+    "1. Top management commitment - Top management has a very crucial role in guiding the entire organisation towards ethically upright behaviour. To achieve results, top-level managers must be strongly committed to ethical conduct.",
+    "2. Publication of a 'Code' - Enterprises with effective ethics programmes define the principles of conduct for the whole organisation in the form of written documents referred to as the 'Code', such as honesty, adherence to laws, fair marketing and selling practices, etc.",
+    "3. Establishment of compliance mechanisms - To ensure that actual decisions and actions comply with the firm's ethical standards, suitable mechanisms should be established, such as paying attention to ethical values in recruitment and hiring.",
+    "4. Involving employees at all levels - To give business ethics a practical form, employees at every level should be involved so that they can participate in ethical programmes.",
+    "5. Measuring results - Although it is very difficult to accurately measure the end results of ethics programmes, firms can still do so by setting certain standards."
    ]
   },
   {
@@ -136,19 +136,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

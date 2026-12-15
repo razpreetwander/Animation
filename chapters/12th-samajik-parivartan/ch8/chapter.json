@@ -1,133 +1,133 @@
 {
- "title": "[खण्ड-2] पाठ - 8 सामाजिक आन्दोलन",
+ "title": "[Section-2] Chapter - 8 Social Movements",
  "subtitle": "SOCIAL CHANGE IN INDIA · GRADE 12 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "मुख्य बिंदु-"
+   "text": "Key Points:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. सामाजिक आन्दोलन- ये समाज को एक आकार देते है। 19 ]9वीं सदी में कुछ सुधार आन्दोलन हुए जैसे-जाति व्यवस्था के विरूद्ध, लिंग आधारित, भेदभाव के विरूद्ध, राष्ट्रीय आज़ादी की आन्दोलन आदि।",
-    "2. सामाजिक आन्दोलन के लक्षण लम्बे समय तक निरंतर सामुहिक गतिविधियों की आवश्यकता। सामाजिक आन्दोलन प्रायः किसी जनहित के मामले में परिवर्तन के लिए होते हैं। जैसे आदिवासिओं का जंगल पर अधिकार, विस्थापित लोगों का पुनर्वास। सामाजिक परिवर्तन लाने को लिए। सामाजिक आन्दोलन के विरोध में प्रतिरोधी अन्दोलन जन्म लेते हैं, जैसे सती प्रथा के विरूद्ध आन्दोलन के खिलाफ धर्म सभा बनी; जिसने अंग्रजो से सती प्रथा खत्म करने के विरूद्ध कानून न बनाने की मांग की। सामाजिक आन्दोलन विरोध के विभिन्न साधन विकसित करते है-मोमबत्ती या मशाल जुलूस, नुक्कड़ नाटक, गीत।"
+    "1. Social Movements: They give shape to society. In the 19th century, several reform movements took place, such as movements against the caste system, gender-based discrimination, and the national independence movement.",
+    "2. Characteristics of Social Movements: Need for continuous collective activities over a long period. Social movements are generally for change in matters of public interest, such as tribals' rights to forests, rehabilitation of displaced people. To bring about social change. Counter-movements originate in opposition to social movements, such as Dharma Sabha formed against the movement opposing Sati, which demanded the British not to pass laws ending Sati. Social movements develop various means of protest—candle or torch processions, street plays, songs."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "[खण्ड-2] पाठ - 8 सामाजिक आन्दोलन",
+   "caption": "[Section-2] Chapter - 8 Social Movements",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "सामाजिक परिवर्तन सामाजिक आंदोलन",
+   "text": "Social Change vs Social Movement",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "(अ) निरंतरता (अ) विशिउेय (ब) संकृतिकरण, पचमीकरण (ब) लोग का निरंतर सामाजकयास सती था विरोधी आंदोलन आदि।"
+   "text": "(a) Continuity (a) Specificity (b) Sanskritization, Westernization (b) Continuous social mobilization, anti-Sati movement, etc."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. सामाजिक आन्दोलन के सिद्धांत- सापेक्षिक वचन का सिद्धान्त",
-    "1. सामाजिक संघर्ष तब उत्पन्न होता है जब सामाजिक समूह अपनी स्थिति खराब समझता है।",
-    "2. मनोवैज्ञानिक कारण जैसे क्षोभ व रोष।"
+    "3. Theories of Social Movements: Theory of Relative Deprivation",
+    "1. Social conflict arises when a social group perceives its position as inferior.",
+    "2. Psychological causes such as grievance and resentment."
    ]
   },
   {
    "type": "def",
-   "term": "सीमाए",
-   "text": "सामुहिक गतिविधि के लिए वंचन का आभास आवश्यक है लेकिन एक प्रयप्ति कारण नहीं है",
+   "term": "Limitations",
+   "text": "Perception of deprivation is necessary for collective action but not a sufficient cause.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "दि लोजिक ऑफ कलैक्टिव एक्शन",
-   "text": "सामाजिक आन्दोलन में स्वयं का हित चाहने वाले विवेकी व्यक्तिगत अभिनेताओं का पुर्ण योग है। व्यक्ति कुछ प्राप्त करने लिए इनमे शामिल होगा उसे इसमें जोखिम भी कम हो और लाभ अधिक।",
+   "term": "The Logic of Collective Action",
+   "text": "Social movements are the full participation of rational individual actors seeking their own self-interest. Individuals will join them to gain something where risks are low and benefits are high.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "सीमाएं",
-   "text": "सामाजिक आन्दोलन की सफलता संसाधनों व योग्यताओं पर निर्भर करती है। संसाधन गतिशीलता का सिद्धांत- सामाजिक आन्दोलन नेतृत्व, संगठनात्मक क्षमता तथा संचार सुविधाओं का एकत्र करना इसकी सफलता का जरिया है।",
+   "term": "Limitations",
+   "text": "The success of a social movement depends on resources and capabilities. Resource Mobilization Theory: The collection of leadership, organizational capacity, and communication facilities is the means of success for a social movement.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सीमाएं",
-   "text": "प्राप्त संसाधनों की सीमा में वंचित नहीं, नए प्रतीक व पहचान की रचना भी कर सकती हैं।",
+   "term": "Limitations",
+   "text": "Within the limits of acquired resources, the deprived can also create new symbols and identities.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "4. सामाजिक आंदोलनों के प्रकार-",
-    "1. प्रतिदानात्मक आन्दोलन:- व्यक्तियों की चेतना तथा गतिविधियों में परिवर्तन लाते है। जैसे केरल के इजहावा समुदाय के लोगो ने नारायण गुरू के नेतृत्व मे अपनी सामाजिक प्रथाओं को बदला।",
-    "2. सुधारवादी आन्दोलन:– सामाजिक तथा राजनीतिक विन्यास को धीमे व प्रगतिशील चरणों द्वारा बदलना। जैसे - 1960 के दशक में भाषा के आधार पर राज्यों का पुनर्गठन व सूचना का अधिकार।",
-    "3. क्रांन्ति आन्दोलन - सामाजिक सम्बन्धों में आमूल परिवर्तन करना तथा राजसत्ता पर अधिकार करना। जैसे- बोल्शेविक क्रान्ति जिसमें रूस में जार को अपदस्थ किया।",
-    "5. सामाजिक अन्दोलन के अन्य प्रकार- पुराना सामाजिक आन्दोलन (आजादी पूर्व)- नारी आन्दोलन, सती प्रथा के विरूद्ध आन्दोलन, बाल विवाह, जाति प्रथा के विरूद्ध। राजनीतिक दायरे में होते थे। नया सामाजिक आन्दोलन- जीवन स्तर को बदलने व शुद्ध पूर्यावरण के लिए। बिना राजनीतिक दायरे के होते हैं तथा राज्य धर दबाव ड़ालते है। अन्तरष्रिय है।"
+    "4. Types of Social Movements:",
+    "1. Redemptive Movements: Bring about changes in the consciousness and activities of individuals. For example, people of the Ezhava community in Kerala changed their social practices under the leadership of Narayana Guru.",
+    "2. Reformist Movements: Transforming social and political structures through slow and progressive steps, such as the reorganization of states on a linguistic basis in the 1960s and the Right to Information.",
+    "3. Revolutionary Movements: Radically transforming social relations and capturing state power, such as the Bolshevik Revolution which deposed the Tsar in Russia.",
+    "5. Other Types of Social Movements: Old social movements (pre-independence): women's movements, movements against Sati, child marriage, caste system. They occurred within the political sphere. New social movements: to change living standards and for a clean environment. They occur outside the political sphere, exert pressure on the state, and are international."
    ]
   },
   {
    "type": "heading",
-   "text": "6. पारिस्थितिकीय अन्दोलन",
+   "text": "6. Ecological Movements",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उदाहरण- चिपको आन्दोलन- उत्तरांचल में वनों को काटने से रोकने तथा पर्यावरण का बचाव करने के लिए स्त्रियाँ पेड़ों से चिपक गई तथा पेड़ काटने नहीं दिये। इस प्रकार यह आन्दोलन आर्थिक, पारिस्थितिकीय व राजनीतिक बन गया।"
+   "text": "Example: Chipko Movement—women hugged trees and prevented them from being cut down to stop deforestation and protect the environment in Uttaranchal. Thus, this movement became economic, ecological, and political."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "7. वर्ग आधारित आन्दोलन- किसान आन्दोलन- 1858-1914 के बीच स्थानीयता, विभाजन व विभिन्न शिकायतों से सीमित होने की ओर प्रवृत हुआ। - 1859-62 मील की खेती के विरोद्ध में - 857-दक्षिण का विद्रोह जो साहुकारो के विरोद्ध में - 1928-लगान विरोद्ध बारदोली, सूरत में - 920-ब्रिटिश सरकार की वन नीतियों के विरुद्ध - 1920-1940 - अल इंडिया किसान सभा स्वतंत्रता के समय दो मुख्य किसान आंदोलन हुए - 1946-1947 तिभागा आन्दोलन- यह संघर्ष पट्टेदारी के लिए हुआ। - 1946-1951 तेलंगाना आन्दोलन- यह हैदराबाद की सांमती दशाओं के विरुद्ध था। स्वतंत्रा के बाद दो बड़े सामाजिक आंदोलन हुए - 1967 नक्सली आन्दोलन- यह आंदोलन भूमि को लेकर हुआ था। - नए किसानों का आंदोलन",
-    "8. कामगारों का अन्दोलन - - 1860 में कारखानो में उत्पादन का र्य शुरू हुआ। कच्चा माल भारत से ले जाकर, इंग्लैड में निर्माण किया जाता था। - बाद में ऐसे कारखानों को मद्रास, बंबई और कलकत्ता स्थापित किया गया। - कामगारों ने अपनी कार्य दशाओं के लिए विरोध किया।"
+    "7. Class-Based Movements: Kisan Movements—between 1858–1914, tended to be limited by locality, division, and various grievances. - 1859–62 Indigo cultivation opposition - 1857 Deccan Riots against moneylenders - 1928 Anti-tax Bardoli in Surat - 1920 Against British government forest policies - 1920–1940 All India Kisan Sabha. At the time of independence, two major peasant movements occurred: - 1946–1947 Tebhaga Movement—this struggle was for tenancy. - 1946–1951 Telangana Movement—this was against the feudal conditions of Hyderabad. After independence, two major social movements occurred: - 1967 Naxalbari Movement—this movement was about land. - New Farmers' Movements",
+    "8. Workers' Movement: - Production work in factories began in 1860. Raw materials were taken from India and manufactured in England. - Later, such factories were established in Madras, Bombay, and Calcutta. - Workers protested for their working conditions."
    ]
   },
   {
    "type": "text",
-   "text": "- मजदूर संघों का उदय - 1918 मे शुरूआत - 1920 में एटक की स्थापना हुई (ऑल इंडिया ट्रेड यूनियन कांग्रेस-एटक) - कार्य के घंटों की अवधि को घटाकर 10 घंटे कर दिया गया। - 1926 में मजदूर संघ अधिनियम पारित हुआ जिसने मज़दूर संघों के पंजीकरण कि प्रावधान किया, और कुछ नियम बनाए। - 1975-77 आपातकाल मे मजदूर संघों पर रोक लगा दी गई।"
+   "text": "- Rise of trade unions - Began in 1918 - In 1920 AITUC was established (All India Trade Union Congress) - Working hours reduced to 10 hours - In 1926 the Trade Union Act was passed which provided for the registration of trade unions and set certain rules - During the 1975–77 emergency, trade unions were banned."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "9. नया किसान् आन्दोलन्‌- - 1970 मे पंजाब व तमिलनाडू में शुरू हुआ। - दल रहित थे। - क्षेत्रीय आधार पर संगठित थे। - कृषक के स्थान पर किसान जुड़े थे (किसान उन्हें कहा जाता है जो कि वस्तुओं के उत्पादन और खरीद दोनों में बाज़ार से जुड़े होते हैं।) - राज्य विरोधी व नगर विरोधी थे। - लाभ प्रद कीमते, कृषि निवेश की कीमते, टैक्स व उधार की वापिसी की माँगें थी। - सड़क व रेल मार्ग का रोकना। - महिला मुद्दों को शामिल किया गया।",
-    "10. जाति अधारित अन्दोलन- a. दलित आन्दोलन - दलित शब्द मराठी, हिन्दी, गुजराती व अन्य भाषाओं के रूप मे पहचान प्राप्त करने का संघर्ष है। दलित समानता, आत्मसम्मान, अस्पृश्यता उन्मूलन के लिए संघर्ष कर रहे हैं। - मध्यप्रदेश में चमारों का सतनामी आन्दोलन - पंजाब में अदिधर्म आन्दोलन - महाराष्ट्र में महार आन्दोलन - आगरा में जाटवों की गतिशीलता - दक्षिण भारत में ब्राह्मण विरोधी अन्दोलन b. पिछड़े वर्ग का आन्दोलन- - पिछड़े जातियों, वर्गों का राजनीतिक इकाई के रूप मे उदय - औपनिवेशिक काल में राज्य अपनी संरक्षित का वितरण जाति अधारित करते थे - लोग सामाजिक तथा राजनीतिक पहचान के लिए जाति में रहते है। - आधुनिक काल में जाति अपनी कर्म कांडी विषय वस्तु छोड़ने लगी तथा राजनीतिक गतिशीलता के पंथनिरपेक्ष हो गई है। c. उच्चजाति का आन्दोलन - दलित व पिछड़ी के बढ़ते प्रभाव से उच्च जातियों ने उपेक्षित महसूस किया।",
-    "11. जन जातीय अन्दोलन- जनजातीय आंदोलनों में से कई मध्य भारत में स्थित है। जैसे छोटे नागपुर व संथाल परगना में स्थित संथाल, हो, मुंडा, ओराव, मीणा आदि। झारखन्ड-"
+    "9. New Farmers' Movement: - Began in the 1970s in Punjab and Tamil Nadu. - Party-less. - Organized on a regional basis. - Associated with farmers instead of peasants (farmers are those connected to the market in both the production and purchase of commodities). - Anti-state and anti-urban. - Demands were remunerative prices, prices of agricultural inputs, taxes, and repayment of loans. - Blocking of roads and railway tracks. - Included women's issues.",
+    "10. Caste-Based Movements: a. Dalit Movement - The word Dalit is a struggle to gain identity in Marathi, Hindi, Gujarati, and other languages. Dalits are struggling for equality, self-respect, and the eradication of untouchability. - Satnami movement of Chamars in Madhya Pradesh - Ad Dharm movement in Punjab - Mahar movement in Maharashtra - Mobilization of Jatsavs in Agra - Anti-Brahman movements in South India b. Backward Classes Movement: - Emergence of backward castes and classes as a political entity - During the colonial period, the state distributed its patronage on a caste basis - People live in caste for social and political identity - In the modern period, caste is beginning to shed its ritualistic content and political mobilization has become secularized. c. Upper Caste Movement: - Upper castes felt marginalized due to the growing influence of Dalits and backward classes.",
+    "11. Tribal Movements: Many of the tribal movements are located in central India, such as Santhal, Ho, Munda, Oraon, Mina, etc., located in Chotanagpur and Santhal Pargana. Jharkhand—"
    ]
   },
   {
    "type": "text",
-   "text": "बिहार से अलग होकर 2000 में झारखन्ड राज्य बना। आन्दोलन की शुरूआत विरसा मुण्डाने की थी। ईसाई मिशनरी ने सक्षरता का अभियान चलाया। दिक्कुओं - (व्यापारी व महाजन) के प्रति घृणा। आदिवासीयों का अलग थलग किया जाना।"
+   "text": "Jharkhand state was formed in 2000 after separating from Bihar. The movement was started by Birsa Munda. Christian missionaries launched literacy campaigns. Hatred towards Dikus (traders and moneylenders). Isolation of tribals."
   },
   {
    "type": "heading",
-   "text": "आन्दोलन के मुख्याख़िन्दु व मुद्दे",
+   "text": "Main Focus Areas and Issues of the Movement",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "भूमि का अदिग्रहण ऋणों की वसूली वनों का राष्ट्रीकरण पुनर्वास न किया जाना पूर्वीतर राज्यों के आन्दोलन - वन भूमि से लोगों का विस्थापन तथा पारिस्थितिकीय मुद्दे"
+   "text": "Land acquisition, debt recovery, nationalization of forests, non-rehabilitation. Northeastern movements—displacement of people from forest land and ecological issues."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "12. महिलाओं को अन्दोलन-"
+    "12. Women's Movement:"
    ]
   },
   {
    "type": "text",
-   "text": "1970 के दशक में भारत मे महिला आन्दोलन का नवीनीकरण हुआ। महिला आन्दोलन स्वायत थे तथा राजनीतिक दलो से स्वतन्त्र थे। महिलाओं के प्रति हिंसा के बारे मे अभियान चलाए। स्कूल के प्रार्थना पत्र में माता पिता दोनो के नाम शामिल। यौन उत्पीड़न व दहेज के विरोध मे। कुछ महिला संगठनों के नाम- विन्स इंडिया एसोसिएशन (1971), ऑल इंडिया विमंश कांफ्रेंस (1926)"
+   "text": "In the 1970s, the women's movement was renewed in India. Women's movements were autonomous and independent of political parties. Campaigns were launched against violence towards women. Including both parents' names in school application forms. Against sexual harassment and dowry. Names of some women's organizations: Women's India Association (1917), All India Women's Conference (1926)."
   },
   {
    "type": "icons",
@@ -135,19 +135,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "सामाजिक परिवर्तन"
+     "label": "Social Change"
     },
     {
      "icon": "ic_2",
-     "label": "पारिस्थितिकीय अन"
+     "label": "Ecological Movements"
     },
     {
      "icon": "ic_3",
-     "label": "आन्दोलन के मुख्य"
+     "label": "Main aspects of the movement"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

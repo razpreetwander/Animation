@@ -1,118 +1,118 @@
 {
- "title": "पाठ - 4 मुग़ल साम्रज्य",
- "subtitle": "HAMARE ATEET II · GRADE 7 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4 - The Mughal Empire",
+ "subtitle": "OUR PASTS II (HISTORY) · GRADE 7 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "बाबर 1526-1530",
-   "text": "1526 में पानीपत के मैदान में इब्राहिम लोदी एवं उसके अफ़गान समर्थकों को हराया 1527 में खानुवा में राणा सांग, राजपूत और उनके समर्थकों को हराया और दिल्‍ली औरआगरा में मुग़ल नियंत्रण स्थापित किया।",
+   "term": "Babur 1526-1530",
+   "text": "In 1526, he defeated Ibrahim Lodi and his Afghan allies on the field of Panipat; in 1527, he defeated Rana Sanga, the Rajput rulers, and their supporters at Khanua, establishing Mughal control in Delhi and Agra.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "हुमायूँ 1530-1540",
-   "text": "पिता की वसीयत में एक प्रांत मिला शेर खान ने हुमायूँ को 1539 में चौसा में और 1540 में कन्नौज में पराजय किया। 1555 में दिल्‍ली पर पुन: कब्जा कर लिया।",
+   "term": "Humayun 1530-1540",
+   "text": "He inherited a province through his father's will. Sher Khan defeated Humayun at Chausa in 1539 and at Kanauj in 1540. In 1555, Humayun recaptured Delhi.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 4 मुग़ल साम्रज्य",
+   "caption": "Chapter 4 - The Mughal Empire",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अकबर 1556-1605",
-   "text": "13 वर्ष की अल्पायु में अकबर सम्राट बना। 1556 -1570 के मध्य मालवा और गोंडवाना में सैन्य अभियान चलाए और रणथम्भौर पर कब्जा कर लिया। 1570-1585 के मध्य सैनिक अभियान किया। गुजरात, बिहार, बंगाल, उड़ीसा में अभियान चलाए। 1585-1605 के मध्य अकबर के साम्राज्य का विस्तार किया। उत्तर-पश्चिम, कांधार, कश्मीर, काबुल, दक्कन ,अहमदनगर।",
+   "term": "Akbar 1556-1605",
+   "text": "Akbar became emperor at the young age of 13. Between 1556 and 1570, he conducted military campaigns in Malwa and Gondwana and captured Ranthambhor. Between 1570 and 1585, he launched campaigns in Gujarat, Bihar, Bengal, and Orissa. Between 1585 and 1605, Akbar expanded his empire across the north-west, Qandahar, Kashmir, Kabul, the Deccan, and Ahmadnagar.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "जहाँगीर 1605 -1627",
-   "text": "जहाँगीर ने अकबर के सैन्य अभियानों को आगे बढ़ाया। मेवाड़ के सिसोदिया शासक अमर सिंह ह ने मुगलों की सेवा स्वीकार की। इसके बाद सिक्खों, अहोमों और अहमदनगर के खिलाफ अभियान चलाए गए, जो पूर्णत: सफल नहीं हुए।",
+   "term": "Jahangir 1605-1627",
+   "text": "Jahangir carried forward Akbar's military expeditions. Amar Singh, the Sisodiya ruler of Mewar, accepted Mughal service. Subsequent campaigns against the Sikhs, Ahoms, and Ahmadnagar were not wholly successful.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "शाहजहाँ 1627-1658",
-   "text": "दक्चन में सैन्य अभियान,अहमदनगर के विरुद्ध अभियान जिसमें बुंदेलों की हर हुई और ओरछा पर कब्जा कर लिया। अहमदनगर को मुगलों के राज्य में मिला लिया गया।",
+   "term": "Shah Jahan 1627-1658",
+   "text": "Military expeditions in the Deccan; campaign against Ahmadnagar in which the Bundelas suffered defeat and Orchha was captured. Ahmadnagar was annexed into the Mughal empire.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "औरंगज़ेब 1658-1707",
-   "text": "उत्तर-पूर्व में अहोमों की पराजय हुई, मारवाड़ के राठौड़ राजपूतों ने मुगलों के खिलाफ विद्रोह किया। इसका कारण था उनकी आंतरिक राजनीती और उत्तराधिकार के मसलों में मुगलों का हस्तक्षेप। मराठा सरदार, शिवाजी के विरुद्ध मुगल अभियान प्रांरम में सफल रहे।",
+   "term": "Aurangzeb 1658-1707",
+   "text": "In the north-east, the Ahoms were defeated; the Rathor Rajputs of Marwar revolted against the Mughals because of Mughal interference in their internal politics and succession matters. Mughal campaigns against the Maratha chief Shivaji succeeded initially.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "मुग़ल साम्राज्य",
-   "text": "सोलहवीं सदी के उत्तरार्ध से, इन्होंने दिल्‍ली और आगरा से अपने राज्य का विस्तार शुरू किया और सत्रहवीं शताब्दी में लगभग संपूर्ण महा.ीप पर अधिकार प्राप्त कर लिया। उन्होंने प्रशासन के ढाँचे तथा शासन संबंधी जो विचार लागू किए, वे उनके राज्य के पतन के बाद भी टिके रहे। आज भारत के प्रधानमंत्री, स्वतंत्रता दिवस पर मुग़ल शासकों के निवासस्थान, दिल्‍ली के लालकिले की प्राचीर से राष्ट्र को संबोधित करते हैं।",
+   "term": "The Mughal Empire",
+   "text": "Starting from the second half of the sixteenth century, they expanded their kingdom outward from Delhi and Agra, and in the seventeenth century they gained control over nearly the entire subcontinent. The administrative frameworks and principles of governance they put in place endured even after the decline of their empire. Today, on Independence Day, the Prime Minister of India addresses the nation from the ramparts of Delhi's Red Fort, once the residence of the Mughal emperors.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "मुग़ल कौन थे",
-   "text": "मुग़ल दो महान शासक वंशो के वंशज थे। माता की ओर से वे मंगोल शासक चंगेज़ खान जो चीन और मध्य एशिया के कुछ भागों पर राज करता था,के उत्तराधिकारी थे। पिता की ओर से वे ईरान, इराक एवं वर्तमान तुर्की के शासक तैमूर ( जिसकी मृत्यु 1404 में हुई ) के वंशज थे। परंतु मुग़ल अपने को मुगल या मंगोल कहलवाना पसंद नहीं करते थे।",
+   "term": "Who were the Mughals?",
+   "text": "The Mughals descended from two great ruling lineages. On their mother's side, they were successors of Genghis Khan, the Mongol ruler over parts of China and Central Asia. On their father's side, they descended from Timur (who passed away in 1404), ruler of Iran, Iraq, and present-day Turkey. Nevertheless, the Mughals disliked being called Mughals or Mongols.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ऐसा इसलिए था, क्योंकि चंगेज़ से जुडी स्मृतियाँ सैकड़ो व्यक्तियों के नसंहार से संबंधित थीं। यही स्मृतियाँ मुग़लों के प्रतियोगियों उजबेगों से भी संबंधित थीं। ट्रसरी तरफ, मुग़ल, तैमूर के वंशज होने पर गर्व का अनुभव करते थे, ज़्यादा इसलिए क्योंकि उनके इस महान पूर्वज ने 1398 में दिल्‍ली पर कब्जा कर लिया था।"
+   "text": "This was because memories tied to Genghis Khan involved the slaughter of hundreds of people. Those memories were also associated with the Uzbegs, rivals of the Mughals. Conversely, the Mughals took pride in descending from Timur, mainly because this illustrious ancestor had captured Delhi in 1398."
   },
   {
    "type": "def",
-   "term": "मुग़ल सैन्य अभियान",
-   "text": "प्रथम मुग़ल शासक बाबर ( 1526-1530 ) ने 1494 में फरघाना राज्य का",
+   "term": "Mughal Military Campaigns",
+   "text": "The first Mughal ruler Babur (1526-1530) inherited the kingdom of Ferghana in 1494",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तराधिकार प्राप्त किया, तो उसकी उम्र केवल बारह वर्ष की थी। मंगोलो की ट्रूसरी शाखा, उजबेगो के आक्रमण के कारण उसे अपनी पैतृक गद्दी छोड़नी पड़ी। अनेक वर्षों तक भटकने के बाद उसने 1504 में काबुल पर कब्जा कर लिंया। उसने 1526 में दिल्‍ली के सुलतान इब्राहिम लोदी को पानीपत में हराया और दिल्‍ली और आगरा को अपने कब्जे में कर लिया। सोलहवीं शताब्दी:- बाबर ने पहली बार पानीपत के लड़ाई में युद्धों में तोप और गोलाबारी का इस्तेमाल किया।"
+   "text": "when he was merely twelve years old. Due to attacks by the Uzbegs, another branch of the Mongols, he had to abandon his ancestral throne. After wandering for several years, he captured Kabul in 1504. In 1526, he defeated Ibrahim Lodi, Sultan of Delhi, at Panipat and took Delhi and Agra. Sixteenth century: At the battle of Panipat, Babur introduced the use of cannons and gunpowder in warfare for the first time."
   },
   {
    "type": "text",
-   "text": "उत्तराधिकार की मुग़ल पंपराएँ:- मुग़ल ज्येष्ठाघिकार के नियम में विश्वास नहीं करते थे जिसमें ज्येष्ठ पुत्र अपने पिता के राज्य का उत्तराधिकारी होता था। इसके विपरीत, उत्तराधिकार में वे सहदायाद की मुग़ल और तैमूर वंशों की प्रथा को अपनाते थे जिसमें उत्तराधिकार का विभाजन समस्त पुत्रों में कर दिया जाता था।"
+   "text": "Mughal traditions of succession: The Mughals rejected the rule of primogeniture, under which the eldest son inherits his father's kingdom. Instead, they followed the Mughal and Timurid custom of coparcenary inheritance, dividing the inheritance equally among all sons."
   },
   {
    "type": "def",
-   "term": "मुग़लों के अन्य शासकों के साथ संबंध",
-   "text": "मुग़लों ने उन शासकों के विरुद्ध लगातार अभियान किए, जिन्होंने उनकी सत्ता को स्वीकार करने से इंकार कर दिया। जब मुग़ल शक्तिशाली हो गए तो अन्य कई शासकों ने स्वेच्छा से उनकी सत्ता स्वीकार कर ली। राजपूत इसका एक अच्छा उदाहरण हैं। अनेकों घराने में अपनी पुत्रियों के विवाह करके उच्च पद प्राप्त किए। परंतु मेवाड़ के सिसोदिया वंश ने लंबे समय तक मुग़लों की सत्ता को स्वीकार करने से इंकार करते रहे।",
+   "term": "Mughal Relations with Other Rulers",
+   "text": "The Mughals waged continuous campaigns against rulers who refused to acknowledge their supremacy. Once the Mughals grew powerful, several other rulers accepted their authority willingly. The Rajputs provide a clear example: many families married their daughters into Mughal households and gained high posts. However, the Sisodiya dynasty of Mewar refused for a long time to accept Mughal authority.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "मनसबदार और जागीरदार",
-   "text": "मुग़लों की सेवा में आने वाले नौकरशाह ‘ मनसबदार ‘ कहलाए। ‘ मनसबदार ‘ शब्द का प्रयोग ऐसे व्यकितयों के लिए होता था, जिन्हें कोई मनसब यानि कोई सरकारी हैसियत अथवा पद मिलता था। यह मुग़लों.ारा चलाई गई श्रेणी व्यवस्था थी, जिसके जरिए 1. पद; 2. वेतन; 3. सैन्य उत्तरदायित्व, निर्धारित किए जाते थे। पद और वेतन का निर्धारण जात की संख्या पर निर्भर था। जात की संख्या जितनी अधिक होती थी, दरबार में अभिजात की प्रतिष्ठा उतनी ही बढ़ जाती थी और उसका वेतन भी उतना ही अधिक होता था।",
+   "term": "Mansabdars and Jagirdars",
+   "text": "Officials who entered Mughal service were known as mansabdars. The term mansabdar was used for individuals holding a mansab, meaning an official status or rank. This was a grading system introduced by the Mughals to fix: 1. rank; 2. salary; and 3. military obligations. Rank and salary depended on a numerical figure called zat. The higher the zat value, the higher a noble's standing in court and the larger his salary.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "मनसबदार अपना वेतन राजस्व एकत्रित करने वाली भूमि के रूप में पाते थे, जिन्हें जागीर कहते थे और जो तकरीबन ‘ इक्ताओं; के समान थीं। अंतिम वर्षों में औरंगजेब इन परिवर्तनों पर नियंत्रण नहीं रख पाया। इस कारण किसानों को अत्यधिक मुसिंबतों का सामना करना पड़ा।"
+   "text": "Mansabdars received their salaries in the form of revenue-yielding lands called jagirs, which closely resembled iqtas. In his final years, Aurangzeb could no longer keep these changes under control, causing severe hardships for the peasants."
   },
   {
    "type": "def",
-   "term": "ज़ब्त और ज़मीदार",
-   "text": "मुग़लों की आमदनी का प्रमुख साधन किसानों की उपज से मिलने वाला राजस्व था। अधिकतर स्थानों पर किसान ग्रामीण कुलीनों यानि की मुखि या स्थानीय सरदारों के माध्यम से राजस्व देते थे। समस्त मध्यस्थों के लिए, चाहे वे स्थानीय ग्राम के मुखिया हो या फिर शक्तिशाली सरदार हों, मुग़ल एक ही शब्द -ज़मीदार -का प्रयोग करते थे। अकबर के राजस्वमंत्री टोडरमल ने दस साल ( 1570-1580 ) की कालावधि के लिए कृषि की पैदावार, कीमतों और कृषि भूमि का सावधनीपूर्वक सर्वेक्षण किया इन आँकड़ो के आधार पर, प्रत्येक फ़सल पर नकद के रूप में कर ( राजस्व ) निश्चित कर दिया गया। प्रत्येक सूबे ( प्रांत ) को राजस्व मंडलो में बाँटा गया और प्रत्येक की हर फ़सल के लिंए राजस्व दर की अलग सूची बनायी गई। राजस्व प्राप्त करने की इस व्यवस्था को ‘ ज़ब्त ‘ कहा जाता था।",
+   "term": "Zabt and Zamindars",
+   "text": "The primary source of Mughal state revenue was the tax collected on peasant crops. In most areas, peasants paid taxes through rural elites, such as village headmen or local chiefs. The Mughals used a single term — zamindar — for all intermediaries, whether village headmen or influential chieftains. Akbar's revenue minister Todar Mal conducted a meticulous survey of agricultural yields, prices, and cultivated land over a ten-year span (1570-1580). Based on these figures, taxes on each crop were fixed in cash. Every suba (province) was divided into revenue circles, each having its own schedule of revenue rates for individual crops. This method of revenue collection was known as zabt.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अकबर",
-   "text": "अकबर के शासनकाल का इतिहास को तीन जिल्दों में लिखा है” ‘‘ अकबरनामा ” 1.अकबर के पूर्वजों का बयान है। 2. अकबर के शासनकाल की घटनाओं का विवरण देती है। 3. आईने-अकबरी है जिसमें अकबर के प्रशासन, घराने, सेना, राजस्व, और साम्राज्य के भूगोल का ब्यौरा मिलता है।",
+   "term": "Akbar",
+   "text": "The history of Akbar's reign is recorded in three volumes titled Akbarnama: 1. An account of Akbar's ancestors; 2. Details of events during Akbar's reign; 3. Ain-i Akbari, which gives information about Akbar's administration, household, military, revenues, and the empire's geography.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अकबर की नीतियाँ",
-   "text": "अबुल फ़जल के अकबरनामा, विशेषकर आईने-अकबरी में मिलता है। साम्राज्य की प्रांतों में बँटा हुआ था, जिन्हें ‘ सूबा ‘ कहा जाता था। सूबों के प्रशासक ‘ सूबेदार ‘ कहलाते थे, जो राजनैतिक तथा सैनिक, दोनों प्रकार के कार्यों का निर्वाह करते थे।",
+   "term": "Akbar's Policies",
+   "text": "is found in Abul Fazl's Akbarnama, especially the Ain-i Akbari. The empire was split into provinces called subas. The administrators of subas were termed subadars, who performed both political and military duties.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रत्येक प्रांत में एक वित्तीय अधिकारी भी होता था जो ‘ दिवान ‘ कहलाता था। कानून और व्यवस्था बनाए रखने के लिए सूबेदार को अन्य अफसरों का सहयोग प्राप्त था, जैसे कि बक्शी ( सैनिक वेतनधघिकारी ), सदर ( धार्मिक क और धर्माध किए जाने वाले कार्यों का मंत्री ), फ़ौजदार ( सेनानायक ) और कोटवाल ( नगर का पुलिंस अधिकारी ) का अबुल फ़जल ने सुलह-ए -कुल के इस विचार पर आधारित शासन-दृष्टि बनाने में अकबर की मदद की।"
+   "text": "Each province also had a financial officer called a diwan. To maintain law and order, the subadar received assistance from other officials, including the bakhshi (military paymaster), the sadr (minister overseeing religious and charitable affairs), the faujdar (military commander), and the kotwal (town police officer). Abul Fazl assisted Akbar in shaping a vision of governance built upon the principle of sulh-i kul."
   },
   {
    "type": "icons",
@@ -120,19 +120,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,83 +1,83 @@
 {
- "title": "पाठ – 02 राजा, किसान और नगर आरंभिक राज्य और अर्थव्यवस्थाएं",
- "subtitle": "BHARATIYA ITIHAS PART I · GRADE 12 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter – 02 Kings, Farmers and Towns: Early States and Economies",
+ "subtitle": "THEMES IN INDIAN HISTORY PART I · GRADE 12 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "(लगभग 600 ई. पू. से 600 ई.)",
+   "text": "(c. 600 BCE to 600 CE)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु-"
+   "text": "Points to Remember:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 02 राजा, किसान और नगर आरंभिक राज्य और...",
+   "caption": "Chapter – 02 Kings, Farmers and Towns: Early States and.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. भारतीय अभिलेख विज्ञान में उल्लेखनीय प्रगति 1830 के दशक में ईस्ट इण्डिया कम्पनी के अधिकारी जेम्स प्रिंसेप द्वारा ब्राह्मी और खरोष्ठी लिपि का अर्थ निकाल गया।",
-    "2. अभिलेखों व बौद्ध ग्रन्थों के अनुसार, असोक सर्वाधिक प्रसिद्ध शासकों में से एक था।",
-    "3. चन्द्रगुप्त, मौर्यवंश का संस्थापक था। मौर्य साम्राज्य भारत का पहला साम्राज्य।",
-    "4. छठी शताब्दी ई. पूर्व एक महत्वपूर्ण परिवर्तनकारी काल, राज्यों नगरों का विकास लोहे का बढ़ता प्रयोग सिक्कों का विकास आदि।",
-    "5. जैन तथा बौद्ध सहित विभिन्न दार्शनिक विचारधराओं का काल।",
-    "6. महाजनपद नाम से सोलह राज्यों का उल्लेख- वज्जि, मगध, कौशल, कुरू, पांचाल, गांधार और अवंति जैसे प्रमुख महाजनपद थे।",
-    "7. शासन व्यवस्था- महाजनपदों पर राजाओं, गण-संघो अथवा कई लोगों समूह का शासन था।",
-    "8. सर्वाधिक शक्तिशाली महाजनपद मगध- उपजाऊ भूमि लोहे की खदानें, नदियों द्वारा यातायात आवागमन, योग्य शासक।",
-    "9. मौर्य साम्राज्य की जानकारी के मुख्य स्रोत- मेगस्थनीज के विवरण, कौटिल्य द्वारा रचित अर्थशास्त्र, जैन, बौद्ध, पौराणिक ग्रंथ, अभिलेख, सिक्के आदि। (असोक के अभिलेख व स्तंभ प्रमुख)",
-    "10. मौर्य साम्राज्य का प्रशासन- पांच प्रमुख राजनीतिक केन्द्र राजधानी पाटलिपुत्र और चार प्रांत-तक्षशिला, उज्जयिनी, तोसलि और सुवर्णगिरी।",
-    "11. मेगस्थनीज़ द्वारा सैनिक गतिविधियों के संचालन हेतु एक समिति और छः उपसमितियों का उल्लेख। जिनके कार्य नौसेना का, यातायात और खान-पान का, पैदल सैनिको का, अश्वारोहियों का, रथारोहियों का तथा हाथियों का संचालन।",
-    "12. दक्षिण के राजा और सरदार- चोल, चेर और पाण्डय। इनके इतिहास के विषय में जानकारी के प्रमुख स्त्रोत-प्राचीन संगम ग्रंथ",
-    "13. उच्च स्थित प्राप्त करने के लिए राजाओं द्वारा देवी-देवताओं के साथ जुड़ना। (कुषाण) शासकों ने मूर्तियों के जरिए स्वयं को देवतुल्य प्रस्तुत किया।",
-    "14. चौथी शताब्दी ई. में गुप्त साम्राज्य का उदय। सामंतवाद का उदय संभवतः इसी काल से माना जाता है।",
-    "15. गुप्त कालीन इतिहास की जानकारी के साधन-अभिलेख, सिक्के और साहित्य, प्रशस्तियाँ, उदाहरण-हरिषेण की प्रयाग प्रशस्ति"
+    "1. A notable development in Indian epigraphy took place in the 1830s when James Prinsep, an officer of the East India Company, deciphered the Brahmi and Kharosthi scripts.",
+    "2. According to inscriptions and Buddhist texts, Asoka was one of the most famous rulers.",
+    "3. Chandragupta was the founder of the Mauryan dynasty. The Mauryan Empire was the first empire of India.",
+    "4. The sixth century BCE is regarded as an important turning point: the rise of early states and cities, the growing use of iron, the development of coinage, etc.",
+    "5. It also witnessed the growth of diverse systems of thought, including Buddhism and Jainism.",
+    "6. Mention of sixteen states known as Mahajanapadas: major Mahajanapadas included Vajji, Magadha, Koshala, Kuru, Panchala, Gandhara, and Avanti.",
+    "7. System of governance: Most Mahajanapadas were ruled by kings, while some, known as ganas or sanghas, were ruled by a group of people (oligarchies).",
+    "8. Most powerful Mahajanapada—Magadha: fertile land, iron mines, riverine communication and transport, and able rulers.",
+    "9. Main sources of information about the Mauryan Empire: the account of Megasthenes, the Arthashastra composed by Kautilya, Jain, Buddhist, and Puranic texts, inscriptions, coins, etc. (Asoka's inscriptions and pillars are foremost).",
+    "10. Administration of the Mauryan Empire: Five major political centres—the capital Pataliputra and four provincial centres: Taxila, Ujjayini, Tosali, and Suvarnagiri.",
+    "11. Megasthenes mentions a committee with six subcommittees for coordinating military activity: one looked after the navy, the second managed transport and provisions, the third was responsible for foot-soldiers, the fourth for cavalry, the fifth for chariots, and the sixth for elephants.",
+    "12. Chiefs and kings in the South: the Cholas, Cheras, and Pandyas. Major sources of information about their history: early Sangam texts.",
+    "13. Kings sought to claim high status by identifying with deities. The Kushana rulers projected themselves as godlike through statues.",
+    "14. Rise of the Gupta Empire in the fourth century CE. The rise of feudalism is probably traced to this period.",
+    "15. Sources for reconstructing Gupta history: inscriptions, coins, literature, and prashastis—for example, the Prayaga Prashasti composed by Harishena"
    ]
   },
   {
    "type": "text",
-   "text": "(समुद्रगुप्त) हेतु।"
+   "text": "in praise of (Samudragupta)."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "16. छठी शताब्दी ई. पूर्व से उपज बढ़ाने के लिए लोहे के फाल वाले हलों का प्रयोग।",
-    "17. द्वितीय शताब्दी के कई नगरों से छोटे दानात्मक अभिलेखों से विभिन्न व्यवसायों की जानकारी, जैसे धोबी, बुनकर, लिपिक,"
+    "16. From the sixth century BCE, the use of the iron-tipped ploughshare to increase agricultural production.",
+    "17. Short votive inscriptions from several towns of the second century provide information about various occupations, such as washermen, weavers, scribes,"
    ]
   },
   {
    "type": "text",
-   "text": "बढ़ई, कुम्हार, स्वर्णकार, लौहकार, धार्मिक गुरू, व्यापारी आदि।"
+   "text": "carpenters, potters, goldsmiths, blacksmiths, religious teachers, merchants, etc."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "18. उत्पादकों और व्यापारियों के संघ (श्रेणी) का उल्लेख मिलता है। श्रेणियाँ संभवत पहले कच्चे माल को खरीदती थी, फिर उनसे सामान तैयार कर बाज़ार में बेच देती थी।",
-    "19. छठी शताब्दी ई.पू. से उपमहाद्वीप में नदी मार्गों और भूमार्गो का जाल कई दिशाओं में फैला। अरब सागर से उ. अफ्रीका, पश्चिम एशिया तक और बंगाल की खाड़ी से चीन और दक्षिण पूर्व एशिया तक।",
-    "20. गुप्त काल के अंतिम समय सिक्कों में कमी आर्थिक गिरावट की ओर इशारा करती है।",
-    "21. अभिलेख साक्ष्य इतिहास के प्रमुख स्रोत। अभिलेख शास्त्रियों द्वारा अभिलेखों के अध्ययन से बीते काल की भाषा, राजा का नाम, तिथि, संदेश आदि की महत्त्वपूर्ण जानकारी प्राप्त।",
-    "22. प्रस्तर मूर्तियों सहित मौर्यकालीन समस्त पुरातत्व एक अद्भुत कला के प्रमाण थे। जो मौर्य साम्राज्य की पहचान माने जाते हैं।",
-    "23. कुषाण शासकों ने स्वयं को देवतुल्य प्रस्तुत किया। उन्होंने अपने नाम के आगे \"देवपुत्र\" उपाधि भी धारण की। संभवतः वे चीन के शासकों से प्रेरित थे, जो स्वयं को स्वर्गपुत्र कहते थे।",
-    "24. साधारण जनता द्वारा राजाओं के बारे में दिए विचारों का वर्णन जातक तथा पंचतंत्र जैसे ग्रंथों में। इनकी भाषा पाली।",
-    "25. तमिल संगम साहित्य में ग्रामीण समाज में विभिन्नताओं का उल्लेख। वर्गों की यह विभन्नता भूमि के स्वामित्व, भ्रम और नयी प्रौद्योगिकी के उपयोग पर आधारित।",
-    "26. छठी शताब्दी में व्यापार का माध्यम सिक्का, सोने के सिक्के सर्वप्रथम प्रथम शताब्दी ई. में कुषाण शासको द्वारा जारी।",
-    "27. ईसवी के आरंभिक शताब्दियों के अभिलेखों में भूमिदान का उल्लेख। भूमिदान साधारण तौर पर धार्मिक संस्थाओं और ब्राह्मणों को दिये गए थे।",
-    "28. महिलाओं का सम्पत्ति पर स्वंतत्र अधिकार नही था किन्तु प्रभावती गुप्त भूमि की स्वामी थी और उन्हे भूमिदान भी किया। संभवतः क्योंकि वे एक रानी थी।",
-    "29. भूमिदान का प्रभाव-दुर्बल होता राजनीतिक प्रभुत्व।",
-    "30. अभिलेखिक साक्ष्यों की सीमाएं - हल्के ढंग से उत्कीर्ण किये गए शब्दों का पढ़ पाना मुश्किल, समय के साथ इनका हल्का पड़ जाना तथा नष्ट हो जाना, वास्तविक अर्थ न निकाल पाना, लिखने वाले की प्राथमिकताएँ।"
+    "18. Mention is found of guilds (shrenis) of craft producers and merchants. These guilds probably procured raw materials first, then produced goods from them and marketed them in the market.",
+    "19. From the sixth century BCE, land and river routes criss-crossed the subcontinent and extended in various directions—across the Arabian Sea to North Africa and West Asia, and across the Bay of Bengal to China and Southeast Asia.",
+    "20. The decline in the number of coins towards the end of the Gupta period points towards an economic decline.",
+    "21. Inscriptional evidence is a major source of history. Through the study of inscriptions, epigraphists obtain important information about the language of the past, the name of the king, dates, messages, etc.",
+    "22. All Mauryan archaeological remains, including stone sculptures, were examples of spectacular art that are regarded as hallmarks of the Mauryan Empire.",
+    "23. The Kushana rulers projected themselves as godlike. They also adopted the title \"Devaputra\" before their names. They were possibly inspired by Chinese rulers who called themselves \"sons of heaven\".",
+    "24. The views of ordinary people about kings are recorded in texts such as the Jatakas and the Panchatantra. Their language is Pali.",
+    "25. Tamil Sangam literature mentions differences within rural society. These distinctions among social categories were based on differential access to land, labour, and the use of new technologies.",
+    "26. In the sixth century, coins served as a medium of exchange; gold coins were first issued in the first century CE by the Kushana rulers.",
+    "27. Inscriptions from the early centuries of the Common Era record grants of land. Land grants were generally made to religious institutions and Brahmanas.",
+    "28. Women did not have independent access to property, yet Prabhavati Gupta owned land and also made land grants, possibly because she was a queen.",
+    "29. Impact of land grants: Weakening political authority.",
+    "30. Limitations of inscriptional evidence: Faintly engraved letters are difficult to read; fading and damage over time; difficulty in ascertaining the exact meaning; and the priorities of the person who commissioned them."
    ]
   },
   {
    "type": "text",
-   "text": "महत्वपूर्ण बिन्दु हड़प्पा सभ्यता के बाद लगभग 1500 वर्षो के दौरान उपमहाद्वीप के विभिन्न भागों में कई प्रकार के विकास हुए जैसे - ऋग्वेद का लेखन कार्य कृषक बस्तियों का उदय अंतिम संस्कार के नये तरीके, नगरों का उदय आदि। ऐतिहासिक स्त्रोत अभिलेख, ग्रंथ, सिक्के, चित्र आदि। शोक के अभिलेख -ब्राह्मी तथा खरोष्ठी लिपियों में लिखे गए है। छठी शताब्दी में ई० पू० को एक महत्वपूर्ण परिवर्तन काल माना जाता है। इसको राज्यों, नगरों लोहे के प्रयोग और सिक्कों के विकास से जोड़ा गया है इस समय बौद्ध -जैन धर्म तथा अन्य दार्शनिक विचारधाराओं का विकास हुआ। बौद्ध -जैन धर्मों के ग्रंथो में सोलह महाजनपदों का उल्लेख मिलता है। मुख्य है -वज्जि, मगध, कौशल, कुरू, पांचाल, गांधार और अवंति जैसे आदि।"
+   "text": "Important Points: During the 1,500 years following the end of the Harappan Civilisation, there were several developments in different parts of the subcontinent, such as the composition of the Rigveda, the emergence of agricultural settlements, new modes of disposal of the dead, the rise of towns, etc. Historical sources: inscriptions, texts, coins, visual material, etc. Asoka's inscriptions are written in the Brahmi and Kharosthi scripts. The sixth century BCE is regarded as an important turning point. It is associated with early states, cities, the use of iron, and the development of coinage; during this period, Buddhism, Jainism, and other philosophical systems developed. Early Buddhist and Jain texts mention sixteen Mahajanapadas. The major ones include Vajji, Magadha, Koshala, Kuru, Panchala, Gandhara, and Avanti."
   },
   {
    "type": "icons",
@@ -85,19 +85,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "(लगभग 600 ई. पू."
+     "label": "(c. 600 BCE"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

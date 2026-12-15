@@ -1,231 +1,231 @@
 {
- "title": "पाठ 2. लोकतंत्र क्या - लोकतंत्र क्यों",
- "subtitle": "LOKTANTRIK RAJNITI I · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2. What is Democracy? Why Democracy?",
+ "subtitle": "DEMOCRATIC POLITICS I (CIVICS) · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न: एक लोकतान्त्रिक सरकार की मुख्य विशेषताएँ लिखिए |"
+   "text": "Question: Write the main features of a democratic government."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 2. लोकतंत्र क्या - लोकतंत्र क्यों",
+   "caption": "Chapter 2. What is Democracy? Why Democracy?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: एक लोकतान्त्रिक सरकार की मुख्य विशेषताएँ निम्नलिखित है |"
+   "text": "Answer: The main features of a democratic government are as follows:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) ऐसी सरकारें जनता द्वारा निष्पक्ष एवं स्वतंत्र चुनाव द्वारा चुनी हुई होती है |",
-    "(ii) लोकतांत्रिक सरकार जनता और संविधान के प्रति जबाबदेह होती है |",
-    "(iii) लोगों द्वारा चुने गए सदस्य ही देश के शासन की बागडोर संभालते हैं और वे सारे प्रमुख फैसले संविधान के अनुरूप ही लेते है |"
+    "(i) Such governments are elected by the people through free and fair elections.",
+    "(ii) A democratic government is accountable to the people and the Constitution.",
+    "(iii) Representatives elected by the people hold the reins of governance of the country and take all major decisions in accordance with the Constitution."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतंत्र की क्या विशेषताएँ हैं?"
+   "text": "Question: What are the features of democracy?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतंत्र की विशेषताएँ निम्न है |"
+   "text": "Answer: The features of democracy are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) लोकतंत्र में निष्पक्ष एवं स्वतंत्र रूप से चुनाव होते है जिसमें जनता अपने प्रतिनिधि को चुनती है |",
-    "(ii) चुनाव द्वारा लोग जब चाहे मौजूदा शासकों को बदल सकते है |",
-    "(iii) इसमें सभी नागरिकों को सार्वभौमिक व्यस्क मताधिकार प्राप्त होता है |",
-    "(iv) इसमें सरकार कानून या संविधान के द्वारा चलाया जाता है |"
+    "(i) In a democracy, free and fair elections are held in which the public elects its representatives.",
+    "(ii) Through elections, people can change the existing rulers whenever they want.",
+    "(iii) In it, all citizens have universal adult franchise.",
+    "(iv) In it, the government is run according to law or the Constitution."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: संविधान संशोधन से आपका क्या तात्पर्य है?"
+   "text": "Question: What do you mean by constitutional amendment?"
   },
   {
    "type": "text",
-   "text": "उत्तर: समय-समय पर जो संविधान में परिवर्तन लाया जाता है, उसे ही संविधान संशोधन कहते है |"
+   "text": "Answer: The changes made to the Constitution from time to time are called constitutional amendments."
   },
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतंत्र की परिभाषा लिखिए |"
+   "text": "Question: Write the definition of democracy."
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतंत्र वह शासन प्रणाली है जिसमें जिसमैं शासकों का चुनाव लोग कार्ट है |"
+   "text": "Answer: Democracy is a form of government in which the rulers are elected by the people."
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतंत्र के वे तीन मूल्य बताइए जिस पर कोई भी लोकतंत्र टिका हुआ है?"
+   "text": "Question: Name the three values of democracy on which any democracy rests."
   },
   {
    "type": "heading",
-   "text": "अथवा",
+   "text": "OR",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "लोकतंत्र के तीन मूल्य कौन-कौन से हैं?"
+   "text": "Which are the three values of democracy?"
   },
   {
    "type": "text",
-   "text": "उत्तर: स्वतंत्रता, समानता और न्याय |"
+   "text": "Answer: Liberty, equality and justice."
   },
   {
    "type": "text",
-   "text": "प्रश्न: अलोकतांत्रिक सरकार का कोई दो उदाहरण दीजिए |"
+   "text": "Question: Give any two examples of non-democratic government."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) राजतन्त्र",
-    "(ii) सैनिक शासन"
+    "(i) Monarchy",
+    "(ii) Military rule"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतंत्र की विशेषताएँ लिखिए |"
+   "text": "Question: Write the features of democracy."
   },
   {
    "type": "heading",
-   "text": "( अथवा )",
+   "text": "(Or)",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हमें लोकतंत्र की आवश्यकता क्यों हैं?"
+   "text": "Why do we need democracy?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतंत्र की निम्नलिखित विशेषताएँ हैं:"
+   "text": "Answer: The features of democracy are as follows:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) इसमें जनता शासकों का चुनाव करती हैं |",
-    "(ii) लोकतंत्र में चुनाव सार्वभौमिक व्यस्क मताधिकार के आधार पर किया जाता है |",
-    "(iii) लोकतंत्र में अंतिम निर्णय लेने की शक्ति लोगों द्वारा चुने हुए प्रतिनिधियों के पास होता है |",
-    "(iv) लोकतंत्र मैं निष्पक्ष और स्वतंत्र चुनाव होते हैं जिसमें सत्ता में बैठे लोगों के लिए जीत-हार का समान अवसर मिलता है |",
-    "(v) लोकतंत्र में सभी वोटों का समान मूल्य होता है |",
-    "(vi) लोकतंत्र में एक लोकतान्त्रिक सरकार संवैधानिक कानूनों और नागरिक अधिकारों द्वारा खिंची गई लक्ष्मण रेखाओं के भीतर ही काम करती है |"
+    "(i) In it, the people elect the rulers.",
+    "(ii) In a democracy, elections are held on the basis of universal adult franchise.",
+    "(iii) In a democracy, the final decision-making power rests with those elected by the people.",
+    "(iv) In a democracy, free and fair elections are held where those currently in power have a fair chance of losing or winning.",
+    "(v) In a democracy, each vote has equal value.",
+    "(vi) In a democracy, a democratic government rules within limits set by constitutional law and citizens' rights."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतान्त्रिक शासन प्रणाली दुसरे शासन प्रणालियों से बेहतर है कैसे?"
+   "text": "Question: How is a democratic system of government better than other systems of government?"
   },
   {
    "type": "heading",
-   "text": "अथवा",
+   "text": "OR",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतान्त्रिक शासन प्रणाली की वे कौन सी बातें है जो उसे दुसरे शासन प्रणालियों से बेहतर बनाती है?"
+   "text": "Question: What are the things about a democratic system of government that make it better than other systems of government?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतान्च्रिक शासन प्रणाली निम्न कारणों से बेहतर शासन प्रणाली है |"
+   "text": "Answer: A democratic system of government is a better system of government for the following reasons:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) लोकतंत्र मूल्यों पर आधारित शासन प्रणाली है जिसमें सभी को स्वतंत्रता, समानता और न्याय मिलता है |",
-    "(ii) लोकतंत्र में जनता अपना शासक खुद चुनती है |",
-    "(iii) लोकतंत्र में शासन संविधान के आधार पर किया जाता है |",
-    "(iv) लोकतंत्र मैं विचार भिन्नता को प्रकट करने के अवसर मिलते हैं |",
-    "(v) इसमें नागरिक अधिकार सुरक्षित रहते हैं |",
-    "(vi) इसमें क्रांति का भय नहीं होता क्योंकि क्रांति करने वाली जनता अपना सरकार खुद चुनती है |"
+    "(i) Democracy is a system of government based on values in which everyone gets liberty, equality and justice.",
+    "(ii) In a democracy, the people elect their ruler themselves.",
+    "(iii) In a democracy, governance is carried out on the basis of the Constitution.",
+    "(iv) In a democracy, there are opportunities to express differences of opinion.",
+    "(v) In it, citizens' rights remain protected.",
+    "(vi) In it, there is no fear of revolution because the people who would revolt elect their government themselves."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतान्त्रिक और अलोकतांत्रिक सरकार में अंतर लिखिए |"
+   "text": "Question: Write the difference between a democratic and a non-democratic government."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "लोकतान्त्रिक सरकार अलोकतांत्रिक सरकार",
+   "text": "Democratic Government   Non-Democratic Government",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. लोकतान्त्रिक सरकार जनता द्वारा चुनी होती है |",
-    "2. लोकलाल्तिक सरकार संविधान और कानून के दायरे में. रहकर लोकलाल्तिक करता है |",
-    "3. यह जनता के अधिकारों की रक्षा करती है |",
-    "4. यह चुनाव प्रक्रिया में भाग लेती है |",
-    "5. उदाहरण: लोकतंत्र,",
-    "1. यह सरकार जनता द्वारा चुनी नहीं होती है |",
-    "2. यह सरकार संविधान के अनुरूप कार्य नहीं करते हैं |",
-    "3. जनता के अधिकारों का दमन करती है |",
-    "4. यह चुनाव प्रक्रिया में भाग नहीं लेती है |",
-    "5. उदाहरण: राजतन्त्र, तानाशाही और सैनिक शासन"
+    "1. A democratic government is elected by the people.",
+    "2. A democratic government functions within the limits of the Constitution and law.",
+    "3. It protects the rights of the people.",
+    "4. It participates in the election process.",
+    "5. Example: Democracy",
+    "1. This government is not elected by the people.",
+    "2. This government does not function according to the Constitution.",
+    "3. It suppresses the rights of the people.",
+    "4. It does not participate in the election process.",
+    "5. Example: Monarchy, dictatorship and military rule"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: लोकतंत्र में प्रत्येक नागरिक को कौन-कौन से अधिकार प्राप्त है?"
+   "text": "Question: Which rights does every citizen have in a democracy?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतंत्र में प्रत्येक नागरिक को निम्न अधिकार प्राप्त है |"
+   "text": "Answer: In a democracy, every citizen has the following rights:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) प्रत्येक नागरिक अपना सरकार खुद चुन सकता है |",
-    "(ii) वह किसी भी संस्था का सदस्य बन सकता है, गठन कर सकता है या उसे छोड़ सकता है |",
-    "(iii) वह सरकार की आलोचना कर सकता है या विरोधी दल में शामिल हो सकता है |",
-    "(iv) वह चुनाव के दौरान किसी भी पार्टी को अपना वोट दे सकता है चाहे वह सत्ता पक्ष हो या विरोधी दल हो |",
-    "(v) वह किसी भी दल में शामिल हो चुनाव लड़ सकता है या निर्दलीय चुनाव भी लड़ सकता है |"
+    "(i) Every citizen can elect their own government.",
+    "(ii) They can become a member of, form, or leave any organisation.",
+    "(iii) They can criticise the government or join an opposition party.",
+    "(iv) During elections, they can vote for any party, whether it is the ruling party or the opposition party.",
+    "(v) They can join any party and contest elections, or even contest elections as an independent candidate."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: एक लोकतान्त्रिक सरकार के सामने कौन-कौन सी चुनौतियाँ हैं?"
+   "text": "Question: What are the challenges before a democratic government?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) बेरोजगारी की समस्या",
-    "(ii) महंगाई की समस्या",
-    "(iii) अशिक्षा की समस्या",
-    "(iv) जातपात की समस्या"
+    "(i) Problem of unemployment",
+    "(ii) Problem of inflation",
+    "(iii) Problem of illiteracy",
+    "(iv) Problem of casteism"
    ]
   },
   {
@@ -234,19 +234,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_2",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_3",
-     "label": "अथवा"
+     "label": "OR"
     },
     {
      "icon": "ic_4",
-     "label": "( अथवा )"
+     "label": "(Or)"
     }
    ]
   }

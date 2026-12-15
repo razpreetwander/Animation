@@ -1,114 +1,114 @@
 {
- "title": "[खण्ड-2] पाठ - 3 भारतीय लोकतंत्र की कहानियाँ",
+ "title": "[Section-2] Chapter - 3 Stories of Indian Democracy",
  "subtitle": "SOCIAL CHANGE IN INDIA · GRADE 12 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्यबिन्दु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. लोकतंत्र- जनता का, जनता के द्वारा, जनता के लिए शासन लोकतन्त्र है। इसकी दो प्रकार है- प्रत्यक्ष लोकतंत्र:- इसमें सभी नागरिक, बिना किसी चयनित या मनोनीत पदाधिकारी की मध्यस्था के सार्वजनिक निर्णयों में स्वयं भाग लेते हैं। उदाहरणार्थ- एक सामुदायिक संगठन या आदिवासी परिषद्‌, किसी श्रमिक संघ की स्थानीय इकाई। प्रत्येक लोकतंत्र छोटे समूह में व्यवसायिक है जहाँ पूरी जनता निर्णय में सम्मिलित होती है तथा बीच में कोई प्रतिनिधी न हो। जैसे- आदिवासी परिषद्‌: श्रमिक संघ आदि। प्रतिनिधिक लोकतंत्र:- प्रतिनिधि लोकतंत्र विशाल व जटिल समुदाय में अपनाया जाता है। सार्वजनिक हित की दृष्टि से राजनीतिक निर्णय लेना, कानून बनाना व लागू करना आदि के लिए नागरिक स्वयं अपने प्रतिनिधि चुनते है। हमारे देश में प्रतिनिधिक लोकतंत्र है। सहभागी लोकतंत्र- यह ऐसा लोकतंत्र है जिसमें किसी समूह व समुदाय के सभी लोक एक साथ मिलकर कोई बड़ा निर्णय लेते हैं। विकेंद्रीकृत लोकतंत्र- जमीनी लोकतंत्र के एक उदाहरण के रूप में पंचायती राज व्यवस्था जो एक विकद्रीकरण की तरफ एक महत्वपूर्ण कदम है।",
-    "2. भारतीय संविधान के ंद्रीय मूल्यः- संपूर्ण-प्रभुत्व-संपन्न, समाजवादी, पंथनिरपेक्ष, लोकतंत्रात्मक गणराज्य, न्याय, स्वतंत्रता, समता, बंधुता आदि। लोकतांत्रिक मूल्य केवल परिश्चमी की देन नही है बल्कि महाकाव्य, कृतियाँ व विविध लोक कथाएँ संवादों परिचर्चाओं ओर अंतर्विरोधी स्थितियों से भरी पड़ी है। जैसे-महाभारत महाकाव्य।"
+    "1. Democracy - Governance of the people, by the people, and for the people is democracy. It has two types: Direct democracy: Here all citizens participate directly in public decision-making without the mediation of elected or nominated officials. Example - A community organization or tribal council, local unit of a trade union. Direct democracy is functional in small groups where the entire public participates in decisions without intermediate representatives. Representative democracy: Representative democracy is adopted in large and complex communities. Citizens choose their own representatives to make political decisions, formulate and implement laws for public welfare. Our country has a representative democracy. Participatory democracy - A democracy where all people in a group or community make major decisions together. Decentralized democracy - Panchayati Raj system as an example of grassroots democracy is an important step toward decentralization.",
+    "2. Core Values of the Indian Constitution: Sovereign, socialist, secular, democratic republic, justice, liberty, equality, fraternity, etc. Democratic values are not merely a gift of the West; epics, literary works, and diverse folktales are full of dialogues, discussions, and contradictory situations, such as the epic Mahabharata."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "[खण्ड-2] पाठ - 3 भारतीय लोकतंत्र की कहानियाँ",
+   "caption": "[Section-2] Chapter - 3 Stories of Indian Democracy",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "3. हित प्रतिस्पर्धी संविधान और सामाजिक परिवर्तन",
+   "text": "3. Interest Competition, Constitution, and Social Change",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हितों की प्रस्पिर्धा हमेशा किसी स्पष्ट वर्ग-विभाजन को ही प्रतिबिंबित नहीं करती। किसी कारखाने को बंद करवाने का कारण यह होता है कि उससे निकलने वाला विषैला कचरा आसपास के लोगों के स्वास्थ्य के लिए हानिकारक होता है। इस प्रकार बहुत सी चीजों की समाप्ति के कारण लोग बेराजगार हो जाएगें। कानून-कानून का सार इसकी शक्ति है कानून इसलिए कानून है क्योंकि इससे बल प्रयोग अथवा अनुपालन के संरचण, के माध्यमों का प्रयोग होता है।"
+   "text": "Competition of interests does not always reflect a clear class division. The reason for closing down a factory is often that toxic waste emitted from it is harmful to the health of nearby residents. Thus, due to the closure of many things, people may become unemployed. Law - The essence of law is its power; law is law because it involves the use of force or compliance enforcement structures."
   },
   {
    "type": "text",
-   "text": "न्याय- न्याय कासार निष्पक्षता है, कानून में कोई भी प्रणाली अधिकारियों के संस्तरण के माध्यम से ही कार्यरत होती है। संविधान- संविधान भारत का मूल मानदंड है। यह ऐसा दस्तावेज है जिससे किसी राष्ट्र के सिद्धान्तों का निर्माण होता है। ऐस प्रमुख मानदंड जिनसे नियम ओर अधिकारी संचालित होते है संविधान कहलाता हे। अन्य सभी कानून, संविधान द्वारा नियत कार्य प्रणाली के अंतर्गत बनते है। ये कानून संविधान द्वारा अधिकारियों द्वारा बनाए व लागू किए जोते है।"
+   "text": "Justice - The essence of justice is fairness; any system in law operates through a hierarchy of authorities. Constitution - The constitution is India's fundamental norm. It is a document from which a nation's principles are formed. Major norms by which rules and authorities are governed are called the constitution. All other laws are made under the framework prescribed by the constitution. These laws are made and implemented by authorities appointed by the constitution."
   },
   {
    "type": "text",
-   "text": "कोई वाद-विवाद होने पर संविधान द्वारा अधिकार प्राप्त न्यायालयों के संस्तरण द्वारा कानून की व्याख्या होती है। 'उच्चतम न्यायालय' सर्वोच्च है और वहीं संविधान का सबसे अंतिम व्याख्याकर्ता भी है।"
+   "text": "In case of any dispute, laws are interpreted through the hierarchy of courts empowered by the constitution. The 'Supreme Court' is supreme and is the ultimate interpreter of the constitution."
   },
   {
    "type": "heading",
-   "text": "4. पंचायती राज",
+   "text": "4. Panchayati Raj",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "पंचायती राज का शाब्दिक अनुवाद होता है 'पाँच व्यक्तियों द्वारा शासन'। इसका अर्थ गाँव एवं अन्य जमीनी पर लचीले लोकतंत्र क्रियाशीलता है। i. डा. अम्बेडकर ने तक दिया कि स्थानीय कुलीन ओर उच्च जातीय लोग सुरक्षित परिधि से इस प्रकार घिरे हुए है कि स्थानीय स्वाशासन का मतलब होगा भारतीय समाज के पद्दलित लोगों का निरंतर शोषण। निसंदेह उच्च जातियाँ जनसंख्या के इस भाग को चुपकर देगी। ii. महात्मा गाँधी: स्थानीय सरकार की अवधारणा गाँधी जी को भी लोकप्रिय थी। वे प्रत्येक ग्राम को स्वयं में आत्मनिर्भर और पर्याप्त इकाई मानते थे स्वयं अपने को निर्देशित करे। ग्राम स्वराज्य को वे आदर्श मानते थे। और चाहते थे कि स्वतंत्रता के बाद भी गाँवों में यही शासन चलता रहे।"
+   "text": "Panchayati Raj literally translates to 'rule by five persons'. It signifies the functioning of flexible democracy at the village and grassroots levels. i. Dr. Ambedkar argued that local elites and upper-caste people are surrounded by a protected periphery such that local self-government would mean the continuous exploitation of the down-trodden people of Indian society. Undoubtedly, upper castes would silence this section of the population. ii. Mahatma Gandhi: The concept of local government was popular with Gandhi. He considered every village to be a self-reliant and sufficient unit governing itself. He considered Gram Swaraj an ideal and wanted this governance to continue in villages even after independence."
   },
   {
    "type": "heading",
-   "text": "73वां और 74वां संविधान संशोधन 1992",
+   "text": "73rd and 74th Constitutional Amendments, 1992",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "ग्रामीण व नगरीय दोनों ही क्षेत्रों के स्थाई निकायों के सभी चयनित पदों में महिलाओं को एक तिहाई आरक्षण दिया। इनमें से 17 प्रतिशत सीटें अनुसूचित जाति व अनुसूचित जनजाति की महिलाओं के लिए आरक्षित है। यह संशोधन इसलिए महत्वपूर्ण है क्योंकि इसके अंतर्गत पहली बार निर्वाचित निकायों में महिलाओं को शामिल किया। जिससे उन्हें निर्णय लेने की शक्ति मिली।"
+   "text": "Provided one-third reservation for women in all elected posts of local bodies in both rural and urban areas. Of these, 17 percent of seats are reserved for Scheduled Caste and Scheduled Tribe women. This amendment is significant because for the first time women were included in elected bodies, giving them decision-making power."
   },
   {
    "type": "text",
-   "text": "73 वें संशोधन के तुरत बाद 1993–1994 के चुनाव में 800,000 महिलाएं एक साथ राजनीतिक प्रक्रियाओं से जुड़ी वास्तव में महिलाओं को मानवाधिकार देने वाला यह एक बड़ा कदम था। स्थानीय स्वशासन के लिए त्रिस्तरीय पंचायती राज प्रणाली का प्रावधान करने वाला संवैधानिक संशोधन पूरे देश में 1992-93 से लागू है। पचायती राज व्यवस्था का त्रिस्तरीय व्यवस्था जिला स्तर पर जिला परिषद्‌ -+ खण्ड स्तर पर पंचायत समिति ->ग्राम स्तर पर गग्रम पचायत"
+   "text": "Immediately following the 73rd Amendment, in the 1993-1994 elections, 800,000 women joined political processes simultaneously; truly this was a major step granting human rights to women. The constitutional amendment providing a three-tier Panchayati Raj system for local self-government has been in force across the country since 1992-93. Three-tier Panchayati Raj system: District level Zilla Parishad -> Block level Panchayat Samiti -> Village level Gram Panchayat."
   },
   {
    "type": "heading",
-   "text": "पंचायतों की शक्तियाँ और उत्तरदायित्व",
+   "text": "Powers and Responsibilities of Panchayats",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "पंचायतों को निम्नलिखित शक्तियाँ व उत्तरदायित्व प्राप्त हैं",
+   "text": "Panchayats have the following powers and responsibilities:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "आर्थिक विकास के लिए योजनाएँ एवं कार्यक्रम म बनाना सामाजिक न्याय को प्रोत्साहित करना शुल्क, यात्री कर, जुर्माना, अन्य कर आदि लगाना व एकत्र करना। सरकारी उत्तरदायित्वों के हस्तांतरण में सहयोग करना। जन्म और मृत्यु के आंकड़े रखना। शमशानों एवं कब्रिस्तानों का रखरखाव। पशुओं के तालाब पर नियंत्रण। परिवार नियोजन का प्रचार करना।"
+   "text": "Formulating plans and programs for economic development, promoting social justice, levying and collecting taxes, passenger taxes, fines, and other taxes. Assisting in the transfer of government responsibilities. Maintaining birth and death records. Maintenance of cremation and burial grounds. Control over cattle ponds. Propagating family planning."
   },
   {
    "type": "text",
-   "text": "एकीकृत ग्रामीण विकास कार्यक्रम, म, एकीकृत बाल विकास योजना आदि को संचालित करना। पंचायत की आय के मुख्य स्त्रोतः संपत्ति, व्यवसाय, पशु, वाहन आदि पर लगाए गए कर, चुगी, भू-राजस्व आदि पंचायतों की आय के मुख्य स्रोत है। जिला पंचायत द्वारा प्राप्त अनुदान पंचायत के संसाधनों में वृद्धि करते हैं पंचायतों के लिए यह अनिवार्य है कि वे अपने कार्यलय के बाहर बोर्ड लगाएं। जिसमें प्राप्त वित्तीय सहायता के उपयोग से संबंधित आँकड़े लिखे हों।"
+   "text": "Running Integrated Rural Development Programme, Integrated Child Development Scheme, etc. Main sources of income of Panchayats: Taxes levied on property, profession, cattle, vehicles, octroi, land revenue, etc., are main sources of income. Grants received from District Panchayat increase Panchayat resources. It is mandatory for Panchayats to display a board outside their office detailing statistics related to the utilization of financial assistance received."
   },
   {
    "type": "heading",
-   "text": "न्याय पचायत",
+   "text": "Nyaya Panchayat",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "कुछ राज्यों में न्याय पंचायत की स्थापना की गई है। कुछ छोटे-मोटे दीवानी और आपराधिक मामलों की सुनवाई का अधिकार इनके पास होता है। ये जुर्माना लगा तो सकते हैं। लेकिन कोई सजा नहीं दे सकते। ये ग्रामीण न्यायालय प्रायः कुछ पक्षों के आपसी विवादों में समझौता कराने में सफल होते हैं। विशेष रूप से ये तब प्रभावशाली होते है, जब किसी पुरूष द्वारा दहेज के लिए स्त्री प्रताड़ित किया जाए या उसके विरूद्ध हिसात्मक कार्यवाही की जाए।"
+   "text": "Nyaya Panchayats have been established in some states. They have the power to hear minor civil and criminal cases. They can impose fines but cannot award imprisonment. These rural courts are often successful in settling mutual disputes between parties. They are especially effective when a woman is harassed for dowry or subjected to violent action."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "5. जनजाति क्षेतों मे पंचायती राज- गारो, खासी, जयन्तिया आदिवासीओं की सैंकड़ो साल पुरानी राजनैतिक संस्कृति रही है। ये ग्राम तथा राज्य स्तर पर बड़ी कुशलता से कार्य करती थी, प्रत्येक वंश की अपनी एक परिषद होती थी जिसे दरबार कुर कहा जाता था, जो उस वंश के मुखिया के दिशा निर्देशन में कार्य करता था। आदिवासी क्षेत्रों की प्रारंभिक स्तर के लोकतांत्रिक कार्यों को अपनी समृद्ध परंपरा रही है। जैसे-मेघालय की आदिवासी जातियों की सैकड़ो साल पुरानी राजनीतिक संस्थाएँ रही है। ये राजनीतिक संस्थाएँ उतनी सुविकसित थी कि ग्राम, वंश और राज्य के स्तर पर कुशलता से कार्य करती थी। जैसे खासियों की पांरपरिक अपनी परिषद होती थी जिसे दरबार कुर कहा जाता था।",
-    "6. लोकतन्त्रीकरण और समानता - हमारे देश मे जाति, समुदाय और लिंग आधारित असमानता रही है। ऐसे समाज मे लोकतन्त्र आसान नही है। प्रभावशाली व्यक्ति ही ग्राम सभा का संचालन करते रहे है। बहुसंख्यक लोग देखते भर रह जाते है। ये लोग बहुमत को अनदेखा कर विकासात्मक कार्यों का तथा सहायता राशि बांटने का फैसला कर लेते है।",
-    "7. वन पचायत- अधिकांश कार्य महिलाएँ करती है। वन पंचायत की औरते पौधशालाएँ बनाकर छोटे पौधों का पालन-पोषण करती है। वन पंचायत के सदस्य आसपास के जंगलों की अवैध कटाई से सुरक्षा भी करती है।",
-    "8. राजनीतिक दल- राजनीतिक दल एक ऐसा संगठन होता है। जो सत्ता हथियाने और सत्ता का उपयोग कुछ विशिष्ट कार्यों को सम्पन्न करने के उद्देश्य से स्थापित करता है। लोकतांत्रिक प्रणाली में विभिन्न समूहों के हित राजनीतिक दलों द्वारा ही प्रतिनिधित्व प्राप्त करते हैं। जो उनके मुद्दों को उठाते हैं। एक राजनीतिक दल को निर्वाचन प्रक्रिया द्वारा सरकार पर न्याय पूर्ण नियन्त्रण करने वाला संगठन है जो सत्ता को हथियाने तथा सत्ता का उपयोग कुछ विशिष्ट कार्यों को पूरा करने का उद्देश्य रखता है। लोकतन्त्र प्रणाली में विभिन्न समूहों के हित राजनीतिक दलो द्वारा ही प्रतिनिधित्व प्राप्त करते है। जब किसी समूह को उसका हित पूरा होता"
+    "5. Panchayati Raj in Tribal Areas - Garo, Khasi, and Jaintia tribes have a political culture hundreds of years old. They functioned very efficiently at village and state levels; every clan had its own council called Durbar Kur, functioning under the guidance of the clan chief. Tribal areas have a rich tradition of early-level democratic functions, such as the centuries-old political institutions of Meghalaya's tribal groups. These political institutions were so well developed that they functioned efficiently at the village, clan, and state levels, such as the Khasi traditional council known as Durbar Kur.",
+    "6. Democratization and Equality - Our country has had caste, community, and gender-based inequality. Democracy is not easy in such a society. Influential people continue to run Gram Sabhas while the majority watches. They ignore the majority and make decisions on developmental works and allocation of aid.",
+    "7. Forest Panchayat - Women perform most of the work. Forest Panchayat women nurture saplings by setting up nurseries. Forest Panchayat members also protect surrounding forests from illegal felling.",
+    "8. Political Parties - A political party is an organization established with the objective of capturing power and utilizing power to accomplish specific tasks. In a democratic system, the interests of various groups receive representation through political parties that raise their issues. A political party is an organization with a fair check on the government through the electoral process, aiming to capture power and use it to accomplish specific tasks. In a democratic system, interests of various groups are represented by political parties. When a group feels its interests are not being met,"
    ]
   },
   {
    "type": "text",
-   "text": "दिखाई नही देता तो वह अलग दल बना लेता है तथा दवाब समूह बना कर अपनी बात मनवाने की कोशिश करते है।"
+   "text": "it forms a separate party and tries to make its voice heard by forming pressure groups."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "9. हित समूह- यह ऐसे समूह हैं जो सरकार से अपनी बात मनवाने की कोशिश करते है। हित समूह राजनीतिक क्षेत्र में कुछ निश्चित हितों को पूरा करने के लिए बनाए जाते हैं। ये प्राथमिक रूप से वैधानिक अंगों के सदस्यों का समर्थन प्राप्त करने के लिए बनाए जाते है।",
-    "10. दबाव समूह:- जब किसी समूह को लगता है कि उसके हित की बात नहीं की जा रही है तो वे अलग दल बना लेते है जिसे दबाव समूह कहते हैं।"
+    "9. Interest Groups - These are groups that try to get their demands accepted by the government. Interest groups are formed to pursue certain specific interests in the political sphere. They are primarily formed to gain support from members of legislative bodies.",
+    "10. Pressure Groups - When a group feels its interests are not being addressed, it forms a separate entity called a pressure group."
    ]
   },
   {
@@ -117,19 +117,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्यबिन्दु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "हित प्रतिस्पर्धी"
+     "label": "Interest competition"
     },
     {
      "icon": "ic_3",
-     "label": "पंचायती राज"
+     "label": "Panchayati Raj"
     },
     {
      "icon": "ic_4",
-     "label": "वां और 74वां संव"
+     "label": "73rd and 74th Ammendments"
     }
    ]
   }

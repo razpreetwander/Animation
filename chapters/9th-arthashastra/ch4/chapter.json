@@ -1,63 +1,63 @@
 {
- "title": "पाठ 4. भारत में खाद्य सुरक्षा",
- "subtitle": "ARTHASHASTRA · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4. Food Security in India",
+ "subtitle": "ECONOMICS · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिंदु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न: गरीब को खाध सुरक्षा देने के लिए सरकार ने क्या उपाय किए है? सरकार की ओर से शुरू कि गई किन्ही दो योजनाओ को ल्रिखें |"
+   "text": "Q. What measures has the government taken to provide food security to the poor? Write any two schemes launched by the government."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 4. भारत में खाद्य सुरक्षा",
+   "caption": "Chapter 4. Food Security in India",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) संशोधित सार्वजानिक वितरण प्रणाल्ली:- इस प्रणाली का आरंभ 1992 में देश के 1700 ब्लाको में किया गया | इसका लक्ष्य दूर दराज के और सभी पिछडो क्षेत्रो में में सार्वजानिक वितरण प्रणाली का लाभ पहुँचने | जून 1997 में सभी क्षेत्रो में गरीब कि लक्षित करने के लिए सिध्दान्त अपनाने के लिए लक्षित सार्वजानिक वितरण प्रणात्री प्रांरभ कि गई |",
-    "(ii) अंत्योदय अन्न योजना:- यहब योजना गरीब में भी सर्व्जधिक गरीब के लिए शुरू कि गई | इस योजना का संचालन सार्वजानिक वितरण प्रणाली के वर्तमान नेटवर्क से जोड़ दिया गया | इस योजना के अर्तगत निर्धनों को 35 किलोग्राम ख्धान्न मिलता है |"
+    "(i) Revamped Public Distribution System (RPDS): This system was introduced in 1992 in 1,700 blocks in the country. The target was to provide the benefits of PDS to remote and backward areas. From June 1997, in a renewed attempt, Targeted Public Distribution System (TPDS) was introduced to adopt the principle of targeting the 'poor in all areas'.",
+    "(ii) Antyodaya Anna Yojana (AAY): This scheme was launched for the 'poorest of the poor'. The operation of this scheme was linked with the existing network of the PDS. Under this scheme, 35 kilograms of foodgrains are made available to each eligible family."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत में खाघ सुरक्षा कैसे सुनिश्चित की जाती है?"
+   "text": "Q. How is food security ensured in India?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: भारत में खाघ सुरक्षा का सुनिशिचत बफर स्टॉक और सार्वजानिक वितरण प्रणाल्ली दवारा किया जाता है |"
+   "text": "Ans. Food security in India is ensured through Buffer Stock and the Public Distribution System (PDS)."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कौन लोग खाघ असुरक्षा से अधिक ग्रस्त हो सकते है?"
+   "text": "Q. Which people are more prone to food insecurity?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भूमिहीन लोग, परम्परागत कारीगर, परम्परागत सेवाएँ प्रदात करने वाले जैसे – नाई, बढ़ई, धोबी आदि लोग खाघ असुरक्षा से अधिक ग्रस्त हो सकते है |"
+   "text": "Ans. Landless people, traditional artisans, providers of traditional services such as barbers, carpenters, washermen, etc., are more prone to food insecurity."
   },
   {
    "type": "text",
-   "text": "प्रश्न: क्या आप मानते है कि हरित क्रांति ने भारत को खाद्याननों में आत्म निर्भर बना दिया है कैसे?"
+   "text": "Q. Do you believe that green revolution has made India self-sufficient in food grains? How?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: हाँ, हरित क्रांति ने भारत को खाघानों में आत्म निर्भर बना दिया है, क्योंकि हरित क्रांति के बाद गेहूँ तथा चावल के उत्पाद मैं इतनी अधिक वृद्धि हुई है कि हमें अब दुसरो देशो से गेहूँ आदि खाघानों का आयत नहीं करना पड़ता |"
+   "text": "Ans. Yes, the Green Revolution has made India self-sufficient in food grains, because after the Green Revolution, the production of wheat and rice increased so much that we no longer have to import food grains like wheat from other countries."
   },
   {
    "type": "text",
-   "text": "प्रश्न: आपदा खाद्य आपूर्ति को कैसे प्रभावित करती है?"
+   "text": "Q. How is food supply affected during a calamity?"
   },
   {
    "type": "heading",
@@ -66,177 +66,177 @@
   },
   {
    "type": "text",
-   "text": "प्रश्न: विपदा में खाद्य सुरक्षा कैसे प्रभावित करती है?"
+   "text": "Q. How is food security affected during a calamity?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: प्राकृतिक आपदा में खाघ सुरक्षा मीमं प्रकार से प्रभावित होता है:-"
+   "text": "Ans. During a natural calamity, food security is affected in the following ways:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) खाघाननो की कुल उत्पादन कम को जाता है |",
-    "(ii) प्रभावित क्षेत्र में खाघान्न में कमी हो जाती है |",
-    "(iii) किमतो में वृद्धि हो जाती है |",
-    "(iv) यदि आपदा लंबे समय तक रहता है तो भुखमरी कि स्थिति उत्पन्न हो सकते है |"
+    "(i) Total production of foodgrains decreases.",
+    "(ii) It creates a shortage of food in the affected areas.",
+    "(iii) Due to shortage of food, the prices go up.",
+    "(iv) If such calamity happens in a very wide spread area or is stretched over a longer time period, it may cause a situation of starvation."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: मौसमी भुखमरी तथा दीर्धकालिक भुखमरी में अंतर स्पष्ट कीजिए?"
+   "text": "Q. Differentiate between seasonal hunger and chronic hunger."
   },
   {
    "type": "text",
-   "text": "उत्तरः:"
+   "text": "Answer:"
   },
   {
    "type": "heading",
-   "text": "मौसमी भुखमरी",
+   "text": "Seasonal hunger",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) यह कृषि उत्पादन में आई गिरावट से उत्पन्न होता है |",
-    "(ii) पुरे साल काम न मिलने से उत्पन्न होता है |",
-    "(iii) बाढ़, सुखा जैसे आपदाओ से उत्पन्न होता है |"
+    "(i) It arises from a decline in agricultural production.",
+    "(ii) It arises due to not getting work throughout the year.",
+    "(iii) It arises from calamities like floods and droughts."
    ]
   },
   {
    "type": "heading",
-   "text": "दीर्धकालिक भुखमरी",
+   "text": "Chronic hunger",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) हमेशा से कम आय हो तो उस प्रकार कि भुखमरी लगातार बने रहते हैं |",
-    "(ii) वे खाघान्न खरीद ने असमर्थ होता है |",
-    "(iii) ऐसी भुखमरी अपयार्प्त खुराख से उत्पन्न होता है |"
+    "(i) If income is persistently low, this type of hunger persists continuously.",
+    "(ii) They are unable to buy foodgrains.",
+    "(iii) Such hunger is a consequence of diets persistently inadequate in terms of quantity and/or quality."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भुखमरी से आप क्या समझते है?"
+   "text": "Q. What do you understand by starvation?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: भुखमरी एक ऐसी स्थिति है जिसमे खाघाननो का संकट उत्पन्न हो जाने के कारण प्राणी भूख से मरने लगने है |"
+   "text": "Ans. Starvation is a situation in which living beings begin to die of hunger due to a food crisis."
   },
   {
    "type": "text",
-   "text": "प्रश्न: बफर स्टॉक क्या है? सरकार इसे क्यों बनाती है?"
+   "text": "Q. What is buffer stock? Why does the government create it?"
   },
   {
    "type": "text",
-   "text": "उत्तर: बफर स्टॉक अनाजो का वह स्टॉक है जिसका सृजन किसानो से अनाज खरीद कर करती है | सरकार खाघ सुरक्षा को सुनिश्चित करने के लिए बफर स्टॉक बनाती है तथा सामान के गरीब वर्गों में बाजार मूल्य से कम कीमत पर अनाज वितरण वितरण करने के लिए |"
+   "text": "Ans. Buffer stock is the stock of foodgrains procured by the government from farmers. The government creates buffer stock to ensure food security and to distribute foodgrains in the deficit areas and among the poorer strata of society at a price lower than the market price."
   },
   {
    "type": "text",
-   "text": "प्रश्न: न्यूतम समर्थित मूल्य साप क्या समझते है?"
+   "text": "Q. What do you understand by Minimum Support Price?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: सरकार दुवारा किसनो को उनकी फसलो के लिए पहली ही से इम्ते धोषित कर दी जाती है | इस धोषित मूल्य को न्यूनतम समर्थित मूल्य कहते है |"
+   "text": "Ans. The farmers are paid a pre-announced price for their crops by the government. This declared price is called Minimum Support Price (MSP)."
   },
   {
    "type": "text",
-   "text": "प्रश्न: निर्गत कीमत क्या है? स्पष्ट करे?"
+   "text": "Q. What is Issue Price? Explain."
   },
   {
    "type": "def",
-   "term": "उतर",
-   "text": "समाज के गरीब वर्गों में बाजार कीमत सेकाम मूल्य पर वितरण किया जाता है | इस कीमत को निर्गम कीमत कहते है |",
+   "term": "Answer",
+   "text": "Foodgrains are distributed among the poorer strata of society at a price lower than the market price. This price is known as Issue Price.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न: खाद्य और संबंधित वस्तुओं को उपलब्ध कराने में सहकारी समितियों कि भूमिका वर्णन करे?"
+   "text": "Q. Describe the role of cooperatives in providing food and related items."
   },
   {
    "type": "def",
-   "term": "उतर",
-   "text": "खाघ और संबंधित वस्तुओं को उपलब्ध कराने में सहकारी समितियों कि भूमिका निम्न है:-",
+   "term": "Answer",
+   "text": "The role of cooperatives in providing food and related items is as follows:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) सहकारी समितियाँ निर्धन लोगो को खाघ्न्न की बिक्री के लिए कम कीमत वाली दुकाने होलती है |",
-    "(ii) समज के विभिन्‍न वर्गों के लिए खाघ सुरक्षा सुनिश्चित करती अहि |",
-    "(iii) अनाज बैकों कि स्थापना के लिए गैर- सरकारी सगठनों के नेटवर्क में सहायता करती है |",
-    "(iv) ये सरकारी दुवारा नियंत्रित मूल्य पर खाघ ( दूध और सब्जी ) उपलब्ध कराती है | जैसे- मदर डेयरी तथा सफल ि आ |"
+    "(i) The cooperatives set up shops to sell low-priced goods to poor people.",
+    "(ii) They ensure food security for different sections of society.",
+    "(iii) They facilitate a network of NGOs for setting up grain banks in different regions.",
+    "(iv) They provide food items (milk and vegetables) at controlled rates decided by the government, such as Mother Dairy and Safal, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: राशन कि दुकानों के संचालन में क्या समस्याएँ है?"
+   "text": "Q. What are the problems of the functioning of ration shops?"
   },
   {
    "type": "text",
-   "text": "उत्तर: राशन कि दुकानों के संचालन में निम्न समस्याएँ है:-"
+   "text": "Ans. The following are the problems in the functioning of ration shops:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) राशन की दुकानों को प्रत्येंक लेन देन का लेखा जोखा रखना पड़ता है |",
-    "(ii) राशन कि दुकानों पर उपभोक्ताओं का हर बात ख्याल रखना पड़ता है |",
-    "(iii) राशन की दुकानों उपभोक्ता की शिकायत की पुष्टि होने पर लाइसेंसे रद्द भी हो सकता है |"
+    "(i) Ration shops have to maintain records of every transaction.",
+    "(ii) Ration shops have to take care of every aspect regarding consumers.",
+    "(iii) The licence of ration shops can also be cancelled if a consumer's complaint is confirmed."
    ]
   },
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न: गरीब को खाध सुरक्षा देने के लिए सरकार ने क्या उपाय किए है? सरकार की ओर से शुरू कि गई किन्ही दो योजनाओ को ल्रिखें |"
+   "text": "Q. What measures has the government taken to provide food security to the poor? Write any two schemes launched by the government."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) संशोधित सार्वजानिक वितरण प्रणात्ली:- इस प्रणाली का आरंभ 1992 में देश के 1700 ब्लाको में किया गया | इसका लक्ष्य दूर दराज के और सभी पिछडो क्षेत्रो में में सार्वजानिक वितरण प्रणाली का लाभ पहुँचने | जून 1997 में सभी क्षेत्र मैं गरीब कि लक्षित करने के लिए सिध्दान्त अपनाने के लिए लक्षित सार्वजानिक वितरण प्रणाली प्रांभ कि गई |",
-    "(ii) अंत्योदय अन्न योजना:- यहब योजना गरीब में भी सर्व्जधिक गरीब के लिए शुरू कि गई | इस योजना का संचालन सार्वजानिक वितरण प्रणाली के वर्तमान नेटवर्क से जोड़ दिया गया | इस योजना के अर्तगत निर्धनों को 35 किलोग्राम ख्धान्न मिलता है |"
+    "(i) Revamped Public Distribution System (RPDS): This system was introduced in 1992 in 1,700 blocks in the country. The target was to provide the benefits of PDS to remote and backward areas. From June 1997, Targeted Public Distribution System (TPDS) was introduced to adopt the principle of targeting the 'poor in all areas'.",
+    "(ii) Antyodaya Anna Yojana (AAY): This scheme was launched for the 'poorest of the poor'. The operation of this scheme was linked with the existing network of the PDS. Under this scheme, 35 kilograms of foodgrains are made available to each eligible family."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत में खाघ सुरक्षा कैसे सुनिश्चित की जाती है?"
+   "text": "Q. How is food security ensured in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत में खाघ सुरक्षा का सुनिशिचत बफर स्टॉक और सार्वजानिक वितरण प्रणात्नी दूवारा किया जाता है |"
+   "text": "Ans. Food security in India is ensured through Buffer Stock and the Public Distribution System (PDS)."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कौन लोग खाघ असुरक्षा से अधिक ग्रस्त हो सकते है?"
+   "text": "Q. Which people are more prone to food insecurity?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भूमिहीन लोग, परम्परागत कारीगर, परम्परागत सेवाएँ प्रदात करने वाले जैसे – नाई, बढ़ई, धोबी आदि लोग खाघ असुरक्षा से अधिक ग्रस्त हो सकते है |"
+   "text": "Ans. Landless people, traditional artisans, providers of traditional services such as barbers, carpenters, washermen, etc., are more prone to food insecurity."
   },
   {
    "type": "text",
-   "text": "प्रश्न: क्या आप मानते है कि हरित क्रांति ने भारत को खाद्याननों में आत्म निर्भर बना दिया है कैसे?"
+   "text": "Q. Do you believe that green revolution has made India self-sufficient in food grains? How?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: हाँ, हरित क्रांति ने भारत को खाघानों में आत्म निर्भर बना दिया है, क्योंकि हरित क्रांति के बाद गेहूँ तथा चावल के उत्पाद में इतनी अधिक वृद्धि हुई है कि हमें अब दुसरो देशो से गेहूँ आदि खाघानों का आयत नहीं करना पड़ता |"
+   "text": "Ans. Yes, the Green Revolution has made India self-sufficient in food grains, because after the Green Revolution, the production of wheat and rice increased so much that we no longer have to import food grains like wheat from other countries."
   },
   {
    "type": "text",
-   "text": "प्रश्न: आपदा खाद्य आपूर्ति को कैसे प्रभावित करती है?"
+   "text": "Q. How is food supply affected during a calamity?"
   },
   {
    "type": "heading",
@@ -245,127 +245,127 @@
   },
   {
    "type": "text",
-   "text": "प्रश्न: विपदा में खाद्य सुरक्षा कैसे प्रभावित करती है?"
+   "text": "Q. How is food security affected during a calamity?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: प्राकृतिक आपदा में खाघ सुरक्षा मीमं प्रकार से प्रभावित होता है:-"
+   "text": "Ans. During a natural calamity, food security is affected in the following ways:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) खाघाननो की कुल उत्पादन कम को जाता है |",
-    "(ii) प्रभावित क्षेत्र में खाघान्न में कमी हो जाती है |",
-    "(iii) किमतो में वृद्धि हो जाती है |",
-    "(iv) यदि आपदा लंबे समय तक रहता है तो भुखमरी कि स्थिति उत्पन्न हो सकते है |"
+    "(i) Total production of foodgrains decreases.",
+    "(ii) It creates a shortage of food in the affected areas.",
+    "(iii) Due to shortage of food, the prices go up.",
+    "(iv) If such calamity happens in a very wide spread area or is stretched over a longer time period, it may cause a situation of starvation."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: मौसमी भुखमरी तथा दीर्धकालिक भुखमरी में अंतर स्पष्ट कीजिए?"
+   "text": "Q. Differentiate between seasonal hunger and chronic hunger."
   },
   {
    "type": "text",
-   "text": "उत्तरः:"
+   "text": "Answer:"
   },
   {
    "type": "heading",
-   "text": "मौसमी भुखमरी",
+   "text": "Seasonal hunger",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) यह कृषि उत्पादन में आई गिरावट से उत्पन्न होता है |",
-    "(ii) पुरे साल काम न मिलने से उत्पन्न होता है |",
-    "(iii) बाढ़, सुखा जैसे आपदाओ से उत्पन्न होता है |"
+    "(i) It arises from a decline in agricultural production.",
+    "(ii) It arises due to not getting work throughout the year.",
+    "(iii) It arises from calamities like floods and droughts."
    ]
   },
   {
    "type": "heading",
-   "text": "दीर्धकालिक भुखमरी",
+   "text": "Chronic hunger",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) हमेशा से कम आय हो तो उस प्रकार कि भुखमरी लगातार बने रहते हैं |",
-    "(ii) वे खाघान्न खरीद ने असमर्थ होता है |",
-    "(iii) ऐसी भुखमरी अपयार्प्त खुराख से उत्पन्न होता है |"
+    "(i) If income is persistently low, this type of hunger persists continuously.",
+    "(ii) They are unable to buy foodgrains.",
+    "(iii) Such hunger is a consequence of diets persistently inadequate in terms of quantity and/or quality."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भुखमरी से आप क्या समझते है?"
+   "text": "Q. What do you understand by starvation?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: भुखमरी एक ऐसी स्थिति है जिसमे खाघाननो का संकट उत्पन्न हो जाने के कारण प्राणी भूख से मरने लगने है |"
+   "text": "Ans. Starvation is a situation in which living beings begin to die of hunger due to a food crisis."
   },
   {
    "type": "text",
-   "text": "प्रश्न: बफर स्टॉक क्या है? सरकार इसे क्यों बनाती है?"
+   "text": "Q. What is buffer stock? Why does the government create it?"
   },
   {
    "type": "text",
-   "text": "उत्तर: बफर स्टॉक अनाजो का वह स्टॉक है जिसका सृजन किसानो से अनाज खरीद कर करती है | सरकार खाघ सुरक्षा को सुनिश्चित करने के लिए बफर स्टॉक बनाती है तथा सामान के गरीब वर्गों में बाजार मूल्य से कम कीमत पर अनाज वितरण वितरण करने के लिए |"
+   "text": "Ans. Buffer stock is the stock of foodgrains procured by the government from farmers. The government creates buffer stock to ensure food security and to distribute foodgrains in the deficit areas and among the poorer strata of society at a price lower than the market price."
   },
   {
    "type": "text",
-   "text": "प्रश्न: न्यूतम समर्थित मूल्य साप क्या समझते है?"
+   "text": "Q. What do you understand by Minimum Support Price?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: सरकार दुवारा किसनो को उनकी फसलो के लिए पहली ही से इम्ते धोषित कर दी जाती है | इस धोषित मूल्य को न्यूनतम समर्थित मूल्य कहते है |"
+   "text": "Ans. The farmers are paid a pre-announced price for their crops by the government. This declared price is called Minimum Support Price (MSP)."
   },
   {
    "type": "text",
-   "text": "प्रश्न: निर्गत कीमत क्या है? स्पष्ट करे?"
+   "text": "Q. What is Issue Price? Explain."
   },
   {
    "type": "def",
-   "term": "उतर",
-   "text": "समाज के गरीब वर्गों में बाजार कीमत सेकाम मूल्य पर वितरण किया जाता है | इस कीमत को निर्गम कीमत कहते है |",
+   "term": "Answer",
+   "text": "Foodgrains are distributed among the poorer strata of society at a price lower than the market price. This price is known as Issue Price.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न: खाद्य और संबंधित वस्तुओं को उपलब्ध कराने में सहकारी समितियों कि भूमिका वर्णन करे?"
+   "text": "Q. Describe the role of cooperatives in providing food and related items."
   },
   {
    "type": "def",
-   "term": "उतर",
-   "text": "खाघ और संबंधित वस्तुओं को उपलब्ध कराने में सहकारी समितियों कि भूमिका निम्न है:-",
+   "term": "Answer",
+   "text": "The role of cooperatives in providing food and related items is as follows:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) सहकारी समितियाँ निर्धन लोगो को खाघ्न्न की बिक्री के लिए कम कीमत वाली दुकाने होलती है |",
-    "(ii) समज के विभिन्‍न वर्गों के लिए खाघ सुरक्षा सुनिश्चित करती अहि |",
-    "(iii) अनाज बैकों कि स्थापना के लिए गैर- सरकारी सगठनों के नेटवर्क में सहायता करती है |",
-    "(iv) ये सरकारी दुवारा नियंत्रित मूल्य पर खाघ ( दूध और सब्जी ) उपलब्ध कराती है | जैसे- मदर डेयरी तथा सफल ि आ |"
+    "(i) The cooperatives set up shops to sell low-priced goods to poor people.",
+    "(ii) They ensure food security for different sections of society.",
+    "(iii) They facilitate a network of NGOs for setting up grain banks in different regions.",
+    "(iv) They provide food items (milk and vegetables) at controlled rates decided by the government, such as Mother Dairy and Safal, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: राशन कि दुकानों के संचालन में क्या समस्याएँ है?"
+   "text": "Q. What are the problems of the functioning of ration shops?"
   },
   {
    "type": "text",
-   "text": "उत्तर: राशन कि दुकानों के संचालन में निम्न समस्याएँ है:-"
+   "text": "Ans. The following are the problems in the functioning of ration shops:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) राशन की दुकानों को प्रत्येंक लेन देन का लेखा जोखा रखना पड़ता है |",
-    "(ii) राशन कि दुकानों पर उपभोक्ताओं का हर बात ख्याल रखना पड़ता है |",
-    "(iii) राशन की दुकानों उपभोक्ता की शिकायत की पुष्टि होने पर लाइसेंसे रद्द भी हो सकता है |"
+    "(i) Ration shops have to maintain records of every transaction.",
+    "(ii) Ration shops have to take care of every aspect regarding consumers.",
+    "(iii) The licence of ration shops can also be cancelled if a consumer's complaint is confirmed."
    ]
   },
   {
@@ -374,19 +374,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "मौसमी भुखमरी"
+     "label": "Seasonal hunger"
     },
     {
      "icon": "ic_3",
-     "label": "दीर्धकालिक"
+     "label": "Chronic"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     }
    ]
   }

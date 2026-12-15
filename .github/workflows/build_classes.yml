@@ -1,12 +1,13 @@
-name: Build Visual Notes by Class (7th-12th Matrix)
+name: Build English Visual Notes by Class (6th-12th Matrix)
 
 on:
   push:
     branches:
-      - notes
+      - notes-en
     paths:
-      - 'sources/build_class_trigger.txt'
+      - 'sources/build_en_trigger.txt'
       - '.github/workflows/build_classes.yml'
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -14,15 +15,15 @@ permissions:
 
 jobs:
   build-class:
-    name: Build Class ${{ matrix.cls }} Notes PDFs & ZIPs
+    name: Build Class ${{ matrix.cls }} EN Notes PDFs & ZIPs
     runs-on: ubuntu-latest
     strategy:
       fail-fast: false
-      max-parallel: 5
+      max-parallel: 7
       matrix:
-        cls: ['9th']
+        cls: ['6th', '7th', '8th', '9th', '10th', '11th', '12th']
     steps:
-      - name: Checkout notes branch
+      - name: Checkout notes-en branch
         uses: actions/checkout@v4
 
       - name: Setup Python 3.12
@@ -56,16 +57,16 @@ jobs:
           fi
           .venv/bin/playwright install-deps chromium
 
-      - name: Build Class ${{ matrix.cls }} Visual Notes PDFs, Contact Sheets & ZIPs
+      - name: Build Class ${{ matrix.cls }} EN Visual Notes PDFs, Contact Sheets & ZIPs
         run: |
           set -euo pipefail
           .venv/bin/python scripts/build_notes.py build --class "${{ matrix.cls }}" --workers 4 --manifest-out "outputs/manifest_${{ matrix.cls }}.txt"
           ls -lh outputs/
 
-      - name: Upload Class ${{ matrix.cls }} Artifact (PDFs + Sheets + Book ZIPs + Class All_Notes.zip)
+      - name: Upload Class ${{ matrix.cls }} EN Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: aceyourexaam-notes-${{ matrix.cls }}
+          name: aceyourexaam-notes-en-${{ matrix.cls }}
           path: |
             outputs/**/*.pdf
             outputs/**/*.sheet.jpg
@@ -74,36 +75,37 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-  publish-9th-release:
-    name: Publish Class 9th Public Direct ZIPs Release
+  publish-en-release:
+    name: Publish English 6th-12th Direct ZIPs Release
     needs: build-class
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout notes branch
+      - name: Checkout notes-en branch
         uses: actions/checkout@v4
 
-      - name: Download built aceyourexaam-notes-9th artifact
+      - name: Download all 7 Class EN Artifacts
         uses: actions/download-artifact@v4
         with:
-          name: aceyourexaam-notes-9th
           path: dl
 
-      - name: Publish direct public ZIPs to GitHub Release notes-class-9th
+      - name: Publish direct public EN ZIPs to GitHub Release notes-en-6-12
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
           mkdir -p release_zips
           find dl -type f -name '*.zip' -exec cp {} release_zips/ \;
+          ZIP_COUNT=$(find release_zips -maxdepth 1 -name '*.zip' | wc -l)
+          echo "Total EN release ZIPs: $ZIP_COUNT"
           ls -lh release_zips/
-          TAG="notes-class-9th"
+          TAG="notes-en-6-12"
           if gh release view "$TAG" -R "${{ github.repository }}" >/dev/null 2>&1; then
             gh release upload "$TAG" release_zips/*.zip --clobber -R "${{ github.repository }}"
           else
             gh release create "$TAG" release_zips/*.zip \
-              --target notes \
-              --title "AceYourExaam Visual Notes — Class 9th (Direct ZIPs)" \
-              --notes "Direct no-login public ZIP downloads for all 12 Class 9th NCERT books (121 chapters)." \
+              --target notes-en \
+              --title "AceYourExaam Visual Notes — English Medium Classes 6th-12th" \
+              --notes "Pure English Medium NCERT Visual Notes (Core Subjects: 43 books, 394 chapters, 7 Class Master ZIPs + 43 Book ZIPs)." \
               -R "${{ github.repository }}"
           fi
           gh release view "$TAG" -R "${{ github.repository }}" --json tagName,url,assets -q '.assets[] | "\(.name)\t\(.size)\t\(.url)"'

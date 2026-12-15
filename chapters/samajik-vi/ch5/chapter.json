@@ -1,5 +1,5 @@
 {
- "title": "पाठ-5 पंचायती राज",
+ "title": "Chapter-5 Panchayati Raj",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,50 +8,50 @@
    "blocks": [
     {
      "type": "def",
-     "term": "ग्राम सभा –",
-     "text": "ग्राम सभा एक पंचायत के क्षेत्र में रहने वाले सभी व्यस्क की सभा होती है। इस सभा में एक गांव या अधिक गांव भी हो सकते हैं कोई भी व्यक्ति जिसकी उम्र 18 वर्ष या इससे अधिक हो जिसे वोट देने का अधिकार प्राप्त हो और जिसका नाम गांव की मतदाता सूची में हो वह ग्राम सभा का सदस्य होता है।",
+     "term": "Gram Sabha –",
+     "text": "The Gram Sabha is a meeting of all adults who live in the area covered by a Panchayat. This could be only one village or a few villages. Anyone who is 18 years old or more, who has the right to vote and whose name is in the voter list of the village is a member of the Gram Sabha.",
      "color": "green"
     },
     {
      "type": "def",
-     "term": "ग्राम पंचायत –",
-     "text": "एक ग्राम पंचायत कई वार्ड छोटे क्षेत्र मैं बठी होती है प्रत्येक वार्ड अपना एक प्रतिनिधि चुनता है जो वार्ड पंच के नाम से जाना जाता है पंचायत क्षेत्र के लोग मिलकर सरपंच को चुनते हैं जो पंचायत का मुखिया होता है वार्ड पंच और सरपंच मिलकर ग्राम पंचायत का गठन 5 वर्ष के लिए करते हैं",
+     "term": "Gram Panchayat –",
+     "text": "Every village Panchayat is divided into wards, i.e. smaller areas. Each ward elects a representative who is known as the Ward Member (Panch). All the members of the Gram Sabha also elect a Sarpanch who is the Panchayat President. The Ward Panchs and the Sarpanch form the Gram Panchayat, which is elected for 5 years.",
      "color": "orange"
     },
     {
      "type": "def",
-     "term": "सचिव –",
-     "text": "ग्राम पंचायत का एक सचिव होता है यह ग्राम सभा में ग्राम पंचायत दोनों का सचिव होता है इसका चुनाव नहीं होता सरकार द्वारा नियुक्ती की जाती है इसका कार्य ग्राम सभा में ग्राम पंचायत की बैठक बुलाना और जो भी चर्चा एवं निर्णय हुआ हो उनका रिकॉर्ड रखना होता है।",
+     "term": "Secretary –",
+     "text": "The Gram Panchayat has a Secretary who is also the Secretary of the Gram Sabha. This person is not an elected person but is appointed by the government. The Secretary is responsible for calling the meeting of the Gram Sabha and Gram Panchayat and keeping a record of the proceedings.",
      "color": "blue"
     }
    ]
   },
   {
    "type": "def",
-   "term": "ग्राम पंचायत के कार्य –",
-   "text": "सड़कों, नालियों, स्कूल, भवनों, पानी के स्रोतों, और अन्य सार्वजनिक उपयोग के भवनों का निर्माण और रखरखाव, स्थानीय कर लगाना और इकट्टा करना गांव के लोगों को रोजगार देने संबंधित सरकारी योजना लागू करना",
+   "term": "The work of a Gram Panchayat –",
+   "text": "The construction and maintenance of water sources, roads, drainage, school buildings and other common property resources; levying and collecting local taxes; executing government schemes related to generating employment in the village.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "ग्राम पंचायत की आमदनी के स्रोत –",
-   "text": "घरों एवं बाजारों पर लगाए जाने वाले कर से मिलने वाली राशि विभिन्न सरकारी विभागों द्वारा चलाई गई योजनाओं की राशि जो जनपद एवं जिला पंचायत द्वारा आती है समुदाय के काम के लिए मिलने वाले दान।",
+   "term": "Sources of funds for the Panchayat –",
+   "text": "Collection of taxes on houses, market places etc.; government scheme funds received through various departments of the government – through the Janpad and Zila Panchayats; donations for community works.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "समितियां –",
-   "text": "ग्रामसभा काम करने के लिए समितियां बनाती है यह कुछ राज्यों में है इसके सदस्य होते हैं कुछ ग्राम सभा सदस्य और कुछ पंचायत के सदस्य, उदाहरण : निर्माण समिति",
+   "term": "Committees –",
+   "text": "The Gram Sabha forms committees to carry out work. This exists in some states. Its members include some members of the Gram Sabha and some from the Gram Panchayat, for example: construction committee.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "**ग्राम पंचायत ग्रामसभा के प्रति जवाबदेह होती है ।**"
+   "text": "**The Gram Panchayat is answerable to the Gram Sabha.**"
   },
   {
    "type": "def",
-   "term": "जिला पंचायत –",
-   "text": "जिला परिषद पंचायत समिति के ऊपर जिला पंचायत होती है यह जिले के स्तर पर विकास योजना बनाती है पंचायत समिति की मदद से यह पंचायतों में आवंटित राशि के विवरण की व्यवस्था करती है ।",
+   "term": "District Panchayat –",
+   "text": "Above the Panchayat Samiti is the District Panchayat or the Zila Parishad. The Zila Parishad actually makes developmental plans at the district level. With the help of Panchayat Samitis, it also regulates the money distribution among all the Gram Panchayats.",
    "color": "purple"
   },
   {
@@ -67,11 +67,11 @@
    "items": [
     {
      "icon": "village_sabha",
-     "label": "ग्राम सभा व पंचायत"
+     "label": "Gram Sabha & Panchayat"
     },
     {
      "icon": "secretary_book",
-     "label": "सचिव रिकॉर्ड"
+     "label": "Secretary Records"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "title": "(1) प्रत्येक चुम्बक के दो ध्रुव होते हैं-उत्तरी ध्रुव तथा दक्षिणी ध्रुव।",
+ "title": "(1) Every magnet has two poles—North pole and South pole.",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,381 +7,381 @@
    "type": "list",
    "color": "green",
    "items": [
-    "चुम्बक वह पदार्थ है जो लौह तथा लौह युक्त चीजों को अपनी तरफ आकर्षित करती है।"
+    "A magnet is a substance that attracts iron and iron-like objects towards itself."
    ]
   },
   {
    "type": "heading",
-   "text": "चुम्बक के गुण",
+   "text": "Properties of a Magnet",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(1) प्रत्येक चुम्बक के दो ध्रुव होते हैं-उत...",
+   "caption": "(1) Every magnet has two poles—North.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(2) समान ध्रुव एक-दूसरे को प्रतिकर्षित करते हैं।",
-    "(3) असमान ध्रुव एक-दूसरे को आकर्षित करते हैं।",
-    "(4) स्वतंत्र रूप से लटकाई हुई चुम्बक लगभग उत्तर-दक्षिण दिशा में रुकती है, उत्तरी ध्रुव उत्तर दिशा की और संकेत करते हुए।"
+    "(2) Like poles repel each other.",
+    "(3) Unlike poles attract each other.",
+    "(4) A freely suspended magnet aligns itself nearly in the north-south direction, with the north pole pointing towards the north direction."
    ]
   },
   {
    "type": "def",
-   "term": "चुम्बकीय क्षेत्र",
-   "text": "चुम्बक के चारों ओर का वह क्षेत्र जिसमें चुम्बक के बल का संसूचन किया जाता है।",
+   "term": "Magnetic Field",
+   "text": "The region surrounding a magnet, in which the force of the magnet can be detected, is said to have a magnetic field.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "SI मात्रक",
-   "text": "टेस्ला (Tesla) है। चुम्बकीय क्षेत्र में परिमाण व राशि दोनों होते हैं। चुम्बकीय क्षेत्र को दिक्सूचक की सहायता से समझया जा सकता है। दिक्सूचक की सूई स्वतंत्र लटकी हुई एक छड़ चुम्बक होती है।",
+   "term": "SI unit",
+   "text": "Tesla. Magnetic field is a quantity that has both direction and magnitude. A magnetic field can be understood with the help of a compass needle. A compass needle is a small bar magnet suspended freely.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "चुम्बकीय क्षेत्र रेखाओं के गुण",
-   "text": "क्षेत्रीय रेखाएं उत्तरी ध्रुव से प्रकट होती हैं तथा दक्षिणी ध्रुव पर विलीन हो जाती हैं।",
+   "term": "Properties of Magnetic Field Lines",
+   "text": "Field lines emerge from the north pole and merge at the south pole.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "क्षेत्र रेखाएं बंद वक्र होती हैं।",
-    "प्रबल चुम्बकीय क्षेत्र में रेखाएँ अपेक्षाकृत अधिक निकट होती हैं।",
-    "दो रेखाएँ कहीं भी एक-दूसरे को प्रतिच्छेद नहीं करतीं क्योंकि यदि वे प्रतिच्छेद करती हैं तो इसका अर्थ है कि एक बिंदु पर दो दिशाएँ जो संभव नहीं हैं।",
-    "चुम्बकीय क्षेत्र की प्रबलता को क्षेत्र रेखाओं की निकटता की कोटि द्वारा दर्शाया जाता है।"
+    "Field lines are closed curves.",
+    "Field lines are closer together in a strong magnetic field.",
+    "No two field-lines are found to cross each other because if they did, it would mean that at the point of intersection, the compass needle would point towards two directions, which is not possible.",
+    "The relative strength of the magnetic field is shown by the degree of closeness of the field lines."
    ]
   },
   {
    "type": "heading",
-   "text": "विद्युतधारा के चुबंकीय प्रभाव",
+   "text": "Magnetic Effects of Electric Current",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "छड़ चुम्बक का चुम्बकीय क्षेत्र",
+   "text": "Magnetic field of a bar magnet",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "हैंस क्रिश्चियन आॉर्स्टेड वह पहला व्यक्ति था जिसने पता लगाया था कि विद्युत धारा चुम्बकीय क्षेत्र उत्पन्न करती है। दक्षिण (दायाँ) हस्त अंगुष्ठ नियम : कल्पना कीजिए कि आप अपने दाहिने हाथ में विद्युत ध् ारावाही चालक को इस प्रकार पकड़े हुए हो कि आपका अंगूठा विद्युत धारा की ओर संकेत करता हो तो आपकी अगुलियाँ चालक के चारों ओर चुम्बकीय क्षेत्र की दिशा बताएँगी।"
+    "Hans Christian Oersted was the first person to discover that an electric current produces a magnetic field. Right-Hand Thumb Rule: Imagine that you are holding a current-carrying straight conductor in your right hand such that the thumb points towards the direction of current. Then your fingers will wrap around the conductor in the direction of the field lines of the magnetic field."
    ]
   },
   {
    "type": "heading",
-   "text": "सीधे चालक से विद्युत धारा प्रवाहित होने के कारण चुम्बकीय क्षेत्र",
+   "text": "Magnetic Field due to a Current through a Straight Conductor",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "चुम्बकीय क्षेत्र चालक के हर बिंदु पर सकेंद्री वृतों द्वारा दर्शाया जा सकता है।",
-    "चुम्बकीय क्षेत्र की दिशा दक्षिण हस्त अंगुष्ठ नियम या दिक्सूचक से दी जा सकती है।",
-    "चालक के नजदीक वाले वृत निकट-निकट होते हैं।",
-    "चुम्बकीय क्षेत्र α धारा की शक्ति।",
-    "चुम्बकीय क्षेत्र α चालक से दूरी"
+    "The magnetic field can be represented by concentric circles at every point on the conductor.",
+    "The direction of the magnetic field can be given by the Right-Hand Thumb Rule or a magnetic compass.",
+    "Circles near the conductor are closer together.",
+    "Magnetic field ∝ Strength of current.",
+    "Magnetic field ∝ 1 / Distance from the conductor."
    ]
   },
   {
    "type": "heading",
-   "text": "विद्युत धारावाही वृताकार पाश के कारण चुम्बकीय क्षेत्र",
+   "text": "Magnetic Field due to a Current through a Circular Loop",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "चुम्बकीय क्षेत्र प्रत्येक बिंदू पर संकेन्द्री वृत्तों द्वारा दर्शाया जा सकता है।",
-    "जब हम तार से दूर जाते हैं तो वृत निरंतर बड़े होते जाते हैं।",
-    "विद्युत धारावाही तार के प्रत्येक बिंदु से उत्पन्न चुम्बकीय क्षेत्र रेखाएँ पाश के केंद्र पर सरल रेखा जैसे प्रतीत होने लगती है।",
-    "पाश के अंदर चुम्बकीय क्षेत्र की दिशा एक समान होती है।"
+    "The magnetic field can be represented by concentric circles at every point.",
+    "As we move away from the wire, the circles become larger and larger.",
+    "The arcs of the magnetic field lines produced at every point of the current-carrying wire appear as straight lines by the time they reach the centre of the circular loop.",
+    "The direction of the magnetic field inside the loop is uniform."
    ]
   },
   {
    "type": "text",
-   "text": "विद्युत धारावाही वृत्ताकार पाश के चुम्बकीय क्षेत्र को प्रभावित करने वाले कारक :"
+   "text": "Factors Affecting the Magnetic Field of a Current-Carrying Circular Loop:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "चुम्बकीय क्षेत्र α चालक में से प्रभावित होने वाली धारा।",
-    "चुम्बकीय क्षेत्र α चालक से दूरी।",
-    "चुम्बकीय क्षेत्र कुंडली के फेरों की संख्या।",
-    "चुम्बकीय क्षेत्र संयोजित है। प्रत्येक फेरे का चुम्बकीय क्षेत्र दूसरे फेरे के चुम्बकीय क्षेत्र में संयोजित हो जाता है क्योंकि विद्युत धारा की दिशा हर वृत्ताकार फेरे में समान है।"
+    "Magnetic field ∝ Current flowing through the conductor.",
+    "Magnetic field ∝ 1 / Distance from the conductor.",
+    "Magnetic field ∝ Number of turns in the coil.",
+    "The magnetic field is additive. The magnetic field of each turn adds up to the magnetic field of the other turns because the current in each circular turn has the same direction."
    ]
   },
   {
    "type": "def",
-   "term": "परिनालिका",
-   "text": "पास-पास लिपटे विद्युत रोधी तांबे के तार की बेलन की आकृति की अनेक फेरों वाली कुंडली का परिनालिका कहते हैं।",
+   "term": "Solenoid",
+   "text": "A coil of many circular turns of insulated copper wire wrapped closely in the shape of a cylinder is called a solenoid.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "परिनालिका का चुम्बकीय क्षेत्र छड़ चुम्बक के जैसा होता है।"
+    "The magnetic field of a solenoid is similar to that of a bar magnet."
    ]
   },
   {
    "type": "heading",
-   "text": "विद्युतधारा के चुबंकीय प्रभाव",
+   "text": "Magnetic Effects of Electric Current",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "परिनालिका के अंदर चुम्बकीय क्षेत्र एक समान है तथा समांतर रेखाओं के द्वारा दर्शाया जाता है।"
+    "The magnetic field inside a solenoid is uniform and is represented by parallel straight lines."
    ]
   },
   {
    "type": "heading",
-   "text": "• चुम्बकीय क्षेत्र की दिशा",
+   "text": "• Direction of magnetic field",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "परिनालिका के बाहर - उत्तर से दक्षिण",
-    "परिनालिका के अंदर - दक्षिण से उत्तर",
-    "परिनालिका का उपयोग किसी चुम्बकीय पदार्थ जैसे नर्म लोहे को चुम्बक बनाने में किया जाता है।"
+    "Outside the solenoid - North to South",
+    "Inside the solenoid - South to North",
+    "A solenoid can be used to magnetise a piece of magnetic material, like soft iron."
    ]
   },
   {
    "type": "heading",
-   "text": "विद्युत चुम्बक",
+   "text": "Electromagnet",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "स्थायी चुम्बक 1- यह अस्थायी चुम्बक होता है अतः आसानी से चुम्बकत्व समाप्त हो सकता है। 1- आसानी से चुम्बकत्व समाप्त नहीं किया जा सकता।"
+   "text": "Permanent Magnet | 1- It is a temporary magnet, so its magnetism can be easily demagnetised. | 1- Magnetism cannot be easily demagnetised."
   },
   {
    "type": "text",
-   "text": "2- इसकी शक्ति बदली जा सकती है। 2- शक्ति निश्चित होती है। 3- ध्रुवीयता बदली जा सकती है। 3- ध्रुवीयता नहीं बदली जा सकती। 4- प्रायः अधिक शक्तिशाली होते हैं। 4- प्रायः कमजोर चुम्बक होते हैं।"
+   "text": "2- Its strength can be varied. | 2- Strength is fixed. 3- Polarity can be reversed. | 3- Polarity cannot be reversed. 4- Generally very strong magnets. | 4- Generally weak magnets."
   },
   {
    "type": "heading",
-   "text": "चुम्बकीय क्षेत्र में किसी विद्युत धारावाही चालक पर बल",
+   "text": "Force on a Current-Carrying Conductor in a Magnetic Field",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "आंदे्र मेरी ऐम्पियर ने प्रस्तुत किया कि चुम्बक भी किसी विद्युत धारावाही चालक पर परिमाण में समान परन्तु दिशा में विपरीत बल आरोपित करती है। चालक में विस्थापन उस समय मधिकतम होता है जब विद्युत धारा की दिशा चुम्बकीय क्षेत्र की दिशा के लम्बवत् होती है। विद्युत धारा की दिशा बदलने पर बल की दिशा भी बदल जाती है।"
+   "text": "Andre Marie Ampere suggested that the magnet must also exert an equal and opposite force on the current-carrying conductor. The displacement in the conductor is largest when the direction of current is at right angles to the direction of the magnetic field. Reversing the direction of current reverses the direction of the force."
   },
   {
    "type": "def",
-   "term": "फ्लेमिंग का वाम (बायां) हस्त नियम",
-   "text": "अपने हाथ की तर्जनी, मध्यमा तथा अंगूठे को इस प्रकार फैलाइए कि ये तीनों एक-दूसरे के परस्पर लम्बवत हों। यदि तर्जनी चुम्बकीय क्षेत्र की दिशा और मध्यमा चालक में प्रवाहित धारा की दिशा की ओर संकेत करती है तो अंगूठा चालक की गति की दिशा या बल की दिशा की ओर संकेत करेगा।",
+   "term": "Fleming's Left-Hand Rule",
+   "text": "Stretch the thumb, forefinger and middle finger of your left hand such that they are mutually perpendicular. If the first finger points in the direction of magnetic field and the second finger in the direction of current, then the thumb will point in the direction of motion or the force acting on the conductor.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "मानव शरीर के हृदय व मस्तिष्क में महत्वपूर्ण चुम्बकीय क्षेत्र होता है।"
+    "Significant magnetic fields are produced in the heart and brain of the human body."
    ]
   },
   {
    "type": "def",
    "term": "MRI",
-   "text": "(Megnetic Resonance Imaging) : चुम्बकीय अनुनाद प्रतिबिंबन का प्रयोग करके शरीर के भीतरी अंगों के प्रतिबिम्ब प्राप्त किए जा सकते हैं।",
+   "text": "Magnetic Resonance Imaging (MRI) is used to obtain images of internal parts of the body.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "गेल्वेनोमीटर : एक ऐसी युक्ति है जो परिपथ में विद्युत धारा की उपस्थिति संसूचित करता है। यह धारा की दिशा को भी संसूचित करता है।",
-    "वैद्युत चुम्बकीय प्रेरण : जब किसी चालक को परिवर्ती चुम्बकीय क्षेत्र में रखा जाता है तो चालक में विद्युत धारा प्रेरित होती है। यह धारा, प्रेरित विद्युत धारा कहलाती है तथा यह परिघटना वैद्युत चुम्बकीय प्रेरणा कहलाती है।"
+    "Galvanometer: An instrument that can detect the presence of a current in a circuit. It also detects the direction of the current.",
+    "Electromagnetic Induction: When a conductor is placed in a changing magnetic field, an electric current is induced in the conductor. This current is called induced current, and this phenomenon is called electromagnetic induction."
    ]
   },
   {
    "type": "heading",
-   "text": "क्रिया कलाप (1)",
+   "text": "Activity (1)",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) जब चुम्बक को कुंडली की तरफ लाया जाता है तो - गेल्वेनोमीटर में क्षणिक विक्षेप विद्युत धारा की उपस्थिति को इंगित करता है।",
-    "(2) जब चुम्बक को कुंडली के निकट स्थिर अवस्था में रखा जाता है तो कोई विक्षेप नहीं।",
-    "(3) जब चुम्बक को दूर ले जाया जाता है तो, गेल्वेनोमीटर में क्षणिक विक्षेप होता है। परन्तु पहले के विपरीत है।"
+    "(1) When the magnet is moved towards the coil, a momentary deflection in the galvanometer indicates the presence of electric current.",
+    "(2) When the magnet is held stationary near the coil, there is no deflection.",
+    "(3) When the magnet is moved away, there is a momentary deflection in the galvanometer, but in the opposite direction to the previous one."
    ]
   },
   {
    "type": "heading",
-   "text": "विद्युतधारा के चुबंकीय प्रभाव",
+   "text": "Magnetic Effects of Electric Current",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "क्रिया कलाप (2)",
+   "text": "Activity (2)",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "प्राथमिक कुंडली",
+   "text": "Primary coil",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "द्वितीयक कुंडली 1- स्विच आॉन किया जाता है गेल्वेनोमीटर में क्षणिक विक्षेप 2- स्थायी विद्युत धारा कोई विक्षेप नहीं। 3- सिवच आॉफ किया जाता है गेल्वेनोमीटर में क्षणिक विक्षेप परन्तु पहले के विपरीत दिशा में"
+   "text": "Secondary coil | 1- Switch is turned ON: Momentary deflection in galvanometer. 2- Steady current: No deflection. 3- Switch is turned OFF: Momentary deflection in galvanometer, but in the opposite direction."
   },
   {
    "type": "heading",
-   "text": "फ्लेमिंग दक्षिण (दायां) हस्त नियम",
+   "text": "Fleming's Right-Hand Rule",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अपने दाहिने हाथ की तर्जनी, मध्यमा तथा अंगूठे को इस प्रकार फैलाइए कि तीनों एक-दूसरे के लम्बवत हों। यदि तर्जनी चुम्बकीय क्षेत्र की दिशा तथा अंगूठा चालक की दिशा की गति की ओर संकेत करता है तो मध्यमा चालक में प्रेरित विद्युत धारा की दिशा दर्शाती है।"
+   "text": "Stretch the thumb, forefinger and middle finger of right hand so that they are perpendicular to each other. If the forefinger indicates the direction of the magnetic field and the thumb shows the direction of motion of conductor, then the middle finger will show the direction of induced current."
   },
   {
    "type": "def",
-   "term": "यह नियम",
-   "text": "(1) जनित्र (जनरेटर) की कार्य प्रणाली का सिद्धांत है।",
+   "term": "This rule",
+   "text": "(1) Forms the working principle of an electric generator.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(2) प्रेरित विद्युत धारा की दिशा ज्ञत करने के काम आता है। प्रत्यावर्ती धारा : जो विद्युत धारा समान समय अंतरालों के पश्चात अपनी दिशा परिवर्तित कर लेती है। भारत में विद्युत धारा हर 1"
+    "(2) Is used to find the direction of induced electric current. Alternating Current (AC): An electric current which changes its direction after equal intervals of time. In India, the AC changes direction after every 1/"
    ]
   },
   {
    "type": "text",
-   "text": "100 सेकंड के बाद अपनी दिशा उत्क्रमित कर लेती है।"
+   "text": "100 second."
   },
   {
    "type": "text",
-   "text": "समय अंतराल 1 1 1 100 100 50 = + = सेकंड आवृति = समय अतंराल = 1/ 50 = 50Hz"
+   "text": "Time period = 1/100 + 1/100 = 1/50 second; Frequency = 1 / Time period = 1 / (1/50) = 50 Hz."
   },
   {
    "type": "def",
-   "term": "लाभ",
-   "text": "प्रत्यावर्ती धारा को सुदूर स्थानों पर बिना अधिक ऊर्जा क्षय के प्रेषित किया जा सकता है।",
+   "term": "Advantages",
+   "text": "Alternating current can be transmitted over long distances without much loss of energy.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "हानि",
-   "text": "प्रत्यावर्ती धारा को संचित नहीं किया जा सकता।",
+   "term": "Disadvantage",
+   "text": "Alternating current cannot be stored.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "दिष्ट धारा",
+   "text": "Direct Current (DC)",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जो विद्युत धारा अपनी दिशा परिवर्तित नहीं करती, दिष्ट धारा कहलाती है।",
-    "दिष्ट धारा को संचित कर सकते हैं।",
-    "सुदूर स्थानों पर प्रेषित करने में ऊर्जा का क्षय ज्यादा होता है।"
+    "An electric current which does not change its direction is called direct current.",
+    "Direct current can be stored.",
+    "Transmission over long distances involves greater loss of energy."
    ]
   },
   {
    "type": "def",
-   "term": "स्रोत",
-   "text": "सेल, बेटरी, संग्रहक सेल।",
+   "term": "Sources",
+   "text": "Cell, battery, storage cell.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "घरेलू विद्युत परिपथ",
-   "text": "तीन प्रकार की तारें प्रयोग में लाई जाती हैं।",
+   "term": "Domestic Electric Circuits",
+   "text": "Three types of wires are used.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) विद्युन्मय तार (धनात्मक) लाल विद्युत रोधी आवरण",
-    "(2) उदासीन तार (ऋणात्मक) काला विद्युत रोधी आवरण",
-    "(3) भूसंपर्क तार - हरा विद्युत रोधी आवरण",
-    "भारत में विद्युन्मय तार तथा उदासीन तार के बीच 220 V का विभवांतर होता है।",
-    "खंभा → मुख्य आपूर्ति → फ्यूज → विद्युतमापी मीटर → वितरण वक्स → पृथक परिपथ"
+    "(1) Live wire (positive) – red insulation cover",
+    "(2) Neutral wire (negative) – black insulation cover",
+    "(3) Earth wire – green insulation cover",
+    "In India, the potential difference between the live wire and the neutral wire is 220 V.",
+    "Pole → Main supply → Electricity board's fuse → Electricity meter → Distribution box → Separate circuits"
    ]
   },
   {
    "type": "def",
-   "term": "भूसम्पर्क तार",
-   "text": "यदि साधित्र के धात्विक आवरण से विद्युत धारा का क्षरण होता है तो यह हमें विद्युत आघात से बचाता है। यह धारा के क्षरण के समय अल्प प्रतिरोध पथ प्रदान करता है।",
+   "term": "Earth wire",
+   "text": "If there is any leakage of current to the metallic body of the appliance, it protects us from severe electric shock. It provides a low-resistance conducting path for the current during leakage.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "लघुपथन",
-   "text": "(शॉर्ट सर्किट) : जब अकस्मात विद्युन्मय तार व उदासीन तार दोनों सीधे संपर्क में",
+   "term": "Short-circuiting",
+   "text": "Short-circuiting: When the live wire and the neutral wire come into direct contact abruptly,",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "आते हैं तो",
+   "text": "then",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "विद्युतधारा के चुबंकीय प्रभाव",
+   "text": "Magnetic Effects of Electric Current",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "परिपथ में प्रतिरोध कम हो जाता है।",
-    "अतिभारण हो सकता है।"
+    "the resistance in the circuit becomes very small.",
+    "Overloading may occur."
    ]
   },
   {
    "type": "def",
-   "term": "अतिभारण",
-   "text": "जब विद्युत तार की क्षमता से ज्यादा विद्युत धारा खींची जाती है तो यह अभिभारण पैदा करता है।",
+   "term": "Overloading",
+   "text": "When more current is drawn than the capacity of the electric wire, it causes overloading.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "कारण",
+   "text": "Reason",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. आपूर्ति वोल्टता में दुर्घटनावश होने वाली वृद्धि।",
-    "2. एक ही सॉकेट में बहुत से विद्युत साधित्रें को संयोजित करना।"
+    "1. Accidental hike in the supply voltage.",
+    "2. Connecting too many appliances to a single socket."
    ]
   },
   {
    "type": "heading",
-   "text": "सुरक्षा युक्तियाँ",
+   "text": "Safety Devices",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. विद्युत फ्यूज",
-    "2. भूसंपर्क तार",
-    "3. मिनिएचर सर्किट ब्रेकर (M. C. B.)"
+    "1. Electric fuse",
+    "2. Earth wire",
+    "3. Miniature Circuit Breaker (M.C.B.)"
    ]
   },
   {
@@ -390,19 +390,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "चुम्बक के गुण"
+     "label": "Properties of a Magnet"
     },
     {
      "icon": "ic_2",
-     "label": "विद्युतधारा के च"
+     "label": "Magnetic Effects of Electric Current"
     },
     {
      "icon": "ic_3",
-     "label": "छड़ चुम्बक का चु"
+     "label": "Magnetic Field of a Bar Magnet"
     },
     {
      "icon": "ic_4",
-     "label": "सीधे चालक से विद"
+     "label": "Magnetic Field due to a Straight Conductor"
     }
    ]
   }

@@ -1,176 +1,176 @@
 {
- "title": "पाठ - 10 मनोविज्ञान एवं खेल",
+ "title": "Chapter 10: Psychology and Sports",
  "subtitle": "PHYSICAL EDUCATION · GRADE 11 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "स्मरणीय बिन्दू",
+   "text": "Points to Remember",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "मनोविज्ञान",
-   "text": "मनोविज्ञान मानव स्वभाव और उसके व्यवहार का वैज्ञानिक अध्ययन है। खेल मनोविज्ञानः खेल मनोविज्ञान वह क्षेत्र है जो मनोविज्ञान तथ्यों, सीखने के सिद्धांतों, प्रदर्शन और खेलकूद में मानवीय व्यवहार के संबंधों में लागू होता है।",
+   "term": "Psychology",
+   "text": "Psychology is the scientific study of human nature and human behaviour. Sports Psychology: Sports psychology is the field that applies psychological facts, principles of learning, performance, and human behaviour in relation to sports.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 10 मनोविज्ञान एवं खेल",
+   "caption": "Chapter 10: Psychology and Sports",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "खेल मनोविज्ञान का महत्त्वः",
+   "text": "Importance of Sports Psychology:",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "व्यवहार को समझने में। भावनाओं के नियंत्रण। खिलाड़ी को मनोविज्ञान रूप में तैयार करना। गामक कौशलों को सीखने में मदद करता है। कौशलों को सुधारने में।"
+   "text": "In understanding behaviour; in controlling emotions; in preparing the athlete psychologically; helps in learning motor skills; in improving skills."
   },
   {
    "type": "heading",
-   "text": "वृद्धि एवं विकासः",
+   "text": "Growth and Development:",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "वृद्धि",
-   "text": "वृद्धि का अर्थ है आकार, भार, लम्बाई ड़ाई आदि में बढ़ोतरी।",
+   "term": "Growth",
+   "text": "Growth means an increase in size, weight, length/height, etc.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "विकास",
-   "text": "विकास का अर्थ- शरीर में गुणात्मक परिवतन है जैसे बच्चे की कार्यकुशलता, कार्य-क्षमता और व्यवहार में प्रगति।",
+   "term": "Development",
+   "text": "Development means qualitative changes in the body, such as progress in a child's efficiency, working capacity, and behaviour.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "विकास एवं वृद्धि की विभिन्न अवस्थाएं",
+   "text": "Different Stages of Growth and Development",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "शैशवावस्था- 0 से 5 वर्ष",
+   "text": "Infancy — 0 to 5 years",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "बाल्यावस्था- 6 से 9 वर्ष देर से बचपन- 9 से 12 वर्ष किशोरवस्था- 12 से 18 वर्ष वयस्कता- 18 वर्ष से किशोरावस्था, किशोरों की समस्याएं और इनका प्रबंधन"
+   "text": "Childhood — 6 to 9 years; Late Childhood — 9 to 12 years; Adolescence — 12 to 18 years; Adulthood — 18 years onwards. Adolescence, Problems of Adolescents and Their Management:"
   },
   {
    "type": "def",
-   "term": "किशोरावस्था",
-   "text": "वह अवस्था है, जिसमें मनुष्य बाल्यावस्था से परिपक्य अवस्था की ओर बढ़ता है।",
+   "term": "Adolescence",
+   "text": "It is the stage in which a human being progresses from childhood towards maturity.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "किशोरों की समस्याएँ",
+   "text": "Problems of Adolescents",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "कम आत्मसम्मान उदासी आपराधिक और सामाजिक गतिविधि विवाह पूर्ण यौन सम्बंधी समस्याएँ नशीली दवाओं का दूरुपयोग किशोरावस्था की समस्याओं केके समाधान माता पिता की सहानुभूति और उदार रवैया या व्यवहार घर और स्कूल में स्वस्थ्य वातावरण किशोर मनोविज्ञान का समुचित ज्ञान उचित यौन शिक्षा सही दिशा में ऊर्जा का प्रवाह सीखने या अधिगम का अर्थ व परिभाषाएं, सीखने केके नियम"
+   "text": "Low self-esteem; depression/sadness; delinquent and anti-social activities; pre-marital sexual problems; drug abuse. Solutions to Problems of Adolescence: Sympathetic and liberal attitude or behaviour of parents; healthy environment at home and school; proper knowledge of adolescent psychology; proper sex education; channelling energy in the right direction. Meaning and Definitions of Learning, and Laws of Learning:"
   },
   {
    "type": "def",
-   "term": "सीखना या अधिगम",
-   "text": "सीखना एक जीवन पर्यन्त चलने वाली प्रक्रिया है। यह गर्भ में शुरू होती है और कब्र में समाप्त होती है। सीखना, समायोजन और अनुकूलन है।",
+   "term": "Learning",
+   "text": "Learning is a lifelong process. It begins in the womb and ends in the tomb. Learning is adjustment and adaptation.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सीखने केके नियम",
+   "text": "Laws of Learning",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "सीखने केके प्राथमिक नियम तत्परता का नियम प्रभाव का नियम"
+   "text": "Primary Laws of Learning: Law of Readiness; Law of Effect;"
   },
   {
    "type": "heading",
-   "text": "अभ्यास का नियम",
+   "text": "Law of Exercise",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सीखने केके गौण नियम निकटता का नियम समीकरण का नियम प्राथमिकता का नियम नीवनता का नियम विपरीतता का नियम संबंध का नियम अधिगम या सीखने का स्थानान्तरण, प्रशिक्षण केके स्थानांतरण केके प्रकार अधिगम केके स्थानांतरण को प्रभावित करने वाले कारण"
+   "text": "Secondary Laws of Learning: Law of Proximity/Contiguity; Law of Assimilation; Law of Primacy; Law of Recency; Law of Contrast; Law of Associative Shifting. Transfer of Learning, Types of Transfer of Training, Factors Affecting Transfer of Learning:"
   },
   {
    "type": "def",
-   "term": "सीखने का स्थानांतरण",
-   "text": "किसी कौशल में प्रदर्शन के पूर्व अनुभव का प्रभाव किसी नए प्रकरण में या किसी नए कौशल के अधिगम पर पढ़ना।",
+   "term": "Transfer of Learning",
+   "text": "The influence of past experience in performing a skill on learning a new topic or a new skill.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. सकारात्मक स्थानांतरण: जब पूर्व ज्ञान या प्रशिक्षण के फलस्वरूप प्रदर्शन में सुधार होता है तो वह सीखने का सकारात्मक स्थानांतरण कहलाता है।",
-    "2. नकारात्मक स्थानांतरण: जब सीखा गया कोई कौशल किसी दूसरे कौशल को सीखने में अवरोधक सिद्ध हो।",
-    "3. उपयोगात्मक स्थानांतरण: जब पहले सीखे हुए ज्ञान का उपयोग प्रगति की ओर अग्रसर जीवन स्थितियों या समस्याओं पर सफलता पूर्वक लागू होता है।",
-    "4. पूर्व प्रभावी स्थानांतरण: नया सीखा गया कोई कौशल पहले सीखे हुए कौशल को प्रभावित करता है।"
+    "1. Positive Transfer: When performance improves as a result of prior knowledge or training, it is called positive transfer of learning.",
+    "2. Negative Transfer: When a previously learned skill proves to be an obstacle in learning another skill.",
+    "3. Applicational / Utilitarian Transfer: When previously learned knowledge is successfully applied to progressive life situations or problems.",
+    "4. Retroactive Transfer: A newly learned skill affects a previously learned skill."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण: जब कोई हॉकी खिलाड़ी झपट लेना कौशल को सीखता है तो इसका प्रभाव उसके पहले सीखे पुश-पास (Push-Pass) कौशल पर नकारात्मक प्रभाव पड़ता है।"
+   "text": "Example: When a hockey player learns the scooping/flicking skill, it has a negative effect on their previously learned push-pass skill."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "5. पश्च प्रभावी क्रियाशील स्थानांतरण: इस प्रकार के स्थानांतरण में किसी कौशल को सीखना आगे आने वाले कौशलों के सीखनें को प्रभावित कर सकता है।",
-    "6. द्विपक्षीय स्थानांतरण: इस प्रकार का स्थानांतरण तब होता है जब शरीर के एक पक्ष के अंग प्रदर्शन में परिवर्तन होता है, दूसरे पक्ष में प्रशिक्षण लेने के परिणामस्वरूप ऐसा होता है। द्विपक्षीय स्थानांतरण: जब प्रशिक्षण द्वारा शरीर के एक भाग में परिवर्तन आता है, तब दूसरे समकक्ष भाग में स्वतः ही परिवर्तन आता है इसे हम द्विपक्षीय स्थानांतरण कहते हैं।"
+    "5. Proactive Transfer: In this type of transfer, learning a skill can affect the learning of skills that come afterwards.",
+    "6. Bilateral Transfer: This type of transfer occurs when a change takes place in the performance of a limb on one side of the body as a result of training given to the other side. Bilateral Transfer: When training brings about a change in one part of the body, a corresponding change automatically occurs in the opposite counterpart; this is called bilateral transfer."
    ]
   },
   {
    "type": "heading",
-   "text": "अधिगम केके स्थानांतरण को प्रभावित",
+   "text": "Factors Affecting Transfer of Learning",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सीखने वाले की इच्छा सीखने वाले की बुद्धि सीखने वाली की मिलती-जुलती विषय मौलिक समझ की"
+   "text": "Learner's willingness; learner's intelligence; similarity of subject matter; fundamental understanding of the learner."
   },
   {
    "type": "heading",
-   "text": "प्लैट्यू या पठार या स्थिरांक व स्थिरांक केके कारण",
+   "text": "Plateau and Causes of Plateau",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्लैट्यू या स्थिरांक",
-   "text": "तेजी से शुरूआत की सामान्य प्रवृति कुछ समय के लिए जारी परन्तु कुछ समय के बाद धीमी हो जाती है और एक स्तर पर पहुँच जाती है जहाँ कोई सुधार नहीं होता।",
+   "term": "Plateau",
+   "text": "The general tendency of a rapid start continues for some time, but after some time it slows down and reaches a level where no further improvement occurs.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "स्थिरता केके कारण",
+   "text": "Causes of Plateau",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उदासी अत्यधिक तनाव पूर्णतावाद कम रूचि खराब परिस्थितियों में अभ्यास भावना की अवधारणा एवं भावनाओं को नियंत्रण करने केके तरीकेः"
+   "text": "Boredom/sadness; excessive stress; perfectionism; lack of interest; practising under poor conditions. Concept of Emotion and Methods of Controlling Emotions:"
   },
   {
    "type": "def",
-   "term": "भावना",
-   "text": "भावनाएँ व्यक्ति परक सचेत अनुभव की विशेषताएँ है, जो तार्किक प्रतिक्रियाओं और मानसिक स्थितियों पर निर्भर करती हैं।",
+   "term": "Emotion",
+   "text": "Emotions are characteristics of subjective conscious experience that depend on cognitive responses and mental states.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "भावनाओं को नियंत्रण करने केके तरीके",
+   "text": "Ways to Control Emotions",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ध्यान स्थिति के बारे में सकारात्मक सोच प्रकृति का आनंद अपने श्वास पर नियंत्रण रोकों और मूल्यांकन करो"
+   "text": "Meditation, positive thinking about the situation, enjoying nature, controlling one's breathing, pausing and evaluating."
   },
   {
    "type": "icons",
@@ -178,19 +178,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "स्मरणीय बिन्दू"
+     "label": "Points to Remember"
     },
     {
      "icon": "ic_2",
-     "label": "खेल मनोविज्ञान क"
+     "label": "Sports Psychology"
     },
     {
      "icon": "ic_3",
-     "label": "वृद्धि एवं विकास"
+     "label": "Growth and Development"
     },
     {
      "icon": "ic_4",
-     "label": "विकास एवं वृद्धि"
+     "label": "Development and Growth"
     }
    ]
   }

@@ -1,92 +1,92 @@
 {
- "title": "पाठ-5 जल",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 5: Water",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "सूर्य के ताप के कारण जल वाष्पित हो जाता है। ठंडा होने पर जलवाष्प संघनित होकर बादलों का रूप ले लेता है। यहाँ से यह वर्षा,हिम अथवा सहिम वृष्टि के रूप में धरती या समुद्र पर नीचे गिरता है।"
+   "text": "Due to the Sun's heat, water evaporates. On cooling, water vapour condenses to form clouds, from which it falls back onto the land or sea in the form of rain, snow, or sleet."
   },
   {
    "type": "text",
-   "text": "जिस प्रक्रम में जल लगातार अपने स्परूप को बदलता रहता है और महासगरों,वायुमडंल एवं धरती के बीच चक्कर लगतता रहता है। उस को जल चक्र कहते हैं।"
+   "text": "The process by which water continuously changes its form and circulates between oceans, atmosphere, and land is known as the water cycle."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-5 जल",
+   "caption": "Chapter 5: Water",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हमारी पृथ्वी थलशाला के समान है। जो जल, शताब्दियों पूर्व उपस्थित था, वही आज भी मौजूद है।"
+   "text": "Our Earth is like a terrarium. The same water that existed centuries ago still exists today."
   },
   {
    "type": "def",
-   "term": "जल का वितरण",
-   "text": "पृथ्वी की सतह की तीन-चौथाई भाग जल से ढँका हुआ है। यदि धरती पर थल की अपेक्षा जल अधिक है, तो अनेक देशों में जल की कमी का सामना क्यों करना पड़ता है??निम्नलिखित तालिका में जल विवरण का प्रतिशत दिया गया है।:- महासागर: 97.3 बर्फ़: 02.0 भूमिगत जल: 00.68",
+   "term": "Distribution of Water",
+   "text": "Three-fourths of the Earth's surface is covered by water. If there is more water than land on Earth, why do many countries still face water scarcity? The table below shows the percentage distribution of water: Oceans: 97.3%, Ice-caps: 2.0%, Groundwater: 0.68%",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "झीलों का अलवण जल",
-   "text": "0.009 स्थलीय समुद्र एवं नमकीन झीलें: 0.009 वायुमंडल नदियाँ: 0.0001 =100.00 इजराइल के मृत सागर में 340 ग्राम प्रति लीटर लवणता होती है। तैराक इसमें प्लव क्र सकते है, क्योंकि नमक की अधिकता इसे सघन बना देती है। ‘ लवणता ‘ 1000 ग्राम में मौजूद नमक की मात्रा होती है। महासागर की औसत लवणता 35 भाग प्रति हजार ग्राम है।",
+   "term": "Freshwater of lakes",
+   "text": "Fresh water lakes: 0.009%, Inland seas and salt lakes: 0.009%, Atmosphere and rivers: 0.0001% = 100.00%. The Dead Sea in Israel has a salinity of 340 grams per litre of water. Swimmers can float in it because the high salt content makes the water dense. 'Salinity' is the amount of salt in grams present in 1000 grams of water. The average salinity of the oceans is 35 parts per thousand.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "22 मार्च ‘ विश्व जल दिवस ‘ के रूप में मनाया जाता है।"
+   "text": "22 March is celebrated as 'World Water Day'."
   },
   {
    "type": "def",
-   "term": "महासागरीय परिसंचरण",
-   "text": "महासागरों की गतियों को इस प्रकार वर्गीकृत कर सकते हैं जैसे – तरंगे, ज्वार – भाटा एवं धाराएँ।",
+   "term": "Ocean Circulation",
+   "text": "Movements of ocean water can be broadly classified as waves, tides, and currents.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "तरगें",
-   "text": "जब महासागरीय सतह पर लगातार उठता और गिरता रहता है, तो इन्हें कहते है।भूकंप, ज्वालामुखी उदगार, या जल के नीचे भूस्खलन के कारण महासागरीय जल अत्यधिक विस्थापित होता है। इसके परिणामस्वरूप 15 मीटर तक की ऊँचाई वाली ज्वारीय तरंगे उठ सकती हैं, जिसे सुनामी कहते हैं।",
+   "term": "Waves",
+   "text": "When water on the surface of the ocean rises and falls alternately, these are called waves. An earthquake, volcanic eruption, or underwater landslide can shift large amounts of ocean water, resulting in a huge tidal wave up to 15 metres high, called a tsunami.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ज्वार-भाटा:-दिन में दो बार नियम से महासागरीय जल का उठना एवं गिरना ‘ ज्वार-भाटा ‘कहलाता देता है। सूर्य और चन्द्रमा की आकर्षण शक्ति के कारण जब समुद्र का जल ऊपर की ओर उठता है तो उसे ज्वार तथा जल का नीचे गिरता है तो उसे भाटा कहते है।"
+   "text": "Tides: The rhythmic rise and fall of ocean water twice in a day is called a 'tide'. When water rises to its highest level due to the pull of the Sun and Moon, it is high tide; when it falls to its lowest level, it is low tide."
   },
   {
    "type": "text",
-   "text": "सूर्य एवं चंद्रमा के शक्तिशाली गुरुत्वाकर्षण बल के कारण पृथ्वी की सतह पर ज्वार-भाटे आते हैं।"
+   "text": "The strong gravitational pull exerted by the Sun and the Moon on the Earth's surface causes tides."
   },
   {
    "type": "text",
-   "text": "पूर्णिमा एवं अमावस्या के दिनों में सूर्य, चंद्रमा एवं पृथ्वी एक सीध में होते हैं जिसके कारण ऊँचे ज्वार उठते है इस ज्वार को बृहत् ज्वार कहते है।"
+   "text": "During the full moon and new moon days, the Sun, the Moon, and the Earth are in the same line and the tides are highest; these tides are called spring tides."
   },
   {
    "type": "text",
-   "text": "चाँद एवं सूर्य का गुरुत्वाकर्षण बल विपरीत दिशाओं से महासागरीय जल पर पड़ता है जिसके कारण निम्न ज्वार आता हैइस ज्वार को लघु ज्वर-भाटा कहते है।"
+   "text": "When the gravitational pull of the Moon and the Sun acts from opposite directions on the ocean water, low tides occur; these are called neap tides."
   },
   {
    "type": "def",
-   "term": "महासागरीय धाराएँ",
-   "text": "निश्चित दिशा में महासागरीय सतह पर नियमित रूप से बहने वाली जल धाराएँ होती हैं। महासागरीय धाराएँ गर्म या ठंडी हो सकती हैं।",
+   "term": "Ocean Currents",
+   "text": "Streams of water flowing constantly on the ocean surface in definite directions are ocean currents. Ocean currents may be warm or cold.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "गर्म महासागरीय धाराएँ",
-   "text": "भूमध्य रेखा के निकट उत्पन्न होती हैं एवं ध्रुवों की ओर प्रवाहित होती है। गल्फस्ट्रीम गर्म जलधाराएँ होती है। गर्म धाराओं से स्थलीय सतह का तापमान गर्म हो जाता है।",
+   "term": "Warm Ocean Currents",
+   "text": "Warm ocean currents originate near the equator and move towards the poles. The Gulf Stream is a warm current. Warm currents raise the temperature over land surfaces.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "ठंडी महासागरीय धाराएँ",
-   "text": "ध्रुवों या उच्च अक्षांशो से उष्णकटिबंधीय या निम्न अक्षांशो की ओर प्रवाहित होती है। ये लेब्राडोर शीत महासागरीय धाराएँ होती है।",
+   "term": "Cold Ocean Currents",
+   "text": "Cold currents carry water from polar or higher latitudes to tropical or lower latitudes. The Labrador Ocean current is a cold current.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जिस स्थान पर गर्म एवं शीत जलधाराएँ मिलती है, वह स्थान विश्वभर में सर्वोत्तम मत्स्यन क्षेत्र माना जाता है। जापान के आस-पास एवं उत्तर अमेरिका के पूर्वी तट इसके उदाहरण है।"
+   "text": "Areas where a warm and a cold current meet provide the best fishing grounds in the world. Seas around Japan and the eastern coast of North America are examples of this."
   },
   {
    "type": "icons",
@@ -94,19 +94,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

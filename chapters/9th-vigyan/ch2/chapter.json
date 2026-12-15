@@ -1,94 +1,94 @@
 {
- "title": "पाठ 2. क्या हमारे आस-पास के पदार्थ शुद्ध है",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2. Is Matter Around Us Pure",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "समान रासायनिक प्रकृति के पदार्थों को जो एक ही प्रकार के कणों से बने होते हैं, शुद्ध पदार्थ कहते है |"
+   "text": "Substances that have the same chemical nature and are made up of only one type of particles are called pure substances."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 2. क्या हमारे आस-पास के पदार्थ शुद्ध है",
+   "caption": "Chapter 2. Is Matter Around Us Pure",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "मिश्रण (Mixture)",
-   "text": "दो या दो से अधिक शुद्ध पदार्थों के मेल से बने पदार्थ को मिश्रण कहते है | जैसे - जल में चीनी, रक्त, वायु और बालू नमक का मिश्रण आदि | समुद्र का जल, खनिज, मिटटी आदि सभी मिश्रण के उदाहरण हैं | किसी पदार्थ को अन्य प्रकार के तत्वों में भौतिक प्रक्रम दूवारा अलग नहीं किया जा सकता है | ये शुद्ध पदार्थ होते हैं जैसे - सोडियम क्लोराइड, चीनी आदि |",
+   "term": "Mixture",
+   "text": "A substance formed by mixing two or more pure substances is called a mixture. For example, sugar in water, blood, air, and a mixture of sand and salt, etc. Sea water, minerals, soil, etc., are all examples of mixtures. A pure substance cannot be separated into other kinds of matter by any physical process; for example, sodium chloride, sugar, etc.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "तत्व (Element)",
-   "text": "तत्व किसी पदार्थ का वह मूल रूप होता है जो एक ही प्रकार के रासायनिक प्रकृति के बने होते हैं और जिसे किसी भी भौतिक या रासायनिक प्रक्रम के दूवारा अलग नहीं किया जा सकता है | तत्व कहलाता है | जैसे - लोहा, ऑक्सीजन, Tow, सोना, चांदी आदि |",
+   "term": "Element",
+   "text": "An element is a basic form of matter that is made of only one kind of chemical nature and cannot be broken down into simpler substances by any physical or chemical process. For example, iron, oxygen, copper, gold, silver, etc.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "यौगिक (Compound)",
-   "text": "दो या दो से अधिक तत्वों के मेल से एक निश्चित अनुपात में रासायनिक प्रक्रिया दूवारा बने पदार्थ को यौगिक कहते है | जैसे - जल, नमक, चीनी, अल्कोहल एवं कार्बन-डाइंऑक्साइड आदि यौगिक है |",
+   "term": "Compound",
+   "text": "A compound is a substance composed of two or more elements chemically combined with one another in a fixed proportion. For example, water, salt, sugar, alcohol, and carbon dioxide are compounds.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "समांगी मिश्रण",
-   "text": "वह मिश्रण जिसकी बनावट समान हो तथा इसके कणों को अलग नहीं पहचाना जा सके समांगी",
+   "term": "Homogeneous mixture",
+   "text": "A mixture that has a uniform composition throughout and whose particles cannot be identified separately is called a homogeneous",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "मिश्रण कहते है | जैसे",
-   "text": "नमक और जल का घोल |",
+   "term": "mixture. For example,",
+   "text": "a solution of salt and water.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "विषमांगी मिश्रण",
-   "text": "वह मिश्रण जिसके अंश भोतिक रूप से अलग होते है और इसके कर्णों को अलग-अलग पहचाना जा सकता है, विषमांगी मिश्रण कहलाता है | जैसे: लोहे के बुरादे और बालू का मिश्रण | दो या दो से अधिक पदार्थों के समांगी मिश्रण को विलयन कहते है | विलयन पदार्थ के तीनों अवस्थाओं में पाया जाता है | जैसे - ठोस - मिश्रघातु, द्रव - निम्बू पानी, गैस - वायु | विलयन के कण समान रूप से वितरित रहते है, अर्थात इसके कणों को अलग-अलग पहचाना नहीं जा सकता है | जैसे - निम्बू-चीनी-चीनी पानी में एक ही स्वाद होता है |",
+   "term": "Heterogeneous mixture",
+   "text": "A mixture whose components are physically distinct and whose particles can be identified separately is called a heterogeneous mixture. For example, a mixture of iron filings and sand. A homogeneous mixture of two or more substances is called a solution. Solutions are found in all three states of matter: solid (alloys), liquid (lemonade), and gas (air). The particles of a solution are evenly distributed, meaning its particles cannot be identified separately; for example, lemonade has the same taste throughout.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "पाठगत- प्रश्न",
+   "text": "In-text Questions",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "Q1. शुद्ध पदार्थ से आप FIT समझते हैं?",
+   "text": "Q1. What is meant by a pure substance?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: वह पदार्थ जिसमें मौजूद सभी कण समान रासायनिक प्रकृति के हैं तथा एक ही प्रकार के कणों से मिलकर बना होता है | शुद्ध पदार्थ कहलाता है |"
+   "text": "Answer: A substance in which all the constituent particles have the same chemical nature and which is made up of only one type of particles is called a pure substance."
   },
   {
    "type": "text",
-   "text": "Q2. समांगी और विषमांगी मिश्रणों में अंतर बताएँ |"
+   "text": "Q2. List the points of differences between homogeneous and heterogeneous mixtures."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "समांगी मिश्रण विषमांगी मिश्रण",
+   "text": "Homogeneous mixture   Heterogeneous mixture",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. इसके संघटकों की बनावट समान होती है | 1. इसके संघटकों की बनावट भौतिक दृष्टि से अलग होती है",
-    "2. इसके विभिन्‍न अवयवों के बीच स्पष्ट पृथकन सीमाएं नहीं होती है | 2. इसके विभिन्‍न अवयवों के बीच पृथकन सीमाएँ होती हैं |",
-    "3. उदाहरण - शक्कर या चीनी का विलयन | 3. उदाहरण - सोडियम क्लोराइड और लोहे की छीलन |"
+    "1. Its constituents have a uniform composition. 1. Its constituents have a physically distinct composition.",
+    "2. There are no visible boundaries of separation between its different constituents. 2. There are visible boundaries of separation between its different constituents.",
+    "3. Example - Sugar solution. 3. Example - Sodium chloride and iron filings."
    ]
   },
   {
@@ -98,83 +98,83 @@
   },
   {
    "type": "heading",
-   "text": "पृष्ठ 20;",
+   "text": "Page 20;",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. उदाहरण के साथ समांगी एवं विषमांगी मिश्रणों में विभेद कीजिये |"
+   "text": "Q1. Differentiate between homogeneous and heterogeneous mixtures with examples."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "Q2. विलयन, निलंबन और कोलाइड एक दुसरे से किस प्रकार भिन्न हैं?"
+   "text": "Q2. How are solution, suspension and colloid different from each other?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "विलयनः",
+   "text": "Solution:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) विलयन दो या दो से अधिक पदार्थों का समांगी मिश्रण हैं |",
-    "(ii) इसके कणों में समांगिकता होती है |",
-    "(iii) इसके कण इतने सूक्ष्म होते हैं कि आँख से नहीं देखे जा सकते हैं |",
-    "(iv) विलयन में प्रकाश का मार्ग दिखाई नहीं देता |",
-    "(v) छानने की विधि द्वारा विलय के कणों को विलयन से पृथक नहीं किया जा सकता है |",
-    "(vi) यह स्थाई होता है |"
+    "(i) A solution is a homogeneous mixture of two or more substances.",
+    "(ii) Its particles show homogeneity.",
+    "(iii) Its particles are so tiny that they cannot be seen with the naked eye.",
+    "(iv) The path of light is not visible in a solution.",
+    "(v) The solute particles cannot be separated from the solution by the process of filtration.",
+    "(vi) It is stable."
    ]
   },
   {
    "type": "heading",
-   "text": "निलंबन",
+   "text": "Suspension",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) यह एक विषमांगी मिश्रण है |",
-    "(ii) इसके कणों में समांगिकता नहीं होती है |",
-    "(iii) इसके कण बड़े होते है और ये आँखों से देखे जा सकते है |",
-    "(iv) इनके निलंबित कण प्रकाश के किरण को फैला देते है |",
-    "(v) इन्हें छानने की विधि से अलग किया जा सकता है |",
-    "(vi) ये अस्थाई होते है |"
+    "(i) It is a heterogeneous mixture.",
+    "(ii) Its particles do not show homogeneity.",
+    "(iii) Its particles are large and can be seen with the naked eye.",
+    "(iv) Its suspended particles scatter a beam of light.",
+    "(v) They can be separated by the process of filtration.",
+    "(vi) They are unstable."
    ]
   },
   {
    "type": "heading",
-   "text": "कोलाइड",
+   "text": "Colloid",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) यह भी एक विषमांगी मिश्रण है |",
-    "(ii) इसके कणों में भी समांगिकता नहीं होती है |",
-    "(iii) इनका आकार छोटा होने के कारण इन्हें आँखों से देखा नहीं जा सकता है |",
-    "(iv) ये प्रकाश के मार्ग को दृश्य बनाते है और टिंडल प्रभाव दिखाते हैं?",
-    "(v) छानने की विधि से इसके कणों को पृथक नहीं किया जा सकता है |",
-    "(vi) ये भी अस्थाई होते है |"
+    "(i) It is also a heterogeneous mixture.",
+    "(ii) Its particles also do not show homogeneity.",
+    "(iii) Due to their small size, they cannot be seen with the naked eye.",
+    "(iv) They make the path of light visible and show the Tyndall effect.",
+    "(v) Its particles cannot be separated by the process of filtration.",
+    "(vi) They are also unstable."
    ]
   },
   {
    "type": "text",
-   "text": "Q3. एक संतृप्त विलयन बनाने के लिए 36 g सोडियम क्लोराइड को 100 g जल में 293 K पर घोला जाता है | इस तापमान पर इसकी सांद्रता प्राप्त करें |"
+   "text": "Q3. To make a saturated solution, 36 g of sodium chloride is dissolved in 100 g of water at 293 K. Find its concentration at this temperature."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "icons",
@@ -182,19 +182,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "पाठगत- प्रश्न"
+     "label": "In-text Questions"
     },
     {
      "icon": "ic_3",
-     "label": "Q1. शुद्ध"
+     "label": "Q1. Pure"
     },
     {
      "icon": "ic_4",
-     "label": "समांगी मिश्रण"
+     "label": "Homogeneous mixture"
     }
    ]
   }

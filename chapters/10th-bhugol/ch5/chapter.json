@@ -1,166 +1,166 @@
 {
- "title": "पाठ - 5 : खनिज तथा ऊर्जा संसाधन",
- "subtitle": "SAMKALIN BHARAT II · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 5 : Minerals and Energy Resources",
+ "subtitle": "CONTEMPORARY INDIA II (GEOGRAPHY) · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "सारांश",
+   "text": "Summary",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "1. खनिजों की उपलब्धता",
+   "text": "1. Mode of Occurrence of Minerals",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 : खनिज तथा ऊर्जा संसाधन",
+   "caption": "Chapter - 5 : Minerals and Energy Resources",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "समान्यता खनिज अयस्कों में पाये जाते हैं। खनन का आर्थिक महत्व तभी है जब अयस्क में खनिजों का संचयन पर्याप्त मात्र में हो। खनिज प्रायः शैल समूहों से प्राप्त होते हैं।"
+   "text": "Minerals are usually found in 'ores'. Extraction is commercially viable only when the mineral content in the ore is in sufficient concentration. Minerals generally occur in rock formations."
   },
   {
    "type": "text",
-   "text": "अग्रेय तथा कायांतरित चट्टानों में खनिज दरारों, जोड़ों, भ्रंशों व शिराओं में मिलते हैं? मुख्य धात्विक खनिज जैसे - जस्ता, तांबा, जिंक और सीसा आदि इसी तरह शिराओं व जमावों के रूप में प्राप्त होते हैं। अनेक खनिज अवसादी चट्टानों के अनेक खनिज संस्तरों या परतों में पाए जाते हैं। इनका निर्माण क्षैतिज परतों में निक्षेपण, संचयन व जमाव का परिणाम हैं। कोयला तथा लौह अयस्कों लम्बी अवधि तक अत्यधिक उष्मा दबाव का परिणाम है।"
+   "text": "In igneous and metamorphic rocks, minerals may occur in the cracks, crevices, faults, or joints. Major metallic minerals like tin, copper, zinc, and lead, etc. are obtained from veins and lodes. In sedimentary rocks, a number of minerals occur in beds or layers. They have been formed as a result of deposition, accumulation, and concentration in horizontal strata. Coal and some forms of iron ore have been concentrated as a result of long periods under great heat and pressure."
   },
   {
    "type": "def",
-   "term": "धरातनीय चट्टानों का अपघटन",
-   "text": "चट्टानों के घुलनशील तत्वों के अपरदन के पश्चात्‌ अयस्क वाली अवशिष्ट चट्टाने रह जाती है। बॉक्साइट का निर्माण इसी प्रकार होता है। पहाड़ियों के आधार तथा घाटी के रेते में 'प्लेसर निक्षेप' सोना, चाँदी, टिन व प्लेटिनम। महासागरीय जल में खनिज व्यापक वितरित आर्थिक सार्थकता कम है। नमक, मैगनीशिम तथा ब्रोमाइन, मैगनीज।",
+   "term": "Decomposition of surface rocks",
+   "text": "Another mode of formation involves the decomposition of surface rocks, and the removal of soluble constituents, leaving a residual mass of weathered material containing ores. Bauxite is formed this way. 'Placer deposits' in sands of valley floors and the base of hills contain gold, silver, tin, and platinum. Ocean waters contain vast quantities of minerals, but most of these are too widely diffused to be of economic significance. Common salt, magnesium, and bromine are largely derived from ocean waters, and the ocean beds are rich in manganese nodules.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "2. भारत में लौह अयस्क की पेटियाँ",
+   "text": "2. Major Iron Ore Belts in India",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "उडीसा - झारखंड पेटी",
-   "text": "हेमेटाईट किस्म का लौह अयस्क म्यूरभंज व केछुंझर जिलों में, झारखंड के सिंहभूम जिले में गुआ तथा नोआमुंडी में।",
+   "term": "Odisha-Jharkhand belt",
+   "text": "High-grade hematite ore is found in Mayurbhanj and Kendujhar districts, and in Gua and Noamundi in the Singhbhum district of Jharkhand.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "दुर्ग-बस्तर-चन्द्रपुर पेटी",
-   "text": "छत्तीसगढ़ के बस्तर जिले में बेलाडिला में हेमेटाइट पाया जाता है, इस्पात बनाने के गुण। बेलारी - चित्रदूर्, चिकमगलूर-तुमकुर पेटी:- कर्नाटक में पश्चिमीघाट में अवस्थित कुद्रेमुख।",
+   "term": "Durg-Bastar-Chandrapur belt",
+   "text": "Very high-grade hematites are found in the famous Bailadila range of hills in the Bastar district of Chhattisgarh; it has the best physical properties needed for steel making. Ballari-Chitradurga-Chikkamagaluru-Tumakuru belt: Kudremukh mines located in the Western Ghats of Karnataka.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "महाराष्ट्र- गोआ पेटी",
-   "text": "रत्नागिरी जिले में स्थित है। मार्मागुआ से निर्यात होता है।",
+   "term": "Maharashtra-Goa belt",
+   "text": "Located in Ratnagiri district. Exported through Marmagao port.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "3. ऊर्जा संसाधनों का संरक्षण",
+   "text": "3. Conservation of Energy Resources",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "आर्थिक विकास के लिए ऊर्जा एक आधारभूत आवश्यकता। राष्ट्रीय अर्थव्यवस्था में प्रत्येक क्षेत्र कृषि उद्योग, परिवहन, वाणिज्य व घरेलू आवश्यकताओं की पूर्ति के लिए ऊर्जा निवेश की आवश्यकता हमें ऊर्जा के सीमित संसाधनों को उपयोग न्यायसंगत से करना है? निजी वाहन की अपेक्षा सार्वजनिक वाहनों का उपयोग। जब प्रयोग न हो रही हो तो बिजली बन्द करें।"
+   "text": "Energy is a basic requirement for economic development. Every sector of the national economy – agriculture, industry, transport, commercial, and domestic – needs inputs of energy. We must use our limited energy resources judiciously. Using public transport systems instead of individual vehicles. Switching off electricity when not in use."
   },
   {
    "type": "text",
-   "text": "गैर परांपरिक ऊर्जा संसाधनों का प्रयोग।"
+   "text": "Using non-conventional sources of energy."
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित प्रश्नों का उत्तर दें",
+   "text": "Answer the following questions",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. कौन सा खनिज अपक्षयित पदार्थ के अवशिष्ट भार को त्यागता हुआ चट्टानों के अपघटन से बनता है।",
-    "2. किस चट्टान के स्तरों में खनिजों का निक्षेपण और संचयन होता है?",
-    "3. मोनाजाइट रेत में कौन सा खनिज पाया जाता हैं?",
-    "4. आग्रेय तथा कायातरित चट्टानों में खनिजों का निर्माण कैसे होता है?",
-    "5. भारत में कोयले तथा लौहे के वितरण का वर्णन करें।",
-    "6. संसाधनों का संरक्षण क्यों जरूरी है?"
+    "1. Which mineral is formed by the decomposition of rocks, leaving a residual mass of weathered material?",
+    "2. In the strata of which rocks does the deposition and accumulation of minerals take place?",
+    "3. Which mineral is found in monazite sand?",
+    "4. How are minerals formed in igneous and metamorphic rocks?",
+    "5. Describe the distribution of coal and iron in India.",
+    "6. Why is conservation of resources necessary?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. बॉक्साइट नामक खनिज अप क्षित प्रदार्थ के अवशिष्ट भार को त्यागता हुआ चट्टानों के अपघटन से बनता है।",
-    "2. तलछटी चट्टान के स्तरों में खनिजों का निक्षेपण और संचयन होता है।",
-    "3. थोरियम मोनाजाइट रेत में पाया जाता है।",
-    "4. अंग्रेजी में इन्हें 'इंग्रीयस रॉक्स” कहा जाता है। जैसा कि नाम से ही स्पष्ट है, इनके निर्माण में अग्नि का योगदान प्रमुख होता है। इनका निर्माण या तो ज्वालामुखी से निकलकर पृथ्वी पर फैले हुए लावा के ठण्डे हो जाने से होता है या फिर पृथ्वी के अन्दर ही धधक रहे मैग्मा के ठण्डे हो जाने से। उदाहरण के लिए बेसाल्ट काले रंग की आग्रेय चट्टान है, जो पृथ्वी के ऊपर लावा के ठण्डा होने से बनी है। जबकि ग्रेनाइट मोटे दानों वाली आग्रेय चट्टान है, जो पृथ्वी के अन्दर मैग्मा के धीरे-धीरे ठण्डा होने से बनी है।",
-    "5. लोह अयस्क के भंडार -- भारत में तो इस के विशाल भंडार निक्षेप हैं इनमें हैमेटाईट ऑर मैग्रेटिक लॉ एस्का प्राप्त होता है जिनमें लोहे का अंश क्रमश 60 से 70% होता है। भारत में लिमोनाइट प्रकार का घटिया लौह अयस्क भी मिलता है। लोह के उत्पादन में भारत का संसार में सबसे ऊंचा स्थान है। भारत में संसार के लगभग 20% लोह अयस्क के भंडार हैं।एक अनुमान के अनुसार भारत में लोह अयस्क के कुछ भंडार कोई 1300 करोड़ टन है।"
+    "1. The mineral named bauxite is formed by the decomposition of rocks, leaving a residual mass of weathered material.",
+    "2. Deposition and accumulation of minerals take place in the strata of sedimentary rocks.",
+    "3. Thorium is found in monazite sand.",
+    "4. These are called 'igneous rocks'. As the name indicates, fire plays a major role in their formation. They are formed either by the cooling of lava spread on the earth's surface after erupting from a volcano, or by the cooling of molten magma inside the earth. For example, basalt is a black-coloured igneous rock formed by the cooling of lava on the earth's surface, whereas granite is a coarse-grained igneous rock formed by the slow cooling of magma inside the earth.",
+    "5. Iron Ore Reserves: India has vast deposits of iron ore, from which hematite and magnetite iron ores are obtained, having iron content of 60 to 70% respectively. Low-grade limonite type of iron ore is also found in India. India holds a leading position in the world in the production of iron. India has about 20% of the world's iron ore reserves. According to an estimate, total iron ore reserves in India are about 1,300 crore tonnes."
    ]
   },
   {
    "type": "text",
-   "text": "उत्पादन क्षेत्र- भारत में लोह अयस्क झारखण्ड, उड़ीसा, छत्तीसगढ़ तथा कर्नाटक राज्यों में पाया जाता है।"
+   "text": "Producing Regions: In India, iron ore is found in the states of Jharkhand, Odisha, Chhattisgarh, and Karnataka."
   },
   {
    "type": "text",
-   "text": "झारखण्ड -- इस राज्य में लौह अयस्क मुख्यतः सिहंभूम क्षेत्र से प्राप्त होता है। विशेषकर पश्चिमी और पूर्वी सिंहभूम जिला में लोह अयस्क काफी निकाला जाता है।"
+   "text": "Jharkhand: In this state, iron ore is mainly obtained from the Singhbhum region. Particularly in West and East Singhbhum districts, iron ore is extensively mined."
   },
   {
    "type": "text",
-   "text": "उड़ीसा -- यहाँ से भारत के कोई एक तिहाई से अधिक लोह अयस्क प्राप्त होता है प्रधान क्षेत्र केंदुझर, मयूरभंज और सुंदरगढ़ आदि हैं।"
+   "text": "Odisha: More than one-third of India's iron ore is obtained from here. The major areas are Kendujhar, Mayurbhanj, and Sundargarh, etc."
   },
   {
    "type": "text",
-   "text": "आंध्रा प्रदेश -- इस राज्य में लोह अयस्क के निक्षेप कृष्णा,करनुल,करनुल, चित्तूर, वारंगल, गुंटूर आदि जिलों में पाए जाते हैं।"
+   "text": "Andhra Pradesh: In this state, iron ore deposits are found in Krishna, Kurnool, Chittoor, Warangal, Guntur, and other districts."
   },
   {
    "type": "text",
-   "text": "छत्तीसगढ़ -- इन राज्यों में लोह अयस्क दुर्ग और दन्तेवाड़ा जिलों से प्राप्त होता है। इस राज्य की बेलाडिला क्षेत्र की खानों के नौ एस के का उत्पादन और विकास अधिकतर निर्यात के लिए किया जाता है।"
+   "text": "Chhattisgarh: In this state, iron ore is obtained from Durg and Dantewada districts. The production and development of iron ore from the mines of the Bailadila region of this state is mostly done for export."
   },
   {
    "type": "text",
-   "text": "कर्नाटक -- इस राज्य में बेल्लारी,चित्त, बेल्लारी,चित्त दुर्ग तथा चिकमंगलूर जिलों में लोह अयस्क मिलता है।"
+   "text": "Karnataka: In this state, iron ore is found in Ballari, Chitradurga, and Chikkamagaluru districts."
   },
   {
    "type": "text",
-   "text": "भारत में जितना लोह अयस्क निकाला जाता है उसका लगभग आधा भाग विदेशों को भेजा जाता है। जापान उस सब में से ऊपर है। इसके अतिरिक्त भारत से लौह अयस्क का निर्यात कोरिया, यूरोपीय देशों और खाड़ी देशों में किया जाता है। भारत में नौ एस का निर्यात विशाखापत्तनम, मार्रमागाओ परादीप और कोलकाता के बंदरगाहों से होता है। 1997-1998 में भारत में लोह अयस्क का उत्पादन 715 लाख टन हुआ जबकि 1950-51 में केवल 30 लाख टन लोह अयस्क का उत्पादन हुआ था।"
+   "text": "Nearly half of the iron ore mined in India is exported to foreign countries. Japan tops the list among them. Besides, iron ore from India is exported to Korea, European countries, and Gulf countries. Iron ore in India is exported through the ports of Visakhapatnam, Marmagao, Paradwip, and Kolkata. In 1997-1998, India produced 715 lakh tonnes of iron ore, whereas in 1950-51 only 30 lakh tonnes of iron ore was produced."
   },
   {
    "type": "text",
-   "text": "कोयले का वितरण -- कोयले के भारत में विस्तृत भंडार है जो कोई 2,14000 मिलियन टन के लगभग है भारत में कुल उत्पादन का दो तिहाई कोयला झारखण्ड, मध्य प्रदेश, छत्तीसगढ़ और ओडिशा से निकाला जाता है। बाकी की एक तिहाई कोयला आंध्रा प्रदेश ,महाराष्ट्र, पश्चिम बंगाल और उत्तर प्रदेश से प्राप्त होता है। हमारे देश में लिग्राइट कोयले के प्रचुर क्षेत्र तमिलनाडु में नेवेली, राजस्थान में पल्लू तथा जम्मू कश्मीर में रियासी में हैं।"
+   "text": "Distribution of Coal: India has extensive reserves of coal amounting to about 2,14,000 million tonnes. Two-thirds of the total production in India is extracted from Jharkhand, Madhya Pradesh, Chhattisgarh, and Odisha. The remaining one-third of coal is obtained from Andhra Pradesh, Maharashtra, West Bengal, and Uttar Pradesh. Rich fields of lignite coal in our country are located at Neyveli in Tamil Nadu, Palana in Rajasthan, and Riasi in Jammu and Kashmir."
   },
   {
    "type": "text",
-   "text": "हमारे देश में डिलाइट कोयला चाहे उत्तम दर्ज का नहीं होता परन्तु फिर भी है बड़ा उपयोगी होता है। इसको बिजली एवं गैस में बदला जा सकता है कुछ लोगों का तो यह भी विश्वास है कि इसे तेल में भी बदला जा सकता है। तमिलनाडु के लिए यह वरदान सिद्ध हुआ है। 1997-98 में भारत में कोई 32 करोड़ टन कोयले का उत्पादन हुआ था जबकि 1991 में केवल 3.23 करोड़ कोयले का हुआ था।"
+   "text": "Although lignite coal in our country is not of high grade, it is still very useful. It can be converted into electricity and gas, and some people even believe it can be converted into oil. It has proved to be a boon for Tamil Nadu. In 1997-98, India produced about 32 crore tonnes of coal, whereas in 1951 only 3.23 crore tonnes of coal was produced."
   },
   {
    "type": "text",
-   "text": "भारत में उत्पादित होने वाले कोयले का दो तिहाई से भी अधिक भाग बिजली पैदा करने के काम आता है कोई 10% कोयला लोहा और इस्पात उद्योग में, 4% प्रतिशत सीमेंट उद्योग में और शेष कोयला रसायन उर्वरक उद्योग एवं घरेलू कामकाज में प्रयुक्त किया जाता है।"
+   "text": "More than two-thirds of the coal produced in India is used for generating electricity, about 10% of coal is used in the iron and steel industry, 4% in the cement industry, and the remaining coal is used in the chemical fertiliser industry and domestic households."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "6. संसाधनों का संरक्षण निम्नलिखित कारणों से आवश्यक है:--",
-    "१. हमारे उद्योग है और किसी का विकास बहुत हद तक अनिल निक्षेपों और उनसे निर्मित पदार्थों का निर्माण करता है।",
-    "२. कारण योग निक्षेपों की कुल मात्रा बहुत ही कम है जो कुल भु-परर्पटि केवल 1% मात्र के ही बराबर है। इतनी थोड़ी मात्रा कभी भी समाप्त// कम हो सकती है।",
-    "३. हम इन अल्प मात्रा खनिज संसाधनों को बड़ी तीव्र गति से प्रयोग कर रहे हैं,जिनका, हैं,जिनका निर्माण होने में लाखों वर्ष लग गए।"
+    "6. Conservation of resources is necessary due to the following reasons:",
+    "1. The development of our industry and agriculture depends to a great extent on mineral deposits and the substances manufactured from them.",
+    "2. The total volume of workable mineral deposits is an insignificant fraction, i.e., only 1% of the earth's crust. Such a small quantity can get exhausted or depleted at any time.",
+    "3. We are rapidly consuming mineral resources that required millions of years to be created and concentrated."
    ]
   },
   {
    "type": "text",
-   "text": "[[. खनिज संसाधन सीमित ही नहीं वरन नवीकरण योग्य भी नहीं है।एक बार उनका प्रयोग हो जाने पर वे दोबारा पैदा नहीं किये जा सकते।"
+   "text": "4. Mineral resources are not only finite, they are non-renewable as well. Once used, they cannot be replenished."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "५. इन खनिजों पर लोगों की बहुत सी सुविधाएं निर्भर करती हैं और देश का निर्यात निर्भर करता है।"
+    "5. Many amenities of the people and the country's exports depend on these minerals."
    ]
   },
   {
@@ -169,19 +169,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "सारांश"
+     "label": "Summary"
     },
     {
      "icon": "ic_2",
-     "label": "खनिजों की उपलब्ध"
+     "label": "Availability of Minerals"
     },
     {
      "icon": "ic_3",
-     "label": "भारत में लौह अयस"
+     "label": "Iron Ore in India"
     },
     {
      "icon": "ic_4",
-     "label": "ऊर्जा संसाधनों क"
+     "label": "Conservation of Energy Resources"
     }
    ]
   }

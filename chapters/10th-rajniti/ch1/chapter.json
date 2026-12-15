@@ -1,16 +1,16 @@
 {
  "title": "NCERT Solutions",
- "subtitle": "LOKTANTRIK RAJNITI · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "subtitle": "DEMOCRATIC POLITICS II (CIVICS) · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ – 1",
+   "text": "Chapter 1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "सत्ता की साझेदारी"
+   "text": "Power Sharing"
   },
   {
    "type": "figure",
@@ -21,89 +21,89 @@
   },
   {
    "type": "heading",
-   "text": "सारांश",
+   "text": "Summary",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सत्ता की सांझेदारी",
-   "text": "एक ऐसी कुशल राजनीतिक पद्धति जिसके द्वारा समाज के सभी वर्गों को देश की शासन प्रक्रिया में भागीदार बनाया जाता है। वही प्रकिया सत्ता की साझेदारी कहलाती है।",
+   "term": "Power Sharing",
+   "text": "A proficient political system by which all sections of society are made participants in the governance process of the country is called power sharing.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सत्ता का बंटवारा जरूरी है क्योंकि इससे विभिन्न सामाजिक समूहों के बीच टकराव का अंदेशा कम हो जाता है। उन देशों में भी साझेदारी की आवश्यकता पड़ती है, जहाँ कोई सामाजिक विभाजन भी न हो हर देश में विधायिका कार्यपालिका और नए पालिका को मिलकर चलना पड़ता है नहीं तो संवैधानिक गतिरोध कहीं भी पैदा हो सकते हैं। केवल यही नहीं केंद्रीय प्रांतीय स्थानीय सरकारों को भी सत्ता की साझेदारी के नियम पर चलना पड़ता है अन्यथा लोकतांत्रिक सिद्धांतों को ठेस पहुंच सकती है।"
+   "text": "Power sharing is necessary because it reduces the possibility of conflict among various social groups. Power sharing is also needed in countries where there is no social division. In every country, the legislature, executive, and judiciary must work together, otherwise constitutional deadlocks can arise anywhere. Not only this, central, provincial, and local governments must also follow the rule of power sharing, otherwise democratic principles can be undermined."
   },
   {
    "type": "text",
-   "text": "जिन देशों में क्षेत्रीय भाषा और जाति आधार पर विभाजन हो वहां पर सत्ता की सांवेर का और भी महत्व बढ़ जाता है अन्यथा इनमें कोई भी चिंगारी दावा नहीं का रूप लेकर देश के सारे ताने बाने को जलाकर राख कर सकती है। सामाजिक टकराव आगे बढ़कर अक्सर हिंसा और राजनीतिक अस्थिरता का रूप ले लेता है इसलिए सत्ता में हिस्सा दे देना राजनीतिक व्यवस्था के स्भायित्व के लिए अच्छा है।"
+   "text": "In countries where there are divisions based on regional language and caste, the importance of power sharing increases even further; otherwise, any spark can take the form of a conflagration and burn down the entire social fabric of the country. Social conflicts often escalate into violence and political instability; therefore, sharing power is good for the stability of the political system."
   },
   {
    "type": "text",
-   "text": "लोकतंत्र का मतलब ही होता है कि जो लोग इस शासन-व्यवस्था के अंतर्गत हैं उनके बीच सत्ता को बांटा जाए और इसलिए वैध सरकार वही है जिसमें अपनी भागीदारी के माध्यम से सभी समूह शासन व्यवस्था से जुड़ते हैं। लोकतंत्र का एक बुनियादी सिद्धांत है कि जनता ही सारी राजनीतिक शक्ति का स्रोत है। इसमें लोग स्व-शासन की संस्थाओं के माध्यम से अपना शासन चलाते हैं। शासन के विभिन्न अंग है जैसे विधायिका, कार्यपालिका और न्यायपालिका के बीच सत्ता का बंटवारा रहता है।"
+   "text": "Democracy means that power is distributed among those who are under this system of governance, and therefore a legitimate government is one where all groups connect with the governance system through participation. A fundamental principle of democracy is that the people are the source of all political power. In it, people govern themselves through institutions of self-government. There is a distribution of power among the various organs of government, such as the legislature, executive, and judiciary."
   },
   {
    "type": "text",
-   "text": "सरकार के बीच भी विभिन्न स्तरों पर सत्ता का बंटवारा। केन्द्र सरकार और राज्य सरकार और सत्ता बंटवारा विभिन्न सामाजिक समूहों के बीच।"
+   "text": "Distribution of power at various levels among governments: Central government and State government, and power sharing among various social groups."
   },
   {
    "type": "text",
-   "text": "बेल्जियम के समाज की जातीय बनावट:-- बेलजियम यूरोप का एक छोटा सा देश है जिसकी आबादी हरियाणा से भी आते हैं परंतु इसके समाज की जाती है बनावट बड़ी जटिल है।इसमें रहने वाले 59% लोग डच भाषा बोलते हैं 40% लोग फ्रेंच बोलते हैं बाकी 1%लोग जर्मन बोलते हैं। ऐसे भाषाई विविधताओं कई बार सांस्कृतिक और राजनीतिक झगड़े का कारण बन जाती है परंतु बेल्जियम के लोगों ने एक नवीन प्रकार कि शासन पद्धति अपना कर सांस्कृतिक विविधताओं एवं क्षेत्रीय अंतरों से होने वाले आपसी मतभेदों को दूर कर लिया उन्हें उन्हें बार संविधान में संशोधन इस संसार से किया कि किसी भी व्यक्ति को बेगानेपन का एहसास न हो और सभी मिलजुल कर रह सकें। सारा विश्व बेल्जियम की इस समझदारी की दाद देता है।"
+   "text": "Ethnic Composition of Belgian Society: Belgium is a small European country whose population is even smaller than that of Haryana, but its ethnic composition is very complex. 59% of the people living here speak Dutch, 40% speak French, and the remaining 1% speak German. Such linguistic diversities often become a cause of cultural and political strife, but the people of Belgium adopted a novel type of governance system and resolved mutual differences arising from cultural diversities and regional differences. They amended the constitution repeatedly in such a way that no person felt alienated and everyone could live together harmoniously. The entire world praises this wisdom of Belgium."
   },
   {
    "type": "text",
-   "text": "श्रीलंका के समाज की जातीय बनावट:-- श्रीलंका एक द्वीपीय देश है जो भारत के दक्षिण तट से कुछ किलोमीटर की दूरी पर स्थित है। इसकी आबादी कोई दो करोड़ के लगभग है अर्थात हरियाणा के बराबर। बेल्जियम की भांति यहां भी कई जातिय समूहों के लोग रहते हैं।"
+   "text": "Ethnic Composition of Sri Lankan Society: Sri Lanka is an island nation situated a few kilometers off the southern coast of India. Its population is around two crores, roughly equal to that of Haryana. Like Belgium, people of several ethnic groups live here."
   },
   {
    "type": "text",
-   "text": "देश की अाबादी का कोई 74% भाग सिहलियों का है जबकि कोई 18% लोग तमिल हैं।बाकी भाग अन्य छोटे -छोटे जातीय समूहों जैसे ईसाइयों और मुसलमानों का है देश युद्ध पूर्वी भागों में तमिल लोग अधिक है जबकि देश के बाकी हिस्सों में सिहलीं लोग बहुसंख्या में हैं।यदि श्रीलंका में लोग चाहते तो वे भी बेल्जियम की भांति अपनी जातिय मसले का कोई उचित हल निकाल सकते थे परन्तु वहाँ के बहुसंख्यक समुदाय अथार्थ सिहलियों ने अपने बहुसंख्यकवाद को दूसरों पर थोपने का प्रयत्न किया जिससे वहां ग्रह युद्ध शुरू हो गया और आज तक थमने का नाम नहीं ले रहा है।"
+   "text": "About 74% of the country's population consists of Sinhalese, while about 18% are Tamils. The remaining share consists of other smaller ethnic groups such as Christians and Muslims. Tamil people are concentrated in the northern and eastern parts of the country, while Sinhalese people are in the majority in the rest of the country. If the people of Sri Lanka had wished, they could have found an appropriate solution to their ethnic problem like Belgium, but the majority community there, namely the Sinhalese, tried to impose their majoritarianism on others, which started a civil war that continues to this day."
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सत्ता की साझेदारी का क्या अर्थ है?",
-    "2. सरकार के अलग-अलग अंग कौन से हैं?",
-    "3. देश में सत्ता की सांझेदारी की क्या आवश्यकता है?",
-    "4. बहुसंख्यकवाद का क्या अर्थ है?",
-    "5. आधुनिक लोकतांत्रिक व्यवस्थाओं में सत्ता की सांझेदारी के अलग-अलग तरीके क्या हैं? इनमें से प्रत्येक का एक उदाहरण भी दें।"
+    "1. What is meant by power sharing?",
+    "2. What are the different organs of government?",
+    "3. What is the necessity of power sharing in a country?",
+    "4. What is meant by majoritarianism?",
+    "5. What are the different forms of power sharing in modern democratic systems? Give an example of each."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. सत्ता की साझेदारी का अर्थ है कि एक ऐसी कुशल राजनीतिक पद्धति जिसके द्वारा समाज के सभी वर्गों को देश की शासन प्रकिया में भागीदार बनाया जाता है।",
-    "2. सरकार के अलग-अलग अंग विधायिका, कार्यपालिका और न्यायपालिका है।",
-    "3. देश में सत्ता की साझेदारी की आवश्यकता इसलिए है ताकि कोई भी वर्ग यह महसूस ना कर सके कि उसकी अवहेलना हो रही है। वास्तव में सत्ता की भागीदारी लोकतंत्र का मूल मंत्र है।",
-    "4. बहुसंख्यकवाद एक ऐसी मान्यता है जिसके अंतर्गत कोई समुदाय बहुसंख्यक होने के नाते अपने मनचाहे ढंग से समाज के फैसलों को प्रभावित कर सकता है।",
-    "5. सत्ता की साझेदारी या बंटवारे के विभिन्न तरीके- आधुनिक लोकतांत्रिक व्यवस्थाओं में सत्ता की साझेदारी के अलग तरीके निम्नलिखित हैं:--",
-    "१. सत्ता के बंटवारे का पहला रूप हमें सरकार के तीन अंगों विधायिका,कार्यपालिका और न्यायपालिका में सत्ता के बंटवारे में मिलता है। जैसे भारत के संविधान ने शक्ति का विभाजन विधायिका कार्यपालिका और न्यायपालिका में कर रखा है शक्ति के ऐसे बंटवारे को क्षेतिज वितरण कहा जाता है।",
-    "२. सत्ता के बंटवारे का दूसरा स्वरूप हमें सरकार के बीच विभिन्न स्तरों में सत्ता के बंटवारे में मिलता है। सारे देश के लिए केंद्र"
+    "1. Power sharing means a proficient political system through which all sections of society are made participants in the governance process of the country.",
+    "2. The different organs of government are the legislature, executive, and judiciary.",
+    "3. Power sharing is necessary in a country so that no section feels neglected. In fact, power sharing is the core mantra of democracy.",
+    "4. Majoritarianism is a belief under which a community, being in a majority, can influence society's decisions in any way it wants.",
+    "5. Different forms of power sharing or distribution — the different ways of power sharing in modern democratic systems are as follows:",
+    "1. The first form of power sharing is found in the distribution of power among the three organs of government: legislature, executive, and judiciary. For example, the Constitution of India has divided power among the legislature, executive, and judiciary. Such a distribution of power is called a horizontal distribution.",
+    "2. The second form of power sharing is found in the distribution of power among different levels of government. There is a central government for the entire country,"
    ]
   },
   {
    "type": "text",
-   "text": "सरकार होती है प्रांत या क्षेत्रीय स्तर पर अलग सरकारें होती हैं। उच्चतर और निम्न स्तर की सरकारों के बीच सत्ता के इस बंटवारे को ऊर्ध्वाधर वितरण कहते हैं। भारत के संविधान में केंद्रीय और राज्य सरकारों की शक्तियों को अलग सूचियों में बांट दिया गया है।"
+   "text": "and separate governments at the provincial or regional level. This distribution of power between higher and lower levels of governments is called vertical distribution. In the Indian Constitution, the powers of the central and state governments have been divided into separate lists."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "३. सत्ता का कई बार बंटवारा सामाजिक समूहों जैसे- भाषा समूहों और धार्मिक समूहों में भी कर दिया जाता है। बेल्जियम की सामुदायिक सरकार इस व्यवस्था का एक उत्तम उदाहरण है।"
+    "3. Power is sometimes also shared among social groups, such as linguistic and religious groups. The community government of Belgium is an excellent example of this arrangement."
    ]
   },
   {
    "type": "text",
-   "text": ". कई बार सत्ता का बंँटवारा राजनीतिक दलों एवं दबाव समूहों में भी कर दिया जाता है। यदि अनेक पार्टियां मिलकर सरकार का निर्माण करते हैं तो सत्ता का बटवारा विभिन्न पार्टियों में कर दिया जाता है। कई बार इन पार्टियों में किसी विशेष विभाग के लिए भी होड लग जाती है।"
+   "text": "4. Power is sometimes also shared among political parties and pressure groups. If multiple parties form a government together, power is distributed among the various parties. Sometimes these parties even compete for specific portfolios."
   },
   {
    "type": "icons",
@@ -111,19 +111,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ – 1"
+     "label": "Chapter 1"
     },
     {
      "icon": "ic_2",
-     "label": "सारांश"
+     "label": "Summary"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

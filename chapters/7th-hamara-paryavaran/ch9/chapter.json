@@ -1,125 +1,125 @@
 {
- "title": "पाठ-9 शीतोष्ण घासस्थलों में जीवन",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 9: Life in the Temperate Grasslands",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "घासस्थल",
-   "text": "जिन प्रदेशो के पादप जीवन में प्रमुखत: घास की अधिकता होती है यह पृथ्वी का 1/4 भाग पर फैले हैं",
+   "term": "Grasslands",
+   "text": "Regions where grass dominates the plant life cover about one-fourth of the Earth's land surface.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "घासस्थल",
-   "text": "शीतोष्ण और उष्णकटिबंधीय",
+   "term": "Grasslands",
+   "text": "Temperate and Tropical",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-9 शीतोष्ण घासस्थलों में जीवन",
+   "caption": "Chapter 9: Life in the Temperate Grasslands",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्रेयरी",
-   "text": "उत्तरी अमेरिका के शीतोष्ण घासस्थल को प्रेयरी कहते है। ये समतल, मंद ढलान या पहाड़ियों वाले प्रदेश है।",
+   "term": "The Prairies",
+   "text": "The temperate grasslands of North America are known as the Prairies. It is a region of flat, gently sloping, or hilly land.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "-पश्चिम में रॉकी पर्वत एवं पूर्व में ग्रेट लेक -अमेरिका में प्रेयरी का अपवाहन मिसी -कनाडा में सासकेच्चन द्वारा होता हैं (नदी)"
+   "text": "Bound by the Rocky Mountains in the west and the Great Lakes in the east; in the USA, the prairies are drained by the tributaries of the Mississippi, and in Canada by the tributaries of the Saskatchewan (river)."
   },
   {
    "type": "def",
-   "term": "मूलनिवासी",
-   "text": "रेड इंडियन प्रेयरी:-लैटिन शब्द प्रिएटा से बना अर्थ शद्धल",
+   "term": "Native inhabitants",
+   "text": "Native Americans (Red Indians). Prairie: Derived from the Latin word 'priata' meaning meadow.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "जलवायु",
-   "text": "चरम तापमान वाली महाद्वीपीय जलवायु ग्रीष्म में तापमान 20°C तथा शीत ऋतु में 0° से – 20°C, वार्षिक वर्षा सामान्य",
+   "term": "Climate",
+   "text": "Continental climate with extreme temperatures: warm summers around 20°C and cold winters from 0°C to -20°C; annual rainfall is moderate.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "चिनूक",
-   "text": "स्थानीय गर्म पवन बहती है यहाँ",
+   "term": "Chinook",
+   "text": "A local hot wind blows here",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "वन्सपतिंजात एवं प्राणिजात",
-   "text": "पेड़:, शरपत, आल्डर, पॉप्लर – उपजाऊ मिट्टी होती है प्रमुख फसल: मक्का, अन्य, आलू, सोयाबीन, कपास, अल्फा -अल्फा -विशाल मवेशी फार्म को रैंच एवं देशमाल करने वाले को काओबॉय कहते है",
+   "term": "Flora and Fauna",
+   "text": "Trees: Willows, alders, and poplars – fertile soil. Major crop: Maize, along with potatoes, soybeans, cotton, and alfa-alfa. Huge cattle farms are called ranches and are looked after by sturdy men called cowboys.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "– प्रमुख पशु",
-   "text": "बाइसन, अन्य खरगोश, कइयोत, गोफर, प्रेयरी कुत्ता",
+   "term": "– Major animals",
+   "text": "Bison, rabbits, coyotes, gophers, and prairie dogs",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "लोग",
-   "text": "लोग परिश्रमी होते है, कृषि की वैज्ञानिक विधियों एवं ट्रैक्टर, हारबेस्टर तथा कंबाइन के उपयोग किए जाते है – यह विश्व का घान्यागार कहलाता है गेंहू के विशाल उत्पादन कारण – दुग्ध उत्पादन एक अन्य उद्योग है, कोयला लोहा जैसे खनिज पदार्थों के विशाल भंडार है – तथा इसे विश्व का सबसे बड़ा औगोगिक प्रदेश बन गया है",
+   "term": "People",
+   "text": "The people of this region are very hardworking, using scientific methods of cultivation along with tractors, harvesters, and combines. Due to huge surplus of wheat production, the Prairies are known as the 'Granaries of the world'. Dairy farming is another major industry. Large mineral deposits, particularly coal and iron, along with a good network of transport have made this the most industrialised region in the world.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "वेल्ड",
-   "text": "दक्षिण अफ्रीका के शीतोष्ण घासस्थल को वेल्ड कहते है यह 600M -1100M तक ऊँचे उर्मिल पठार होते है -यह ड्रैकैसबर्ग पर्वत से धीरे है पश्चिम में कालाहारी रेगिस्तान उत्तरपूर्व में उच्च वेल्ड है नदी – अरिंज, लिमपोपो",
+   "term": "The Velds",
+   "text": "The temperate grasslands of South Africa are called the Velds. Velds are rolling plateaus with varying heights ranging from 600 m to 1100 m. They are bound by the Drakensberg Mountains on the east, the Kalahari Desert to the west, and the High Velds in the north-east. Rivers: Orange and Limpopo.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "जलवायु",
-   "text": "नम जलवायु, शीत में ठंडी एवं शुष्क 5° C तो 10°स तक तापमान – जुलाई सबसे ठंडा माह, प्रीष्म ऋतु अल्पकालीन एवं गर्म वर्षा November to February तक ग्रीष्म ऋतु में होती है",
+   "term": "Climate",
+   "text": "Mild climate; winters are cold and dry with temperatures varying between 5°C and 10°C – July is the coldest month; summers are short and warm, with rainfall occurring mainly in the summer months from November to February.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "वनस्पति एवं प्राणिजात",
-   "text": "वनस्पति विरल होती है लाल घास वेल्ड की झड़ियो में पैदा, बबूल, मरोला",
+   "term": "Flora and Fauna",
+   "text": "Vegetation cover is sparse. Red grass grows in bush velds; acacia and maroola are seen in high velds.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "जानवर",
-   "text": "शेर, तेंदुआ, चीता, कुडु",
+   "term": "Animals",
+   "text": "Lions, leopards, cheetahs, and kudu",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "निवासी",
-   "text": "पशुपालन व् खनन के लिए प्रसिद्ध उपजाऊ भूमि नहीं होती, यहाँ मक्का, गेंहूँ, ज्वार,अखरोट,",
+   "term": "Inhabitants",
+   "text": "Known for cattle rearing and mining; soils are not very fertile. Main crops: maize, wheat, barley, oats,",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "आलू, प्रमुख फसल",
-   "text": "तम्बाकू, गन्ना, कपास",
+   "term": "and potatoes – major crops",
+   "text": "tobacco, sugarcane, cotton",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "-प्रमुख व्यवसाय",
-   "text": "भेड़ पालन, उन के लिए, यहाँ ऊनी उद्योग विकसित है",
+   "term": "– Major occupation",
+   "text": "Sheep rearing is done mainly for wool, and this has given rise to the wool industry here.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "-मैरिनो भेड़ प्रमुख प्रजाति",
-   "text": "दुग्ध उत्पादन -खनिज के प्रचुर भंडार लोहा, कोयला, सोना एवं हीरे यहाँ का प्रमुख खनन व्यवसाय",
+   "term": "– Merino sheep is a popular species",
+   "text": "Dairy farming; rich reserves of minerals – iron, coal, gold, and diamond mining are the major occupations here.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "– -जोहासबर्ग",
-   "text": "विश्व की स्वर्ण राजधानी",
+   "term": "– Johannesburg",
+   "text": "Gold capital of the world",
    "color": "purple"
   },
   {
@@ -128,19 +128,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

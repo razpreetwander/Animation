@@ -1,29 +1,29 @@
 {
- "title": "पाठ - 3 राज्य शासन कैसे काम करता है",
- "subtitle": "SAMAJIK EVAM RAJNITI · GRADE 7 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 3 - How the State Government Works",
+ "subtitle": "SOCIAL AND POLITICAL LIFE II (CIVICS) · GRADE 7 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "विधायक",
-   "text": "विधानसभा में सदस्य को विधायक (MLA) कहा जाता है मेंबर ऑफ लेजिसलेटिव असेंबली",
+   "term": "MLA",
+   "text": "A member of the Legislative Assembly is called a Member of the Legislative Assembly (MLA).",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "एक का चुनाव जनता द्वारा किया जाता है",
-    "यह मिलकर सरकार का गठन करते हैं निर्वाचन क्षेत्र :- इसका अर्थ एक निश्चित क्षेत्र से है यहां रहने वाले सब मतदाता अपना प्रतिनिधि चुनते है उदाहरण यह कोई पंचायत का वार्ड या वह क्षेत्र हो सकता है, जो विधानसभा सदस्य चुनता है।",
-    "राज्यों को निर्वाचन क्षेत्र में बांटा जाता है",
-    "प्रत्येक निर्वाचन क्षेत्र का एक विधायक होता है सत्ता पक्ष :- जिस राजनीतिक दल के विधायक बहुमत में जीत जाते हैं वह सरकार बनाते हैं और मुख्यमंत्री उसी दल का होता है इसे सत्ता पक्ष या सत्तारूढ़ पार्टी कहते हैं। विरोधी पक्ष :- अन्य जीते हुए विधायक विरोधी पक्ष होंगे राज्य का राज्यपाल मुख्यमंत्री और अन्य मंत्रियों की नियुक्ति करेगा। बहुमत :- इसका आश्चर्य ऐसी स्थिति से है जब किसी समूह के आधे से अधिक संख्या में लोगों किसी निर्णय या विचार से सहमत हो इसे साधारण बहुमत भी कहा जाता है।"
+    "Each one is elected by the people",
+    "Together they form the government. Constituency: A defined geographical area whose voters elect their representative, such as a panchayat ward or an area electing a member of the Legislative Assembly.",
+    "States are divided into constituencies",
+    "Every constituency has one MLA. Ruling party: The political party whose MLAs win a majority forms the government, and the Chief Minister belongs to that party; it is called the ruling party. Opposition: All other elected MLAs form the opposition; the Governor of the state appoints the Chief Minister and other ministers. Majority: A situation where more than half the members of a group agree on a decision or view, also known as a simple majority."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 3 राज्य शासन कैसे काम करता है",
+   "caption": "Chapter 3 - How the State Government Works",
    "color": "green"
   },
   {
@@ -32,19 +32,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

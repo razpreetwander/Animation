@@ -1,77 +1,77 @@
 {
- "title": "पाठ-11 इमारतें चित्र तथा किताबें",
+ "title": "Chapter 11: Buildings, Paintings and Books",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "लौह स्तंभ :-",
-   "text": "महरौली (दिल्ली) में कुतुबमीनार के परिसर में खड़ा यह लौह स्तंभ भारतीय शिल्पकरों की कुशलता का एक अद्भुत उदाहरण है। इसकी ऊँचाई 7.2 मीटर और वजन 3 टन से भी ज़्यादा है। इसका निर्माण लगभग 1500 साल पहले हुआ। इसके बनने के समय की जानकारी हमें इस पर खुदे अभिलेख से मिलती है। इतने वर्षों के बाद भी इसमें जंग नहीं लगा है।",
+   "term": "The Iron Pillar:",
+   "text": "The iron pillar at Mehrauli, Delhi, is a remarkable example of the skill of Indian crafts persons. It is made of iron, 7.2 m high, and weighs over 3 tonnes. It was made about 1,500 years ago. We know the date because there is an inscription on the pillar. Amazingly, the pillar has not rusted in all these years.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ईटों और पत्थरों की इमारतें :-हमारे शिल्पकरों की कुशलता के नमूने स्तूपों जैसी कुछ इमारतों में देखने को मिलते है।"
+   "text": "Buildings in brick and stone: The skills of our crafts persons are also apparent in the buildings that have survived, such as stupas."
   },
   {
    "type": "text",
-   "text": "स्तूप का शब्दिक अर्थ ‘ टीला ‘ होता है हालांकि स्तूप विभिन्न आकार के थे – कभी गोल या लंबे तो कभी बड़े या छोटे। उन सब में एक समानता है। प्राय: सभी स्तूपों के भीतर एक छोटा-सा डिब्बा रखा है। डिब्बों में बुद्ध या उनके अनुयायियों के शरीर के अवशेष ( जैसे दाँत ,हड्डी या राख ) या उनके द्वारा प्रयुक्त कोई चीज या कोई कीमती पत्थर अथवा सिक्के रखे रहते है।"
+   "text": "The word stupa means a mound. While there are several kinds of stupas, round and tall, big and small, these have certain common features. Generally, there is a small box placed at the centre or heart of the stupa. This may contain bodily remains (such as teeth, bone or ashes) of the Buddha or his followers, or things they used, as well as precious stones, and coins."
   },
   {
    "type": "text",
-   "text": "इसी धातु-मंजूषा कहते है। प्रारंभिक स्तूप , धातु-मंजूषा के ऊपर रखा मिट्टी का टीला होता था। बाद के कल में उस गुम्बदनुमा ढाँचे को तराशे हुए पत्थरों से ढक दिया गया। प्राय: स्तूपों के चारों ओर परिक्रमा करने के लिए एक वृताकार पथ बना होता था , जिसे प्रदक्षिण पथ कहते है। इस रास्ते को रेलिंग से घेर दिया जाता था , जिसे वेदिका कहते है।"
+   "text": "This box is known as a relic casket, and was covered with earth. Later, a layer of mud brick or baked brick was added on top. And then, the dome-like structure was sometimes covered with carved stone slabs. Often, a path, known as the pradakshina patha, was laid around the stupa. This was surrounded with railings."
   },
   {
    "type": "def",
-   "term": "साँची का स्तूप –",
-   "text": "मध्य प्रदेश इस काल में कुछ आरंभिक हिन्दू मंदिरों का भी निर्माण किया गया। मंदिरों में विष्णु , शिव तथा दुर्गा जैसी देवी-देवताओं की पूजा होती थी। मंदिरों का सबसे महत्वपूर्ण भाग गर्भगृह होता था , जहाँ मुख्य देवी या देवता की मूर्ति को रखा जाता था। पुरोहित , भक्त पूजा करते थे। भीतरगाँव जैसे मंदिरों में उसके ऊपर काफी ऊँचाई तक निर्माण किया जाता था, जिसे शिखर कहते थे। अधिकतर मंदिरों में मंडपनाम की एक जगह होती थी। यह एक सभागार होता था , जहाँ लोग इकट्ठा होते थे। महाबलीपुरम और ऐहोल मंदिर।",
+   "term": "Sanchi Stupa:",
+   "text": "Madhya Pradesh: Some of the earliest Hindu temples were also built at this time. Deities such as Vishnu, Shiva, and Durga were worshipped in these shrines. The most important part of the temple was the room known as the garbhagriha, where the image of the chief deity was placed. It was here that priests performed religious rituals, and devotees offered worship to the deity. Often, as at Bhitargaon, a tower, known as the shikhara, was built on top of the garbhagriha. Most temples also had a space known as the mandapa. It was a hall where people could assemble. Examples include Mahabalipuram and Aihole temples.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/stupa_temple_parts.svg",
-   "caption": "स्तूप और आरंभिक मंदिरों की संरचना",
+   "caption": "Structure of Stupas and Early Temples",
    "color": "orange",
    "width": 60
   },
   {
    "type": "def",
-   "term": "स्तूप तथा मंदिर किस तरह बनाए जाते थे :-",
-   "text": "पहला अच्छे किस्म के पत्थर ढूँढ़कर शिलाखंडों को खोदकर निकालना होता था। यहाँ पत्थरों को काट-छाँटकर तराशने के बाद खंभो , दीवारों की चौखटों , फ़र्शों तथा",
+   "term": "How were stupas and temples built:",
+   "text": "First, good quality stone had to be found, quarried, and transported to the place that was often carefully chosen for the new building. Here, these rough blocks of stone had to be shaped and carved into pillars, and panels for walls, floors and",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "छतों का आकार दिया जाता था। मुश्किल सबके तैयार हो जाने पर सही जगहों पर उन्हें लगाना काफी मुश्किल का काम था।"
+   "text": "ceilings. And then these had to be placed in precisely the right position, which was a difficult task."
   },
   {
    "type": "def",
-   "term": "पुस्तकों की दुनिया :-",
-   "text": "1800 साल पहले एक प्रसिद्ध तमिल महाकाव्य ‘ सिलप्पदिकारम ‘ की रचना इलांगो नामक कवि ने की। पुरानी कहानियाँ :- पुराण का शब्दिक अर्थ है प्राचीन। इनमे विष्णु , शिव , दुर्गा या पार्वती जैसे देवी-देवताओं से जुड़ी कहानियाँ हैं। दो संस्कृत महाकाव्य महाभारत और रामायण लंबे अर्से से लोकप्रय रहे हैं। पुराणों और महाभारत दोनों को ही व्यास नाम के ऋषि ने संकलित किया था। संस्कृत रामायण के लेखक वाल्मीकि मैने जाते है।",
+   "term": "The world of books:",
+   "text": "Around 1,800 years ago, a famous Tamil epic, the Silappadikaram, was composed by a poet named Ilango. Recording old stories: Purana literally means old. The Puranas contain stories about gods and goddesses, such as Vishnu, Shiva, Durga or Parvati. Two Sanskrit epics, the Mahabharata and Ramayana, had been popular for a very long time. Both the Puranas and the Mahabharata are supposed to have been compiled by Vyasa. Valmiki is recognised as the author of the Sanskrit Ramayana.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "विज्ञान की पुस्तकें :-",
-   "text": "इसी समय गणितज्ञ तथा खगोलशस्त्री आर्यभट्ट ने संस्कृत में आर्यभट्टीयम नामक पुस्तक लिखी। इसमें उन्होंने लिखा की दिन और रात पृथ्वी के अपनी धुरी पर चक्कर काटने की वजह से होते हैं , जबकि लगता है की रोज सूर्य निकलता है और डूबता है। उन्होंने ग्रहण के बारे में भी एक वैज्ञानिक तर्क दिया।",
+   "term": "Books on science:",
+   "text": "This was also the time when Aryabhata, a mathematician and astronomer, wrote a book in Sanskrit known as the Aryabhatiyam. He stated that day and night were caused by the rotation of the earth on its axis, even though it seems as if the sun is rising and setting everyday. He also developed a scientific explanation for eclipses.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "शून्य :-",
-   "text": "भारत के गतितज्ञों ने शून्य के लिए चिन्ह का अविष्कार किया",
+   "term": "Zero:",
+   "text": "Mathematicians in India invented a special symbol for zero.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "आयुर्वेद :-",
-   "text": "प्राचीन भारत मेंआयुर्वेद के दो प्रसिद्ध चिकित्स्क थे – चरक ” चरकसंहिता औषधिशास्त्र ( प्रथम – द्वितीय शताब्दी ईस्वी ) और सुश्रुत- ” सुश्रुतसंहिता में शल्य चिकत्सा (चौथी शताब्दी ईस्वी )।",
+   "term": "Ayurveda:",
+   "text": "Two famous practitioners of Ayurveda in ancient India were Charaka (1st–2nd centuries CE) who wrote the Charaka Samhita on medicine, and Sushruta (4th century CE) who wrote about elaborate surgical procedures in the Sushruta Samhita.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/science_books.svg",
-   "caption": "साहित्य, विज्ञान, शून्य और आयुर्वेद",
+   "caption": "Literature, Science, Zero and Ayurveda",
    "color": "green",
    "width": 60
   },
@@ -81,15 +81,15 @@
    "items": [
     {
      "icon": "iron_pillar",
-     "label": "महरौली लौह स्तंभ"
+     "label": "Mehrauli Iron Pillar"
     },
     {
      "icon": "shikhara_temple",
-     "label": "मंदिर व शिखर"
+     "label": "Temples and Shikhara"
     },
     {
      "icon": "aryabhata_globe",
-     "label": "आर्यभट्टीयम व शून्य"
+     "label": "Aryabhatiyam and Zero"
     }
    ]
   }

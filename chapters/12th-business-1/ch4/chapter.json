@@ -1,320 +1,320 @@
 {
- "title": "(भाग-1) पाठ-4 नियोजन",
+ "title": "(Part-1) Chapter-4 Planning",
  "subtitle": "BUSINESS STUDIES I · GRADE 12 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अन्तर (GAP)",
+   "text": "Gap",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "नियोजन ही इस अंतर (GAP) को पूरा करता है।"
+   "text": "Planning bridges this gap."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-1) पाठ-4 नियोजन",
+   "caption": "(Part-1) Chapter-4 Planning",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "( वतमानथति) हम कहाँ ह? (भावी थति) हम कहाँ जाना चाहते ह।"
+   "text": "(Present Position) Where are we? (Future Position) Where do we want to go?"
   },
   {
    "type": "heading",
-   "text": "अर्थ",
+   "text": "Meaning",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "नियोजन पूर्व में ही यह निश्चित कर लेना है कि क्या करना है तथा किसे करना है। नियोजन हमेशा कहाँ से कहाँ तक जाना है के बीच के रिक्त स्थान को भरता है। यह प्रबंध के आधारभूत कार्यों मे से एक है। इसके अन्तर्गत उद्देश्यों एवं लक्ष्यों का निर्धारण किया जाता है तथा उन्हें प्राप्त करने के लिए कार्य-विधि का निर्माण किया जाता है।"
+   "text": "Planning is deciding in advance what is to be done and who is to do it. Planning always bridges the gap between where we are and where we want to go. It is one of the basic functions of management. Under this, objectives and goals are determined and courses of action are formulated to achieve them."
   },
   {
    "type": "heading",
-   "text": "नियोजन का महत्व",
+   "text": "Importance of Planning",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. नियोजन, निर्देशन की व्यवस्था हैहै:- क्या किया जाना है इसका पहले से ही मार्गदर्शन करा कर नियोजन निर्देशन की व्यवस्था करता है। यह पूर्व निर्धारित क्रियाविधि से संबंधित होता है। यदि नियोजन नहीं होगा तो सभी व्यर्मचारी अलग-अलग दिशाओ मे व्याम करेंगे और संगठन के उद्देश्य प्राप्त ही नहीं हो पाएंगे।",
-    "2. नियोजन अनिश्चितत केके जोखिम को कम करता हैहै:- नियोजन एक ऐसी क्रिया है जो प्रबंधको जो भविष्य मे झाँकने का अवसर प्रदान करती है। ताकि गैर-आशान्वित घटनाओं के प्रभाव को घटाया जा सके।",
-    "3. नियोजन अपव्ययी क्रियाओं को कम करता हैहै:- नियोजन विभिन्न विभागों एवं व्यक्तियों के प्रयासों मे तालमेल स्थापित करता है जिससे अनुपयोगी गतिविधियाँ कम होती है।",
-    "4. नियोजन नव प्रवर्तन विचारो को प्रोत्साहित करता हैहै:- नियोजन विभिन्न विभागों एवं व्यक्तियों के प्रयासों मे तालमेल स्थापित करता है जिससे अनुपयोगी गतिविधियाँ कम होती है।",
-    "5. नियोजन निर्णय लेने को सरल बनाता हैहै:- नियोजन प्रबंधकों का प्राथमिक कार्य है इसके द्वारा नये विचार योजना का रूप लेते है। इस प्रकार नियोजन प्रबंधकों को नविकीकरण तथ सृजनशील बनाता है।",
-    "6. नियोजन निर्णय लेने को सरल बनाता हैहै:- प्रबन्धक विभिन्न विकल्पों का मूल्यांकन करके उनमें से सर्वोत्तम का चुनाव करता है। इसलिए निर्णयों को शीघ्र लिया जा सकता है।",
-    "7. नियोजन नियंत्रण केके मानकों का निर्धारण करता हैहै:- नियोजन वे मानक उपलब्ध कराता है जिसके वास्तविक निष्पादन मापे जाते हैं तथा मूल्यांकन किये जाते हैं नियोजन के अभाव मे नियंत्रण अन्धा है। अतः नियोजन नियंत्रण का आधार प्रस्तुत करता है।"
+    "1. Planning Provides Directions: By stating in advance what is to be done, planning provides direction for action. It relates to a predetermined course of action. If there is no planning, all employees would work in different directions and the objectives of the organisation would not be achieved at all.",
+    "2. Planning Reduces the Risks of Uncertainty: Planning is an activity that provides managers with an opportunity to look into the future so that the impact of unanticipated events can be reduced.",
+    "3. Planning Reduces Wasteful Activities: Planning establishes coordination among the efforts of various departments and individuals, thereby reducing unproductive activities.",
+    "4. Planning Promotes Innovative Ideas: Planning establishes coordination among the efforts of various departments and individuals, thereby reducing unproductive activities.",
+    "5. Planning Facilitates Decision Making: Planning is the primary function of managers; through it, new ideas take the shape of plans. In this way, planning makes managers innovative and creative.",
+    "6. Planning Facilitates Decision Making: A manager evaluates various alternatives and selects the best among them. Therefore, decisions can be taken quickly.",
+    "7. Planning Establishes Standards for Controlling: Planning provides the standards against which actual performance is measured and evaluated. Without planning, controlling is blind. Thus, planning provides the basis for controlling."
    ]
   },
   {
    "type": "heading",
-   "text": "नियोजन कि विशेषताएँ",
+   "text": "Features of Planning",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. नियोजन का ध्यान उद्देश्य प्राप्ति पर केंद्रित होता हैहै:- प्रबंध का शुभारंभ नियोजन से होता है और नियोजन का शुभारंभ उद्देश्य निर्माण से। उद्देश्य के अभाव मे किसी संगठन कि कल्पना भी नहीं की जा सकती।",
-    "2. नियोजन प्रबंध का सर्वोपरि कार्य हैहै:- नियोजन प्रबन्ध का प्रथम कार्य है। अन्य सभी कार्य जैसे संगठन नियुक्तिकरण, निर्देशन व नियंत्रण इसके बाद ही किए जाते है। नियोजन के अभाव मे प्रबंध का कोई भी कार्य पूरा नहीं किया जा सकता।",
-    "3. नियोजन सर्वव्यापक:- क्योंकि नियोजन कार्यक्रम म उपक्रम के सभी स्तरों के प्रबंधकों द्वारा किया जाता है। इसलिए इसे सर्वव्यापक कहना उचित होगा। योजना बनाना प्रत्येक प्रबंधक का जरूरी कार्य है चाहे वह प्रबंधक संस्था का प्रबंध संचालक हो या कारखाने में कार्य करने वाला कोई फोरमैन।",
-    "4. नियोजन सतत् हैहै:- नियोजन एक सतत् प्रक्रिया है क्योकि योजनाएँँ एक विशेष समय के लिए बनाई जाती है। अतः प्रत्येक समयावजि के बाद एक नई योजना कि आवश्यकता होती है।",
-    "5. नियोजन भविष्य वादी हैहै:- नियोजन के अन्तर्गत यह निश्चित किया जाता है कि क्या किया जाना है? कैसे किया जाना है? कब किया जाना है? किसके द्वारा किया जाना है? ये सभी भविष्य से संबंधित है।",
-    "6. नियोजन मेमे निर्णयन सम्मिलित हैहै:- नियोजन कि आवश्यकता उस समय पड़ती है जब किसी क्रिया को करने के लिए अनेक विकल्प उपलब्ध हो। नियोजनकर्ता विभिन्न विकल्पों मे से सर्वाधिक उपयुक्त विकल्प का चयन करता है। इसीलिए कहा जाता है कि नियोजन में निर्णयन सम्मिलित है।",
-    "7. नियोजन एक मानसिक अभ्यास हैहै:- नियोजन का संबंध कुछ करने से पहले सोचने के साथ है इसीलिए इसे मानसिक अभ्यास कहा जाता है।"
+    "1. Planning Focuses on Achieving Objectives: Management begins with planning, and planning begins with the setting of objectives. In the absence of objectives, an organisation cannot even be imagined.",
+    "2. Planning is a Primary Function of Management: Planning is the first function of management. All other functions such as organising, staffing, directing, and controlling are performed only after it. In the absence of planning, no function of management can be accomplished.",
+    "3. Planning is Pervasive: Since planning is carried out by managers at all levels of an enterprise, it is appropriate to call it pervasive. Making plans is an essential function of every manager, whether that manager is the Managing Director of the organisation or a foreman working in a factory.",
+    "4. Planning is Continuous: Planning is a continuous process because plans are prepared for a specific period of time. Therefore, after every time period, a new plan is required.",
+    "5. Planning is Futuristic: Under planning, it is decided what is to be done, how it is to be done, when it is to be done, and by whom it is to be done. All of these are related to the future.",
+    "6. Planning Involves Decision Making: Planning is needed when multiple alternatives are available to perform an activity. The planner selects the most suitable alternative from among various options. Therefore, it is said that planning involves decision making.",
+    "7. Planning is a Mental Exercise: Planning is concerned with thinking before doing something; therefore, it is called a mental exercise."
    ]
   },
   {
    "type": "heading",
-   "text": "नियोजन की सीमाएँ",
+   "text": "Limitations of Planning",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "1. आतंरिक सीमाएँ",
+   "text": "1. Internal Limitations",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. नियोजन दृढ़ता करता हैहै:- नियोजन व्यक्तियों की पहलशीलता एवं सृजनशीलता को हतोत्साहित कर सकता है। एक बार योजना बन जाने के बाद प्रबन्धक वातावरण मे हुए परिवर्तनों को ध्यान मे रखे बिना कठोरतापूर्वक इसका पालन करते है। अतः वे नए विचार एवं सुझाव लेने और देने बंद कर देते है। इसलिए विस्तृत नियोजन संगठन मे कठोर रूपरेखा का सृजन कर सकता है। अधीनस्थों से यह आशा कि जाती है कि वे पहले से ही निर्धारित योजना के अनुसार ही व्यवहार करे।",
-    "2. नियोजन परिवर्तनशील वातावरण मेमे प्रभावी नहीं रहता:- नियोजन भविष्य के बारे मे किये गये पूर्वानुमानो पर आधारित होता है, क्योकि भविष्य अनिश्चित एवं परिवर्तनशील होता है, इसिलए पूर्वानुमान प्रायः पूर्ण रूप से सही नहीं हो पाते।",
-    "3. नियोजन में भारी लागत आती हैहै:- धन एवं समय के रूप में नियोजन में ज्यादा लागत आती है।",
-    "4. नियोजन समय नष्ट करने वाली प्रक्रिया हैहै:- कभी-कभी योजनाएँँ तैयार करने मे इतना समय लगता है कि उन्हें लागू करने के लिए समय नहीं बचता है।",
-    "5. नियोजन सफलता का आश्वासन नहीं हैहै:- उपक्रम की सफलता उचित योजना के उचित क्रियान्वयन पर निर्भर करती है। प्रबंधको कि पूर्व में आजमायी गई योजना पर विश्वास करने कि प्रवृत्ति होती है, परन्तु यह सदैव आवश्यक नहीं है कि पहली योजना दोबारा भी सफल सिद्ध हो।",
-    "6. नियोजन रचनात्मकता को कम करता हैहै:- नियोजन उच्च प्रबंध द्वारा किया जाता है, जो अन्य स्तरों की रचनात्मकता को कम करता है। कया, कब और जिसके द्वारा किया जाता है, पहले से ही सुनिश्चित होता है। कर्मचारियों को केवल वैसे ही करना होता है।",
-    "2. बाहरी सीमाएँ:-नियोजन से सम्बंधित वे सीमाएँ जिन पर संगठन का कोई नियंत्रण नहीं होता बाहरी सीमाएँ कहलाती है। इनमें"
+    "1. Planning Leads to Rigidity: Planning can discourage individual initiative and creativity. Once a plan is made, managers rigidly follow it without taking into account changes in the environment. Consequently, they stop giving and accepting new ideas and suggestions. Therefore, detailed planning can create a rigid framework in the organisation. Subordinates are expected to act strictly in accordance with the predetermined plan.",
+    "2. Planning May Not Work in a Dynamic Environment: Planning is based on forecasts made about the future; since the future is uncertain and dynamic, forecasts are often not completely accurate.",
+    "3. Planning Involves Huge Costs: Planning involves high costs in terms of both money and time.",
+    "4. Planning is a Time-Consuming Process: Sometimes preparing plans takes so much time that no time is left to implement them.",
+    "5. Planning Does Not Guarantee Success: The success of an enterprise depends on the proper implementation of an appropriate plan. Managers have a tendency to rely on previously tried-and-tested plans, but it is not always necessary that a previously successful plan will succeed again.",
+    "6. Planning Reduces Creativity: Planning is done by top management, which reduces the creativity of other levels. What is to be done, when, and by whom is predetermined. Employees merely have to follow it.",
+    "2. External Limitations: Those limitations related to planning over which the organisation has no control are called external limitations. Among them,"
    ]
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित प्रमुख हैं",
+   "text": "the following are prominent:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. सरकारी नीति मैं परिवर्तन होने के कारण नियोजन असफल हो सकता है।",
-    "2. प्राकृतिक कारणों जैसे बाढ़, भूकंप, अदि के कारण भी नियोजन कि सफलता प्रभावित हो सकती है।",
-    "3. प्रतियोगियों द्वारा अपनाऐं जाने वाली व्यूह रचना मे बदलाव के कारण भी एक संगठन का नियोजन प्रभावी हो सकता है।",
-    "4. तकनीक मे होने वाले निरंतर बदलाव के कारण भी नियोजन प्रभावहीन हो सकता है।",
-    "5. आर्थिक तथा सामाजिक पर्यावरण के परिवर्तन से भी नियोजन असफल हो सकता है।"
+    "1. Planning may fail due to changes in government policy.",
+    "2. The success of planning can also be affected by natural causes such as floods, earthquakes, etc.",
+    "3. Planning of an organisation can also become ineffective due to changes in the strategies adopted by competitors.",
+    "4. Planning can also become ineffective due to continuous changes in technology.",
+    "5. Planning may also fail due to changes in the economic and social environment."
    ]
   },
   {
    "type": "heading",
-   "text": "नियोजन प्रक्रिया",
+   "text": "Planning Process",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. उद्देश्यों का निर्धारण:- नियोजन प्रक्रिया मे पहला कदम उद्देश्यों का निर्धारण करना है। उद्देश्य पूरे संगठन या विभाग के हो सकते है।",
-    "2. परिकल्पनाओ का विकास करना:- नियोजन भविष्य से संबंधित होता है तथा भविष्य अनिश्चित होता है। इसलिए प्रबंधकों को कुछ पूर्व कल्पनाएँ करनी होती हैं यह परिकल्पनाएँ कहलाती है। नियोजन मे पूर्व कल्पनाओं मे बाधाओं, समस्याओं आदि पर ध्यान दिया जाता है।",
-    "3. कार्यवाही की वैकल्पिक विधियों की पहचान:- उद्देश्य निर्धारण होने के बाद उन्हें प्राप्त करने के लिए विभिन विकल्पों की पहचान की जाती है।",
-    "4. विकल्पों का मूल्यांकन:- प्रत्येक विकल्प के गुण व दोष की जानकारी प्राप्त करना। विकल्पों का मूल्यांकन, उनके परिणामों को ध्यान मे रखकर किया जाता है।",
-    "5. विकल्पों का चुनाव:- तुलना व मूल्यांकन के बाद संगठन के उद्देश्यों तक पहुँचने के लिए बेहतरीन विकल्प चुना जाता है। (गुणों, अवगुणों, संसाधनों व परिणामों के आधार पर) विकल्प सर्वाधिक लाभकारी तथा कम से कम ऋणात्मक परिणाम देने वाला होना चाहिए।",
-    "6. योजना को लागू करना:- एक बार योजनाएँं विकसित कर ली जाए तो उन्हें क्रिया मे लाया जाता है। योजना के सफल क्रियान्वयन के लिए सभी सदस्यों का पूर्ण सहयोग आवश्यक होता है।",
-    "7. अनुवर्तन:- यह देखना की योजनाएँं लागू कि गई या नहीं। योजनाओ के अनुसार कार्य चल रहा है या नहीं। इनके ठीक न होने पर योजना में तुरन्त परिवर्तन किये जाते है। योजनाओं केके प्रकार: -"
+    "1. Setting Objectives: The first step in the planning process is setting objectives. Objectives may be for the entire organisation or for a department.",
+    "2. Developing Premises: Planning is concerned with the future, and the future is uncertain. Therefore, managers have to make certain assumptions, which are called planning premises. In planning, these premises pay attention to obstacles, problems, etc.",
+    "3. Identifying Alternative Courses of Action: After setting objectives, various alternatives are identified to achieve them.",
+    "4. Evaluating Alternative Courses: Obtaining information about the merits and demerits of each alternative. Alternatives are evaluated keeping their consequences in mind.",
+    "5. Selecting an Alternative: After comparison and evaluation, the best alternative is selected to achieve the organisation's objectives (on the basis of merits, demerits, resources, and consequences). The alternative should be the most beneficial and give the fewest negative results.",
+    "6. Implementing the Plan: Once plans are developed, they are put into action. Full cooperation of all members is essential for the successful implementation of a plan.",
+    "7. Follow-up Action: Checking whether plans have been implemented or not, and whether work is proceeding according to plans. If things are not going right, immediate changes are made to the plan. Types of Plans:"
    ]
   },
   {
    "type": "def",
-   "term": "योजना",
-   "text": "एक योजना संगठन द्वारा अपने उद्देश्यों को प्राप्त करने के लिए प्रस्तावित कार्यवाही हैं। यह दस्तावेज है जिसमें यह उल्लिखित होता है कि निश्चित उद्देश्यों को किस प्रकार प्राप्त किया जायेगा, एक निश्चित योजना के निर्धारण का महत्व इस तथ्य से स्पष्ट हो जाता है कि किसी उद्देश्य को प्राप्त करने के लिए एक से अधिक उपाए हो सकते है। तार्किक योजनाओ की सहायता से संगठन के उद्देश्य सरलतापूर्वक प्राप्त किये जा सकते हैं।",
+   "term": "Plan",
+   "text": "A plan is a proposed course of action by an organisation to achieve its objectives. It is a document that states how specific objectives will be achieved. The importance of formulating a definite plan is evident from the fact that there may be more than one way to achieve an objective. With the help of logical plans, organisational objectives can be achieved easily.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "एकल प्रयोग योजना",
-   "text": "व्यवसाय मे एकल प्रयोग योजना से हमारा आशय उस योजना से होता है जो कि विशिष्ट उद्देश्य वाली एकल परियोजना अथवा घटना हेतु तैयार कि जाती है, यह उन गतिविधियों पर लागू होती है जिनकी पुरावृत्ति अथवा जिनका दोहराव नहीं होता है। ये एक विशिष्ट उद्देश्य को प्राप्त करने हेतु तैयार की जाती हैं इस प्रकार की योजनाओं का विकास विशिष्ट परिस्थितियों के अनुरूप ही किया जाता है। एक एकल प्रयोग योजना कि अवधि विचारार्थ परियोजना अथवा कार्य पर निर्भर करती है जो कि एक दिन से लेकर कई माह तक भी हो सकती है, उदाहरण के लिए एक विशेष विज्ञान अभियान कि रूपरेखा, विज्ञान अभियान के क्रियान्वयन के पश्चात्‌ इस योजना कि प्रासंगिकता समाप्त हो जाएगी यद्यपि इस प्रकार की योजनाएँँ भविष्य मे नयी योजनाएँँ तैयार करने हेतु उपयोगी होती है।",
+   "term": "Single-use Plan",
+   "text": "In business, a single-use plan refers to a plan prepared for a one-time project or event with a specific objective; it applies to activities that do not repeat or recur. These are prepared to achieve a specific objective, and such plans are developed to suit specific situations. The duration of a single-use plan depends on the project or task under consideration, which may range from a single day to several months—for example, the outline of a special advertising campaign. After the execution of the advertising campaign, the relevance of this plan ends, although such plans are useful for preparing new plans in the future.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "एकल उपयोग योजनाओं केके प्रकार: -"
+   "text": "Types of Single-use Plans:"
   },
   {
    "type": "def",
-   "term": "प्रोग्राम",
-   "text": "प्रोग्राम किसी विशेष कार्यों को पूरा करने के लिए बने गई एकल उपयोग विस्तृत योजना होती है जिसमें उद्देश्यों, नीतियों, प्रक्रियाओं तथा नियमों का संयोग होता है।",
+   "term": "Programme",
+   "text": "A programme is a detailed single-use plan formulated to accomplish specific tasks, comprising a combination of objectives, policies, procedures, and rules.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "बजट",
-   "text": "बजट अनुमानित परिणामों का वितरण है जिन्हें भविष्य के निश्चित समय अंतराल के लिए गनित्य गणितीय शब्दों में व्यक्त किया जाता है। बजट व्यई प्रव्यार के होते है। जैसे:- राकेट, बिक्री बजट आदि।",
+   "term": "Budget",
+   "text": "A budget is a statement of expected results expressed in numerical terms for a definite period of time in the future. Budgets are of several types, such as cash budget, sales budget, etc.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "स्थाई योजनाएँ",
-   "text": "स्थाई योजनाओं से हमारा आशय उन योजनाओं से होता है जो कि व्यवसाय में अनेक बार प्रयुक्त होती हैं क्योंकि ये उन संगठनात्मक परिस्थितियों पर ध्यान देती हैं जो व्यवसाय मे बार-बार उत्पन्न होती है, इस प्रकार कि योजनाएँँ प्रायः एक बार बनाई जाती है तथा लम्बे समय तक आवश्यक संशोधनों के साथ अपनी उपयोगिता बनाये रखती है। उदाहरण के लिए एक नए व्यवसाय को स्थापित करने कि योजना जो व्यवसाय प्रारंभ करने से पहले से लेकर व्यवसाय की प्रगति के प्रयासों तक सभी मे प्रयुक्त होती रहती है।",
+   "term": "Standing Plans",
+   "text": "Standing plans refer to those plans that are used repeatedly in business because they address organisational situations that occur repeatedly. Such plans are generally made once and maintain their usefulness over a long period with necessary modifications. For example, a plan to set up a new business, which continues to be used from before starting the business to all efforts made for the progress of the business.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्थाई योजनाओं केके प्रकार: -"
+   "text": "Types of Standing Plans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. उद्देश्यः- उद्देश्य से अभिप्राय उन अंतिम बिन्दुओ से होता है जिन्हें प्राप्त करने के लिए संगठन प्रयत्नशील रहता हैं उद्देश्य प्रबंध का वह गंतव्य स्थान हैं, जहाँ उसे भविष्य मे पहुँचना है। नियोजन के अन्तर्गत सर्वप्रथम उद्देश्यों का निर्धारण किया जाता है।"
+    "1. Objectives: Objectives refer to those end points that an organisation strives to achieve. Objectives are the destination of management where it has to reach in the future. Under planning, objectives are determined first."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- बिक्री को 10 प्रतिशत बढ़ाना, निवेश पर 20 प्रतिशत कि दर से आय प्राप्त करना। उद्देश्य स्पष्ट होना चाहिए तथा ये मापने एवम् प्राप्त करने योग होना चाहिए।"
+   "text": "Example: Increasing sales by 10 percent, earning a return of 20 percent on investment. Objectives should be clear and they should be measurable and achievable."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "2. व्यूह रचना / मोचबिंदी:- व्यूह रचना से अभिप्राय उन योजनाओ से होता है जिन्हें एक संगठन परिस्थितियों एवं अवसरों का सामना करने के लिए तैयार करता है यह एक विस्तृत योजना है, जिसमें निम्नलिखित आयाम शामिल होते हैं:- (i) दीर्घकालीन उद्देश्य (i) एक निश्चित कार्य करने का तरीका अपनाना (iii) उद्देश्य प्राप्ति के लिए संसाधनों का आबंटन करना। (बदले वातावरण का सामना करने खासतौर पर जब कोई योजना) प्रतियोगियों कि योजनाओं का सामना करने के उद्देश्य से बने जाती है तो उसे कार्यनीति / व्यूह रचना कहा जाता है। उदाहरण:- विपणन व्यूहरचना आदि।",
-    "3. निति:- नीतियाँ सामान्य दिशा निर्देश / कथन होते है जो उद्देश्यों कि प्राप्ति के लिए किये गये निर्णयों में एकरूपता लाते है। नीतियाँ संस्था में कार्यरत प्रबंध को दिशा निर्देश प्रदान करती है। ये अपेक्षाकृत लचीली होती है जिनमें आवश्यकता पड़ने पर िवर्तन किया जा सकता है। उदाहरण: संस्था द्वारा नकद आधार पर ही बिक्री करना, संस्था मे उपलब्ध कुछ पदों को महिलाओं के लिए अरक्षित करना।",
-    "4. कार्यविधि:- कार्यविधियाँ वे योजनाएँ होती है जो किसी कार्य को पूरा करने के लिए की जाने वाली विभिन्न क्रियाओं का क्रम निश्चित करती है। इसके द्वारा यह दर्शाया जाता है कि किसी कार्य को किस प्रकार / क्रम मे करना है। इसके द्वारा कार्यों के निष्पादन मे सहायता प्रदान कि जाती है उदाहरण: क्रमचारियों के चयन के लिए अपने जाने वाली प्रक्रिया।",
-    "5. नियम:- नियम वे विशिष्ट कथन होते है जो बताते है कि किसी विशेष परिस्थिति मे क्या करना है और क्या नहीं"
+    "2. Strategy: Strategy refers to those plans that an organisation formulates to face situations and opportunities. It is a comprehensive plan that includes the following dimensions: (i) long-term objectives, (ii) adopting a specific course of action, and (iii) allocating resources to achieve the objective. When a plan is made to cope with a changing environment, especially to counter competitors' plans, it is called a strategy. Example: Marketing strategy, etc.",
+    "3. Policy: Policies are general guidelines or statements that bring uniformity in decisions made to achieve objectives. Policies provide guidance to management working in the organisation. They are relatively flexible and can be modified when needed. Example: Selling only on a cash basis by the enterprise, reserving certain posts available in the enterprise for women.",
+    "4. Procedure: Procedures are plans that fix the sequence of various activities to be performed to complete a task. They indicate the manner and sequence in which a task is to be done. They provide assistance in the execution of work. Example: The process adopted for selecting employees.",
+    "5. Rules: Rules are specific statements that tell what is to be done and what is not to be done in a particular situation."
    ]
   },
   {
    "type": "text",
-   "text": "करना। इनके द्वारा यह निर्धारित किया जाता है कि कार्य करते समय किन बातो का ध्यान रखना चाहिए। नियम निश्चित एवं कठोर होते है तथा इनके द्वारा संस्था मे अनुशासन सुनिश्चित किया जाता है। उदाहरण:- \"धुम्रपान निषेध\" आदि। नियम तोड़ने पर फाइन का भी प्रावधान होता हैं।"
+   "text": "They specify what things should be kept in mind while working. Rules are fixed and rigid, and they ensure discipline in the organisation. Example: \"No Smoking\", etc. There is also a provision for a fine on breaking a rule."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "6. प्रणाली/तरीका:-/तरीका:- प्रणाली किसी कार्य को करने का मान्य तरीका होता है। किसी कार्य को करने के कई तरीके हो सकते है लेकिन केवल वही तरीका अपनाना चाहिए जिसमे लागत न्यूनतम आए। प्रणाली लोचशील होती है।"
+    "6. Method: A method is the prescribed way of doing a task. There may be several ways of doing a task, but only that method should be adopted which entails the minimum cost. A method is flexible."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- किसी संस्था मे कर्मचारियों को प्रशिक्षित करने के कई तरीके हो सकते है। जैसे:- प्रक्षिक्षुता प्रणाली, प्रकोठठशाला प्रणाली अदि।"
+   "text": "Example: There can be several methods of training employees in an organisation, such as the apprenticeship method, vestibule training method, etc."
   },
   {
    "type": "heading",
-   "text": "एकल प्रयोग योजना एवं स्थाई योजना के मध्य अंतर",
+   "text": "Difference between Single-use Plan and Standing Plan",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "क्ः.म. एकल प्रयोग योजना स्थाई योजना अंतर का आधार"
+   "text": "S.No. | Single-use Plan | Standing Plan | Basis of Difference"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. आशय व्यवसाय मे एकल प्रयोग योजना से हमारा स्थाई योजना से हमारा आशय उन योजनाओं से होता आशय उस योजना से होता है जो एक है जो कि व्यवसाय में अनेक बार प्रयुक्त होती है, क्योंकि विशिष्ट उद्देश्य वाली एकल परयोजना ये उन संगठनात्मक परिस्थितियाँ पर ध्यान करती है अथवा घटना हेतु तैयार की जाती है। जो व्यवसाय मे बार उत्पन्न होती हैं।",
-    "2. उद्देश्य ये एक विशिष्ट उद्देश्य को प्राप्त करने हेतु स्थाई योजना प्रायः बार-बार पुनरावृत होनेवाली कि जाती है। क्रियाओं हेतु बने जाती है।",
-    "3. क्षेत्र इनका क्षेत्र तुलनात्मक रूप से व्यापक होता है।"
+    "1. Meaning — Single-use Plan: A single-use plan in business refers to a plan prepared for a one-time project or event with a specific objective. Standing Plan: A standing plan refers to plans that are used repeatedly in business because they address organisational situations that occur frequently.",
+    "2. Objective — Single-use Plan: These are prepared to achieve a specific objective. Standing Plan: Standing plans are generally made for frequently recurring activities.",
+    "3. Scope — Standing Plan: Their scope is comparatively wider."
    ]
   },
   {
    "type": "heading",
-   "text": "इनका क्षेत्र एक कार्य विशेष तक सिमित",
+   "text": "Single-use Plan: Their scope is limited",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "होता है।"
+   "text": "to a specific task."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "4. स्थायित्व होती है। व आवश्यक सुधार के बाद-बार बार प्रयुक्त एकल प्रयोग योजना निश्चित उद्देश्यपूर्ण होने के साथ ही समाप्त हो जाती है।"
+    "4. Stability — Single-use Plan: A single-use plan ends as soon as its specific objective is achieved. Standing Plan: They are used repeatedly after necessary modifications."
    ]
   },
   {
    "type": "heading",
-   "text": "स्थाई योजनाएँँ प्रायः सापेक्षिक रूप से अधिक स्थाई",
+   "text": "Standing plans are generally relatively more",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "होती है।"
+   "text": "stable in nature."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "5. उदाहरण संस्था मे हर बार नया रोकड़ बजट बनाया कंपनी मे एक निश्चित पद हेतु भारती एवं चयन जाता है। प्रक्रिया।"
+    "5. Example — Single-use Plan: A new cash budget is prepared every time in the organisation. Standing Plan: Recruitment and selection procedure for a specific position in a company."
    ]
   },
   {
    "type": "heading",
-   "text": "उद्देश्य एवं रणनीति मे अन्तर",
+   "text": "Difference between Objective and Strategy",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अंतर का उद्देश्य रणनीति आधार"
+   "text": "Basis of Difference | Objective | Strategy"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. अर्थ उद्देश्य वे अंतिम बिंदु होते है जिन्हें प्राप्त करने के लिए रणनीति उद्देश्य प्राप्ति के लिए बनाई गई एक विस्तृत संगठन कि सभी क्रियाएं अग्रसर होती है। भोजन होती है।",
-    "2. उद्देश्यों के लिए जरूरी है कि वे अपने योग्य हो और जब भी एक रणनीति बनाई जाती है तो व्यवसायिक"
+    "1. Meaning — Objective: Objectives are the end points towards which all activities of an organisation are directed. Strategy: A strategy is a comprehensive plan formulated to achieve objectives.",
+    "2. Objective: Objectives must be measurable; Strategy: Whenever a strategy is formulated, the business"
    ]
   },
   {
    "type": "text",
-   "text": "उन्हें निर्धारित समय मे प्राप्त किया जा सकता है। वातावरण को ध्यान मे रखना जरूरी होता है।"
+   "text": "Objective: they can be achieved within a stipulated time; Strategy: environment must be kept in mind."
   },
   {
    "type": "heading",
-   "text": "तत्त्व",
+   "text": "Elements",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उद्देश्य एवं नीति मे अंतर अंतर का आधार उद्देश्य नीति"
+   "text": "Difference between Objective and Policy — Basis of Difference | Objective | Policy"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उद्देश्य वे अंतिम बिंदु है जिन्हें प्राप्त किया जाता है। नीतियां उद्देश्य प्राप्ति का साधन होती है।"
+    "1. Objective: Objectives are the end points that are achieved. Policy: Policies are the means to achieve objectives."
    ]
   },
   {
    "type": "text",
-   "text": "2 बिना उद्देश्य के किसी भी संस्था की स्थापना नहीं इनका निर्धारण करना इतना आवश्यक नहीं है। ये आवश्यकता हो सकती। अतः यह आवश्यक हैं। बनाई भी जा सकती है और नहीं भी।"
+   "text": "2. Necessity — Objective: No organisation can be established without objectives; therefore, they are essential. Policy: Formulating them is not as compulsory; they may or may not be framed."
   },
   {
    "type": "heading",
-   "text": "नीति तथा कार्यविधि में अंतर",
+   "text": "Difference between Policy and Procedure",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अंतर का आधार निति कार्यविधि"
+   "text": "Basis of Difference | Policy | Procedure"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. नीतियों मे इस बात कि व्याख्या की जाती है कि संस्था | कार्यविधियाँ यह निश्चित करती है कि नीतियों मे उद्देश्य के उद्देश्य को पूरा करने के लिए कैसे कार्य करना है। निर्धारित कार्यों को पूरा करने का क्रम कया होगा।",
+    "1. Policy: Policies explain how work is to be done to fulfil the objectives of the organisation. Procedure: Procedures determine the sequence of completing the tasks laid down in policies.",
     "2."
    ]
   },
   {
    "type": "heading",
-   "text": "मार्गदर्शक",
+   "text": "Guide",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ये विचारो एवं निर्णय लेने की मार्गदर्शक है। ये कार्यवाही करने का मार्गदर्शन करती है।"
+   "text": "Policy: These are guides to thinking and decision making. Procedure: These guide the course of action."
   },
   {
    "type": "icons",
@@ -322,19 +322,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अन्तर (GAP)"
+     "label": "Gap"
     },
     {
      "icon": "ic_2",
-     "label": "अर्थ"
+     "label": "Meaning"
     },
     {
      "icon": "ic_3",
-     "label": "नियोजन का महत्व"
+     "label": "Importance of Planning"
     },
     {
      "icon": "ic_4",
-     "label": "नियोजन कि विशेषत"
+     "label": "Features of Planning"
     }
    ]
   }

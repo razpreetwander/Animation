@@ -1,134 +1,134 @@
 {
- "title": "पाठ - 9 शरीर क्रिया विज्ञान, जीव यांत्रिकी और खेल",
+ "title": "Chapter 9: Physiology, Biomechanics and Sports",
  "subtitle": "PHYSICAL EDUCATION · GRADE 11 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "स्मरणीय बिन्दु",
+   "text": "Points to Remember",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "पेशीय गति विज्ञान का अर्थ (Kinesiology) पेशीय गति विज्ञान अथवा प्राणी गतिकी विज्ञान की वह शाखा है, जिसमें जीव के शरीर की गति के विषय में सुव्यवस्थित एवं क्रमबद्ध तरीके से अध्ययन करते हैं।"
+   "text": "Meaning of Kinesiology: Kinesiology is that branch of science in which the movement of the human or living body is studied in a systematic and orderly manner."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 9 शरीर क्रिया विज्ञान, जीव यांत्रिकी ...",
+   "caption": "Chapter 9: Physiology, Biomechanics and Sports",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इस विज्ञान में शरीर की उन क्रियाओं का अध्ययन किया जाता है जिसमें की शरीर की बनावट, मांसपेशी, हड्डियों, जोड़ तथा उसके कार्यरत तन्त्र जो जीव को गति प्रदान करते है, एवं जीव की गति को प्रभावित करते है, दूसरे शब्दों में प्राणी का शरीर किस प्रकार बल पैदा कर शरीर को गति प्रदान करता है, इन क्रियाओं का अध्ययन हम इस विज्ञान के अन्तर्गत करते हैं। बायो मैकेनिक्स शब्द दो शब्दों के मेल से बना है बायो का अर्थ ‘जीव’ और मैकेनिक्स का संबंध भौतिक विज्ञान के क्षेत्र से हैं।"
+   "text": "In this science, those actions of the body are studied which involve body structure, muscles, bones, joints, and the active systems that provide movement to the organism and affect its movement; in other words, under this science we study how a living body generates force to produce movement. The word Biomechanics is formed by combining two words: 'Bio' means living organism and 'Mechanics' belongs to the field of Physics."
   },
   {
    "type": "text",
-   "text": "अतः बायोमैकेनिक्स विज्ञान का ऐसा क्षेत्र से है। जहाँ शक्ति का प्रयोग कर शारीरिक क्रियाएँ की जाती है।"
+   "text": "Hence, biomechanics is that field of science where physical activities are performed by applying force."
   },
   {
    "type": "heading",
-   "text": "अथात",
+   "text": "That is,",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "\"शारीरिक क्रियाओं के अध्ययन को बायोमैकेनिक्स कहा जाता है।\" खेलों में जीव-यान्त्रिकी का महत्त्व (Importance of Bio-Mechanics in Sports) खेल प्रदर्शन में सुधार खेल तकनीक में सुधार खेल उपकरणों का विकास प्रशिक्षण तकनीको में सुधार खेल चोंटों से बचाव मानव शरीर को समझने में सहायक सुरक्षा सिद्धांत का ज्ञान नयी खोज करने में सहायक खिलाड़ियों में आत्म-विश्वास पैदा करने में सहायक शरीर को स्वस्थ बनाए रखने में सहायक खेलों की लोकप्रियाता बढ़ाने में सहायक उत्तोलक-इसके प्रकार एवं खेलो में इनका प्रयोग (Lever its Types and its Application in Sports) उत्तोलक- ये एक दृढ़ छड़ होती है, जिसमें कम बल लगाकर अधिक भार उठाया जा सकता है। यह छड़ एक धुरी पर घुमती है जिसे फलक्रम कहते हैं।"
+   "text": "\"The study of physical movements is called Biomechanics.\" Importance of Biomechanics in Sports: Improvement in sports performance; improvement in sports technique; development of sports equipment; improvement in training techniques; prevention of sports injuries; helpful in understanding the human body; knowledge of safety principles; helpful in making new discoveries; helpful in building self-confidence among athletes; helpful in keeping the body healthy; helpful in increasing the popularity of sports. Lever — Its Types and Its Application in Sports: Lever — It is a rigid bar with which a heavy load can be lifted by applying less force. This bar rotates on a fixed pivot called the fulcrum."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रथम श्रेणी का उत्तोलक:ः- प्रथम श्रेणी के उत्तोलक में धुरी, बीच में तथा भार व बल सिरों पर होते हैं। प्रतिरोध, आधार (धुरी) बल"
+    "1. First-Class Lever: In a first-class lever, the fulcrum is in the middle, while the load and effort are at the two ends. Resistance (Load) — Fulcrum (Axis) — Force (Effort)."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरणः- सीसा झूला, कैंची और साइकिल के ब्रेक आदि"
+   "text": "Examples: See-saw, scissors, and bicycle brakes, etc."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. द्वितीय श्रेणी का उत्तोलक:- द्वितीय श्रेणी के उत्तोलक में भार मध्य में तथा बल व धुरी सिरों पर होते हैं। आधार (धुरी), प्रतिरोध, बल"
+    "2. Second-Class Lever: In a second-class lever, the load is in the middle, while the effort and fulcrum are at the two ends. Fulcrum (Axis) — Resistance (Load) — Force (Effort)."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरणः- पंचिंग मशीन, पुश-अप, व कैलिस्थैनिक्स आदि।"
+   "text": "Examples: Punching machine, push-ups, and calisthenics, etc."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "3. तृतीय श्रेणी का उत्तोलक:- तृतीय प्रकार के उत्तोलक में बल बीच में तथा धुरी व भार सिरों पर होते हैं। प्रतिरोध, बल, आधार (धुरी)"
+    "3. Third-Class Lever: In a third-class lever, the effort is in the middle, while the fulcrum and load are at the two ends. Resistance (Load) — Force (Effort) — Fulcrum (Axis)."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहारणः- बैसबाॅल वैट्स, टेनिस रैकेट व वोट पैडल्स आदि। संतुलन-गतिशील एवं स्थिर तथा गुरूत्व केन्द्र व खेलों में इसका प्रयोग (Equilibrium-Dynamic and static and centre of gravity and its application) संतुलनः- किसी बिंदु पर कार्य करने वाले बल का परिणाम जब शून्य होता है, तो ऐसी स्थिति को सन्तुलन कहते हैं। गतिशील सन्तुलनः- किसी व्यक्ति या वस्तु द्वारा गतिशील रहते हुए स्थिरता बनाए रखने को गतिशील सन्तुलन कहते हैं। स्थिर सन्तुलनः- जब व्यक्ति स्थिर अवस्था में होता है तब उसे स्थिर संतुलन कहते हैं।"
+   "text": "Examples: Baseball bats, tennis rackets, and boat paddles, etc. Equilibrium — Dynamic and Static, and Centre of Gravity and Its Application in Sports: Equilibrium — When the resultant of all forces acting at a point is zero, such a state is called equilibrium. Dynamic Equilibrium — Maintaining stability by a person or object while in motion is called dynamic equilibrium. Static Equilibrium — When a person is in a stationary state, it is called static equilibrium."
   },
   {
    "type": "heading",
-   "text": "अथवा",
+   "text": "OR",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जब गुरूत्व केन्द्र स्थिर अवस्था में होता है, तो वह अवस्था स्थिर संतुलन की होती है।"
+   "text": "When the centre of gravity is in a stationary state, that state is one of static equilibrium."
   },
   {
    "type": "heading",
-   "text": "स्थिरता केके सिद्धांत (Principles of Stability)",
+   "text": "Principles of Stability",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. सहारे के लिए चैड़ा आधार चाहिए।",
-    "2. स्थिरता शरीर के भार के अनुपातिक होती है।",
-    "3. जब गुरूत्व केन्द्र आधार के मध्य में होता है तब अधिक स्थिरता होती है।",
-    "4. गुरूत्व केन्द्र नीचे रखने से स्थिरता बढ़ती है। गुरूत्व केन्द्र व खेलों में इसका प्रयोग (Centre of Gravity and its Application in Sports) गुरूत्व केन्द्र:- \"गुरूत्व केन्द्र यह एक काल्पनिक बिंदु है जिसके चारों ओर शरीर संतुलित रहता है।\" केन्द्र अपना स्थान बदलता है। अन्यथा यह निश्चित (Fix) होता है।"
+    "1. A broader base of support is needed for stability.",
+    "2. Stability is directly proportional to the weight of the body.",
+    "3. Stability is greater when the centre of gravity lies over the middle of the base.",
+    "4. Lowering the centre of gravity increases stability. Centre of Gravity and Its Application in Sports: Centre of Gravity — \"Centre of gravity is an imaginary point around which the body remains balanced.\" The centre changes its position with movement; otherwise, it remains fixed."
    ]
   },
   {
    "type": "text",
-   "text": "बलः- एक शरीर द्वारा दूसरे शरीर को धकेलने या खींचने की प्रक्रिया को बल कहते है। बल किसी वस्तु के भार एवं त्वरण के गुणनफल के बराबर होता है। जैसे- F=mxa बल केके प्रकार"
+   "text": "Force: The process of pushing or pulling one body by another body is called force. Force is equal to the product of the mass of an object and its acceleration, such as F = m × a. Types of Force:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. केन्द्रभिमुखी बल",
-    "2. केन्द्रविमुखी बल",
-    "3. गुरूत्व बल",
-    "4. घर्षण बल",
-    "5. स्थाई बल खेलों में बल का महत्त्व (Importance of Force in Sports)",
-    "1. गति उत्पन्न करने में सहायक",
-    "2. गतिशील वस्तु को रोकने में सहायक",
-    "3. वस्तु को फेंकने में सहायक",
-    "4. वस्तु को ऊपर उठाने में सहायक",
-    "5. वस्तु को खींचने एवं धक्का देने में सहायक"
+    "1. Centripetal Force",
+    "2. Centrifugal Force",
+    "3. Gravitational Force",
+    "4. Frictional Force",
+    "5. Static Force. Importance of Force in Sports:",
+    "1. Helpful in producing motion",
+    "2. Helpful in stopping a moving object",
+    "3. Helpful in throwing an object",
+    "4. Helpful in lifting an object upward",
+    "5. Helpful in pulling and pushing an object"
    ]
   },
   {
    "type": "text",
-   "text": "उत्पलावन- (Buoyancy) किसी तरल (द्रव्य या गैस) में आंशिक या पूर्ण रूप से डूबी किसी वस्तु पर ऊपर की ओर लगने वाला बल उत्पलावन बल कहलाता है। उत्पलावन बल, नावों, जलयानों, गुब्बारों आदि के कार्यों के लिए जिम्मेदार है। उत्पलावन बल का प्रतिपादन सर्वप्रथम आर्केमिडीज ने किया था।"
+   "text": "Buoyancy: The upward force acting on an object partially or fully submerged in a fluid (liquid or gas) is called buoyant force. Buoyant force is responsible for the functioning of boats, ships, balloons, etc. The principle of buoyancy was first propounded by Archimedes."
   },
   {
    "type": "heading",
-   "text": "उत्प्लावन केके प्रकार",
+   "text": "Types of Buoyancy",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. घनात्मक उत्पलावन (Positive buoyancy) जब द्रव्य में कोई वस्तु ऊपर की ओर तैरती है या ऊपरी सतह पर बनी रहती है, तब इसे धनात्मक उत्पलावन कहते है।",
-    "2. त्रणात्मक उत्पलावन (Negative Buoyancy) जब कोई वस्तु द्रव्य में डूब जाती है या फिर निचली सतह पर ही बनी रहती है, ऐसी अवस्था-को ऋणात्मक उत्पलावन कहते है।",
-    "3. ऋणात्मक (Neutral buoyancy) जब कोई वस्तु द्रव्य में पूरी तरह डूबती नहीं है, न ही निचली सतह पर जाती है, ऐसी अवस्था को ऋणात्मक Neutral buoyancy कहा जाता है। उत्त्प्लावन बल की गणना आर्केमिडीज के सिद्धान्त द्वारा की जाती है जिसके अनुसार- यदि कोई वस्तु किसी तरल में आशिंक या पूर्ण रूप में डूबी होती है तो उसके भार में कमी होती है। भार में यह कमी, उस वस्तु द्वारा हटाये गये तरल के भार के बराबर होती है।"
+    "1. Positive Buoyancy: When an object floats upward or stays on the upper surface of a liquid, it is called positive buoyancy.",
+    "2. Negative Buoyancy: When an object sinks in a liquid or remains at the bottom surface, such a state is called negative buoyancy.",
+    "3. Neutral Buoyancy: When an object neither completely sinks in a liquid nor goes to the bottom surface, such a state is called neutral buoyancy. Buoyant force is calculated by Archimedes' Principle, according to which if an object is partially or fully immersed in a fluid, there is an apparent loss in its weight. This loss in weight is equal to the weight of the fluid displaced by that object."
    ]
   },
   {
@@ -137,19 +137,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "स्मरणीय बिन्दु"
+     "label": "Points to Remember"
     },
     {
      "icon": "ic_2",
-     "label": "अथात"
+     "label": "That is,"
     },
     {
      "icon": "ic_3",
-     "label": "अथवा"
+     "label": "OR"
     },
     {
      "icon": "ic_4",
-     "label": "स्थिरता केके सिद"
+     "label": "Principles of Stability"
     }
    ]
   }

@@ -168,14 +168,14 @@ def package_zips(books: set[str], all_bundle: bool = True, cls: str = '') -> lis
         pdfs = sorted(b_dir.glob('*_notes.pdf'))
         if not pdfs:
             continue
-        zp = b_dir / f'AceYourExaam_{book}_notes.zip'
+        zp = b_dir / f'AceYourExaam_{book}_EN_notes.zip'
         with zipfile.ZipFile(zp, 'w', compression=zipfile.ZIP_DEFLATED) as z:
             for pdf in pdfs:
                 z.write(pdf, arcname=pdf.name)
         print(f'ZIP: {zp} ({len(pdfs)} PDFs, {zp.stat().st_size / 1024:.1f} KB)', flush=True)
         zips.append(zp)
     if all_bundle and len(books) > 1:
-        bundle_name = f'AceYourExaam_{cls}_All_Notes.zip' if cls and cls != 'all' else 'AceYourExaam_All_Notes.zip'
+        bundle_name = f'AceYourExaam_{cls}_EN_All_Notes.zip' if cls and cls != 'all' else 'AceYourExaam_All_EN_Notes.zip'
         bundle_pdfs = []
         for book in sorted(books):
             bundle_pdfs.extend(sorted((OUTPUTS / book).glob('*_notes.pdf')))

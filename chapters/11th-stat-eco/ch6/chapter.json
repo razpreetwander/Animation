@@ -1,180 +1,180 @@
 {
- "title": "8. केन्द्रीय प्रवृति के माप - समांतर माध",
+ "title": "8. Measures of Central Tendency — Arithmetic Mean",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "केन्द्रीय प्रवृति के मापक",
+   "text": "Measures of central tendency",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "किसी सांख्यिकी श्रृंखला का वह मूल्य जो केन्द्रीय मूल्य का प्रतिनिधित्व करता हो केन्द्रीय प्रवृति का मापक कहलाता है |"
+   "text": "That value of a statistical series that represents the central value is called a measure of central tendency."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "8. केन्द्रीय प्रवृति के माप - समांतर माध",
+   "caption": "8. Measures of Central Tendency — Arithmetic Mean",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "केन्द्रीय प्रवृति के मापक तीन प्रकार के होते हैं |"
+   "text": "Measures of central tendency are of three types:"
   },
   {
    "type": "heading",
-   "text": "(i) माध्य (Mean)",
+   "text": "(i) Mean",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "(ii) माध्यक या मध्यिका (Median)",
+   "text": "(ii) Median",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "(iii) बहुलक (Mode)",
+   "text": "(iii) Mode",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "केन्द्रीय प्रवृति के मापक सारी श्रेणी का प्रतिनिधित्व करती है |"
+   "text": "Measures of central tendency represent the entire series."
   },
   {
    "type": "def",
-   "term": "सांख्यिकीय औसत",
-   "text": "सांख्यिकीय औसत वह मूल्य होता है सभी मदों का केन्द्रिय मूल्य होता और यह सबका प्रतिनिधित्व करता है |",
+   "term": "Statistical average",
+   "text": "A statistical average is a value that is the central value of all items and represents all of them.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "औसत का र्य",
+   "text": "Functions of average",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) औसत किसी जटिल और अव्यवस्थित आँकड़ों का सरल तथा संक्षिप्त विवरण"
+    "(i) An average presents a simple and concise description of complex and unorganized data."
    ]
   },
   {
    "type": "text",
-   "text": "प्रस्तुत करता है |"
+   "text": "presented."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) इससे ऑँकड़ों को समझना आसान हो जाता है |",
-    "(iii) औसत की सहायता से दो या दो से अधिक समूहों की तुलना आसान हो"
+    "(ii) It makes understanding data easy.",
+    "(iii) Comparison of two or more groups becomes easy with the help of an average."
    ]
   },
   {
    "type": "text",
-   "text": "जाता है |"
+   "text": "easy."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) यह आर्थिक नीतियों के निर्धारण में सहायक होता है |",
-    "(v) सांख्यिकीय विश्लेषण काफी हद तक औसत के अनुमान पर आधारित होते हैं"
+    "(iv) It is helpful in determining economic policies.",
+    "(v) Statistical analyses are largely based on the estimation of averages,"
    ]
   },
   {
    "type": "text",
-   "text": "जिसके आधार पर यह अनुमान लगाया जा सकता है कि कितने आँकड़े औसत से अधिक है और कितने औसत से कम हैं |"
+   "text": "on the basis of which it can be estimated how many data are above the average and how many are below the average."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(vi) औसत केन्द्रिय मूल्य होता है जो सभी आँकड़ों का प्रतिनिधित्व करता है |"
+    "(vi) Average is the central value that represents all data."
    ]
   },
   {
    "type": "heading",
-   "text": "सांख्यिकीय औसत के प्रकार",
+   "text": "Types of statistical averages",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इसे दो भागों में बाँटा गया है |"
+   "text": "They are divided into two parts:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) गणितीय औसत",
-    "(i) समांतर माध्य",
-    "(ii) गुणोत्तर माध्य",
-    "(iii) हरात्मक माध्य",
-    "(2) स्थिति संबंधित औसत",
-    "(i) मध्यिका",
-    "(ii) विभाजन मूल्य",
-    "(iii) भूयिष्ठक या बहुलक"
+    "(1) Mathematical average",
+    "(i) Arithmetic mean",
+    "(ii) Geometric mean",
+    "(iii) Harmonic mean",
+    "(2) Positional average",
+    "(i) Median",
+    "(ii) Partition values",
+    "(iii) Mode"
    ]
   },
   {
    "type": "heading",
-   "text": "समांतर माध्य",
+   "text": "Arithmetic Mean",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "समांतर माध्य किसी श्रृंखला के सभी मदों का एक औसत होता है | यह केन्द्रीय प्रवृति का सबसे सरलतम मापक होता है |"
+   "text": "Arithmetic mean is an average of all items in a series. It is the simplest measure of central tendency."
   },
   {
    "type": "text",
-   "text": "समान्तर माध्य = मदों का कुल योग / मदों की कुल संख्या"
+   "text": "Arithmetic Mean = Total sum of items / Total number of items"
   },
   {
    "type": "heading",
-   "text": "समान्तर माध्य की परिभाषा",
+   "text": "Definition of arithmetic mean",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "समांतर माध्य वह संख्या है जो किसी श्रृंखला के सभी मदों के योग में उनकी संख्या से भाग देने पर प्राप्त होता है |"
+   "text": "Arithmetic mean is the number obtained by dividing the sum of all items in a series by their number."
   },
   {
    "type": "heading",
-   "text": "समांतर माध्य के दो प्रकार होते हैं",
+   "text": "There are two types of arithmetic mean:",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) सरल समांतर माध्य: वह माध्य जिसमें किसी श्रृंखला के सभी मदों समान"
+    "(1) Simple arithmetic mean: That mean in which all items of a series are given equal"
    ]
   },
   {
    "type": "text",
-   "text": "महत्व दिया जाता है उसे सरल समांतर माध्य कहते हैं |"
+   "text": "importance is called simple arithmetic mean."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(2) भारित समांतर माध्य: वह माध्य जिसमें किसी श्रृंखला के विभिन्‍न मदों को"
+    "(2) Weighted arithmetic mean: That mean in which various items of a series are assigned"
    ]
   },
   {
    "type": "text",
-   "text": "उनके तुलनात्मक महत्त्व के अनुसार भार (ला) दिया जाता है भारित माध्य कहलाता है |"
+   "text": "weights according to their comparative importance is called weighted mean."
   },
   {
    "type": "heading",
-   "text": "श्रृंखखाओं के आधार पर समांतर माध्य ज्ञात करने की विधि",
+   "text": "Methods of calculating arithmetic mean based on series",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "1. व्यक्तिगत श्रृंखला का समांतर माध्य",
+   "text": "1. Arithmetic mean in individual series",
    "color": "blue"
   },
   {
@@ -183,75 +183,75 @@
   },
   {
    "type": "heading",
-   "text": "समांतर माध्य ज्ञात करने की विधि",
+   "text": "Method of calculating arithmetic mean",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "(i) प्रत्यक्ष विधि (Direct Method)",
+   "text": "(i) Direct Method",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सूत्र",
+   "text": "Formula",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उदहारण।: 2, 5, 3, 7, 8, 1, 6, 9, 10, 4"
+   "text": "Example 1: 2, 5, 3, 7, 8, 1, 6, 9, 10, 4"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) लघु-विधि (५७00-०ण Method): लघु विधि का प्रयोग तब किया जाता है"
+    "(ii) Short-cut Method: The short-cut method is used"
    ]
   },
   {
    "type": "text",
-   "text": "जब मदों की संख्या बड़ी हो | बड़ी संख्या वाले मदों का समांतर माध्य ज्ञात करने के लिए यह एक उपयुक्त विधि | इसमें गुणा की क्रिया असानी स हो जाता है |"
+   "text": "when the number of items is large. It is a suitable method for calculating the arithmetic mean of items with large numbers. In this, multiplication becomes easy."
   },
   {
    "type": "heading",
-   "text": "सूत्र",
+   "text": "Formula",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जहाँ Σd = X - A"
+   "text": "Where Σd = X - A"
   },
   {
    "type": "text",
-   "text": "विचलनों का योग = मद का मूल्य - कल्पित माध्य [A एक कल्पित माध्य है ]"
+   "text": "Sum of deviations = Value of item - Assumed mean [A is an assumed mean]"
   },
   {
    "type": "heading",
-   "text": "उदाहरण 2",
+   "text": "Example 2",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "किसी विद्यालय के ग्यारहवीं कक्षा के 0 विद्यार्थियों का गणित विषय में प्राप्त अंक निम्न लिखित है | लघु विधि द्वारा माध्य ज्ञात कीजिये |"
+   "text": "Marks obtained by 10 students of 11th grade in a school in economics are given below. Find the mean by the short-cut method."
   },
   {
    "type": "text",
-   "text": "ाअक 35 40 45 50 55 65 70 80 85 90"
+   "text": "Marks 35 40 45 50 55 65 70 80 85 90"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "वियार्टि का क्रम | प्राप्त अंक d = X - A"
+   "text": "Student serial no. | Marks obtained | d = X - A"
   },
   {
    "type": "text",
-   "text": "65 =(A ) माना"
+   "text": "65 = (A) assumed"
   },
   {
    "type": "text",
@@ -299,64 +299,64 @@
   },
   {
    "type": "text",
-   "text": "यहाँ सभी ऋणात्मक विचलनों का योग = - 100"
+   "text": "Here sum of all negative deviations = -100"
   },
   {
    "type": "text",
-   "text": "और सभी धनात्मक विचलनों का योग = 75 है इसलिए Σd = -25"
+   "text": "and sum of all positive deviations = 75, therefore Σd = -25"
   },
   {
    "type": "text",
-   "text": "A = 65 और N = 10 लघु-विधि से"
+   "text": "A = 65 and N = 10 by short-cut method"
   },
   {
    "type": "heading",
-   "text": "2. विविक्त या खंडित श्रृंखला का समांतर माध्य",
+   "text": "2. Arithmetic mean in discrete series",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "निम्न सारणी में दिए आँकर्डे विविक्त या खंडित श्रृंखला (ए06५८८€ Series) के है |"
+   "text": "Data given in the following table are of discrete series."
   },
   {
    "type": "text",
-   "text": "इस प्रकार के ऑआँकड़ों का समांतर माध्य ज्ञात करने के लिए नीचे बताए विधि के अनुसार समांतर माध्य ज्ञात करे |"
+   "text": "To calculate the arithmetic mean of such data, calculate the arithmetic mean according to the method described below."
   },
   {
    "type": "heading",
-   "text": "उदाहरण 3",
+   "text": "Example 3",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "50 विद्यार्थियों का विषय अर्थशास्त्र में 00 अंक में से निम्नलिखित अंक प्रात हुए है | इनका माध्य ज्ञात कीजिये |"
+   "text": "Marks obtained by 50 students in economics out of 100 marks are given below. Find their mean."
   },
   {
    "type": "text",
-   "text": "अक 30 40 50 60 70 80 90 कुल वाथियकसया 6 5 12 7 9 3 8 50 विविक्त या खंडित श्रुखला का समांतर माध्य निम्नलिखित विधियों के द्वारा ज्ञात किया जाता है |"
+   "text": "Marks 30 40 50 60 70 80 90 Total Number of students 6 5 12 7 9 3 8 50 Arithmetic mean of discrete series is calculated by the following methods."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) प्रत्यक्ष विधि (Direct Method): यह विधि सीधी और सरल होती है |"
+    "(1) Direct Method: This method is straightforward and simple."
    ]
   },
   {
    "type": "text",
-   "text": "X = मद; f = बारंबारता सूत्र न"
+   "text": "X = item; f = frequency Formula"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "उदाहरण 3 अंक (X) विद्यार्थियों की संख्या (f) fX"
+   "text": "Example 3 Marks (X) Number of students (f) fX"
   },
   {
    "type": "text",
-   "text": "Σf = 50 ΣfX = 2990 प्रत्यक्ष विधि से"
+   "text": "Σf = 50 ΣfX = 2990 by direct method"
   },
   {
    "type": "text",
@@ -366,96 +366,96 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(2) लघु-विधि (50-८ण. Method): यह विधि प्रत्यक्ष विधि से भी सरल है"
+    "(2) Short-cut Method: This method is even simpler than the direct method"
    ]
   },
   {
    "type": "text",
-   "text": "क्योंकि इसमें गुणा (x) और जमा (+) की क्रिया आसान हो जाता है |"
+   "text": "because multiplication (x) and addition (+) operations become easy."
   },
   {
    "type": "heading",
-   "text": "भारित समांतर माध्य",
+   "text": "Weighted Arithmetic Mean",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "वह माध्य जिसमें श्रृंखला के प्रत्येक मद को उसके तुलनात्मक महत्त्व के अनुसार भाग देकर माध्य की गणना की जाती है |"
+   "text": "That mean in which each item of a series is weighted according to its comparative importance to calculate the mean."
   },
   {
    "type": "heading",
-   "text": "सूत्र (Formula)",
+   "text": "Formula",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "समांतर माध्य के गुण",
+   "text": "Merits of arithmetic mean",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) समांतर माध्य सभी माध्यों से सरल होता है और इसे एक साधारण व्यक्ति भी"
+    "(i) Arithmetic mean is the simplest of all averages and can be easily understood even by an ordinary person."
    ]
   },
   {
    "type": "text",
-   "text": "असानी से समझ सकता है |"
+   "text": "understood."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) समांतर माध्य की गणना करना बहुत ही सरल है |",
-    "(iii) समांतर माध्य एक निश्चित संख्या होती है इसमें अनुमान का कोई स्थान"
+    "(ii) Calculation of arithmetic mean is very simple.",
+    "(iii) Arithmetic mean is a definite number; there is no scope for estimation"
    ]
   },
   {
    "type": "text",
-   "text": "नहीं होता है |"
+   "text": "in it."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iv) समान्तर माध्य श्रृंखला से सभी मूल्यों पर आधारित होता है और सभी मदों"
+    "(iv) Arithmetic mean is based on all values of the series and represents all items."
    ]
   },
   {
    "type": "text",
-   "text": "का प्रतिनिधित्व करता है |"
+   "text": "items."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(v) समांतर माध्य के आधार पर अन्य श्रृंखलाओं से तुलना आसान होता है |"
+    "(v) Comparison with other series is easy on the basis of arithmetic mean."
    ]
   },
   {
    "type": "heading",
-   "text": "समांतर माध्य के अवगुण",
+   "text": "Demerits of arithmetic mean",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) समांतर माध्य का मुख्य दोष यह है कि ये सभी मूल्यों पर आधारित होने के"
+    "(i) The main defect of arithmetic mean is that being based on all values, extreme values have a greater impact on it."
    ]
   },
   {
    "type": "text",
-   "text": "कारण सीमांत मूल्यों का अधिक प्रभाव पड़ता है |"
+   "text": "affected."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) समांतर माध्य कई बार ऐसी संख्या होती जो श्रृंखला होती ही नहीं है |",
-    "(iii) समांतर माध्य द्वारा कई बार बहुत ही हास्यप्रद निष्कर्ष निकलते हैं |",
-    "(iv) समान्तर माध्य द्वारा निकले गए निष्कर्ष कई बार गलत होते हैं |"
+    "(ii) Arithmetic mean is sometimes a number that does not even exist in the series.",
+    "(iii) Arithmetic mean sometimes yields very ridiculous conclusions.",
+    "(iv) Conclusions drawn through arithmetic mean are sometimes wrong."
    ]
   },
   {
@@ -464,19 +464,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "केन्द्रीय प्रवृत"
+     "label": "Central tendency."
     },
     {
      "icon": "ic_2",
-     "label": "(i) माध्य (Mean)"
+     "label": "(i) Mean"
     },
     {
      "icon": "ic_3",
-     "label": "(ii) माध्यक या म"
+     "label": "(ii) Median."
     },
     {
      "icon": "ic_4",
-     "label": "(iii) बहुलक (Mod"
+     "label": "(iii) Mode."
     }
    ]
   }

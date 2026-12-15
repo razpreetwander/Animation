@@ -1,50 +1,50 @@
 {
- "title": "पाठ – 7 खनिज तथा ऊर्जा संसाधन",
+ "title": "Chapter 7: Mineral and Energy Resources",
  "subtitle": "PRACTICAL GEOGRAPHY II · GRADE 12 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र पाठ एक नजर में महत्त्वपूर्ण बिंदु भारत अपनी विविधतापूर्ण भूगार्मिक संरचना के कारण विविध प्रकार के खनिज संसाधनों से सम्पन्न है।"
+   "text": "Concept Map | Chapter at a Glance | Important Points: India is endowed with a rich variety of mineral resources due to its varied geological structure."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 7 खनिज तथा ऊर्जा संसाधन",
+   "caption": "Chapter 7: Mineral and Energy Resources",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "भारी मात्रा में बहुमूल्य खनिज पूर्व - पुराजीवी काल या प्री पैलाइजोइक युग की चट्टानों में उद्वीत हैं। खनिजों की गुणवत्ता एवं मात्रा के बीच प्रतिलोभी संबंध पाया जाता है अर्थात्‌ मूल्यवान खनिज कम मात्रा में उपलब्ध होते हैं | जैसे-सोना, युरेनियम आदि | अधिकांश धात्विक खनिज हमारे देश के प्रायद्वीपीय पठारी क्षेत्र की प्राचीन क्रिस्टलीय पाए जाते है।"
+   "text": "Bulk of the valuable minerals are products of Pre-Palaeozoic age rocks. There is an inverse relationship between the quality and quantity of minerals, meaning more valuable minerals are available in smaller quantities, such as gold, uranium, etc. Most metallic minerals occur in the ancient crystalline rocks of the peninsular plateau region of our country."
   },
   {
    "type": "def",
-   "term": "भारत में खनिज मुख्यत",
-   "text": "तीन विस्तृत पट्टियों में संकेंद्रित है।",
+   "term": "Minerals in India are mainly",
+   "text": "concentrated in three broad belts.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) उत्तर – -पूर्वी पठार",
-    "(2) दक्षिण पश्चिमी पठार",
-    "(3) उत्तर - पश्चिमी प्रदेश। भारत में पयप्ति मात्रा में लौह भंडार है यह लगभग 2000 करोड़ टन के भंडार हैं लौह के कुल आरक्षित भंडारों का लगभग"
+    "(1) The North-Eastern Plateau Region",
+    "(2) The South-Western Plateau Region",
+    "(3) The North-Western Region. India has abundant reserves of iron ore, amounting to about 2,000 crore tonnes. About"
    ]
   },
   {
    "type": "text",
-   "text": "95% भाग उड़ीसा-झारखंड, छत्तीसगढ़ कर्नाटक, आंध्र प्रदेश व तमिलनाडु में है | मैगनीज बहुउपयोगी खनिज है भारत विश्व में इसके उत्पादन में महत्वपूर्ण स्थान रखता है | उपयोग मिश्र धातु बनाने व विनिर्माण में किया जाता है | भारत में ईधन खनिज जैसे कोयला, पेट्रोलियम एवं प्राकृतिक गैसे भी प्रचुर मात्रा में है | पेट्रोलियम का आयात करना पड़ता है | कोयला पेट्रोलियम प्राकृतिक गैस व परमाणु ऊर्जा के परंपरागत स्रोत है | य समाप्य संसाधन है | परमाणु ऊर्जा के लिये कच्चे माल के रूप में युरेनियम एवं थोरियम भी भारत में पाया है | भारत में 6 प्रमुख परमाणु शक्ति केंद्र हैं | सतत पोषणीय विकास के लिए खनिज संसाधनों का संरक्षण अत्यंत आवश्यक है।"
+   "text": "95% of the total iron ore reserves are in Odisha-Jharkhand, Chhattisgarh, Karnataka, Andhra Pradesh, and Tamil Nadu. Manganese is a versatile mineral, and India holds an important position in the world in its production; it is used in making alloys and in manufacturing. Fuel minerals such as coal, petroleum, and natural gas are also found in India, though petroleum has to be imported. Coal, petroleum, natural gas, and nuclear energy are conventional sources of energy; they are exhaustible resources. Uranium and thorium are also found in India as raw materials for nuclear energy. There are 6 major nuclear power stations in India. Conservation of mineral resources is essential for sustainable development."
   },
   {
    "type": "text",
-   "text": "इसी प्रकार के खनिज भूगर्भ में एक निश्चित मात्रा में ही है अतः उनका उपयोग बुद्धिमता से करना चाहिये | ऊर्जा के परंपरागत साधनों जैसे कोयले, गैस प्राकृतिक तेल के संरक्षण के साथ-साथ गैर परंपरागत साधनों का विकास आवश्यक है जैसे- सौर ऊर्जा, पवन ऊर्जा, जैव ऊर्जा आदि |"
+   "text": "Similarly, minerals exist inside the Earth in a fixed quantity; therefore, they should be used judiciously. Along with the conservation of conventional sources of energy such as coal, natural gas, and petroleum, the development of non-conventional sources such as solar energy, wind energy, bio-energy, etc. is essential."
   },
   {
    "type": "icons",
@@ -52,19 +52,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

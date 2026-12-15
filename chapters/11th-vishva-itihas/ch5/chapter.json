@@ -1,81 +1,81 @@
 {
- "title": "पाठ-5 यायावर साम्राज्य",
- "subtitle": "VISHVA ITIHAS · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 5: Nomadic Empires",
+ "subtitle": "THEMES IN WORLD HISTORY · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय तथ्य- यायावर समाजों के ऐतिहासिक स्त्रोत हैं- इतिवृत, यात्रा वृतांत नगरीय सहित्यकारों के दस्तावेज। कुछ निर्णायक स्त्रोत हमें चीनी, मंगोली, फारसी और अरबी भाषा में भी उपलब्ध है। यायावर साम्राज्य की अवधारणा विरोधात्मक प्रतीत होती है। क्योंकि यायावर लोग मूलतः घुमक्कड़ होते हैं। मध्य एशिया के मंगोलो ने पार महाद्वीपीय साम्राज्य की स्थापना की और एक भयानक सैनिक तंत्र और शासन संचालन की प्रभावी पद्धतियों का सूत्रपात किया।"
+   "text": "Key Points: The historical sources on nomadic societies include chronicles, travelogues, and documents produced by city-based literati. Some crucial sources are also available to us in Chinese, Mongolian, Persian, and Arabic. The concept of a nomadic empire seems contradictory, because nomads are essentially wanderers. The Mongols of Central Asia established a transcontinental empire and created a formidable military machine and effective methods of governance."
   },
   {
    "type": "text",
-   "text": "मध्य-एशिया के स्टेपी प्रदेश में, तेरहवीं शताब्दी के प्रारंभिक दशकों में चंगेज खान ने मंगोलों को संगठित किया। मंगोल विविध जन समुदाय का एक निकाय थे जिनमें तातार, खितान, मंचू व तुर्की कबीले शामिल थे। ये लोग पशुपालक, शिकारी संग्राहक थे और कृषि कार्य नहीं करते थे। इन्हें मंगोल कहा गया। नृजातीय और भाषायी संबंधों ने मंगोलों को परस्पर जोड़ रखा था।"
+   "text": "In the steppe region of Central Asia, Genghis Khan united the Mongols during the early decades of the thirteenth century. The Mongols were a body of diverse peoples that included the Tatars, Khitan, Manchus, and Turkic tribes. These people were pastoralists and hunter-gatherers and did not practise agriculture; they were called Mongols. Ethnic and linguistic ties bound the Mongols together."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-5 यायावर साम्राज्य",
+   "caption": "Chapter 5: Nomadic Empires",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "स्टेपी क्षेत्र में संसाधनों की कमी के कारण मंगोलों तथा मध्य एशिया के यायावरों को व्यापार एवं वस्तु-विनिमय के लिए पड़ोस में स्थित चीन में जाना पड़ता था। चीनी लोगों को यह शिकार किए गए पशु, घोड़े तथा फर देकर बदले में कृषि उत्पाद तथा लोहे के उपकरण लाते थे। “बर्बर' शब्द यूनानी भाषा के बारबरोस शब्द से उत्पन्न हुआ है जिसका तात्पर्य गैर-यूनानी लोगों से है। यायावर कबीले चीन पर बार-बार आक्रमण करते थे और नगरों को लूट लेते थे।"
+   "text": "Due to the scarcity of resources in the steppe region, the Mongols and nomads of Central Asia had to travel to neighbouring China for trade and barter. They gave horses, furs, and game trapped in the steppe to the Chinese in exchange for agricultural produce and iron utensils. The word 'barbarian' is derived from the Greek word barbaros, which meant a non-Greek person. Nomadic tribes repeatedly raided China and plundered its towns."
   },
   {
    "type": "text",
-   "text": "उनके आक्रमणों से चीन की सुरक्षा के लिए चीनी शासकों ने ‘महान दीवार’ बनाई। चंगेज खान, जिसका प्रारंभिक नाम तेमुज़िन था, 1206 तक उसने अपने शत्रुओं को निर्णायक रूप से पराजित कर दिया था और स्टेपी क्षेत्र का सबसे प्रभावशाली व्यक्ति बन गया। इसीलिए 1206 में कुरिलताई की एक सभा में उसे चंगेज खान *समुद्री खान’ या *सार्वभौम शासक’ की उपाधि के साथ मंगोलों का महानायक घोषित किया गया।"
+   "text": "To protect China from their raids, the Chinese rulers built the 'Great Wall'. Genghis Khan, whose original name was Temujin, had decisively defeated his enemies by 1206 and became the dominant personality in the steppe region. Therefore, at an assembly of the quriltai in 1206, he was proclaimed the Great Khan of the Mongols with the title of Genghis Khan, the 'Oceanic Khan' or 'Universal Ruler'."
   },
   {
    "type": "text",
-   "text": "चंगेज खान की सैनिक उपलब्धियां विस्मित कर देने वाली थी- कुशल घुड़सवारी ने उसकी सेना को गति प्रदान की, घोड़े पर सवार होकर तीरंदाजी का कौशल अद्भुत था, घेराबंदी यंत्र और नेफ़्था बमबारी और अभियानों के दौरान हल्के, चल उपस्करों का उपयोग। चंगेज खान ने मंगोलों को एक सशक्त अनुशासित सैन्य शक्ति के रूप में संगठित किया जिससे उसके सैन्य अभियानों की सफलता तय हो गई। नयी सैनिक टुकड़ियों को जो उसके चार पुत्रों के अधीन थी नोयान कहा जाता था।"
+   "text": "Genghis Khan's military achievements were astounding: skilled horsemanship gave speed to his army, their archery skills on horseback were remarkable, and they made use of siege engines, naphtha bombardment, and light portable equipment during campaigns. Genghis Khan organised the Mongols into a powerful, disciplined military force, which ensured the success of his military campaigns. The new military contingents placed under his four sons were called noyan."
   },
   {
    "type": "text",
-   "text": "मंगोलियन जनजाति संस्कृति के विकास का तीन चरणों में अध्ययन किया जा सकता है:- जनजाति कबीलों का आरंभिक काल तुर्क तथा मंगोल कबीलों का परस्पर संघर्ष। एकीकृत मंगोलयन साम्राज्य का काल। बुद्ध धर्म को अपनाना।"
+   "text": "The development of Mongolian tribal culture can be studied in three phases: the early period of tribal clans marked by mutual conflict between Turkic and Mongol tribes; the period of the unified Mongol empire; and the adoption of Buddhism."
   },
   {
    "type": "text",
-   "text": "अपने राज्य के दूर दराज के स्थानों में परस्पर सम्पर्क रखने के लिए फुर्तीली हरकारा पद्धति अपनाई। अपेक्षित दूरी पर निर्मित चैकियों में स्वस्थ व बलवान घोड़े तथा घुड़सवार संदेशवाहक तैनात थे, इसके लिए मंगोल अपने घोड़े या अन्य पशुओं का दसवाँ हिस्सा कुबकुर प्रदान करते थे। तेरहवीं शताब्दी के मध्य तक मंगोलों का एक ीकृत जनसमूह बन गया था जिन्होंने एक विशाल साम्राज्य का निर्माण किया। उन्होंने अत्यंत जटिल शहरी समाजों पर शासन किया जिनके अपने-अपने इतिहास, संस्कृतियां और नियम थे।"
+   "text": "To maintain communication across distant parts of his realm, he adopted a rapid courier system. Healthy, vigorous horses and mounted dispatch riders were stationed at outposts built at regular distances; for this, the Mongols contributed a tenth of their horses or other livestock as a tax called qubcur. By the mid-thirteenth century, the Mongols had emerged as a unified people who had built a vast empire, governing highly complex urban societies that had their own histories, cultures, and laws."
   },
   {
    "type": "text",
-   "text": "अपने साम्राज्य पर राजनीतिक प्रभुत्व होने के बावजूद संख्यात्मक रूप से मंगोल अल्पसंख्यक रहे। अपनी पहचान और विशिष्टता की रक्षा के लिए उन्होंने ‘यास’ विधि संहिता को अपनाया। ‘यास‘ को प्रारंभिक स्वरूप में यसाक लिखा जाता था। इसे चंगेज खान ने सन् 1206 ई. में कुरिलताई में लागू किया था। इसका अर्थ था- विधि, आज्ञप्ति व आदेश। इसमें प्रशासनिक विनिमय हैं जैसे आखेट, सैन्य और डाक प्रणाली का संगठन।"
+   "text": "Despite holding political dominance over their empire, the Mongols remained a numerical minority. To preserve their identity and distinctiveness, they adopted the code of law known as the 'yasa'. In its earliest formulation, 'yasa' was written as 'yasaq'. It was promulgated by Genghis Khan at the quriltai in 1206 CE and meant law, decree, or order. It contained administrative regulations concerning the organisation of the hunt, the army, and the postal system."
   },
   {
    "type": "heading",
-   "text": "मंगोलों के पतन के मौलिक कारण थे",
+   "text": "The fundamental causes of the decline of the Mongols were:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उनकी संख्या बहुत कम थी और वह अपनी प्रजा की अपेक्षा कम सभ्य थे। आपसी विरोध व अपनी सभ्यता को विजित देशों की सभ्यता में मिलाना। मंगोलों द्वारा अन्य धर्मों का अपनाया जाना। यायावर साम्राज्य की अवधारणा विरोधात्मक प्रतीत हो सकती है। एक ओर यायावर लोग घुमक्कड़ होते थे तो दूसरी ओर 'साम्राज्य' शब्द भौतिक अवस्थितियों को दर्शाता है। मुस्लिम साम्राज्यों के पतन के साथ-साथ मध्य एशिया के स्टेपी प्रदेश में एक नयी राजनैतिक शक्ति का उदय हुआ। चंगेज खान (मृत्यु 1227) ने मंगोलों को संगठित किया।"
+   "text": "Their numbers were very small and they were less civilised than their subjects; internal conflicts and the assimilation of their culture into the civilisations of the conquered lands; and the adoption of other religions by the Mongols. The concept of a nomadic empire may appear contradictory: on the one hand, nomads were wanderers, while on the other, the term 'empire' implies a settled material location. Along with the decline of Muslim empires, a new political power rose in the steppe region of Central Asia. Genghis Khan (d. 1227) united the Mongols."
   },
   {
    "type": "text",
-   "text": "चंगेज खान का जन्म लगभग 1162 ई० में आधुनिक मंगोलिया के उत्तरी भाग में ओनोन नदी के पास हुआ। उसका प्रारंभिक नाम तेमुजिन व पिता का नाम येसूजेई (Yesugei) था। ओलुन-इके (Oelun-eke) उसकी माता थी और बोरटे (Borte) उसकी पत्नी थी।"
+   "text": "Genghis Khan was born around 1162 CE near the Onon River in the northern part of modern-day Mongolia. His original name was Temujin, and his father's name was Yesugei. Oelun-eke was his mother, and Borte was his wife."
   },
   {
    "type": "def",
-   "term": "मंगोल वस्तुत",
-   "text": "जनसमुदायों का निकाय था। चंगेज ने इन असभ्य व असंगठित कबीलों की एक सेना बनाकर संपूर्ण एशिया महाद्वीप में भयानक लूटपाट की और उत्तरी चीन पर अपना कब्जा जमा लिया। चंगेज खान के नेतृत्व में मध्य एशियाई मंगोलों ने तेरहवीं व चौदहवीं शताब्दी में पारमहाद्वीपीय साम्राज्य की स्थापना की तथा उन्होंने अपनी पारंपरिक, सामाजिक और राजनीतिक प्रथाओं को परिवर्तित कर एक भयानक सैनिक तंत्र और संचालन की प्रभावी पद्धतियों की स्थापना की। यह सत्य है कि चंगेज खान की सेना की शक्ति मंगोलों और तुकों के कुशल घुड़सवार थे। स्टेपी-क्षेत्र में संसाधनों की कमी के कारण मंगोल और यायावर कबीले चीन पर लगातार आक्रमण किया करते थे। इन आक्रमणों से चीन की सुरक्षा के उद्देश्य से महान दीवार का निर्माण किया गया था। 1206 ई० तक तेमुजिन ने अपने सभी शत्रुओं को निर्णायक रूप से पराजित कर दिया था। इसके साथ ही तेमुजिन को चंगेज खान यानी मंगोलों का 'सार्वभौम शासक' या 'समुद्री खान' की उपाधि के साथ मंगोलों का महानायक घोषित किया गया। स्टेपी-क्षेत्र में अनेक मंगोल कबीले बनाकर रहते थे। वे अपनी अलग-अलग विशेषताओं के लिए जाने जाते थे। चंगेज खान द्वारा उनकी अलग पहचान को समाप्त कर दिया गया।",
+   "term": "The Mongols were in essence",
+   "text": "They were a body of diverse peoples. Raising an army from these unruly and disorganised tribes, Genghis Khan carried out devastating raids across the Asian continent and seized control of northern China. Under the leadership of Genghis Khan, the Central Asian Mongols established a transcontinental empire in the thirteenth and fourteenth centuries, transforming their traditional social and political customs to build a formidable military machine and effective methods of governance. Indeed, the strength of Genghis Khan's army lay in the skilled cavalrymen of the Mongols and Turks. Due to the scarcity of resources in the steppe region, the Mongols and nomadic tribes frequently raided China; the Great Wall was built to protect China from these invasions. By 1206 CE, Temujin had decisively defeated all his enemies and was proclaimed the Great Khan of the Mongols with the title of Genghis Khan, meaning the 'Universal Ruler' or 'Oceanic Khan'. Many Mongol tribes lived in clans across the steppe region and were known for their distinct identities; Genghis Khan erased these separate tribal identities.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मोंके, चंगेज खान का पोता था। वह उसी की तरह पराक्रमी था। उसने फ्रांस के शासक लुई नौवें को चेतावनी दी थी कि वह मंगोलों पर आक्रमण करने का दुस्साहस न करे। चंगेज खान के चार पुत्र थे। नव-विजित लोगों पर शासन करने का दायित्व उसने अपने चार पुत्रों को सौंप दिया। इस प्रकार चार 'उलुस' का गठन हुआ। मंगोल के अधीन इस व्यवस्था को 'कुबकुर' कहा जाता था। मंगोलों द्वारा विजित राज्यों में स्थानीय नागरिकों को नागरिक प्रशासक के रूप में भर्ती किया जाता था।"
+   "text": "Mongke was the grandson of Genghis Khan and was as mighty as him. He warned Louis IX, the ruler of France, not to dare attack the Mongols. Genghis Khan had four sons, to whom he entrusted the responsibility of governing the newly conquered peoples. Thus, four 'uluses' were formed. Under the Mongols, this arrangement was referred to as 'qubcur'. In the territories conquered by the Mongols, local inhabitants were recruited as civil administrators."
   },
   {
    "type": "text",
-   "text": "परिणामस्वरूप इस व्यवस्था से दूरस्थ राज्यों को संघटित करने में सहायता मिली। निशापुर के आक्रमण के दौरान एक मंगोल राजकुमार की हत्या कर दी गई थी। परिणामस्वरूप चंगेज खान द्वारा निशापुर को ध्वस्त कर देने का आदेश दिया गया। चंगेज खान की मृत्यु के पश्चात्‌ उसके पुत्र ओगोदेई का शासन 1241 ई० तक चला। उसने यायावर साम्राज्य का विस्तार एशिया में किया। उसकी मृत्यु सन् 1241 ई० में अचानक हुई थी।"
+   "text": "Consequently, this system helped integrate distant territories. During the siege of Nishapur, a Mongol prince was killed; as a result, Genghis Khan ordered Nishapur to be completely destroyed. After Genghis Khan's death, his son Ogodei ruled until 1241 CE and expanded the nomadic empire in Asia. He died suddenly in 1241 CE."
   },
   {
    "type": "text",
-   "text": "स्टेपी के खानाबदोश लोगों ने अपने नेता चंगेज खान के अधीन नगरों को बुरी तरह से लूटा और उन्हें ध्वस्त कर दिया। यहाँ तक कि उन्होंने अनेक नगरवासियों की निर्मम हत्याएँ भी कीं। इसी के फलस्वरूप चीन, ईरान एवं पूर्वी यूरोप के नगरवासी इन स्टेपी के गिरोहों को भय और घृणा की दृष्टि से देखते थे। चंगेज खान की महत्ता इस बात से आँकी जा सकती है कि तैमूर ने स्वयं को चघताई वंश के आधार पर चंगेज खान का वंशज बताया था।"
+   "text": "Under their leader Genghis Khan, the steppe nomads brutally plundered and destroyed cities, even massacring many townspeople mercilessly. Consequently, the townspeople of China, Iran, and Eastern Europe viewed these steppe hordes with fear and hatred. The stature of Genghis Khan can be gauged from the fact that Timur himself claimed descent from Genghis Khan through the Chaghatai lineage."
   },
   {
    "type": "text",
-   "text": "मंगोलों के लिए चंगेज खान एक महान शासक था- उसने मंगोलों को संगठित किया, कबीलाई लड़ाइयों और चीनियों द्वारा शोषण से मुक्ति दिलाई, पारमहाद्विपीय साम्राज्य बनाया, व्यापार के रास्ते तथा बाजारों को पुर्नस्थापित किया। इनका शासन बहु-जातीय, बहुभाषी, बहु-धार्मिक था। आधुनिक युग में मंगोलिया एक स्वतंत्र राष्ट्र है। 1921 ई० में मंगोलिया गणराज्य की स्थापना हुई थी। आज के मंगोलिया में चंगेज खान को महान् राष्ट्रनायक के रूप में देखा जाता है। वह मंगोलों के लिए एक आराध्य है।"
+   "text": "For the Mongols, Genghis Khan was a great ruler: he united the Mongols, freed them from inter-tribal warfare and Chinese exploitation, built a transcontinental empire, and restored trade routes and markets. Their rule was multi-ethnic, multilingual, and multi-religious. In the modern era, Mongolia is an independent nation; the Mongolian Republic was established in 1921 CE. In Mongolia today, Genghis Khan is regarded as a great national hero and is revered by the Mongols."
   },
   {
    "type": "icons",
@@ -83,19 +83,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मंगोलों के पतन क"
+     "label": "The decline of the Mongols"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

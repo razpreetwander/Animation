@@ -1,35 +1,35 @@
 {
- "title": "पाठ - 10 मानव बस्तियाँ",
+ "title": "Chapter 10 - Human Settlements",
  "subtitle": "HUMAN GEOGRAPHY · GRADE 12 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र पाठ एक नजर में महत्त्वपूर्ण बिंदु बस्ती से तात्पर्य उन मकानों अथवा झोपड़ियों के समूह से है जिसका एक अभिन्‍्यास प्लान होता है। इसमें आवासीय भवन अथवा अन्य प्रयोजनों के लिए बने भवन होते हैं। एक स्थान जो साधारणतया स्थाई या अस्थाई रूप से बसा हुआ हो मकानों का समूह हो बस्ती कहलाता है बस्तियों को प्रमुख रूप से नगरीय एवं ग्रामीण बस्तियां तथा ग्राम और नगरों में उनके आकार और प्रकार्यो के आधार पर बाँटाजाताहै।"
+   "text": "Concept Map At a Glance: Important Points: A settlement refers to a cluster of dwellings or huts with a definite plan. It includes residential buildings or buildings for other purposes. Any place settled permanently or temporarily comprising a cluster of houses is called a settlement. Settlements are broadly classified into urban and rural settlements, and villages and towns based on their size and functions."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 10 मानव बस्तियाँ",
+   "caption": "Chapter 10 - Human Settlements",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ग्रामीण बस्तियाँ प्रमुख रूप से प्राथमिक क्रियाओं के साथ संबंधित होती है। जबकि नगरीय बस्तियाँ अपनी नोडियता एवं द्वितीयक और तृतीयक व्यवसायों की प्रधानता के आधार पर पहचानी जाती है। बस्तियों को उनकी बसावट की सघनता के आधार पर संहत और प्रकीर्ण बस्तियों के अंतर्गत रखा जा सकता है नगरीय बस्तियों को ग्रामीण बस्तियों से पृथक करने का आधार विभिन्न देशों में विभिन्न है। ग्रामीण बस्तियाँ प्रत्यक्ष एवं गहन रूप से भूमि से जुड़ी हुई होती हैं।"
+   "text": "Rural settlements are primarily associated with primary activities, whereas urban settlements are recognized by their nodality and predominance of secondary and tertiary occupations. Settlements can be categorized into compact and dispersed settlements based on the compactness of their site. The criteria for separating urban settlements from rural settlements vary from country to country. Rural settlements are directly and intensively tied to the land."
   },
   {
    "type": "text",
-   "text": "अपनी आकृति के अनुसार यह गुच्छित अर्द्ध गुच्छित तथा परिक्षिप्त हो सकती है। ग्रामीण बस्तियों को उनके प्रतिरूप के आधार पर गोलाकार वर्गाकार रैखिक तथा क्रास आकृति में बांटा जा सकता है। एक नगरीय बस्ती ग्रामीण बस्ती से प्रशासनिक व्यावसायिक तथा जनसंख्या के आधार पर पृथक की जाती है। विश्व के भिन्न भिन्न देशों में इसके भिन्न भिन्न मानक है अपने प्रकार्यों के अनुसार नगरों को प्रशासनिक सुरक्षा सांस्कृतिक औद्योगिक तथा व्यापारिक और परिवहन नररों में बांटागयाहै।"
+   "text": "Depending on their shape, they can be clustered, semi-clustered, or fragmented. Rural settlements can be classified based on their patterns into circular, square, linear, and cross-shaped forms. An urban settlement is distinguished from a rural settlement on the basis of administration, occupation, and population. Different countries of the world have different standards for this. According to their functions, towns are classified into administrative, defense, cultural, industrial, commercial, and transport towns."
   },
   {
    "type": "text",
-   "text": "नगरीकरण के कारण सुविधाओं के साथ साथ अनेक समस्याएँ भी उत्पन्न होती है। ग्रामीण एवं नगरीय दोनों ही बस्तियाँ अलग अलग प्रकार की समस्याओं का सामना करती है ग्रामीण बस्तियों की समस्‍यायें आधारभूत सुविधाओं का ना मिलना होता है जैसे शुद्ध पेयजल पक्की सड़के चिकित्सा स्वच्छता शिक्षा आदि नगरीय बस्तियाँ जनसंख्या के अधिक दबाव पर्यावरण के निम्नीकरण सामजिक अकेलापन एवं बढ़ते अपराधों जैसी समस्याओं का सामना करती है"
+   "text": "Urbanization brings numerous problems along with facilities. Both rural and urban settlements face different types of problems. Rural problems include lack of basic amenities like pure drinking water, metalled roads, medical care, sanitation, and education. Urban settlements face problems such as heavy population pressure, environmental degradation, social alienation, and rising crime rates."
   },
   {
    "type": "icons",
@@ -37,19 +37,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,105 +1,105 @@
 {
- "title": "पाठ - 1 भारत का आर्थिक विकास",
+ "title": "Chapter 1 - Economic Development of India",
  "subtitle": "INDIAN ECONOMY · GRADE 11 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "“स्वतंत्रता की समय भारतीय अर्थव्यवस्था”",
+   "text": "\"Indian Economy on the Eve of Independence\"",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- अंग्रेजी औपनिवेशिक शासन का मुख्य उद्देश्य भारत को ब्रिटेन में तेजी से विकसित हो रही आधुनिक अर्थव्यवस्था के लिए आधार के रूप में उपयोग करना था।"
+   "text": "Points to Remember - The main objective of British colonial rule was to use India as a base for the rapidly developing modern economy in Britain."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 भारत का आर्थिक विकास",
+   "caption": "Chapter 1 - Economic Development of India",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "स्वतंत्रता के समय भारतीय अर्थव्यवस्था की स्थिति",
+   "text": "State of the Indian Economy at the Time of Independence",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "1. आर्थिक विकास की निम्न दर",
+   "text": "1. Low Rate of Economic Development",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "औपनिवेशिक सरकार ने कभी भी भारत की राष्ट्रीय तथा प्रति व्यक्ति आय के अनुमान के लिए कोई प्रयास नहीं किए। डॉ. वी.के.आर.वी.राव के अनुसार सकल देशीय उत्पाद में वार्षिक वृद्धि दर केवल 2% तथा प्रति व्यक्ति आय में वार्षिक वृद्धि केवल 0.5% थी।"
+   "text": "The colonial government never made any effort to estimate India's national and per capita income. According to Dr. V.K.R.V. Rao, the annual growth rate of Gross Domestic Product was only 2% and the annual growth rate of per capita income was only 0.5%."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "2. कृषि का पिछड़ापन:- जिसके निम्न कारण थे- जमीदारी, महलवाड़ी तथा रैयतवाड़ी प्रथा व्यवसायीकरण का दबाव - नील आदि का उत्पादन देश के विभाजन के कारण पश्चिम बंगाल में जूट मिल और पूर्वी पाकिस्तान में उत्पादक भूमि चली गयी तथा विनिर्मित निर्यात में की और आयात में वृद्धि"
+    "2. Backwardness of Agriculture: Its main causes were: Zamindari, Mahalwari, and Ryotwari systems; pressure of commercialisation — production of indigo, etc.; due to the partition of the country, jute mills remained in West Bengal while the producing land went to East Pakistan; and a decline in manufactured exports and increase in imports."
    ]
   },
   {
    "type": "heading",
-   "text": "3. अविकसित औद्योगिक क्षेत्र",
+   "text": "3. Underdeveloped Industrial Sector",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "वि-औद्योगिकीकरण - भारतीय हस्तकला उद्योग का पतन पूँजीगत वस्तुओं के उद्योग का अभाव सार्वजनिक क्षेत्र की सीमित क्रियाशीलता मेदभावपूर्ण टैरिफ नीति"
+   "text": "De-industrialisation — decline of Indian handicraft industries; Lack of capital goods industries; Limited operation of the public sector; Discriminatory tariff policy"
   },
   {
    "type": "heading",
-   "text": "4. विदेशी व्यापार की विशेषताएँ",
+   "text": "4. Features of Foreign Trade",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "कच्चे माल का शुद्ध निर्यातक तथा तयार माल का आयातक विदेशी व्यापार पर ब्रिटेन का एकाधिकारी नियंत्रण भारत की सम्पति का बर्हिप्रवाह"
+   "text": "Net exporter of raw materials and importer of finished goods; Monopoly control of Britain over foreign trade; Drain of India's wealth"
   },
   {
    "type": "heading",
-   "text": "5. प्रतिकल तत्कालीन जनांकिकीय दशाएँ",
+   "text": "5. Adverse Demographic Conditions",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ऊँची मृत्युदर - 45 प्रति हजार उच्च शिशु जन्म दर - 218 प्रति हजार सामूहिक निरक्षरता - 84 निरक्षरता निम्न जीवन प्रत्याशा - 32 वर्ष जीवन-यापन का निम्न स्तर - आय का 80-90% आधारभूत आवश्यकता पर व्यय जन स्वास्थ्य सेवाओं का अभाव"
+   "text": "High death rate — 45 per thousand; High infant mortality rate — 218 per thousand; Mass illiteracy — 84% illiteracy; Low life expectancy — 32 years; Low standard of living — 80-90% of income spent on basic necessities; Lack of public health services"
   },
   {
    "type": "heading",
-   "text": "6. अविकसित आधारभूत ढाँचा",
+   "text": "6. Underdeveloped Infrastructure",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अच्छी सड़कें, विद्युत उत्पादन, स्वास्थ्य, शिक्षा तथा संचार सुविधाओं का अभाव। यद्यपि अंग्रेज प्रशासकों द्वारा आधारभूत ढाँचे के विकास के लिए प्रयास किए गए जैसे – सड़कें, रेलवे, बंदरगाह, जल यातायात और डाक व तार विभाग। लेकिन इनका उद्देश्य आम जनता को सुविधाएँ देना नहीं था बल्कि साम्राज्यवादी प्रशासन के हित में था।"
+   "text": "Lack of good roads, electricity generation, health, education, and communication facilities. Although efforts were made by British administrators to develop infrastructure such as roads, railways, ports, water transport, and the posts and telegraphs department, their objective was not to provide amenities to the general public, but to serve the interests of imperial administration."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "7. प्राथमिक (कृषि) क्षेत्र पर अधिक निर्भरता: - कार्यबल का अधिकतम भाग लगभग 72% कृषि एवं संबंधित क्षेत्र में लगा था।"
+    "7. Heavy Dependence on the Primary (Agricultural) Sector: The largest share of the workforce, about 72%, was engaged in agriculture and allied sectors."
    ]
   },
   {
    "type": "text",
-   "text": "10% विनिमर्ण क्षेत्र में लगा था। 18% कार्यबल सेवा क्षेत्र मे लगा था। अंग्रेजी साम्राज्यवाद के भारतीय अर्थव्यवस्था पर कुछ सकारात्मक प्रभाव:-"
+   "text": "10% was engaged in the manufacturing sector. 18% of the workforce was engaged in the service sector. Some Positive Impacts of British Imperialism on the Indian Economy:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. यातायात की सुविधाओं में वृद्धि - विशेषकर रेलवे में",
-    "2. बंदरगाहों का विकास",
-    "3. डाक व तार विभाग की सुविधाएँ",
-    "4. देश का आर्थिक व राजनीतिक एकीकरण",
-    "5. बैंकिंग व मौद्रिक व्यवस्था का विकास अंग्रेज़ी साम्राज्यवाद क भारतीय अर्थव्यवस्था पर नकारात्मक प्रभाव:-",
-    "1. भारतीय हस्तकला उद्योग का पतन",
-    "2. कच्चे माल का निर्यातक व तैयार माल का आयातक",
-    "3. विदेशी व्यापार पर ब्रिटेन का एकाधिकारी नियंत्रण",
-    "4. व्यवसायीकरण पर दबाव"
+    "1. Expansion of transport facilities — especially in railways",
+    "2. Development of ports",
+    "3. Facilities of the posts and telegraphs department",
+    "4. Economic and political integration of the country",
+    "5. Development of banking and monetary system. Negative Impacts of British Imperialism on the Indian Economy:",
+    "1. Decline of Indian handicraft industries",
+    "2. Exporter of raw materials and importer of finished goods",
+    "3. Monopoly control of Britain over foreign trade",
+    "4. Pressure on commercialisation of agriculture"
    ]
   },
   {
@@ -108,19 +108,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "“स्वतंत्रता की स"
+     "label": "On the Eve of Independence"
     },
     {
      "icon": "ic_2",
-     "label": "स्वतंत्रता के सम"
+     "label": "At the Time of Independence"
     },
     {
      "icon": "ic_3",
-     "label": "आर्थिक विकास की "
+     "label": "Economic Development"
     },
     {
      "icon": "ic_4",
-     "label": "अविकसित औद्योगिक"
+     "label": "Underdeveloped Industrial Sector"
     }
    ]
   }

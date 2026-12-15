@@ -1,11 +1,11 @@
 {
- "title": "पाठ 9. त्रिकोणमिति का अनुप्रयोग",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 9. Some Applications of Trigonometry",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "Q1. सर्कस का एक कलाकार एक 20 m लंबी डोर पर चढ़ रहा है जो अच्छी तरह से तनी हुई है और भूमि पर सीधे लगे खंभे के शिखर से बंध हुआ है। यदि भूमि स्तर के साथ डोर द्वारा बनाया गया कोण 30° का हो तो खंभे की ऊँचाई ज्ञात कीजिए (देखिए आकृति) |"
+   "text": "Q1. A circus artist is climbing a 20 m long rope, which is tightly stretched and tied from the top of a vertical pole to the ground. Find the height of the pole, if the angle made by the rope with the ground level is 30° (see Fig.)."
   },
   {
    "type": "heading",
@@ -16,24 +16,24 @@
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 9. त्रिकोणमिति का अनुप्रयोग",
+   "caption": "Chapter 9. Some Applications of Trigonometry",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "माना खंभे की ऊँचाई = h मीटर"
+   "text": "Let the height of the pole = h m"
   },
   {
    "type": "text",
-   "text": "डोरी की लंबाई = 20 मीटर"
+   "text": "Length of the rope = 20 m"
   },
   {
    "type": "text",
-   "text": "θ = 30० समकोण त्रिभुज ABC मैं;"
+   "text": "θ = 30°. In right triangle ABC;"
   },
   {
    "type": "text",
-   "text": "Q2. आँधी आने से एक पेड़ टूट जाता है और टूटा हुआ भाग इस तरह मुड़ जाता है कि पेड़ का शिखर जमीन को छूने लगता है और इसके साथ 30० का कोण बनाता है। पेड़ के पाद-बिंदु की दूरी, जहाँ पेड़ का शिखर जमीन को छूता है, 8 m है। पेड़ की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q2. A tree breaks due to storm and the broken part bends so that the top of the tree touches the ground making an angle 30° with it. The distance between the foot of the tree to the point where the top touches the ground is 8 m. Find the height of the tree."
   },
   {
    "type": "heading",
@@ -42,11 +42,11 @@
   },
   {
    "type": "text",
-   "text": "माना पेड़ की ऊँचाई BC’ है और पेड़ बिंदु A से टूटकर जमीन पर बिंदु C पर झुकी है |"
+   "text": "Let the height of the tree be BC' and the tree breaks from point A and bends to touch the ground at point C."
   },
   {
    "type": "text",
-   "text": "θ = 30°, BC = 8 m समकोण त्रिभुज ABC में, AB भुजा के लिए,"
+   "text": "θ = 30°, BC = 8 m. In right triangle ABC, for side AB,"
   },
   {
    "type": "text",
@@ -54,25 +54,25 @@
   },
   {
    "type": "text",
-   "text": "इसीप्रकार AC भुजा के लिए ; cos 30° = BC/AC ⇒ √3/2 = 8/AC ⇒ √3 AC = 8 × 2 = 16 ⇒ AC = 16/√3 m"
+   "text": "Similarly, for side AC; cos 30° = BC/AC ⇒ √3/2 = 8/AC ⇒ √3 AC = 8 × 2 = 16 ⇒ AC = 16/√3 m"
   },
   {
    "type": "text",
-   "text": "पेड़ की ऊँचाई = AB + AC = 8/√3 + 16/√3 = (8 + 16)/√3 = 24/√3"
+   "text": "Height of the tree = AB + AC = 8/√3 + 16/√3 = (8 + 16)/√3 = 24/√3"
   },
   {
    "type": "def",
-   "term": "हर का परिमेइकरण करने पर",
-   "text": "(24/√3) × (√3/√3) = 24√3/3 = 8√3 m | अतः पेड़ की ऊँचाई = 8√3 मीटर",
+   "term": "Rationalising the denominator",
+   "text": "(24/√3) × (√3/√3) = 24√3/3 = 8√3 m. Therefore, height of the tree = 8√3 m",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q3. एक ठेकेदार बच्चों को खेलने के लिए एक पार्क में दो फिसलनपट्टी लगाना चाहती है। 5 वर्ष से कम उम्र के बच्चों के लिए वह एक ऐसी फिसलनपट्टी लगाना चाहती है जिसका शिखर 1.5 m की ऊँचाई पर हो और भूमि के साथ 30° के कोण पर झुका हुआ हो, जबकि इससे अधिक उम्र के बच्चों के लिए वह 3 m की ऊँचाई पर एक अधिक ढाल की फिसलनपट्टी लगाना चाहती है, जो भूमि के साथ 60° का कोण बनाती हो।"
+   "text": "Q3. A contractor plans to install two slides for the children to play in a park. For the children below the age of 5 years, she prefers to have a slide whose top is at a height of 1.5 m, and is inclined at an angle of 30° to the ground, whereas for elder children, she wants to have a steep slide at a height of 3 m, and inclined at an angle of 60° to the ground."
   },
   {
    "type": "heading",
-   "text": "प्रत्येक स्थिति में फिसलनपट्टी की लंबाई क्या होनी चाहिए?",
+   "text": "What should be the length of the slide in each case?",
    "color": "purple"
   },
   {
@@ -82,7 +82,7 @@
   },
   {
    "type": "text",
-   "text": "Q4. भूमि के एक बिंदु से, जो मीनार के पाद-बिंदु से 30 m की दूरी पर है, मीनार के शिखर का उन्नयन कोण 30° है। मीनार की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q4. The angle of elevation of the top of a tower from a point on the ground, which is 30 m away from the foot of the tower, is 30°. Find the height of the tower."
   },
   {
    "type": "heading",
@@ -91,15 +91,15 @@
   },
   {
    "type": "text",
-   "text": "माना मीनार AB की ऊँचाई = h मीटर"
+   "text": "Let the height of the tower AB = h m"
   },
   {
    "type": "text",
-   "text": "बिंदु C से मीनार के पाद बिंदु B की दुरी = 30 m समकोण ΔABC में,"
+   "text": "Distance of point C from the foot of the tower B = 30 m. In right ΔABC,"
   },
   {
    "type": "text",
-   "text": "Q5. भूमि से 60 m की ऊँचाई पर एक पतंग उड़ रही है। पतंग में लगी डोरी को अस्थायी रूप से भूमि के एक बिंदु से बांध् दिया गया है। भूमि के साथ डोरी का झुकाव 60° है। यह मानकर कि डोरी में कोई ढील नहीं है, डोरी की लंबाई ज्ञात कीजिए।"
+   "text": "Q5. A kite is flying at a height of 60 m above the ground. The string attached to the kite is temporarily tied to a point on the ground. The inclination of the string with the ground is 60°. Find the length of the string, assuming that there is no slack in the string."
   },
   {
    "type": "heading",
@@ -108,7 +108,7 @@
   },
   {
    "type": "text",
-   "text": "Q6. 1.5 m लंबा एक लड़का 30 m ऊँचे एक भवन से कुछ दूरी पर खड़ा है। जब वह ऊँचे भवन की ओर जाता है तब उसकी आँख से भवन के शिखर का उन्नयन कोण 30° से 60° हो जाता है। बताइए कि वह भवन की ओर कितनी दूरी तक चलकर गया है।"
+   "text": "Q6. A 1.5 m tall boy is standing at some distance from a 30 m tall building. The angle of elevation from his eyes to the top of the building increases from 30° to 60° as he walks towards the building. Find the distance he walked towards the building."
   },
   {
    "type": "heading",
@@ -117,19 +117,19 @@
   },
   {
    "type": "text",
-   "text": "माना कि वह लड़का x m दूर भवन की ओर गया |"
+   "text": "Let the boy walk x m towards the building."
   },
   {
    "type": "text",
-   "text": "लडके ऊंचाई छोड़कर भवन की ऊंचाई (AB) = 30 m - 1.5 m"
+   "text": "Height of the building excluding the boy's height (AB) = 30 m - 1.5 m"
   },
   {
    "type": "text",
-   "text": "= 28.5 m समकोण त्रिभुज ABC में,"
+   "text": "= 28.5 m. In right triangle ABC,"
   },
   {
    "type": "text",
-   "text": "Q7. भूमि के एक बिंदु से एक 20 m ऊँचे भवन के शिखर पर लगी एक संचार मीनार के तल और शिखर के उन्नयन कोण क्रमशः 45° और 60° है। मीनार की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q7. From a point on the ground, the angles of elevation of the bottom and the top of a transmission tower fixed at the top of a 20 m high building are 45° and 60° respectively. Find the height of the tower."
   },
   {
    "type": "heading",
@@ -138,19 +138,19 @@
   },
   {
    "type": "text",
-   "text": "माना संचार मीनार की ऊंचाई (AD) = h m"
+   "text": "Let the height of the transmission tower (AD) = h m"
   },
   {
    "type": "text",
-   "text": "भवन की ऊंचाई (DC) = 20 m माना भूमि पर वह बिंदु B है |"
+   "text": "Height of the building (DC) = 20 m. Let the point on the ground be B."
   },
   {
    "type": "text",
-   "text": "भवन सहित मीनार की ऊंचाई (AC) = (20 + h) m समकोण त्रिभुज BCD में,"
+   "text": "Height of the tower including the building (AC) = (20 + h) m. In right triangle BCD,"
   },
   {
    "type": "text",
-   "text": "Q8. एक पेडस्टल के शिखर पर एक 1.6 m ऊँची मूर्ति लगी है। भूमि के एक बिंदु से मूर्ति के शिखर का उन्नयन कोण 60° है और उसी बदु से पेडस्टल के गैशेखर का उन्नयन कोण 45° है। पेडस्टल की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q8. A statue, 1.6 m tall, stands on the top of a pedestal. From a point on the ground, the angle of elevation of the top of the statue is 60° and from the same point the angle of elevation of the top of the pedestal is 45°. Find the height of the pedestal."
   },
   {
    "type": "heading",
@@ -159,15 +159,15 @@
   },
   {
    "type": "text",
-   "text": "माना पेडस्टल की ऊंचाई h मीटर है |"
+   "text": "Let the height of the pedestal be h m."
   },
   {
    "type": "text",
-   "text": "मूर्ति की ऊंचाई = 1.6 m समकोण त्रिभुज BCD में,"
+   "text": "Height of the statue = 1.6 m. In right triangle BCD,"
   },
   {
    "type": "text",
-   "text": "Q9. एक मीनार के पाद-बिंदु से एक भवन के शिखर का उन्नयन कोण 30o है और भवन के पाद-बिंदु से मीनार के शिखर का उन्नयन कोण 60° है। यदि मीनार 50m ऊँची हो, तो भवन की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q9. The angle of elevation of the top of a building from the foot of the tower is 30° and the angle of elevation of the top of the tower from the foot of the building is 60°. If the tower is 50 m high, find the height of the building."
   },
   {
    "type": "heading",
@@ -176,11 +176,11 @@
   },
   {
    "type": "text",
-   "text": "माना भवन की ऊंचाई = h m समकोण त्रिभुज ABC में,"
+   "text": "Let the height of the building = h m. In right triangle ABC,"
   },
   {
    "type": "text",
-   "text": "Q10. एक 80 m चैड़ी सड़क के दोनों ओर आमने-सामने समान लंबाई वाले दो खंभे लगे हुए हैं। इन दोनों खंभों के बीच सड़क के एक बंदु से खंभों के शिखर के उन्नयन कोण क्रमशः 60° और 30° है। खंभों की ऊँचाई और खंभों से बिंदु की की दूरी ज्ञात कीजिए।"
+   "text": "Q10. Two poles of equal heights are standing opposite each other on either side of the road, which is 80 m wide. From a point between them on the road, the angles of elevation of the top of the poles are 60° and 30°, respectively. Find the height of the poles and the distances of the point from the poles."
   },
   {
    "type": "heading",
@@ -189,37 +189,37 @@
   },
   {
    "type": "text",
-   "text": "माना भूमि पर वह बिंदु B है |"
+   "text": "Let that point on the ground be B."
   },
   {
    "type": "text",
-   "text": "और खंभों की ऊंचाई = h मी0,"
+   "text": "and height of the poles = h m,"
   },
   {
    "type": "text",
-   "text": "B बिंदु से एक खंभे की दुरी = x m"
+   "text": "Distance of one pole from point B = x m"
   },
   {
    "type": "text",
-   "text": "तो दुसरे खंभे की दुरी = (80 - x) m समकोण त्रिभुज ABC में,"
+   "text": "then distance of the other pole = (80 - x) m. In right triangle ABC,"
   },
   {
    "type": "text",
-   "text": "tan θ = AC/BC ⇒ tan 60° = h/BC ⇒ √3/1 = h/x ⇒ x = h/√3 ............ (1)"
+   "text": "tan θ = AC/BC ⇒ tan 60° = h/BC ⇒ √3/1 = h/x ⇒ x = h/√3 . (1)"
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज BED में, tan θ = DE/BE ⇒ tan 30° = h/BE ⇒ 1/√3 = h/(80 - x) ⇒ 80 - x = h√3"
+   "text": "In right triangle BED, tan θ = DE/BE ⇒ tan 30° = h/BE ⇒ 1/√3 = h/(80 - x) ⇒ 80 - x = h√3"
   },
   {
    "type": "def",
-   "term": "समी० 1 से x = h/√3 रखने पर",
+   "term": "Substituting x = h/√3 from Eq. 1",
    "text": "⇒ 80 - h/√3 = h√3 ⇒ h√3 + h/√3 = 80",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q11. एक नहर के एक तट पर एक टीवी टॉवर उरध्वार्धर खड़ा है टॉवर के ठीक सामने दूसरे तट के एक अन्य बिंदु से टॉवर के शिखर का उन्नयन कोण 60° है। इसी तट पर इस बिंदू से 20 m दूर और इस बिंदु को मीनार के पाद से मिलाने वाली रेखा पर स्थित एक अन्य बिंदु से टावर के शखर का उन्नयन कोण 30° है। टॉवर की ऊँचाई और नहर की चैड़ाई ज्ञात कीजिए।"
+   "text": "Q11. A TV tower stands vertically on a bank of a canal. From a point on the other bank directly opposite the tower, the angle of elevation of the top of the tower is 60°. From another point 20 m away from this point on the line joining this point to the foot of the tower, the angle of elevation of the top of the tower is 30°. Find the height of the tower and the width of the canal."
   },
   {
    "type": "heading",
@@ -228,15 +228,15 @@
   },
   {
    "type": "text",
-   "text": "माना टॉवर (AB) की ऊंचाई = h मी0"
+   "text": "Let the height of the tower (AB) = h m"
   },
   {
    "type": "text",
-   "text": "नहर BC की चौड़ाई = x मी0 समकोण त्रिभुज ABC में,"
+   "text": "Width of the canal BC = x m. In right triangle ABC,"
   },
   {
    "type": "text",
-   "text": "Q12. 7 m ऊँचे भवन के शिखर से एक केबल टावर के शिखर का उन्नयन कोण 60° है और इसके पाद का अवनमन कोण 45o है। टॉवर की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q12. From the top of a 7 m high building, the angle of elevation of the top of a cable tower is 60° and the angle of depression of its foot is 45°. Determine the height of the tower."
   },
   {
    "type": "heading",
@@ -245,23 +245,23 @@
   },
   {
    "type": "text",
-   "text": "माना टॉवर की ऊँचाई = h मीटर"
+   "text": "Let the height of the tower = h m"
   },
   {
    "type": "text",
-   "text": "भवन DE की ऊंचाई = 7 मी0"
+   "text": "Height of the building DE = 7 m"
   },
   {
    "type": "text",
-   "text": "DE = BC = 7 मी०"
+   "text": "DE = BC = 7 m"
   },
   {
    "type": "text",
-   "text": "AB की लंबाई = h - 7 मी0 समकोण त्रिभुज EDC में,"
+   "text": "Length of AB = h - 7 m. In right triangle EDC,"
   },
   {
    "type": "text",
-   "text": "Q13. समुद्र-तल से 75 m ऊँची लाइट हाउस के शिखर से देखने पर दो समुद्री जहाजों के अवनमन कोण 30° और 45° हैं। यदि लाइट हाउस के एक ही ओर एक जहाज दूसरे जहाज के ठीक पीछे हो तो दो जहाजों के बीच की दूरी ज्ञात कीजिए।"
+   "text": "Q13. As observed from the top of a 75 m high lighthouse from the sea-level, the angles of depression of two ships are 30° and 45°. If one ship is exactly behind the other on the same side of the lighthouse, find the distance between the two ships."
   },
   {
    "type": "heading",
@@ -270,25 +270,25 @@
   },
   {
    "type": "text",
-   "text": "माना दो जहाजों A तथा B है"
+   "text": "Let the two ships be A and B"
   },
   {
    "type": "def",
-   "term": "जिनका अवनमन कोण क्रमश",
-   "text": "45° और 30° है |",
+   "term": "whose angles of depression are respectively",
+   "text": "45° and 30°.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लाइट-हाउस DC की ऊंचाई = 75 m चूँकि अवनमन कोण उन्नयन कोण के बराबर होता है |"
+   "text": "Height of the lighthouse DC = 75 m. Since the angle of depression is equal to the angle of elevation,"
   },
   {
    "type": "text",
-   "text": "∴ ∠DAC = 45o और ∠DBC = 30o"
+   "text": "∴ ∠DAC = 45° and ∠DBC = 30°"
   },
   {
    "type": "text",
-   "text": "Q14. 1.2 m लंबी एक लड़की भूमि से 88.2 m की ऊँचाई पर एक क्षैतिज रेखा में हवा में उड़ रहे गुब्बारे को देखती है। किसी भी क्षण लड़की की आँख से गुब्बारे का उन्नयन कोण 60° है। कुछ समय बाद उन्नयन कोण घटकर 30° हो जाता है | इस अन्तराल के दौरान गुब्बारे दवारा तय की गयी दुरी ज्ञात कीजिए |"
+   "text": "Q14. A 1.2 m tall girl spots a balloon moving with the wind in a horizontal line at a height of 88.2 m from the ground. The angle of elevation of the balloon from the eyes of the girl at any instant is 60°. After some time, the angle of elevation reduces to 30°. Find the distance travelled by the balloon during the interval."
   },
   {
    "type": "heading",
@@ -297,15 +297,15 @@
   },
   {
    "type": "text",
-   "text": "लड़की की ऊंचाई = 1.2 m"
+   "text": "Height of the girl = 1.2 m"
   },
   {
    "type": "text",
-   "text": "भूमि से गुब्बारे की ऊंचाई = 88.2 m"
+   "text": "Height of the balloon from the ground = 88.2 m"
   },
   {
    "type": "text",
-   "text": "लड़की को छोड़कर गुब्बारे की ऊंचाई = 88.2 - 1.2"
+   "text": "Height of the balloon excluding the girl's height = 88.2 - 1.2"
   },
   {
    "type": "text",
@@ -313,11 +313,11 @@
   },
   {
    "type": "text",
-   "text": "तय दुरी = BE समकोण DABC में, अर्थात इस अन्तराल्र के दौरान गुब्बारे दवारा तय की गयी दुरी 87√3 m है |"
+   "text": "Distance travelled = BE. In right ΔABC, thus the distance travelled by the balloon during this interval is 87√3 m."
   },
   {
    "type": "text",
-   "text": "Q15. एक सीध राजमार्ग एक मीनार के पाद तक जाता है। मीनार के शिखर पर खड़ा एक आदमी एक कार को 30° के अवनमन कोण पर देखता है जो कि मीनार के पाद की ओर एक समान चाल से जाता है। छः सेकंड बाद कार का अवनमन कोण 60° हो गया। इस बिंदु से मीनार के पाद तक पहुँचने में कार द्वारा लिया गया समय ज्ञात कीजिए।"
+   "text": "Q15. A straight highway leads to the foot of a tower. A man standing at the top of the tower observes a car at an angle of depression of 30°, which is approaching the foot of the tower with a uniform speed. Six seconds later, the angle of depression of the car is found to be 60°. Find the time taken by the car to reach the foot of the tower from this point."
   },
   {
    "type": "heading",
@@ -326,11 +326,11 @@
   },
   {
    "type": "text",
-   "text": "माना कार को बिंदु C से मीनार के पाद B तक पहुँचने में x सेकेण्ड लगता है |"
+   "text": "Let the car take x seconds to reach the foot of the tower B from point C."
   },
   {
    "type": "text",
-   "text": "Q16. मीनार के आधर से और एक सरल रेखा में 4 m और 9 m की दूरी पर स्थित दो बदुओं से मीनार के शिखर के उन्नयन कोण पूरक कोण हैं। सिद्ध कीजिए कि मीनार की ऊँचाई 6 m है।"
+   "text": "Q16. The angles of elevation of the top of a tower from two points at a distance of 4 m and 9 m from the base of the tower and in the same straight line with it are complementary. Prove that the height of the tower is 6 m."
   },
   {
    "type": "heading",
@@ -339,24 +339,24 @@
   },
   {
    "type": "text",
-   "text": "माना मीनार की ऊँचाई = h मीटर है |"
+   "text": "Let the height of the tower = h m."
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज ABC मैं,"
+   "text": "In right triangle ABC,"
   },
   {
    "type": "text",
-   "text": "tan θ = AB/BC ⇒ tan θ = h/4 ......... (1)"
+   "text": "tan θ = AB/BC ⇒ tan θ = h/4 . (1)"
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज ABD में, tan(90° - θ) = AB/BD ⇒ tan(90° - θ) = h/9 ⇒ cot θ = h/9 ......... (2) [∵ tan(90° - θ) = cot θ]"
+   "text": "In right triangle ABD, tan(90° - θ) = AB/BD ⇒ tan(90° - θ) = h/9 ⇒ cot θ = h/9 . (2) [∵ tan(90° - θ) = cot θ]"
   },
   {
    "type": "def",
-   "term": "समी० (1) को (2) से गुणा करने पर",
-   "text": "tan θ · cot θ = (h/4)·(h/9) ⇒ 1 = h²/36 ⇒ h² = 36 ⇒ h = √36 ⇒ h = 6 m | अतः मीनार की ऊँचाई = 6 मीटर है | (सिद्ध हुआ)",
+   "term": "Multiplying Eq. (1) by Eq. (2)",
+   "text": "tan θ · cot θ = (h/4)·(h/9) ⇒ 1 = h²/36 ⇒ h² = 36 ⇒ h = √36 ⇒ h = 6 m. Therefore, the height of the tower = 6 m. (Proved)",
    "color": "green"
   },
   {
@@ -373,7 +373,7 @@
     },
     {
      "icon": "ic_3",
-     "label": "प्रत्येक स्थिति "
+     "label": "In each case"
     },
     {
      "icon": "ic_4",

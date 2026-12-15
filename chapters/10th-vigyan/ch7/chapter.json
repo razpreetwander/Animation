@@ -1,5 +1,5 @@
 {
- "title": "कहलाता है। जैसे कि प्रकाश, ऊष्मा, ठंडा, ध्वनि, सुगंध, स्पर्श आदि।",
+ "title": "is called, such as light, heat, cold, sound, smell, touch, etc.",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,410 +7,410 @@
    "type": "list",
    "color": "green",
    "items": [
-    "सभी सजीव अपने पर्यावरण में हो रहे परिवर्तनों के अनुरूप अनुक्रिया करते हैं।",
-    "पर्यावरण में हो रहे ये परिवर्तन जिसके अनुरूप सजीव अनुक्रिया करते हैं, उद्दीपन",
-    "पौधे एवं जन्तु अलग-अलग प्रकार से उद्दीपन के प्रति अनुक्रिया करते हैं।"
+    "All living organisms respond according to the changes occurring in their environment.",
+    "These changes in the environment to which living organisms respond, stimulus",
+    "Plants and animals respond to stimuli in different ways."
    ]
   },
   {
    "type": "heading",
-   "text": "जंतुओं में नियंत्रण एवं समन्वय",
+   "text": "Control and Coordination in Animals",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "कहलाता है। जैसे कि प्रकाश, ऊष्मा, ठंडा, ध्व...",
+   "caption": "is called, such as light, heat, cold, sound.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "यह सभी जंतुओं में दो मुख्य तंत्रें द्वारा किया जाता है-"
+   "text": "This is carried out in all animals by two main systems:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) तंत्रिका तंत्र",
-    "(b) अंतःस्रावी तंत्र"
+    "(a) Nervous system",
+    "(b) Endocrine system"
    ]
   },
   {
    "type": "heading",
-   "text": "तंत्रिका तंत्र",
+   "text": "Nervous System",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "नियंत्रण एवं समन्वय तंत्रिका एवं पेशीय उत्तक द्वारा प्रदान किया जाता है।",
-    "तंत्रिका तंत्र तंत्रिका कोशिकाओं या न्यूरॉन के एक संगठित जाल का बना होता है और यह सूचनाओं को विद्युत आवेग के द्वारा शरीर के एक भाग से दूसरे भाग तक ले जाता है। ग्राही (Receptors) : ग्राही तंत्रिका कोशिका के विशिष्टीकृत सिरे होते हैं, जो वातावरण से सूचनाओं का पता लगाते हैं। ये ग्राही हमारी ज्ञनेन्द्रियों में स्थित होते हैं।",
-    "(a) कान : • सुनना",
-    "शरीर का संतुलन",
-    "(b) आँख : • प्रकाशग्राही",
-    "देखना",
-    "(c) त्वचा : • तापग्राही",
-    "गर्म एवं ठंडा",
-    "स्पर्श"
+    "Control and coordination are provided by nervous and muscular tissues.",
+    "The nervous system is made up of an organised network of nerve cells or neurons, and it carries information from one part of the body to another in the form of electrical impulses. Receptors: Receptors are specialised tips of nerve cells that detect information from the environment. These receptors are located in our sense organs.",
+    "(a) Ear: • Hearing",
+    "Balance of the body",
+    "(b) Eye: • Photoreceptors",
+    "Seeing",
+    "(c) Skin: • Thermoreceptors",
+    "Hot and cold",
+    "Touch"
    ]
   },
   {
    "type": "text",
-   "text": "नियंत्रण एवं समन्वय"
+   "text": "Control and Coordination"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(d) नाक : • घ्राणग्राही",
-    "गंध का पता लगाना",
-    "(e) जीभ : • रस संवेदी ग्राही",
-    "स्वाद का पता लगाना तंत्रिका कोशिका (न्यूरॉन) : यह तंत्रिका तंत्र की संरचनात्मक एवं क्रियात्मक इकाई है।"
+    "(d) Nose: • Olfactory receptors",
+    "Detection of smell",
+    "(e) Tongue: • Gustatory receptors",
+    "Detection of taste. Neuron (Nerve cell): It is the structural and functional unit of the nervous system."
    ]
   },
   {
    "type": "heading",
-   "text": "तंत्रिका कोशिका (न्यूरॉन) के भाग",
+   "text": "Parts of a Neuron",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) द्रुमिका : कोशिका काय से निकलने वाली धागे जैसी संरचनाएँ, जो सूचना प्राप्त करती हैं।",
-    "(b) कोशिका काय : प्राप्त की गई सूचना विद्युत आवेग के रूप में चलती है।",
-    "(c) तंत्रिकाक्ष (एक्सॉन) : यह सूचना के विद्युत आवेग को, कोशिका काय से दूसरी न्यूरॉन की द्रुमिका तक पहुँचाता है। अंतर्ग्रथन (सिनेप्स) : यह तंत्रिका के अंतिम सिरे एवं अगली तंत्रिका कोशिका के द्रुमिका के मध्य का रिक्त स्थान है। यहाँ विद्युत आवेग को रासायनिक संकेत में बदला जाता है जिससे यह आगे संचरित हो सके। प्रतिवर्ती क्रिया : किसी उद्दीपन के प्रति तेज व अचानक की गई अनुक्रिया प्रतिवर्ती क्रिया कहलाती है।"
+    "(a) Dendrite: Thread-like structures emerging from the cell body that receive information.",
+    "(b) Cell body: The received information travels in the form of an electrical impulse.",
+    "(c) Axon: It carries the electrical impulse of information from the cell body to the dendrite of another neuron. Synapse: It is the empty gap between the nerve ending of one neuron and the dendrite of the next nerve cell. Here the electrical impulse is converted into a chemical signal so that it can be transmitted further. Reflex action: A fast and sudden response to a stimulus is called a reflex action."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : किसी गर्म वस्तु को छूने पर हाथ को पीछे हटा लेना।"
+   "text": "Example: Pulling the hand back on touching a hot object."
   },
   {
    "type": "def",
-   "term": "प्रतिवर्ती चाप",
-   "text": "प्रतिवर्ती क्रिया के दौरान विद्युत आवेग जिस पथ पर चलते हैं, उसे प्रतिवर्ती चाप कहते हैं। उद्दीपन ग्राही अंग उष्मा (त्वचा) मेरुरज्जु अनुक्रिया हाथ पीछे हटा लेना कार्यकर अंग (पेशी)",
+   "term": "Reflex Arc",
+   "text": "The pathway along which electrical impulses travel during a reflex action is called a reflex arc. Stimulus (Heat) → Receptor organ (Skin) → Spinal cord → Effector organ (Muscle) → Response (Pulling hand back).",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "अनुक्रिया : यह तीन प्रकार की होती है",
+   "text": "Response: It is of three types",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) ऐच्छिक : अग्रमस्तिष्क द्वारा नियंत्रित की जाती है।"
+    "(i) Voluntary: Controlled by the fore-brain."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : बोलना, लिखना"
+   "text": "Example: Speaking, writing"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) अनैच्छिक : मध्य एवं पश्चमस्तिष्क द्वारा नियंत्रित की जाती है।"
+    "(ii) Involuntary: Controlled by the mid-brain and hind-brain."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : श्वसन, दिल का धड़कना"
+   "text": "Example: Breathing, beating of the heart"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) प्रतिवर्ती क्रिया : मेरुरज्जु द्वारा नियंत्रित की जाती है।"
+    "(iii) Reflex action: Controlled by the spinal cord."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : गर्म वस्तु छूने पर हाथ को हटा लेना।"
+   "text": "Example: Removing the hand on touching a hot object."
   },
   {
    "type": "def",
-   "term": "प्रतिवर्ती क्रिया की आवश्यकता",
-   "text": "कुछ परिस्थितियों में जैसे गर्म वस्तु छूने पर, पैनी वस्तु चुभने पर आदि हमें तुरंत क्रिया करनी होती है वर्ना हमारे शरीर को क्षति पहुँच सकती है। यहाँ अनुक्रिया मस्तिष्क के स्थान पर मेरुरज्जू से उत्पन्न होती है, जो जल्दी होती है।",
+   "term": "Need for reflex action",
+   "text": "In certain situations, such as touching a hot object, getting pricked by a sharp object, etc., we have to act immediately otherwise our body can get damaged. Here the response originates from the spinal cord instead of the brain, which is quicker.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "मानव तंत्रिका तंत्र",
+   "text": "Human Nervous System",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "केन्द्रीय तंत्रिका तंत्र परिधीय तंत्रिका तंत्र"
+   "text": "Central Nervous System | Peripheral Nervous System"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
     "(CNS)",
-    "(PNS) मस्तिष्क मेरुरज्जु कपाल तंत्रिका मेरु तंत्रिका"
+    "(PNS): Brain, Spinal cord | Cranial nerves, Spinal nerves"
    ]
   },
   {
    "type": "text",
-   "text": "(मस्तिष्क से निकलती है) (मेरुरज्जु से निकलती है)"
+   "text": "(originates from the brain) (originates from the spinal cord)"
   },
   {
    "type": "heading",
-   "text": "मानव मस्तिष्क",
+   "text": "Human Brain",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मस्तिष्क सभी क्रियाओं के समन्वय का केन्द्र है। इसके तीन मुख्य भाग है।"
+   "text": "The brain is the coordinating centre of all activities. It has three main parts."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) अग्रमस्तिष्क (b) मध्यमस्तिष्क (c) पश्चमस्तिष्क",
-    "(a) अग्रमस्तिष्क : यह मस्तिष्क का सबसे अधिक जटिल एवं विशिष्ट भाग है। यह प्रमस्तिष्क है।"
+    "(a) Fore-brain (b) Mid-brain (c) Hind-brain",
+    "(a) Fore-brain: It is the most complex and specialised part of the brain. It is the cerebrum."
    ]
   },
   {
    "type": "heading",
-   "text": "कार्य",
+   "text": "Work",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) मस्तिष्क का मुख्य सोचने वाला भाग।",
-    "(ii) ऐच्छिक कायों को नियंत्रित करता है।",
-    "(iii) सूचनाओं को याद रखना।",
-    "(iv) शरीर के विभिन्न हिस्सों से सूचनाओं को एकत्रित करना एवं उनका समायोजन करना।",
-    "(v) भूख से संबंधित केन्द्र।",
-    "(b) मध्यमस्तिष्क : अनैच्छिक क्रियाओं को नियंत्रित करना।"
+    "(i) The main thinking part of the brain.",
+    "(ii) Controls voluntary actions.",
+    "(iii) Remembering information.",
+    "(iv) Collecting information from various parts of the body and integrating it.",
+    "(v) Centre associated with hunger.",
+    "(b) Mid-brain: Controlling involuntary actions."
    ]
   },
   {
    "type": "text",
-   "text": "जैसे - पुतली के आकार में परिवर्तन। सिर, गर्दन आदि की प्रतिवर्ती क्रिया।"
+   "text": "For example - change in pupil size. Reflex action of head, neck, etc."
   },
   {
    "type": "heading",
-   "text": "नियंत्रण एवं समन्वय",
+   "text": "Control and Coordination",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "(c) पश्चमस्तिष्क : इसके तीन भाग हैं",
+   "text": "(c) Hind-brain: It has three parts",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) अनुमस्तिष्क : शरीर की संस्थिति तथा संतुलन बनाना, ऐच्छिक क्रियाओं की परिशुद्धि,"
+    "(i) Cerebellum: Maintaining posture and balance of the body, precision of voluntary actions,"
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : पैन उठाना।"
+   "text": "Example: Picking up a pen."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) मेडुला : अनैच्छिक कायों का नियंत्रण जैसे-रक्तचाप, वमन आदि।",
-    "(iii) पॉन्स : अनैच्छिक क्रियाओं जैसे श्वसन का नियंत्रण।"
+    "(ii) Medulla: Control of involuntary actions such as blood pressure, vomiting, etc.",
+    "(iii) Pons: Control of involuntary actions such as respiration."
    ]
   },
   {
    "type": "heading",
-   "text": "मस्तिष्क एवं मेरूरज्जु की सुरक्षा",
+   "text": "Protection of Brain and Spinal Cord",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) मस्तिष्क : मस्तिष्क एक हड्डियों के बॉक्स में अवस्थित होता है। बॉक्स के अन्दर तरलपूरित गुब्बारे में मस्तिष्क होता है जो प्रघात अवशोषक का कार्य करता है।",
-    "(b) मेरुरज्जु : मेरुरज्जु की सुरक्षा कशेरुकदंड या रीढ़ की हड्डी करती है।"
+    "(a) Brain: The brain is located inside a bony box. Inside the box, the brain is contained in a fluid-filled balloon which acts as a shock absorber.",
+    "(b) Spinal cord: The spinal cord is protected by the vertebral column or backbone."
    ]
   },
   {
    "type": "heading",
-   "text": "तंत्रिका ऊत्ताक एवं पेशी ऊतक के बीच समन्वय",
+   "text": "Coordination between Nervous Tissue and Muscular Tissue",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ज्ञनेंद्री संवेदी तंत्रिका केंद्रीय तंत्रिका तंत्र सूचना प्राप्त व संसाधित करना उद्दीपन निर्णय करना अनुक्रिया उत्पन्न करना प्रेरक तंत्रिका पेशी संकुचन पेशी ऊत्तक अनुक्रिया प्रोटीन को पुनः व्यवस्थित करना"
+   "text": "Stimulus → Sense organ → Sensory nerve → Central Nervous System (receiving and processing information, making decision, generating response) → Motor nerve → Muscle tissue (rearranging proteins) → Muscle contraction → Response"
   },
   {
    "type": "heading",
-   "text": "विद्युत संकेत या तंत्रिका तंत्र की सीमाएँ",
+   "text": "Limitations of Electrical Signals or Nervous System",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) विद्युत संवेग केवल उन कोशिकाओं तक पहुँच सकता है, जो तंत्रिका तंत्र से जुड़ी हैं।",
-    "(ii) एक बार विद्युत आवेग उत्पन्न करने के बाद कोशिका, नया आवेग उत्पन्न करने से पहले, अपनी कार्यविधि सुचारु करने के लिए समय लेती है। अतः कोशिका लगातार आवेग उत्पन्न नहीं कर सकती।",
-    "(iii) पौधों में कोई तंत्रिका तंत्र नहीं होता।"
+    "(i) Electrical impulses can reach only those cells that are connected to the nervous system.",
+    "(ii) After generating an electrical impulse once, the cell takes time to reset its mechanism before generating a new impulse. Therefore, a cell cannot continuously generate impulses.",
+    "(iii) Plants do not have any nervous system."
    ]
   },
   {
    "type": "def",
-   "term": "रासायनिक संचरण",
-   "text": "विद्युत संचरण की सीमाओं को दूर करने के लिए रासायनिक संरचण का उपयोग शुरू हुआ।",
+   "term": "Chemical Communication",
+   "text": "To overcome the limitations of electrical transmission, chemical communication began to be used.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "पौधों में समन्वय",
+   "text": "Coordination in Plants",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "पौधों में गति",
-   "text": "(i) वृद्धि का गति पर निर्भर न होना। (ii) वृद्धि पर निर्भर गति।",
+   "term": "Movement in Plants",
+   "text": "(i) Movement independent of growth. (ii) Movement dependent on growth.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "(i) उद्दीपन के लिए तत्काल अनुक्रिया",
+   "text": "(i) Immediate response to stimulus",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "वृद्धि पर निर्भर न होना।",
-    "पौधे विद्युत-रासायनिक साधन का उपयोग कर सूचनाओं को एक कोशिका से दूसरी कोशिका तक पहुँचाते हैं।",
-    "कोशिका अपने अन्दर उपस्थित पानी की मात्र को परिवर्तित कर, गति उत्पन्न करती है जिससे कोशिका फूल या सिकुड़ जाती है।"
+    "Independent of growth.",
+    "Plants use electrical-chemical means to convey information from one cell to another.",
+    "Cells produce movement by changing the amount of water present in them, causing the cells to swell or shrink."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : छूने पर छुई-मुई पौधे की पत्तियों का सिकुड़ना।"
+   "text": "Example: Folding of leaves of the touch-me-not plant on touching."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) वृद्धि के कारण गति : ये दिशिक या अनुवर्तन गतियाँ, उद्दीपन के कारण होती है।",
-    "प्रतान : प्रतान का वह भाग जो वस्तु से दूर होता है, वस्तु के पास वाले भाग की तुलना में तेजी से गति करता है जिससे प्रतान वस्तु के चारों तरफ लिपट जाती है।",
-    "प्रकाशानुवर्तन : प्रकाश की तरफ गति।",
-    "गुरुत्वानुवर्तन : पृथ्वी की तरफ या दूर गति।",
-    "रासायनानुवर्तन : पराग नली की अंडाशय की तरफ गति।",
-    "जलानुवर्तन : पानी की तरफ जड़ों की गति। पादप हॉर्मोन : ये वो रसायन है जो पौधों कि वृद्धि, विकास व अनुक्रिया का समन्वय करते हैं।"
+    "(ii) Movement due to growth: These directional or tropic movements occur due to stimuli.",
+    "Tendril: The part of the tendril that is away from the object moves faster compared to the part near the object, causing the tendril to coil around the object.",
+    "Phototropism: Movement towards light.",
+    "Geotropism: Movement towards or away from the earth.",
+    "Chemotropism: Movement of the pollen tube towards the ovary.",
+    "Hydrotropism: Movement of roots towards water. Plant Hormones: These are chemicals that coordinate growth, development and responses in plants."
    ]
   },
   {
    "type": "heading",
-   "text": "मुख्य पादप हॉर्मोन हैं",
+   "text": "The main plant hormones are:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) आॉक्सिन : • शाखाओं के अग्रभाग पर बनता है।",
-    "कोशिका की लम्बाई में वृद्धि।",
-    "प्रकाशानुवर्तन में सहायक।",
-    "(b) जिब्बेरेलिन : • तने की वृद्धि में सहायक।",
-    "(c) साइटोकाइनिन : • कोशिका विभाजन तीव्र करता है।",
-    "फल व बीज में अधिक मात्र में पाया जाता है।",
-    "(d) एब्सिसिक अम्ल : • वृद्धि संदमन।",
-    "पत्तियों का मुरझना।",
-    "तनाव हॉर्मोन।"
+    "(a) Auxin: • Synthesised at the shoot tip.",
+    "Helps the cells to grow longer.",
+    "Helps in phototropism.",
+    "(b) Gibberellin: • Helps in the growth of the stem.",
+    "(c) Cytokinin: • Promotes cell division.",
+    "Present in greater concentration in areas of rapid cell division, such as in fruits and seeds.",
+    "(d) Abscisic acid: • Inhibits growth.",
+    "Wilting of leaves.",
+    "Stress hormone."
    ]
   },
   {
    "type": "heading",
-   "text": "नियंत्रण एवं समन्वय",
+   "text": "Control and Coordination",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "जंतुओं में हॉर्मोन",
+   "text": "Hormones in Animals",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "हॉर्मोन",
-   "text": "ये वो रसायन है जो जंतुओं की क्रियाओं, विकास एवं वृद्धि का समन्वय करते हैं।",
+   "term": "Hormone",
+   "text": "These are the chemicals that coordinate the activities, development, and growth of animals.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अंतःस्रावी ग्रन्थि",
-   "text": "ये वो गं्रथियाँ हैं जो अपने उत्पाद रक्त में स्रावित करती हैं, जो हॉर्मोन कहलाते हैं। हॉर्मोन, अंतःस्रावी ग्रंथियां एवं उनके कार्य :",
+   "term": "Endocrine Gland",
+   "text": "These are the glands that secrete their products into the blood, which are called hormones. Hormones, endocrine glands, and their functions:",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "आयोडीन युक्त नमक आवश्यक है",
+   "text": "Iodised salt is necessary",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अवटुग्रंथि (थॉयरॉइड ग्रंथि) को थायरॉक्सिन हॉर्मोन बनाने के लिए आयोडीन की आवश्यकता होती है। थायरॉक्सिन कार्बोहाइड्रेट, वसा तथा प्रोटीन के उपापचय का नियंत्रण करता है जिससे शरीर की संतुलित वृद्धि हो सके। अतः अवटुगं्रथि के सही रूप से कार्य करने के लिए आयोडीन की आवश्यकता होती है। आयोडीन की कमी से गला फूल जाता है, जिसे गॉयटर बीमारी कहते हैं।"
+   "text": "Iodine is necessary for the thyroid gland to make thyroxin hormone. Thyroxin regulates carbohydrate, protein, and fat metabolism in the body so as to provide the best balance for growth. Therefore, iodine is essential for the proper functioning of the thyroid gland. Deficiency of iodine causes the neck to swell, a disease called goitre."
   },
   {
    "type": "def",
-   "term": "मधुमेह (डायबिटीज)",
-   "text": "इस बीमारी में रक्त में शर्करा का स्तर बढ़ जाता है।",
+   "term": "Diabetes",
+   "text": "In this disease, the sugar level in the blood rises.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "अग्न्याशय ग्रंथि द्वारा स्रावित इंसुलिन हॉर्मोन की कमी के कारण होता है। इंसुलिन रक्त में शर्करा के स्तर को नियंत्रित करता है।",
+   "term": "Reason",
+   "text": "It is caused by a deficiency of insulin hormone secreted by the pancreas gland. Insulin regulates the blood sugar level.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "निदान (उपचार)",
-   "text": "इंसुलिन हॉर्मोन का इंजेक्शन।",
+   "term": "Treatment",
+   "text": "Injections of insulin hormone.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "पुनर्भरण क्रियाविधि",
-   "text": "हॉर्मोन का अधिक या कम मात्र में स्रावित होना हमारे शरीर पर हानिक- ारक प्रभाव डालता है। पुनर्भरण क्रियाविधि यह सुनिश्चित करती है कि हॉर्मोन सही मात्र में तथा सही समय पर स्रावित हो।",
+   "term": "Feedback Mechanism",
+   "text": "Secretion of hormones in excessive or insufficient amounts has a harmful effect on our body. The feedback mechanism ensures that hormones are secreted in the precise quantity and at the right time.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उदाहरण के लिए : रक्त में शर्करा के नियंत्रण की विधि।"
+   "text": "For example: The mechanism of regulating blood sugar level."
   },
   {
    "type": "heading",
-   "text": "क्र- स- हॉर्मोन",
+   "text": "S. No. Hormone",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "ग्रंथि स्थान कार्य"
+   "text": "Gland Location Function"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. थायरॉक्सिन अवटुगं्रथि गरदन में कार्बोहाइड्रेट, प्रोटीन व वसा का उपापचय",
-    "2. वृद्धि हॉर्मोन पीयूष गं्रथि (मास्टर ग्रंथि) मस्तिष्क में वृद्धि व विकास का नियंत्रण",
-    "3. एड्रीनलीन अधिवृक्क वृक्क (Kidney) के ऊपर B.P., हृदय की धड़कन आदि का नियंत्रण आपातकाल में",
-    "4. इंसुलिन अग्न्याशय उदर के नीचे रक्त में शर्करा की मात्र का नियंत्रण",
-    "5. लिंग हॉर्मोन टेस्टोस्टेरोन (नर में) एस्ट्रोजन मादा में वृषण"
+    "1. Thyroxin Thyroid gland In the neck Metabolism of carbohydrates, proteins, and fats",
+    "2. Growth hormone Pituitary gland (Master gland) In the brain Regulates growth and development",
+    "3. Adrenaline Adrenal gland Above the kidneys Controls blood pressure, heartbeat, etc. during emergency situations",
+    "4. Insulin Pancreas Below the stomach Regulates blood sugar level",
+    "5. Sex hormones Testosterone (in males), Oestrogen (in females) Testes (male)"
    ]
   },
   {
    "type": "text",
-   "text": "अंडाशय पेट का निचला हिस्सा यौवनारंभ से संबंधित परिवर्तन (लैंगिक परिपक्वता) रक्त में शर्करा की मात्र का बढ़ना ↓ अग्न्याशय द्वारा संसूचित करना ↓ इंसुलिन का स्राव होना ↓ रक्त शर्करा की मात्र का घटना ↓ अग्न्याशय द्वारा इंसुलिन न बनाना बन्द करो पुनर्भरण भेजना"
+   "text": "Ovaries (female) Lower abdomen Changes associated with puberty (sexual maturity) Increase in blood sugar level ↓ Detected by cells of pancreas ↓ Secretion of insulin ↓ Blood sugar level falls ↓ Feedback sent to pancreas to stop producing insulin"
   },
   {
    "type": "icons",
@@ -418,19 +418,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "जंतुओं में नियंत"
+     "label": "Control in Animals"
     },
     {
      "icon": "ic_2",
-     "label": "तंत्रिका तंत्र"
+     "label": "Nervous System"
     },
     {
      "icon": "ic_3",
-     "label": "तंत्रिका कोशिका "
+     "label": "Nerve cell"
     },
     {
      "icon": "ic_4",
-     "label": "अनुक्रिया : यह त"
+     "label": "Response: It"
     }
    ]
   }

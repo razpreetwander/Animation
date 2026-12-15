@@ -1,16 +1,16 @@
 {
  "title": "NCERT Solutions",
- "subtitle": "ARTHASHASTRA · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "subtitle": "ECONOMICS · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ - 5",
+   "text": "Chapter - 5",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उपभोक्ता अधिकार उपभोक्ता:--बाजार से अपनी दैनिक आवश्यकताओं के लिए विभिन्न प्रकार की वस्तुएं खरीदने वाले लोग।"
+   "text": "Consumer Rights - Consumer: People who purchase various types of goods from the market for their daily needs."
   },
   {
    "type": "figure",
@@ -21,140 +21,140 @@
   },
   {
    "type": "text",
-   "text": "उत्पादक:-- दैनिक आवश्यकताओं की वस्तुओं का निर्माण या उत्पादन करने वाले लोग।"
+   "text": "Producer: People who manufacture or produce goods for daily needs."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ताओं के अधिकार",
+   "text": "Consumer rights",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उपभोक्ताओं के हितों की सुरक्षा के लिए कानून द्वारा दिए गए अधिकार जैसे:- सुरक्षा का अधिकार सूचना का अधिकार चुनने का अधिकार क्षतिपूर्ति निवारण का अधिकार उपभोक्ता शिक्षा का अधिकार"
+   "text": "Rights provided by law to protect the interests of consumers, such as: Right to safety, Right to be informed, Right to choose, Right to seek redressal, Right to consumer education."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ताओं के शोषण के कारण",
+   "text": "Causes of consumer exploitation",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सीमित सूचना सीमित आपूर्ति सीमित प्रतिस्पर्धा साक्षरता कम होना"
+   "text": "Limited information, limited supply, limited competition, low literacy."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ताओं के कर्त्तव्य",
+   "text": "Consumer duties",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "कोई भी माल खरीदते समय उपभोक्ताओं को सामान की गुणवत्ता अवश्य देखनी चाहिए। जहां भी संभव हो गारंटी कार्ड अवश्य लेना चाहिए। खरीदे गए सामान व सेवा की रसीद अवश्यक लेनी चाहिए। अपनी वास्तविक समस्या की शिकायत अवश्यक करनी चाहिए। आई.एस.आई. तथा एगमार्क निशानों वाला सामान ही खरीदे। अपने अधिकारों की जानकारी अवश्यक होनी चाहिए और आवश्यकता पड़ने पर उन अधिकारों का प्रयोग भी करना चाहिए।"
+   "text": "While purchasing any goods, consumers must check the quality of the goods. Wherever possible, a guarantee card must be taken. The receipt of purchased goods and services must be taken. Complaints regarding actual problems must be lodged. Purchase goods with ISI and Agmark symbols only. Consumers should have knowledge of their rights and exercise those rights when necessary."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता निवारण प्रक्रिया की सीमाएँ",
+   "text": "Limitations of consumer redressal process",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उपभोक्ता निवारण प्रक्रिया जटिल, खर्चीली और समय साध्य साबित हो रही है। कई बार उपभोक्ताओं को वकीलों का सहारा लेना पडता है। यह मुकदमें अदालती कार्यवाहियों में शामिल होने और आगे बढ़ने आदि में काफी समय लेते है। अधिकांश खरीददारियों के समय रसीद नहीं दी जाती हैं? ऐसी स्थिति में प्रमाण जुटाना आसान नहीं होता है। बाज़ार में अधिकांश खरीददारियाँ छोटे फुटकर दुकानों से होती है। श्रमिकों के हितों की रक्षा के लिए कानूनों के लागू होने के बावजूद खास तौर से असंगठित क्षेत्रा में ये कमजोर है। इस प्रकार बाज़ारों के कार्य करने के लिए नियमों और विनियमों का प्रायः पालन नहीं होता।"
+   "text": "The consumer redressal process is proving to be complex, costly, and time-consuming. Consumers often have to resort to lawyers. These lawsuits take a lot of time in court proceedings, involvement, and progression. Receipts are not provided during most purchases; in such a situation, gathering evidence is not easy. Most purchases in the market are from small retail shops. Despite the laws enacted to protect the interests of workers, they are weak, especially in the unorganized sector. Thus, rules and regulations for the functioning of markets are often not followed."
   },
   {
    "type": "text",
-   "text": "उपभोक्ता सुरक्षा अधिनियम 1986 (कोपरा) उपभोक्ताओं के हितों की रक्षा के लिए बनाया गया कानून। कोपरा के अंतर्गत उपभोक्ता विवादों के निपटारे के लिए जिला राज्य और राष्ट्रीय स्तरों पर एक त्रिस्तरीय न्यायिक तंत्रा स्थापित किया गया है। जिला स्तर पर 20 लाख राज्य स्तर पर 20 लाख से एक करोड तक तथा राष्ट्रीय स्तर की अदालतें 1 करोड से उपर की दावेदारी से संबंधित मुकदमों को देखती है।"
+   "text": "Consumer Protection Act 1986 (COPRA) - A law enacted to protect the interests of consumers. Under COPRA, a three-tier judicial machinery has been established at district, state, and national levels for the settlement of consumer disputes. District-level courts handle claims up to 20 lakhs, state-level courts from 20 lakhs to 1 crore, and national-level courts handle claims exceeding 1 crore."
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. उपभोक्ताओं के अधिकार बताएँ और प्रत्येक अधिकार पर दो पंक्तियाँ लिखें।",
-    "2. उपभोक्ताओं के शोषण के कारणों का वर्णन करें।",
-    "3. अपने क्षेत्र के बाज़ार में जाने पर उपभोक्ता के रूप में अपने कुछ कर्तव्यों का वर्णन करें।",
-    "4. उपभोक्ता निवारण प्रक्रिया की सीमाएँ क्या है?",
-    "5. उपभोक्ता सुरक्षा अधिनियम - 1986 का वर्णन कीजिए।"
+    "1. State the consumer rights and write two lines on each right.",
+    "2. Describe the causes of consumer exploitation.",
+    "3. Describe some of your duties as a consumer when visiting a market in your area.",
+    "4. What are the limitations of the consumer redressal process?",
+    "5. Describe the Consumer Protection Act - 1986."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. कोपरा या उपभोक्ता सुरक्षा अधिनियम का संक्षिप्त रूप जिससे उपभोक्ताओं की सुरक्षा के लिए सरकार ने 1986 ई. को पास"
+    "1. COPRA is the abbreviation for the Consumer Protection Act, which the government passed in 1986 for the protection of consumers"
    ]
   },
   {
    "type": "text",
-   "text": "किया - यदि उपभोक्ता या ग्राहक चाहते हैं कि उन्हें बेईमान उत्पादक, एवम् दुकानदारों न ठगें तो उनके लिए यह परम आवश्यक है कि वे अपने अधिकारों को जाने 1986 के उपभोक्ता सुरक्षा कानून और बाद में 1991एवं 1993 में होने वाले संशोधनों द्वारा उपभोक्ता के मुख्य अधिकार निम्नलिखित है:--"
+   "text": "- If consumers or customers do not want dishonest producers and shopkeepers to cheat them, it is essential for them to know their rights. Under the Consumer Protection Act of 1986 and subsequent amendments in 1991 and 1993, the main rights of consumers are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "१. सुरक्षा का अधिकार- उपभोक्ताओं को यह अधिकार दिया गया है कि वह ऐसी सभी वस्तुओं की बिक्री से अपना बचाव कर सके जो उनके जीवन और संपत्ति के लिए हानिकारक सिद्ध हो सकती है।",
-    "२. सूचना का अधिकार -उपभोक्ता को यह अधिकार दिया गया है कि वह हर खरीदे जाने वाली वस्तु की गुणवत्ता, मात्रा, शुद्धता और मूल्य आदि के विषय में हर सूचना प्राप्त कर सके ताकि वह अपने आपको गलत व्यापारिक हथकंडों से बचा सके।",
-    "३. चुनने का अधिकार - हर उपभोक्ता को यह अधिकार है कि वह देख परख कर विभिन्न अनेक प्रकार की वस्तुओं में से अपनी"
+    "1. Right to Safety - Consumers have been given the right to protect themselves against the marketing of all such goods that may prove hazardous to their life and property.",
+    "2. Right to be Informed - Consumers have been given the right to obtain complete information regarding the quality, quantity, purity, price, etc., of every item to be purchased so that they can protect themselves from unfair trade practices.",
+    "3. Right to Choose - Every consumer has the right to inspect and choose from a wide variety of goods according to their"
    ]
   },
   {
    "type": "text",
-   "text": "इच्छा अनुसार चीजों का चुनाव कर सके और उसके मूल्य भी ठीक लिया जाए।"
+   "text": "choice, and that a fair price is charged for them."
   },
   {
    "type": "text",
-   "text": "[. सुनवाई का अधिकार-हर उपभोक्ता को यह अधिकार है कि उपभोक्ता के हितों से जुड़े विभिन्न संस्थाएं एवं संगठन उन्हें आश्वासन दे कि उनकी समस्याओं पर पूरा ध्यान दिया जाएगा।"
+   "text": "4. Right to be Heard - Every consumer has the right to receive assurance from various institutions and organisations associated with consumer interests that their problems will be given due attention."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "५. शिकायतें निपटाने का अधिकार - हर उपभोक्ता को यह अधिकार है कि वह जब गलत व्यापारिक विधियों या क्रियाओं के विरुद्ध कोई शिकायत करे तो ठीक प्रकार से उसका निपटारा हो",
-    "2. उपभोक्ताओं को विभिन्न कारणों से शोषित किया जाता है। वे कारण निम्नलिखित है:--",
-    "१. उपभोक्ताओं को विभिन्न प्रकार की चीजों के विषय में ज्ञान न हो न- तो भुगता कोई विशेषज्ञ नहीं होते उन्हें एक या दो चीजों के विषय में कुछ ज्ञान प्राप्त हो सकता है परन्तु अनेक क्षेत्र में भी बिलकुल अनाडी होते हैं इसलिए वे आसानी से ही दुकानदारों के झांसे में आ जाते हैं।",
-    "२. नहीं नहीं वस्तु का बाजार में तीव्र गति से आते रहना - आज के युग में किसी भी भोक्ता के लिए यह कठिन हो गया है कि वे कौन सी चीजें खरीदें विशेषकर जब बाजार में नित प्रति अनेक नई चीजें नए नामों से आते रहे। ऐसे में उपभोक्ता ये जान ही नहीं पता कि कौन सी चीज असली है या नकली, अच्छी है या बुरी, उत्तम है या घटिया।",
-    "३. सीमित आपूर्ति - कई बार कुछ चीजों की मांग बाजार में इतनी बढ़ जाती है कि उत्पादक इस मांग को पूरा नहीं कर सकते। ऐसे में दुकानदारों को ग्राहकों का शोषण करने का मौका मिल जाता है। वे ऐसी चीजों को दबा लेते हैं और फिर उपभोक्ताओं से मन मांगे मोल ले लेते हैं। इस प्रकार सीमित आपूर्ति भी कई बार जमा खोरी या मूल्यों में वृद्धि जैसे प्रवृत्तियों को बढ़ावा देती है जिससे उपभोक्ताओं का शोषण होने लगता है।",
-    "0. आकर्षक विज्ञापन- बहुत सी कंपनियां रेडियो और टेलीविजन पर अपनी चीजों के गुणों का विज्ञापन करते हैं। जो वास्तव में ठीक नहीं उतरते। परन्तु उपभोक्ता उनके आकर्षित विज्ञापनों के झांसे में आकर बहुत बार ठगे जाते हैं।",
-    "५. साक्षरता कम होना-प्रायः बहुत से उपभोक्ता निरक्षर होते हैं। इसलिए वे आसानी से ही उत्पादकों व्यापारियों या दुकानदारों के शोषण का आसानी से शिकार बन जाते हैं।",
-    "3. उपभोक्ता अपनी एकजुटता का प्रदर्शन शोषण के विरुद्ध अपने अधिकारों और कर्तव्यों को जान सकते हैं उन्हें जागरुक रहने की आवश्यकता है यदि उपभोक्ता चाहते है कि उनके अधिकार सुरक्षित रहे तब उन्हें कुछ कर्तव्यों को भी पूरा करना होगा ऐसे कुछ मुख्य कर्तव्य निम्नलिखित ह:--",
-    "१. उपभोक्ता का यह कर्तव्य है कि बाजार से सामान खरीदते समय वह उसकी गुणवत्ता को अवश्य देखें अच्छा है यदि वे गारंटी लेना न भूलें।",
-    "२. उपभोक्ताओं के लिए उचित व लाभकारी होगा कि जहाँ तक संभव हो सके वही माल खरीदें जिन पर आई. एस. आई या एगमार्क का निशान लगा हुआ हो",
-    "३. जहाँ तक हो सके उन्हें खरीदे हुए सामान व सेवा की रसीद अवश्य लेनी चाहिए।"
+    "5. Right to Seek Redressal - Every consumer has the right that whenever they lodge a complaint against unfair trade practices or activities, it should be settled properly.",
+    "2. Consumers are exploited due to various reasons. Those reasons are as follows:",
+    "1. Consumers' lack of knowledge about various goods - Consumers are not experts; they may have some knowledge about one or two things, but in many areas they are completely inexperienced, so they easily fall into the trap of shopkeepers.",
+    "2. Rapid arrival of new goods in the market - In today's era, it has become difficult for any consumer to decide which things to buy, especially when many new items keep arriving in the market every day under new names. In such a situation, consumers cannot even tell which item is genuine or fake, good or bad, superior or inferior.",
+    "3. Limited supply - Sometimes the demand for certain goods increases so much in the market that producers cannot meet this demand. In such a situation, shopkeepers get an opportunity to exploit customers. They hoard such items and then charge arbitrary prices from consumers. Thus, limited supply also often encourages tendencies like hoarding or price rise, leading to the exploitation of consumers.",
+    "4. Attractive advertisements - Many companies advertise the qualities of their products on radio and television which do not hold true in reality. However, consumers are frequently cheated by falling into the trap of these attractive advertisements.",
+    "5. Low literacy - Often many consumers are illiterate. Therefore, they easily fall prey to exploitation by producers, traders, or shopkeepers.",
+    "3. Consumers can demonstrate their solidarity and know their rights and duties against exploitation; they need to remain aware. If consumers want their rights to remain protected, they must also fulfill certain duties. Some such main duties are as follows:",
+    "1. It is the duty of the consumer to definitely check the quality of goods while buying them from the market; it is good if they do not forget to take a guarantee.",
+    "2. It will be proper and beneficial for consumers to buy only those goods on which the ISI or Agmark mark is affixed, as far as possible.",
+    "3. As far as possible, they must definitely take the receipt for the purchased goods and services."
    ]
   },
   {
    "type": "text",
-   "text": ". उपभोक्ताओं को अपने उपभोक्ता संगठन अवश्य बनाना चाहिए ताकि वे इकट्ठे मिलकर सरकार के सामने उपभोक्ता संरक्षण संबंधी अपनी मांगे रख सकें।"
+   "text": "4. Consumers must form their own consumer organisations so that they can collectively place their demands related to consumer protection before the government."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "५. उपभोक्ता का यह मुख्य कर्तव्य है कि जब कोई उत्पादक सामग्री या दुकानदार किसी भी प्रकार से उसे ठगने की कोशिश करे तो वह चुप कर के न बैठ जाए वरन उपभोक्ता अदालत में उसकी शिकायत अवश्य करें।",
-    "4. उपभोक्ता निर्वाण प्रक्रिया बड़ी जटिल है-- बहुत से उपभोक्ता ये नहीं जानते कि गलत चीजें मिल जाने पर उन्हें कहाँ जाना है और उन्हें कैसा है न्याय पाना है।"
+    "5. It is the primary duty of the consumer that when any producer or shopkeeper tries to cheat them in any way, they should not sit quietly, rather they must file a complaint in the consumer court.",
+    "4. The consumer redressal process is very complex - Many consumers do not know where they have to go when they receive defective goods and how they can get justice."
    ]
   },
   {
    "type": "text",
-   "text": "उपभोक्ता निवारण प्रक्रिया बड़ी खर्चीली है- एक साधारण उपभोक्ता के लिए रोजी रोटी का मसला बड़ा जरूरी होता है जिसमें बहुत सा समय लग जाता है। उसके पास न समय होता है न इतना धन की वह वकीलों के पीछे दौड़ता रहे और अदालतों के चक्कर काटते रहे और वह भी कुछ चीजों के बदलने के लिए।"
+   "text": "The consumer redressal process is very expensive - For an ordinary consumer, the matter of livelihood is very important, which takes up a lot of time. They have neither the time nor enough money to keep running after lawyers and making rounds of courts, and that too just to get a few items replaced."
   },
   {
    "type": "text",
-   "text": "उपभोक्ता निवारण प्रकिया समय- साधय भी होती है -- जैसा कि ऊपर बताया गया है कि निवारण प्रक्रिया में इतना समय लग जाता है कि हर कोई उपभोक्ता जिसके लिए तैयार नहीं होता।"
+   "text": "The consumer redressal process is also time-consuming - As stated above, the redressal process takes so much time that not every consumer is prepared for it."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "5. 1986 ई. में पास किए गए उपभोक्ता संरक्षण अधिनियम को ही कोपरा कहा जाता है। इस अधिनियम की जरूरत इसलिए पड़ी ताकि उपभोक्ताओं के हितों की रक्षा की जा सके उनके झगड़ों का निपटारा जल्दी किया जा सके। इस अधिनियम की एक मुख्य धारा यह थी कि राष्ट्रीय राज्य और जिला स्तर पर उपभोक्ता न्याय लोक की स्थापना की जाए ये विभिन्न उपभोक्ता न्यायालय इस प्रकार हैं:--",
-    "१. राष्ट्रीय स्तर पर इन उपभोक्ता न्यायालयों को राष्ट्रीय उपभोक्ता आयोग कहते हैं जिसका मुख्यालय दिल्ली में है।",
-    "२. राज्यस्तर पर उपभोक्ता नयायालय को वो राज्य उपभोक्ता आयोग कहा जाता है।",
-    "३. जिला स्तर पर इस न्यायालय को जिला मंच कहा जाता है।"
+    "5. The Consumer Protection Act passed in 1986 is called COPRA. This Act was needed so that the interests of consumers could be protected and their disputes could be settled quickly. A main provision of this Act was that consumer courts be established at the national, state, and district levels. These various consumer courts are as follows:",
+    "1. At the national level, these consumer courts are called the National Consumer Commission, whose headquarters is in Delhi.",
+    "2. At the state level, the consumer court is called the State Consumer Commission.",
+    "3. At the district level, this court is called the District Forum."
    ]
   },
   {
@@ -163,19 +163,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ - 5"
+     "label": "Chapter - 5"
     },
     {
      "icon": "ic_2",
-     "label": "उपभोक्ताओं के अध"
+     "label": "Consumer Rights"
     },
     {
      "icon": "ic_3",
-     "label": "उपभोक्ताओं के शो"
+     "label": "Consumer Exploitation"
     },
     {
      "icon": "ic_4",
-     "label": "उपभोक्ताओं के कर"
+     "label": "Consumer Duties"
     }
    ]
   }

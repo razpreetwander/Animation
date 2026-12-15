@@ -1,55 +1,55 @@
 {
- "title": "पाठ – 03 बंधुत्व, जाति तथा वर्ग आरंभिक समाज (लगभग 600 ई.पू. से 60.0 ई.)",
- "subtitle": "BHARATIYA ITIHAS PART I · GRADE 12 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter – 03 Kinship, Caste and Class: Early Societies (c. 600 BCE to 600 CE)",
+ "subtitle": "THEMES IN INDIAN HISTORY PART I · GRADE 12 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु-"
+   "text": "Points to Remember:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. समकालीन समाज को समझने के लिए इतिहासकार प्रायः साहित्यिक परम्पराओं का उपयोग करते हैं।",
-    "2. यदि इन ग्रंथों का प्रयोग सावधानी से किया जाए तो समाज में प्रचलित आचार-व्यवहार और रिवाज़ों का इतिहास लिखा जा सकता है।",
-    "3. उपमहाद्वीप के सबसे समृद्ध ग्रंथों में से एक 'महाभारत' जैसे विशाल महाकाल के विश्लेषण से उस समय की सामाजिक श्रेणियों तथा आचार-व्यवहार के मानदंडो को जानने का प्रयास।",
-    "4. 1919 में प्रसिद्ध संस्कृत विद्वान वी. एस. सुकथांकर के नेतृत्व में महाभारत का समालोचानत्मक संस्करण तैयार करने की परियोजना शुरू की गई। इस परियोजना को पूरा करने में सैतालीस वर्ष लगे।",
-    "5. धर्मशास्त्रों व धर्मसूत्रों में चारों वर्णों के लिए आदर्श जीविका बताए गए हैं। i. ब्राह्मण- अध्ययन, वेदो की शिक्षा, यज्ञ करना करवाना, दान देना और लेना। ii. क्षत्रिय युद्ध करना, लोगों की सुरक्षा करना, न्याय करना, वेद पढ़ना, यज्ञ करवाना, दान दक्षिणा देना। iii. वैश्य- वेद पढ़ना, यज्ञ करवाना, दान-दक्षिणा देना, कृषि गौ पालन और व्यापार कर्म iv. शुद्र- तीनों उच्च वर्णों की सेवा करना।",
-    "6. महाभारत की मुख्य कथावस्तु पितृवंशिकता के आदर्श को सुदृढ़ करती है। इस व्यवस्था में पुत्र पिता की मृत्यु के बाद उसके संसाधनों पर अधिकार जमा सकते थे।",
-    "7. पैतृक संसाधनों पर पुत्रियों का कोई अधिकार नहीं था। गोत्र से बाहर इनका विवाह करना अपेक्षित था। इसे बहिर्विवाह पद्धति कहते हैं।",
-    "8. नए नगरों के उद्भव से सामाजिक जीवन अधिक जटिल हुआ। इस चुनौती का जवाब, ब्राह्मणों ने समाज के लिए विस्तृत आचार संहिताएँ तैयार करके दिया जैसे- धर्मसूत्र, धर्मशास्त्र (मनस्मृति) आदि।",
-    "9. ब्राह्मणीय पद्धति में लोगों को गोत्रों में वर्गीकृत किया गया है। प्रत्येक गोत्र एक वैदिक ऋषि के नाम पर होता था।",
-    "10. गोत्रों के दो महत्वपूर्ण नियम:- विवाह के पश्चात स्त्रियों को पिता के स्थान पर पति के गोत्र का माना जाता था तथा एक ही गोत्र के सदस्य आपस में विवाह सम्बन्ध नहीं रख सकते थे।",
-    "11. धर्मसूत्रों व धर्मशास्त्रों में चारों वर्गों के लिए आदर्श जीविका से जुड़े कई नियम मिलते हैं।",
-    "12. ‘जाति’ शब्द इस काल की सामाजिक जटिलताएँ दर्शाता है। ब्राह्मणीय सिद्धांत में वर्ण की तरह जाति भी जन्म पर आधारित थी। किन्तु इनकी कोई निश्चित संख्या नहीं थी।",
-    "13. वे जातियाँ जो एक ही जीविका अथवा व्यवस्था से जुड़ी थी उन्हें कभी-कभी श्रेणियों में भी संगठित किया जाता था।",
-    "14. उपमहाद्वीप में पाई जाने वाली कुछ विविधताओं की वजह से कुछ ऐसे समुदाय (निषाद्, मलेच्छ) रहे हैं जिन पर ब्राह्मणीय विचारों का कोई प्रभाव नहीं पड़ा।",
-    "15. ब्राह्मणों ने समाज के कुछ वर्गों को “अस्पृश्य' घोषित कर (जैसे चाण्डाल) सामाजिक वैषम्य को और अधिक प्रखर बनाया।",
-    "16. मनुस्मृति में चाण्डालों के कर्तव्यों की सूची मिलती है।",
-    "17. मनुस्मृति के अनुसार पैतृक जायदाद का माता-पिता की मृत्यु के बाद सभी पुत्रों में समान रूप से बंटवारा किया जाना चाहिए किंतु ज्येष्ठ पुत्र को विशेष भाग का अधिकार था।",
-    "18. धर्मशास्त्र और धर्मसूत्र विवाह के आठ प्रकारों की अपनी स्वीकृति देते हैं। इनमें से पहले चार उत्तम माने जाते थे और वाकियों की निंदित माना गया।",
-    "19. ब्राह्मणीय सिद्धांत में वर्ण की तरह जाति भी जन्म पर आधारित थी, कितु वर्ण जहां मात्र चार थे वहीं जातियों की कोई निश्चित संख्या नहीं थी। वस्तुतः जहां कही भी ब्राह्मणीय व्यवस्था की नए समुदायों से आमना-सामना हुआ, यथा निषाद, सुवर्णकार, उन्हें चार वर्णों वाली व्यवस्था में समाहित करना संभव नहीं था, उनका जाति में वर्गीकरण कर दिया गया।",
-    "20. ब्राह्मणीय वर्ण-व्यवस्था की आलोचनाएँ प्रारम्भिक बौद्ध धर्म में विकसित हुई। बोद्ध धर्म ने सामाजिक विषमता की उपस्थिति को स्वीकार किया किंतु यह भेद न तो नैसगिक थे और नहीं स्थायी। बौद्धो ने जन्म के आधार पर सामाजिक प्रतिष्ठा की अस्वीकार किया।",
-    "21. नए नगरों के उद्धव से सामाजिक जीवन अधिक जटिल हुआ। नगरीय परिवेश में विचारों का भी आदान-प्रदान होता था। संभवतः इस वजह से आरंभिक विश्वासों और व्यवहारों पर प्रश्नचिन्ह लगाए गए।",
-    "22. इतिहासकार किसी ग्रंथ का विश्लेषण करते समय अनेक पहलुओं पर विचार करते हैं जैसे ग्रंथ की भाषा, काल प्रकार ग्रंथ किसने लिखा, क्या लिखा गया और किनके लिए लिखा गया।",
-    "23. महाभारत एक गतिशील ग्रंथ है, क्योंकि शताब्दियों तक इस महाकाव्य में अनेक पाठान्तर भिन्न-भिन्न भाषाओं में लिखें गए, क्षेत्र विशेष की कहानियाँ इसमें समाहित कर ली गयी। इसकी अनेक पुनव्याख्याएँ की गई। इस महाकाव्य ने मूर्तिकला, चित्रकला, नृत्यकला व नाटकों के लिए विषय वस्तु प्रदान की।",
-    "24. स्त्रियाँ पैतृक संसाधन में हिस्सेदारी की मांग नहीं कर सकती थीं। परन्तु स्त्रीधन पर उनका स्वामित्व माना जाता था।",
-    "25. इतिहासकार किसी ग्रंथ का विश्लेषण करते समय अनेक पहलुओं पर विचार करते हैं जैसे ग्रंथ की भाषा, प्रकार, ग्रंथों के श्रोताओं आदि का।",
-    "26. संभवतः महाभारत की मूलकथा के रचियता भाट सारथी थे। ये युद्ध क्षेत्र में जाते थे और विजय की उपलब्धियों के बारे कविताएँ लिखते थे। किन्तु साहित्यिक परम्परा में इसके रचियता ऋषि व्यास माने जाते है।",
-    "27. द्रौपदी से पांडवो का विवाह महाभारत की सबसे चुनौतीपूर्ण कथा है। यह बहुपति प्रथा का उदाहरण है, जिसका लेखकों ने विभिन्न तरीकों से स्पष्टीकरण देने का प्रयास किया है।"
+    "1. Historians often use textual traditions to understand contemporary societies.",
+    "2. If used with care, these texts allow us to piece together attitudes and practices that shaped social histories.",
+    "3. An attempt to understand the social categories and norms of behaviour of that period through the analysis of a colossal epic like the 'Mahabharata', one of the richest texts of the subcontinent.",
+    "4. In 1919, under the leadership of the noted Sanskritist V.S. Sukthankar, a project was initiated to prepare a Critical Edition of the Mahabharata. It took forty-seven years to complete this project.",
+    "5. The Dharmashastras and Dharmasutras lay down ideal occupations for the four varnas: i. Brahmanas: to study and teach the Vedas, perform sacrifices and get sacrifices performed, and give and receive gifts. ii. Kshatriyas: to engage in warfare, protect people, administer justice, study the Vedas, get sacrifices performed, and make gifts. iii. Vaishyas: to study the Vedas, get sacrifices performed, make gifts, and engage in agriculture, pastoralism, and trade. iv. Shudras: to serve the three 'higher' varnas.",
+    "6. The central story of the Mahabharata reinforced the ideal of patriliny. Under patriliny, sons could claim the resources of their fathers when the latter died.",
+    "7. Daughters had no claims to the resources of the household. They were expected to marry outside the gotra. This system is called exogamy.",
+    "8. With the emergence of new towns, social life became more complex. The Brahmanas responded to this challenge by laying down codes of social behaviour in great detail, such as the Dharmasutras and Dharmashastras (e.g., the Manusmriti).",
+    "9. In the Brahmanical system, people were classified into gotras. Each gotra was named after a Vedic seer.",
+    "10. Two important rules of gotra: Women were expected to give up their father's gotra and adopt that of their husband after marriage, and members of the same gotra could not marry one another.",
+    "11. The Dharmasutras and Dharmashastras contain several rules regarding the ideal occupations of the four varnas.",
+    "12. The term 'jati' reflects the social complexities of this period. In Brahmanical theory, jati, like varna, was based on birth. However, there was no fixed number of jatis.",
+    "13. Jatis that shared a common occupation or profession were sometimes organised into shrenis (guilds).",
+    "14. Given the diversity of the subcontinent, there were some communities (such as nishadas and mlechchhas) that remained unaffected by Brahmanical ideas.",
+    "15. The Brahmanas sharpened social divides by classifying certain social categories as 'untouchables' (such as chandalas).",
+    "16. The Manusmriti lays down a list of duties for the chandalas.",
+    "17. According to the Manusmriti, the paternal estate was to be divided equally among all sons after the death of the parents, with a special share for the eldest son.",
+    "18. The Dharmashastras and Dharmasutras recognise eight forms of marriage. Of these, the first four were considered 'good', while the remaining were condemned.",
+    "19. In Brahmanical theory, jati, like varna, was based on birth; however, while there were only four varnas, there was no fixed number of jatis. In fact, wherever the Brahmanical system encountered new groups—such as the nishadas or suvarnakaras—whom it was not possible to accommodate within the fourfold varna system, they were classified as a jati.",
+    "20. Critiques of the Brahmanical varna order developed in early Buddhism. Buddhism recognised the existence of social differences, but regarded these differences as neither natural nor permanent. Buddhists rejected claims to social status on the basis of birth.",
+    "21. With the emergence of new towns, social life became more complex. In the urban milieu, there was also an exchange of ideas. Perhaps this led to a questioning of earlier beliefs and practices.",
+    "22. Historians consider several aspects when analysing a text, such as the language of the text, its date and genre, who wrote the text, what was written, and for whom it was written.",
+    "23. The Mahabharata is a dynamic text because over the centuries, several versions of this epic were written in different languages, and stories originating in specific regions were incorporated into it. It was retold in many ways. This epic provided themes for sculpture, painting, dance, and drama.",
+    "24. Women could not claim a share in paternal resources. However, they were allowed to retain ownership over stridhana (wedding gifts).",
+    "25. Historians consider several aspects when analysing a text, such as the language of the text, its genre, its intended audience, etc.",
+    "26. The original story of the Mahabharata was probably composed by charioteer-bards. They accompanied warriors to the battlefield and composed poems celebrating their victories and achievements. However, in literary tradition, its author is believed to be the sage Vyasa.",
+    "27. Draupadi's marriage with the Pandavas is one of the most challenging episodes in the Mahabharata. It is an example of polyandry, which writers have tried to explain in various ways."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 03 बंधुत्व, जाति तथा वर्ग आरंभिक समाज...",
+   "caption": "Chapter – 03 Kinship, Caste and Class: Early Societies.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "महात्वपूर्ण बिन्दु- सामाजिक इतिहास -महाभारत का उपयोग, सामाजिक इतिहास की समस्याएं, जाति वर्ग, कबिले आदि की पुनर्रचना हेतु अन्य स्त्रोत ऐतिहासिक पृष्ठ भूमि रचना के साधन -परिवर्तनो के प्रभाव अभिलेख, महाभारत के स्त्रोत तथा विषय बंधुता एव विवाह, परिवार, पितृवंषिक व्यवस्था, विवाह के नियम, स्त्री का गोत्र, माता का स्थान सामाजिक विशेषताएं, वर्ण व्यवस्था, अक्षत्रिय राजा, जाति, एकीकरण, अधीनता और संघर्ष"
+   "text": "Important Points: Social history—using the Mahabharata, problems of social history, other sources for reconstructing caste, class, tribes, etc.; historical background, means of composition, impact of changes, inscriptions, sources and themes of the Mahabharata; kinship and marriage—family, patrilineal system, rules of marriage, the gotra of women, status of the mother; social features—the varna order, non-Kshatriya kings, jati, integration, subordination, and conflict."
   },
   {
    "type": "icons",
@@ -57,19 +57,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

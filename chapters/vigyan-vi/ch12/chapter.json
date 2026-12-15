@@ -1,12 +1,12 @@
 {
- "title": "पाठ-12 विद्युत् तथा परिपथ",
+ "title": "Chapter 12: Electricity and Circuits",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "विद्युत :-",
-   "text": "किसी चालक में विद्युत आवेशों के बहाव से उत्पन्न ऊर्जा को विद्युत कहते है।",
+   "term": "Electricity:",
+   "text": "The energy produced by the flow of electric charges in a conductor is called electricity.",
    "color": "red"
   },
   {
@@ -14,8 +14,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विद्युत के प्रकार :-",
-     "text": "स्थिर विद्युत आवेश के रूप में होता हैं और इसे अधिक मात्रा में उत्पन्न नही कर सकते है। गतिशील विद्युत का उत्पादन बहुत अधिक मात्रा में किया जा सकता हैं।",
+     "term": "Types of Electricity:",
+     "text": "Static electricity exists in the form of stationary charges and cannot be produced in large quantities. Current electricity can be produced in very large quantities.",
      "color": "orange"
     },
     {
@@ -32,24 +32,24 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "विद्युत सेल:",
+     "text": "Electric Cell:",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "घनात्मक :-",
-     "text": "विद्युत सेल में धातु की टॉपी धनात्मक सिरा कहलाता है।",
+     "term": "Positive:",
+     "text": "In an electric cell, the metal cap is called the positive terminal.",
      "color": "red"
     },
     {
      "type": "def",
-     "term": "ऋणात्मक :-",
-     "text": "धातु की डिस्क ऋणात्मक सिरा कहलाता है।",
+     "term": "Negative:",
+     "text": "The metal disc is called the negative terminal.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "**विद्युत-सेल में संचित रासायनिक पदार्थों से सेल विद्युत उत्पन्न करता है।**"
+     "text": "**An electric cell produces electricity from the chemicals stored inside it.**"
     },
     {
      "type": "figure",
@@ -65,8 +65,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "तंतु :-",
-     "text": "प्रकाश उत्सर्जित करने वाले पतले तार को बल्ब का तंतु कहते हैं।",
+     "term": "Fibre:",
+     "text": "The thin wire that gives off light is called the filament of the bulb.",
      "color": "orange"
     },
     {
@@ -83,13 +83,13 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विद्युत् – परिपथ :-",
-     "text": "वह पथ जिसमे इलेक्ट्रॉन एक बिंदु से दूसरे बिंदु तक प्रवाहित हो सके, विद्युत परिपथ कहलाता है।",
+     "term": "Electric Circuit:",
+     "text": "The path along which electrons can flow from one point to another is called an electric circuit.",
      "color": "purple"
     },
     {
      "type": "heading",
-     "text": "विद्युत परिपथ चार प्रकार के होते है –",
+     "text": "Electric circuits are of four types:",
      "color": "purple"
     },
     {
@@ -98,19 +98,19 @@
      "items": [
       {
        "svg": "art/circuit_open.svg",
-       "text": "**1.खुला परिपथ**"
+       "text": "**1. Open circuit**"
       },
       {
        "svg": "art/circuit_closed.svg",
-       "text": "**2.बंद परिपथ**"
+       "text": "**2. Closed circuit**"
       },
       {
        "svg": "art/circuit_short.svg",
-       "text": "**3.लघु परिपथ**"
+       "text": "**3. Short circuit**"
       },
       {
        "svg": "art/circuit_leakage.svg",
-       "text": "**4.लीकेज परिपथ**"
+       "text": "**4. Leakage circuit**"
       }
      ]
     }
@@ -121,11 +121,11 @@
    "blocks": [
     {
      "type": "text",
-     "text": "**विद्युत् -परिपथ** विद्युत् -धारा की विद्युत् – सेल के (+) टर्मिनल से ( -) टर्मिनल की ओर होती हैं।"
+     "text": "In an **electric circuit**, the direction of electric current is from the (+) terminal to the (–) terminal of the electric cell."
     },
     {
      "type": "text",
-     "text": "जब बल्ब टर्मिनलों को तार के द्वारा विद्युत् – सेल के टर्मिनलों से जोड़ा जाता है तो बल्ब के तंतु से होकर विद्युत् -धारा प्रवाहित होती है। यह बल्ब को दीप्तिमान करती है।"
+     "text": "When the terminals of the bulb are connected to the terminals of the electric cell by wires, electric current passes through the filament of the bulb. This makes the bulb glow."
     },
     {
      "type": "figure",
@@ -141,8 +141,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विद्युत् – स्विच :-",
-     "text": "विद्युत् -बल्ब को ‘ ऑन ‘ अथवा ‘ ऑफ ‘ करने में विद्युत् – सेल की नोक से स्पर्श कराते अथवा हटाते है।",
+     "term": "Electric Switch:",
+     "text": "To turn an electric bulb 'ON' or 'OFF', the wire is touched to or removed from the tip of the electric cell.",
      "color": "green"
     },
     {
@@ -159,13 +159,13 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विद्युत् – चालक :-",
-     "text": "जिन पदार्थों से होकर -धारा प्रवाहित हो सकती है , विद्युत् – चालक कहलाते हैं।",
+     "term": "Conductors:",
+     "text": "Materials which allow electric current to pass through them are called conductors of electricity.",
      "color": "green"
     },
     {
      "type": "text",
-     "text": "उदाहरण – चांदी, तांबा, एल्युमीनियम आदि ।"
+     "text": "Examples: Silver, copper, aluminium, etc."
     },
     {
      "type": "icons",
@@ -173,15 +173,15 @@
      "items": [
       {
        "icon": "silver",
-       "label": "चांदी"
+       "label": "Silver"
       },
       {
        "icon": "copper",
-       "label": "तांबा"
+       "label": "Copper"
       },
       {
        "icon": "aluminium",
-       "label": "एल्युमीनियम"
+       "label": "Aluminium"
       }
      ]
     }
@@ -192,13 +192,13 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विद्युत् अचालक :-",
-     "text": "वे पदार्थ जिनमें विद्युत धारा प्रवाहित नहीं होती है, अचालक पदार्थ कहलाते हैं तथा इनमें मुक्त इलेक्ट्रान नहीं (न के बराबर) होते है ।",
+     "term": "Insulators:",
+     "text": "Materials through which electric current does not flow are called insulators, and they have no (or negligible) free electrons.",
      "color": "red"
     },
     {
      "type": "text",
-     "text": "उदाहरण – **रबर, प्लास्टिक, कांच** आदि ।"
+     "text": "Examples: **Rubber, plastic, glass**, etc."
     },
     {
      "type": "icons",
@@ -206,15 +206,15 @@
      "items": [
       {
        "icon": "rubber",
-       "label": "रबर"
+       "label": "Rubber"
       },
       {
        "icon": "plastic",
-       "label": "प्लास्टिक"
+       "label": "Plastics"
       },
       {
        "icon": "glass",
-       "label": "कांच"
+       "label": "Glass"
       }
      ]
     }
@@ -225,13 +225,13 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विद्युत् – रोधक :-",
-     "text": "जिन पदार्थों से होकर -धारा प्रवाहित नही हो सकती , वे विद्युत् – रोधक कहलाते हैं।",
+     "term": "Insulators:",
+     "text": "Materials which do not allow electric current to pass through them are called insulators.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "उदाहरण :- **लकड़ी, रबर, कांच, कागज, वायु** इत्यादि."
+     "text": "Examples: **Wood, rubber, glass, paper, air**, etc."
     },
     {
      "type": "icons",
@@ -239,23 +239,23 @@
      "items": [
       {
        "icon": "wood",
-       "label": "लकड़ी"
+       "label": "Wood"
       },
       {
        "icon": "rubber",
-       "label": "रबर"
+       "label": "Rubber"
       },
       {
        "icon": "glass",
-       "label": "कांच"
+       "label": "Glass"
       },
       {
        "icon": "paper",
-       "label": "कागज"
+       "label": "Paper"
       },
       {
        "icon": "air",
-       "label": "वायु"
+       "label": "Air"
       }
      ]
     },

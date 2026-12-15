@@ -3,7 +3,7 @@ name: Build AceYourExaam Visual Notes (Cloud PDF + ZIP)
 on:
   push:
     branches:
-      - notes
+      - notes-en
     paths:
       - 'chapters/**'
       - 'scripts/**'
@@ -20,7 +20,7 @@ on:
         required: false
         default: ''
       class:
-        description: 'Optional class filter (6th, 7th, 8th, 10th, 11th, 12th, or all)'
+        description: 'Optional class filter (6th, 7th, 8th, 9th, 10th, 11th, 12th, or all)'
         required: false
         default: ''
       make_zip:
@@ -29,7 +29,7 @@ on:
         default: true
         type: boolean
       commit_outputs:
-        description: 'Optional: commit built PDFs/ZIPs back into notes branch [skip ci]'
+        description: 'Optional: commit built PDFs/ZIPs back into notes-en branch [skip ci]'
         required: false
         default: false
         type: boolean
@@ -39,10 +39,10 @@ permissions:
 
 jobs:
   build-notes:
-    name: Build Notes PDFs & ZIP (AceYourExaam)
+    name: Build EN Notes PDFs & ZIP (AceYourExaam)
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout notes branch
+      - name: Checkout notes-en branch
         uses: actions/checkout@v4
 
       - name: Setup Python 3.12
@@ -101,7 +101,7 @@ jobs:
       - name: Upload Visual Notes PDFs, Contact Sheets & ZIPs
         uses: actions/upload-artifact@v4
         with:
-          name: aceyourexaam-notes-${{ github.event.inputs.class || github.run_number }}
+          name: aceyourexaam-notes-en-${{ github.event.inputs.class || github.run_number }}
           path: |
             outputs/**/*.pdf
             outputs/**/*.sheet.jpg
@@ -110,7 +110,7 @@ jobs:
           if-no-files-found: error
           retention-days: 30
 
-      - name: Commit outputs back to notes branch (optional)
+      - name: Commit outputs back to notes-en branch (optional)
         if: github.event.inputs.commit_outputs == 'true'
         run: |
           set -euo pipefail
@@ -128,8 +128,8 @@ jobs:
         if: always()
         run: |
           {
-            echo "## AceYourExaam Visual Notes Build Summary"
-            echo "- **Branch:** \`notes\`"
+            echo "## AceYourExaam EN Visual Notes Build Summary"
+            echo "- **Branch:** \`notes-en\`"
             echo "- **Class:** \`${{ github.event.inputs.class || 'auto' }}\`"
             echo ""
             echo "### Built PDFs, Previews & ZIPs"

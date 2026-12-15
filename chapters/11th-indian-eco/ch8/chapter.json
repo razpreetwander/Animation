@@ -1,52 +1,52 @@
 {
- "title": "पाठ - 8 मुद्रास्फीति समस्या व नीतियाँ",
+ "title": "Chapter 8 - Inflation: Problems and Policies",
  "subtitle": "INDIAN ECONOMY · GRADE 11 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- सामान्य शब्दों में मुद्रास्फीति का तात्पर्य कीमतों का बढ़ना है। मुद्रास्फीति कीमत स्तर में लगातार होने वाली वृद्धि है। इससे मुद्रा की क्रय-शक्ति में गिरावट आ जाती है। मुद्रास्फीति में सभी वस्तुओं के मूल्य में वृद्धि नही होती है परंतु कई वस्तुओं के मूल्य में गिरावट भी आती है। मुद्रास्फीति के विपरीत स्थिति को अवस्फीति कहते हैं। मुद्रास्फीति दो प्रकार की होते है।"
+   "text": "Points to Remember - In simple words, inflation means rise in prices. Inflation is a continuous increase in the general price level. Due to this, there is a fall in the purchasing power of money. In inflation, prices of all goods do not increase, rather prices of several goods also fall. The opposite situation of inflation is called deflation. Inflation is of two types:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. माँग प्रेरित मुद्रास्फीति",
-    "2. लागत जन्य मुद्रास्फीति माँग प्रेरित मुद्रास्फीति:- जब वस्तुओं की माँग उनकी पूर्ति से अधिक हो, उस कारण मूल्य-स्तर में वृद्धि से तो इसे माँग प्रेरित मुद्रास्फीति कहते हैं। माँग प्रेरित मुद्रास्फीति के कारण",
-    "1. मुद्रा की आपूर्ति में वृद्धि",
-    "2. जनसंख्या में तीव्र वृद्धि",
-    "3. सार्वजनिक व्यय में वृद्धि",
-    "4. काले धन में वृद्धि",
-    "5. साख में विस्तार लागत जन्य मुद्रास्फीति:- जब कीमतों में वृद्धि, उत्पादन लागत में वृद्धि के कारण होती है तो इस प्रकार के मुद्रास्फीति को लागत जन्य मुद्रास्फीति कहते हैं। उस प्रकार की मुद्रास्फीति में वस्तुओं की पूर्ति में भी कमी आती है। लागत जन्य मुद्रास्फीति को कारण",
-    "1. उत्पादन में कमी",
-    "2. मजदूरी दर में वृद्धि",
-    "3. करों में वृद्धि",
-    "4. पेट्रोलियम तेल की कीमत में वृद्धि मुद्रास्फीति को प्रभाव / मुद्रास्फीति एक समस्या",
-    "1. मुद्रास्फीति आर्थिक वृद्धि की प्रक्रिया को रोकता है।",
-    "2. क्रय शक्ति में कमी होने से गरीबी में वृद्धि।",
-    "3. जमाखोरी एंव कालाबाजारी को बढ़ावा।",
-    "4. जीवन की गुणवत्ता में कमी।",
-    "5. प्रोजेक्ट के कीमत में वृद्धि।"
+    "1. Demand-pull inflation",
+    "2. Cost-push inflation. Demand-pull Inflation: When the demand for goods exceeds their supply, causing a rise in the price level, it is called demand-pull inflation. Causes of Demand-pull Inflation:",
+    "1. Increase in money supply",
+    "2. Rapid growth in population",
+    "3. Increase in public expenditure",
+    "4. Increase in black money",
+    "5. Expansion in credit. Cost-push Inflation: When the rise in prices occurs due to an increase in the cost of production, this type of inflation is called cost-push inflation. In this type of inflation, there is also a fall in the supply of goods. Causes of Cost-push Inflation:",
+    "1. Fall in production",
+    "2. Increase in wage rate",
+    "3. Increase in taxes",
+    "4. Increase in the price of petroleum oil. Effects of Inflation / Inflation as a Problem:",
+    "1. Inflation hinders the process of economic growth.",
+    "2. Increase in poverty due to decline in purchasing power.",
+    "3. Encouragement to hoarding and black marketing.",
+    "4. Decline in quality of life.",
+    "5. Increase in project costs."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 8 मुद्रास्फीति समस्या व नीतियाँ",
+   "caption": "Chapter 8 - Inflation: Problems and Policies",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "मुद्रास्फीति को नियंत्रित करने की नीतियाँ"
+   "text": "Policies to Control Inflation"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. राजकोषीय नीति i. सार्वजनिक व्यय पर नियंत्रण ii. कर की दरों में वृद्धि iii. सार्वजनिक ऋण में वृद्धि iv. घाटे की वित्त व्यवस्था पर नियंत्रण",
-    "2. मौद्रिक नीति i. मुद्रा की आपूर्ति पर नियंत्रण ii. ब्याज की दर में वृद्धि iii. साख की आपूर्ति में कमी",
-    "3. अन्य उपाय i. कीमत नियंत्रण एंव ग्रामीण राशनिंग ii. जमाखोरी एंव कालाबाजारी पर नियन्त्रण iii. मौद्रिक मजदूरी पर नियंत्रण iv. आयात व उत्पादन में वृद्धि"
+    "1. Fiscal Policy: i. Control over public expenditure ii. Increase in tax rates iii. Increase in public debt iv. Control over deficit financing",
+    "2. Monetary Policy: i. Control over money supply ii. Increase in rate of interest iii. Reduction in credit supply",
+    "3. Other Measures: i. Price control and rural rationing ii. Control over hoarding and black marketing iii. Control over money wages iv. Increase in imports and production"
    ]
   },
   {
@@ -55,19 +55,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

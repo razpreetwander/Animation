@@ -1,5 +1,5 @@
 {
- "title": "पाठ-1 विविधता की समझ",
+ "title": "Chapter-1 Understanding Diversity",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,20 +8,20 @@
    "blocks": [
     {
      "type": "def",
-     "term": "गैर बराबरी –",
-     "text": "गैर बराबरी का मतलब है की कुछ लोगो के पास न अवसर है न ही जमीन या पैसे जैसे संसाधन, जो दुसरो के पास है। इसलिए गरीबी और अमीरी विवधता का रूप नहीं है। यह लोगो के बिच मौजूदा असमानता यानि गैर बराबरी है।",
+     "term": "Inequality –",
+     "text": "Inequality means that some people have neither the opportunities nor the resources like land or money that others have. Therefore, poverty and wealth are not forms of diversity. This is the existing inequality among people.",
      "color": "red"
     },
     {
      "type": "def",
-     "term": "जाति व्यवस्था –",
-     "text": "असमानता का एक और उदहारण है। इस बटवारे का आधार था लोग किस- किस तरह का काम करते है. किस जाति में पैदा होते है।",
+     "term": "Caste System –",
+     "text": "This is another example of inequality. The basis of this division was what kind of work people do and in which caste they are born.",
      "color": "orange"
     },
     {
      "type": "def",
-     "term": "भारत में विविधता –",
-     "text": "भारत विविधताओं का देश है यहाँ भिन्न त्यौहार , धर्म , भाषा , खान-पान , के लोग रहते है लेकिन वास्तव में हम गहराई से सोचे तो हम एक ही तरह की चीजे करते है केवल तरिके अलग है",
+     "term": "Diversity in India –",
+     "text": "India is a country of many diversities. People of different festivals, religions, languages, and food habits live here, but in reality, if we think deeply, we do the same things, only in different ways.",
      "color": "green"
     }
    ]
@@ -31,17 +31,17 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विविधता के कारण –",
-     "text": "प्राचीन काल में लोग युद्ध भोजन व अकाल अन्य कारण से एक इसथान से दूसरे इसथान चले जाते थे और यात्रा के साधन के आभाव में वही रहने लगते थे इस कारन वह वहाँ की संस्कृति ,भाषा को सिख लेते थे और अपनी पुरानी संस्कृति व नई संस्कृति के साथ सामंजस्य बना कर नई संस्कृति उभरने लगती थी",
+     "term": "Reasons for Diversity –",
+     "text": "In ancient times, people went from one place to another due to war, food, famine, or other reasons, and due to the lack of means of travel, they started living there. Because of this, they learned the culture and language of that place, and by harmonising their old culture with the new culture, a new culture began to emerge.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "विविधता के लिए भौगोलिक कारक भी महत्त्वपूर्ण है जैसे , जलवायु , मृदा , मानसून , जल , मैदान , इत्यादि"
+     "text": "Geographical factors are also important for diversity, such as climate, soil, monsoon, water, plains, etc."
     },
     {
      "type": "text",
-     "text": "लोग अपनी भौगोलिक परिस्थितियो के अनुरूप व संस्कृति परम्पराओ को ढाल लेते है।"
+     "text": "People adapt their culture and traditions according to their geographical conditions."
     },
     {
      "type": "figure",
@@ -57,25 +57,37 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "नेहरू की पुस्तक : भारत की खोज",
+     "text": "Nehru's book : The Discovery of India",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "purple",
      "items": [
-      "” यह बहुत ही गहरी है जिसके अंदर अलग- अलग तरह के विश्वास और प्रथाओ को स्वीकार करने की भावना है इसमें विविधता को पहचाना और प्रोत्साहन किया जाता है ”",
-      "” अनेकता में एकता का विचार – नेहरू द्वारा दिया गया है “"
+      "\"It was something deeper and within its fold, the widest tolerance of belief and custom was practised and every variety acknowledged and even encouraged.\"",
+      "\"The idea of Unity in Diversity – given by Nehru\""
      ]
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "festivals_lamp", "label": "त्यौहार व संस्कृति" },
-      { "icon": "languages_book", "label": "भाषाएँ" },
-      { "icon": "geography_hills", "label": "भौगोलिक कारक" },
-      { "icon": "unity_hands", "label": "अनेकता में एकता" }
+      {
+       "icon": "festivals_lamp",
+       "label": "Festivals & Culture"
+      },
+      {
+       "icon": "languages_book",
+       "label": "Languages"
+      },
+      {
+       "icon": "geography_hills",
+       "label": "Geographical Factors"
+      },
+      {
+       "icon": "unity_hands",
+       "label": "Unity in Diversity"
+      }
      ]
     }
    ]

@@ -1,134 +1,134 @@
 {
- "title": "पुनरावृति Notes",
- "subtitle": "LOKTANTRIK RAJNITI · GRADE 10 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Revision Notes",
+ "subtitle": "DEMOCRATIC POLITICS II (CIVICS) · GRADE 10 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ – 8",
+   "text": "Chapter 8",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लोकतंत्र की चुनौतियाँ लोकतंत्र के सामने चुनौतियां चुनौती शब्द का अर्थ:-चुनौती उन मुश्किलों को कहते हैं जिन पर विजय पाना कठिन होता है परन्तु प्रयास करके उन पर विजय पाने के लिये कोशिश होती है। ताकि आगे का मार्ग साफ बना रहे। हम आमतौर पर उन्हीं मुश्किलों को चुनौती कहते है जो महत्त्वपूर्ण तो हैं, लेकिन जिन पर जीत भी हासिल की जा सकती है।"
+   "text": "Challenges to Democracy — Meaning of the term 'challenge': Challenges are those difficulties that are difficult to overcome, but efforts are made to overcome them so that the path ahead remains clear. We generally call those difficulties challenges that are important, but can also be conquered."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति Notes",
+   "caption": "Revision Notes",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "चुनौतियाँ",
-   "text": "दुनिया के एक चैथाई हिस्से में अभी भी लोकतांत्रिक शासन व्यवस्था नहीं है। इन इलाकों में लोकतंत्र के लिए बहुत ही मुश्किल चुनौतियाँ है। इन देशों में लोकतांत्रिक सरकार गठित करने के लिए जरूरी बुनियादी आधार बनाने की चुनौती है।",
+   "term": "Challenges",
+   "text": "A quarter of the world's population still does not have a democratic system of governance. In these regions, there are very difficult challenges for democracy. In these countries, the challenge is to build the necessary foundational base to form a democratic government.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अधिकांश स्थापित लोकतांत्रिक व्यवस्थाओं के सामने अपने विस्तार की चुनौती है। इसमें लोकतांत्रिक शासन के बुनियादी सिद्धांतों को सभी इलाकों, सभी सामाजिक समूहों और विभिन्न संस्थाओं में लागू करना शामिल है। लोकतंत्र को मजबूत करना - हमें लोकतन्त्र मे सभी लोकतांत्रिक संस्थाओं और बरतावों को मजबूत करना होगा।यह काम इस तरह से होना चाहिए कि लोग लोकतंत्र से जुडी अपनी उमीदों को पूरा कर सकें। चुनावों में अधिक खर्चा होना। चुनाव में खड़ा होना सिर्फ अमीरों का काम ही है कयोकि चुनाव मे आमव्यक्ति अधिकखर्चा नहीं कर सकने के कारण चुनाव में खड़ा नहीं हो सकता। इसका खर्चा कम करना चाहिए और यह खर्चा सरकार को उठाना चाहिए।"
+   "text": "Most established democratic systems face the challenge of expansion. This involves applying the basic principles of democratic governance to all regions, all social groups, and various institutions. Strengthening democracy — we must strengthen all democratic institutions and practices in a democracy. This work should be done in such a way that people can fulfill their expectations associated with democracy. High election expenses: Standing in elections is only for the rich, because an ordinary person cannot contest elections due to high expenses. These expenses should be reduced, and the government should bear these expenses."
   },
   {
    "type": "heading",
-   "text": "लोकतंत्र में राजनीतिक सुधार",
+   "text": "Political Reforms in Democracy",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अर्थ",
-   "text": "लोकतंत्र की विभिन्न चुनौतियों के बारे में दिेए गये सभी सुझाव या प्रस्ताव लोकतांत्रिक सुधार या राजनीतिक सुधार कहे जाते हैं।",
+   "term": "Meaning",
+   "text": "All suggestions or proposals given regarding various challenges of democracy are called democratic reforms or political reforms.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "कानून बनाकर राजनीति को सुधारना। सावधानी से बनाए गए कानून गलत राजनीतिक आचरणों को हतोत्साहित और अच्छे कामकाज को प्रोत्साहित करेंगे। कानूनी बदलाव करते समय इस बात पर भी विचार करना होगा कि राजनीति पर इसका क्या प्रभाव पड़ेगा। कई बार प्रभाव एकदम उलटे निकलते हैं, जैसे कई राज्यों ने दो से ज्यादा बच्चों वाले लोगों के पंचायत चुनाव लडने पर रोक लगा दी है। इसके कारण गरीब लोग और महिलाएँ चुनाव लडने के लोकतांत्रिक अवसर से वंचित हुए हैं।"
+   "text": "Reforming politics by making laws. Carefully crafted laws will discourage bad political conduct and encourage good performance. While making legal changes, one must also consider what impact it will have on politics. Sometimes the effects turn out to be completely opposite; for example, several states have banned people with more than two children from contesting panchayat elections. Due to this, poor people and women have been deprived of democratic opportunities to contest elections."
   },
   {
    "type": "text",
-   "text": "सबसे बढ़िया कानून है वह कानून है जो लोगों के लोकतांत्रिक,अधिकारो, लोकतांत्रिक,अधिकारो मे सुधार करने की ताकत देते हैं। सूचना का अधिकार कानून लोगों को जानकार बनाने और लोगों को लोकतंत्र के रखवाले के तौर पर सक्रिय करने का अच्छा उदाहरण है। लोकतांत्रिक सुधार राजनीतिक दल ही करते है। इसलिए राजनीतिक सुधारों का जोर मुख्यत: लोकतांत्रिक कामकाज को ज्यादा मजबूत बनाने पर होना चाहिए। राजनीतिक सुधार के किसी भी प्रस्ताव में यह सोच भी होनी चाहिए कि इन्हें कौन लागू करेगा और क्यों लागू करेगा।"
+   "text": "The best law is that which empowers people to improve their democratic rights. The Right to Information Act is a good example of making people knowledgeable and active as guardians of democracy. Political reforms are carried out by political parties themselves. Therefore, the focus of political reforms should mainly be on strengthening democratic functioning. Any proposal for political reform should also include thoughts on who will implement them and why."
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उन दो लोकतांत्रिक देशों के नाम बताओ। जिन्हें विस्तार की चुनौती का सामना करना पड़ा है?",
-    "2. राजनीतिक सुधार क्या हैं?",
-    "3. सूचना के अधिकार का महत्व बताओ।",
-    "4. चुनौती शब्द का क्या अर्थ है।",
-    "5. लोकतंत्र में राजनीतिक सुधार किस प्रकार किए जा सकते हैं?",
-    "6. लोकतंत्र की व्यापक चुनौतियों की चर्चा करें।"
+    "1. Name two democratic countries that have faced the challenge of expansion?",
+    "2. What are political reforms?",
+    "3. State the importance of the Right to Information.",
+    "4. What is the meaning of the term challenge?",
+    "5. How can political reforms be brought about in a democracy?",
+    "6. Discuss the broad challenges of democracy."
    ]
   },
   {
    "type": "heading",
-   "text": "उतर",
+   "text": "Answer",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "1..श्रीलका, थाइलैंड"
+   "text": "1. Sri Lanka, Thailand"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. लोकतंत्र की चुनौतियों को मुख्य तीन भागों में बांटा जाता है 1. बुनियादी चुनौती 2. विस्तार संबंधित चुनौती 3. लोकतंत्र को गहरा और मजबूत करने की चुनौती।इन चुनौतियों को सुधारने के बारे में सभी सुझाव 'लोकतांत्रिक सुधार' या 'राजनीतिक सुधार' कहे जाते हैं।",
-    "3. सूचना का अधिकार कानून लोगों को जानकार बनाने और लोगों को लोकतंत्र में सक्रिय बनाने के लिए बनाया गया है।",
-    "4. चुनौती उन मुश्किलों को कहते हैं जिन पर विजय पाना कठिन होता है परंतु फिर भी प्रयत्न करके उन पर विजय पाने की कोशिश की जाती है ताकि आगे का मार्ग साफ बना रहे।",
-    "5. लोकतंत्र में राजनीतिक सुधार निम्नलिखित तरीकों से किये जा सकते हैं:-"
+    "2. The challenges of democracy are broadly divided into three parts: 1. Foundational challenge 2. Challenge of expansion 3. Challenge of deepening and strengthening democracy. All suggestions regarding how to reform these challenges are called 'democratic reforms' or 'political reforms'.",
+    "3. The Right to Information Act is designed to make people knowledgeable and active participants in democracy.",
+    "4. Challenges are those difficulties that are difficult to overcome, but efforts are still made to conquer them so that the path ahead remains clear.",
+    "5. Political reforms in a democracy can be carried out through the following ways:"
    ]
   },
   {
    "type": "text",
-   "text": "1.बुनियादी चुनौती:- लोकतंत्र या विश्व के कुछ लोकतांत्रिक देशों जैसे सुडान, सोमालिया, क्यूबा आदि के सामने एक बड़ी प्रमुख समस्या है कि विश्व के एक चौथाई देशों में जहां लोकतांत्रिक व्यवस्था नहीं है वहां लोकतंत्र के लिए बुनियादी आधार बनाने की चुनौती है।"
+   "text": "1. Foundational challenge: Democracy, or some democratic countries in the world such as Sudan, Somalia, Cuba, etc., face a major problem where one-fourth of the countries in the world do not have a democratic system, and the challenge is to build a foundational base for democracy there."
   },
   {
    "type": "text",
-   "text": "कैसे वहां गैर लोकतांत्रिक सरकार या सैनिक सरकार को गिराया जाए। इसके स्थान पर वहां एक कारगर और संप्रभु शासन व्यवस्था को स्थापित किया जाए इसके लिए गहराई से सोचने और उचित प्रेत करने की चुनौती है सेना को सरकार पर नियंत्रण करने से रोका जाए।"
+   "text": "How to overthrow non-democratic governments or military regimes there and establish an effective and sovereign system of governance in their place requires deep thinking and proper efforts. The military must be prevented from controlling the government."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "2. विस्तार की चुनौती कुछ देशों जैसे श्रीलंका थाइलैंड मेहमान आदि में लोकतंत्र स्थापित है परन्तु इनके सामने विस्तार की चुनौती है--"
+    "2. Challenge of expansion: In some countries such as Sri Lanka, Thailand, Myanmar, etc., democracy is established, but they face the challenge of expansion —"
    ]
   },
   {
    "type": "text",
-   "text": "बुनियादी लोकतांत्रिक सिद्धांतों को कैसे सभी इलाकों से भी सामाजिक समूहो सभी प्रशासनिक इकाइयों तक पहुंचाया जाए। महिला वर्ग, अल्पसंख्यक और उपेक्षित वर्ग इस भागीदारी से वंचित न रह जाए इसकी ओर ध्यान देने की आवश्यकता है । संघ की सभी इकाइयों के साथ निष्पक्षता और न्याय का व्यवहार हो।"
+   "text": "How to extend basic democratic principles to all regions, all social groups, and all administrative units. Attention needs to be paid to ensuring that women, minorities, and marginalized groups are not deprived of this participation. All units of the federation must be treated with fairness and justice."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. लोकतंत्र को गहरा और मजबूत करने की चुनौती:- सभी लोकतांत्रिक देशों के सामने यह चुनौती है कि कैसे लोकतांत्रिक संस्थाओं और धाराओं को मजबूत बनाया जाए -- लोकतांत्रिक व्यवस्था का लाभ ऊपर से नीचे तक के वर्गों को पहुंच पाए। प्रजातंत्र संस्थाओं की कार्यविधि को सुधारा जाए और मजबूत किया जाए। सभी लोगों की भागीदारी और नियंत्रण में वृद्धि की जाए और प्रभावशाली वर्ग का प्रभुत्व कम किया जाए।",
-    "6. लोकतंत्र के व्यापक चुनौतियां हैं सांप्रदायिकता,जातिवाद,जातिवाद, अशिक्षा, निर्धनता, बेरोजगारी तथा भाषावाद।",
-    "1. सांप्रदायिकता तथा उसे दूर करने के उपाय: अपने धर्म को ऊंचा समझना था दूसरे धर्मों को नीचा समझना बल्कि अपने धर्म को प्यार करने और दूसरे धर्मों से घृणा करने की प्रवृत्ति को सांप्रदायिकता कहा जाता है।ऐसी भावना आपसी झगड़ों का मुख्य कारण बन जाते हैं और इस प्रकार प्रजातंत्र के मार्ग में एक बड़ी बाधा उपस्थित करती है।यह बुराई निम्नलिखित विधियों से दूर की जा"
+    "3. Challenge of deepening and strengthening democracy: All democratic countries face the challenge of how to strengthen democratic institutions and practices — so that the benefits of democratic governance can reach upper and lower classes alike. The functioning of democratic institutions should be improved and strengthened. Public participation and control should be increased, and the dominance of influential groups should be reduced.",
+    "6. The broad challenges of democracy are communalism, casteism, illiteracy, poverty, unemployment, and linguisticism.",
+    "1. Communalism and measures to overcome it: Considering one's own religion superior and other religions inferior, or the tendency to love one's own religion and hate other religions, is called communalism. Such feelings become the main cause of mutual quarrels and thus present a major obstacle in the path of democracy. This evil can be removed by the following methods:"
    ]
   },
   {
    "type": "heading",
-   "text": "सकती है",
+   "text": "can",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "१. शिक्षा द्वारा- शिक्षा के पाठ्यक्रमों में सभी धर्मों की अच्छाईया बताई जाए और विद्यार्थियों को सहिष्णुता एवं सभी धर्मों के प्रति आदर भाव सिखाया जाए।",
-    "२. प्रचार द्वारा- समाचार पत्र रेडियो टेलीविजन आदि से जनता को धार्मिक सहिष्णुता की शिक्षा दी जाए।",
-    "2. जातिवाद दूसरी चुनौती भेजो या जाती बात की है ये बुराई निम्नलिखित विधियों द्वारा समाप्त की जा सकती है -",
-    "१. शिक्षा द्वारा-विद्यार्थियों तथा समाज के सभी वर्गों को जाती बात के विरोध शिक्षित किया जाए और उन्हें बताया जाए कि जातिवाद उनकी प्रगति में कैसे बाधक है और इसको क्यों और कैसे समाप्त किया जाना चाहिए।",
-    "२. सरकार द्वारा- सरकार जाति बात की कानून बना कर इसको समाप्त करने में सहायता कर सकती है।",
-    "3. शिक्षा शिक्षा या निरक्षरता ही तमाम सामाजिक तथा आर्थिक बुराइयों की जड है जैसा कि ऊपर के प्रश्न में बताया गया है कि दोनों सरकारी तथा समाज से इस इंसान इज मुखबरी को जड़ से उखाड़ फेंकने के लिए अनेक कदम उठाए हैं।प्राथमिक शिक्षा को निशुल्क और अनिवार्य घोषित कर दिया गया है वेस्ट शिक्षा द्वारा उनपर लोगों को शिक्षा देने की के विस्तृत प्रोग्राम बनाए गए हैं। स्त्री शिक्षा को प्रोत्साहन देने के लिए उन्हें कई तरह के वजिफे तथा रियायतें देने की व्यवस्था की गई है।",
-    "4. निर्धनता-- गरीबी देश के आर्थिक विकास और उद्योगीकरण खेतों के साधनों में सुधार करके शिक्षा प्रचार करके तथा परिवार नियोजन को परेशान देखकर दूर की जा सकती है।",
-    "5. बेरोजगारी --बेरोजगारी एक बहुत बड़ी विकट समस्या है। इसे उद्योगों का विकास कर के, युवकों को व्यवसायिक शिक्षा देकर, देश के प्राकृतिक साधनों पूरा लाभ उठाकर तथा बढ़ती हुई आबादी पर रोक लगा कर दूर किया जा सकता है।",
-    "6. भाषावाद-- भाषावाद की समस्या भी कई बार बड़ा विकात रुप ले लेती है और राष्ट्रीय भावनाओं के पनपने में एक बड़ी बाधा बनकर खड़ी हो जाती है। ऐसी समस्या एक दूसरे को अच्छी तरह समझने, प्रचार द्वारा राष्ट्रीय भावनाओं को जागृत करने, आपसी मेल तथा जन साधारण में शिक्षा का अधिक प्रचार करके दूर हो सकती है।"
+    "1. Through education: School curricula should highlight the goodness of all religions and teach students tolerance and respect for all religions.",
+    "2. Through publicity: Newspapers, radio, television, etc., should be used to educate the public on religious tolerance.",
+    "2. Casteism: The second challenge is casteism. This evil can be eradicated through the following methods:",
+    "1. Through education: Students and all sections of society should be educated against casteism and taught how casteism is an obstacle to their progress and why and how it should be eliminated.",
+    "2. Through the government: The government can help eradicate casteism by making laws.",
+    "3. Education: Illiteracy or lack of education is the root of all social and economic evils. As stated in the previous question, both the government and society have taken numerous steps to root out this evil. Primary education has been declared free and compulsory. Extensive programs have been made to educate adult people through adult education. To encourage women's education, arrangements have been made to provide them with various scholarships and concessions.",
+    "4. Poverty: Poverty can be overcome by developing the country's economic growth and industrialization, improving agricultural resources, spreading education, and promoting family planning.",
+    "5. Unemployment: Unemployment is a huge and acute problem. It can be overcome by developing industries, providing vocational education to youth, making full use of the country's natural resources, and checking the growing population.",
+    "6. Linguisticism: The problem of linguisticism also sometimes takes an acute form and stands as a major obstacle to the germination of national feelings. Such a problem can be overcome by understanding each other well, awakening national feelings through publicity, mutual harmony, and spreading more education among the common people."
    ]
   },
   {
@@ -137,19 +137,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ – 8"
+     "label": "Chapter 8"
     },
     {
      "icon": "ic_2",
-     "label": "लोकतंत्र में राज"
+     "label": "State in democracy"
     },
     {
      "icon": "ic_3",
-     "label": "सकती है"
+     "label": "can"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

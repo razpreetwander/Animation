@@ -1,176 +1,176 @@
 {
- "title": "अर्थशास्त्र पाठ – 4",
- "subtitle": "ARTHASHASTRA · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Economics Chapter - 4",
+ "subtitle": "ECONOMICS · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "वैश्वीकरण और भारतीय अर्थव्यवस्था वैश्वीकरण:-- वैश्वीकरण का अर्थ है अपने देश की अर्थव्यवस्था का विश्व की अर्थव्यवस्था के साथ एकीकरण करना।"
+   "text": "Globalization and the Indian Economy - Globalization: Globalization means integrating the economy of one's country with the world economy."
   },
   {
    "type": "text",
-   "text": "उदारीकरण:--उदारीकरण का अर्थ है सरकार द्वारा देशों के बीच व्यापारिक प्रतिबंधों को हटाना।"
+   "text": "Liberalization: Liberalization means the removal of trade barriers by the government between countries."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "अर्थशास्त्र पाठ – 4",
+   "caption": "Economics Chapter - 4",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "बहुराष्ट्रीय कंपनियां:--बहुराष्ट्रीय कंपनी ऐसी कंपनियों को कहते हैं जो दूसरे देशों में व्यापार के लिए अपनी शाखाएँ स्थापित करती हैं।"
+   "text": "Multinational Corporations (MNCs): Companies that establish branches for business in other countries are called multinational corporations."
   },
   {
    "type": "text",
-   "text": "बहुराष्ट्रीय कंपनियों द्वारा उत्पादन या उत्पादन पर नियंत्रण स्थापित करने के तरीके:- स्थानीय कंपनियों के साथ संयुक्त रूप से उत्पादन करना। संयुक्त उत्पादन से स्थानीय कंपनी को अतिरिक्त निवेशक के धन तथा उत्पादन की नवीनतम प्रौद्योगिकी भी प्राप्त हो जाती है। स्थानीय कंपनियों को खरीदना और उसके बाद उत्पादन का प्रसार करना। छोटे उत्पादकों को उत्पादन का ऑर्डर देना।"
+   "text": "Ways in which MNCs control production: Joint production with local companies. Joint production provides the local company with additional investment funds and latest technology. Buying local companies and then expanding production. Placing production orders with small producers."
   },
   {
    "type": "text",
-   "text": "स्थानीय कंपनियों के साथ सांझेदारी द्वारा आपूर्ति के लिए स्थानीय कंपनियों का इस्तेमाल करके और स्थानीय कंपनियों से निकट प्रतिस्पर्धा करके अथवा उन्हें खरीद कर बहुराष्ट्रीय कंपनियाँ दूरस्थ स्थानों के उत्पादन पर अपना प्रभाव जमा रही है जिससे दूर स्थानों पर फैला उत्पादन परस्पर संबंधित हो रहा है।"
+   "text": "Mnc companies expand their influence over remote production by partnering with local companies, using local companies for supply, and competing closely with or buying local companies, thereby interconnecting production spread across distant locations."
   },
   {
    "type": "heading",
-   "text": "विदेश व्यापार और बाज़ारों का एकीकरण",
+   "text": "Foreign trade and integration of markets",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "एक देश का दूसरे देशों के साथ वस्तुओं व सेवाओं का आयात व निर्यात। वस्तुओं का एक बाज़ार से दूसरे बाज़ार में आवागमन होता है। बाज़ार में वस्तुओं के विकल्प बढ़ जाते हैं। दो बाजारों में एक ही वस्तु का मूल्य एक समान होने लगता है। दो देशों के उत्पादक एक दूसरे से दूर होकर भी एक दूसरे से प्रतिस्पर्धा कर सकते है। इस प्रकार व्यापार विभिन्न देशों के बाज़ारों को जोडने या एकीकरण में सहायक होता है।"
+   "text": "Import and export of goods and services between countries. Goods move from one market to another. Alternatives for goods increase in the market. Prices of the same item start becoming uniform in two markets. Producers of two countries can compete with each other even from a distance. Thus, trade helps in connecting or integrating markets of different countries."
   },
   {
    "type": "heading",
-   "text": "व्यापार अवरोधक तथा इनका महत्व",
+   "text": "Trade barriers and their importance",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वे नियम तथा कानून जो देशों के आयात-निर्यात पर अंकुश लगाते है। सरकार व्यापर अवरोधक का प्रयोग विदेशी व्यापार में वृद्धि या कटौती करने तथा देश में किस प्रकार की वस्तुएँ कितनी मात्र में आयातित होनी चाहिए, यह निर्णय करने के लिए कर सकती है।"
+   "text": "Rules and laws that restrict imports and exports between countries. The government can use trade barriers to increase or decrease foreign trade and decide which goods and in what quantities should be imported into the country."
   },
   {
    "type": "heading",
-   "text": "विशेष आर्थिक क्षेत्र",
+   "text": "Special Economic Zone (SEZ)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "केन्द्र एवं राज्य सरकारें द्वारा भारत में विदेशी निवेश हेतु विदेशी कंपनियों को आकर्षित करने के लिए ऐसे औद्योगिक क्षेत्रों की स्थापना जहाँ विश्व स्तरीय सुविधाएँ - बिजली, पानी, सड़क, परिवहन, भण्डारण, मनोरंजन और शैक्षिक सुविधाएँ उपलब्ध हो।"
+   "text": "Central and State Governments establish such industrial zones to attract foreign companies for foreign investment in India where world-class facilities - electricity, water, roads, transport, storage, entertainment, and educational facilities are available."
   },
   {
    "type": "heading",
-   "text": "भारत में वैश्वीकरण का प्रभाव",
+   "text": "Impact of globalization in India",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "स्थानीय एवं विदेशी उत्पादकों के बीच बेहतर प्रतिस्पर्धा से उपभोक्ताओं को लाभ हुआ है। उपभोक्ताओं के समक्ष पहले से अधिक विकल्प है और वे अब अनेक उत्पादों की उत्कृष्ट गुणवत्ता और कम कीमत से लाभान्वित हो रहे है। विदेशी निवेश में वृद्धि हुई है। उद्योगों और सेवाओं में नये रोज़गार उत्पन्न हुए है। शीर्ष भारतीय कंपनियाँ बढ़ी हुई प्रतिस्पर्धा से लाभानिवत हुई है और इन कंपनियों ने नवीनतम् प्रौद्योगिकी और उत्पदान प्रणाली में निवेश कर अपने उत्पादन-मानकों को ऊँचा उठाया है। बडी भारतीय कंपनियों को बहुराष्ट्रीय कंपनियों के रूप में उभरने के योग्य बनाया है। सेवा प्रदाता क्रपनियों विशेषकर सूचना और संचार प्राद्योगिकी वाली कंपनियों के लिए नये अवसरों का सृजन किया है।"
+   "text": "Consumers have benefited from better competition between local and foreign producers. Consumers have more choices than before and are now benefiting from the superior quality and lower prices of various products. Foreign investment has increased. New employment opportunities have been generated in industries and services. Top Indian companies have benefited from increased competition and have raised their production standards by investing in latest technology and production systems. It has enabled large Indian companies to emerge as multinational companies. It has created new opportunities for service provider companies, especially Information and Communication Technology (ICT) companies."
   },
   {
    "type": "text",
-   "text": "प्रश्न: -"
+   "text": "Questions:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. दूसरे देशों में बहुराष्ट्रीय कंपनियाँ किस प्रकार उत्पादन या उत्पादन पर नियंत्रण स्थापित करती है?",
-    "2. विदेश व्यापर क्या है? विभिन्न देशों के बाजारों के एकीकरण में यह किस प्रकार मदद करता है।",
-    "3. व्यापार अवरोधक क्या है? सरकार व्यापार अवरोधकों का प्रयोग क्यों करती है?",
-    "4. विशेष आर्थिक क्षेत्र क्या है? सरकार इनकी स्थापना क्यों करती है?",
-    "5. भारत पर वैश्वीकरण का क्या प्रभाव पडा है?"
+    "1. How do multinational corporations establish production or control over production in other countries?",
+    "2. What is foreign trade? How does it help in the integration of markets of different countries?",
+    "3. What are trade barriers? Why does the government use trade barriers?",
+    "4. What is a Special Economic Zone? Why does the government establish them?",
+    "5. What has been the impact of globalization on India?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:-- 1. बहुराष्ट्रीय कंपनी है वो कंपनियां होती हैं जो दूसरे देशों में व्यापार के लिए अपनी शाखाएँ स्थापित करती हैं।इसी प्रकार साधारण भाषा में वैश्वीकरण का अर्थ है अपनी अर्थव्यवस्था और विश्व अर्थव्यवस्था में सम जैसे पैदा करना।"
+   "text": "Answers: 1. Multinational corporations are those companies that establish their branches for business in other countries. Similarly, in simple language, globalization means creating harmony between our economy and the world economy."
   },
   {
    "type": "text",
-   "text": "वैश्वीकरण की प्रक्रिया में बहुराष्ट्रीय कंपनियों की भूमिका:--वह राष्ट्रीय कंपनियों की वैश्वीकरण की प्रक्रिया में महत्वपूर्ण भूमिका रहती है ऐसा वे अनेक प्रकार से अपना फैलाव दूसरे देशों में करके करती हैं।"
+   "text": "Role of multinational corporations in the process of globalization: Multinational companies play an important role in the process of globalization by expanding themselves into other countries in various ways."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "१. वह ऐसे स्थानों पर अपने उत्पादन केन्द्र स्थापित करती हैं जो बाजार के बिलकुल निकट होते हैं ताकि माल के बेचने में आसानी रहे और उनका लाभ बढ़ता रहे।",
-    "२. वे ऐसे स्थानों को चुनती हैं जहाँ उन्हें विभिन्न प्रकार के कारीगर और मजदूर सस्ते मिल जाए, परिवहन के साधन अच्छे हो और स्थानीय सरकारें सहायक हों। ऐसे में ही उनकी उत्पादन लागत कम रहेगी और लाभ की संभावना अधिक रहेगी।",
-    "३. कई बार बहुराष्ट्रीय कंपनियां स्थानीय कंपनियों से मिलकर काम शुरू कर देती हैं ताकि उन्हें योग्य व तजुर्बकार साथ ही मिल सके। ऐसे में ही उत्पादन खर्च कम रहेगा और घाटे की कोई संभावना नहीं रहेगी।"
+    "1. They establish their production centers in such places which are very close to the market so that goods can be sold easily and their profits increase.",
+    "2. They choose places where they can get various types of skilled and unskilled labor cheaply, good transport facilities, and supportive local governments. In such cases, their production cost remains low and profit potential is higher.",
+    "3. Sometimes multinational companies start working in association with local companies so that they can get qualified and experienced partners. In this way, production expenses remain low and there is no chance of loss."
    ]
   },
   {
    "type": "text",
-   "text": "[]. कई बार बहुराष्ट्रीय कंपनियां कुछ थाणे कंपनियों को खरीद ही लेंगे ताकि काम को बढ़ावा देने में आसानी हो और उत्पादन की लागत कम रहे।"
+   "text": "4. Sometimes multinational companies buy out some local companies to facilitate the promotion of work and keep production costs low."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "५. कई बार ये बहुराष्ट्रीय कंपनियां किसी भी वस्तु के निर्माण में काम आने वाली विभिन्न कलपुर्ज स्थानीय औद्योगिक इकाइयों से ही तैयार करवा लेते हैं और उन्हें जोड़कर मोटर -कार आदि तैयार करने का काम स्वयं संभाल लेती हैं। ऐसे में लागत भी कम रहती है और लाभ भी अधिक रहता है।",
-    "2. विदेशी व्यापार व व्यापार है जिसमें एक देश दूसरे देश के साथ व्यापार करता है। इस बात में कोई भी शक नहीं कि विदेशी व्यापार या अंतरराष्ट्रीय व्यापार विभिन्न देशों के बाजारों के एकिकरण में बड़ी मदद करता है। यह निम्नलिखित ढंग से होता है:--",
-    "१. विदेशी व्यापार के कारण एक देश को पदक वर्ग अपना माल दूर- दूर के देशों में बिक्री के लिए भेज सकता है। जैसे भारतीय उत्पादक भारत से दूसरे देशों को सुति कपड़ा, पटसन का माल लोह अयस्क आदि अनेक वस्तुओं का निर्यात कर सकते हैं और वहाँ से कच्चे तेल मशीनों हवाई जहाजों का आयात कर सकते हैं।",
-    "२. यदि उनका माल अच्छा और सस्ता हो तो विश्व के बाजार में उनके माल की मांग कई गुना बढ़ सकती है और उनके नाम में भी चार चांद लग जाते हैं।",
-    "३. विदेशी व्यापार के परिणाम स्वरूप ब्लैक-मार्केट या काला बाजार का डर नहीं रहता क्योंकि विश्व के बाजार में चीजें खुलेआम मिलने लगती हैं।"
+    "5. Sometimes these multinational companies get various components used in manufacturing any item prepared by local industrial units themselves and handle the work of assembling motor cars etc. themselves. In this way, the cost remains low and profit remains high.",
+    "2. Foreign trade is trade in which one country trades with another country. There is no doubt that foreign trade or international trade helps a lot in the integration of markets of different countries. This happens in the following ways:",
+    "1. Due to foreign trade, producer groups of one country can send their goods for sale to distant countries. For example, Indian producers can export various goods such as cotton textiles, jute goods, iron ore, etc. from India to other countries and import crude oil, machinery, and airplanes from there.",
+    "2. If their goods are good and cheap, the demand for their goods in the world market can increase manifold, bringing great success to their name.",
+    "3. As a result of foreign trade, there is no fear of black marketing because things start becoming openly available in the world market."
    ]
   },
   {
    "type": "text",
-   "text": "[.. ग्राहकों को विदेशी व्यापार/अंतरराष्ट्रीय/ व्यापार/अंतरराष्ट्रीय व्यापार के कारण सबसे अधिक लाभ रहता है अब उन्हें विभिन्न प्रकार की चीजें उनके अपने देश में ही उपलब्ध होने लगते हैं तो उन्हें मॉल अच्छा और सस्ता मिलने लगता है।"
+   "text": "4. Consumers benefit the most due to foreign trade/international trade. Now various types of products are available to them in their own country itself, and they get goods that are good and cheap."
   },
   {
    "type": "text",
-   "text": "3.जब विदेशी माल के आयात पर रोक लगाई जाती है तो इससे व्यापार अवरोधक कहते हैं।आयात पर कर व्यापार अवरोधक का एक उदाहरण है। विदेशी व्यापार एवं विदेशी निवेश पर भारतीय सरकार द्वारा अवरोधक लगाए जाने के कारण निम्नलिखित है:--"
+   "text": "3. When restrictions are imposed on the import of foreign goods, it is called a trade barrier. Tax on imports is an example of a trade barrier. The reasons for the barriers imposed by the Indian government on foreign trade and foreign investment are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "१. ऐसा इसलिए किया गया ताकि विदेशी स्पर्धा से देश के उत्पादकों को संरक्षण प्रदान किया जाए।",
-    "२. प्रतिस्पर्धा से भारत के नव उदित उद्योग ठप पड़ सकते थे।",
-    "३. ऐसे में यही उचित समझा गया कि केवल उन्हीं वस्तुओं का आयात किया जाए जिनके बिना काम चलना कठिन है और जो बिलकुल अनिवार्य हैं। जैसे- मशीनरी, उर्वरक, पेट्रोलियम आदि।"
+    "1. This was done so as to provide protection to domestic producers from foreign competition.",
+    "2. Competition could paralyze newly emerged industries in India.",
+    "3. In this situation, it was considered appropriate to import only those goods without which functioning is difficult and which are absolutely essential, such as machinery, fertilizers, petroleum, etc."
    ]
   },
   {
    "type": "text",
-   "text": "इन अवरोधकों को 1991 के बाद भारतीय सरकार ने निम्नलिखित कारणों से हटाया:--"
+   "text": "These barriers were removed by the Indian government after 1991 due to the following reasons:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "१. भारतीय सरकार ने सोचा कि वह समय आ गया है जब भारतीय उद्योगपति प्रतिस्पर्धा का मुकाबला करने में सक्षम हो चुके हैं।",
-    "२. इस प्रतिस्पर्धा के कारण भारतीय उत्पादक अपने मॉल में सुधार करने का प्रयत्न करेंगे ताकि उनका माल विदेशों में एक बड़ी मात्रा में दिख सके।",
-    "३. एक स्वच्छ प्रतिस्पर्धा चीजों की गुणवत्ता बढ़ाने में बड़ी सहायक सिद्ध होगी।"
+    "1. The Indian government thought that the time had come when Indian industrialists had become capable of facing competition.",
+    "2. Due to this competition, Indian producers would try to improve their goods so that their goods could be sold in large quantities abroad.",
+    "3. Fair competition would prove very helpful in increasing the quality of goods."
    ]
   },
   {
    "type": "text",
-   "text": "इन बातों को ध्यान में रखते हुए भारतीय सरकार ने 1991 से धीरे आयात पर लगे हुए बहुत से प्रतिबंधों को हटाना शुरू कर दिया। इससे यह लाभ रहा कि भारत में अनेक अंतरराष्ट्रीय कंपनियों ने अपना निवेश करना शुरू कर दिया और भारतीय खरीदार को भी विभिन्न प्रकार का सामान आसानी से और सस्ते दामों में मिलने लगा।"
+   "text": "Keeping these things in mind, the Indian government started removing many restrictions on imports gradually from 1991. The advantage of this was that many international companies started investing in India, and Indian buyers also started getting various goods easily and at cheaper prices."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. विशेष आर्थिक क्षेत्र ऐसे क्षेत्र हैं जहां विश्व स्तरीय सुविधाएं जैसे बिजली, पानी, सड़क परिवहन, मनोरंजन और शैक्षिक सुविधाओं की व्यवस्था की जाती है और करो में भी रियायत दी जाती है। विशेष आर्थिक क्षेत्र की विशेषता है निम्नलिखित हैं:--",
-    "१. ऐसे विशेष आर्थिक क्षेत्रों की स्थापना करने का मुख्य उद्देश्य यह होता है कि अधिक से अधिक बह्हराष्ट्रीय कंपनियों को भारत में निवेश हेतु आकर्षित किया जाए।",
-    "२. ऐसे में जहां देश का उत्पादन बढ़ेगा वहां भारत के व्यापार में भी वृद्धि हो होगी और अनेक लोगों को रोजगार के नए अवसर मिलेंगे तथा बेरोजगारी की समस्या का भी हल निकालने में सहयोग मिलेगा।",
-    "३. उपभोक्ता को विभिन्न प्रकार की नई वस्तुएं सस्ते दामों में उपलब्ध होंगी।",
-    "5. भारत पर वैश्वीकरण के प्रभाव निम्नलिखित हैं:--",
-    "१. भारतीय उपभोक्ता को संचार के क्षेत्र में कम दामों पर दूरभाष के अच्छे उपकरण रंगीन टेलीविजन सेट तथा अनेक प्रकार के बिजली के उपकरण मिलने लगे।",
-    "२. अनेक खाद्य पदार्थों का उत्पादन करने वाली कंपनी हूँ जैसे पेप्सी कोका कोला आदि ने न केवल अनेक पेय पदार्थ उपलब्ध कराने शुरू किये हैं वरण खाद्यपदार्थों के क्षेत्र में भी ऊंचा स्थान बना लिया है। ऐसे में उत्पादकों के साथ उपभोक्ताओं को भी काफी लाभ रहा है।",
-    "३. विश्व के बाजार में भारतीय मालव सेवाओं की भागीदारी भी थोड़ी बहुत बड़ी है अनेक भारतीय कंपनियों को जैसे रैनबैक्सी टाटा मोर्टर्स एशियन पेंट्स शादी को विदेशों में अपना व्यापार बढ़ाने का अवसर प्राप्त हुआ है। यदि हम और प्रयत्न कर के अच्छा माल बनाने लगे तो हमारी प्रगति की रफ्तार और भी बढ़ सकती है।"
+    "4. Special Economic Zones are areas where world-class facilities such as electricity, water, road transport, entertainment, and educational facilities are provided, and concessions are also given in taxes. The features of Special Economic Zones are as follows:",
+    "1. The main objective of establishing such special economic zones is to attract maximum multinational companies to invest in India.",
+    "2. In this way, while the country's production will increase, India's trade will also grow, and many people will get new employment opportunities, helping to solve the problem of unemployment.",
+    "3. Consumers will get various new products at cheaper prices.",
+    "5. The impacts of globalization on India are as follows:",
+    "1. Indian consumers started getting good telephone equipment, color television sets, and various electrical appliances at lower prices in the field of communication.",
+    "2. Food processing companies like Pepsi, Coca-Cola, etc. have not only started providing various beverages but have also made a high place in the field of food products. In this way, along with producers, consumers have also benefited significantly.",
+    "3. The participation of Indian goods and services in the world market has also increased somewhat. Many Indian companies like Ranbaxy, Tata Motors, Asian Paints, etc. have got the opportunity to expand their business abroad. If we make better goods with more effort, the pace of our progress can increase further."
    ]
   },
   {
    "type": "text",
-   "text": ". हमारी विदेशी मुद्रा जो 1991 में केवल 4622 करोड़ रुपये थी वह दो हजार में बढ़कर 154924करोड़ हो गई है।"
+   "text": "4. Our foreign exchange, which was only 4622 crore rupees in 1991, increased to 154924 crore rupees in 2000."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "५. उदारीकरण और वैश्वीकरण की नीति अपनाने के परिणाम स्वरूप हमारे बाजार पूरी तरह से परिवर्तित हो गए हैं अब बड़े मेगा मार्ट जैसे बड़े वस्तु भंडार खुल गए हैं जहाँ एक ही छत के नीचे उपभोक्ता को सभी प्रकार की चीजें मिलने लगी हैं और स्थान सर पर उन्हें धक्के नहीं खाने पड़ते।",
-    "६. वे वैश्वीकरण और उत्पादकों के बीच प्रतिस्पर्धा से उत्पादकों को अपने उत्पादन में सुधार करना पड़ा जिसके प्रेरणा स्वरूप रागों को बहुत लाभ रहा उन्हें चीजें अच्छी और सस्ती मिलने लगी।"
+    "5. As a result of adopting the policy of liberalization and globalization, our markets have completely transformed. Now large merchandise stores like mega marts have opened where consumers can get all types of products under one roof without running around from place to place.",
+    "6. Due to globalization and competition among producers, producers had to improve their production, as a result of which consumers benefited greatly by getting goods that were good and cheap."
    ]
   },
   {
@@ -179,19 +179,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "विदेश व्यापार और"
+     "label": "Foreign trade and"
     },
     {
      "icon": "ic_2",
-     "label": "व्यापार अवरोधक त"
+     "label": "Trade barriers"
     },
     {
      "icon": "ic_3",
-     "label": "विशेष आर्थिक क्ष"
+     "label": "Special Economic Zone"
     },
     {
      "icon": "ic_4",
-     "label": "भारत में वैश्वीक"
+     "label": "Globalization in India"
     }
    ]
   }

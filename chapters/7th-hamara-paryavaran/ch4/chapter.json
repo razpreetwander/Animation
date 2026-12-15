@@ -1,173 +1,173 @@
 {
- "title": "पाठ-4 वायु",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4: Air",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "वायु",
-   "text": "हमारी पृथ्वी ओर से वायु की घनी चादर से घिरी हुई, जिसे वायुमंडल कहते हैं।",
+   "term": "Air",
+   "text": "Our Earth is surrounded by a huge blanket of air called atmosphere.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "वायुमंडल का संघटन",
-   "text": "जिस वायु का उपयोग हम साँस लेने के लिए करते हैं, वास्तव में वह अनेक गैसों का मिश्रण होती है। नाइट्रोजन तथा ऑक्सीजन ऐसी दो गैसों हैं, जिनसे वायुमंडल का बड़ा भाग बना है।",
+   "term": "Composition of the Atmosphere",
+   "text": "The air we take in while breathing is actually a mixture of many gases. Nitrogen and oxygen are two gases which make up the bulk of the atmosphere.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-4 वायु",
+   "caption": "Chapter 4: Air",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. नाइट्रोजन -78% 2. ऑक्सीजन -21% 3. आर्गान – 0.093% 4. कार्बन डाइऑक्साइड 0.03% अन्य सभी 0.04%"
+    "1. Nitrogen – 78%, 2. Oxygen – 21%, 3. Argon – 0.093%, 4. Carbon dioxide – 0.03%, All others – 0.04%"
    ]
   },
   {
    "type": "text",
-   "text": "1..नाइट्रोजन, वायु में सर्वाधिक पाई जाने वाली गैस है। जब हम साँस लेते हैं तब फेफड़ो में कुछ नाइट्रोजन भी ले जाते हैं और फिर उसे बाहर निकाल देते हैं। परंतु पौधों को अपने जीवन के लिए नाइट्रोजन की आवश्यकता होती है।"
+   "text": "1. Nitrogen is the most plentiful gas in the air. When we inhale, we take some amount of nitrogen into our lungs and exhale it. But plants need nitrogen for their survival."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. ऑक्सीजन वायु में प्रचुरता से मिलने वाली दूसरी गैस है। मनुष्य तथा पशु साँस लेने में वायु में ऑक्सजीन प्राप्त करते हैं। हरे पादप, प्रकाश संश्लेषण द्वारा ऑक्सीजन उत्पन्न करते हैं।",
-    "3. कार्बन डाइऑक्साइड अन्य महत्वपूर्ण गैस है। हरे पादप अपने भोजन के रूप में कार्बन डाइऑक्साइड का प्रयोग करते हैं और ऑक्सीजन वापस देते हैं।"
+    "2. Oxygen is the second most plentiful gas in the air. Humans and animals take oxygen from the air as they breathe. Green plants produce oxygen during photosynthesis.",
+    "3. Carbon dioxide is another important gas. Green plants use carbon dioxide to make their food and release oxygen."
    ]
   },
   {
    "type": "text",
-   "text": "मनुष्य और पशु कार्बन डाइऑक्साइड बाहर निकालते हैं। मनुष्यों तथा पशुओं द्वारा बाहर छोड़ी जाने वाली कार्बन डाइऑक्साइड की मात्रा पादपों द्वारा प्रयोग की जाने वाली गैस के बराबर होती है जिससे संतुलन बना रहता है।"
+   "text": "Humans or animals release carbon dioxide. The amount of carbon dioxide released by humans or animals seems to be equal to the amount used by the plants which make a perfect balance."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. आर्गान एक रासायनिक तत्व है / यह एक निष्क्रिय गैस है।कुछ अन्य गैस भी है हीलियम, हाइट्रोजन आदि"
+    "4. Argon is a chemical element; it is an inert gas. Some other gases are also present, such as helium, hydrogen, etc."
    ]
   },
   {
    "type": "def",
-   "term": "वायुमंडल की सरचंना",
-   "text": "हमारा वायुमंडल पाँच परतों में विभाजित है, जो पृथ्वी की सतह से आरंभ होती है ये है – 1.।.क्षोभमंडल:- यह परत वायुमंडल की सबसे महत्वपूर्ण परत है। इसकी औसत ऊँचाई 13 किलोमीटर है। हम इसी मंडल में मौजूद वायु में साँस लेते है। मौसम की लगभग सभी घटनाएँ जैसे – वर्षा, कुहरा, एवं ओलावर्षण इसी परत के अंदर होती है।",
+   "term": "Structure of the Atmosphere",
+   "text": "Our atmosphere is divided into five layers starting from the Earth's surface. These are: 1. Troposphere: This layer is the most important layer of the atmosphere. Its average height is 13 km. The air we breathe exists here. Almost all the weather phenomena like rainfall, fog, and hailstorm occur in this layer.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "2.समतापमंडल:- क्षोभमंडल के ऊपर का भाग समताप मंडल कहलाता है। यह लगभग 50 किलोमीटर की ऊँचाई तक फैला है। यहाँ की परिस्थितियाँ हवाई जहाज़ उड़ाने के लिए आदर्श होती हैं। इसमें ओज़ोन गैस की परत होती है। यह परत सूर्य से आने वाली हानिकारक गैसों से हमारी रक्षा करती है।"
+   "text": "2. Stratosphere: The layer above the troposphere is called the stratosphere. It extends up to a height of about 50 km. The conditions here are ideal for flying aeroplanes. It contains a layer of ozone gas that protects us from the harmful radiation coming from the Sun."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. मध्यमंडल:–यह वायुमंडल की तीसरी परत है। यह समताप मंडल के ठीक ऊपर होती है। यह लगभग 80 किलोमीटर की ऊँचाई तक फैली है। अंतरिक्ष से प्रवेश करने वाले पिंड इस परत में आने पर जल जाते हैं।",
-    "4. बाह्य वायुमंडल:- बाह्य वायुमंडल में बढ़ती ऊँचाई के साथ तापमान अत्यधिक तीव्रता से बढ़ता है। आयन मंडल इस परत का भाग है। यह 80 से 400 किलोमीटर तक फैला है। रेडियो संचार के लिए इस परत का उपयोग होता है। वास्तव में पृथ्वी से प्रसारित रेडियो तरंगें इस परत द्वारा पुन: पृथ्वी पर प्रवतर्तित कर दी जाती है।",
-    "5. बहिर्मडल:- वायुमंडल की सबसे ऊपरी परत को बहिर्मडल के नाम से जाना जाता है। यह वायु की पतली परत होती है। हल्की गैसें जैसे – हीलियम एवं हाइड्रोजन यहीं से अंतरिक्ष में तैरती हैं।"
+    "3. Mesosphere: This is the third layer of the atmosphere and lies just above the stratosphere. It reaches up to roughly 80 km in height. Meteorites entering from space burn up when they reach this layer.",
+    "4. Thermosphere: In the thermosphere, temperature rises very rapidly as altitude increases. The ionosphere forms a part of this layer and spans from 80 to 400 km. This layer helps in radio communication, as radio waves transmitted from the Earth are reflected back to the Earth by it.",
+    "5. Exosphere: The uppermost layer of the atmosphere is known as the exosphere. It has a very thin layer of air. Light gases such as helium and hydrogen float into space from here."
    ]
   },
   {
    "type": "def",
-   "term": "मौसम एवं जलवायु",
-   "text": "मौसम, वायुमंडल की प्रत्येक घंटे तथा दिन-प्रतिदिन की स्थिति होती है। मौसम नाटकीय रूप से दिन-प्रतिदिन बदलता है। जलवायु दीर्घ काल में किसी स्थान का औसत मौसम, उस स्थान की जलवायु बताता है।",
+   "term": "Weather and Climate",
+   "text": "Weather is the hour-to-hour, day-to-day condition of the atmosphere, and it can change dramatically from one day to the next. Climate refers to the average weather condition of a place over a long period of time.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "तापमान:– वायु में मौजूद ताप एवं शीतलता के परिमाण को तापमान कहते हैं। वायुमंडल का तापमान ऋतुओं के अनुसार भी बदलता है।:"
+   "text": "Temperature: The degree of hotness and coldness of the air is known as temperature. The temperature of the atmosphere also changes according to the seasons."
   },
   {
    "type": "def",
-   "term": "आतपन",
-   "text": "सूर्य से आने वाली वह ऊर्जा जिसे पृथ्वी रोक लेती है, आतपन कहलाती है।",
+   "term": "Insolation",
+   "text": "The incoming solar energy intercepted by the Earth is called insolation.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "आतपन ( सूर्यातप ) की मात्रा भूमध्य रेखा से ध्रुवों की ओर घटती है। इसलिए ध्रुव बर्फ़ से ढँके हुए है।"
+   "text": "The amount of insolation decreases from the equator towards the poles. Therefore, the poles remain covered with snow."
   },
   {
    "type": "text",
-   "text": "इसी कारण नगर के भीड़ वाले ऊँचे भवन गर्म वायु को रोक लेते हैं, जिससे नगरों का तापमान बढ़ जाता है।"
+   "text": "For this reason, crowded high-rise buildings in cities trap warm air, which raises the temperature of the cities."
   },
   {
    "type": "text",
-   "text": "गाँवों की अपेक्षा नगरों का तापमान बहुत अधिक होता है।"
+   "text": "Temperatures in cities are much higher than in villages."
   },
   {
    "type": "text",
-   "text": "दिन के समय में ऐसाफेल्ट से बनी सड़के एवं धातु और कंक्रीट से बने भवन गर्म हो जाते हैं।"
+   "text": "During the day, roads made of asphalt and buildings constructed of metal and concrete become heated."
   },
   {
    "type": "text",
-   "text": "रात के समय यह ऊष्मा मुक्त हो जाती है।"
+   "text": "This heat is released during the night."
   },
   {
    "type": "text",
-   "text": "वायु दाब:-पृथ्वी की सतह पर वायु के भार द्वारा लगाया गया दाब, वायु दाब कहलाता है। वायु हमारे शरीर पर उच्च दाब के साथ बल लगाती है। किंतु हम इसका अनुभव नहीं करते यह इसलिए होता है, क्योंकि वायु का दाब हमारे ऊपर सभी दिशाओं से लगाता है, और हमारा शरीर विपरीत बल लगाता है।"
+   "text": "Air Pressure: The pressure exerted by the weight of air on the Earth's surface is called air pressure. Air presses on us with great force, yet we do not feel it because air exerts pressure from all directions and our body exerts an equal counter-pressure."
   },
   {
    "type": "text",
-   "text": "वायुमंडल में ऊपर की और जाने पर वायु पर दाब तेज़ी से गिरने लगता है।"
+   "text": "As we go higher in the atmosphere, air pressure drops rapidly."
   },
   {
    "type": "text",
-   "text": "समुद्र स्तर पर वायु दाब का क्षैतिज विवरण किसी स्थान पर उपस्थित वायु के तप द्वारा प्रभावित होता है।"
+   "text": "At sea level, the horizontal distribution of air pressure is influenced by the temperature of the air at a given place."
   },
   {
    "type": "text",
-   "text": "वायु सदैव उच्च दाब से निम्न दाब क्षेत्र की और गमन करती है।"
+   "text": "Air always moves from areas of high pressure to areas of low pressure."
   },
   {
    "type": "def",
-   "term": "पवन",
-   "text": "उच्च दाब क्षेत्र से निम्न दाब क्षेत्र की ओर वायु की गति को ‘ पवन ‘ कहते हैं। पवन के प्रकार – 1..स्थायी पवनें:- व्यापारिक पश्चिमी एवं पूर्वी पवनें हैं। ये वर्षभर लगातार निश्चित दिशा में चलती हैं।",
+   "term": "Wind",
+   "text": "The movement of air from high-pressure areas to low-pressure areas is called wind. Types of winds – 1. Permanent winds: These include trade winds, westerlies, and easterlies, which blow constantly throughout the year in a particular direction.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. मौसमी पवनें:– ये पवनें विभनन ऋतुओं में अपनी दिशा बदलती रहती है। उदाहरण के लिए -भारत में मानसूनी पवनें। भारत में मानसूनी पवनें।",
-    "3. स्थानीय पवनें:- ये पवनें किसी छोटे क्षेत्र में वर्ष या दिन के किसी विशेष समय में चलती हैं। उदाहरण के लिए -स्थल एवं समुद्री समीर। भारत के उत्तरी क्षेत्र की गर्म एवं शुष्क स्थानीय पवनो को ‘लू ‘ कहते है।"
+    "2. Seasonal winds: These winds change their direction in different seasons, for example, monsoon winds in India.",
+    "3. Local winds: These blow only during a particular period of the day or year in a small area, such as land and sea breezes. The hot and dry local wind of the northern plains of India is called 'loo'."
    ]
   },
   {
    "type": "def",
-   "term": "आर्द्रता",
-   "text": "वायु में किसी भी समय जलवाष्प मात्रा को “आर्द्रता ‘कहते है।",
+   "term": "Humidity",
+   "text": "Moisture present in the air at any time is known as 'humidity'.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जब वायु में जलवाष्प की मात्रा अत्यधिक होती है, तो उसे आर्ट्र कहते है।"
+   "text": "When the air contains a large amount of water vapour, it is called humid."
   },
   {
    "type": "text",
-   "text": "जब वायु में जलवाष्प की मात्रा कम होती है, तो उसे शुष्क कहते है।"
+   "text": "When the amount of water vapour in the air is low, it is called dry."
   },
   {
    "type": "text",
-   "text": "जब जलवाष्प ऊपर उठता है, तो यह ठंडा होना शुरू हो जाता है। जलवाष्प संघनित होकर जल की बूँद बनाते। बादल इन्हीं जल बूँदो का ही एक समूह होता है। जब जल की ये बूँदे इतनी भारी हो जाती हैं कि वायु में तैर न सके,तब ये वर्षण के रूप में नीचे आ जाती हैं।"
+   "text": "As water vapour rises, it begins to cool and condenses into water droplets. Clouds are simply masses of such water droplets. When these droplets become too heavy to remain floating in the air, they fall down as precipitation."
   },
   {
    "type": "def",
-   "term": "वर्षा",
-   "text": "पृथ्वी पर जल के रूप में गिरने वाला वर्षण, वर्षा कहलाता है।",
+   "term": "Rain",
+   "text": "Precipitation that comes down to the Earth in liquid form is called rain.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "ज़्यादातर भौम जल, वर्षा जल से ही प्राप्त होता है।"
+   "text": "Most of the groundwater comes from rainwater."
   },
   {
    "type": "text",
-   "text": "क्रियाविधि आधार पर वर्षा के तीन प्रकार होते है: संवहनी वर्षा, पर्वतीय वर्षा एवं चक्रवाती वर्षा।"
+   "text": "Based on mechanism, there are three types of rainfall: convectional rainfall, orographic rainfall, and cyclonic rainfall."
   },
   {
    "type": "icons",
@@ -175,19 +175,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

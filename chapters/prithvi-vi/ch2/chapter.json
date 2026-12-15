@@ -1,5 +1,5 @@
 {
- "title": "पाठ-2 ग्लोब : अक्षांश और देशांतर",
+ "title": "Chapter-2 Globe: Latitudes and Longitudes",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,66 +8,66 @@
    "blocks": [
     {
      "type": "text",
-     "text": "हमारी पृथ्वी गोलाकार नहीं है। पृथ्वी उत्तर एवं दक्षिण ध्रुवों पर थोड़ी चपटी तथा मध्य में थोड़ी उभरी हुई है। ग्लोब पर देशों , महाद्वीपों तथा महासागरों को उनके आकार में दिखाया जाता है।"
+     "text": "Our Earth is not a sphere. It is slightly flattened at the North and the South Poles and bulges in the middle. On the globe, countries, continents and oceans are shown in their correct size."
     },
     {
      "type": "list",
      "color": "blue",
      "items": [
-      "एक सुई ग्लोब में झुकी हुए अवस्था में स्थित होती है , जिसे अक्ष कहा जाता है।",
-      "ग्लोब पर वे दो बिंदु जिनसे होकर सुई गुजरती है , उत्तर तथा दक्षिण ध्रुव हैं।",
-      "काल्पनिक रेखा जो ग्लोब को दो बराबर भागों में बाँटती है। इसे विषुवत वृत्त कहा जाता है।",
-      "इस रेखा में स्थित आधे भाग को **उत्तरी गोलार्ध** तथा दक्षिण वाले आधे भाग को **दक्षिणी गोलार्ध** कहा जाता है।"
+      "A needle is fixed through the globe in a tilted manner, which is called its axis.",
+      "Two points on the globe through which the needle passes are the North and South Poles.",
+      "An imaginary line divides the globe into two equal parts. This line is known as the equator.",
+      "The northern half along this line is known as the **Northern Hemisphere** and the southern half is known as the **Southern Hemisphere**."
      ]
     }
    ]
   },
   {
    "type": "def",
-   "term": "अक्षांश रेखाएँ :-",
-   "text": "विषुवत वृत्त से ध्रुवो तक स्थित सभी समानांतर वृत्तों को अक्षांश रेखाएँ कहते हैं।",
+   "term": "Parallels of Latitudes :-",
+   "text": "All parallel circles from the equator up to the poles are called parallels of latitudes.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "विषुवत वृत्त शून्य अंश अक्षांश को दर्शाता है। विषुवत वृत्त के उत्तर की सभी समानांतर रेखाओं को उत्तरी अक्षांश कहा जाता है तथा विषुवत वृत्त के दक्षिण स्थित सभी समानांतर रेखाओं को दक्षिणी अक्षांश कहा जाता है।"
+   "text": "The equator represents the zero degree latitude. All parallels north of the equator are called north latitudes and all parallels south of the equator are called south latitudes."
   },
   {
    "type": "heading",
-   "text": "अक्षांश समानांतर रेखाएँ :-",
+   "text": "Parallels of Latitudes :-",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1.उत्तरी गोलार्ध में कर्क रेखा (23”30 उ. )",
-    "2.दक्षिणी गोलार्ध में मकर रेखा (23”30 द.)",
-    "3.विषुवत वृत्त के 66”30 उत्तर में उत्तर ध्रुव वृत्त",
-    "4. विषुवत वृत्त के 66”30 दक्षिण में दक्षिण ध्रुव वृत्त,"
+    "1. Tropic of Cancer (23°30' N) in the Northern Hemisphere",
+    "2. Tropic of Capricorn (23°30' S) in the Southern Hemisphere",
+    "3. Arctic Circle at 66°30' north of the equator",
+    "4. Antarctic Circle at 66°30' south of the equator"
    ]
   },
   {
    "type": "heading",
-   "text": "पृथ्वी के ताप कटिबंध :-",
+   "text": "Heat Zones of the Earth:",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "1.उष्ण ताप कटिबंध :-",
-   "text": "कर्क रेखा एवं मकर रेखा के बीच अक्षांशों पर सूर्य वर्ष में एक बार दोपहर में सिर के ठीक ऊपर होता है। इसलिए इस क्षेत्र में सबसे अधिक ऊष्मा प्राप्त होती है इसे उष्ण ताप कटिबंध कहते है।",
+   "term": "1. Torrid Zone:",
+   "text": "The mid-day sun is exactly overhead at least once a year on all latitudes in between the Tropic of Cancer and the Tropic of Capricorn. This area, therefore, receives the maximum heat and is called the Torrid Zone.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "2.शीतोष्ण कटिबंध :-",
-   "text": "उत्तरी गोलार्ध में कर्क रेखा एवं उत्तर ध्रुव वृत्त तथा दक्षिणी गोलार्ध में मकर रेखा एवं दक्षिण ध्रुव वृत्त के बीच वाले क्षेत्र का तापमान मध्यम रहता है। इसलिए इन्हें ,शीतोष्ण कहा जाता है।",
+   "term": "2. Temperate Zones:",
+   "text": "The areas bounded by the Tropic of Cancer and the Arctic Circle in the Northern Hemisphere, and the Tropic of Capricorn and the Antarctic Circle in the Southern Hemisphere, have moderate temperatures. These are, therefore, called Temperate Zones.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "3 . शीत कटिबंध :-",
-   "text": "उत्तरी गोलार्ध में उत्तरी ध्रुव दक्षिणी गोलार्ध में दक्षिण ध्रुव के बीच के क्षेत्र में ठंड बहुत होती है। क्योंकि , यहाँ सूर्य क्षितिज से ऊपर नहीं आ पाता है। इसलिए ये शीत कटिबंध कहलाते हैं।",
+   "term": "3. Frigid Zones:",
+   "text": "Areas lying between the Arctic Circle and the North Pole in the Northern Hemisphere and the Antarctic Circle and the South Pole in the Southern Hemisphere, are very cold. It is because here the sun does not rise much above the horizon. These are, therefore, called Frigid Zones.",
    "color": "blue"
   },
   {
@@ -82,56 +82,56 @@
    "blocks": [
     {
      "type": "def",
-     "term": "देशांतर :-",
-     "text": "उत्तरी ध्रुव से दक्षिणी ध्रुव को मिलाने वाली कल्पनिक रेखाएँ देशांतर कहलाती है। देशांतर को अंशों में मापा जाता है। प्रत्येक अंश को मिनट को सेकेंड में विभाजित किया जाता है। (अक्षांश (समानांतर) रेखाओं से भिन्न सभी देशांतरीय याम्योत्तरों की लंबाई समान होती है। देशांतर वृत्त 360 डिग्री का होता है।",
+     "term": "Longitude:",
+     "text": "Imaginary lines joining the North Pole to the South Pole are called longitudes. They are measured in degrees. Each degree is further divided into minutes, and minutes into seconds. Unlike parallels of latitude, all meridians of longitude are of equal length. The circle of longitude is 360 degrees.",
      "color": "purple"
     },
     {
      "type": "def",
-     "term": "याम्योत्तर :-",
-     "text": "इलैंड के ग्रीनविच शहर से होकर गुजरने वाली रेखा को मध्याह्न रेखा कहते हैं। जहाँ ब्रिटिश राजकीय वेधशाला स्थित से गुजरने वाली याम्योत्तर को प्रमुख याम्योत्तर कहते हैं।",
+     "term": "Meridian:",
+     "text": "The line passing through Greenwich in England is called the meridian. The meridian which passes through Greenwich, where the British Royal Observatory is located, is called the Prime Meridian.",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "purple",
      "items": [
-      "इसका मन 0 देशांतर है तथा यहाँ से हम पृथ्वी को दो समान भागों 180 पूर्वी गोलार्ध एवं 180 पश्चिम गोलार्ध में विभक्त करती है।",
-      "मुख्य मध्याह्न रेखा विभिन्न देशों में समय निर्धारित करती है।180 अक्षांश पर स्थित अंतर्राष्ट्रीय तिथि रेखा कहते हैं।",
-      "यह एक ऐसी काल्पनिक रेखा है जहाँ एक दिन से तारीख बदल जाती हैऔर पूर्वी देश पश्चिम देश से एक दिन या कुछ घण्टे आगे चलते हैं।"
+      "Its value is 0° longitude and from it we count 180° eastward as well as 180° westward, dividing the earth into two equal halves, the Eastern Hemisphere and the Western Hemisphere.",
+      "The Prime Meridian determines time in different countries. The imaginary line located at 180° longitude is called the International Date Line.",
+      "It is an imaginary line where the date changes from one day to the next, and eastern countries are a day or several hours ahead of western countries."
      ]
     }
    ]
   },
   {
    "type": "def",
-   "term": "मानक समय :-",
-   "text": "समय को मापने का सबसे अच्छा साधन पृथ्वी , चंद्रमा एवं ग्रहों की गति है।",
+   "term": "Standard Time:",
+   "text": "The best means of measuring time is by the movement of the earth, the moon and the planets.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "सूर्योदय एवं सूर्यास्त प्रतिदिन होता है। अतः स्वाभाविक ही है की यह पुरे विश्व में समय निर्धारण का सबसे अच्छा साधन है।",
-    "पृथ्वी पश्चिम से पूर्व को ओर चक्कर लगाती है , अतः वे स्थान जो ग्रीनविच के पूर्व में हैं , उनका समय ग्रीनविच समय से आगे होगा तथा जो पश्चिम में हैं , उनका समय पीछे होगा।",
-    "समय के अंतर की गणना निम्नलिखित विधि से की जा सकती है। पृथ्वी लगभग 24 घंटे में अपने अक्ष पर 360 घूम जाती है , अर्थात वह 1 घंटे में 15 डिग्री एवं 4 मिनट में 4 डिग्री घूमती है।",
-    "इस प्रकार समय जब ग्रीनविच में दोपहर के 12 बजते हैं , तब ग्रीनविच के समय से पूर्व में 1 बजा होगा (1 घंटे में 15 डिग्री ) आगे होगा और पश्चिम 11 बजे होंगे (1 घंटे में 15 डिग्री ) पीछे होगा"
+    "The sun regularly rises and sets every day, and naturally, it is the best time-keeper throughout the world.",
+    "As the earth rotates from west to east, those places east of Greenwich will be ahead of Greenwich time and those to the west will be behind it.",
+    "The rate of difference can be calculated as follows. The earth rotates 360° in about 24 hours, which means 15° an hour or 1° in four minutes.",
+    "Thus, when it is 12 noon at Greenwich, the time at 15° east of Greenwich will be 1 hour ahead of Greenwich time, which means 1 p.m., and at 15° west of Greenwich, it will be behind Greenwich time by one hour, i.e., it will be 11:00 a.m."
    ]
   },
   {
    "type": "def",
-   "term": "भारत का मानक समय :-",
-   "text": "भारत में 82”30 पूर्व को मानक याम्योत्तर माना गया है। इस याम्योत्तर के स्थानीय समय को पुरे देश का मानक समय माना जाता है। इसे भरतीय मानक समय के नाम से जाना जाता है।",
+   "term": "Indian Standard Time:",
+   "text": "In India, the longitude of 82°30' E is treated as the standard meridian. The local time at this meridian is taken as the standard time for the whole country. It is known as the Indian Standard Time.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "भारत ग्रीनविच के 82”30 पूर्व में स्थित है तथा यहाँ का समय ग्रीनविच समय से 5 घंटा 30 मिनट आगे है। इसलिए जब लंदन में दोपहर के 2 बजे होंगे , तब भारत में शाम के 7:30 बजे होंगे।"
+   "text": "India located east of Greenwich at 82°30' E is 5 hours and 30 minutes ahead of Greenwich Mean Time. So it will be 7:30 p.m. in India when it is 2:00 p.m. noon in London."
   },
   {
    "type": "text",
-   "text": "पृथ्वी को एक-एक घंटे वाले 24 समय क्षेत्रों में बाँटा गया है। इस प्रकार प्रत्येक समय-क्षेत्र 15 डिग्री देशांतर तक के क्षेत्र को घेरता है।पीछे – पश्चिम में 12 मानक समय (15 डिग्री X 12 मानक समय =180 ) आगे + पूर्व में 12 मानक समय (15 डिग्री X 12 मानक समय =180 ) पृथ्वी अपने 24 घंटे में अपने अक्ष पर 360 घूम जाती है"
+   "text": "The earth has been divided into twenty-four time zones of one hour each. Each zone thus covers 15° of longitude. Behind (-): 12 time zones in the west (15° × 12 time zones = 180°); Ahead (+): 12 time zones in the east (15° × 12 time zones = 180°). The earth rotates 360° on its axis in 24 hours."
   },
   {
    "type": "figure",
@@ -146,19 +146,19 @@
    "items": [
     {
      "icon": "globe_axis",
-     "label": "ग्लोब व अक्ष"
+     "label": "Globe and Axis"
     },
     {
      "icon": "torrid_sun",
-     "label": "ताप कटिबंध"
+     "label": "Heat Zones"
     },
     {
      "icon": "prime_meridian",
-     "label": "प्रमुख याम्योत्तर"
+     "label": "Prime Meridian"
     },
     {
      "icon": "ist_clock",
-     "label": "भारतीय मानक समय"
+     "label": "Indian Standard Time"
     }
    ]
   }

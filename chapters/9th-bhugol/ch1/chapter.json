@@ -1,373 +1,373 @@
 {
- "title": "पाठ 1. भारत - आकार और स्थिति अध्याय-समी क्षा:",
- "subtitle": "SAMKALIN BHARAT I · GRADE 9 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1. India – Size and Location | Chapter Review:",
+ "subtitle": "CONTEMPORARY INDIA I (GEOGRAPHY) · GRADE 9 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "भारत उतरी गोलार्ध में स्थित है | इसका मुख्य भाग 8°4' उत्तर से 37°6' उत्तर अक्षांश तथा 68°7' पूर्व से 97°25' पूर्व देशांतर तक है | कर्क रेखा 23°30' उत्तर में देश को लगभग दो भागों में बाँटती है | मुख्य भू-भाग के दक्षिण-पूर्व में, अंडमान और निकोबार द्वीप समूह बंगाल की खाड़ी में तथा दक्षिण-पश्चित में लक्षद्वीप द्वीप समूह अरब सागर में स्थित हैं | भारतीय संघ राज्य का सबसे दक्षिणी बिंदु, जो इंदिरा बिंदु कहा जाता था."
+   "text": "India lies in the Northern Hemisphere. The main land extends between latitudes 8°4' N and 37°6' N and longitudes 68°7' E and 97°25' E. The Tropic of Cancer (23°30' N) divides the country into almost two equal parts. To the southeast and southwest of the mainland, lie the Andaman and Nicobar islands in the Bay of Bengal and the Lakshadweep islands in the Arabian Sea respectively. The southernmost point of the Indian Union—'Indira Point'"
   },
   {
    "type": "text",
-   "text": "सन 2004 में सुनामी लहरों के कारण समुद्र में जल मग्र हो गया | भारत के का कुल क्षेत्रफल लगभग 32.8 लाख वर्ग कि.मी.मी. है | भारत का क्षेत्रफल विश्व के कुल भौगोलिक क्षेत्रफल का 2.4 प्रतिशत है | भारत की स्थल सीमा रेखा लगभग 15,200 कि.मी.मी. और समुंद्री तट रेखा अंडमान और निकोबार द्वीप समूह तथा लक्षद्वीप समूह के साथ 7,516.6 कि.मी.मी."
+   "text": "got submerged under the sea water in 2004 during the Tsunami. The land mass of India has an area of 3.28 million square km. India's total area accounts for about 2.4 per cent of the total geographical area of the world. India has a land boundary of about 15,200 km and the total length of the coastline of the mainland, including Andaman and Nicobar and Lakshadweep, is 7,516.6 km."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 1. भारत - आकार और स्थिति अध्याय-समी क्षा:",
+   "caption": "Chapter 1. India – Size and Location | Chapter Review:",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "है| गुजरात से अरुणाचल प्रदेश के स्थानीय समय में दो घंटे का अंतर है अतः 82०30० पूर्व देशांतर रेखा को भारत कि मानक याम्योत्तर माना गया है जो कि उत्तर प्रदेश में मिर्जापुर से गुजरती है | सन 1869 में स्वेज नहर के खुलने से भारत और यूरोप के बीच दूरी 7,000 कि.मी.मी. कम हो गई है | सन 1947 से पूर्व भारत में दो प्रकार के राज्य थे प्रान्त और रियासत | भारत और श्रीलंका के बीच में छोटा समुत्रूदी रास्ता पाक जलसन्धि तथा मन्नार कि खाड़ी है |"
+   "text": "From Gujarat to Arunachal Pradesh, there is a time lag of two hours. Hence, time along the Standard Meridian of India (82°30' E) passing through Mirzapur (in Uttar Pradesh) is taken as the standard time for the whole country. Since the opening of the Suez Canal in 1869, India's distance from Europe has been reduced by 7,000 km. Before 1947, there were two types of states in India — the provinces and the Princely states. Sri Lanka is separated from India by a narrow channel of sea formed by the Palk Strait and the Gulf of Mannar."
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न-- भारत के भूभाग का कितना क्षेत्रफल है?"
+   "text": "Q. What is the area of India's landmass?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 32.8 लाख वर्ग किमी |"
+   "text": "Ans. 3.28 million sq. km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: क्षेत्रफल की दृष्टि से भारत का विश्व ने कौन सा स्थान है?"
+   "text": "Q. What is India's rank in the world in terms of area?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत का सातवाँ स्थान |"
+   "text": "Ans. India is the seventh largest country."
   },
   {
    "type": "text",
-   "text": "प्रश्न: उन देशों के नाम लिखो जो क्षेत्रफल में भारत से बड़े है?"
+   "text": "Q. Name the countries which are larger than India in area."
   },
   {
    "type": "text",
-   "text": "उत्तर: रूस, कनाडा, अमेंरीका, चीन, ब्राज़ील, ऑस्ट्रेलिया |"
+   "text": "Ans. Russia, Canada, USA, China, Brazil, Australia."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत में कितने राज्य तथा कितने केन्द्रशासित क्षेत्र है?"
+   "text": "Q. How many states and Union Territories are there in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत में 29 राज्य तथा 7 केन्द्रशासित क्षेत्र है |"
+   "text": "Ans. There are 29 states and 7 Union Territories in India."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत का सबसे पूर्वी देशातंर है?"
+   "text": "Q. What is the easternmost longitude of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 97.25 पूर्वी |"
+   "text": "Ans. 97°25' E."
   },
   {
    "type": "def",
-   "term": "प्रझ",
-   "text": "अरब सागर तथा बंगाल की खाडी में स्तिथ द्वीप समूह का नाम लिखा | दक्षिण में कौन में द्वीपीय देश हमारे पड़ोसे है?",
+   "term": "Q.",
+   "text": "Name the island groups of India lying in the Arabian Sea and the Bay of Bengal. Which island countries are our southern neighbours?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: अरब सागर तथा बंगाल की खाडी में स्तिथ द्वीप समूह का नाम है: अंदमान तथा निकोबार, द्वीप समूह | श्रीलंका तथा मालद्वीप दक्षिण इ हमारे पड़ोसी देश है |"
+   "text": "Ans. The island groups lying in the Arabian Sea and the Bay of Bengal are Lakshadweep and Andaman and Nicobar Islands respectively. Sri Lanka and Maldives are our southern island neighbours."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत का सबसे उतरी अक्षांश कौन सा है?"
+   "text": "Q. What is the northernmost latitude of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 37.6 |"
+   "text": "Ans. 37°6' N."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के उतर पश्चिम, उतर तथा उतर पूर्वी सीमा पर कौन सा पर्वत स्थित है?"
+   "text": "Q. Which mountains bound India in the northwest, north and northeast?"
   },
   {
    "type": "text",
-   "text": "उत्तर: नवीनतम वलिम पर्वत |"
+   "text": "Ans. The young fold mountains."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सन 1869 में स्वेज नहर के खुलने से भारत और यूरोप हे बीच के दुरी कितनी कम हो गई है?"
+   "text": "Q. By how much has the distance between India and Europe been reduced since the opening of the Suez Canal in 1869?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 7000 किमी |"
+   "text": "Ans. 7,000 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत और श्रीलंका को अलग करने वाली जलसंधि कौन सी है?"
+   "text": "Q. Which strait separates India and Sri Lanka?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पाक जलसंधि |"
+   "text": "Ans. Palk Strait."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के सात केन्द्रशासित क्षेत्र कौन से है?"
+   "text": "Q. Which are the seven Union Territories of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चंडीगढ़, दिल्‍ली, दीव और दमन, दादरा एंव नगर हवेली, पोंडिचेरी, लक्षद्वीप, अंडमान तथा निकोबार द्वीप समूह |"
+   "text": "Ans. Chandigarh, Delhi, Daman and Diu, Dadra and Nagar Haveli, Puducherry, Lakshadweep, Andaman and Nicobar Islands."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत की सबसे लम्बी तट रेखा वाला राज्य कौन सा है?"
+   "text": "Q. Which state has the longest coastline in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: गुजरात"
+   "text": "Ans. Gujarat."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत कौन से गोलाद्ध में स्थित है?"
+   "text": "Q. In which hemisphere does India lie?"
   },
   {
    "type": "text",
-   "text": "उत्तर: उतरी गोलाद्ध |"
+   "text": "Ans. Northern Hemisphere."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत का क्षेत्रफल विश्व के कुल भौगोलिक का कितना प्रतिशत है?"
+   "text": "Q. What percentage of the total geographical area of the world does India's area account for?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2.4 प्रतिशत |"
+   "text": "Ans. 2.4 per cent."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सुनामी 2004 का प्रमुख परिणाम क्या रहा?"
+   "text": "Q. What was the major consequence of the 2004 Tsunami?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत संध राज्य का सबसे दक्षिणी बिंदु जो इंदिरा बिदु खा जाता था, सन 2004 का सुनामी लहरों के कारण समुंद्र में जलमग्र हो गया |"
+   "text": "Ans. The southernmost point of the Indian Union, known as Indira Point, got submerged under the sea water in 2004 during the Tsunami."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत कि तटरेखा लगभग कितनी लम्बी है?"
+   "text": "Q. What is the approximate length of India's coastline?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 7517 किमी |"
+   "text": "Ans. 7,517 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: गुजरात से अरुणाचल प्रदेश के स्थानीय समय में कितने घंटो का अंतर है?"
+   "text": "Q. What is the time lag between Gujarat and Arunachal Pradesh?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2 घंटो |"
+   "text": "Ans. 2 hours."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के दो अंतिम अक्षांश देशांतर के बीच मापी गई दुरी क्या है?"
+   "text": "Q. What is the distance measured between the two extreme longitudes of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2933"
+   "text": "Ans. 2,933 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के दो अंतिम अक्षांश बिन्दुओ के बीच किमी में मापी गई दुरी क्या है?"
+   "text": "Q. What is the distance in km measured between the two extreme latitudinal points of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 3214 किमी |"
+   "text": "Ans. 3,214 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सन 1947 से पूर्व भारत में कौन से दो प्रकार के राज्य थे?"
+   "text": "Q. Before 1947, which two types of states existed in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सन 1947 से पूर्व भारत में निम्नलिखित दो प्रकार के थे:"
+   "text": "Ans. Before 1947, there were two types of states in India:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. प्रात",
-    "2. रिसायत"
+    "1. Provinces",
+    "2. Princely states"
    ]
   },
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न-- भारत के भूभाग का कितना क्षेत्रफल है?"
+   "text": "Q. What is the area of India's landmass?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 32.8 लाख वर्ग किमी |"
+   "text": "Ans. 3.28 million sq. km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: क्षेत्रफल की दृष्टि से भारत का विश्व ने कौन सा स्थान है?"
+   "text": "Q. What is India's rank in the world in terms of area?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत का सातवाँ स्थान |"
+   "text": "Ans. India is the seventh largest country."
   },
   {
    "type": "text",
-   "text": "प्रश्न: उन देशों के नाम लिखो जो क्षेत्रफल में भारत से बड़े है?"
+   "text": "Q. Name the countries which are larger than India in area."
   },
   {
    "type": "text",
-   "text": "उत्तर: रूस, कनाडा, अमेंरीका, चीन, ब्राज़ील, ऑस्ट्रेलिया |"
+   "text": "Ans. Russia, Canada, USA, China, Brazil, Australia."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत में कितने राज्य तथा कितने केन्द्रशासित क्षेत्र है?"
+   "text": "Q. How many states and Union Territories are there in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत में 29 राज्य तथा 7 केन्द्रशासित क्षेत्र है |"
+   "text": "Ans. There are 29 states and 7 Union Territories in India."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत का सबसे पूर्वी देशातंर है?"
+   "text": "Q. What is the easternmost longitude of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 97.25 पूर्वी |"
+   "text": "Ans. 97°25' E."
   },
   {
    "type": "text",
-   "text": "प्रश्न: अरब सागर तथा बंगाल की खाडी में स्तिथ द्वीप समूह का नाम लिखा | दक्षिण में कौन में ट्वीपीय देश हमारे पड़ोसे है?"
+   "text": "Q. Name the island groups lying in the Arabian Sea and the Bay of Bengal. Which island countries are our southern neighbours?"
   },
   {
    "type": "text",
-   "text": "उत्तर: अरब सागर तथा बंगाल की खाडी में स्तिथ द्वीप समूह का नाम है: अंदमान तथा निकोबार, द्वीप समूह | श्रीलंका तथा मालद्वीप दक्षिण इ हमारे पड़ोसी देश है |"
+   "text": "Ans. The island groups lying in the Arabian Sea and the Bay of Bengal are Lakshadweep and Andaman and Nicobar Islands respectively. Sri Lanka and Maldives are our southern island neighbours."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत का सबसे उतरी अक्षांश कौन सा है?"
+   "text": "Q. What is the northernmost latitude of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 37.6 |"
+   "text": "Ans. 37°6' N."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के उतर पश्चिम, उतर तथा उतर पूर्वी सीमा पर कौन सा पर्वत स्थित है?"
+   "text": "Q. Which mountains bound India in the northwest, north and northeast?"
   },
   {
    "type": "text",
-   "text": "उत्तर: नवीनतम वलिम पर्वत |"
+   "text": "Ans. The young fold mountains."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सन 1869 में स्वेज नहर के खुलने से भारत और यूरोप हे बीच के दुरी कितनी कम हो गई है?"
+   "text": "Q. By how much has the distance between India and Europe been reduced since the opening of the Suez Canal in 1869?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 7000 किमी |"
+   "text": "Ans. 7,000 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत और श्रीलंका को अलग करने वाली जलसंधि कौन सी है?"
+   "text": "Q. Which strait separates India and Sri Lanka?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पाक जलसंधि |"
+   "text": "Ans. Palk Strait."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के सात केन्द्रशासित क्षेत्र कौन से है?"
+   "text": "Q. Which are the seven Union Territories of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चंडीगढ़, दिल्‍ली, दीव और दमन, दादरा एंव नगर हवेली, पोंडिचेरी, लक्षद्वीप, अंडमान तथा निकोबार द्वीप समूह |"
+   "text": "Ans. Chandigarh, Delhi, Daman and Diu, Dadra and Nagar Haveli, Puducherry, Lakshadweep, Andaman and Nicobar Islands."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत की सबसे लम्बी तट रेखा वाला राज्य कौन सा है?"
+   "text": "Q. Which state has the longest coastline in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: गुजरात"
+   "text": "Ans. Gujarat."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत कौन से गोलाद्ध में स्थित है?"
+   "text": "Q. In which hemisphere does India lie?"
   },
   {
    "type": "text",
-   "text": "उत्तर: उतरी गोलाद्ध |"
+   "text": "Ans. Northern Hemisphere."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत का क्षेत्रफल विश्व के कुल भौगोलिक का कितना प्रतिशत है?"
+   "text": "Q. What percentage of the total geographical area of the world does India's area account for?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2.4 प्रतिशत |"
+   "text": "Ans. 2.4 per cent."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सुनामी 2004 का प्रमुख परिणाम क्या रहा?"
+   "text": "Q. What was the major consequence of the 2004 Tsunami?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत संध राज्य का सबसे दक्षिणी बिंदु जो इंदिरा बिदु खा जाता था, सन 2004 का सुनामी लहरों के कारण समुंद्र में जलमग्र हो गया |"
+   "text": "Ans. The southernmost point of the Indian Union, known as Indira Point, got submerged under the sea water in 2004 during the Tsunami."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत कि तटरेखा लगभग कितनी लम्बी है?"
+   "text": "Q. What is the approximate length of India's coastline?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 7517 किमी |"
+   "text": "Ans. 7,517 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: गुजरात से अरुणाचल प्रदेश के स्थानीय समय में कितने घंटो का अंतर है?"
+   "text": "Q. What is the time lag between Gujarat and Arunachal Pradesh?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2 घंटो |"
+   "text": "Ans. 2 hours."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के दो अंतिम अक्षांश देशांतर के बीच मापी गई दुरी क्या है?"
+   "text": "Q. What is the distance measured between the two extreme longitudes of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2933"
+   "text": "Ans. 2,933 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के दो अंतिम अक्षांश बिन्दुओ के बीच किमी में मापी गई दुरी कया है?"
+   "text": "Q. What is the distance in km measured between the two extreme latitudinal points of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 3214 किमी |"
+   "text": "Ans. 3,214 km."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सन 1947 से पूर्व भारत में कौन से दो प्रकार के राज्य थे?"
+   "text": "Q. Before 1947, which two types of states existed in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सन 1947 से पूर्व भारत में निम्नलिखित दो प्रकार के थे:"
+   "text": "Ans. Before 1947, there were two types of states in India:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रात",
-    "2. रिसायत"
+    "1. Provinces",
+    "2. Princely states"
    ]
   },
   {
@@ -376,19 +376,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_2",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_4",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     }
    ]
   }

@@ -1,22 +1,22 @@
 {
- "title": "पाठ 4. द्विघात समीकरण",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4. Quadratic Equations",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 4.1",
+   "text": "Exercise 4.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. जाँच कीजिए कि क्या निम्न द्विघात समीकरण है:"
+   "text": "Q1. Check whether the following are quadratic equations:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 4. द्विघात समीकरण",
+   "caption": "Chapter 4. Quadratic Equations",
    "color": "green"
   },
   {
@@ -28,7 +28,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -48,16 +48,16 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त करने पर"
+   "text": "On expressing in the form ax² + bx + c = 0"
   },
   {
    "type": "text",
-   "text": "a = 1, b = 0 और c = 7 प्राप्त होता है"
+   "text": "we get a = 1, b = 0 and c = 7"
   },
   {
    "type": "def",
-   "term": "चूँकि a ≠ 0 है, अत",
-   "text": "यह दूविघात समीकरण है |",
+   "term": "Since a ≠ 0, therefore",
+   "text": "This is a quadratic equation.",
    "color": "green"
   },
   {
@@ -69,7 +69,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -85,16 +85,16 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त करने पर"
+   "text": "On expressing in the form ax² + bx + c = 0"
   },
   {
    "type": "text",
-   "text": "a = 1, b = - 4 और c = 6 प्राप्त होता है"
+   "text": "we get a = 1, b = -4 and c = 6"
   },
   {
    "type": "def",
-   "term": "चूँकि a ≠ 0 है, अत",
-   "text": "यह दुविघात समीकरण है |",
+   "term": "Since a ≠ 0, therefore",
+   "text": "This is a quadratic equation.",
    "color": "purple"
   },
   {
@@ -106,7 +106,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (x - 2) (x + 1) = ( x - 1) (x + 3)"
+   "text": "Solution: (x - 2)(x + 1) = (x - 1)(x + 3)"
   },
   {
    "type": "text",
@@ -122,11 +122,11 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त नहीं किया जा सकता है |"
+   "text": "It cannot be expressed in the form ax² + bx + c = 0."
   },
   {
    "type": "text",
-   "text": ". यह दविघात समीकरण नहीं है |"
+   "text": "It is not a quadratic equation."
   },
   {
    "type": "list",
@@ -137,7 +137,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (x - 3) (2x +1) = x( x + 5)"
+   "text": "Solution: (x - 3)(2x + 1) = x(x + 5)"
   },
   {
    "type": "text",
@@ -157,16 +157,16 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त करने पर"
+   "text": "On expressing in the form ax² + bx + c = 0"
   },
   {
    "type": "text",
-   "text": "a = 1, b = - 10 और c = - 3 प्राप्त होता है"
+   "text": "we get a = 1, b = -10 and c = -3"
   },
   {
    "type": "def",
-   "term": "चूँकि a ≠ 0 है, अत",
-   "text": "यह दुविघात समीकरण है |",
+   "term": "Since a ≠ 0, therefore",
+   "text": "This is a quadratic equation.",
    "color": "red"
   },
   {
@@ -178,7 +178,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (2x - 1) 2(x - 3 ) = (x + 5) (x - 1)"
+   "text": "Solution: (2x - 1) 2(x - 3) = (x + 5)(x - 1)"
   },
   {
    "type": "text",
@@ -202,16 +202,16 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त करने पर"
+   "text": "On expressing in the form ax² + bx + c = 0"
   },
   {
    "type": "text",
-   "text": "a = 3, b = - 18 और c = 11 प्राप्त होता है"
+   "text": "we get a = 3, b = -18 and c = 11"
   },
   {
    "type": "def",
-   "term": "चूँकि a ≠ 0 है, अत",
-   "text": "यह दूविघात समीकरण है |",
+   "term": "Since a ≠ 0, therefore",
+   "text": "This is a quadratic equation.",
    "color": "red"
   },
   {
@@ -223,7 +223,7 @@
   },
   {
    "type": "text",
-   "text": "हल: x² + 3x + 1 = (x - 2)²"
+   "text": "Solution: x² + 3x + 1 = (x - 2)²"
   },
   {
    "type": "text",
@@ -239,11 +239,11 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त नहीं किया जा सकता है |"
+   "text": "It cannot be expressed in the form ax² + bx + c = 0."
   },
   {
    "type": "text",
-   "text": ". यह दविघात समीकरण नहीं है |"
+   "text": "It is not a quadratic equation."
   },
   {
    "type": "list",
@@ -254,7 +254,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (x + 2)³ = 2x( x² - 1)"
+   "text": "Solution: (x + 2)³ = 2x(x² - 1)"
   },
   {
    "type": "text",
@@ -270,11 +270,11 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त नहीं किया जा सकता है |"
+   "text": "It cannot be expressed in the form ax² + bx + c = 0."
   },
   {
    "type": "text",
-   "text": ". यह दविघात समीकरण नहीं है |"
+   "text": "It is not a quadratic equation."
   },
   {
    "type": "list",
@@ -285,7 +285,7 @@
   },
   {
    "type": "text",
-   "text": "हल: x³ - 4x²- x + 1 = (x - 2 )³"
+   "text": "Solution: x³ - 4x² - x + 1 = (x - 2)³"
   },
   {
    "type": "text",
@@ -301,52 +301,52 @@
   },
   {
    "type": "text",
-   "text": "ax² + bx + c = 0 के रूप में व्यक्त करने पर"
+   "text": "On expressing in the form ax² + bx + c = 0"
   },
   {
    "type": "text",
-   "text": "a = 2, b = - 13 और c = 1 प्राप्त होता है"
+   "text": "we get a = 2, b = -13 and c = 1"
   },
   {
    "type": "def",
-   "term": "चूँकि a ≠ 0 है, अत",
-   "text": "यह दुविघात समीकरण है |",
+   "term": "Since a ≠ 0, therefore",
+   "text": "This is a quadratic equation.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. निम्न स्थितियों को द्विघात समीकरणों के रूप में निरुपित कीजिए:"
+   "text": "Q2. Represent the following situations in the form of quadratic equations:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) एक आयताकार भूखंड का क्षेत्रफल 528 m² है | क्षेत्र की लंबाई (मीटरों में) चौड़ाई के दुगुने से एक अधिक है | हमें भूखंड"
+    "(i) The area of a rectangular plot is 528 m². The length of the plot (in metres) is one more than twice its breadth. We need to find the"
    ]
   },
   {
    "type": "text",
-   "text": "की लंबाई और चौड़ाई ज्ञात करनी है |"
+   "text": "length and breadth of the plot."
   },
   {
    "type": "text",
-   "text": "हल: एक आयताकार भूखंड का क्षेत्रफल = 528 m²"
+   "text": "Solution: Area of the rectangular plot = 528 m²"
   },
   {
    "type": "text",
-   "text": "माना आयताकार भूखंड की चौड़ाई = x m"
+   "text": "Let the breadth of the rectangular plot = x m"
   },
   {
    "type": "text",
-   "text": "आयताकार भूखंड की लंबाई = 2x + 1 m"
+   "text": "Length of the rectangular plot = (2x + 1) m"
   },
   {
    "type": "text",
-   "text": "आयताकार भूखंड का क्षेत्रफल = 528 m²"
+   "text": "Area of the rectangular plot = 528 m²"
   },
   {
    "type": "text",
-   "text": "लंबाई x चौड़ाई = 528"
+   "text": "Length × Breadth = 528"
   },
   {
    "type": "text",
@@ -374,19 +374,19 @@
   },
   {
    "type": "text",
-   "text": "2x + 33 = 0 तथा x - 16 = 0"
+   "text": "2x + 33 = 0 and x - 16 = 0"
   },
   {
    "type": "text",
-   "text": "2x = - 33 तथा x = 16"
+   "text": "2x = -33 and x = 16"
   },
   {
    "type": "text",
-   "text": "x = - 33/2 तथा x = 16 चूँकि"
+   "text": "x = -33/2 and x = 16, since"
   },
   {
    "type": "text",
-   "text": "आयताकार भूखंड की चौड़ाई = X m"
+   "text": "Breadth of the rectangular plot = x m"
   },
   {
    "type": "text",
@@ -394,7 +394,7 @@
   },
   {
    "type": "text",
-   "text": "आयताकार भूखंड की लंबाई = 2X+ 1 m"
+   "text": "Length of the rectangular plot = (2x + 1) m"
   },
   {
    "type": "text",
@@ -412,28 +412,28 @@
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) दो क्रमागत धनात्मक पूर्णाकों का गुणनफल 306 है | हमें पूर्णाकों को ज्ञात करना है |"
+    "(ii) The product of two consecutive positive integers is 306. We need to find the integers."
    ]
   },
   {
    "type": "text",
-   "text": "हल: दो क्रमागत धनात्मक पूर्णाकों का गुणनफल = 306"
+   "text": "Solution: Product of two consecutive positive integers = 306"
   },
   {
    "type": "text",
-   "text": "माना पहला धनात्मक पूर्णाक = x"
+   "text": "Let the first positive integer = x"
   },
   {
    "type": "text",
-   "text": "दूसरा धनात्मक पूर्णाक = x + 1"
+   "text": "Second positive integer = x + 1"
   },
   {
    "type": "text",
-   "text": "दो क्रमागत धनात्मक पूर्णाकों का गुणनफल = 306"
+   "text": "Product of two consecutive positive integers = 306"
   },
   {
    "type": "text",
-   "text": "पहला धनात्मक पूर्णाक x दूसरा धनात्मक पूर्णाक = 306"
+   "text": "First positive integer × Second positive integer = 306"
   },
   {
    "type": "text",
@@ -461,15 +461,15 @@
   },
   {
    "type": "text",
-   "text": "x + 18 = 0 तथा x - 17 = 0"
+   "text": "x + 18 = 0 and x - 17 = 0"
   },
   {
    "type": "text",
-   "text": "x = - 18 तथा x = 17 चूँकि"
+   "text": "x = -18 and x = 17, since"
   },
   {
    "type": "text",
-   "text": "पहला धनात्मक पूर्णाक = x"
+   "text": "First positive integer = x"
   },
   {
    "type": "text",
@@ -477,7 +477,7 @@
   },
   {
    "type": "text",
-   "text": "दूसरा धनात्मक पूर्णाक = x + 1"
+   "text": "Second positive integer = x + 1"
   },
   {
    "type": "text",
@@ -491,28 +491,28 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(iii) रोहन की माँ उससे 26 वर्ष बड़ी है |उनकी आयु (वर्षों में) का गुणनफल अब से तीन वर्ष पश्चात्‌ 360 हो जाएगी| हमें"
+    "(iii) Rohan's mother is 26 years older than him. The product of their ages (in years) 3 years from now will be 360. We"
    ]
   },
   {
    "type": "text",
-   "text": "रोहन की वर्तमान आयु ज्ञात करणी है |"
+   "text": "need to find Rohan's present age."
   },
   {
    "type": "text",
-   "text": "हल: माना रोहन की वर्तमान आयु = x"
+   "text": "Solution: Let Rohan's present age = x"
   },
   {
    "type": "text",
-   "text": "रोहन की माँ की आयु = x + 26"
+   "text": "Rohan's mother's age = x + 26"
   },
   {
    "type": "text",
-   "text": "तीन वर्ष पश्चात रोहन की आयु = x + 3"
+   "text": "After 3 years, Rohan's age = x + 3"
   },
   {
    "type": "text",
-   "text": "तीन वर्ष पश्चात रोहन की माँ की आयु = x + 26 + 3"
+   "text": "After 3 years, Rohan's mother's age = x + 26 + 3"
   },
   {
    "type": "text",
@@ -520,7 +520,7 @@
   },
   {
    "type": "text",
-   "text": "दोनो की आयु का गुणनफल = 306"
+   "text": "Product of their ages = 360"
   },
   {
    "type": "text",
@@ -560,19 +560,19 @@
   },
   {
    "type": "text",
-   "text": "x + 39 = 0 तथा x - 7 = 0"
+   "text": "x + 39 = 0 and x - 7 = 0"
   },
   {
    "type": "text",
-   "text": "x = - 39 तथा x = 7 चूँकि"
+   "text": "x = -39 and x = 7, since"
   },
   {
    "type": "text",
-   "text": "रोहन की वर्तमान आयु = 7 वर्ष"
+   "text": "Rohan's present age = 7 years"
   },
   {
    "type": "text",
-   "text": "रोहन की माँ की आयु = x + 26"
+   "text": "Rohan's mother's age = x + 26"
   },
   {
    "type": "text",
@@ -580,39 +580,39 @@
   },
   {
    "type": "text",
-   "text": "= 33 वर्ष"
+   "text": "= 33 years"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iv) एक रेलगाड़ी 480 km की दूरी समान चाल से तय करती है | यदि इसकी चाल 8 km/h कम होती, तो वह उसी दूरी"
+    "(iv) A train travels a distance of 480 km at a uniform speed. If the speed had been 8 km/h less, then it"
    ]
   },
   {
    "type": "text",
-   "text": "को तय करने मैं 3 घंटे अधिक लेती | हमें रेलगाड़ी की चाल ज्ञात करनी है|"
+   "text": "would have taken 3 hours more to cover the same distance. We need to find the speed of the train."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना रेलगाड़ी की समान्य चाल x km/h है |"
+   "text": "Let the uniform speed of the train be x km/h."
   },
   {
    "type": "text",
-   "text": "दुरी = 480 km"
+   "text": "Distance = 480 km"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 4.2",
+   "text": "Exercise 4.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. गुणनखंड विधि से निम्न द्विघात समीकरणों के मूल ज्ञात कीजिए:"
+   "text": "Q1. Find the roots of the following quadratic equations by factorisation:"
   },
   {
    "type": "list",
@@ -623,7 +623,7 @@
   },
   {
    "type": "text",
-   "text": "हल: x² - 3x - 10 = 0"
+   "text": "Solution: x² - 3x - 10 = 0"
   },
   {
    "type": "text",
@@ -639,11 +639,11 @@
   },
   {
    "type": "text",
-   "text": "x - 5 = 0 तथा x + 2 = 0"
+   "text": "x - 5 = 0 and x + 2 = 0"
   },
   {
    "type": "text",
-   "text": "x = 5 तथा x = - 2"
+   "text": "x = 5 and x = -2"
   },
   {
    "type": "list",
@@ -654,7 +654,7 @@
   },
   {
    "type": "text",
-   "text": "हल: 2x² + x - 6 = 0"
+   "text": "Solution: 2x² + x - 6 = 0"
   },
   {
    "type": "text",
@@ -670,11 +670,11 @@
   },
   {
    "type": "text",
-   "text": "x + 2= 0 तथा x - 3 = 0"
+   "text": "x + 2 = 0 and x - 3 = 0"
   },
   {
    "type": "text",
-   "text": "x = - 2 तथा x = 3"
+   "text": "x = -2 and x = 3"
   },
   {
    "type": "text",
@@ -682,7 +682,7 @@
   },
   {
    "type": "text",
-   "text": "हल: √2x² + 7x + 5√2 = 0"
+   "text": "Solution: √2x² + 7x + 5√2 = 0"
   },
   {
    "type": "text",
@@ -698,15 +698,15 @@
   },
   {
    "type": "text",
-   "text": "√2 x + 5 = 0 तथा x - √2 = 0"
+   "text": "√2x + 5 = 0 and x - √2 = 0"
   },
   {
    "type": "text",
-   "text": "√2x = - 5 तथा x = √2"
+   "text": "√2x = -5 and x = √2"
   },
   {
    "type": "text",
-   "text": "x = - 5 /√2 तथा x = √2"
+   "text": "x = -5/√2 and x = √2"
   },
   {
    "type": "list",
@@ -717,7 +717,7 @@
   },
   {
    "type": "text",
-   "text": "हल: 2x² - x + 1/8 = 0"
+   "text": "Solution: 2x² - x + 1/8 = 0"
   },
   {
    "type": "text",
@@ -732,7 +732,7 @@
   },
   {
    "type": "text",
-   "text": "हल: 100x² - 20x + 1 = 0"
+   "text": "Solution: 100x² - 20x + 1 = 0"
   },
   {
    "type": "text",
@@ -748,55 +748,55 @@
   },
   {
    "type": "text",
-   "text": "10x - 1 = 0 तथा 10x - 1 = 0"
+   "text": "10x - 1 = 0 and 10x - 1 = 0"
   },
   {
    "type": "text",
-   "text": "10x = 1 तथा 10x = 1"
+   "text": "10x = 1 and 10x = 1"
   },
   {
    "type": "text",
-   "text": "x = 1/10तथा x = 1/10"
+   "text": "x = 1/10 and x = 1/10"
   },
   {
    "type": "text",
-   "text": "Q2. उदाहरण 1 में दी गई समस्याओं को हल कीजिए।|"
+   "text": "Q2. Solve the problems given in Example 1."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. जॉन और जीवंती दोनों के पास कुल मिलाकर 45 कंचे हैं। दोनों पाँच-पाँच कंचे खो देते हैं और अब उनके पास कंचों की"
+    "1. John and Jivanti together have 45 marbles. Both of them lost 5 marbles each, and now the product of the number of"
    ]
   },
   {
    "type": "text",
-   "text": "संख्या का गुणनपफल 124 है। हम जानना चाहेंगे कि आरंभ में उनके पास कितने कंचे थे।"
+   "text": "marbles they have is 124. We would like to find out how many marbles they had to start with."
   },
   {
    "type": "text",
-   "text": "हल: जॉन और जीवंती दोनों के पास कुल कंचों की संख्या हैं = 45"
+   "text": "Solution: Total number of marbles John and Jivanti both have = 45"
   },
   {
    "type": "text",
-   "text": "माना जॉन के पास कुल कंचों की संख्या हैं = x"
+   "text": "Let the total number of marbles John had = x"
   },
   {
    "type": "text",
-   "text": "जीवंती के पास कुल कंचों की संख्या हैं = 45 - x"
+   "text": "Total number of marbles Jivanti had = 45 - x"
   },
   {
    "type": "heading",
-   "text": "कुल कंचों पाँच-पाँच कंचे खो जाने के बाद",
+   "text": "After losing 5 marbles each",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जॉन के पास कुल कंचों की संख्या हैं = x - 5"
+   "text": "Total number of marbles left with John = x - 5"
   },
   {
    "type": "text",
-   "text": "जीवंती के पास कुल कंचों की संख्या हैं = 45 - x - 5"
+   "text": "Total number of marbles left with Jivanti = 45 - x - 5"
   },
   {
    "type": "text",
@@ -804,7 +804,7 @@
   },
   {
    "type": "text",
-   "text": "शेष कंचों की संख्या का गुणनपफल है = 124"
+   "text": "Product of the number of remaining marbles = 124"
   },
   {
    "type": "text",
@@ -840,34 +840,34 @@
   },
   {
    "type": "text",
-   "text": "x - 36 = 0 तथा x - 9 = 0"
+   "text": "x - 36 = 0 and x - 9 = 0"
   },
   {
    "type": "text",
-   "text": "x = 36 तथा x = 9 चूँकि x के दो मान है इसलिए"
+   "text": "x = 36 and x = 9. Since x has two values, therefore"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. एक कुटीर उद्योग एक दिन में कुछ खिलौने निखमत करता है। प्रत्येक खिलौने का मूल्य ( रुपयों में ) 55 में से एक दिन"
+    "2. A cottage industry produces a certain number of toys in a day. The cost of production of each toy (in rupees) was"
    ]
   },
   {
    "type": "text",
-   "text": "में निर्माण किए गए खिलौने की संख्या को घटाने से प्राप्त संख्या के बराबर है। किसी एक दिन, कुल निर्माण लागत 750 रु थी। हम उस दिन निर्माण किए गए खिलौनों की संख्या ज्ञात करना चाहेंगे।"
+   "text": "found to be 55 minus the number of toys produced in a day. On a particular day, the total cost of production was Rs 750. We would like to find out the number of toys produced on that day."
   },
   {
    "type": "text",
-   "text": "हल: माना उस दिन निर्मित खिलौनों की संख्या = x"
+   "text": "Solution: Let the number of toys produced on that day = x"
   },
   {
    "type": "text",
-   "text": "उस दिन प्रत्येक निर्मित खिलौनों का लागत = 55 - x रुपय"
+   "text": "Cost of production of each toy produced on that day = (55 - x) rupees"
   },
   {
    "type": "text",
-   "text": "उस दिन कुल निर्माण लागत = 750"
+   "text": "Total cost of production on that day = 750"
   },
   {
    "type": "text",
@@ -899,15 +899,15 @@
   },
   {
    "type": "text",
-   "text": "x - 30 = 0 तथा x - 25 = 0"
+   "text": "x - 30 = 0 and x - 25 = 0"
   },
   {
    "type": "text",
-   "text": "x = 30 तथा x = 25"
+   "text": "x = 30 and x = 25"
   },
   {
    "type": "text",
-   "text": "माना उस दिन निर्मित खिलौनों की संख्या = x"
+   "text": "Let the number of toys produced on that day = x"
   },
   {
    "type": "text",
@@ -915,7 +915,7 @@
   },
   {
    "type": "text",
-   "text": "उस दिन प्रत्येक निर्मित खिलौनों का लागत = 55 - x"
+   "text": "Cost of production of each toy produced on that day = 55 - x"
   },
   {
    "type": "text",
@@ -923,31 +923,31 @@
   },
   {
    "type": "text",
-   "text": "= 30 रूपय"
+   "text": "= 30 rupees"
   },
   {
    "type": "text",
-   "text": "Q3. ऐसी दो संख्याएँ ज्ञात कीजिए, जिनका योग 27 हो और गुणनफल 182 हो |"
+   "text": "Q3. Find two numbers whose sum is 27 and product is 182."
   },
   {
    "type": "text",
-   "text": "हल: संख्याओं का योग = 27"
+   "text": "Solution: Sum of the numbers = 27"
   },
   {
    "type": "text",
-   "text": "संख्याओं का गुणनफल = 182"
+   "text": "Product of the numbers = 182"
   },
   {
    "type": "text",
-   "text": "माना पहली संख्या = x"
+   "text": "Let the first number = x"
   },
   {
    "type": "text",
-   "text": "दूसरी संख्या = x + 1"
+   "text": "Second number = x + 1"
   },
   {
    "type": "text",
-   "text": "दोनों संख्या का गुणनफल = 182"
+   "text": "Product of both numbers = 182"
   },
   {
    "type": "text",
@@ -979,15 +979,15 @@
   },
   {
    "type": "text",
-   "text": "x - 14 = 0 तथा x - 13 = 0"
+   "text": "x - 14 = 0 and x - 13 = 0"
   },
   {
    "type": "text",
-   "text": "x = 14 तथा x =13"
+   "text": "x = 14 and x = 13"
   },
   {
    "type": "text",
-   "text": "पहली संख्या = x"
+   "text": "First number = x"
   },
   {
    "type": "text",
@@ -995,7 +995,7 @@
   },
   {
    "type": "text",
-   "text": "दूसरी संख्या = x + 1"
+   "text": "Second number = x + 1"
   },
   {
    "type": "text",
@@ -1007,23 +1007,23 @@
   },
   {
    "type": "text",
-   "text": "Q4. दो क्रमागत धनात्मक पूर्णाक ज्ञात कीजिए जिनके वर्गों का योग 365 हो |"
+   "text": "Q4. Find two consecutive positive integers, sum of whose squares is 365."
   },
   {
    "type": "text",
-   "text": "हल: दो क्रमागत धनात्मक पूर्णाकों का गुणनफल = 306"
+   "text": "Solution: Product of two consecutive positive integers = 306"
   },
   {
    "type": "text",
-   "text": "माना पहला धनात्मक पूर्णाक = x"
+   "text": "Let the first positive integer = x"
   },
   {
    "type": "text",
-   "text": "दूसरा धनात्मक पूर्णाक = x + 1"
+   "text": "Second positive integer = x + 1"
   },
   {
    "type": "text",
-   "text": "दोनों क्रमागत संख्या के वर्गों का योग = 365"
+   "text": "Sum of the squares of both consecutive numbers = 365"
   },
   {
    "type": "text",
@@ -1075,15 +1075,15 @@
   },
   {
    "type": "text",
-   "text": "x + 14 = 0 तथा x - 13 = 0"
+   "text": "x + 14 = 0 and x - 13 = 0"
   },
   {
    "type": "text",
-   "text": "x = - 14 तथा x = 13 चूँकि"
+   "text": "x = -14 and x = 13, since"
   },
   {
    "type": "text",
-   "text": "पहला धनात्मक पूर्णाक = x"
+   "text": "First positive integer = x"
   },
   {
    "type": "text",
@@ -1091,7 +1091,7 @@
   },
   {
    "type": "text",
-   "text": "दूसरा धनात्मक पूर्णाक = x + 1"
+   "text": "Second positive integer = x + 1"
   },
   {
    "type": "text",
@@ -1103,23 +1103,23 @@
   },
   {
    "type": "text",
-   "text": "Q5. एक समकोण त्रिभुज की ऊँचाई इसके आधार से 7 cm कम है | यदि कर्ण 13 cm का हो, तो अन्य दो भुजाएँ ज्ञात कीजिए |"
+   "text": "Q5. The altitude of a right triangle is 7 cm less than its base. If the hypotenuse is 13 cm, find the other two sides."
   },
   {
    "type": "text",
-   "text": "हल: समकोण त्रिभुज का आधार = x cm"
+   "text": "Solution: Base of the right triangle = x cm"
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज की ऊँचाई = x - 7cm"
+   "text": "Altitude of the right triangle = x - 7 cm"
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज में कर्ण = 13 cm पाईथागोरस प्रमेय के प्रयोग से"
+   "text": "In the right triangle, hypotenuse = 13 cm. By using Pythagoras theorem,"
   },
   {
    "type": "text",
-   "text": "(कर्ण)?)² = (ऊँचाई)² + (आधार)²"
+   "text": "(Hypotenuse)² = (Altitude)² + (Base)²"
   },
   {
    "type": "text",
@@ -1163,15 +1163,15 @@
   },
   {
    "type": "text",
-   "text": "x - 12 = 0 तथा x + 5 = 0"
+   "text": "x - 12 = 0 and x + 5 = 0"
   },
   {
    "type": "text",
-   "text": "x = 12 तथा x = - 5 चूँकि"
+   "text": "x = 12 and x = -5, since"
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज का आधार = x cm"
+   "text": "Base of the right triangle = x cm"
   },
   {
    "type": "text",
@@ -1179,7 +1179,7 @@
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज की ऊँचाई = x - 7 cm"
+   "text": "Altitude of the right triangle = x - 7 cm"
   },
   {
    "type": "text",
@@ -1191,19 +1191,19 @@
   },
   {
    "type": "text",
-   "text": "Q6. एक कटीर उधोग एक दिन में कुछ बर्तनों का निर्माण करता है | एक विशेष दिन यह देखा गया की प्रत्येक नाग की निर्माण लागत (रुपयों में) उस दिन के निर्माण किए बर्तनों की संख्या के दुगुने से 3 अधिक थी | यदि उस दिन की कुल निर्माण लागत 90 रूपए थी, तो निर्मित बर्तनों की संख्या और प्रत्येक नाग की लागत ज्ञात कीजिए |"
+   "text": "Q6. A cottage industry produces a certain number of pottery articles in a day. It was observed on a particular day that the cost of production of each article (in rupees) was 3 more than twice the number of articles produced on that day. If the total cost of production on that day was 90 rupees, find the number of articles produced and the cost of each article."
   },
   {
    "type": "text",
-   "text": "हल: माना उस दिन निर्मित बर्तनों की संख्या = x"
+   "text": "Solution: Let the number of articles produced on that day = x"
   },
   {
    "type": "text",
-   "text": "प्रत्येक नाग की निर्माण लागत = 2x + 3"
+   "text": "Cost of production of each article = 2x + 3"
   },
   {
    "type": "text",
-   "text": "उस दिन की कुल निर्माण लागत = 90 रुपये"
+   "text": "Total cost of production on that day = 90 rupees"
   },
   {
    "type": "text",
@@ -1231,15 +1231,15 @@
   },
   {
    "type": "text",
-   "text": "2x + 15 = 0 तथा x - 6 = 0"
+   "text": "2x + 15 = 0 and x - 6 = 0"
   },
   {
    "type": "text",
-   "text": "x = - 15 तथा x = 6"
+   "text": "x = -15 and x = 6"
   },
   {
    "type": "text",
-   "text": "माना उस दिन निर्मित बर्तनों की संख्या = x"
+   "text": "Let the number of articles produced on that day = x"
   },
   {
    "type": "text",
@@ -1247,7 +1247,7 @@
   },
   {
    "type": "text",
-   "text": "उ स दिन प्रत्येक निर्मित बर्तनों का लागत = 2x + 3"
+   "text": "Cost of each article produced on that day = 2x + 3"
   },
   {
    "type": "text",
@@ -1259,16 +1259,16 @@
   },
   {
    "type": "text",
-   "text": "= 15 रूपये"
+   "text": "= 15 rupees"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 4.3",
+   "text": "Exercise 4.3",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. यदि निम्नलिखित दूविघात समीकरणों के मूलों का अस्तित्व हो तो इन्हें पूर्ण वर्ग बनाए की विधि दूवारा ज्ञात कीजिए |"
+   "text": "Q1. Find the roots of the following quadratic equations, if they exist, by the method of completing the square:"
   },
   {
    "type": "list",
@@ -1282,11 +1282,11 @@
   },
   {
    "type": "text",
-   "text": "हल: 2x² - 7x + 3 = 0"
+   "text": "Solution: 2x² - 7x + 3 = 0"
   },
   {
    "type": "text",
-   "text": "a = 2, b = -7 और c = 3"
+   "text": "a = 2, b = -7 and c = 3"
   },
   {
    "type": "text",
@@ -1306,13 +1306,13 @@
   },
   {
    "type": "def",
-   "term": "b² - 4ac > 0 अर्थात D > 0 अत",
-   "text": "इस समीकरण के दो वास्तविक एवं असमान मूल होंगे |",
+   "term": "b² - 4ac > 0, i.e., D > 0, therefore",
+   "text": "This equation will have two real and unequal roots.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "2x² - 7x + 3 = 0 दोनों पक्षों में 8 से गुणा करने पर"
+   "text": "2x² - 7x + 3 = 0, multiplying both sides by 8"
   },
   {
    "type": "text",
@@ -1344,11 +1344,11 @@
   },
   {
    "type": "text",
-   "text": "हल: (ii) 2x² + x - 4 = 0"
+   "text": "Solution: (ii) 2x² + x - 4 = 0"
   },
   {
    "type": "text",
-   "text": "a = 2, b = 1 और c = -4"
+   "text": "a = 2, b = 1 and c = -4"
   },
   {
    "type": "text",
@@ -1368,27 +1368,27 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "इस समीकरण के दो वास्तविक और असमान मूल होंगे |",
+   "term": "Therefore,",
+   "text": "This equation will have two real and unequal roots.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "2x² + x - 4 = 0 दो से भाग देने पर"
+   "text": "2x² + x - 4 = 0, dividing by 2"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "इस समीकरण के दो वास्तविक और असमान मूल होंगे |",
+   "term": "Therefore,",
+   "text": "This equation will have two real and unequal roots.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "2x² + x - 4 = 0 दो से भाग देने पर"
+   "text": "2x² + x - 4 = 0, dividing by 2"
   },
   {
    "type": "text",
-   "text": "हल: (iv) 2x² + x + 4 = 0"
+   "text": "Solution: (iv) 2x² + x + 4 = 0"
   },
   {
    "type": "text",
@@ -1408,21 +1408,21 @@
   },
   {
    "type": "text",
-   "text": "D = -31 b² - 4ac < 0 अर्थात D < 0"
+   "text": "D = -31, b² - 4ac < 0, i.e., D < 0"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "इस समीकरण का कोई वास्तविक मूल नहीं है |",
+   "term": "Therefore,",
+   "text": "This equation has no real roots.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q2. उपर्युक्त प्रश्न 1 में दिए गए दूविघात समीकरणों के मूल, दविघाती सूत्र का उपयोग करके, ज्ञात कीजिए |"
+   "text": "Q2. Find the roots of the quadratic equations given in Q.1 above by applying the quadratic formula."
   },
   {
    "type": "text",
-   "text": "हल: प्रश्न 1 में वे प्रश्न जिनका मूलों का अस्तित्व है -"
+   "text": "Solution: Those equations in Q.1 whose roots exist -"
   },
   {
    "type": "list",
@@ -1434,11 +1434,11 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) 2x² - 7x + 3 = 0"
+   "text": "Solution: (i) 2x² - 7x + 3 = 0"
   },
   {
    "type": "heading",
-   "text": "दविघाती सूत्र दवारा",
+   "text": "By the quadratic formula",
    "color": "green"
   },
   {
@@ -1447,11 +1447,11 @@
   },
   {
    "type": "text",
-   "text": "हल: (ii) 2x² + x - 4 = 0"
+   "text": "Solution: (ii) 2x² + x - 4 = 0"
   },
   {
    "type": "heading",
-   "text": "दविघाती सूत्र दवारा",
+   "text": "By the quadratic formula",
    "color": "blue"
   },
   {
@@ -1460,19 +1460,19 @@
   },
   {
    "type": "text",
-   "text": "Q3. निम्न समीकरणों के मूल ज्ञात कीजिए:"
+   "text": "Q3. Find the roots of the following equations:"
   },
   {
    "type": "text",
-   "text": "दुविघाती सूत्र से -"
+   "text": "By the quadratic formula -"
   },
   {
    "type": "text",
-   "text": "हल: माना रहमान की वर्त्तमान आयु x वर्ष है |"
+   "text": "Solution: Let Rehman's present age be x years."
   },
   {
    "type": "text",
-   "text": "तो प्रश्नानुसार, 3 वर्ष पूर्व रहमान की आयु = x - 3 वर्ष"
+   "text": "Then, according to the question, 3 years ago Rehman's age = x - 3 years"
   },
   {
    "type": "text",
@@ -1508,97 +1508,97 @@
   },
   {
    "type": "text",
-   "text": "=> x = 7 और x = - 3"
+   "text": "=> x = 7 and x = -3"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "वर्त्तमान आयु धनात्मक संख्या 7 लेंगे | अत: रहमान की वर्त्तमान आयु 7 वर्ष है |",
+   "term": "Therefore,",
+   "text": "We will take the positive number 7 for the present age. Therefore, Rehman's present age is 7 years.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q5. एक क्लास टेस्ट में शेफाली के गणित और अंग्रेजी में प्राप्त किए गए अंकों का योग 30 है | यदि उसको गणित में 2 अंक अधिक और अंग्रेजी में 3 अंक कम मिले होते, तो उनके अंकों का गुणनफल 210 होता | उसके द्वारा दोनों विषयों में प्राप्त किए अंक ज्ञात कीजिए |"
+   "text": "Q5. In a class test, the sum of Shefali's marks in Mathematics and English is 30. Had she got 2 marks more in Mathematics and 3 marks less in English, the product of their marks would have been 210. Find her marks in the two subjects."
   },
   {
    "type": "text",
-   "text": "हल: माना गणित में प्राप्त अंक x है |"
+   "text": "Solution: Let the marks obtained in Mathematics be x."
   },
   {
    "type": "text",
-   "text": "इसलिए, अंग्रेजी मैं प्राप्त अंक = 30 - x"
+   "text": "Therefore, marks obtained in English = 30 - x"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार, (x + 2) (30 - x - 3) = 210"
+   "text": "According to the question, (x + 2)(30 - x - 3) = 210"
   },
   {
    "type": "text",
-   "text": "या (x + 2) (27 - x) = 210"
+   "text": "or (x + 2)(27 - x) = 210"
   },
   {
    "type": "text",
-   "text": "या 27x - x² + 54 - 2x = 210"
+   "text": "or 27x - x² + 54 - 2x = 210"
   },
   {
    "type": "text",
-   "text": "या 25x - x² + 54 = 210"
+   "text": "or 25x - x² + 54 = 210"
   },
   {
    "type": "text",
-   "text": "या x² - 25x + 210 - 54 = 0"
+   "text": "or x² - 25x + 210 - 54 = 0"
   },
   {
    "type": "text",
-   "text": "या x² - 25x + 156 = 0"
+   "text": "or x² - 25x + 156 = 0"
   },
   {
    "type": "text",
-   "text": "या x² - 12x - 13x + 156 = 0"
+   "text": "or x² - 12x - 13x + 156 = 0"
   },
   {
    "type": "text",
-   "text": "या x(x - 12) - 13(x - 12) = 0"
+   "text": "or x(x - 12) - 13(x - 12) = 0"
   },
   {
    "type": "text",
-   "text": "या (x - 12) (x - 13) = 0"
+   "text": "or (x - 12)(x - 13) = 0"
   },
   {
    "type": "text",
-   "text": "या x - 12 = 0, x - 13 = 0"
+   "text": "or x - 12 = 0, x - 13 = 0"
   },
   {
    "type": "text",
-   "text": "या x = 12 अथवा x = 13"
+   "text": "or x = 12 or x = 13"
   },
   {
    "type": "text",
-   "text": "अब यदि x = 12 तो गणित में प्राप्त अंक = 12 और अंग्रेजी मैं प्राप्त अंक = 30 - 12 = 18"
+   "text": "Now, if x = 12, then marks obtained in Mathematics = 12 and marks obtained in English = 30 - 12 = 18"
   },
   {
    "type": "text",
-   "text": "और यदि x = 13 तो गणित में प्राप्त अंक = 13 और अंग्रेजी मैं प्राप्त अंक = 30 - 13 = 17"
+   "text": "and if x = 13, then marks obtained in Mathematics = 13 and marks obtained in English = 30 - 13 = 17"
   },
   {
    "type": "text",
-   "text": "Q6. एक आयताकार खेत का विकर्ण उसकी छोटी भुजा से 60 मीटर अधिक लंबा है | यदि बड़ी भुजा छोटी भुँजा से 30 मीटर अधिक हो, तो खेत की भुजाएँ ज्ञात कीजिए |"
+   "text": "Q6. The diagonal of a rectangular field is 60 metres more than the shorter side. If the longer side is 30 metres more than the shorter side, find the sides of the field."
   },
   {
    "type": "text",
-   "text": "हल: माना सबसे छोटी भुजा = x m"
+   "text": "Solution: Let the shortest side = x m"
   },
   {
    "type": "text",
-   "text": "तो बड़ी भुजा = x + 30 m और"
+   "text": "Then the longer side = x + 30 m and"
   },
   {
    "type": "text",
-   "text": "विकर्ण = x + 60 m"
+   "text": "diagonal = x + 60 m"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार, चूँकि ABCD एक आयत है जिसका प्रत्येक कोण समकोण है इसलिए ABC में, पैथागोरस प्रमेय के प्रयोग से -"
+   "text": "According to the question, since ABCD is a rectangle whose each angle is a right angle, therefore in triangle ABC, by using Pythagoras theorem -"
   },
   {
    "type": "text",
@@ -1642,45 +1642,45 @@
   },
   {
    "type": "text",
-   "text": "=> x = 90 और x = - 30"
+   "text": "=> x = 90 and x = -30"
   },
   {
    "type": "text",
-   "text": "चूँकि आयता की लंबाई धनात्मक होती है इसलिए x = 90 ऋणात्मक नहीं होती"
+   "text": "Since the length of a rectangle is positive, it is not negative, therefore x = 90"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "छोटी भुजा = 90 m",
+   "term": "Therefore,",
+   "text": "Shorter side = 90 m",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "तो बड़ी भुजा = 90 + 30 = 120 m"
+   "text": "Then longer side = 90 + 30 = 120 m"
   },
   {
    "type": "text",
-   "text": "और विकर्ण = 90 + 60 = 150 m"
+   "text": "and diagonal = 90 + 60 = 150 m"
   },
   {
    "type": "text",
-   "text": "Q7. दो संख्याओं के वर्गों का अन्तर 180 है | छोटी संख्या का वर्ग बड़ी संख्या का आठ गुणा है | दोनों संख्याएँ ज्ञात कीजिए |"
+   "text": "Q7. The difference of squares of two numbers is 180. The square of the smaller number is 8 times the larger number. Find the two numbers."
   },
   {
    "type": "text",
-   "text": "हल: माना बड़ी संख्या = x"
+   "text": "Solution: Let the larger number = x"
   },
   {
    "type": "text",
-   "text": "तो छोटी संख्या का वर्ग = 8x"
+   "text": "Then the square of the smaller number = 8x"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार,"
+   "text": "According to the question,"
   },
   {
    "type": "text",
-   "text": "बड़ी संख्या का वर्ग - छोटी संख्या का वर्ग = 180"
+   "text": "Square of larger number - Square of smaller number = 180"
   },
   {
    "type": "text",
@@ -1688,7 +1688,7 @@
   },
   {
    "type": "text",
-   "text": "या x² - 8x - 180 = 0"
+   "text": "or x² - 8x - 180 = 0"
   },
   {
    "type": "text",
@@ -1708,101 +1708,101 @@
   },
   {
    "type": "text",
-   "text": "=> x = 18 और x = -10"
+   "text": "=> x = 18 and x = -10"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बड़ी संख्या 18 है, x = - 10 नहीं लिया जा सकता |",
+   "term": "Therefore,",
+   "text": "The larger number is 18; x = -10 cannot be taken.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अब (छोटी संख्या)?)² = 8 × 18 = 144"
+   "text": "Now (smaller number)² = 8 × 18 = 144"
   },
   {
    "type": "text",
-   "text": "Q8. एक रेलगाड़ी एक समान चाल से 360km की दुरी तय करती है | यदि यह चाल 5 km/h अधिक होती, तो वह उसी यात्रा में 1 घंटा कम समय लेती | रेलगाड़ी की चाल ज्ञात कीजिए |"
+   "text": "Q8. A train travels 360 km at a uniform speed. If the speed had been 5 km/h more, it would have taken 1 hour less for the same journey. Find the speed of the train."
   },
   {
    "type": "text",
-   "text": "हल: माना रेलगाड़ी की समान्य चाल = x km/h"
+   "text": "Solution: Let the uniform speed of the train = x km/h"
   },
   {
    "type": "text",
-   "text": "तय दुरी = 360 km चाल बढ़ने से समय घट जाता है चाल घटा देने से लिया गया समय बढ़ जाता है |"
+   "text": "Distance covered = 360 km. Time decreases on increasing speed, and time taken increases on decreasing speed."
   },
   {
    "type": "text",
-   "text": "चूँकि गाड़ी की चाल ऋणात्मक नहीं हो सकती है इसलिए चाल = 40 km/h"
+   "text": "Since the speed of the train cannot be negative, therefore speed = 40 km/h"
   },
   {
    "type": "text",
-   "text": "हल: माना छोटा नल, टंकी को अकेले x घंटे में भरता है |"
+   "text": "Solution: Let the smaller tap alone fill the tank in x hours."
   },
   {
    "type": "text",
-   "text": "तो बड़ा ब्यास वाला नल टंकी भरेगा = x - 10 घंटे मैं"
+   "text": "Then the tap of larger diameter will fill the tank in x - 10 hours"
   },
   {
    "type": "text",
-   "text": "(x = 30/8 संभव नहीं है क्योंकि यह 10 घंटा से भी कम है )"
+   "text": "(x = 30/8 is not possible because it is even less than 10 hours)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "छोटा ब्यास वाला नल अकेला भरेगा - 25 घंटे में",
+   "term": "Therefore,",
+   "text": "The tap of smaller diameter alone will fill it in 25 hours",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "तो बड़ा व्यास वाला नल भरेगा 25 - 10 = 15 घंटे में"
+   "text": "Then the tap of larger diameter will fill it in 25 - 10 = 15 hours"
   },
   {
    "type": "text",
-   "text": "Q10. मैसूर और बैंगलोर के बीच के 132 km यात्रा करने में एक ्सप्रेस रेलगाड़ी, सवारी गाड़ी से 1 घंटा समय कम लेती है (मध्य के स्टेशनों पर ठहरने का समय ध्यान में न लिया जाए )| यदि एक्सप्रेस रेलगाड़ी की औसत चाल, सवारी गाड़ी की चाल से 11 km/h अधिक हो, तो दोनों रेलगाड़ी की औसत चाल ज्ञात कीजिए |"
+   "text": "Q10. An express train takes 1 hour less than a passenger train to travel 132 km between Mysore and Bangalore (without taking into consideration the time they stop at intermediate stations). If the average speed of the express train is 11 km/h more than that of the passenger train, find the average speed of the two trains."
   },
   {
    "type": "text",
-   "text": "हल: माना सवारी गाड़ी की समान्य चाल = x km/h"
+   "text": "Solution: Let the uniform speed of the passenger train = x km/h"
   },
   {
    "type": "text",
-   "text": "तो एक्सप्रेस गाड़ी की समान्य चाल = x + 11 km/h"
+   "text": "Then the uniform speed of the express train = x + 11 km/h"
   },
   {
    "type": "text",
-   "text": "मैसूर और बैंगलोर की बीच की दुरी = 132 km"
+   "text": "Distance between Mysore and Bangalore = 132 km"
   },
   {
    "type": "text",
-   "text": "- 44 एक रेलगाड़ी की चाल नहीं हो सकता इसलिए x = 33 लेंगे"
+   "text": "-44 cannot be the speed of a train, therefore we will take x = 33"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "सवारी गाड़ी की चाल = 33 km/h और",
+   "term": "Therefore,",
+   "text": "Speed of the passenger train = 33 km/h and",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "एक्सप्रेस गाड़ी की चाल = 33 + 11 = 44 km/h"
+   "text": "Speed of the express train = 33 + 11 = 44 km/h"
   },
   {
    "type": "text",
-   "text": "Q11 दो वर्गों के क्षेत्रफलों का योग 468 m² है | यदि उनके परिमापों का अन्तर 24m हो, तो दोनों की भुजाएँ ज्ञात कीजिए।|"
+   "text": "Q11. Sum of the areas of two squares is 468 m². If the difference of their perimeters is 24 m, find the sides of the two squares."
   },
   {
    "type": "text",
-   "text": "हल: माना एक वर्ग की एक भुजा = x m और दुसरे वर्ग की भुजा = y m"
+   "text": "Solution: Let one side of a square = x m and the side of the second square = y m"
   },
   {
    "type": "text",
-   "text": "पहला का परिमाप = 4x m और दुसरे का परिमाप = 4y m"
+   "text": "Perimeter of the first square = 4x m and perimeter of the second = 4y m"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार, स्थित I"
+   "text": "According to the question, Case I"
   },
   {
    "type": "text",
@@ -1810,20 +1810,20 @@
   },
   {
    "type": "text",
-   "text": "& x = 18, x = - 12 (वर्ग की भुजा ऋणात्मक नहीं हो सकती इसलिए x = -12 नहीं ले सकते हैं )"
+   "text": "and x = 18, x = -12 (The side of a square cannot be negative, therefore we cannot take x = -12)"
   },
   {
    "type": "text",
-   "text": "पहले वर्ग की भुजा = 18 m तो दुसरे की भुजा = 18 - 6 = 12 m"
+   "text": "Side of the first square = 18 m, then side of the second = 18 - 6 = 12 m"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 4.4",
+   "text": "Exercise 4.4",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. निम्न द्विघात समीकरणों के मूलों की प्रकृति ज्ञात कीजिए | यदि मूलों का अस्तित्व हो तो उन्हें ज्ञात कीजिए:"
+   "text": "Q1. Find the nature of the roots of the following quadratic equations. If the roots exist, find them:"
   },
   {
    "type": "list",
@@ -1836,19 +1836,19 @@
   },
   {
    "type": "text",
-   "text": "ईनोट - मूलों की प्रकृति ज्ञात करने के लिए विवितकर (Discriminant) अर्थात D = b² - 4ac ज्ञात करेंगे |"
+   "text": "Note - To find the nature of the roots, we will calculate the Discriminant, i.e., D = b² - 4ac."
   },
   {
    "type": "text",
-   "text": "यदि D का मान 0 है (D = 0) तो प्रकृति - दो वास्तविक और समान मूल होंगे, और D का मान 0 से अधिक अर्थात धनात्मक है (D > 0) तो प्रकृति - दो वास्तविक और असमान मूल होगा और यदि D का मान 0 से कम है अर्थात ऋणात्मक है (D < 0) तो मूल का कोई अस्तित्व नहीं होगा अर्थातकोई मूल नहीं होगा |}"
+   "text": "If the value of D is 0 (D = 0), then the nature is - two real and equal roots; if the value of D is greater than 0, i.e., positive (D > 0), then the nature is - two real and unequal roots; and if the value of D is less than 0, i.e., negative (D < 0), then no real roots exist, i.e., there are no roots."
   },
   {
    "type": "text",
-   "text": "हल: (i) 2x² - 3x + 5 = 0"
+   "text": "Solution: (i) 2x² - 3x + 5 = 0"
   },
   {
    "type": "text",
-   "text": "a = 2, b = -3 और c = 5"
+   "text": "a = 2, b = -3 and c = 5"
   },
   {
    "type": "text",
@@ -1864,15 +1864,15 @@
   },
   {
    "type": "text",
-   "text": "= -31 चूँकि D का ऋणात्मक मान यह बताता है कि D < 0 से अत: दुविघात समीकरण का कोई मूल नहीं है |"
+   "text": "= -31. Since the negative value of D shows that D < 0, therefore the quadratic equation has no roots."
   },
   {
    "type": "text",
-   "text": "हल: (ii) 3x² - 4√3x + 4 = 0"
+   "text": "Solution: (ii) 3x² - 4√3x + 4 = 0"
   },
   {
    "type": "text",
-   "text": "a = 3, b = - 4√3 और c = 4"
+   "text": "a = 3, b = -4√3 and c = 4"
   },
   {
    "type": "text",
@@ -1892,17 +1892,17 @@
   },
   {
    "type": "def",
-   "term": "चूँकि D = 0 है अत",
-   "text": "इसके दो वास्तविक एवं समान मूल होंगे |",
+   "term": "Since D = 0, therefore",
+   "text": "It will have two real and equal roots.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल: (iii) 2x² + 6x + 3 = 0"
+   "text": "Solution: (iii) 2x² + 6x + 3 = 0"
   },
   {
    "type": "text",
-   "text": "a = 2, b = 6 और c = 3"
+   "text": "a = 2, b = 6 and c = 3"
   },
   {
    "type": "text",
@@ -1922,13 +1922,13 @@
   },
   {
    "type": "def",
-   "term": "चूँकि D > 0 से अत",
-   "text": "इस समीकरण के दो वास्तविक एवं असमान मूल होंगे |",
+   "term": "Since D > 0, therefore",
+   "text": "This equation will have two real and unequal roots.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. निम्न प्रत्येक द्विघात समीकरण में k का ऐसा मान ज्ञात कीजिए कि उसके दो बराबर मूल हों |"
+   "text": "Q2. Find the values of k for each of the following quadratic equations, so that they have two equal roots."
   },
   {
    "type": "list",
@@ -1940,15 +1940,15 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) 2x² + kx + 3 = 0"
+   "text": "Solution: (i) 2x² + kx + 3 = 0"
   },
   {
    "type": "text",
-   "text": "a = 2, b = k और c = 3 चूँकि दिए गए समीकरण के दो बराबर मूल है अर्थात"
+   "text": "a = 2, b = k and c = 3. Since the given equation has two equal roots, i.e.,"
   },
   {
    "type": "text",
-   "text": "हल: (ii) kx (x - 2 ) + 6 = 0"
+   "text": "Solution: (ii) kx(x - 2) + 6 = 0"
   },
   {
    "type": "text",
@@ -1956,49 +1956,49 @@
   },
   {
    "type": "text",
-   "text": "a = k, b = - 2k, c = 6 चूँकि दिए गए समीकरण के दो बराबर मूल है अर्थात"
+   "text": "a = k, b = -2k, c = 6. Since the given equation has two equal roots, i.e.,"
   },
   {
    "type": "text",
-   "text": "Q3. क्या एक ऐसी आम की बगिया बनाना संभव है जिसकी लंबाई, चौड़ाई से दुगुनी हो और उसका क्षेत्रफल 800 m² हो? यदि है, तो उसकी लंबाई और चौड़ाई ज्ञात कीजिए |"
+   "text": "Q3. Is it possible to design a rectangular mango grove whose length is twice its breadth, and the area is 800 m²? If so, find its length and breadth."
   },
   {
    "type": "text",
-   "text": "हल: माना आम की बगिया की चौड़ाई = x m"
+   "text": "Solution: Let the breadth of the mango grove = x m"
   },
   {
    "type": "text",
-   "text": "तो लंबाई = 2x m"
+   "text": "Then length = 2x m"
   },
   {
    "type": "text",
-   "text": "अब, लंबाई × चौड़ाई = क्षेत्रफल"
+   "text": "Now, length × breadth = area"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "चौड़ाई = 20 m और",
+   "term": "Therefore,",
+   "text": "Breadth = 20 m and",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "लंबाई = 2x = 2 × 20 = 40 m हाँ, ऐसी आम की बगिया संभव है |"
+   "text": "Length = 2x = 2 × 20 = 40 m. Yes, such a mango grove is possible."
   },
   {
    "type": "text",
-   "text": "Q4. क्या निम्न स्थिति संभव है? यदि है तो उनकी वर्तमान आयु ज्ञात कीजिए | दो मित्रों की आयु का योग 20 वर्ष है| चार वर्ष पूर्व उनकी आयु (वर्षों में) का गुणनफल 48 था |"
+   "text": "Q4. Is the following situation possible? If so, determine their present ages. The sum of the ages of two friends is 20 years. Four years ago, the product of their ages in years was 48."
   },
   {
    "type": "text",
-   "text": "हल: माना एक मित्र की वर्त्तमान आयु = x वर्ष"
+   "text": "Solution: Let the present age of one friend = x years"
   },
   {
    "type": "text",
-   "text": "तो दुसरे मित्र की वर्त्तमान आयु = 20 - x वर्ष"
+   "text": "Then the present age of the second friend = 20 - x years"
   },
   {
    "type": "text",
-   "text": "4 वर्ष पूर्व उनकी आयु का गुणनफल ="
+   "text": "Product of their ages 4 years ago ="
   },
   {
    "type": "text",
@@ -2022,11 +2022,11 @@
   },
   {
    "type": "text",
-   "text": "=> x² - 20x + 112 = 0 इस समीकरण के मूल का अस्तित्व है या नहीं यह जाँच करेंगे |"
+   "text": "=> x² - 20x + 112 = 0. We will check whether the roots of this equation exist or not."
   },
   {
    "type": "text",
-   "text": "a = 1, b = - 20 और c = 112"
+   "text": "a = 1, b = -20 and c = 112"
   },
   {
    "type": "text",
@@ -2042,23 +2042,23 @@
   },
   {
    "type": "text",
-   "text": "= - 48 चूँकि D < 0 है इसलिए इस समीकरण का कोई वास्तविक मूल नहीं है अत: यह संभव नहीं है |"
+   "text": "= -48. Since D < 0, therefore this equation has no real roots; hence it is not possible."
   },
   {
    "type": "text",
-   "text": "Q5. क्या परिमाप 80 m तथा क्षेत्रफल 400m² के एक पार्क को बनाना संभव है? यदि है, तो उसकी लंबाई और चौड़ाई ज्ञात कीजिए |"
+   "text": "Q5. Is it possible to design a rectangular park of perimeter 80 m and area 400 m²? If so, find its length and breadth."
   },
   {
    "type": "text",
-   "text": "हल: माना पार्क का लंबाई = x m"
+   "text": "Solution: Let the length of the park = x m"
   },
   {
    "type": "text",
-   "text": "और चौड़ाई = y m"
+   "text": "and breadth = y m"
   },
   {
    "type": "text",
-   "text": "तो, 2(लंबाई + चौड़ाई) = परिमाप"
+   "text": "Therefore, 2(length + breadth) = perimeter"
   },
   {
    "type": "text",
@@ -2074,13 +2074,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "चौड़ाई = 40 - x m",
+   "term": "Therefore,",
+   "text": "Breadth = 40 - x m",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अब, लंबाई × चौड़ाई = क्षेत्रफल"
+   "text": "Now, length × breadth = area"
   },
   {
    "type": "text",
@@ -2112,12 +2112,12 @@
   },
   {
    "type": "text",
-   "text": "=> x = 20 और x = 20"
+   "text": "=> x = 20 and x = 20"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "पार्क की लंबाई = 20 मीटर तो चौड़ाई = 40 - 20 = 20 मीटर",
+   "term": "Therefore,",
+   "text": "Length of the park = 20 metres, then breadth = 40 - 20 = 20 metres",
    "color": "orange"
   },
   {
@@ -2126,19 +2126,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 4.1"
+     "label": "Exercise 4.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली 4.2"
+     "label": "Exercise 4.2"
     },
     {
      "icon": "ic_3",
-     "label": "कुल कंचों पाँच-प"
+     "label": "Total marbles, five"
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावली 4.3"
+     "label": "Exercise 4.3"
     }
    ]
   }

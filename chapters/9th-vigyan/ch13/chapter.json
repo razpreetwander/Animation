@@ -1,337 +1,337 @@
 {
- "title": "पाठ 13. हम बीमार FAT होते हैं?",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 13. Why Do We Fall Ill?",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्वास्थ्य वह अवस्था है जिसके अंतर्गत शारीरिक, मानसिक एवं सामाजिक कार्य समुचित क्षमता द्वारा उचित प्रकार से किया जा सके। सभी जीवों का स्वास्थ्य उसके पास-पड़ोस अथवा उसके आस-पास के पर्यावरण पर आधरित होता है।"
+   "text": "Health is a state of being well enough to function well physically, mentally, and socially. The health of all organisms depends on their surroundings or their environment."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 13. हम बीमार FAT होते हैं?",
+   "caption": "Chapter 13. Why Do We Fall Ill?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हमारे भौतिक पर्यावरण का निर्धारण सामाजिक पर्यावरण दूवारा होता है | भौतिक पर्यावरण का अर्थ है वहाँ का मौसम, तापमान, प्रदूषण ही, सफाई, गन्दगी आदि से | सामुदायिक स्वच्छता व्यक्तिगत स्वास्थ्य के लिए बहुत प्रदूषण ही महत्त्वपूर्ण, है | अच्छी आर्थिक परिस्थितियाँ तथा कार्य भी व्यक्तिगत स्वास्थ्य के लिए आवश्यक हैं। स्वस्थ रहने के लिए हमें प्रसन्न रहना आवश्यक है। यदि किसी से हमारा व्यवहार ठीक नहीं है और एक-दूसरे से डर हो तो हम प्रसन्न तथा स्वस्थ नहीं रह सकते।"
+   "text": "Our physical environment is decided by our social environment. The physical environment refers to the weather, temperature, pollution, cleanliness, garbage, etc. Community cleanliness is very important for individual health. Good economic conditions and jobs are also necessary for individual health. To remain healthy, we need to be happy. If we mistreat each other and are afraid of each other, we cannot be happy or healthy."
   },
   {
    "type": "text",
-   "text": "इसलिए व्यक्तिगत स्वास्थ्य के लिए सामाजिक समानता बहुत आवश्यक है। अपनी विशिष्ट क्षमता को प्राप्त करने का अवसर भी वास्तविक स्वास्थ्य के लिए आवश्यक है। रोगमुक्ति के लिए आवश्यक है व्यक्ति का व्यक्तिगत साफ-सफाई और स्वाथ्य वातावरण एवं स्वास्थ्य भोजन | जब कोई रोग होता है तब शरीर के एक अथवा अनेक अंगों एवं तंत्रों में क्रिया अथवा संरचना में ‘खराबी’ परिलत्रक्षित होने लगती है।"
+   "text": "Therefore, social equality is very necessary for individual health. The opportunity to realise one's specific potential is also necessary for true health. To be disease-free, a person needs personal hygiene, a healthy environment, and healthy food. When there is a disease, either the functioning or the structure of one or more organs and systems of the body shows a defect."
   },
   {
    "type": "text",
-   "text": "सिरदर्द, खाँसी आना, जुकाम होना, बुखार होना, पेटदर्द, दस्त आना और उल्टी होना आदि रोग नहीं अपितु रोग के लक्षण हैं | लक्षण किसी विशेष रोग के बारे में सनिश्चित संकेत देते है | जिसकों देखकर रोग कि पहचान की जाती है | इसके लिए प्रयोगशाला मैं परिक्षण भी होता हैं | जिन रोगों की अवधि कम होती है उन्हें तीव्र रोग कहते हैं | जैसे - खाँसी-जुकाम, दस्त आदि | ऐसे रोग हैं जो लंबी अवधि तक अथवा जीवनपर्यत रहते हैं, ऐसे रोगों को दीर्घकालिक रोग कहते हैं।"
+   "text": "Headache, cough, cold, fever, stomach ache, loose motions, and vomiting are not diseases themselves, but symptoms of a disease. Symptoms give a definite indication of the presence of a particular disease, on the basis of which the disease is identified. Laboratory tests are also carried out for this. Diseases that last for only very short periods of time are called acute diseases, such as cough and cold, loose motions, etc. Diseases that last for a long time, even as much as a lifetime, are called chronic diseases."
   },
   {
    "type": "text",
-   "text": "उदाहरण : एलिफेनटाईटिस अथवा फीलपांव आदि | सामान्य स्वास्थ्य के लिए शरीर के सभी अंगों का समुचित कार्य करना आवश्यक है। तीव्र रोग, जो बहुत कम समय तक रहता है, उसे सामान्य स्वास्थ्य को प्रभावित करने का समय ही नहीं मिलता। दीर्धकालिक रोग बहुत लंबे समय तक शरीर में बने रहने के कारण यह हमारे FHT स्वास्थ्य को प्रभावित करता है | जैसे- वजन का कम होना, थकान महसूस करना, अन्य दुसरे उपद्रव उत्पन्न हो जाना आदि | सभी रोगों के तात्कालिक कारण तथा सहायक कारण होते हैं।"
+   "text": "Example: Elephantiasis or filariasis, etc. Proper functioning of all organs of the body is necessary for general health. An acute disease, which lasts for a very short time, does not get time to affect general health. A chronic disease, as it persists in the body for a very long time, affects our general health, causing weight loss, feeling tired, and other complications. All diseases have immediate causes and contributory causes."
   },
   {
    "type": "text",
-   "text": "साथ दुसरे ही विभिन्‍न प्रकार के रोग होने के एक नहीं बल्कि बहुत से कारण होते हैं। वह रोग जिनके तात्कालिक कारक सूक्ष्म जीव होते हैं उन्हें संक्रामक रोग कहते हैं।"
+   "text": "Similarly, there is not just one cause, but many causes for different types of diseases. Diseases where microbes are the immediate causes are called infectious diseases."
   },
   {
    "type": "text",
-   "text": "उदाहरण- टिटनेस, हैजा, प्लेग, टाइफाइड आदि | कुछ रोग जो सूक्ष्म जीवों के कारण नहीं होते हैं उनका कारण अन्य कारक होते है असंक्रामक रोग कहलाता है | उदाहरण - कैसर, मोटापा, उच्च रक्त चाप आदि | हेलिकोबैक्टर पायलोरी नामक जीवाणु पेप्टिक aor (peptic ulcer) का कारण है | संक्रामक रोगों का कारक जीव वायरस, कुछ बैक्टीरिया, फंजाई एक कोशिकीय Soc] एवं कुछ प्रोटोजोआ होते हैं, कुछ बहु कोशिकीय जीव जैसे कृमि, प्लेनेरिया आदि भी होते है | वायरस से होने वाला रोग - खाँसी-जुकाम, एन्फ़्लुएन्ज़ा, डेंगू बुखार तथा एड्स (AIDS) आदि | जीवाणु (बैक्टीरिया) से होने वाला रोग - टाइफाइड, हैजा, ट्यूबरक्लोसिस (क्षयरोग) तथा एंथ्रेक्स आदि | सामान्य सभी त्वचा रोग"
+   "text": "Examples: Tetanus, cholera, plague, typhoid, etc. Some diseases that are not caused by microbes and instead have other causes are called non-infectious diseases. Examples: Cancer, obesity, high blood pressure, etc. The bacterium Helicobacter pylori is the cause of peptic ulcer. Infectious agents include viruses, some bacteria, fungi, unicellular organisms and some protozoans, and some multicellular organisms like worms, Planaria, etc. Diseases caused by viruses: common cold, influenza, dengue fever, and AIDS, etc. Diseases caused by bacteria: typhoid, cholera, tuberculosis, and anthrax, etc. Common skin diseases."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न - WHO के अनुसार स्वास्थ्य की परिभाषा दों।"
+   "text": "Q. Define health according to the WHO."
   },
   {
    "type": "text",
-   "text": "उत्तर - WHO के अनुसार स्वास्थ्य की परिभाषा:- स्वास्थ्य वह अवस्था है जिसके अंतर्गत शारीरिक, मानसिक एवं सामाजिक कार्य समुचित क्षमता द्वारा उचित प्रकार से किया जा सके।"
+   "text": "Ans. Definition of health according to the WHO: Health is a state of being well enough to function well physically, mentally, and socially."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अच्छे स्वास्थ्य की दो आवश्यक स्थितियाँ बताओं।"
+   "text": "Q. State two conditions essential for good health."
   },
   {
    "type": "text",
-   "text": "उत्तर - अच्छे स्वास्थ्य की दो आवश्यक स्थितियाँ:-"
+   "text": "Ans. Two conditions essential for good health:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. अच्छा एवं संतुलित आहार",
-    "2. उचित जैविक एवं भौतिक वातावरण"
+    "1. Good and balanced diet",
+    "2. Proper biological and physical environment"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - संक्रमण फैलने के विभिन्‍न विधियाँ कया है?"
+   "text": "Q. What are the various methods of spread of infection?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वायु, मिट्टी, जल, संक्रमित जीव से स्वास्थ्य जीव में प्रत्यक्ष या अप्रत्यक्ष रूप से स्थानान्तरण होता है।"
+   "text": "Ans. Pathogens are transmitted directly or indirectly from an infected organism to a healthy organism through air, soil, water, etc."
   },
   {
    "type": "heading",
-   "text": "प्रत्यक्ष विधि",
+   "text": "Direct methods",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. खांसने, छींकने, तथा बात करने से।",
-    "2. संपर्क में आने या लैंगिक संपर्क से।",
-    "3. रक्त दूवारा संचारित अप्रत्यक्ष विधि--",
-    "1. वाहक दूवारा - कीट एवं अन्य Sod (मक्‍्खी, मच्छर)",
-    "2. संक्रमित जल, भोजन, एवं वायु द्वारा"
+    "1. Through coughing, sneezing, and talking.",
+    "2. Through physical contact or sexual contact.",
+    "3. Transmitted through blood. Indirect methods:",
+    "1. Through vectors—insects and other animals (houseflies, mosquitoes)",
+    "2. Through contaminated water, food, and air"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्रतिरक्षीकरण क्या है?"
+   "text": "Q. What is immunisation?"
   },
   {
    "type": "text",
-   "text": "उत्तर - अनेक रोगों के विरूद्ध प्रतिरक्षियों के उत्पन्न करने के लिए प्रतिजन को कमजोर करके या मारकर स्वस्थ शरीर में प्रतिरक्षण टीको ( वैक्सिन) के द्वारा प्रविष्ट करा दिया जाता है। इस प्रतिजन से प्रतिरक्षी तंत्र प्रेरित होकर उस रोग के संक्रमण के दौरान प्रतिरक्षियों को उत्पन्न करता है। जो रोग से लडते है।"
+   "text": "Ans. To produce antibodies against various diseases, a weakened or killed antigen is introduced into a healthy body through immunisation vaccines. Stimulated by this antigen, the immune system produces antibodies during infection by that disease, which fight against the disease."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - रोग कितने प्रकार के होते है?",
+   "text": "Q. How many types of diseases are there?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर - 1. संक्रामक रोग 2. असंक्रामक रोग"
+   "text": "Ans. 1. Infectious diseases  2. Non-infectious diseases"
   },
   {
    "type": "text",
-   "text": "प्रश्न - संक्रामक रोग किसे कहते हैं?"
+   "text": "Q. What are infectious diseases?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वे रोग जो सुक्ष्म जीवो के संक्रमण से उत्पन्न होते हैं तथा एक से दुसरे मैं फैलता है संक्रामक रोग कहलाता है। जैसे - हैजा, मलेरिया, तपेदिक आदि।"
+   "text": "Ans. Diseases that are caused by the infection of microbes and spread from one person to another are called infectious diseases, such as cholera, malaria, tuberculosis, etc."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - लैंगिक संचारित रोग किसे कहते है?",
+   "text": "Q. What are sexually transmitted diseases?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - वे रोग जो लैंगिक सम्पर्क के कारण होते हैं लैंगिक संचारित रोग कहलाते है।"
+   "text": "Ans. Diseases that are transmitted due to sexual contact are called sexually transmitted diseases."
   },
   {
    "type": "text",
-   "text": "प्रश्न - तीन लैंगिक संचारित रोगों के नाम लिखो।"
+   "text": "Q. Write the names of three sexually transmitted diseases."
   },
   {
    "type": "text",
-   "text": "उत्तर - 1. एड्स 2. सिफलिस 3. गोनोरिया"
+   "text": "Ans. 1. AIDS  2. Syphilis  3. Gonorrhoea"
   },
   {
    "type": "text",
-   "text": "प्रश्न - एड्स किस प्रकार फैलता है?"
+   "text": "Q. How does AIDS spread?"
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. लैंगिक सम्पर्क से",
-    "2. ग्रसित व्यक्ति के रक्त चढाने से",
-    "3. ग्रसित माता से उसके शिशु को गर्भावस्‍था के दौरान",
-    "4. संक्रमित सुई से"
+    "1. Through sexual contact",
+    "2. Through blood transfusion from an infected person",
+    "3. From an infected mother to her baby during pregnancy",
+    "4. Through infected needles"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - शोथ किसे कहते है?"
+   "text": "Q. What is inflammation?"
   },
   {
    "type": "text",
-   "text": "उत्तर - शोथ एक शरीर में चोट या संक्रमण से होने वाली प्रतिरक्षा तंत्र की एक शारीरिक प्रक्रिया हैं जिसमें सूक्षेमजीवों को मारने के लिए अनेक कोशिकाए बना देता है। नयी कोशिकाओं के बनने के प्रक्रम को शोथ कहते है। इसमें स्थानिय उतकों में सूजन, प्रदाह, लालीपन, और दर्द जैसे शारीरीक लक्षण पाए जाते है।"
+   "text": "Ans. Inflammation is a physiological process of the immune system in response to injury or infection in the body, in which it produces many cells to kill microbes. The process of formation of new cells (recruitment of cells to the affected tissue) is called inflammation. It shows physical symptoms such as swelling, burning sensation, redness, and pain in local tissues."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर - 2",
+   "text": "Additional Questions and Answers - 2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस जीवाणु का नाम बताइए जो पेप्टिक aor के लिए उतरदायी है।"
+   "text": "Q. Name the bacterium responsible for peptic ulcer."
   },
   {
    "type": "text",
-   "text": "उत्तर - हेलीकोबैक्टर पायलोरी।"
+   "text": "Ans. Helicobacter pylori."
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्रचंड (तीव्र) तथा दीर्ध कालिक रोग में अंतर लिखिए।"
+   "text": "Q. Write the difference between acute and chronic diseases."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रचंड (तीव्र) रोग"
+   "text": "Acute diseases"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. यह कम अवधि तक रहती है।",
-    "2. यह शरीर के कुछ ही अंगों को प्रभावित करता है।",
-    "3. यह समान्य स्वास्थ्य को प्रभावित नहीं करता है।",
-    "4. उदाहरण - खॉसी, बुखार, दस्त आदि।"
+    "1. They last for a short duration.",
+    "2. They affect only a few organs of the body.",
+    "3. They do not affect general health.",
+    "4. Examples: Cough, fever, diarrhoea, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "दीर्ध कालिक रोग",
+   "text": "Chronic diseases",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. यह लंबी अवधि तक रहती है।",
-    "2. यह शरीर के अधिकांश अंगों को प्रभावित करता है।",
-    "3. यह समान्य स्वास्थ्य को प्रभावित करता है।",
-    "4. उदाहरण - क्षय रोग, मधुमेह आदि।"
+    "1. They last for a long duration.",
+    "2. They affect most organs of the body.",
+    "3. They affect general health.",
+    "4. Examples: Tuberculosis, diabetes, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - उन दो आस्ट्रेलियाई चिकित्सकों का नाम बताइए जिन्हें पेप्टिक gor कें जीवाणु का पता लगानें के लिए 2005 में संयुक्त रूप से नोबेल पुरूस्कार दिया गया।"
+   "text": "Q. Name the two Australian physicians who were jointly awarded the Nobel Prize in 2005 for discovering the bacterium causing peptic ulcer."
   },
   {
    "type": "text",
-   "text": "उत्तर - रॉबिन वॉरेन तथा बैरी मार्शल।"
+   "text": "Ans. Robin Warren and Barry Marshall."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोई औषधी किसी विशेष वर्ग के रोगाणुओं पर ही प्रभाव डालती है किसी अन्य वर्ग के रोगाणुओं पर नहीं क्यों ?"
+   "text": "Q. Why does a drug act only against a specific group of microbes and not against other groups?"
   },
   {
    "type": "text",
-   "text": "उत्तर - क्योंकि औषधियों किसी विशेष वर्ग को ध्यान में रखकर ही बनाई जाती है। एक वर्ग के रोगाणुओं में जैव प्रक्रियाँ एक जैसी होती है, जबकि अन्य वर्ग में जैव प्रक्रिया अलग होती है।"
+   "text": "Ans. Because drugs are designed keeping a specific group in mind. Microbes in one group have similar biochemical processes, whereas those in another group have different biochemical processes."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेनिसिलिन नामक एन्टीबॉयोटिक किस प्रकार के जीवाणुओं पर प्रभावी है।"
+   "text": "Q. Which type of bacteria is the antibiotic penicillin effective against?"
   },
   {
    "type": "text",
-   "text": "उत्तर - पेनिसिलिन नामक एन्टीबॉयोटिक कोशिका भिति बनाने वाले जीवाणुओं पर प्रभावी है।"
+   "text": "Ans. The antibiotic penicillin is effective against bacteria that build cell walls."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोई भी एन्टीबॉयोटिक वायरस संक्रमण पर प्रभावी क्यों नहीं होता?"
+   "text": "Q. Why is no antibiotic effective against viral infections?"
   },
   {
    "type": "text",
-   "text": "उत्तर - बैक्टेरियाँ की तुलना में वायरस की जैव प्रक्रिया भिन्न होती है एन्टीबॉयोटिक बैक्टेरियाँ की अनेक स्पीशीज को तो प्रभावित कर पाता है परन्तु अन्य स्पीशीज जैसे वायरस पर अप्रभावी है।"
+   "text": "Ans. Viruses have different biochemical processes compared to bacteria. An antibiotic can affect many species of bacteria, but is ineffective against other species such as viruses."
   },
   {
    "type": "text",
-   "text": "प्रश्न - ऐसे मध्यस्थ जो रोगाणुओं को रोगी से अन्य पोषी तक पहुँचा देते है उन्हें क्या कहते है?"
+   "text": "Q. What are the intermediaries that carry microbes from a patient to another host called?"
   },
   {
    "type": "text",
-   "text": "उत्तर - रोगवाहक या Ae।"
+   "text": "Ans. Vectors."
   },
   {
    "type": "text",
-   "text": "प्रश्न - रैबीज के रोगवाहक का नाम बताइए।"
+   "text": "Q. Name the vector of rabies."
   },
   {
    "type": "text",
-   "text": "उत्तर - कुता या अन्य पशु।"
+   "text": "Ans. Dog or other animals."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जपानी मस्तिष्क ज्वर का रोग वाहक का नाम बताइए।"
+   "text": "Q. Name the vector of Japanese encephalitis."
   },
   {
    "type": "text",
-   "text": "उत्तर - मच्छर।"
+   "text": "Ans. Mosquito."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - प्रतिरक्षाकरण के नियम का मूल अधार क्या है?",
+   "text": "Q. What is the basic principle of immunisation?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - जब कोई रोगाणु पहली बार प्रतिरक्षा तंत्र पर हमला करता है तो यह तंत्र रोगाणुओं के प्रति क्रिया करता हैं और फिर विशिष्ट रूप से स्मरण कर लेता है। जब पुनः ऐसा ही रोगाणु संपर्क में आता है तो पुरी शक्ति से नष्ट कर देता हैं। पहले संक्रमण की अपेक्षा दुसरा संक्रमण जल्द ही समाप्त हो जाता है। यह प्रतिरक्षाकरण के नियम का मूल अधार है।"
+   "text": "Ans. When a microbe attacks the immune system for the first time, the system responds against the microbe and then remembers it specifically. When the same microbe comes into contact again, it destroys it with full vigour. The second infection is eliminated much sooner than the first infection. This is the basic principle of immunisation."
   },
   {
    "type": "text",
-   "text": "प्रश्न - संक्रामक रोगों में प्रतिरक्षा तंत्र की असफलता का मुख्य कारण क्या है?"
+   "text": "Q. What is the main reason for the failure of the immune system in infectious diseases?"
   },
   {
    "type": "text",
-   "text": "उत्तर - संक्रामक रोगों में प्रतिरक्षा तंत्र की असफलता का मुख्य कारण है।"
+   "text": "Ans. The main reasons for the failure of the immune system in infectious diseases are:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. पर्याप्त भोजन तथा पोषण की कमी।",
-    "2. प्रतिरक्षी कोशिकाओं का सक्रिय न होना।"
+    "1. Lack of adequate food and nutrition.",
+    "2. Failure of immune cells to become active."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - संक्रामक रोगों से निवारण का क्या उपाय है।"
+   "text": "Q. What are the measures for preventing infectious diseases?"
   },
   {
    "type": "text",
-   "text": "उत्तर - संक्रामक रोगों से निवारण का उपाय -"
+   "text": "Ans. Measures for preventing infectious diseases:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. टीकाकरण।",
-    "2. साफ वायु में रहें।",
-    "3. शुद्ध पानी पीयें।",
-    "4. स्वच्छता के साथ स्वच्छ तथा उचित मात्रा में भोजन।"
+    "1. Vaccination.",
+    "2. Live in clean air.",
+    "3. Drink pure water.",
+    "4. Clean and adequate food with proper hygiene."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्न - एन्टीबॉयोटिक कया है? यह किस प्रकार कार्य करता है?",
+   "text": "Q. What is an antibiotic? How does it work?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर - एन्टीबॉयोटिक एक रासायनिक औषधि हैं जो संक्रमण फैलाने वाले जीवाणुओं के विभिन्‍न स्पीशीज को मारता है। यह अपनी रक्षा कवच बनाने वाले जीवाणुओं के रक्षा कवच बनने की प्रक्रिया को बाधित कर देता है। जिससे जीवाणु असानी से मर जाते है। जैसे - पेनिसिलिन।"
+   "text": "Ans. An antibiotic is a chemical drug that kills various species of infection-causing bacteria. It blocks the process of making the protective cell wall in bacteria that build cell walls, causing the bacteria to die easily. Example: Penicillin."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - पेनिसिलिन क्या है? यह किस प्रकार कार्य करता है?",
+   "text": "Q. What is penicillin? How does it work?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर - पेनिसिलिन एक एन्टीबॉयोटिक औषधि हैं जो पेनेसिलिनम नामक कवक से बनाया जाता है। यह संक्रमण फैलाने वाले जीवाणुओं के विभिन्‍न स्पीशीज को मारता है। यह अपनी रक्षा कवच बनाने वाले जीवाणुओं के रक्षा कवच बनने की प्रक्रिया को बाधित कर देता है। जिससे जीवाणु असानी से मर जाते है।"
+   "text": "Ans. Penicillin is an antibiotic drug prepared from a fungus called Penicillium. It kills various species of infection-causing bacteria. It blocks the process of making the protective cell wall in bacteria that build cell walls, causing the bacteria to die easily."
   },
   {
    "type": "icons",
@@ -339,19 +339,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "अतिरिक्त"
+     "label": "Additional"
     },
     {
      "icon": "ic_3",
-     "label": "प्रत्यक्ष विधि"
+     "label": "Direct methods"
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्न - रोग"
+     "label": "Q. Disease"
     }
    ]
   }

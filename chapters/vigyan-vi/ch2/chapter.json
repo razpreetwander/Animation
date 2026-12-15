@@ -1,24 +1,24 @@
 {
- "title": "पाठ-2 भोजन के घटक",
+ "title": "Chapter 2: Components of Food",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "खाद्य पदार्थ :-",
-   "text": "प्रत्येक व्यंजन एक या एक से अधिक प्रकार की कच्ची सामग्री से बना होता है , जो हमें पादपों या जंतुओं से मिलते हैं।",
+   "term": "Food items:",
+   "text": "Each dish is made up of one or more types of raw materials, which we get from plants or animals.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "पोषक :-",
-   "text": "वे तत्व जो हमें वृद्धि और कार्य करने के लिए ऊर्जा देते है उन्हें पोषक कहते है।",
+   "term": "Nutrients:",
+   "text": "The components that provide us energy for growth and doing work are called nutrients.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "पोषक तत्व :-",
-   "text": "कार्बोहाइड्रेट , प्रोटीन , वसा , विटामिन तथा खनिज लवणों को पोषक तत्व कहते है।",
+   "term": "Nutrients:",
+   "text": "Carbohydrates, proteins, fats, vitamins, and mineral salts are called nutrients.",
    "color": "purple"
   },
   {
@@ -26,29 +26,47 @@
    "blocks": [
     {
      "type": "def",
-     "term": "कार्बोहाइड्रेट :-",
-     "text": "हमारे भोजन में पाए जाने वाले मुख्य कार्बोहाइड्रेट , मंड तथा शर्करा के रूप में होते हैं।",
+     "term": "Carbohydrates:",
+     "text": "The main carbohydrates found in our food are in the form of starch and sugars.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "कार्बोहाइड्रेट मुख्य रूप से हमारे शरीर को ऊर्जा प्रदान करते हैं।"
+     "text": "Carbohydrates mainly provide energy to our body."
     },
     {
      "type": "heading",
-     "text": "कार्बोहाइड्रेट के स्रोत :- चावल , गेहूँ , आलू , शकरकंदी , मक्का , पपीता आदि।",
+     "text": "Sources of carbohydrates: Rice, wheat, potato, sweet potato, maize, papaya, etc.",
      "color": "orange"
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "rice", "label": "चावल" },
-      { "icon": "wheat", "label": "गेहूँ" },
-      { "icon": "potato", "label": "आलू" },
-      { "icon": "sweet_potato", "label": "शकरकंदी" },
-      { "icon": "maize", "label": "मक्का" },
-      { "icon": "papaya", "label": "पपीता" }
+      {
+       "icon": "rice",
+       "label": "Rice"
+      },
+      {
+       "icon": "wheat",
+       "label": "Wheat"
+      },
+      {
+       "icon": "potato",
+       "label": "Potato"
+      },
+      {
+       "icon": "sweet_potato",
+       "label": "Sweet potato"
+      },
+      {
+       "icon": "maize",
+       "label": "Maize"
+      },
+      {
+       "icon": "papaya",
+       "label": "Papaya"
+      }
      ]
     }
    ]
@@ -58,8 +76,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "प्रोटीन :-",
-     "text": "बैंगनी रंग खाद्य पदार्थ में प्रोटीन की उपस्थिति दर्शाता है।",
+     "term": "Protein:",
+     "text": "A violet colour indicates the presence of protein in the food item.",
      "color": "purple"
     },
     {
@@ -71,7 +89,7 @@
     },
     {
      "type": "text",
-     "text": "प्रोटीन की आवश्यकता शरीर की वृद्धि तथा स्वस्थ रहने के लिए होती है।"
+     "text": "Proteins are needed for the growth and repair of our body."
     }
    ]
   },
@@ -80,29 +98,59 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "प्रोटीन के स्रोत :- पादप से चना , मटर , राजमा , मूँग ,सोयाबीन जंतु से मांस , अंडे , मछली , दूध , पनीर आदि।",
+     "text": "Sources of proteins: From plants — gram, peas, kidney beans, green gram, soyabean; from animals — meat, eggs, fish, milk, cottage cheese, etc.",
      "color": "green"
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "chana", "label": "चना" },
-      { "icon": "pea", "label": "मटर" },
-      { "icon": "rajma", "label": "राजमा" },
-      { "icon": "moong", "label": "मूँग" },
-      { "icon": "soyabean", "label": "सोयाबीन" }
+      {
+       "icon": "chana",
+       "label": "Gram"
+      },
+      {
+       "icon": "pea",
+       "label": "Peas"
+      },
+      {
+       "icon": "rajma",
+       "label": "Kidney beans"
+      },
+      {
+       "icon": "moong",
+       "label": "Green gram"
+      },
+      {
+       "icon": "soyabean",
+       "label": "Soyabean"
+      }
      ]
     },
     {
      "type": "icons",
      "color": "red",
      "items": [
-      { "icon": "meat", "label": "मांस" },
-      { "icon": "egg", "label": "अंडे" },
-      { "icon": "fish", "label": "मछली" },
-      { "icon": "milk", "label": "दूध" },
-      { "icon": "paneer", "label": "पनीर" }
+      {
+       "icon": "meat",
+       "label": "Meat"
+      },
+      {
+       "icon": "egg",
+       "label": "Eggs"
+      },
+      {
+       "icon": "fish",
+       "label": "Fish"
+      },
+      {
+       "icon": "milk",
+       "label": "Milk"
+      },
+      {
+       "icon": "paneer",
+       "label": "Cottage cheese"
+      }
      ]
     }
    ]
@@ -112,8 +160,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "वसा :-",
-     "text": "कागज पर तेल का धब्बा खाद्य पदार्थ में वसा की उपस्थिति दर्शाता है।",
+     "term": "Fats:",
+     "text": "An oily patch on paper shows that the food item contains fat.",
      "color": "orange"
     },
     {
@@ -125,7 +173,7 @@
     },
     {
      "type": "text",
-     "text": "वसा से हमारे शरीर को ऊर्जा मिलती है।"
+     "text": "Fats give energy to our body."
     }
    ]
   },
@@ -134,29 +182,59 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "वसा के स्रोत :- पादप से मूँगफली , तिल , गिरि , तेल जंतु से अंडे , मछली , मांस , दूध , घी , मक्खन आदि।",
+     "text": "Sources of fats: From plants — groundnuts, sesame seeds, nuts, oil; from animals — eggs, fish, meat, milk, clarified butter, butter, etc.",
      "color": "orange"
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "peanut", "label": "मूँगफली" },
-      { "icon": "sesame", "label": "तिल" },
-      { "icon": "giri", "label": "गिरि" },
-      { "icon": "oil", "label": "तेल" }
+      {
+       "icon": "peanut",
+       "label": "Groundnuts"
+      },
+      {
+       "icon": "sesame",
+       "label": "Sesame seeds"
+      },
+      {
+       "icon": "giri",
+       "label": "Nuts"
+      },
+      {
+       "icon": "oil",
+       "label": "Oil"
+      }
      ]
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "egg", "label": "अंडे" },
-      { "icon": "fish", "label": "मछली" },
-      { "icon": "meat", "label": "मांस" },
-      { "icon": "milk", "label": "दूध" },
-      { "icon": "ghee", "label": "घी" },
-      { "icon": "butter", "label": "मक्खन" }
+      {
+       "icon": "egg",
+       "label": "Eggs"
+      },
+      {
+       "icon": "fish",
+       "label": "Fish"
+      },
+      {
+       "icon": "meat",
+       "label": "Meat"
+      },
+      {
+       "icon": "milk",
+       "label": "Milk"
+      },
+      {
+       "icon": "ghee",
+       "label": "Clarified butter"
+      },
+      {
+       "icon": "butter",
+       "label": "Butter"
+      }
      ]
     }
    ]
@@ -166,21 +244,21 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विटामिन :-",
-     "text": "विटामिन कई प्रकार के होते हैं, जिन्हें अलग नामों को जाना जाता है।",
+     "term": "Vitamins:",
+     "text": "Vitamins are of different kinds, known by different names.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "विटामिन A , विटामिन B , विटामिन C , विटामिन D , विटामिन E , विटामिन K के नाम से जाना जाता है।"
+     "text": "They are known as Vitamin A, Vitamin B, Vitamin C, Vitamin D, Vitamin E, and Vitamin K."
     },
     {
      "type": "text",
-     "text": "विटामिनों के एक समूह को विटामिन B-कॉम्प्लैक्स कहते है।"
+     "text": "There is also a group of vitamins called Vitamin B-complex."
     },
     {
      "type": "text",
-     "text": "हमारे शरीर मे अल्प मात्रा में आवश्यकता होती है।"
+     "text": "Our body needs all types of vitamins in small quantities."
     },
     {
      "type": "figure",
@@ -198,14 +276,14 @@
      "type": "list",
      "color": "blue",
      "items": [
-      "**विटामिन A :-** हमारी त्वचा तथा आँखों को स्वस्थ रखता है।",
-      "**विटामिन C :-** रोगों से लड़ने में हमारी मदद करता है।",
-      "**विटामिन D :-** हमारी अस्थियों और दाँतो के लिए कैल्शियम का उपयोग करने में हमारे शरीर की सहायता करता है।"
+      "**Vitamin A:** Keeps our skin and eyes healthy.",
+      "**Vitamin C:** Helps the body to fight against many diseases.",
+      "**Vitamin D:** Helps our body to use calcium for bones and teeth."
      ]
     },
     {
      "type": "text",
-     "text": "हमारा शरीर भी सूर्य के प्रकाश की उपस्थिति से विटामिन D बनाता है।"
+     "text": "Our body also prepares Vitamin D in the presence of sunlight."
     }
    ]
   },
@@ -214,22 +292,31 @@
    "blocks": [
     {
      "type": "def",
-     "term": "खनिज लवण :-",
-     "text": "हमारे शरीर के उचित विकास तथा अच्छे स्वास्थ्य के लिए प्रत्येक खनिज लवण की आवश्यकता है।",
+     "term": "Minerals:",
+     "text": "Each mineral is essential for proper growth of the body and to maintain good health.",
      "color": "green"
     },
     {
      "type": "heading",
-     "text": "खनिज लवण के स्रोत :- आयोडीन , अदरक , केकड़ा ।",
+     "text": "Sources of minerals: Iodine, ginger, crab.",
      "color": "green"
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "iodine", "label": "आयोडीन" },
-      { "icon": "ginger", "label": "अदरक" },
-      { "icon": "crab", "label": "केकड़ा" }
+      {
+       "icon": "iodine",
+       "label": "Iodine"
+      },
+      {
+       "icon": "ginger",
+       "label": "Ginger"
+      },
+      {
+       "icon": "crab",
+       "label": "Crab"
+      }
      ]
     }
    ]
@@ -239,16 +326,25 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "फास्फोरस के स्रोत :- दूध , केला , गेंहूँ ।",
+     "text": "Sources of phosphorus: Milk, banana, wheat.",
      "color": "orange"
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "milk", "label": "दूध" },
-      { "icon": "banana", "label": "केला" },
-      { "icon": "wheat", "label": "गेंहूँ" }
+      {
+       "icon": "milk",
+       "label": "Milk"
+      },
+      {
+       "icon": "banana",
+       "label": "Banana"
+      },
+      {
+       "icon": "wheat",
+       "label": "Wheat"
+      }
      ]
     }
    ]
@@ -258,16 +354,25 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "लोहे के स्रोत :- पालक , सेब , यकृत ।",
+     "text": "Sources of iron: Spinach, apple, liver.",
      "color": "red"
     },
     {
      "type": "icons",
      "color": "red",
      "items": [
-      { "icon": "spinach", "label": "पालक" },
-      { "icon": "apple", "label": "सेब" },
-      { "icon": "liver", "label": "यकृत" }
+      {
+       "icon": "spinach",
+       "label": "Spinach"
+      },
+      {
+       "icon": "apple",
+       "label": "Apple"
+      },
+      {
+       "icon": "liver",
+       "label": "Liver"
+      }
      ]
     }
    ]
@@ -277,15 +382,21 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "कैल्सियम के स्रोत :- दूध , अंडा आदि ।",
+     "text": "Sources of calcium: Milk, egg, etc.",
      "color": "blue"
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "milk", "label": "दूध" },
-      { "icon": "egg", "label": "अंडा" }
+      {
+       "icon": "milk",
+       "label": "Milk"
+      },
+      {
+       "icon": "egg",
+       "label": "Egg"
+      }
      ]
     }
    ]
@@ -295,28 +406,43 @@
    "blocks": [
     {
      "type": "def",
-     "term": "रुक्षांश :-",
-     "text": "हमारे शरीर को आहारी रेशों तथा जल की भी आवश्यकता होती है।",
+     "term": "Roughage:",
+     "text": "Our body also needs dietary fibres and water.",
      "color": "green"
     },
     {
      "type": "text",
-     "text": "आहारी रेशे रुक्षांश के नाम से भी जाने जाते हैं।"
+     "text": "Dietary fibres are also known as roughage."
     },
     {
      "type": "heading",
-     "text": "रुक्षांश के मुख्य स्रोत :- साबुत खाद्यान्न , दाल , आलू , ताजे फल , और सब्जियां है।",
+     "text": "Main sources of roughage: Whole grains, pulses, potatoes, fresh fruits, and vegetables.",
      "color": "green"
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "grain", "label": "साबुत खाद्यान्न" },
-      { "icon": "dal", "label": "दाल" },
-      { "icon": "potato", "label": "आलू" },
-      { "icon": "fruit", "label": "ताजे फल" },
-      { "icon": "vegetables", "label": "सब्जियां" }
+      {
+       "icon": "grain",
+       "label": "Whole grains"
+      },
+      {
+       "icon": "dal",
+       "label": "Pulses"
+      },
+      {
+       "icon": "potato",
+       "label": "Potato"
+      },
+      {
+       "icon": "fruit",
+       "label": "Fresh fruits"
+      },
+      {
+       "icon": "vegetables",
+       "label": "Vegetables"
+      }
      ]
     }
    ]
@@ -328,9 +454,9 @@
      "type": "list",
      "color": "blue",
      "items": [
-      "रुक्षांश बिना पचे भोजन को बाहर निकालने में हमारे शरीर की सहायता करता है।",
-      "जल भोजन में उपस्थित पोषकों को अवशोषित करने में हमारे शरीर की सहायता करता है।",
-      "यह कुछ अपशिष्ट– पदार्थों , जैसे कि मूत्र तथा पसीने को शरीर से बाहर निकालने में सहायता करता है।"
+      "Roughage helps our body get rid of undigested food.",
+      "Water helps our body to absorb nutrients from food.",
+      "It also helps in throwing out some wastes from the body as urine and sweat."
      ]
     },
     {
@@ -344,8 +470,8 @@
   },
   {
    "type": "def",
-   "term": "आहार :-",
-   "text": "सामान्यतः पूरे दिन में जो कुछ भी हम खाते हैं , उसे आहार कहते हैं।",
+   "term": "Diet:",
+   "text": "Normally, whatever we eat in a whole day is called our diet.",
    "color": "purple"
   },
   {
@@ -353,38 +479,68 @@
    "blocks": [
     {
      "type": "def",
-     "term": "संतुलित आहार :-",
-     "text": "हमारे शरीर की वृद्धि और अच्छे स्वास्थ्य को बनाए रखने के लिए हमारे आहार में वे सभी पोषक तत्व उचित मात्रा में होने चाहिए जिनकी हमारे शरीर को आवश्यकता है।",
+     "term": "Balanced diet:",
+     "text": "For growth and the maintenance of good health, our diet should have all the nutrients that our body needs, in right quantities.",
      "color": "green"
     },
     {
      "type": "text",
-     "text": "1.दालें , मूँगफली , सोयाबीन , अंकुरित बीज ( मूँग व चना )"
+     "text": "1. Pulses, groundnut, soyabean, sprouted seeds (green gram and Bengal gram)"
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "dal", "label": "दालें" },
-      { "icon": "peanut", "label": "मूँगफली" },
-      { "icon": "soyabean", "label": "सोयाबीन" },
-      { "icon": "sprout_seed", "label": "अंकुरित बीज" }
+      {
+       "icon": "dal",
+       "label": "Pulses"
+      },
+      {
+       "icon": "peanut",
+       "label": "Groundnuts"
+      },
+      {
+       "icon": "soyabean",
+       "label": "Soyabean"
+      },
+      {
+       "icon": "sprout_seed",
+       "label": "Sprouted seeds"
+      }
      ]
     },
     {
      "type": "text",
-     "text": "2. केला , पालक , सत्तू , गुड़ , फल व सब्जियाँ आदि ।"
+     "text": "2. Banana, spinach, roasted gram flour, jaggery, fruits, and vegetables, etc."
     },
     {
      "type": "icons",
      "color": "green",
      "items": [
-      { "icon": "banana", "label": "केला" },
-      { "icon": "spinach", "label": "पालक" },
-      { "icon": "sattu", "label": "सत्तू" },
-      { "icon": "jaggery", "label": "गुड़" },
-      { "icon": "fruit", "label": "फल" },
-      { "icon": "vegetables", "label": "सब्जियाँ" }
+      {
+       "icon": "banana",
+       "label": "Banana"
+      },
+      {
+       "icon": "spinach",
+       "label": "Spinach"
+      },
+      {
+       "icon": "sattu",
+       "label": "Roasted gram flour"
+      },
+      {
+       "icon": "jaggery",
+       "label": "Jaggery"
+      },
+      {
+       "icon": "fruit",
+       "label": "Fruit"
+      },
+      {
+       "icon": "vegetables",
+       "label": "Vegetables"
+      }
      ]
     }
    ]

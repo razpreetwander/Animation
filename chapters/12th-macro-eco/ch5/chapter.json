@@ -1,293 +1,293 @@
 {
- "title": "पाठ - 5 सरकारी बजट एवं अर्थव्यवस्था",
+ "title": "Chapter 5 - Government Budget and the Economy",
  "subtitle": "MACROECONOMICS · GRADE 12 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- मिश्रित अर्थव्यवस्था में निजी क्षेत्र के अतिरिक्त सरकार भी होती है, जो महत्त्वपूर्ण भूमिका निभाती है। कुछ वस्तुएँ, जिन्हें सार्वजनिक वस्तुएँ कहते हैं, (जैसे-राष्ट्रीय प्रतिरक्षा, सड़क, लोक प्रशासन) निजी वस्तुओं (जैसे-कपड़े, कार, खाद्य पदार्थ) से भिन्न होती हैं और इनकी प्राप्ति बाज़ार तंत्र से नहीं हो सकती है अर्थात्‌ वैयक्तिक उपभोक्ताओं और उत्पादकों के बीच संव्यवहार से नहीं हो सकती है इसके लिए सरकार की आवश्यकता होती है।"
+   "text": "Points to Remember - In a mixed economy, besides the private sector, there is also the government, which plays an important role. Certain goods, called public goods (such as national defence, roads, public administration), differ from private goods (such as clothes, cars, food items) and cannot be obtained through the market mechanism, i.e., through transactions between individual consumers and producers; the government is needed for this."
   },
   {
    "type": "text",
-   "text": "सरकार अपनी कर व व्यय नीति के द्वारा आय को इस प्रकार से वितरण करने का प्रयास करती है, जो कि समाज के द्वारा \"उचित\" माना जाता है। सार्वजनिक और निजी वस्तुओं में दो मुख्य अंतर हैं। प्रथम सार्वजनिक वस्तुओं का लाभ किसी उपभोक्ता विशेष तक ही सीमित नहीं रहता है, बल्कि इसका लाभ सबको मिलता है, किंतु किसी निजी वस्तुओं के मामले में ऐसा नहीं होता है।"
+   "text": "Through its tax and expenditure policy, the government tries to distribute income in a way that is considered \"fair\" by society. There are two main differences between public and private goods. First, the benefits of public goods are not limited to any specific consumer, rather everyone benefits from them, whereas this is not the case with private goods."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 सरकारी बजट एवं अर्थव्यवस्था",
+   "caption": "Chapter 5 - Government Budget and the Economy",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ऐसे उत्पादों का उपभोग कई व्यक्तियों के द्वारा होता है और ये \"प्रतिस्पर्धी\" नहीं होते हैं; क्योंकि एक व्यक्ति अन्य व्यक्तियों के उपभोग को कम किये बगैर इनका भरपूर उपयोग कर सकता है। भुगतान नहीं करने वाले उपभोगकर्ताओं को सार्वजनिक वस्तुओं के उपभोग से वंचित नहीं किया जा सकता है इसीलिए सार्वजनिक वस्तुओं पर शुल्क लगाना कठिन अथवा असंभव होता है।"
+   "text": "Such goods are consumed by several individuals simultaneously and are \"non-rivalrous\", because one individual can make full use of them without reducing the consumption of others. Non-paying users cannot be excluded from consuming public goods; therefore, it is difficult or impossible to charge a fee for public goods."
   },
   {
    "type": "text",
-   "text": "इसे ही, \"मुफ्तखोरी की समस्या कहते हैं।\" सरकारी बजट का अर्थ \"बजट आगामी वित्तीय वर्ष में सरकार की अनुमानित आय और अनुमानित व्यय का मदवार विवरण होता है\" दूसरे शब्दों में इसमें विभिन्न शीर्षकों के अंतर्गत होने वाला प्रत्याशित व्यय और व्यय के लिए साधन जुटाने के प्रस्तावित स्रोतों का ब्योरा होता है। बजट के दो भाग होते हैं। i. प्राप्तियाँ, ii. व्यय।"
+   "text": "This is called the \"free-rider problem\". Meaning of Government Budget: \"A budget is an item-wise statement of the estimated income and estimated expenditure of the government in the upcoming financial year.\" In other words, it contains details of anticipated expenditure under different heads and the proposed sources for raising resources for that expenditure. A budget has two parts: i. Receipts, ii. Expenditure."
   },
   {
    "type": "text",
-   "text": "बजट के मुख्य तीन कारक निम्नलिखित हैं- यह सरकार की प्राप्तियों और व्यय के अनुपातों का विवरण होता है। बजट अनुमानों की अवधि सामान्यता एक वर्ष होती है। व्यय की मद्दे और आय के स्रोत सरकार की नीतियों और लक्ष्यों के अनुरूप रखे जाते हैं। बजट लागू करने से पहले इसे संसद अथवा विधान सभा या अन्य प्राधिकरण द्वारा पास करवाना आवश्यक होता है।"
+   "text": "The three main features of a budget are as follows: It is a statement of the estimates of government receipts and expenditure. The period of budget estimates is generally one year. Items of expenditure and sources of revenue are kept in accordance with the policies and goals of the government. Before implementing a budget, it is necessary to get it passed by Parliament, a State Legislature, or another authority."
   },
   {
    "type": "text",
-   "text": "बजट के उद्देश्य व महत्त्व आर्थिक विकास की गति को तेज करना। सरकार रोजगार के नए अवसर निर्माण करके और गरीबों को अधिक से अधिक सामाजिक लाभ देकर गरीबी और बेरोजगारी दूर कर सकती है। आय में विषमता दूर करना/आय का पुनः वितरण संसाधनों के उचित आबंटन आर्थिक स्थिरता सार्वजनिक उद्यमों का प्रबंध तथा वित्तीयन बजट के अवयव या घटक बजट को दो भागों-बजट राजस्व और बजट पूँजीगत में बाँटा जाता है। राजस्व बजट में सरकार की अनुमानित राजस्व प्राप्तियाँ और इनके द्वारा पूरे किए गए खर्चों का विवरण होता है। राजस्व प्राप्तियों में दोनों कर और गैर कर प्राप्तियाँ शामिल की जाती हैं। पूँजीगत बजट में सरकार की पूँजीगत प्राप्तियाँ और भुगतानों का विवरण होता है। सरकारी बजट राजस्व बजट"
+   "text": "Objectives and Importance of Budget: Accelerating the pace of economic growth; the government can remove poverty and unemployment by creating new employment opportunities and providing maximum social benefits to the poor; reducing inequalities in income / redistribution of income; proper allocation of resources; economic stability; management and financing of public enterprises. Components of Budget: The budget is divided into two parts — Revenue Budget and Capital Budget. The Revenue Budget contains details of the estimated revenue receipts of the government and the expenditure met through them. Both tax and non-tax receipts are included in revenue receipts. The Capital Budget contains details of the capital receipts and payments of the government. Government Budget: Revenue Budget"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. राजस्व प्राप्तियाँ",
-    "2. पूँजीगत प्राप्तियाँ"
+    "1. Revenue Receipts",
+    "2. Capital Receipts"
    ]
   },
   {
    "type": "text",
-   "text": "पूँजीगत बजट"
+   "text": "Capital Budget"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. राजस्व व्यय",
-    "2. पूँजीगत व्यय"
+    "1. Revenue Expenditure",
+    "2. Capital Expenditure"
    ]
   },
   {
    "type": "text",
-   "text": "बजट को दो भागों में बाँटा जाता है-"
+   "text": "The budget is divided into two parts:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. बजट प्राप्तियाँ- इससे तात्पर्य एक वित्तीय वर्ष की अवधि में सरकार की सभी स्रोतों से अनुमानित मौ द्रिक प्राप्तियों से है। बजट"
+    "1. Budget Receipts - This refers to the estimated monetary receipts of the government from all sources during a financial year. Budget"
    ]
   },
   {
    "type": "text",
-   "text": "प्राप्तियों को निम्न दो उप-वर्गों में बाँटा जा सकता है- राजस्व प्राप्तियाँ तथा पूँजीगत प्राप्तियाँ।"
+   "text": "receipts can be divided into the following two sub-categories: Revenue Receipts and Capital Receipts."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. बजट व्यय इससे तात्पर्य एक वित्तीय वर्ष की अवधि में सरकार द्वारा विभिन्न मदों के ऊपर की जाने वाली अनुमानित व्यय से है।"
+    "2. Budget Expenditure: This refers to the estimated expenditure to be incurred by the government on various items during a financial year."
    ]
   },
   {
    "type": "text",
-   "text": "बजट व्यय को निम्न दो मुख्य उप वर्गों में बाँटा जाता है, राजस्व व्यय तथा पूँजीगत व्यय।"
+   "text": "Budget expenditure is divided into the following two main sub-categories: Revenue Expenditure and Capital Expenditure."
   },
   {
    "type": "text",
-   "text": "बजट प्राष्तियाँ के भाग"
+   "text": "Parts of Budget Receipts"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. राजस्व प्राष्तियाँ",
-    "1. कर राजस्व",
-    "1. प्रत्यक्ष कर"
+    "1. Revenue Receipts",
+    "1. Tax Revenue",
+    "1. Direct Taxes"
    ]
   },
   {
    "type": "text",
-   "text": "आय कर निगम कर सम्पत्ति कर"
+   "text": "Income Tax, Corporation Tax, Wealth Tax"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. अप्रत्यक्ष कर"
+    "2. Indirect Taxes"
    ]
   },
   {
    "type": "text",
-   "text": "बिक्री कर सेवा कर मनोरंजन कर"
+   "text": "Sales Tax, Service Tax, Entertainment Tax"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. गैर कर राजस्व"
+    "2. Non-Tax Revenue"
    ]
   },
   {
    "type": "text",
-   "text": "व्यावसायिक राजस्व ब्याज प्राप्तियाँ लाभ और लाभांश अनुदान फीस लाइसेंस फीस जुर्माना एसचीट"
+   "text": "Commercial Revenue, Interest Receipts, Profits and Dividends, Grants, Fees, Licence Fees, Fines, Escheat"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. पूँजीगत प्राप्तियाँ"
+    "2. Capital Receipts"
    ]
   },
   {
    "type": "text",
-   "text": "उधार एवं अन्य देयता ऋण की वसूली विनिवेश प्रत्यक्ष कर प्रत्यक्ष कर वह कर है जो उसी व्यक्ति द्वारा दिया जाता है जिस पर कानूनी रूप में लगाया जाता है। इस कर का भार अन्य व्यक्तियों पर नहीं टाला जा सकता है।"
+   "text": "Borrowing and other liabilities, Recovery of loans, Disinvestment. Direct Tax: A direct tax is a tax that is paid by the same person on whom it is legally imposed. The burden of this tax cannot be shifted to other persons."
   },
   {
    "type": "text",
-   "text": "उदाहरण- आय कर, सम्पत्ति कर अप्रत्यक्ष कर अप्रत्यक्ष कर वे कर हैं जो लगाए तो किसी एक व्यक्ति पर जाते हैं किंतु इनका आंशिक या पूर्ण रूप से भुगतान किसी अन्य व्यक्ति को करना पड़ता है। इस कर का भार अन्य व्यक्तियों पर टाला जा सकता है।"
+   "text": "Examples: Income tax, Wealth tax. Indirect Tax: Indirect taxes are those taxes which are imposed on one person, but have to be paid partially or wholly by another person. The burden of this tax can be shifted to other persons."
   },
   {
    "type": "text",
-   "text": "उदाहरण- बिक्री कर, मूल्य वृद्धि कर (VAT) राजस्व प्राप्तियों और पूँजीगत प्राप्तियों में अंतर राजस्व प्राप्तियाँ-"
+   "text": "Examples: Sales tax, Value Added Tax (VAT). Difference between Revenue Receipts and Capital Receipts — Revenue Receipts:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. वे सरकारी प्राप्तियाँ हैं जिनसे"
+    "1. These are government receipts which"
    ]
   },
   {
    "type": "text",
-   "text": "i. देनदारियाँ उत्पन्न नहीं होती या ii. परिसंपत्तियाँ कम नहीं होती।"
+   "text": "i. neither create liabilities nor ii. reduce assets."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. इनसे न तो सरकार की देनदारी बनती हैं और न ही सरकार की परिसंपत्ति कम होती हैं।",
-    "3. राजस्व प्राप्तियों को फिर दो श्रेणियों-कर राजस्व और गैर-कर राजस्व में बाँटा जाता है।"
+    "2. They neither create any liability for the government nor reduce any asset of the government.",
+    "3. Revenue receipts are further divided into two categories: tax revenue and non-tax revenue."
    ]
   },
   {
    "type": "text",
-   "text": "पूँजीगत प्राप्तियाँ-"
+   "text": "Capital Receipts:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. वे सरकारी प्राप्तियाँ हैं जिनसे"
+    "1. These are government receipts which"
    ]
   },
   {
    "type": "text",
-   "text": "i. (ऋण वापस करने की देयता) देनदारियाँ बढ़ती हैं या ii. जिनसे परिसंपत्तियाँ कम होती हैं।"
+   "text": "i. increase liabilities (obligation to repay loans) or ii. reduce assets."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. उधार लेने से देनदारियाँ बढ़ती हैं जबकि उधार देने से परिसंपत्तियाँ बढ़ती हैं।",
-    "3. पूँजीगत प्राप्तियों को मुख्यतः तीन वर्गों में बाँटा जाता है-"
+    "2. Borrowing increases liabilities, whereas lending increases assets.",
+    "3. Capital receipts are mainly divided into three categories:"
    ]
   },
   {
    "type": "text",
-   "text": "i. ऋणों की वसूली, ii. विनिवेश और iii. आंतरिक व विदेशी ऋण।"
+   "text": "i. Recovery of loans, ii. Disinvestment, and iii. Internal and foreign borrowings."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. राजस्व प्राप्तियों और पूँजीगत प्राप्तियों में मुख्य अंतर यह है कि राजस्व प्राप्तियों में सरकार भविष्य में पैसा वापस करने"
+    "4. The main difference between revenue receipts and capital receipts is that in revenue receipts, the government is not obliged to repay money in the future,"
    ]
   },
   {
    "type": "text",
-   "text": "के लिए बाध्य नहीं है, जबकि पूँजीगत प्राप्तों में सरकार ब्याज सहित उधार ली गई राशि वापस करने के लिए बाध्य है।"
+   "text": "whereas in capital receipts, the government is obliged to repay the borrowed amount along with interest."
   },
   {
    "type": "text",
-   "text": "सरकारी व्यय का अर्थ व वर्गीकरण सरकारी व्यय में आशय सरकार द्वारा एक वित्तीय वर्ष में विभिन्न शीर्षकों के अंतर्गत किए जाने वाले अनुमानित व्यय से है। राजस्व प्राप्तियाँ और पूँजीगत प्राप्तियाँ की भाँति, बजट व्यय भी दो किस्मों का है i. राजस्व व्यय और ii. पूँजीगत व्यय नीचे घटकों सहित दिखाया गया है। बजट सरकारी व्यय राजस्व व्यय पूँजीगत व्यय (व्यय जो न परिसंपत्ति बनाए और न ही देनदारारी कम करें) घटक- i. ब्याज की अदायगी ii. वेतन व पेंशन का भुगतान iii. अनुदान व आर्थिक सहायता iv."
+   "text": "Meaning and Classification of Government Expenditure: Government expenditure refers to the estimated expenditure to be incurred by the government under different heads during a financial year. Like revenue receipts and capital receipts, budget expenditure is also of two types: i. Revenue Expenditure and ii. Capital Expenditure, shown below along with components. Budget: Government Expenditure — Revenue Expenditure, Capital Expenditure. Revenue Expenditure (expenditure that neither creates an asset nor reduces a liability) — Components: i. Payment of interest, ii. Payment of salaries and pensions, iii. Grants and subsidies, iv."
   },
   {
    "type": "text",
-   "text": "शिक्षा व स्वास्थ्य सेवाएँ v. रक्षा सेवाएँ व्यय पूँजीगत व्यय (व्यय जों परिसंपति बनाए या देनदारी कम करें) घटक- i. सड़कों, पुलों, भवनों का निर्माण ii. भूमि तथा मशीनरी की खरीद iii. शेयरों में निवेश iv. राज्यों और विदेश सरकार को ऋण v. ऋणों की अदायगी राजस्व व्यय और पूँजीगत व्यय में अंतर जिस व्यय से (i) न तो परिसंपत्तियों का निर्माण होता है और (ii) न ही देनदारियों में कमी आती हैं उसे राजस्व व्यय माना जाता हैं। सामान्यतः राजस्व व्यय से प्रत्यक्षतः किसी संपत्ति का सृजन नहीं होता है।"
+   "text": "Education and health services, v. Defence services expenditure. Capital Expenditure (expenditure that creates an asset or reduces a liability) — Components: i. Construction of roads, bridges, and buildings, ii. Purchase of land and machinery, iii. Investment in shares, iv. Loans to states and foreign governments, v. Repayment of loans. Difference between Revenue Expenditure and Capital Expenditure: An expenditure that (i) neither creates assets nor (ii) reduces liabilities is regarded as revenue expenditure. Generally, revenue expenditure does not directly create any asset."
   },
   {
    "type": "text",
-   "text": "राजस्व व्यय के उदाहरण हैं-सरकारी कर्मचारियों के वेतन के लिए गए ऋण पर ब्याज की अदायगी, पेंशन, आर्थिक सहायता, अनुदान, ग्रामीण विकास, शिक्षा व स्वास्थ्य तथा रक्षा सेवाएँ आदि। जिस व्यय के फलस्वरूप (i) परिसंपत्तियों का निर्माण हो या (ii) देनदारियों में कमी आए, वह पूँजीगत व्यय माना जाता है।"
+   "text": "Examples of revenue expenditure are salaries of government employees, interest payments on loans taken, pensions, subsidies, grants, rural development, education and health, and defence services, etc. An expenditure as a result of which (i) assets are created or (ii) liabilities are reduced is regarded as capital expenditure."
   },
   {
    "type": "text",
-   "text": "इसमें (i) भूमि, इमारतों, मशीनरी, उपकरण आदि जैसे पूँजीगत संपत्तियों की प्राप्ति पर व्यय (ii) शेयरों की खरीदारी पर व्यय और (iii) राज्यों व केंद्र शासित सरकारें तथा सरकारी कंपनियों को दिए गए ऋण शामिल किए जाते हैं। पूंजीगत व्यय में राज्य सरकारों, संघ राज्य क्षेत्रों की सरकारों, सार्वजनिक उद्यमों और विदेशी सरकारों को दिए गए ऋण व अग्रिम तथा शेयरों में निवेश भी शामिल होते हैं।"
+   "text": "It includes (i) expenditure on acquisition of capital assets such as land, buildings, machinery, equipment, etc., (ii) expenditure on purchase of shares, and (iii) loans given to states, union territory governments, and government companies. Capital expenditure also includes loans and advances given to state governments, union territory governments, public enterprises, and foreign governments, as well as investment in shares."
   },
   {
    "type": "text",
-   "text": "योजना व्यय और गैर-योजना व्यय में अंतर इससे अभिप्राय उस अनुमानित व्यय से है जिसे चालू पंचवर्षीय योजना में शामिल परियोजनाओं और कार्यक्रमों के लागू करने पर सर्च करने का प्रावधान बजट में किया गया हो। बजट में ऐसे खर्चों का प्रावधान, 'योजना व्यय' कहलाता है। चालू पंचवर्षीय योजना से संबंधित व्यय को छोड़कर सरकार के अन्य सब व्यय, गैर-योजना व्यय कहलाते हैं। दूसरे शब्दों में गैर-योजना व्यय ऐसे सार्वजनिक व्यय को कहते हैं, जिनके विषय में योजना प्रस्तावों में कोई प्रावधान नहीं होता।"
+   "text": "Difference between Plan Expenditure and Non-Plan Expenditure: Plan expenditure refers to that estimated expenditure for which a provision is made in the budget to spend on implementing projects and programmes included in the current Five-Year Plan. Provision of such expenses in the budget is called 'Plan Expenditure'. All other expenditures of the government, excluding expenditure related to the current Five-Year Plan, are called Non-Plan Expenditure. In other words, non-plan expenditure refers to such public expenditure regarding which there is no provision in the plan proposals."
   },
   {
    "type": "text",
-   "text": "विकासात्मक व्यय और गैर-विकासात्मक व्यय में अंतर ऐसे कार्यों पर व्यय जिनका देश के आर्थिक व सामाजिक विकास से प्रत्यक्ष संबंध होता है, विकासात्मक व्यय कहलाता हैं। जैसे-कृषि औद्योगिक विकास, शिक्षा, चिकित्सा ग्रामीण विकास, सामाजिक कल्याण, वैज्ञानिक अनुसंधान आदि से संबंधित क्रियाओं पर व्यय विकासात्मक व्यय कहलाता हैं। सरकार की आवश्यक सामान्य सेवाओं पर व्यय, गैर-विकासात्मक व्यय कहलाता है।"
+   "text": "Difference between Developmental Expenditure and Non-Developmental Expenditure: Expenditure on such activities which have a direct relation with the economic and social development of the country is called developmental expenditure. For example, expenditure on activities related to agriculture, industrial development, education, medical care, rural development, social welfare, scientific research, etc., is called developmental expenditure. Expenditure on essential general services of the government is called non-developmental expenditure."
   },
   {
    "type": "text",
-   "text": "उदाहरणार्थ प्रशासन, कानून व्यवस्था, पुलिस, जेल, न्यायाधीशों, कर वसूली, पेंशन, अकाल सहायता, अनाज और कपड़ों पर आर्थिक सहायता आदि पर व्यय गैर-विकासात्मक व्यय कहलाता है। सरकार का वह बजट जिसमें सरकार की अनुमानित प्राप्तियाँ, सरकार के अनुमानित व्यय के बराबर दिखाई गई हों, संतुलित बजट कहलाता है।"
+   "text": "For example, expenditure on administration, law and order, police, jails, judges, tax collection, pensions, famine relief, subsidies on foodgrains and clothing, etc., is called non-developmental expenditure. A government budget in which the estimated receipts of the government are shown equal to the estimated expenditure of the government is called a Balanced Budget."
   },
   {
    "type": "text",
-   "text": "संतुलित बजट अनुमानित प्राप्तियाँ = अनुमानित व्यय जब बजट में सरकार की प्राप्तियाँ, सरकार के खर्चों से अधिक दिखाई जाती हैं, तो उस बचत को बजट कहते हैं।"
+   "text": "Balanced Budget: Estimated Receipts = Estimated Expenditure. When in a budget the government's receipts are shown to be more than the government's expenditure, it is called a Surplus Budget."
   },
   {
    "type": "text",
-   "text": "सांकेतिक रूप में- बचत का बजट = अनुमानित सरकारी प्राप्तियाँ > अनुमानित सरकारी व्यय जब बजट में सरकारी व्यय, सरकारी प्राप्तियों से अधिक दिखाया जाता है, तो उस बजट को घाटे का बजट कहते हैं।"
+   "text": "Symbolically: Surplus Budget = Estimated Government Receipts > Estimated Government Expenditure. When in a budget government expenditure is shown to be more than government receipts, that budget is called a Deficit Budget."
   },
   {
    "type": "text",
-   "text": "घाटे का बजट = अनुमानित सरकारी प्राप्तियाँ < अनुमानित सरकारी व्यय बजट घाटा बजटीय घाटे से अभिप्राय सरकार के कुल व्यय का, कुल प्राप्तियों से अधिक होने से है।"
+   "text": "Deficit Budget = Estimated Government Receipts < Estimated Government Expenditure. Budget Deficit: Budgetary deficit refers to the excess of total expenditure of the government over total receipts."
   },
   {
    "type": "text",
-   "text": "बजट घाटा = कुल व्यय - कुल प्राप्तियाँ बजटीय घाटे के माप"
+   "text": "Budget Deficit = Total Expenditure - Total Receipts. Measures of Budgetary Deficit"
   },
   {
    "type": "text",
-   "text": "i. राजस्व घाटा = कुल राजस्व व्यय - कुल राजस्व प्राप्तियाँ"
+   "text": "i. Revenue Deficit = Total Revenue Expenditure - Total Revenue Receipts"
   },
   {
    "type": "text",
-   "text": "ii. राजकोषीय घाटा = कुल व्यय - उधार के बिना कुल प्राप्तियाँ"
+   "text": "ii. Fiscal Deficit = Total Expenditure - Total Receipts excluding Borrowings"
   },
   {
    "type": "text",
-   "text": "iii. प्राथमिक घाटा = रोजकोषीय घाटा - ब्याज अदायगियाँ राजस्व घाटा राजस्व घाटे से अभिप्राय सरकार की राजस्व प्राप्तियों की तुलना में राजस्व व्यय के अधिक होने से है। सूत्र के रूप में-"
+   "text": "iii. Primary Deficit = Fiscal Deficit - Interest Payments. Revenue Deficit: Revenue deficit refers to the excess of revenue expenditure over revenue receipts of the government. In formula form:"
   },
   {
    "type": "def",
-   "term": "राजस्व घाटा = कुल राजस्व घाटा",
-   "text": "कुल राजस्व प्राप्तियाँ राजस्व घाटा सरकार की अपबचतों को दशतति हैं, क्योंकि इस घाटे को सरकार अपनी पूंजीगत प्राप्तियों से उधार लेकर या अपनी परिसंपत्तियाँ बेचकर पूरा करती हैं। चूँकि सरकार अपने आधिक्य उपभोग व्यय को मुख्यतः पूँजी खाते से उधार लेकर पूरा करती है इसलिए स्फीतिकारी स्थिति उत्पन्न होने का भय बना रहता है।",
+   "term": "Revenue Deficit = Total Revenue Expenditure - Total Revenue Receipts",
+   "text": "Revenue Deficit = Total Revenue Expenditure - Total Revenue Receipts. Revenue deficit indicates the dissavings of the government, because the government meets this deficit by borrowing from its capital receipts or by selling its assets. Since the government meets its excess consumption expenditure mainly by borrowing on capital account, the fear of an inflationary situation arising remains.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "राजस्व घाटे के प्रभाव यह सरकार की भावी देनदारियों में वृद्धि करता है। यह सरकार के अनावश्यक व्ययों की जानकारी देता है। यह ऋणों के बोझ को बढ़ाता है।"
+   "text": "Implications of Revenue Deficit: It increases the future liabilities of the government. It highlights unnecessary expenditures of the government. It increases the burden of debt."
   },
   {
    "type": "text",
-   "text": "राजकोषीय घाटा राजकोषीय घाटे का अर्थ सरकार के कुल व्यय का उधार रहित कुल प्राप्तियों से अधिक हो जाने से है। दूसरे शब्दों में राजकोषीय घाटा - 'कुल व्यय की उधार रहित प्राप्तियों पर अधिकता है'।"
+   "text": "Fiscal Deficit: Fiscal deficit means the excess of total expenditure of the government over total receipts excluding borrowings. In other words, fiscal deficit is the 'excess of total expenditure over non-borrowing receipts'."
   },
   {
    "type": "text",
-   "text": "सूत्र के रूप में- राजकोषीय घाटा = कुल व्यय - उधार के बिना कुल प्राप्तियाँ"
+   "text": "In formula form: Fiscal Deficit = Total Expenditure - Total Receipts excluding Borrowings"
   },
   {
    "type": "text",
-   "text": "= कुल व्यय - राजस्व प्राप्तियाँ - उधार रहित पूंजीगत प्राप्तियाँ इससे स्फीतिकारी स्थिति पैदा होने की संभावना बनी रहती है, क्योंकि घाटे को पूरा करने के लिए सरकार RBI से ऋण लेती है जिसके लिए RBI नए नोट छापता है। फलस्वरूप अर्थव्यवस्था में मुद्रा की मात्रा बढ़ने से कीमतों के बढ़ने की स्थिति पैदा हो जाती है। दिदेशों से ऋण लेने के कारण विदेशों पर निर्भरता बढ़ जाती है जिससे उधार देने वाले देशों का भारत में आर्थिक व राजनैतिक हस्तक्षेप बढ़ जाता है। यह हमारी स्वतंत्रता को कुप्रभावित कर सकता है। जैसे-जैसे सरकार द्वारा लिए गए ऋण की मात्रा बढ़ती जाती है, वैसे-वैसे भविष्य में बढ़ते ब्याज के साथ ऋण वापस करने की देनदारियाँ भी बढ़ती जाती हैं तो अंत में यह ऋण कुचक्र या फंदे का रूप धारण कर लेता है।"
+   "text": "= Total Expenditure - Revenue Receipts - Non-debt Capital Receipts. This maintains the possibility of an inflationary situation arising, because to meet the deficit the government borrows from the RBI, for which the RBI prints new notes. Consequently, an increase in the quantity of money in the economy leads to a situation of rising prices. Borrowing from foreign countries increases dependence on abroad, due to which economic and political interference of lending countries in India increases. This can adversely affect our independence. As the amount of debt taken by the government increases, future liabilities to repay the loans with rising interest also increase, which eventually takes the form of a debt vicious cycle or debt trap."
   },
   {
    "type": "text",
-   "text": "राजकोषीय घाटे के प्रभाव यह मुद्रा स्फीति को बढ़ाता है। देश ऋण - जाल में फंस जाता है। यह देश के भावी विकास तथा प्रगति को कम करता है।"
+   "text": "Implications of Fiscal Deficit: It increases inflation. The country gets caught in a debt trap. It reduces the future development and progress of the country."
   },
   {
    "type": "text",
-   "text": "प्राथमिक घाटा प्राथमिक घाटे को राजकोषीय घाटा ब्याज अदायगियों के रूप में परिभाषित किया जाता है। दूसरे शब्दों में, यह राजकोषीय घाटा सरकार और भुगतान किए जाने वाले ब्याज का अंतर है।"
+   "text": "Primary Deficit: Primary deficit is defined as fiscal deficit minus interest payments. In other words, it is the difference between the government's fiscal deficit and the interest payments to be paid."
   },
   {
    "type": "text",
-   "text": "सूत्र के रूप में- प्राथमिक घाटा = राजकोषीय घाटा - ब्याज अदायगियाँ प्राथमिक घाटा, उधार के उस भाग को दर्शाता है जो राजस्व पर चाल व्यय अधिक होने के कारण लेना पड़ता है।"
+   "text": "In formula form: Primary Deficit = Fiscal Deficit - Interest Payments. Primary deficit indicates that part of borrowing which has to be taken due to excess of current expenditure over revenue."
   },
   {
    "type": "text",
-   "text": "प्राथमिक घाटे के प्रभाव इससे पता चलता है कि भुतपूर्व नीतियों का भावी पीढ़ी पर क्या भारत पड़ेगा। शून्य या प्राथमिक घाटे से अभिप्राय है कि सरकार पुराने ऋणों का ब्याज चुकाने के लिए उधार लेने को मजबूर है। यह ब्याज अदायगियों रहित राजकोषीय घाटे को पूरा करने के लिए सरकार की उधार जरूरतों को दर्शाता है।"
+   "text": "Implications of Primary Deficit: It indicates what burden past policies will impose on future generations. A zero primary deficit implies that the government is forced to borrow just to pay interest on old loans. It reflects the borrowing requirements of the government to meet the fiscal deficit excluding interest payments."
   },
   {
    "type": "icons",
@@ -295,19 +295,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

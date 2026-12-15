@@ -1,5 +1,5 @@
 {
- "title": "पाठ-8 भारत : जलवायु वनस्पति तथा वन्य प्राणी",
+ "title": "Chapter-8 India : Climate, Vegetation and Wildlife",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,54 +8,54 @@
    "blocks": [
     {
      "type": "def",
-     "term": "मौसम –",
-     "text": "वायुमंडल में दिन-प्रतिदिन होने वाला परिवर्तन है। इसमें तापमान , वर्षा तथा सूर्य का विकिरण इत्यादि शामिल हैं।",
+     "term": "Weather –",
+     "text": "Weather is about day to day changes in the atmosphere. It includes changes in temperature, rainfall and sunshine etc.",
      "color": "blue"
     },
     {
      "type": "heading",
-     "text": "भारत में प्रमुख मौसम :-",
+     "text": "Major seasons in India :-",
      "color": "blue"
     },
     {
      "type": "list",
      "color": "blue",
      "items": [
-      "1. सर्दी – दिसंबर से फरवरी तक ठंडा मौसम",
-      "2. गर्मी :- मार्च से मई तक मौसम",
-      "3. वर्षा जून से सितंबर तक दक्षिण-पश्चिम मानसून का मौसम",
-      "4. शरद :- अक्टूबर और नवंबर में मानसून के लौटने का मौसम"
+      "1. Winter – Cold weather season from December to February",
+      "2. Summer :- Hot weather season from March to May",
+      "3. Rainy – Southwest Monsoon season from June to September",
+      "4. Autumn :- Season of Retreating Monsoon in October and November"
      ]
     }
    ]
   },
   {
    "type": "def",
-   "term": "1.शीत ऋतु :-",
-   "text": "ठंडे मौसम में सूर्य की सीधी किरणें नहीं पड़ती हैं जिसके परिणास्वरूप उत्तर भारत का तापमान कम हो जाता है।",
+   "term": "1. Cold Weather Season (Winter) :-",
+   "text": "During the cold weather season, the sun rays do not fall directly in the region. As a result, the temperatures are quite low in northern India.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "2. ग्रीष्म ऋतु :-",
-   "text": "गर्मी के मौसम में सूर्य की किरणें सीधी पड़ती हैं जिसके कारण तापमान अधिक हो जाता है।",
+   "term": "2. Hot Weather Season (Summer) :-",
+   "text": "In the hot weather season sun rays more or less directly fall in this region. Temperature becomes very high.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "3. वर्षा का मौसम :–",
-   "text": "यह मानसून के आने तथा आगे बढ़ने का मौसम है। इस समय पवन बंगाल की खाड़ी तथा अरब सागर से स्थल की ओर बहती है। जब ये पवनें पहाड़ों से टकराती हैं तब वर्षा होती है।",
+   "term": "3. Southwest Monsoon Season (Rainy) :–",
+   "text": "This season is marked by the onset and advance of monsoon. The winds blow from Arabian Sea and Bay of Bengal towards the land. When these winds strike the mountain barriers, rainfall occurs.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "4. शरद ऋतु :-",
-   "text": "इस समय पवनें स्थल भागों से लौटकर बंगाल की खाड़ी की ओर बहती है। यह मौसम के लौटने का मौसम होता है।",
+   "term": "4. Season of Retreating Monsoons (Autumn) :-",
+   "text": "Winds move back from the mainland to the Bay of Bengal. This is the season of the retreating monsoons.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "भारत के दक्षिणी भागों विशेषकर तमिलनाडु तक आंध्र प्रदेश में इस मौसम में वर्षा होती है।"
+   "text": "The southern parts of India, particularly Tamil Nadu and Andhra Pradesh receive rainfall in this season."
   },
   {
    "type": "figure",
@@ -66,48 +66,48 @@
   },
   {
    "type": "def",
-   "term": "जलवायु :-",
-   "text": "किसी स्थान पर अनेक वर्षों में मापी गई मौसम की औसत दशा को जलवायु कहते हैं।",
+   "term": "Climate :-",
+   "text": "Climate is about the average weather condition, which have been measured over many years.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "भारत की जलवायु को मोटे तौर पर मानसूनी जलवायु कहा जाता है।"
+   "text": "The climate of India has broadly been described as Monsoon type."
   },
   {
    "type": "text",
-   "text": "मानसून शब्द अरबी भाषा के मौसिम से लिया गया है , जिसका अर्थ होता है मौसम।"
+   "text": "Monsoon is taken from the Arabic word 'mausim', which means seasons."
   },
   {
    "type": "text",
-   "text": "किसी स्थान की जलवायु उसकी स्थिति , ऊँचाई , समुद्र से दूरी। तथा उच्चावच पर निर्भर करती है।"
+   "text": "The climate of a place is affected by its location, altitude, distance from the sea, and relief."
   },
   {
    "type": "heading",
-   "text": "भारत की जलवायु में क्षेत्रीय विभिन्नता है –",
+   "text": "Regional differences in the climate of India –",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. राजस्थान के मरुस्थल में स्थित जैसलमेर तथा बीकानेर बहुत गर्म स्थान है।",
-    "2. जम्मू तथा कश्मीर के द्रास एवं कारगिल में बर्फीली ठंड पड़ती है।",
-    "3. तटीय क्षेत्र जैसे मुंबई तथा कोलकाता की जलवायु मध्यम है। समुद्र तट होने के कारण ये स्थान बहुत अधिक आर्द्र हैं।",
-    "4. विश्व में सबसे अधिक वर्षा मेघालय में स्थित मौसिनराम में होती हैं।",
-    "5. केरल , आंध्र प्रदेश और तमिलनाडु में पुरे साल मौसम एक जैसा रहता है। भारत उष्ण कटिबंध में आआता है।"
+    "1. Jaisalmer and Bikaner in the desert of Rajasthan are very hot.",
+    "2. Drass and Kargil in Jammu and Kashmir are freezing cold.",
+    "3. Coastal places like Mumbai and Kolkata experience moderate climate. Being on the coast, these places are very humid.",
+    "4. Mawsynram in Meghalaya receives the world's highest rainfall.",
+    "5. In Kerala, Andhra Pradesh, and Tamil Nadu, the weather remains similar throughout the year. India lies in the tropical region."
    ]
   },
   {
    "type": "def",
-   "term": "प्राकृतिक वनस्पति :-",
-   "text": "जो पौधे ,घास और झाड़ियाँ बिना मनुष्य की सहायता के उग जाते हैं। अलग-अलग जलवायु में अलग-अलग प्रकार वनस्पतियाँ पाई जाती हैं।",
+   "term": "Natural Vegetation :-",
+   "text": "The grasses, shrubs and trees, which grow on their own without interference or help from human beings are called natural vegetation. Different types of vegetation are found in different climates.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "वन्य प्राणी :-",
-   "text": "वनों में जंतुओं की हजारों प्रजातियाँ है जैसे सरीसृपों , उभयचरों , पक्षियों स्तनधारियों , कीटों तथा कर्मियों का निवास होता है",
+   "term": "Wildlife :-",
+   "text": "Forests are home to a variety of wildlife. There are thousands of species of animals and a large variety of reptiles, amphibians, mammals, birds, insects and worms which dwell in the forest.",
    "color": "green"
   },
   {
@@ -116,19 +116,19 @@
    "items": [
     {
      "icon": "winter_snow",
-     "label": "शीत ऋतु"
+     "label": "Winter Season"
     },
     {
      "icon": "summer_sun",
-     "label": "ग्रीष्म ऋतु"
+     "label": "Summer Season"
     },
     {
      "icon": "monsoon_cloud",
-     "label": "वर्षा मानसून"
+     "label": "Rainy Monsoon"
     },
     {
      "icon": "forest_wildlife",
-     "label": "वन व वन्य प्राणी"
+     "label": "Forests & Wildlife"
     }
    ]
   }

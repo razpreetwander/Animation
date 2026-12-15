@@ -1,79 +1,88 @@
 {
- "title": "पाठ-9 व्यापारी राज्य और तीर्थयात्री",
+ "title": "Chapter 9: Traders, Kings and Pilgrims",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "व्यापर और व्यापारियों के बारे में जानकारी :-",
-   "text": "दक्षिण भारत सोना , मसाले , काली मिर्च तथा कीमती पत्थरों के लिए प्रसिद्ध था। काली मिर्च की रोमन साम्राज्य में इतनी माँग थी की ऐसे ‘ काले सोने ‘ के नाम से बुलाते थे। व्यापारी इन सामानों को समुद्री जहाज़ों और सड़को के रस्ते रोम पहुँचाते थे।",
+   "term": "How to find out about trade and traders:",
+   "text": "South India was famous for gold, spices, especially pepper, and precious stones. Pepper was particularly valued in the Roman Empire, so much so that it was known as 'black gold'. Traders carried many of these goods to Rome in ships, across the sea, and in caravans by land.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "दक्षिण भारत में ऐसे अनेक रोमन सोने के सिक्के मिले। रोम में व्यापर चल रहा था। व्यापारियों ने कई समुद्री रास्ते खोज निकाले। इनमें से कुछ समुद्र के किनारे चलते कुछ अरब सागर और बंगाल की खाड़ी पार करते थे।अफ्रीका या अरब के पूर्वी तट से इस उपमहाद्वीप के पश्चिमी तट पर पहुँचना चाहते थे तो दक्षिणी-पश्चिमी मानसून के साथ चलना पसंद करते थे। समुद्र तटों से लगे।"
+   "text": "There must have been quite a lot of trade as many Roman gold coins have been found in south India. Traders explored several sea routes. Some of these followed the coasts, while others were across the Arabian Sea and the Bay of Bengal, where sailors took advantage of the monsoon winds to cross the seas more quickly. So, if they wanted to reach the western coast of the subcontinent from East Africa or Arabia, they chose to sail with the south-west monsoon."
   },
   {
    "type": "def",
-   "term": "राज्य :-",
-   "text": "इस उपमहाद्वीप के दक्षिणी भाग में बड़ा तटीय प्रदेश है। इनमें बहुत-से पहाड़ , पठार और नदी के मैदान हैं। नदियों के मैदानी इलाकों में कावेरी का मैदान सबसे उपजाऊ है।",
+   "term": "Kingdoms:",
+   "text": "The southern half of the subcontinent is marked by a long coastline, and with hills, plateaus, and river valleys. Amongst the river valleys, that of the Kaveri is the most fertile.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "संगम मुवेन्दार :-",
-   "text": "तमिल शब्द जिसका अर्थ तीन मुखिया –चोल , चेर , तथा पाण्डय जो करीब 2300 साल पहले दक्षिण भारत में काफी शक्तिशाली माने जाते थे। इन सबके दो-दो सत्ता केंद्र थे। इनमें से एक तटीय हिस्से में और दूसरा अंदरूनी हिस्से में था।",
+   "term": "Sangam Muvendar:",
+   "text": "A Tamil word meaning three chiefs, used for the heads of three ruling families, the Cholas, Cheras, and Pandyas, who became powerful in south India around 2,300 years ago. Each of the three chiefs had two centres of power: one inland, and one on the coast.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इस तरह छह केंद्रों में से दो बहुत महत्वपूर्ण थे। एक चोलो का पत्तन पुहार या कवेरीपट्टीनम , दूसरा पांडयों की राजधानी मदुरै। ये मुखिया लोगों से नियमित क्र के बजाय उपहारों की माँग करते थे। इसके लगभग 200 वर्षों के बाद पश्चिम भारत में सातवाहन नामक राजवंश का प्रभाव बढ़ गया। सातवाहनों का सबसे प्रमुख राजा गौतमी पुत्र श्री सातकर्णी था। उसके बारे में हमें उसकी माँ , गौतमी बलश्री द्वारा दान किये गए अभिलेख से पता चलता है।"
+   "text": "Of these six cities, two were very important: Puhar or Kaveripattinam, the port of the Cholas, and Madurai, the capital of the Pandyas. The chiefs did not collect regular taxes. Instead, they demanded and received gifts from the people. Around 200 years later, a dynasty known as the Satavahanas became powerful in western India. The most important ruler of the Satavahanas was Gautamiputra Shri Satakarni. We know about him from an inscription composed on behalf of his mother, Gautami Balashri."
   },
   {
    "type": "def",
-   "term": "रेशम मार्ग की कहानी :-",
-   "text": "कीमती , चमकीले रंग , और चिकनी , मुलायम बनावट की वजह से रेशमी कपड़े अधकांश समाज में बहुमूल्य मने जाते हैं। रेशमी कपड़ा तैयार करना एक जटिल प्रक्रिया है। रेशम के कीड़े से कच्चा रेशम निकालकर , सूत कताई , और फिर उससे कपड़ा बना जाता है। रेशम बनाने की तकनीक का अविष्कार सबसे पहले चीन में करीब 7000 साल पहले हुआ।",
+   "term": "The story of the Silk Route:",
+   "text": "Rich, glossy colours of silk, as well as its smooth texture, make it a highly valued fabric in most societies. Making silk is a complicated process. Raw silk has to be extracted from the cocoons of silk worms, spun into thread and then woven into cloth. Techniques of making silk were first invented in China around 7,000 years ago.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इस तकनीक को उन्होंने हज़ारों साल तक बाकी दुनिया से छुपाए रखा। चीनी यात्री जिस रास्ते से यात्रा करते थे वह रेशम मार्ग (सिल्क रुट) के नाम से प्रसिद्ध हो गया। चीनी शासक ईरान और पश्चिमी एशिया के शासको को उपहार के तौर पर रेशमी कपड़े भेजते थे। 2000 साल पहले रोम के शासको और धनी लोगों के बिच रेशमी कपड़े पहनना एक फ़ैशन बन गया। सिल्क रुट पर नियंत्रण रखने वाले शासकों में कुषाण थे।"
+   "text": "While the methods remained a closely guarded secret for thousands of years, the paths followed by Chinese travellers and traders came to be known as the Silk Route. Chinese rulers sent gifts of silk to rulers in Iran and West Asia. About 2,000 years ago, wearing silk became the fashion amongst rulers and rich people in Rome. Some of the best-known rulers who controlled the Silk Route were the Kushanas."
   },
   {
    "type": "def",
-   "term": "बौद्ध धर्म का प्रसार :-",
-   "text": "कुषाणों का सबसे प्रसिद्ध राजा कनिष्क था। उसने करीब 1900 साल पहले शासन किया। उसने एक बौद्ध परिषद् का गठन किया , जिसमें एकत्र होकर विद्वान महत्वपूर्ण विषयों पर विचार-विमर्श करते थे। बुद्ध की जीवनी बुद्धचरित्र के रचनाकार कवि अश्वघोष , कनिष्क के दरबार में रहते थे अश्वघोष तथा अन्य बौद्ध विद्वानों ने अब संस्कृत में लिखना शुरू कर दिया था।",
+   "term": "The spread of Buddhism:",
+   "text": "The most famous Kushana ruler was Kanishka, who ruled around 1,900 years ago. He organised a Buddhist council, where scholars met and discussed important matters. Ashvaghosha, a poet who composed a biography of the Buddha, the Buddhacharita, lived in his court. Ashvaghosha and other Buddhist scholars now began writing in Sanskrit.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "बौद्ध धर्म में महायान का विकास :-",
-   "text": "पहला मूर्तियों में बुद्ध की उपस्थिति , निर्वाण प्राप्ति को पेड़ की मूर्ति द्वारा दर्शाया जाता था , बुद्ध की प्रतिमाएँ। मथुरा और तक्षशिला में बनाई जाने लगीं। दूसरा परिवर्तन बोधिसत्व में आस्था को लेकर आया बोधिसत्व -जो ज्ञान प्राप्ति के बाद एकांत वास करते हुए ध्यान साधना कर सकते थे।",
+   "term": "Development of Mahayana Buddhism:",
+   "text": "Earlier, the Buddha's presence was shown in sculpture by using certain signs, such as a peepal tree for his attainment of enlightenment. Now, statues of the Buddha were made, many of them in Mathura and Taxila. The second change was a belief in Bodhisattvas, who were supposed to be persons who had attained enlightenment and could live in complete isolation and meditate in peace.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लेकिन वे लोगो को शिक्षा देने और मदद करने के लिए सांसारिक परिवेश में ही रहना ठीक समझने लगे। बौद्ध धर्म पुरे मध्य एशिया , चीन , कोरिया , जापान तक फैल गई। दक्षिण-पूर्व की ओर श्रीलंका , म्यांमार , थाइलैंड , इंडोनेशिया तक फ़ैल गया।"
+   "text": "Instead of doing that, they remained in the world to teach and help other people. Buddhism spread throughout Central Asia, China, Korea and Japan. It also spread south-eastwards, to Sri Lanka, Myanmar, Thailand, and other parts of Southeast Asia including Indonesia."
   },
   {
    "type": "def",
-   "term": "तीर्थयात्री :-",
-   "text": "भारत की यात्रा पर आया चीनी बौद्ध तीर्थयात्री ‘ फा-शिएन ‘ काफी प्रसिद्ध है। 1,600 साल पहले आया। ह्वेन त्सांग 1,400 साल पहले भारत आया। और उसके बाद इत्सिंग 50 साल पहले आया।",
+   "term": "Pilgrims:",
+   "text": "The best-known Chinese Buddhist pilgrims to visit India are Fa Xian, who came to the subcontinent about 1,600 years ago, Xuan Zang (who came around 1,400 years ago) and I-Qing, who came about 50 years after Xuan Zang.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "भक्ति की शुरुआत :-",
-   "text": "देवी-देवताओं की पूजा का चलन शुरू हुआ जिससे हिन्दू धर्म की प्रमुख पहचान बन गयी। इनमें शिव , विष्णु और दुर्गा जैसे देवी-देवता शामिल हैं। भक्ति मार्ग की चर्चा हिन्दुओं के पवित्र ग्रन्थ ‘ भगवदगीता ‘ में की गई है।",
+   "term": "The beginning of Bhakti:",
+   "text": "The worship of certain deities became a central feature of later Hinduism. These deities included Shiva, Vishnu, and goddesses such as Durga. The path of Bhakti is discussed in the Bhagavad Gita, a sacred book of the Hindus.",
    "color": "red"
   },
   {
    "type": "icons",
    "color": "orange",
    "items": [
-    { "icon": "pepper_gold", "label": "काला सोना (काली मिर्च)" },
-    { "icon": "silk_ship", "label": "समुद्री व्यापार व सिल्क रूट" },
-    { "icon": "traveler_scroll", "label": "तीर्थयात्री व भक्ति ग्रंथ" }
+    {
+     "icon": "pepper_gold",
+     "label": "Black gold (black pepper)"
+    },
+    {
+     "icon": "silk_ship",
+     "label": "Maritime trade and the Silk Route"
+    },
+    {
+     "icon": "traveler_scroll",
+     "label": "Pilgrims and Bhakti texts"
+    }
    ]
   }
  ]

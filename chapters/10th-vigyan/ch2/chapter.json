@@ -1,81 +1,81 @@
 {
- "title": "अम्ल, क्षारक एवं लवण",
+ "title": "Acids, Bases, and Salts",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अम्ल : (ACID)",
+   "text": "Acid: (ACID)",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "ये स्वाद में खट्टे होते हैं।",
-    "ये नीले लिटमस को लाल में बदल देते हैं।",
-    "ये जलीय विलयन में H+ आयन देते हैं।",
-    "ACID शब्द लैटिन भाषा से लिया गया है जिसका अर्थ है खट्टा प्रबल अम्ल : HCl, H₂SO₄, HNO₃ दुर्बल अम्ल : CH₃COOH, लैक्टिक अम्ल, आॉक्सैलिक अम्ल सान्द्र अम्ल : जिसमें अम्ल अधिक मात्र में होता है, जबकि जल अल्प मात्र में होता है। तनु अम्ल : जिसमें अम्ल अल्प मात्र में होता है, जबकि जल अधिक मात्र में होता है।"
+    "These are sour in taste.",
+    "They turn blue litmus red.",
+    "They give H⁺ ions in aqueous solution.",
+    "The word ACID is taken from the Latin language, which means sour. Strong acid: HCl, H₂SO₄, HNO₃ Weak acid: CH₃COOH, lactic acid, oxalic acid Concentrated acid: in which the amount of acid is high while the amount of water is very little. Dilute acid: in which the amount of acid is very little while the amount of water is high."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "अम्ल, क्षारक एवं लवण",
+   "caption": "Acids, Bases, and Salts",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "क्षारक : (Base)",
+   "text": "Base: (Base)",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "ये स्वाद में कड़वे होते हैं।",
-    "ये लाल लिटमस को नीले में बदल देते हैं।",
-    "ये जलीय विलयन में OH– आयन देते हैं। प्रबल क्षारक : NaOH, KOH, Ca(OH)₂ दुर्बल क्षारक : NH₄OH क्षार (Alkali) : जल में घुलनशील क्षारक को क्षार कहते हैं। NaOH, KOH, Mg(OH)₂ लवण (Salt) : लवण अम्ल व क्षारक की परस्पर अभिक्रिया से प्राप्त होता है।"
+    "These are bitter in taste.",
+    "They turn red litmus blue.",
+    "They give OH⁻ ions in aqueous solution. Strong base: NaOH, KOH, Ca(OH)₂ Weak base: NH₄OH Alkali: Bases that are soluble in water are called alkalis. NaOH, KOH, Mg(OH)₂ Salt: Salt is obtained from the mutual reaction of an acid and a base."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : NaCl, KCl"
+   "text": "Example: NaCl, KCl"
   },
   {
    "type": "def",
-   "term": "सूचक (Indicators)",
-   "text": "सूचक किसी दिए गए विलयन में अम्ल या क्षारक की उपस्थिति दर्शाते हैं। इनका रंग या गंध अम्लीय या क्षारक माध्यम में बदल जाता है।",
+   "term": "Indicators",
+   "text": "Indicators indicate the presence of an acid or base in a given solution. Their color or smell changes in acidic or basic medium.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "सूचक के प्रकार",
+   "text": "Types of Indicators",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्राकृतिक सूचक कृत्रिम (संश्लेषित) सूचक गंधीय सूचक ये पौधों में पाए जाते हैं। ये रासायनिक पदार्थ हैं। इन पदाथों की गंध अम्लीय या लिटमस, लाल पत्ता गोभी मेंथिल आॉरेंज क्षारक माध्यम में बदल जाती है। हायड्रेंजिया पौधे के फूल, हल्दी फीनॉल्फथेलिन प्याज, लौंग तेल प्राकृतिक सूचक कृत्रिम सूचक गंधीय सूचक"
+   "text": "Natural indicators, synthetic indicators, olfactory indicators. These are found in plants. These are chemical substances. The smell of these substances changes in acidic or basic medium. Litmus, red cabbage, methyl orange, hydrangea plant flowers, turmeric, phenolphthalein, onion, clove oil. Natural indicators, synthetic indicators, olfactory indicators"
   },
   {
    "type": "heading",
-   "text": "अम्ल व क्षारों के रासायनिक गुण",
+   "text": "Chemical Properties of Acids and Bases",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "धातु की अभिक्रिया",
+   "text": "Reaction with metals",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अम्ल के साथ क्षारक के साथ अम्ल + धातु → लवण + हाइड्रोजन क्षार + धातु → लवण + हाइड्रोजन 2HCl + Zn → ZnCl₂ + H₂↑ 2NaOH + Zn → Na₂ZnO₂ + H₂↑ (सोडियम जिंकेट)"
+   "text": "With acid: Acid + Metal → Salt + Hydrogen. With base: Base + Metal → Salt + Hydrogen. 2HCl + Zn → ZnCl₂ + H₂↑. 2NaOH + Zn → Na₂ZnO₂ + H₂↑ (Sodium zincate)"
   },
   {
    "type": "def",
-   "term": "पॉप टैस्ट",
-   "text": "हाइड्रोजन गैस से निहित परखनली के पास जब एक जलती हुई मोमबत्ती लाई जाती है, तो पॉप की ध्वनि उत्पन्न होती है। इस टैस्ट को हाइड्रोजन की उपस्थिति दर्शाने के लिए प्रयोग करते हैं।",
+   "term": "Pop Test",
+   "text": "When a burning candle is brought near a test tube containing hydrogen gas, a pop sound is produced. This test is used to show the presence of hydrogen.",
    "color": "blue"
   },
   {
@@ -95,184 +95,184 @@
   },
   {
    "type": "text",
-   "text": "सूचक रंग/गंध में परिवर्तन (अम्ल के साथ) रंग/गंध में परिवर्तन (क्षार के साथ)"
+   "text": "Indicator Change in color/smell (with acid) Change in color/smell (with base)"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. लिटमस",
-    "2. लाल पत्तागोभी का रस",
-    "3. हल्दी",
-    "4. हायड्रेंजिया के फूल का रस लाल लाल कोई बदलाव नहीं नीला नीला हरा लाल गुलाबी",
-    "1. फीनॉल्फथेलिन",
-    "2. मेथिल आॉरेंज रंगहीन लाल गुलाबी पीला",
-    "1. प्याज का रस",
-    "2. वैनिला",
-    "3. लौंग का तेल तीक्ष्ण गंध समान गंध रहती है समान गंध रहती है कोई गंध नहीं कोई गंध नहीं कोई गंध नहीं"
+    "1. Litmus",
+    "2. Red cabbage juice",
+    "3. Turmeric",
+    "4. Hydrangea flower extract Red Red No change Blue Blue Green Red Pink",
+    "1. Phenolphthalein",
+    "2. Methyl orange Colourless Red Pink Yellow",
+    "1. Onion juice",
+    "2. Vanilla",
+    "3. Clove oil Pungent odour Odour remains same Odour remains same No odour No odour No odour"
    ]
   },
   {
    "type": "text",
-   "text": "धातु कार्बोनेट तथा धातु बाईकार्बोनेट की अभिक्रिया अम्ल के साथ क्षार के साथ अम्ल + धातु कार्बोनेट → लवण + CO₂ + जल कोई अभिक्रिया नहीं 2HCl + Na₂CO₃(s) → 2NaCl(aq) + CO₂(g) + H₂O(l) अम्ल + धातु बाईकार्बोनेट → लवण + CO₂ + जल HCl + NaHCO₃(s) → NaCl(aq) + CO₂ (g) + H₂O(g)"
+   "text": "Reaction of Metal Carbonates and Metal Hydrogencarbonates With Acid With Base Acid + Metal Carbonate → Salt + CO₂ + Water No reaction 2HCl + Na₂CO₃(s) → 2NaCl(aq) + CO₂(g) + H₂O(l) Acid + Metal Hydrogencarbonate → Salt + CO₂ + Water HCl + NaHCO₃(s) → NaCl(aq) + CO₂(g) + H₂O(l)"
   },
   {
    "type": "def",
-   "term": "चूने के पानी का टैस्ट",
-   "text": "उत्पादिन कार्बन डाइआक्साइड को चूने के पानी से प्रवाहित करने पर पानी दूधिया हो जाता है। Ca(OH)₂ (aq) + CO₂ (g) → CaCO₃(s) + H₂O(l) सफेद अवक्षेप अधिक मात्र में CO₂ प्रवाहित करने पर : CaCO₃(s) + H₂O(l) + CO₂(g) → Ca (HCO₃)₂ (aq) जल में घुलनशील",
+   "term": "Lime water test",
+   "text": "On passing the carbon dioxide gas evolved through lime water, it turns milky. Ca(OH)₂(aq) + CO₂(g) → CaCO₃(s) + H₂O(l) White precipitate On passing excess carbon dioxide: CaCO₃(s) + H₂O(l) + CO₂(g) → Ca(HCO₃)₂(aq) Soluble in water",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "अम्ल एवं क्षारक की परस्पर अभिक्रिया",
+   "text": "Reaction of Acids and Bases with Each Other",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अम्ल + क्षारक → लवण + जल"
+   "text": "Acid + Base → Salt + Water"
   },
   {
    "type": "def",
-   "term": "उदासीनीकरण अभिक्रिया",
-   "text": "जब अम्ल द्वारा क्षारक का प्रेक्षित प्रभाव तथा क्षारक द्वारा अम्ल का प्रभाव समाप्त हो जाता है और परिणामस्वरूप लवण और जल प्राप्त होते हैं तो उदासीनीकरण अभिक्रिया होती है।",
+   "term": "Neutralisation Reaction",
+   "text": "When the effect of a base is nullified by an acid and vice versa, and salt and water are formed as a result, a neutralisation reaction takes place.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उदाहरण : NaOH (aq) + HCl(aq) → NaCl (aq) + H₂O(l) प्रबल अम्ल + दुर्बल क्षारक → अम्लीय लवण + जल दुर्बल अम्ल + प्रबल क्षारक → क्षारीय लवण + जल प्रबल अम्ल + प्रबल क्षारक → उदासीन लवण + जल दुर्बल अम्ल + दुर्बल क्षारक → उदासीन लवण + जल"
+   "text": "Example: NaOH(aq) + HCl(aq) → NaCl(aq) + H₂O(l) Strong Acid + Weak Base → Acidic Salt + Water Weak Acid + Strong Base → Basic Salt + Water Strong Acid + Strong Base → Neutral Salt + Water Weak Acid + Weak Base → Neutral Salt + Water"
   },
   {
    "type": "heading",
-   "text": "अम्लों के साथ धात्विक आॉक्साइडों की अभिक्रिया",
+   "text": "Reaction of Metallic Oxides with Acids",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "धात्विक आक्साइड + अम्ल → लवण + जल CuO + 2HCl → CuCl₂ + H₂O (कॉपर क्लोराइड के बनने से विलयन का नीला रंग हो जाता है) धात्विक आक्साइड की प्रवृति क्षारीय होती है। क्योंकि ये अम्ल के साथ क्रिया करके लवण और जल बनाते हैं।"
+   "text": "Metallic Oxide + Acid → Salt + Water CuO + 2HCl → CuCl₂ + H₂O (The solution becomes blue-green due to the formation of copper(II) chloride) Metallic oxides are basic in nature because they react with acids to form salt and water."
   },
   {
    "type": "text",
-   "text": "उदाहरण : CuO, MgO"
+   "text": "Examples: CuO, MgO"
   },
   {
    "type": "heading",
-   "text": "अधात्विक आक्साइड की क्षारों के साथ अभिक्रिया",
+   "text": "Reaction of a Non-metallic Oxide with Base",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अधात्विक आॉक्साइड + क्षार → लवण + जल CO₂ + Ca(OH)₂ → CaCO₃ + H₂O अधात्विक आॉक्साइड प्रवृत्ति में अम्लीय होते हैं तथा विद्युत धारा प्रवाहित करते हैं।"
+   "text": "Non-metallic Oxide + Base → Salt + Water CO₂ + Ca(OH)₂ → CaCO₃ + H₂O Non-metallic oxides are acidic in nature and conduct electricity."
   },
   {
    "type": "heading",
-   "text": "जलीय विलयन में अम्ल और क्षारक",
+   "text": "Acids and Bases in Aqueous Solution",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "जल की उपस्थिति में अम्ल H+ आयन उत्पन्न कहते हैं। H⁺ आयन H₃O⁺ (हाइड्रोनियम आयन के रूप में पाए जाते हैं।) H⁺ + H₂O → H₃O⁺ HCl + H₂O → H₃O⁺ + Cl–",
-    "जल की उपस्थिति में क्षारक (OH–) आयन उत्पन्न करते हैं।"
+    "In the presence of water, acids produce H⁺ ions. H⁺ ions exist as H₃O⁺ (hydronium ions). H⁺ + H₂O → H₃O⁺ HCl + H₂O → H₃O⁺ + Cl⁻",
+    "In the presence of water, bases generate hydroxide (OH⁻) ions."
    ]
   },
   {
    "type": "def",
    "term": "+",
-   "text": "H O NaOH Na + OH → 2+ – H O Mg(OH) Mg + 2OH 2 →",
+   "text": "H O NaOH Na + OH → 2+ – H O Mg(OH) Mg + 2OH 2 →",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "सभी क्षारक जल में घुलनशील नहीं होते हैं। जल में घुलनशील क्षारक को क्षार कहते हैं। सभी क्षार क्षारक होते हैं परन्तु सभी क्षारक क्षार नहीं होते।",
-    "जल के साथ अम्ल या क्षारक को मिलाते समय सावधानी बरतनी चाहिए। हमेशा अम्ल या क्षारक को ही जल में मिलाना चाहिए और लगातार इसे हिलाते रहना चाहिए, क्योंकि यह प्रक्रिया अत्यंत ऊष्माक्षेपी है।",
-    "सांद्र अम्ल में जल मिलाने पर उत्पन्न हुई ऊष्मा के कारण मिश्रण आस्फलित हो कर बाहर आ सकता है तथा आप जल सकते हैं। साथ ही अत्यधिक स्थानीय ताप के कारण काँच का पात्र भी टूट सकता है। जल को अम्ल में डालने से"
+    "All bases do not dissolve in water. A base that dissolves in water is called an alkali. All alkalis are bases, but all bases are not alkalis.",
+    "Care must be taken while mixing an acid or base with water. The acid or base must always be added slowly to water with constant stirring, because this process is highly exothermic.",
+    "If water is added to a concentrated acid, the heat generated may cause the mixture to splash out and cause burns. The glass container may also break due to excessive local heating. Adding water to acid:"
    ]
   },
   {
    "type": "text",
-   "text": "मिश्रण आस्फलित होकर बाहर आ सकता है। स्थानीय ताप के कारण काँच का पात्र टूट सकता है।"
+   "text": "The mixture may splash out. The glass container may break due to excessive local heating."
   },
   {
    "type": "text",
-   "text": "अम्ल + धातु → लवण + H₂ लवण + जल धातु के साथ धात्विक आक्साइड के साथ अम्ल की अभिक्रियाएँ धातु बाईकार्बोनेट के साथ क्षारक के साथ धातु कार्बोनेट के साथ लवण + CO₂ + जल लवण + जल लवण + CO₂ + जल लवण + H₂ लवण + जल धातु के साथ अधात्विक आक्साइड के साथ क्षारक की अभिक्रियाएँ धातु बाईकार्बोनेट के साथ अम्ल के साथ धातु कार्बोनेट के साथ कोई अभिक्रिया नहीं लवण + जल कोई अभिक्रिया नहीं"
+   "text": "Acid + Metal → Salt + H₂ Salt + Water With Metal With Metallic Oxide Reactions of Acids With Metal Hydrogencarbonate With Base With Metal Carbonate Salt + CO₂ + Water Salt + Water Salt + CO₂ + Water Salt + H₂ Salt + Water With Metal With Non-metallic Oxide Reactions of Bases With Metal Hydrogencarbonate With Acid With Metal Carbonate No reaction Salt + Water No reaction"
   },
   {
    "type": "heading",
-   "text": "अम्लों व क्षारकों में समानताएँः",
+   "text": "What do all acids and all bases have in common?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अम्ल H⁺ आयन उत्पन्न करते हैं। सभी"
+   "text": "All acids generate H⁺ ions."
   },
   {
    "type": "def",
-   "term": "क्षारक OH",
-   "text": "आयन उत्पन्न करते हैं। जब कोई अम्ल या क्षारक जल में मिलाया जाता है तो ये तनुकृत हो जाता है। जल में मिलाने पर",
+   "term": "Bases generate OH⁻",
+   "text": "generate ions. Mixing an acid or base with water results in dilution. Mixing with water",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "आयन की सांद्रता H₃O⁺ या OH",
-   "text": "में प्रति इकाई आयतन की कमी हो जाती है।",
+   "term": "concentration of ions (H₃O⁺ or OH⁻)",
+   "text": "decreases per unit volume.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "क्षार तथा अम्ल की प्रबलता",
+   "text": "Strength of Acid and Base Solutions",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "किसी क्षार या अम्ल की प्रबलता उसके द्वारा उत्पन्न H+ आयन या OH– आयनों की संख्या पर निर्भर करती है। किसी अम्ल या क्षारक की प्रबलता हम एक सार्वभौमिक सूचक द्वारा ज्ञत कर सकते हैं। सार्वभौम सूचक अनेक सूचकों का मिश्रण होता है। (Universal Indicator) यह सूचक किसी विलयन में हाइड्रोजन आयन की विभिन्न सांद्रता को विभिन्न रंगों में प्रदर्शित करते हैं।"
+   "text": "The strength of an acid or a base depends on the number of H⁺ ions or OH⁻ ions produced by it. The strength of an acid or a base can be found using a universal indicator. A universal indicator is a mixture of several indicators. It shows different colours at different concentrations of hydrogen ions in a solution."
   },
   {
    "type": "def",
-   "term": "pH स्केल",
-   "text": "किसी विलयन में उपस्थित H⁺ आयन की सांद्रता ज्ञत करने के लिए एक स्केल विकसित किया गया जिसे pH स्केल कहते हैं। pH में p है ‘पुसांस’ (Potenz) जो एक जर्मन शब्द है, जिसका अर्थ होता है शक्ति अगर PH = 7 → उदासीन विलयन PH < 7 → अम्लीय विलयन PH > 7 → क्षारीय विलयन यह स्केल 0 से 14 तक pH ज्ञत करने के लिए उपयोग में लाया जाता है।",
+   "term": "pH Scale",
+   "text": "A scale for measuring hydrogen ion (H⁺) concentration in a solution, called pH scale, has been developed. The p in pH stands for 'potenz' in German, meaning power. If pH = 7 → Neutral solution pH < 7 → Acidic solution pH > 7 → Basic solution This scale is used to measure pH from 0 to 14.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "दैनिक जीवन में pH का महत्तव",
+   "text": "Importance of pH in Everyday Life",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पौधे एवं पशु pH के प्रति संवेदनशील होते हैं। हमारा शरीर 7.0 से 7.8 pH परास (range) के बीच कार्य करता है। वर्षा के जल की pH मान जब 5.6 से कम हो जाती है तो वह अम्लीय वर्षा कहलाती है।"
+   "text": "Plants and animals are pH sensitive. Our body works within the pH range of 7.0 to 7.8. When pH of rain water is less than 5.6, it is called acid rain."
   },
   {
    "type": "text",
-   "text": "मिट्टी का pH अच्छी उपज के लिए पौधों को एक विशिष्ट pH परास की आवश्यकता होती है। यदि किसी स्थान की मिट्टी का pH कम या अधिक हो तो किसान उसमें आवश्यकतानुसार अम्लीय या क्षारीय पदार्थ मिलाते हैं। हमारे पाचन तंत्र का pH हमारा उदर (stomach) हाइड्रोक्लोरिक अम्ल (HCl) उत्प- न्न करता है जो भोजन के पाचन में सहायक होता है। अपच की स्थिति में उदर अधिक मात्र में अम्ल उत्पन्न करता है जिसके कारण उदर में दर्द व जलन का अनुभव होता है।"
+   "text": "pH of the soil: Plants require a specific pH range for their healthy growth. If the pH of soil at a place is too low or too high, farmers add acidic or basic substances to it as needed. pH in our digestive system: Our stomach produces hydrochloric acid (HCl) which helps in the digestion of food. During indigestion, the stomach produces too much acid and this causes pain and irritation."
   },
   {
    "type": "text",
-   "text": "इस दर्द से मुक्त होने के लिए ऐन्टैसिड (antacid) जैसे क्षारकों का उपयोग किया जाता है जो अम्ल की अधिक मात्र को उदासीन करता है। जैसे (मिल्क आॉफ मैगनीशिया) pH परिवर्तन के कारण दंत क्षय मुँह के pH का मान 5.5 से कम होने पर दाँतों का क्षय प्रारंभ हो जाता है। दाँतों का इनैमल (दन्तवल्क) कैल्सियम फॉस्फेट से बना होता है जो कि शरीर का सबसे कठोर पदार्थ होता है, यह जल में नहीं घुलता लेकिन मुँह की pH का मान 5.5 से कम होने पर संक्षारित हो जाता है।"
+   "text": "To get rid of this pain, people use bases called antacids, which neutralise the excess acid, such as Milk of Magnesia. pH change as the cause of tooth decay: Tooth decay starts when the pH of the mouth is lower than 5.5. Tooth enamel, made up of calcium phosphate, is the hardest substance in the body. It does not dissolve in water, but is corroded when the pH in the mouth is below 5.5."
   },
   {
    "type": "text",
-   "text": "क्षारकीय दंत-मंजन का उपयोग करने से अम्ल की आधिक्य मात्र को उदासीन किया जा सकता है। पशुओं एवं पौधों द्वारा उत्पन्न रसायनों से आत्मरक्षा मधुमक्खी का डंक एक अम्ल छोड़ता है जिसके कारण दर्द एवं जलन का अनुभव होता है। डंक मारे गए अंग में बेकिंग सोडा के उपयोग से आराम मिलता है। नेटल (Nettle) के डंक वाले बाल मेशैनॉइक अम्ल छोड़ जाते हैं जिनके कारण जलन वाले दर्द का अनुभव होता है। इसका इलाज डंक वाले स्थान पर डॉक पौधे की पत्ती रंगड़कर किया जाता है।"
+   "text": "Using basic toothpastes can neutralise the excess acid. Self defence by animals and plants through chemical warfare: Bee-sting leaves an acid which causes pain and irritation. Use of a mild base like baking soda on the stung area gives relief. Stinging hair of nettle leaves inject methanoic acid causing burning pain. It is treated by rubbing the area with the leaf of the dock plant."
   },
   {
    "type": "heading",
-   "text": "लवणों का pH",
+   "text": "pH of Salts",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. प्रबल अम्ल + प्रबल क्षारक → उदासीन लवण pH = 7",
-    "2. प्रबल अम्ल + दुर्बल क्षारक → अम्लीय अवण pH < 7",
-    "3. प्रबल क्षारक + दुर्बल अम्ल → क्षारकीय लवण pH > 7"
+    "1. Strong acid + Strong base → Neutral salt, pH = 7",
+    "2. Strong acid + Weak base → Acidic salt, pH < 7",
+    "3. Strong base + Weak acid → Basic salt, pH > 7"
    ]
   },
   {
    "type": "text",
-   "text": "साधारण नमक से रसायन"
+   "text": "Chemicals from Common Salt"
   },
   {
    "type": "list",
@@ -282,137 +282,137 @@
     "2.",
     "3.",
     "4.",
-    "5. सेडियम हाइड्रॉक्साइड विरंजक चूर्ण बेकिंग सोडा धोने का सोडा प्लास्टर आॉफ पेरिस",
+    "5. Sodium hydroxide, Bleaching powder, Baking soda, Washing soda, Plaster of Paris",
     "(NaOH) (CaOCl₂) (NaHCO₃) (Na₂CO₃. 10H₂O) (CaSO4.½ 2HO)",
-    "1. सोडियम हाइड्रॉक्साइड (NaOH) : सोडियम क्लोराइड के जलीय विलयन (लवण जल) से विधुत प्रवाहित करने पर यह वियोजित होकर सोडियम हाइड्रॉक्साइड उत्पन्न करता है। इस प्रक्रिया को क्लोर-क्षार प्रक्रिया कहते हैं।"
+    "1. Sodium hydroxide (NaOH): When electricity is passed through an aqueous solution of sodium chloride (called brine), it decomposes to form sodium hydroxide. The process is called the chlor-alkali process."
    ]
   },
   {
    "type": "text",
-   "text": "2NaCl (aq) + 2H₂O(l) → 2NaOH (aq) + Cl₂(g) + H₂ (g) ऐनोड पर → Cl₂ गैस कैथोड पर → H₂ गैस कैथोड के पास → NaOH विलयन बनता है।"
+   "text": "2NaCl(aq) + 2H₂O(l) → 2NaOH(aq) + Cl₂(g) + H₂(g) At anode → Cl₂ gas At cathode → H₂ gas Near the cathode → NaOH solution is formed."
   },
   {
    "type": "heading",
-   "text": "उपयोग",
+   "text": "Uses",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "H₂ → इंधन मार्गरीन Cl₂ → जल की स्वच्छता, PVC, CFC HCl → इस्पात की सफाई, औषधियाँ NaOH → धातुओं से ग्रीज हटाने के लिए, साबुन, कागज बनाने के लिए Cl₂ + NaOH → विरंजक चूर्ण → घरेलू विरंजन, वस्त्र विरंजन के लिए"
+   "text": "H₂ → Fuels, margarine Cl₂ → Water treatment, PVC, CFCs HCl → Cleaning steel, medicines NaOH → De-greasing metals, soaps and paper making Cl₂ + NaOH → Bleach → Household bleaches, bleaching fabric"
   },
   {
    "type": "heading",
-   "text": "2- विरंजक चूर्ण",
+   "text": "2. Bleaching Powder",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "शुष्क बुझे हुए चूने [Ca(OH)₂] पर क्लोरीन की क्रिया से विरंजक चूर्ण का निर्माण होता है। Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O"
+   "text": "Bleaching powder is produced by the action of chlorine on dry slaked lime [Ca(OH)₂]. Ca(OH)₂ + Cl₂ → CaOCl₂ + H₂O"
   },
   {
    "type": "heading",
-   "text": "उपयोग",
+   "text": "Uses",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) वस्त्र उद्योग में सूती व लिनेन के विरंजन के लिए।",
-    "(b) कागज की फैक्टरी में लकड़ी के मज्जा के विरंजन के लिए।",
-    "(c) रासायनिक उद्योगों में एक उपचायक के रूप में ।",
-    "(d) पीने वाले जल को जीवाणुओं से मुक्त करने के लिए रोगाणु नाशक के रूप में।"
+    "(a) For bleaching cotton and linen in the textile industry.",
+    "(b) For bleaching wood pulp in paper factories.",
+    "(c) As an oxidising agent in many chemical industries.",
+    "(d) For disinfecting drinking water to make it free of germs."
    ]
   },
   {
    "type": "heading",
-   "text": "3- बेकिंग सोडा",
+   "text": "3. Baking Soda",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃ बेकिंग सोडा यह एक दुर्बल असंक्षारक क्षारक है।"
+   "text": "NaCl + H₂O + CO₂ + NH₃ → NH₄Cl + NaHCO₃ Baking soda is a mild non-corrosive basic salt."
   },
   {
    "type": "heading",
-   "text": "खाना पकाते समय गर्म करने पर इसमें निम्न अभिक्रिया होती है",
+   "text": "The following reaction takes place when it is heated during cooking:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "2 3 2 2NaHCO Na CO + H O + CO ∆ →"
+   "text": "2 3 2 2NaHCO Na CO + H O + CO ∆ →"
   },
   {
    "type": "heading",
-   "text": "उपयोग",
+   "text": "Uses",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) बेकिंग पाउडर बनाने में (बेकिंग सोडा + टार्टरिक अम्ल)",
-    "(b) इस अभिक्रिया से उत्पन्न CO₂ के कारण पावरोटी या केक में खमीर उठ जाता है तथा इससे यह मुलायम एवं स्पंजी हो जाता है।",
-    "(c) यह ऐन्टैसिड का एक संघटक है।",
-    "(d) इसका उपयोग सोडा-अम्ल अग्निशामक में भी किया जाता है।"
+    "(a) For making baking powder (a mixture of baking soda and tartaric acid).",
+    "(b) Carbon dioxide produced during the reaction causes bread or cake to rise making them soft and spongy.",
+    "(c) It is an ingredient in antacids.",
+    "(d) It is also used in soda-acid fire extinguishers."
    ]
   },
   {
    "type": "def",
-   "term": "4- धोने का सोडा (Na₂ CO₃ 10H₂O)",
-   "text": "सोडियम कार्बोनेट के पुनः क्रिस्टलीकरण से धोने का सोडा प्राप्त होता है। यह एक क्षारकीय लवण है। Na₂CO₃ + 10H₂O → Na₂CO₃ 10H₂O",
+   "term": "4. Washing Soda (Na₂CO₃·10H₂O)",
+   "text": "Recrystallisation of sodium carbonate gives washing soda. It is also a basic salt. Na₂CO₃ + 10H₂O → Na₂CO₃·10H₂O",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "उपयोग",
+   "text": "Uses",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) इसका उपयोग काँच, साबुन एवं कागज उद्योगों में होता है।",
-    "(b) इसका उपयोग बोरेक्स के उत्पादन में होता है।",
-    "(c) इसका उपयोग घरों में साफ-सफाई के लिए होता है।",
-    "(d) जल की स्थायी कठोरता को हटाने के लिए इसका उपयोग होता है।"
+    "(a) It is used in glass, soap and paper industries.",
+    "(b) It is used in the manufacture of sodium compounds such as borax.",
+    "(c) It can be used as a cleaning agent for domestic purposes.",
+    "(d) It is used for removing permanent hardness of water."
    ]
   },
   {
    "type": "text",
-   "text": "5- प्लास्टर आॉफ पेरिस CaSO₄.½ H₂O : जिप्सम को 373 k पर गर्म करने पर यह जल के अणुओं को त्याग कर कैल्सियम सल्फेट हेमिहाइड्रेट/ अर्धहाइड्रेट (POP) बनाता है। यह सफेद चूर्ण है जो जल मिलाने पर यह पुनः जिप्सम बनकर ठोस प्रदान करता है। CaSO₄. ½ H₂O + 1½ H₂O → CaSO₄. 2H₂O (जिप्सम)"
+   "text": "5. Plaster of Paris (CaSO₄·½H₂O): On heating gypsum at 373 K, it loses water molecules and becomes calcium sulphate hemihydrate (POP). It is a white powder and on mixing with water, it changes to gypsum once again giving a hard solid mass. CaSO₄·½H₂O + 1½H₂O → CaSO₄·2H₂O (Gypsum)"
   },
   {
    "type": "heading",
-   "text": "उपयोग",
+   "text": "Uses",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) प्लास्टर आॉफ पेरिस का उपयोग डॉक्टर टूटी हुई हड्डियों को सही जगह पर स्थिर रखने के लिए करते हैं।",
-    "(b) इसका उपयोग खिलौने बनाने, सजावट का समान बनाने के लिए किया जाता है।",
-    "(c) इसका उपयोग सतह को चिकना बनाने के लिए किया जाता है।"
+    "(a) Doctors use Plaster of Paris as plaster for supporting fractured bones in the right position.",
+    "(b) It is used for making toys and materials for decoration.",
+    "(c) It is used for making surfaces smooth."
    ]
   },
   {
    "type": "heading",
-   "text": "क्रिस्टलन का जल",
+   "text": "Water of Crystallisation",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "लवण के एक सूत्र इकाई में जल के निश्चित अणुओं की संख्या को क्रिस्टलन का जल कहते हैं।"
+   "text": "Water of crystallisation is the fixed number of water molecules present in one formula unit of a salt."
   },
   {
    "type": "heading",
-   "text": "उदाहरण",
+   "text": "Examples",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "CuSO₄, 5H₂O में क्रिस्टलन के जल के 5 अणु हैं। Na₂CO₃, 10H₂O में क्रिस्टलन के जल के 10 अणु हैं। CaSO₄, 2H₂O में क्रिस्टलन के जल के 2 अणु हैं।"
+   "text": "CuSO₄·5H₂O has 5 water molecules of crystallisation. Na₂CO₃·10H₂O has 10 water molecules of crystallisation. CaSO₄·2H₂O has 2 water molecules of crystallisation."
   },
   {
    "type": "icons",
@@ -420,19 +420,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अम्ल : (ACID)"
+     "label": "Acid: (ACID)"
     },
     {
      "icon": "ic_2",
-     "label": "क्षारक : (Base)"
+     "label": "Base: (Base)"
     },
     {
      "icon": "ic_3",
-     "label": "सूचक के प्रकार"
+     "label": "Types of Indicators"
     },
     {
      "icon": "ic_4",
-     "label": "अम्ल व क्षारों क"
+     "label": "Acids and Bases"
     }
    ]
   }

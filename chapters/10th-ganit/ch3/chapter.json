@@ -1,43 +1,43 @@
 {
- "title": "पाठ 3. दो चरों वाले रखिक समीकरणों का युग्म",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 3. Pair of Linear Equations in Two Variables",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.1",
+   "text": "Exercise 3.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. आफ़ताब अपनी पृत्री से कहता है, 'सात वर्ष पूर्व मैं तुमसे सात गुनी आयु का था | अब से 3 वर्ष बाद मैं तुमसे केवल तीन गुनी आयु का रह जाऊँगा |' (क्या यह मनोरंजक है?) इस स्थिति को बीौजगणितीय एवं ग्राफीय रूपों में व्यक्त कीजिए |"
+   "text": "Q1. Aftab tells his daughter, 'Seven years ago, I was seven times as old as you were then. Also, three years from now, I shall be three times as old as you will be.' (Isn't this interesting?) Represent this situation algebraically and graphically."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 3. दो चरों वाले रखिक समीकरणों का युग्म",
+   "caption": "Chapter 3. Pair of Linear Equations in Two Variables",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना आफ़ताब की वर्त्तमान आयु = x वर्ष"
+   "text": "Let the present age of Aftab = x years"
   },
   {
    "type": "text",
-   "text": "और उसकी पुत्री की वर्त्तमान आयु = y वर्ष"
+   "text": "And the present age of his daughter = y years"
   },
   {
    "type": "text",
-   "text": "7 वर्ष पूर्व आफ़ताब की आयु = x - 7 वर्ष"
+   "text": "7 years ago, Aftab's age = x - 7 years"
   },
   {
    "type": "text",
-   "text": "और उसकी पुत्री की आयु = y - 7 वर्ष स्थित - I"
+   "text": "And his daughter's age = y - 7 years. Case - I"
   },
   {
    "type": "text",
@@ -53,15 +53,15 @@
   },
   {
    "type": "text",
-   "text": "x - 7y = - 42......... (1)"
+   "text": "x - 7y = - 42. (1)"
   },
   {
    "type": "text",
-   "text": "3 वर्ष बाद आफ़ताब की आयु = x + 3 वर्ष"
+   "text": "3 years later, Aftab's age = x + 3 years"
   },
   {
    "type": "text",
-   "text": "और उसकी पुत्री की आयु = y + 3 वर्ष स्थित - II"
+   "text": "And his daughter's age = y + 3 years. Case - II"
   },
   {
    "type": "text",
@@ -77,24 +77,24 @@
   },
   {
    "type": "text",
-   "text": "x - 3y = 6....... (2)"
+   "text": "x - 3y = 6. (2)"
   },
   {
    "type": "heading",
-   "text": "बीजगणितीय रूप में",
+   "text": "In algebraic form",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "x - 7y = - 42......... (1)"
+   "text": "x - 7y = - 42. (1)"
   },
   {
    "type": "text",
-   "text": "x - 3y = 6....... (2)"
+   "text": "x - 3y = 6. (2)"
   },
   {
    "type": "heading",
-   "text": "ग्राफीय रूप में प्रदर्शन",
+   "text": "Representation in graphical form",
    "color": "purple"
   },
   {
@@ -115,29 +115,29 @@
   },
   {
    "type": "text",
-   "text": "Q2. क्रिकेट टीम के एक कोच ने 3900 रू में 3 बल्ले तथा 6 गेंदे खरीदी | बाद में उसने एक और बल्‍ला तथा उसी प्रकार की 2 गेंदे 1300 रू में खरीदीं | इस स्थिति को बीजगणितीय तथा ज्यामितीय रूपों में व्यक्त कीजिए |"
+   "text": "Q2. The coach of a cricket team buys 3 bats and 6 balls for Rs 3900. Later, she buys another bat and 2 more balls of the same kind for Rs 1300. Represent this situation algebraically and geometrically."
   },
   {
    "type": "text",
-   "text": "हल: माना एक बल्ले का मूल्य = x रुपये"
+   "text": "Solution: Let the cost of one bat = Rs x"
   },
   {
    "type": "text",
-   "text": "और एक गेंद का मूल्य = y रुपये"
+   "text": "And the cost of one ball = Rs y"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बीजगणितीय निरूपण",
+   "term": "Therefore,",
+   "text": "Algebraic representation",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "3x + 6y = 3900 ………. (1) और"
+   "text": "3x + 6y = 3900 ………. (1) and"
   },
   {
    "type": "text",
-   "text": "x + 2y = 1300 ………. (2) समी० (1) से"
+   "text": "x + 2y = 1300 ………. (2) From Eq. (1)"
   },
   {
    "type": "text",
@@ -149,11 +149,11 @@
   },
   {
    "type": "text",
-   "text": "या x + 2y = 1300"
+   "text": "or x + 2y = 1300"
   },
   {
    "type": "text",
-   "text": "x = 1300 - 2y x 700 500 300 y 300 400 500 इसी प्रकार समी० (2) से"
+   "text": "x = 1300 - 2y | x: 700, 500, 300 | y: 300, 400, 500 | Similarly from Eq. (2)"
   },
   {
    "type": "text",
@@ -161,23 +161,23 @@
   },
   {
    "type": "text",
-   "text": "x = 1300 - 2y x 700 500 300 y 300 400 500 ग्राफीय निरूपण"
+   "text": "x = 1300 - 2y | x: 700, 500, 300 | y: 300, 400, 500 | Graphical representation"
   },
   {
    "type": "text",
-   "text": "Q3. 2kg सेब और 1 kg अंगूर का मूल्य किसी दिन 160 रू था | एक महीने बाद 4 kg सेब और दो kg अंगूर का मूल्य 300 रू हो जाता है |इस स्थिति को बीजगणितीय तथा ज्यामितीय रूपों में व्यक्त कीजिए |"
+   "text": "Q3. The cost of 2 kg of apples and 1 kg of grapes on a day was found to be Rs 160. After a month, the cost of 4 kg of apples and 2 kg of grapes is Rs 300. Represent the situation algebraically and geometrically."
   },
   {
    "type": "text",
-   "text": "हल: माना एक किलों सेब का मूल्य = x रुपया"
+   "text": "Solution: Let the cost of 1 kg of apples = Rs x"
   },
   {
    "type": "text",
-   "text": "और एक किलो अंगूर का मूल्य = y रुपया"
+   "text": "And the cost of 1 kg of grapes = Rs y"
   },
   {
    "type": "heading",
-   "text": "अत: बीजगणितीय निरूपण",
+   "text": "Hence, algebraic representation",
    "color": "red"
   },
   {
@@ -186,16 +186,16 @@
   },
   {
    "type": "text",
-   "text": "4x + 2y = 300 …….. (2)"
+   "text": "4x + 2y = 300 ……. (2)"
   },
   {
    "type": "heading",
-   "text": "ग्राफीय निरूपण",
+   "text": "Graphical representation",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "समी० (1) से"
+   "text": "From Eq. (1)"
   },
   {
    "type": "text",
@@ -203,7 +203,7 @@
   },
   {
    "type": "text",
-   "text": "y = 160 - 2x x 40 50 60 y 80 60 40 अब समी० (2) से"
+   "text": "y = 160 - 2x | x: 40, 50, 60 | y: 80, 60, 40 | Now from Eq. (2)"
   },
   {
    "type": "text",
@@ -211,7 +211,7 @@
   },
   {
    "type": "text",
-   "text": "या 2x + y = 150"
+   "text": "or 2x + y = 150"
   },
   {
    "type": "text",
@@ -219,47 +219,47 @@
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.2",
+   "text": "Exercise 3.2",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्न समस्याओं में रैखिक समीकरणों के युग्म बनाइए और उनके ग्राफीय विधि से हल ज्ञात कीजिए |"
+   "text": "Q1. Form the pair of linear equations in the following problems, and find their solutions graphically."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) कक्षा x के 10 विधार्थियों ने एक गणित की पहेली प्रतियोगिता में भाग लिया | यदि लड़कियों की संख्या लड़कों से 4"
+    "(i) 10 students of Class X took part in a Mathematics quiz. If the number of girls is 4"
    ]
   },
   {
    "type": "text",
-   "text": "अधिक हो, तो प्रतियोगिता में भाग लिए लडको और लड़कियों की संख्या ज्ञात कीजिए |"
+   "text": "more than the number of boys, find the number of boys and girls who took part in the quiz."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना लड़कियों की संख्या = x"
+   "text": "Let the number of girls = x"
   },
   {
    "type": "text",
-   "text": "तथा लड़कों की संख्या = y"
+   "text": "And the number of boys = y"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार, लड़के और लड़कियाँ की कुल संख्या 10 है |"
+   "text": "According to the question, the total number of boys and girls is 10."
   },
   {
    "type": "text",
-   "text": "इसलिए, x + y = 10........ (1) लड़कों से लड़कियाँ 4 अधिक हैं |"
+   "text": "Therefore, x + y = 10. (1) The number of girls is 4 more than the number of boys."
   },
   {
    "type": "text",
-   "text": "इसलिए, x - y = 4........ (2) समी० (1) के लिए तालिका"
+   "text": "Therefore, x - y = 4. (2) Table for Eq. (1)"
   },
   {
    "type": "text",
@@ -267,7 +267,7 @@
   },
   {
    "type": "text",
-   "text": "⇒ x = 10 - y x 5 6 7 y 5 4 3 समी० (2) के लिए तालिका"
+   "text": "⇒ x = 10 - y | x: 5, 6, 7 | y: 5, 4, 3 | Table for Eq. (2)"
   },
   {
    "type": "text",
@@ -275,46 +275,46 @@
   },
   {
    "type": "text",
-   "text": "⇒ x = 4 + y x 5 6 7 y 1 2 3 ग्राफीय विधि से हल के लिए हम जब बने ग्राफ को देखते हैं तो पाते हैं कि बिंदु (7, 3) दिए गए समीकरण के लिए प्रतिच्छेदन बिंदु है जो कि रैखिक समीकरण युग्म का उभयनिष्ठ हल है |"
+   "text": "⇒ x = 4 + y | x: 5, 6, 7 | y: 1, 2, 3 | For the graphical solution, when we observe the plotted graph, we find that the point (7, 3) is the point of intersection for the given equations, which is the common solution of the pair of linear equations."
   },
   {
    "type": "text",
-   "text": "इसलिए, लड़कियों कि संख्या = 7 और लड़कों की संख्या = 3 है |"
+   "text": "Therefore, the number of girls = 7 and the number of boys = 3."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) 5 पेंसिल तथा 7 कलमों का कुल मूल्य 50 रू. है, जबकि 7 पेंसिल तथा 5 कलमों का कुल मूल्य 46 रू. है | एक"
+    "(ii) 5 pencils and 7 pens together cost Rs 50, whereas 7 pencils and 5 pens together cost Rs 46. Find the cost of one"
    ]
   },
   {
    "type": "text",
-   "text": "पेंसिल का मूल्य तथा एक कलम का मूल्य ज्ञात कीजिए |"
+   "text": "pencil and that of one pen."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना एक पेन्सिल का मूल्य = x रू०"
+   "text": "Let the cost of one pencil = Rs x"
   },
   {
    "type": "text",
-   "text": "और एक कलम का मूल्य = y रू०"
+   "text": "And the cost of one pen = Rs y"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार,"
+   "text": "According to the question,"
   },
   {
    "type": "text",
-   "text": "5x + 7y = 50 ……… (1) और"
+   "text": "5x + 7y = 50 ……… (1) and"
   },
   {
    "type": "text",
-   "text": "7x + 5y = 46 ……..(2) समी० (1) से"
+   "text": "7x + 5y = 46 …….(2) From Eq. (1)"
   },
   {
    "type": "text",
@@ -326,23 +326,23 @@
   },
   {
    "type": "def",
-   "term": "⇒ x = (50 - 7y)/5 | तालिका",
+   "term": "⇒ x = (50 - 7y)/5 | Table",
    "text": "(x, y) = (3, 5), (10, 0), (-4, 10)",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "समी० (2) से",
+   "term": "From Eq. (2)",
    "text": "7x + 5y = 46",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "⇒ 7x = 46 - 5y ⇒ x = (46 - 5y)/7 | तालिका: (x, y) = (8, -2), (3, 5), (-2, 12) ग्राफीय विधि से हल के लिए हम जब बने ग्राफ को देखते हैं तो पाते हैं कि बिंदु (3, 5) दिए गए समीकरण के लिए प्रतिच्छेदन बिंदु है जो कि रैखिक समीकरण युग्म का उभयनिष्ठ हल है |"
+   "text": "⇒ 7x = 46 - 5y ⇒ x = (46 - 5y)/7 | Table: (x, y) = (8, -2), (3, 5), (-2, 12) For the graphical solution, when we observe the plotted graph, we find that the point (3, 5) is the point of intersection for the given equations, which is the common solution of the pair of linear equations."
   },
   {
    "type": "text",
-   "text": "इसलिए, पेन्सिल का मूल्य = 3 और कलम का मूल्य = 5 है |"
+   "text": "Therefore, the cost of a pencil = 3 and the cost of a pen = 5."
   },
   {
    "type": "list",
@@ -379,7 +379,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -394,7 +394,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -417,7 +417,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -436,7 +436,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -455,7 +455,7 @@
   },
   {
    "type": "text",
-   "text": "Q4. निम्न रैखिक समीकरणों के युग्मों में से कौन से युग्म संगत /असंगत है, यदि संगत है तो ग्राफीय विधि से हल ज्ञात कीजिए |"
+   "text": "Q4. Which of the following pairs of linear equations are consistent/inconsistent? If consistent, obtain the solution graphically."
   },
   {
    "type": "list",
@@ -469,13 +469,13 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) x + y = 5 ......... (i) ; 2x + 2y = 10 ......... (ii)"
+    "(i) x + y = 5 . (i) ; 2x + 2y = 10 . (ii)"
    ]
   },
   {
@@ -485,35 +485,35 @@
   },
   {
    "type": "heading",
-   "text": "अतः ये संपाती है इसलिए ये संगत है | ग्राफ के लिए",
+   "text": "Therefore, these are coincident, so they are consistent. For the graph",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "समीकरण (i) से x + y = 5 या x = 5 - y ; y का मान 0, 1, 2 रखने पर x का मान क्रमशः 5, 4 और 3 प्राप्त होता है | (x: 5, 4, 3 ; y: 0, 1, 2)"
+   "text": "From equation (i), x + y = 5 or x = 5 - y; on putting y = 0, 1, 2, we get x = 5, 4 and 3 respectively. (x: 5, 4, 3; y: 0, 1, 2)"
   },
   {
    "type": "text",
-   "text": "समीकरण (ii) से 2x + 2y = 10 ⇒ x + y = 5 या x = 5 - y ; y का मान 0, 1, 2 रखने पर x का मान क्रमशः 5, 4 और 3 प्राप्त होता है | (x: 5, 4, 3 ; y: 0, 1, 2)"
+   "text": "From equation (ii), 2x + 2y = 10 ⇒ x + y = 5 or x = 5 - y; on putting y = 0, 1, 2, we get x = 5, 4 and 3 respectively. (x: 5, 4, 3; y: 0, 1, 2)"
   },
   {
    "type": "text",
-   "text": "समीकरण x + y = 5 और 2x + 2y = 10 के लिए ग्राफ -"
+   "text": "Graph for the equations x + y = 5 and 2x + 2y = 10 -"
   },
   {
    "type": "def",
-   "term": "ग्राफ बिंदु",
-   "text": "(3, 2), (4, 1), (5, 0) रेखा x + y = 5 तथा 2x + 2y = 10 संपाती रेखाएँ हैं।",
+   "term": "Graph points",
+   "text": "(3, 2), (4, 1), (5, 0) The lines x + y = 5 and 2x + 2y = 10 are coincident lines.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "हल : (ii) x - y = 8 ......... (i) ; 3x - 3y = 16 ......... (ii)",
+   "text": "Solution: (ii) x - y = 8 . (i); 3x - 3y = 16 . (ii)",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "संगत/असंगत के लिए जाँच",
+   "text": "Check for consistency/inconsistency",
    "color": "green"
   },
   {
@@ -523,108 +523,108 @@
   },
   {
    "type": "text",
-   "text": "अतः ये समान्तर हैं और इसलिए ये असंगत है |"
+   "text": "Therefore, these are parallel, and hence they are inconsistent."
   },
   {
    "type": "heading",
-   "text": "हल : (iii) 2x + y - 6 = 0 ......... (i) ; 4x - 2y - 4 = 0 ......... (ii)",
+   "text": "Solution: (iii) 2x + y - 6 = 0 . (i); 4x - 2y - 4 = 0 . (ii)",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "संगत/असंगत के लिए जाँच - 2/4 = 1/(-2) ... नहीं: 2/4 ≠ 1/(-2) ⇒ a₁/a₂ ≠ b₁/b₂ (नोट: स्रोत में चिह्न `=` छपा है)"
+   "text": "Check for consistency/inconsistency - 2/4 = 1/(-2) . No: 2/4 ≠ 1/(-2) ⇒ a₁/a₂ ≠ b₁/b₂ (Note: the symbol `=` is printed in the source)"
   },
   {
    "type": "heading",
-   "text": "अतः ये प्रतिच्छेद करती हैं इसलिए ये संगत है | अब ग्राफ के लिए",
+   "text": "Therefore, they intersect, so they are consistent. Now for the graph",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "समीकरण (i) से",
-   "text": "2x + y - 6 = 0 ⇒ y = 6 - 2x ; x का मान 0, 1 और 2 रखने पर y का मान क्रमशः 6, 4 और 2 प्राप्त होता है | (x: 0, 1, 2 ; y: 6, 4, 2)",
+   "term": "From equation (i)",
+   "text": "2x + y - 6 = 0 ⇒ y = 6 - 2x; on putting x = 0, 1 and 2, we get y = 6, 4 and 2 respectively. (x: 0, 1, 2; y: 6, 4, 2)",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "समीकरण (ii) से: 4x - 2y - 4 = 0 या 2x - y - 2 = 0 (सरल करने पर) ⇒ y = 2x - 2",
+   "text": "From equation (ii): 4x - 2y - 4 = 0 or 2x - y - 2 = 0 (on simplifying) ⇒ y = 2x - 2",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "x का मान 0, 1 और 2 रखने पर y का मान क्रमशः -2, 0 और 2 प्राप्त होता है (x: 0, 1, 2 ; y: -2, 0, 2)"
+   "text": "On putting x = 0, 1 and 2, we get y = -2, 0 and 2 respectively (x: 0, 1, 2; y: -2, 0, 2)"
   },
   {
    "type": "heading",
-   "text": "तालिका (i) और (ii) के निर्देशांक बिन्दुओं को ग्राफ पेपर पर स्थापित करने पर",
+   "text": "Plotting the coordinate points of tables (i) and (ii) on the graph paper",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "ग्राफ पर प्रतिच्छेद बिंदु",
-   "text": "(0, 6), (1, 4), (2, 2), (1, 0), (0, -2) ; दोनों रेखाएँ 2x + y - 6 = 0 तथा 4x - 2y - 4 = 0 बिंदु (2, 2) पर प्रतिच्छेद करती हैं।",
+   "term": "Point of intersection on the graph",
+   "text": "(0, 6), (1, 4), (2, 2), (1, 0), (0, -2); Both lines 2x + y - 6 = 0 and 4x - 2y - 4 = 0 intersect at the point (2, 2).",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q5. एक आयताकार बाग़ जिसकी लंम्बाई, चौड़ाई से 4m अधिक है, का अर्धपरिमाप 36m है | बाग़ की विमाएँ ज्ञात कीजिए |"
+   "text": "Q5. Half the perimeter of a rectangular garden, whose length is 4 m more than its width, is 36 m. Find the dimensions of the garden."
   },
   {
    "type": "text",
-   "text": "हल: माना आयताकार बाग की लंबाई = x m"
+   "text": "Solution: Let the length of the rectangular garden = x m"
   },
   {
    "type": "text",
-   "text": "और चौड़ाई = y m है |"
+   "text": "And width = y m."
   },
   {
    "type": "text",
-   "text": "अर्धपरिमाप = 36 m"
+   "text": "Semi-perimeter = 36 m"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बाग की लंबाई = 20 मीटर",
+   "term": "Therefore,",
+   "text": "Length of the garden = 20 m",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "और चौड़ाई = 16 मीटर"
+   "text": "And width = 16 m"
   },
   {
    "type": "text",
-   "text": "Q6. एक रैखिक समीकरण 2x + 3y - 8 = 0 दी गई है | दी चरों में एक ऐसी और रैखिक समीकरण लिखिए ताकि प्राप्त युग्म का ज्यामितीय निरूपण जैसा कि"
+   "text": "Q6. Given the linear equation 2x + 3y - 8 = 0, write another linear equation in two variables such that the geometrical representation of the pair so formed is:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) प्रतिछेद करती रेखाएँ हों | (ii) समांतर रेखाएँ हों |",
-    "(iii) संपाती रेखाएँ हों |"
+    "(i) intersecting lines (ii) parallel lines",
+    "(iii) coincident lines"
    ]
   },
   {
    "type": "text",
-   "text": "हल: 2x + 3y - 8 = 0............ (i) (दिया है) हमें एक और ऐसी ही रैखिक समीकरण खींचना है जिससे प्राप्त युग्म का ज्यामितीय निरूपण"
+   "text": "Solution: 2x + 3y - 8 = 0 . (i) (Given) We have to write another such linear equation so that the geometrical representation of the pair so formed is"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) प्रतिच्छेद करती रेखाए हो"
+    "(i) intersecting lines"
    ]
   },
   {
    "type": "text",
-   "text": "रेखाए प्रतिच्छेद करती हो इसके लिए"
+   "text": "For the lines to be intersecting"
   },
   {
    "type": "text",
-   "text": "Q7. समीकरणों x - y + 1 = 0 और 3x + 2y - 12 = 0 का ग्राफ खींचिए | x- अक्ष और इन रेखाओं से बने त्रिभुज के शीर्षों के निर्देशक ज्ञात कीजिए और त्रिभुजाकार पटल को छायांकित कीजिए |"
+   "text": "Q7. Draw the graphs of the equations x - y + 1 = 0 and 3x + 2y - 12 = 0. Determine the coordinates of the vertices of the triangle formed by these lines and the x-axis, and shade the triangular region."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
@@ -635,7 +635,7 @@
   {
    "type": "def",
    "term": "3x + 2y",
-   "text": "12 = 0 ………….(ii) समीकरण (i) से",
+   "text": "12 = 0 ………….(ii) From equation (i)",
    "color": "orange"
   },
   {
@@ -644,16 +644,16 @@
   },
   {
    "type": "text",
-   "text": "या y = x + 1 अब x का मान 0, 1 और 2 रखने पर y का मान क्रमश: 1, 2 और 3 प्राप्त होता है जिसकी तालिका निम्न है – अब इसमें x का मान 0, 2 और 4 रखने पर y का मान क्रमश: 6, 3 और 0 प्राप्त होता है जिसकी तालिका निम्न है |"
+   "text": "or y = x + 1. Now on putting x = 0, 1 and 2, we get y = 1, 2 and 3 respectively, whose table is as follows – Now on putting x = 0, 2 and 4 in it, we get y = 6, 3 and 0 respectively, whose table is as follows."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.3",
+   "text": "Exercise 3.3",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्न रैखिक समीकरण युग्म को प्रतिस्थापन विधि से हल कीजिए:"
+   "text": "Q1. Solve the following pair of linear equations by the substitution method:"
   },
   {
    "type": "list",
@@ -669,18 +669,18 @@
   },
   {
    "type": "text",
-   "text": "हल Q1:"
+   "text": "Solution Q1:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) x + y = 14............ (i)"
+    "(i) x + y = 14. (i)"
    ]
   },
   {
    "type": "text",
-   "text": "x - y = 4............ (ii) प्रतिललोपन विधि से समीकरण (ii) से"
+   "text": "x - y = 4 . (ii) By the substitution method, from equation (ii)"
   },
   {
    "type": "text",
@@ -688,7 +688,7 @@
   },
   {
    "type": "text",
-   "text": "x = 4 + y अब समीकरण (i) में x का मान 4 + y रखने पर"
+   "text": "x = 4 + y. Now substituting x = 4 + y in equation (i)"
   },
   {
    "type": "text",
@@ -696,95 +696,95 @@
   },
   {
    "type": "text",
-   "text": "या (4 + y) + y = 14"
+   "text": "or (4 + y) + y = 14"
   },
   {
    "type": "text",
-   "text": "या 4 + 2y = 14"
+   "text": "or 4 + 2y = 14"
   },
   {
    "type": "text",
-   "text": "या 2y = 14 - 4"
+   "text": "or 2y = 14 - 4"
   },
   {
    "type": "text",
-   "text": "या 2y = 10 ⇒ y = 10/2 = 5 (अब यहाँ हमने y का मान प्राप्त कर लिया है जिसे हम पुनः समीकरण (ii) में रखेंगे और x का मान प्राप्त करेंगे |)"
+   "text": "or 2y = 10 ⇒ y = 10/2 = 5 (Now here we have obtained the value of y, which we will substitute back into equation (ii) and obtain the value of x.)"
   },
   {
    "type": "def",
-   "term": "अब y का मान समीकरण (ii) में रखने पर",
-   "text": "x = 4 + y या x = 4 + 5 = 9 (ध्यान रखे कि यदि समीकरण (i) से मान निकालेंगे तो उस मान को समीकरण (ii) में रखेंगे और यदि समीकरण (ii) से निकालेंगे तो उस मान को समीकरण (i) में रखेंगे |)",
+   "term": "Now substituting the value of y in equation (ii)",
+   "text": "x = 4 + y or x = 4 + 5 = 9 (Note that if we find the value from equation (i), we substitute it into equation (ii), and if we find it from equation (ii), we substitute it into equation (i).)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अतः दिए गए रैखिक समीकरण युग्म का हल है - अतः x = 9, और y = 5 उत्तर"
+   "text": "Hence, the solution of the given pair of linear equations is: x = 9 and y = 5"
   },
   {
    "type": "text",
-   "text": "हल : (ii) s - t = 3 ......... (i) ; s/3 + t/2 = 6 या 2s + 3t = 36 ......... (ii)"
+   "text": "Solution: (ii) s - t = 3 . (i); s/3 + t/2 = 6 or 2s + 3t = 36 . (ii)"
   },
   {
    "type": "def",
-   "term": "समीकरण (i) से",
-   "text": "s - t = 3 या s = 3 + t",
+   "term": "From equation (i)",
+   "text": "s - t = 3 or s = 3 + t",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अब s का मान समीकरण (ii) में रखने पर",
+   "term": "Now substituting the value of s in equation (ii)",
    "text": "2s + 3t = 36 ⇒ 2(3 + t) + 3t = 36 ⇒ 6 + 2t + 3t = 36 ⇒ 6 + 5t = 36 ⇒ 5t = 36 - 6 ⇒ 5t = 30 ⇒ t = 30/5 = 6",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अतः t = 6 ; अब इस t के मान को पुनः समीकरण (i) में रखने पर: s = 3 + t ⇒ s = 3 + 6 = 9"
+   "text": "Therefore, t = 6; Now substituting this value of t back into equation (i): s = 3 + t ⇒ s = 3 + 6 = 9"
   },
   {
    "type": "heading",
-   "text": "अतः दिए गए रैखिक समीकरण युग्म का हल है - s = 9 और t = 6 उत्तर",
+   "text": "Hence, the solution of the given pair of linear equations is: s = 9 and t = 6",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "हल : (iii) 3x - y = 3 ......... (i) ; 9x - 3y = 9 ......... (ii)",
+   "text": "Solution: (iii) 3x - y = 3 . (i); 9x - 3y = 9 . (ii)",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "प्रतिस्थापन विधि से समीकरण (i) लेने पर: 3x - y = 3 या 3x - 3 = y या y = 3x - 3",
+   "text": "Taking equation (i) by the substitution method: 3x - y = 3 or 3x - 3 = y or y = 3x - 3",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अब इस y के मान को समीकरण (ii) में रखने पर: 9x - 3y = 9 ⇒ 9x - 3(3x - 3) = 9 ⇒ 9x - 9x + 9 = 9 या 9 = 9"
+   "text": "Now substituting this value of y in equation (ii): 9x - 3y = 9 ⇒ 9x - 3(3x - 3) = 9 ⇒ 9x - 9x + 9 = 9 or 9 = 9"
   },
   {
    "type": "text",
-   "text": "या x = 0 और y = 3x - 3 उत्तर | अतः दिए गए रैखिक समीकरण युग्म का हल है - x = 0 और y = 3x - 3"
+   "text": "or x = 0 and y = 3x - 3. Hence, the solution of the given pair of linear equations is: x = 0 and y = 3x - 3"
   },
   {
    "type": "text",
-   "text": "हल : (iv) 0.2x + 0.3y = 1.3 ; 0.4x + 0.5y = 2.3"
+   "text": "Solution: (iv) 0.2x + 0.3y = 1.3; 0.4x + 0.5y = 2.3"
   },
   {
    "type": "def",
-   "term": "सरल करने पर",
-   "text": "0.2x + 0.3y = 1.3 ⇒ 2x/10 + 3y/10 = 13/10 ⇒ 2x + 3y = 13 ......... (i)",
+   "term": "On simplifying",
+   "text": "0.2x + 0.3y = 1.3 ⇒ 2x/10 + 3y/10 = 13/10 ⇒ 2x + 3y = 13 . (i)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अब, 0.4x + 0.5y = 2.3 ⇒ 4x/10 + 5y/10 = 23/10 ⇒ 4x + 5y = 23 ......... (ii)"
+   "text": "Now, 0.4x + 0.5y = 2.3 ⇒ 4x/10 + 5y/10 = 23/10 ⇒ 4x + 5y = 23 . (ii)"
   },
   {
    "type": "heading",
-   "text": "अब समीकरण (i) लेने पर: ⇒ 2x + 3y = 13 ⇒ 2x = 13 - 3y ⇒ x = (13 - 3y)/2",
+   "text": "Now taking equation (i): ⇒ 2x + 3y = 13 ⇒ 2x = 13 - 3y ⇒ x = (13 - 3y)/2",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अब x के इस मान को समीकरण (ii) में रखने पर: 4x + 5y = 23 ⇒ 4(13 - 3y)/2) + 5y = 23 ⇒ 2(13 - 3y) + 5y = 23 ⇒ 26 - 6y + 5y = 23 ⇒ 26 - y = 23"
+   "text": "Now substituting this value of x in equation (ii): 4x + 5y = 23 ⇒ 4(13 - 3y)/2) + 5y = 23 ⇒ 2(13 - 3y) + 5y = 23 ⇒ 26 - 6y + 5y = 23 ⇒ 26 - y = 23"
   },
   {
    "type": "text",
@@ -792,68 +792,68 @@
   },
   {
    "type": "text",
-   "text": "अब y के मान को समीकरण (i) में रखने पर: ⇒ x = (13 - 3y)/2 ⇒ x = (13 - 3(3)/2 ⇒ x = (13 - 9)/2 ⇒ x = 4/2 = 2"
+   "text": "Now substituting the value of y in equation (i): ⇒ x = (13 - 3y)/2 ⇒ x = (13 - 3(3)/2 ⇒ x = (13 - 9)/2 ⇒ x = 4/2 = 2"
   },
   {
    "type": "heading",
-   "text": "अतः दिए गए रैखिक समीकरण युग्म का हल है - x = 2 और y = 3",
+   "text": "Hence, the solution of the given pair of linear equations is: x = 2 and y = 3",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "हल : (v) √2x + √3y = 0 ......... (i) ; √3x - √8y = 0 ......... (ii)",
+   "text": "Solution: (v) √2x + √3y = 0 . (i); √3x - √8y = 0 . (ii)",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "समीकरण (i) से: √2x + √3y = 0 या √2x = -√3y या x = -(√3 y)/√2",
+   "text": "From equation (i): √2x + √3y = 0 or √2x = -√3y or x = -(√3 y)/√2",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अब x का मान समीकरण (ii) में रखने पर",
+   "term": "Now substituting the value of x in equation (ii)",
    "text": "√3x - √8y = 0 ⇒ √3(-(√3 y)/√2) - √8y = 0 ⇒ -3y - √16 y = 0 ⇒ -3y - 4y = 0 ⇒ -7y = 0 ⇒ y = 0",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "अब y = 0 समीकरण (i) में रखने पर: x = -(√3 y)/√2 या x = -(√3 (0)/√2 = 0",
+   "text": "Now substituting y = 0 in equation (i): x = -(√3 y)/√2 or x = -(√3 (0)/√2 = 0",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "अतः दिए गए रैखिक समीकरण युग्म का हल है - x = 0 और y = 0",
+   "text": "Hence, the solution of the given pair of linear equations is: x = 0 and y = 0",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "दिए गए रैखिक समीकरण युग्म का हल है –",
+   "term": "Therefore,",
+   "text": "The solution of the given pair of linear equations is –",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "x = 2 और y = 3"
+   "text": "x = 2 and y = 3"
   },
   {
    "type": "text",
-   "text": "Q2. 2x + 3y = 11 और 2x - 4y = -24 को हल कीजिए और इसमें 'm' का वह मान ज्ञात कीजिए जिसके लिए y"
+   "text": "Q2. Solve 2x + 3y = 11 and 2x - 4y = -24 and hence find the value of 'm' for which y"
   },
   {
    "type": "text",
-   "text": "= mx + 3 हो |"
+   "text": "= mx + 3."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "2x + 3y = 11............. (i)"
+   "text": "2x + 3y = 11. (i)"
   },
   {
    "type": "text",
-   "text": "2x - 4y = - 24........... (ii) समीकरण (i) से"
+   "text": "2x - 4y = - 24. (ii) From equation (i)"
   },
   {
    "type": "text",
@@ -861,40 +861,40 @@
   },
   {
    "type": "text",
-   "text": "अब m का मान प्राप्त करने के लिए x और y का मान y = mx + 3 में रखने पर"
+   "text": "Now substituting the values of x and y in y = mx + 3 to find the value of m"
   },
   {
    "type": "text",
-   "text": "Q3. निम्न समस्याओं में रैखिक समीकरण युग्म बनाइए और उनके हल प्रतिस्थापन विधि द्वारा ज्ञात कीजिए:"
+   "text": "Q3. Form the pair of linear equations for the following problems and find their solution by substitution method:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) दो संख्याओं का अन्तर 26 है और एक संख्या दूसरी संख्या की तीन गुनी है | उन्हें ज्ञात कीजिए |"
+    "(i) The difference between two numbers is 26 and one number is three times the other. Find them."
    ]
   },
   {
    "type": "text",
-   "text": "हल: माना पहली संख्या x और दूसरी संख्या y है |"
+   "text": "Solution: Let the first number be x and the second number be y."
   },
   {
    "type": "text",
-   "text": "तो प्रश्नानुसार, स्थिति (I)"
+   "text": "Then according to the question, Case (I)"
   },
   {
    "type": "def",
    "term": "x",
-   "text": "y = 26............. (i) स्थिति (II)",
+   "text": "y = 26. (i) Case (II)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "x = 3y............. (ii)"
+   "text": "x = 3y. (ii)"
   },
   {
    "type": "text",
-   "text": "अब समीकरण (i) में x = 3y रखने पर"
+   "text": "Now substituting x = 3y in equation (i)"
   },
   {
    "type": "text",
@@ -904,32 +904,32 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) दो संपूरक कोणों में बड़ा बड़ा कोण छोटे कोण से 18 डिग्री अधिक है | उन्हें ज्ञात कीजिए |"
+    "(ii) The larger of two supplementary angles exceeds the smaller by 18 degrees. Find them."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना दो संपूरक कोणों मैं से बड़ा कोण x है और छोटा कोण y है |"
+   "text": "Let the larger of the two supplementary angles be x and the smaller angle be y."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "स्थिति (II)",
+   "term": "Therefore,",
+   "text": "Case (II)",
    "color": "orange"
   },
   {
    "type": "def",
    "term": "x",
-   "text": "y = ३8*............... (i)",
+   "text": "y = 18°. (i)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "x + y = ६80\"........... (ii) (संपूरक कोणों का योग 80* होता है |) अब समीकरण (i) से"
+   "text": "x + y = 180°. (ii) (The sum of supplementary angles is 180°.) Now from equation (i)"
   },
   {
    "type": "text",
@@ -939,67 +939,67 @@
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) एक क्रिकेट टीम के कोच ने 7 बल्ले तथा 6 गेंदे 3800 रू. में खरीदी | बाद में;, उसने 3 बल्ले तथा 5 गेंदें 1750 रू."
+    "(iii) The coach of a cricket team buys 7 bats and 6 balls for Rs 3800. Later, she buys 3 bats and 5 balls for Rs 1750."
    ]
   },
   {
    "type": "text",
-   "text": "में खरीदी | प्रत्येक गेंद का मूल्य ज्ञात कीजिए |"
+   "text": "Find the cost of each ball."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना एक बल्ले का मूल्य x रुपये और एक गेंद का मूल्य y रुपये है |"
+   "text": "Let the cost of one bat be Rs x and the cost of one ball be Rs y."
   },
   {
    "type": "heading",
-   "text": "स्थित I",
+   "text": "Case I",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "7 बल्ले + 6 गेंद = 3800"
+   "text": "7 bats + 6 balls = 3800"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "एक बल्ले का मूल्य 500 रुपया है और एक गेंद का मूल्य 50 रुपया है |",
+   "term": "Therefore,",
+   "text": "The cost of one bat is Rs 500 and the cost of one ball is Rs 50.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) एक नगर में टैक्सी के भाड़े एक नियत भाड़े के अतिरिक्त चली गई दुरी पर भाडा सम्मिलित किया जाता है |"
+    "(iv) The taxi charges in a city consist of a fixed charge together with the charge for the distance covered."
    ]
   },
   {
    "type": "text",
-   "text": "10 km दुरी के लिए 105 रू है तथा 15 km के लिए भाडा 155 रू है | नियत भाडा तथा प्रति km भाडा ज्ञात कीजिए और एक व्यक्ति को 25 km ॥पा। करने के लिए कितना भाडा देना होगा?"
+   "text": "For a distance of 10 km, the charge paid is Rs 105 and for a journey of 15 km, the charge paid is Rs 155. What are the fixed charges and the charge per km? How much does a person have to pay for travelling a distance of 25 km?"
   },
   {
    "type": "text",
-   "text": "हल: माना टैक्सी का नियत भाडा x रुपया है |"
+   "text": "Solution: Let the fixed charge of the taxi be Rs x."
   },
   {
    "type": "text",
-   "text": "और प्रत्येक अतिरिक्त प्रति किलोमीटर के लिए भाडा y रुपया है |"
+   "text": "And the charge per additional kilometre be Rs y."
   },
   {
    "type": "heading",
-   "text": "स्थिति I",
+   "text": "Case I",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "x + 10y = 105........... (i) स्थिति II"
+   "text": "x + 10y = 105. (i) Case II"
   },
   {
    "type": "text",
-   "text": "x + 15y = 155............ (ii) समीकरण (i) से"
+   "text": "x + 15y = 155. (ii) From equation (i)"
   },
   {
    "type": "text",
@@ -1007,13 +1007,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "नियत भाडा 5 रुपया और अतिरिक्त किराया 10 0 रुपया है |",
+   "term": "Therefore,",
+   "text": "The fixed charge is Rs 5 and the additional fare is Rs 10.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "25 km के लिए भाडा = x + 25y"
+   "text": "Charge for 25 km = x + 25y"
   },
   {
    "type": "text",
@@ -1025,217 +1025,217 @@
   },
   {
    "type": "text",
-   "text": "= 255 रुपये"
+   "text": "= Rs 255"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(v) यदि किसी भिन्न के अंश और दोनों में 2 जोड़ दिया जाए, तो वह 9/11 हो जाती है | यदि अंश और हर दोनों में 3 जोड़ दिया जाए, वह 5/6 हो जाती है | वह भिन्न ज्ञात कीजिए |"
+    "(v) A fraction becomes 9/11, if 2 is added to both the numerator and the denominator. If 3 is added to both the numerator and the denominator, it becomes 5/6. Find the fraction."
    ]
   },
   {
    "type": "text",
-   "text": "हल : माना अंश x है और हर y है | अतः भिन्न = x/y"
+   "text": "Solution: Let the numerator be x and the denominator be y. Therefore, the fraction = x/y"
   },
   {
    "type": "text",
-   "text": "स्थिति I (अंश और हर में 2 जोड़ने पर 9/11 हो जाता है): (x + 2)/(y + 2) = 9/11 ⇒ 11(x + 2) = 9(y + 2) ⇒ 11x + 22 = 9y + 18 ⇒ 11x - 9y = 18 - 22 ⇒ 11x - 9y = -4 ......... (i)"
+   "text": "Case I (Adding 2 to the numerator and denominator makes it 9/11): (x + 2)/(y + 2) = 9/11 ⇒ 11(x + 2) = 9(y + 2) ⇒ 11x + 22 = 9y + 18 ⇒ 11x - 9y = 18 - 22 ⇒ 11x - 9y = -4 . (i)"
   },
   {
    "type": "text",
-   "text": "स्थिति II (अंश और हर में 3 जोड़ने पर 5/6 हो जाता है | नोट: स्रोत प्रश्न-लाइन में 9/11 छपा है, गणना में 5/6 प्रयुक्त है): (x + 3)/(y + 3) = 5/6 ⇒ 6(x + 3) = 5(y + 3) ⇒ 6x + 18 = 5y + 15 ⇒ 6x - 5y = 15 - 18 ⇒ 6x - 5y = -3 ......... (ii) | समीकरण (ii) से"
+   "text": "Case II (Adding 3 to the numerator and denominator makes it 5/6. Note: 9/11 is printed in the source question line, while 5/6 is used in the calculation): (x + 3)/(y + 3) = 5/6 ⇒ 6(x + 3) = 5(y + 3) ⇒ 6x + 18 = 5y + 15 ⇒ 6x - 5y = 15 - 18 ⇒ 6x - 5y = -3 . (ii) | From equation (ii)"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(vi) पाँच वर्ष बाद जैकब की आयु उसके पुत्र की आयु से तीन गुनी हो जाएगी | पाँच वर्ष पूर्व जैकब की आयु उसके पुत्र की"
+    "(vi) Five years hence, the age of Jacob will be three times that of his son. Five years ago, Jacob's age was seven times that of his son."
    ]
   },
   {
    "type": "text",
-   "text": "सात गुनी थी | उनकी वर्तमान आयु क्या है?"
+   "text": "What are their present ages?"
   },
   {
    "type": "text",
-   "text": "हल: माना जैकब की वर्त्तमान आयु x वर्ष है |"
+   "text": "Solution: Let the present age of Jacob be x years."
   },
   {
    "type": "text",
-   "text": "और उसके पुत्र की वर्त्तमान आयु y वर्ष है |"
+   "text": "And the present age of his son be y years."
   },
   {
    "type": "heading",
-   "text": "स्थिति I",
+   "text": "Case I",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "पाँच वर्ष बाद जैकब की आयु = x + 5 वर्ष"
+   "text": "Five years hence, Jacob's age = x + 5 years"
   },
   {
    "type": "text",
-   "text": "और उसके पुत्र की आयु = y + 5 वर्ष"
+   "text": "And his son's age = y + 5 years"
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "x + 5 = 3(y + 5)",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "⇒ x + 5 = 3y + 15 ⇒ x - 3y = 15 - 5 ⇒ x - 3y = 10 ......... (i)",
+   "text": "⇒ x + 5 = 3y + 15 ⇒ x - 3y = 15 - 5 ⇒ x - 3y = 10 . (i)",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "स्थित II",
-   "text": "पाँच वर्ष पूर्व जैकब की आयु = x - 5 वर्ष और पुत्र की आयु = y - 5 वर्ष",
+   "term": "Case II",
+   "text": "Five years ago, Jacob's age = x - 5 years and son's age = y - 5 years",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "तो x - 5 = 7(y - 5) ⇒ x - 5 = 7y - 35 ⇒ x - 7y = 5 - 35 ⇒ x - 7y = -30 ......... (ii)"
+   "text": "So x - 5 = 7(y - 5) ⇒ x - 5 = 7y - 35 ⇒ x - 7y = 5 - 35 ⇒ x - 7y = -30 . (ii)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "जैकब की वर्त्तमान आयु 40 वर्ष और उसके पुत्र की वर्त्तमान आयु 10 वर्ष है |",
+   "term": "Therefore,",
+   "text": "The present age of Jacob is 40 years and the present age of his son is 10 years.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.4",
+   "text": "Exercise 3.4",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. निम्न समीकरणों के युग्म को विलोपन विधि तथा प्रतिस्थापना विधि से हल कीजिए | कौन सी विधि अधिक उपयुक्त है ?"
+   "text": "Q1. Solve the following pair of linear equations by the elimination method and the substitution method. Which method is more suitable?"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) x + y = 5 और 2x - 3y = 4",
-    "(ii) 3x + 4y = 10 और 2x - 2y = 2",
-    "(iii) 3x - 5y - 4 = 0 और 9x = 2y + 7"
+    "(i) x + y = 5 and 2x - 3y = 4",
+    "(ii) 3x + 4y = 10 and 2x - 2y = 2",
+    "(iii) 3x - 5y - 4 = 0 and 9x = 2y + 7"
    ]
   },
   {
    "type": "def",
-   "term": "विल्लोपन विधि (Substitution Method)",
-   "text": "इस विधि में समीकरण (i) और समीकरण (ii) के चर x या y किसी एक चर के गुणांकों (८0&ीक्‍एं670:5)को बराबर किया जाता है और फिर इन समीकरणों को एक दुसरे मैं से घटाया या जमा किया जाता है | घटाने पर जिस चर को हमने बराबर किया था वह विलोपित हो जाता है | और तब अन्य चर का मान.......... प्राप्त करते है, और उस चर के मान को.......... किसी भी समीकरण.......... मैं रखने पर.......... विलोपित चर का मान.......... प्राप्त हो जाता है |",
+   "term": "Elimination Method",
+   "text": "In this method, the coefficients of any one variable x or y of equation (i) and equation (ii) are made equal, and then these equations are subtracted from or added to one another. On subtracting, the variable whose coefficients were made equal gets eliminated. Then we obtain the value of the other variable, and on substituting the value of that variable in any equation, the value of the eliminated variable is obtained.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "हल : Q1. (i) x + y = 5 ......... (i) ; 2x - 3y = 4 ......... (ii)",
+   "text": "Solution: Q1. (i) x + y = 5 . (i); 2x - 3y = 4 . (ii)",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "समी० (i) × 3 = 3x + 3y = 15 ...(iii) ; समी० (ii) × 1 = 2x - 3y = 4 ...(iv)",
+   "text": "Eq. (i) × 3 = 3x + 3y = 15 .(iii); Eq. (ii) × 1 = 2x - 3y = 4 .(iv)",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "[नोट",
-   "text": "यहाँ y के गुणांक बराबर हो चुके हैं | और चिन्ह विपरीत है इसलिए जोड़ेंगे |]",
+   "term": "[Note",
+   "text": "Here the coefficients of y have become equal and the signs are opposite, so we will add them.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अब समी० (iii) और (iv) को जोड़ने पर",
+   "term": "Now adding Eq. (iii) and (iv)",
    "text": "(3x + 3y) + (2x - 3y) = 15 + 4 ⇒ 5x = 19 ⇒ x = 19/5",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अब समीकरण (i) में x = 19/5 रखने पर"
+   "text": "Now substituting x = 19/5 in equation (i)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "दिए गए रैखिक समीकरण युग्म का हल है x = 2 और y = 1",
+   "term": "Therefore,",
+   "text": "The solution of the given pair of linear equations is x = 2 and y = 1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हल:(iii) 3x - 5y - 4 = 0"
+   "text": "Solution: (iii) 3x - 5y - 4 = 0"
   },
   {
    "type": "def",
-   "term": "या 3x",
-   "text": "5y = 4......... (i)",
+   "term": "or 3x",
+   "text": "5y = 4. (i)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "9x = 2y + 7 या 9x - 2y + 7"
+   "text": "9x = 2y + 7 or 9x - 2y + 7"
   },
   {
    "type": "text",
-   "text": "हल : (iv) x/2 + 2y/3 = -1 ⇒ 3x + 4y = -6 ......... (i) ; और x - y/3 = 3 ⇒ 3x - y = 9 ......... (ii)"
+   "text": "Solution: (iv) x/2 + 2y/3 = -1 ⇒ 3x + 4y = -6 . (i); and x - y/3 = 3 ⇒ 3x - y = 9 . (ii)"
   },
   {
    "type": "def",
-   "term": "समीकरण (i) में से (ii) घटाने पर",
+   "term": "Subtracting (ii) from equation (i)",
    "text": "(3x + 4y) - (3x - y) = -6 - 9 ⇒ 5y = -15 ⇒ y = -15/5 = -3",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अब y = -3 समीकरण (i) में रखने पर",
+   "term": "Now substituting y = -3 in equation (i)",
    "text": "3x + 4y = -6",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "दिए गए रैखिक समीकरण युग्म का हल है x = 2 और y = - 3",
+   "term": "Therefore,",
+   "text": "The solution of the given pair of linear equations is x = 2 and y = -3",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q2. निम्न समस्याओं में रैखिक समीकरणों के युग्म बनाइए और उनके हल (यदि उनका अस्तित्व हो विल्लोपन विधि"
+   "text": "Q2. Form the pair of linear equations in the following problems, and find their solutions (if they exist) by the elimination method:"
   },
   {
    "type": "heading",
-   "text": "से ज्ञात कीजिए)",
+   "text": "find their solutions (if they exist)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "(यहाँ समीकरण (i) और (ii) में y के गुणांक पहले ही से बराबर है इसलिए इन्हें बराबर करने की जरुरत नहीं है |) अब समीकरण (i) में से (ii) घटाने पर"
+   "text": "(Here in equations (i) and (ii), the coefficients of y are already equal, so there is no need to make them equal.) Now subtracting (ii) from equation (i)"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) पाँच वर्ष पूर्व नूरी की आयु सोनू तीन गुनी थी | दस वर्ष पश्चात्‌, नूरी की आयु सोनू की आयु की दो गुनी हो"
+    "(ii) Five years ago, Nuri was thrice as old as Sonu. Ten years later, Nuri will be twice as old as Sonu."
    ]
   },
   {
    "type": "text",
-   "text": "जाएगी नूरी और सोनू की आयु में कितनी है?"
+   "text": "How old are Nuri and Sonu?"
   },
   {
    "type": "text",
-   "text": "हल: माना नूरी की आयु x वर्ष और सोनू की आयु y वर्ष स्थिति I पाँच वर्ष पूर्व,"
+   "text": "Solution: Let Nuri's age be x years and Sonu's age be y years. Case I: Five years ago,"
   },
   {
    "type": "text",
-   "text": "नूरी की आयु = x - 5 वर्ष"
+   "text": "Nuri's age = x - 5 years"
   },
   {
    "type": "text",
-   "text": "सोनू की आयु = y - 5 वर्ष"
+   "text": "Sonu's age = y - 5 years"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार,"
+   "text": "According to the question,"
   },
   {
    "type": "text",
@@ -1243,27 +1243,27 @@
   },
   {
    "type": "text",
-   "text": "या x - 5 = 5y - 25"
+   "text": "or x - 5 = 5y - 25"
   },
   {
    "type": "text",
-   "text": "या x - 5y = 5 - 25"
+   "text": "or x - 5y = 5 - 25"
   },
   {
    "type": "text",
-   "text": "या x - 5y = - 20............ (i) स्थिति II दस वर्ष बाद,"
+   "text": "or x - 5y = -20 . (i) Case II: Ten years later,"
   },
   {
    "type": "text",
-   "text": "नूरी की आयु = x + 10 वर्ष"
+   "text": "Nuri's age = x + 10 years"
   },
   {
    "type": "text",
-   "text": "सोनू की आयु = y + 10 वर्ष"
+   "text": "Sonu's age = y + 10 years"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार,"
+   "text": "According to the question,"
   },
   {
    "type": "text",
@@ -1271,90 +1271,90 @@
   },
   {
    "type": "text",
-   "text": "या x + 10 = 2y + 20"
+   "text": "or x + 10 = 2y + 20"
   },
   {
    "type": "text",
-   "text": "या x - 2y = 20 - 10"
+   "text": "or x - 2y = 20 - 10"
   },
   {
    "type": "text",
-   "text": "या x - 2y = 10............ (ii)"
+   "text": "or x - 2y = 10 . (ii)"
   },
   {
    "type": "def",
-   "term": "(चूँकि x के गुणांक स्वत",
-   "text": "बराबर है इसलिए गुणांक बराबर नहीं करेंगे | ) अब समीकरण (i) में से (ii) घटाने पर",
+   "term": "(Since the coefficients of x are automatically",
+   "text": "are equal, so we will not make the coefficients equal.) Now subtracting (ii) from equation (i)",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "नूरी की आयु 30 वर्ष है और सोनू की आयु 10 वर्ष है |",
+   "term": "Therefore,",
+   "text": "Nuri's age is 30 years and Sonu's age is 10 years.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) दो अंको की संख्या के अंको का योग 9 है | इस संख्या का 9 गुना, संख्या के अंको को पलटने से बनी संख्या का दो"
+    "(iii) The sum of the digits of a two-digit number is 9. Also, nine times this number is twice the number obtained by reversing the order of the digits."
    ]
   },
   {
    "type": "text",
-   "text": "गुना है | वह संख्या ज्ञात कीजिए |"
+   "text": "Find the number."
   },
   {
    "type": "text",
-   "text": "हल: माना संख्या के इकाई का अंक x है |"
+   "text": "Solution: Let the unit's digit of the number be x."
   },
   {
    "type": "text",
-   "text": "और दहाई का अंक y है |"
+   "text": "And the ten's digit be y."
   },
   {
    "type": "text",
-   "text": "तो वास्तविक संख्या = 10y + x होगी,"
+   "text": "Then the original number = 10y + x,"
   },
   {
    "type": "text",
-   "text": "और पलटी हुई संख्या = 10x + y स्थित I"
+   "text": "and the reversed number = 10x + y. Case I"
   },
   {
    "type": "text",
-   "text": "x + y = 9........... (i) स्थिति II"
+   "text": "x + y = 9. (i) Case II"
   },
   {
    "type": "text",
-   "text": "9( संख्या) = 2( पलटी संख्या)"
+   "text": "9(number) = 2(reversed number)"
   },
   {
    "type": "text",
-   "text": "या 9(10y + x) = 2(10x + y)"
+   "text": "or 9(10y + x) = 2(10x + y)"
   },
   {
    "type": "text",
-   "text": "या 90y + 9x = 20x + 2y"
+   "text": "or 90y + 9x = 20x + 2y"
   },
   {
    "type": "text",
-   "text": "या 20x - 9x + 2y - 90y = 0"
+   "text": "or 20x - 9x + 2y - 90y = 0"
   },
   {
    "type": "text",
-   "text": "या 11x - 88y = 0"
+   "text": "or 11x - 88y = 0"
   },
   {
    "type": "text",
-   "text": "या x - 8y = 0"
+   "text": "or x - 8y = 0"
   },
   {
    "type": "text",
-   "text": "या x = 8y........... (ii)"
+   "text": "or x = 8y. (ii)"
   },
   {
    "type": "text",
-   "text": "समीकरण (i) में x = 8y रखने पर"
+   "text": "Substituting x = 8y in equation (i)"
   },
   {
    "type": "text",
@@ -1362,19 +1362,19 @@
   },
   {
    "type": "text",
-   "text": "या 8y + y = 9"
+   "text": "or 8y + y = 9"
   },
   {
    "type": "text",
-   "text": "या 9y = 9"
+   "text": "or 9y = 9"
   },
   {
    "type": "text",
-   "text": "या y = = 1"
+   "text": "or y = 1"
   },
   {
    "type": "text",
-   "text": "y = 1 समीकरण दो मैं रखने पर"
+   "text": "Substituting y = 1 in equation (ii)"
   },
   {
    "type": "text",
@@ -1382,8 +1382,8 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "अभीष्ट संख्या = 10y + x",
+   "term": "Therefore,",
+   "text": "Required number = 10y + x",
    "color": "orange"
   },
   {
@@ -1398,94 +1398,94 @@
    "type": "list",
    "color": "green",
    "items": [
-    "(iv) मीना 2000 रू निकालने के लिए एक बैंक गई| उसने खजाँची से 50 रू तथा 100 00 के नोट देने के लिए कहा |"
+    "(iv) Meena went to a bank to withdraw Rs 2000. She asked the cashier to give her Rs 50 and Rs 100 notes only."
    ]
   },
   {
    "type": "text",
-   "text": "मीना ने कुल 25 नोट प्राप्त किए | ज्ञात कीजिए की उसने 50 रू और 100 के कितने -कितने नोट प्राप्त किए |"
+   "text": "Meena got 25 notes in all. Find how many notes of Rs 50 and Rs 100 she received."
   },
   {
    "type": "text",
-   "text": "हल: माना 50 रुपये के नोटों की संख्या = x है |"
+   "text": "Solution: Let the number of Rs 50 notes = x."
   },
   {
    "type": "text",
-   "text": "और 100 रुपये के नोटों की संख्या = y है |"
+   "text": "And the number of Rs 100 notes = y."
   },
   {
    "type": "heading",
-   "text": "स्थित I",
+   "text": "Case I",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "कुल नोट की संख्या = 25"
+   "text": "Total number of notes = 25"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "x + y = 25........... (i) अब स्थित II",
+   "term": "Therefore,",
+   "text": "x + y = 25. (i) Now Case II",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "50 के x नोट + 100 के y नोट = 2000 रुपये"
+   "text": "x notes of Rs 50 + y notes of Rs 100 = Rs 2000"
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "50x + 100y = 2000",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "या x + 2y = 40........... (ii) (सरल करने पर)"
+   "text": "or x + 2y = 40. (ii) (on simplifying)"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(v) किराए पर पुस्तके देने वाले पुस्तकालय का प्रथम तीन दिनों का एक नियत किराया है तथा उसके बाद"
+    "(v) A lending library has a fixed charge for the first three days and thereafter"
    ]
   },
   {
    "type": "text",
-   "text": "प्रत्येक अतिरिक्त दिन का अलग किराया है| सरिता ने सात दिनों तक एक प्स्तक रखने के लिए 27 रू अदा किए, जबकि सुसी ने एक पुस्तक पाँच दिनों तक रखने के 21 रुपए अदा किए | नियत किराया तथा प्रत्येक अतिरिक्त दिन का किराया ज्ञात कीजिए |"
+   "text": "an additional charge for each extra day. Saritha paid Rs 27 for a book kept for seven days, while Susy paid Rs 21 for the book she kept for five days. Find the fixed charge and the charge for each extra day."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना नियत किराया = x रुपया"
+   "text": "Let the fixed charge = Rs x"
   },
   {
    "type": "text",
-   "text": "और अतिरिक्त दिन का किराया = y रुपया स्थिति I"
+   "text": "and the charge for each extra day = Rs y. Case I"
   },
   {
    "type": "text",
-   "text": "x + 7y = 27......... (i) स्थिति II"
+   "text": "x + 7y = 27. (i) Case II"
   },
   {
    "type": "text",
-   "text": "x + 5y = 21........... (ii)"
+   "text": "x + 5y = 21. (ii)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "नियत किराया = 6 रुपया और अतिरिक्त किराया = 3 रुपया/दिन/ रुपया/दिन",
+   "term": "Therefore,",
+   "text": "Fixed charge = Rs 6 and additional charge = Rs 3/day",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्नावल्ली 3.5"
+   "text": "Exercise 3.5"
   },
   {
    "type": "text",
-   "text": "Q1. निम्न रैखिक समीकरणों के युग्मो में से किसका एक अद्वितीय हल है, किसका कोई हल नहीं हा या किसके अपरिमित रूप से अनेक हल है | अद्वितीय हल की स्थिति में, उसे ब्रज - गुणन विधि से ज्ञात कीजिए |"
+   "text": "Q1. Which of the following pairs of linear equations has a unique solution, no solution, or infinitely many solutions? In case there is a unique solution, find it by using the cross-multiplication method."
   },
   {
    "type": "list",
@@ -1533,7 +1533,7 @@
   },
   {
    "type": "text",
-   "text": "Q2. (i) a और b के किन मानों के लिए, रैखिक समीकरणों के युग्म के अपरिमित रूप से अनेक हल होंगे?"
+   "text": "Q2. (i) For which values of a and b will the pair of linear equations have infinitely many solutions?"
   },
   {
    "type": "text",
@@ -1547,7 +1547,7 @@
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) (के किस मान के लिए, निम्न रैखिक समीकरणों के युग्म का कोई हल नहीं है?"
+    "(ii) For which value of k will the following pair of linear equations have no solution?"
    ]
   },
   {
@@ -1560,11 +1560,11 @@
   },
   {
    "type": "text",
-   "text": "Q3. निम्न रैखिक समीकरणों के युग्म को प्रतिस्थापन एंव ब्रज - गुणन विधियों से हल कीजिए |"
+   "text": "Q3. Solve the following pair of linear equations by the substitution and cross-multiplication methods."
   },
   {
    "type": "text",
-   "text": "किस विधि को आप अधिक उपयुक्त मानते हैं?"
+   "text": "Which method do you consider more appropriate?"
   },
   {
    "type": "text",
@@ -1576,76 +1576,76 @@
   },
   {
    "type": "text",
-   "text": "Q4. निम्न समस्याओं में रैखिक समीकरणों के युग्म बनाइए और उनके हल (यदि उनका अस्तित्व हो ) किसी बीजगणितीय"
+   "text": "Q4. Form the pair of linear equations in the following problems and find their solutions (if they exist) by any algebraic"
   },
   {
    "type": "heading",
-   "text": "विधि से ज्ञात कीजिए",
+   "text": "method:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) एक छात्रावास के मासिक व्यय का एक भाग नियत है तथा शेष इस पर निर्भर करता है कि छात्र ने कितने दिन भोजन"
+    "(i) A part of monthly hostel charges is fixed and the remaining depends on the number of days one has taken food in"
    ]
   },
   {
    "type": "text",
-   "text": "लिया है| जब एक विद्वार्थी A को, जो 20 दिन भोजन करता है, 1000 रू छात्रावास के व्यय के लिए अदा करने पड़ते है, जबकि एक विधार्थी B को,जो 26 दिन भोजन करता है छात्रावास के व्यय के लिए 1180 रू अदा करने पड़ते है | नियत व्यय और प्रतिदिन के भोजन का मूल्य ज्ञात कीजिए |"
+   "text": "the mess. When a student A takes food for 20 days, she has to pay Rs 1000 as hostel charges whereas a student B, who takes food for 26 days, pays Rs 1180 as hostel charges. Find the fixed charges and the cost of food per day."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) एक भिन्न 1/3 हो जाती है, जब उसके अंश से 1 घटाया जाता है और वह 1/4 हो जाती है जब हर में 8 जोड़"
+    "(ii) A fraction becomes 1/3 when 1 is subtracted from the numerator and it becomes 1/4 when 8 is added to its"
    ]
   },
   {
    "type": "text",
-   "text": "दिया जाता है | वह भिन्न ज्ञात कीजिए |"
+   "text": "denominator. Find the fraction."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iii) यश ने एक टेस्ट में 40 अंक अर्जित किए, जब उसे प्रत्येक सही उत्तर पर 3 अंक मिले तथा अशुद्ध उत्तर पर 1 अंक की"
+    "(iii) Yash scored 40 marks in a test, getting 3 marks for each right answer and losing 1 mark for each wrong"
    ]
   },
   {
    "type": "text",
-   "text": "कटौती की गई | यदि उसे सही उत्तर पर 4 अंक मिलते तथा अशुद्ध उत्तर पर 2 अंक कटते, तो यश ५०अन्क अर्जित करता | टेस्ट में कितने प्रश्न थे?"
+   "text": "answer. Had 4 marks been awarded for each correct answer and 2 marks been deducted for each incorrect answer, then Yash would have scored 50 marks. How many questions were there in the test?"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iv) एक राजमार्ग पर दो स्थान A और B, 100 km की दुरी पर है | एक कार A से तथा दूसरी कार b से एक ही समय"
+    "(iv) Places A and B are 100 km apart on a highway. One car starts from A and another from B at the same"
    ]
   },
   {
    "type": "text",
-   "text": "चलना प्रारम्भ करती है | यदि ए कारे भिन्न भिन्न चालों से एक ही दिशा में चलती है, तो वे 5 घंटे पश्चात्‌ मिलती हैं | दोनों कारों की चाल ज्ञात कीजिए |"
+   "text": "time. If the cars travel in the same direction at different speeds, they meet in 5 hours. Find the speeds of the two cars."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(v) एक आयात का क्षेत्रफल 9 वर्ग इकाई कम हो जाता है, यदि उसकी लंबाई 5 इकाई कम कर दी जाती है और चौड़ाई 3"
+    "(v) The area of a rectangle gets reduced by 9 square units, if its length is reduced by 5 units and breadth is"
    ]
   },
   {
    "type": "text",
-   "text": "इकाई बढ़ा दी जाती है| यदि हम लंबाई को 3 इकाई और चौड़ाई को 2 इकाई बढ़ा दे, तो क्षेत्रफल 67 वर्ग इकाई बढ़ जाता है | आयत की विमाएँ ज्ञात कीजिए |"
+   "text": "increased by 3 units. If we increase the length by 3 units and the breadth by 2 units, the area increases by 67 square units. Find the dimensions of the rectangle."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.6",
+   "text": "Exercise 3.6",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्न समीकरणों के युग्मों को रैखिक समीकरणों के युग्म में बदल करके हल कीजिए:"
+   "text": "Q1. Solve the following pairs of equations by reducing them to a pair of linear equations:"
   },
   {
    "type": "list",
@@ -1727,73 +1727,73 @@
   },
   {
    "type": "text",
-   "text": "Q2. निम्न समस्याओं को रैखिक समीकरण युग्म के रूप में व्यक्त कीजिए और फिर उनके हल ज्ञात कीजिए:"
+   "text": "Q2. Formulate the following problems as a pair of linear equations, and hence find their solutions:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) रितु धारा के अनुकूल 2 घंटे में 20 km तैर सकती है और धारा के प्रतिकूल 2 घंटे में 4 km तैर सकती है | उसकी स्थिर"
+    "(i) Ritu can swim downstream 20 km in 2 hours, and upstream 4 km in 2 hours. Find her speed of"
    ]
   },
   {
    "type": "text",
-   "text": "जल में तैरने की चाल तथा धारा की चाल ज्ञात कीजिए |"
+   "text": "swimming in still water and the speed of the current."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) 2 महिलाएँ एंव 5 पुरुष एक कसीदे के काम को साथ- साथ 4 दिन में पूरा कर सकते है | जबकि 3 महिलाएँ एंव 6 पुरुष"
+    "(ii) 2 women and 5 men can together finish an embroidery work in 4 days, while 3 women and 6 men"
    ]
   },
   {
    "type": "text",
-   "text": "इसको 3 दिन में पूरा कर सकते है ज्ञात कीजिए कि इसी कार्य को करने में एक महिला कितना समय लेगी | पुनः इसी कार्य को करने में एक पुरुष कितना समय लेगा |"
+   "text": "can finish it in 3 days. Find the time taken by 1 woman alone to finish the work, and also that taken by 1 man alone."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) रूही 300 km दुरी पर स्थित अपने घर जाने के लिए कुछ दुरी रेलगाड़ी दवारा तथा कुछ दरी बस दूवारा तय करती है |"
+    "(iii) Roohi travels 300 km to her home partly by train and partly by bus."
    ]
   },
   {
    "type": "text",
-   "text": "यदि वह 60 km रेलगाड़ी द्वारा तथा शेष बस दवारा यात्रा करती है तो उसे 4 घंटे लगते कुछ हैं | यदि दरी वह 100 km रेलगाड़ी से तथा शेष बस से यात्रा करे, तो उसे 10 मिनट अधिक लगते हैं | रेलगाड़ी एंव बस की क्रमशः चाल ज्ञात कीजिए |"
+   "text": "She takes 4 hours if she travels 60 km by train and the remaining by bus. If she travels 100 km by train and the remaining by bus, she takes 10 minutes longer. Find the speed of the train and the bus respectively."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.7",
+   "text": "Exercise 3.7",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q 1. दो मित्रों अनी और बीजू की आयु में 3 वर्ष का अन्तर है | अणि के पिता धरम की आयु अणि की आयु की दुगुनी और बीजू की आयु अपनी बहन कैथी की आयु की दुगुनी है | कैथी और धरम की आयु का अन्तर 300 वर्ष है | अणि और बीजू की आयु ज्ञात कीजिए |"
+   "text": "Q1. The ages of two friends Ani and Biju differ by 3 years. Ani's father Dharam is twice as old as Ani and Biju is twice as old as his sister Cathy. The ages of Cathy and Dharam differ by 30 years. Find the ages of Ani and Biju."
   },
   {
    "type": "text",
-   "text": "Q2. एक मित्र दूसरे से कहता है कि ' यदि मुझे एक सौ दे दो, तो मैं आपसे दो गुना धनी बन जाऊँगा |' दूसरा उत्तर देता है ' यदि आप मुझे दस दे ं, तो मैं आपसे छः गुना धनी बन जाऊँगा|' बताइए की उनकी क्रमशः कल्या संपत्तिया हैं?"
+   "text": "Q2. One friend says to the other, 'Give me a hundred; I shall then become twice as rich as you.' The other replies, 'If you give me ten, I shall become six times as rich as you.' Tell me what their respective capitals are?"
   },
   {
    "type": "text",
-   "text": "Q3. एक रेलगाड़ी कुछ दूरी समान चाल से तय करती है | यदि रेलगाड़ी 10 km /h अधिक तेज चलती होती, तो उसे नियत समय से 2 घंटे कम लगते और यदि रेलगाड़ी 10 km/h धीमी चलती होती, तो उसे नियत समय से 3 घंटे अधिक लगते | रेलगाड़ी द्वारा तय की गई दुरी ज्ञात कीजिए |"
+   "text": "Q3. A train covered a certain distance at a uniform speed. If the train would have been 10 km/h faster, it would have taken 2 hours less than the scheduled time. And, if the train were slower by 10 km/h, it would have taken 3 hours more than the scheduled time. Find the distance covered by the train."
   },
   {
    "type": "text",
-   "text": "Q4. एक कक्षा के विधार्थियों को पंक्तियों में खड़ा होना है | यदि पंक्ति में 3 विधार्थी अधिक होते, तो | पंक्ति कम होती | यदि पंक्ति में 3 विधार्थी कम होते, तो 2 पंक्तियाँ अधिक बनतीं। कक्षा में विधार्थियों की संख्या ज्ञात कीजिए |"
+   "text": "Q4. The students of a class are made to stand in rows. If 3 students are extra in a row, there would be 1 row less. If 3 students are less in a row, there would be 2 rows more. Find the number of students in the class."
   },
   {
    "type": "text",
-   "text": "Q5. एक त्रिभुज ABC में, है | त्रिभुज के तीनों कोण ज्ञात कीजिए |"
+   "text": "Q5. In a triangle ABC, find the three angles of the triangle."
   },
   {
    "type": "text",
-   "text": "Q6. समीकरणों 5x - y = 5 और 3x - y = 3 के ग्राफ खींचिए | इन रेखाओं और y -अक्ष से बने त्रिभुज के शीर्षों के निर्देशांक ज्ञात कीजिए | इस प्रकार बने त्रिभुज के क्षेत्रफल का परिकलन कीजिए |"
+   "text": "Q6. Draw the graphs of the equations 5x - y = 5 and 3x - y = 3. Determine the coordinates of the vertices of the triangle formed by these lines and the y-axis. Calculate the area of the triangle so formed."
   },
   {
    "type": "text",
-   "text": "Q7. निम्न रैखिक समीकरणों के युग्मों को हल कीजिए:"
+   "text": "Q7. Solve the following pairs of linear equations:"
   },
   {
    "type": "list",
@@ -1852,7 +1852,7 @@
   },
   {
    "type": "text",
-   "text": "Q8. ABCD एक चतुर्भुज है इस चक्रीय चतुर्भुज के कोण ज्ञात कीजिए |"
+   "text": "Q8. ABCD is a cyclic quadrilateral. Find the angles of this cyclic quadrilateral."
   },
   {
    "type": "icons",
@@ -1860,19 +1860,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 3.1"
+     "label": "Exercise 3.1"
     },
     {
      "icon": "ic_2",
-     "label": "बीजगणितीय रूप मे"
+     "label": "In algebraic form"
     },
     {
      "icon": "ic_3",
-     "label": "ग्राफीय रूप में "
+     "label": "In graphical form"
     },
     {
      "icon": "ic_4",
-     "label": "अत: बीजगणितीय नि"
+     "label": "Therefore, algebraic representation"
     }
    ]
   }

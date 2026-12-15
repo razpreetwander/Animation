@@ -1,400 +1,400 @@
 {
- "title": "(भाग-1) पाठ-6 नियुक्तिकरण",
+ "title": "(Part-1) Chapter-6 Staffing",
  "subtitle": "BUSINESS STUDIES I · GRADE 12 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "नियुक्तिकरण प्रत्येक संगठन के लिए आवश्यक है। यह सही पद पर सही व्यक्ति का चुनाव करता है। सगंठन में मानव शक्ति एक प्रमूल्य संपत्ति है। नियुक्तिकरण (Staffing) से अभिप्राय एक योग्य व कुशल व्यक्ति को भर्ती करना है। इसमें मानव संसाधन प्रबन्ध, भर्ती, चयन, अतिपूर्ति, पद्दोन्ति एवं रखरखाव समाहित होता है।"
+   "text": "Staffing is essential for every organisation. It selects the right person for the right job. Human power is a valuable asset in an organisation. Staffing means appointing competent and skilled persons. It includes human resource management, recruitment, selection, compensation, promotion, and retention."
   },
   {
    "type": "def",
-   "term": "नियुक्तिकरण का अर्थ हैहै",
-   "text": "लोगों को काम पर लगाना। यह मनाव संसाधन के नियोजन से प्रारम्भ होता है तथा, भर्ती, प्रशिक्षण, विकास, पदोन्नति तथा कार्यदल के निष्पादन मूल्यांकन को शामिल करता है।",
+   "term": "Meaning of Staffing",
+   "text": "Putting people to jobs. It begins with human resource planning and includes recruitment, training, development, promotion, and performance appraisal of the workforce.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-1) पाठ-6 नियुक्तिकरण",
+   "caption": "(Part-1) Chapter-6 Staffing",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "नियुक्तिकरण की आवश्यकता तथा महत्व",
+   "text": "Need and Importance of Staffing",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. योग्य कर्मचारी प्राप्त करना:- यह विभिन्न पदों के लिए योग्य कर्मचारियों को खोजने में सहायता करता है।",
-    "2. बेहतर निष्पादन:- सही व्यक्ति को सही स्थान पर रखकर यह बेहतर निष्पादन को निश्चित करता है।",
-    "3. निरन्तर विकास:- उचित नियुक्तिकरण उपक्रम के निरन्तर विकास को सुनिश्चित करता है।",
-    "4. मानव संसाधनों का सर्वोत्तम उपयोग:- नियुक्तिकरण की सहायता से मानव संसाधनों को सर्वोत्तम उपयोग संभव है। आवश्यकता से अधिक कर्मचारियों को रखने से बचाव कर ्मचारियों के काम उपयोग तथा उच्च-श्रम लागत को कम करता है।",
-    "5. कर्मचारियों की कार्य संतुष्टि एवं मनोबल वृद्धि में सहायक:- उद्देश्यपूर्ण मूल्यांकन तथा कर्मचारियों के योगदान का यायोचित प्रतिफल के द्वारा कार्य संतोष में सुधार करता है तथा कर्मचारियों का मनोबल बढ़ता है।"
+    "1. Obtaining competent personnel: It helps in discovering and obtaining competent personnel for various jobs.",
+    "2. Higher performance: It ensures better performance by putting the right person on the right job.",
+    "3. Continuous survival and growth: Proper staffing ensures the continuous survival and growth of the enterprise.",
+    "4. Optimum utilisation of human resources: With the help of staffing, optimum use of human resources is possible. By avoiding overmanning, it prevents under-utilisation of personnel and high labour costs.",
+    "5. Improves job satisfaction and morale of employees: It improves job satisfaction and boosts employee morale through objective assessment and fair reward for their contribution."
    ]
   },
   {
    "type": "heading",
-   "text": "मानव संसाधन प्रबन्ध",
+   "text": "Human Resource Management",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "कुशल मानवीय संसाधन उपलब्ध कराने का काम मानव संसाधन प्रबन्ध का है। इस काम को करने के लिए बड़ी संस्थाओ में मानव संसाधन विभाग स्थापित किया जाता है। यह विभाग मानव संसाधन प्रबन्धक की देखरेख में काम करता है।"
+   "text": "Providing skilled human resources is the work of Human Resource Management. To carry out this work, a Human Resource Department is established in large organisations. This department works under the supervision of a Human Resource Manager."
   },
   {
    "type": "heading",
-   "text": "परिभाषा",
+   "text": "Definition",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "मानव संसाधन प्रबन्ध के मानव संसाधन की भर्ती, चयन, विकास, उपयोग, क्षतिपूर्ति और अभिप्रेरणा को सम्मिलित किया जाता है। नियुक्तिकरण मानव संसाधन प्रबन्ध केके एक भाग केके रूप में: - मानव संसाधन प्रबन्ध का क्षेत्र नियुक्तिकरण की अपेक्षा विस्तृत है। इसके अंतगर्त नियुक्ति अभिलेख रखना, कर्मचारी नीतियों तैयार करना, कर्मचारी अनुसंधान करना, विशेषज्ञ प्रदान करना आदि को सम्मिलित किया जाता है। नियुक्तिकरण का अर्थ रिक्त पदों को भरना मात्र नहीं है, अपितु संस्था के लिए मानवीय तत्व की महत्वता को ध्यान में रखते हुए यह कार्य किया गया है। नियुक्तिकरण को मानव संसाधन प्रबन्ध के रूप में निम्नलिखित तरीके से देखा जाता है:-"
+   "text": "Human Resource Management includes recruitment, selection, development, utilisation, compensation, and motivation of human resources. Staffing as a part of Human Resource Management: The scope of Human Resource Management is wider than that of staffing. It includes maintaining personnel records, formulating personnel policies, conducting personnel research, and providing expert services. Staffing does not merely mean filling vacant posts, rather it focuses on the importance of the human element for the organisation. Staffing as part of Human Resource Management is viewed in the following manner:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. नियुक्तिकरण प्रबन्ध का सर्वव्यापक कार्य है, इसे सभी स्तर के प्रबंधकों द्वारा किया जाता है।",
-    "2. जैसे-जैसे संस्था का आकर बड़ा होता है, उसके कर्मचारियों की संख्या भी बढ़ती है। कर्मचारियों का प्रभावी प्रबन्ध"
+    "1. Staffing is a pervasive function of management; it is performed by managers at all levels.",
+    "2. As the size of an organisation grows, the number of its employees also increases. For effective management of employees,"
    ]
   },
   {
    "type": "text",
-   "text": "करने के लिए बड़ी संस्थाओ में एक अलग मानव संसाधन विभाग की स्थापना की जाती है जिसमें मानवीय प्रबन्ध के अनेक विशेषज्ञ होते है।"
+   "text": "a separate Human Resource Department is established in large organisations consisting of many specialists in human resource management."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "3. नियुक्तिकरण में न केवल रिक्त पदों का भरना वरन् प्रशिक्षण, विकास और कार्य मूल्यांकन करना भी है।"
+    "3. Staffing involves not only filling vacant posts, but also training, development, and performance appraisal."
    ]
   },
   {
    "type": "heading",
-   "text": "मानव संसाधन प्रबन्ध द्वारा किए जाने वाले विशेष कर्तव्य व क्रियाएँ",
+   "text": "Specialised Duties and Activities Performed by Human Resource Management",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "मानवीय संसाधन प्रबंध में व सभी क्रियाएँ और दायित्व शामिल हैं जो की एक मनुष्य को करने होते है। ये हैं-"
+   "text": "Human Resource Management includes all activities and responsibilities related to managing human beings in an organisation. These are:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. भर्ती-उचित योग्यता वाले व्यक्तियों को ढूँढ़ना।",
-    "2. कार्य से संबंधित सूचना एकत्रित करना और विश्लेषण करना।",
-    "3. क्षतिपूर्ति तथा प्रोत्साहन योजनाओ का विकास।",
-    "4. कर्मचारियों के विकास के लिए प्रशिक्षण प्रदान करना।",
-    "5. कर्मचारियों और प्रबंधको में संबंध स्थापित करना।",
-    "6. शिकायतों और समस्याओ को सुलझाना और कानूनी समस्याओ को दूर करना।",
-    "7. संगठनात्मक ढाँचे में सुधार करना।",
-    "8. कानूनी क्षेत्रों से कंपनी की सुरक्षा करना।"
+    "1. Recruitment, i.e., searching for qualified people.",
+    "2. Analysing jobs and collecting information about jobs.",
+    "3. Developing compensation and incentive plans.",
+    "4. Training and development of employees for efficient performance.",
+    "5. Maintaining labour relations and union-management relations.",
+    "6. Handling grievances and complaints and resolving legal problems.",
+    "7. Improving the organisational structure.",
+    "8. Defending the company in lawsuits and avoiding legal complications."
    ]
   },
   {
    "type": "text",
-   "text": "निष्कर्ष- मानव संसाधन प्रबंध एक विस्तृत अवधारणा है और नियुक्तिकरण इसका ही एक भाग है। नियुक्तिकरण को रेखा एवं कर्मचारी क्रिया दोनों ही नामों से जाना जाता है। क्योंकि नियुक्तिकरण प्रबंध का र्य नियोजन, संगठन, निर्देशन और नियंत्रण की तरफ कार्यात्मक क्षेत्र का अलग कार्य जैसे-विपणन प्रबंध और वित्तीय प्रबंध है।"
+   "text": "Conclusion: Human Resource Management is a broad concept, and staffing is a part of it. Staffing is known as both a line and a staff activity because staffing is an essential function of management just like planning, organising, directing, and controlling, as well as a separate functional area like marketing management and financial management."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. मानव शक्ति आवश्यकताओ का आकलन इस प्रक्रिया के प्रथम चरण में संस्था में कितने और किस प्रकार के व्यक्तियो की आवश्यकता है, इसका का आकलन किया जाता है। मानव शक्ति की आवश्यकताओ को समझने के लिए एक तरफ कार्यभार विश्लेषण की आवश्यकता है तथा दूसरी तरफ कार्य शक्ति विश्लेषण की।"
+    "1. Estimating the Manpower Requirements: In the first step of this process, an assessment is made of how many and what type of persons are required in the organisation. To understand manpower requirements, both workload analysis and workforce analysis are needed."
    ]
   },
   {
    "type": "text",
-   "text": "कार्य-विश्लेषण- कार्य-विश्लेषण विभिन्न कार्यों के निष्पादन तथा संगठनात्मक उद्देश्य की पूर्ति के लिए कितनी संख्या में तथा किस प्रकार के मानव संसाधनों की आवश्यकता पड़ेगी इत्यादि इसके निर्धारण को सभंव बनाती है। कार्यशक्ति विश्लेषण- कार्यशक्ति विश्लेषण से पता चलता है की कितनी संख्या में तथा किस प्रकार में मानव संसाधन उपलब्ध है। वास्तव में इस प्रकार के अभ्यास यह प्रकट करते हैं कि संस्था में आवश्यकता से कम नियुक्तियाँ हैं या ज्यादा।"
+   "text": "Workload Analysis: Workload analysis enables an assessment of the number and types of human resources necessary for the performance of various jobs and accomplishment of organisational objectives. Workforce Analysis: Workforce analysis reveals the number and type of human resources available. Such an exercise reveals whether the organisation is understaffed, overstaffed, or optimally staffed."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. भर्ती:- यह वह प्रक्रिया है जिसके अंतर्गत मानव शक्ति की उपलब्धता के विभिन्न स्रोतों से संभावित कर्मचारियों की खोज की जाती है तथा उन्हें संस्था में प्रार्थना-पत्र भेजने हेतु प्रोत्साहित किया जाता है।",
-    "3. चयन:- इसके अंतर्गत विभिन्न कार्यों के लिए योग्य प्रार्थियों को चुना जाता है जिसके लिए रोजगार, परीक्षाएँ लेना, साक्षात्कार एवं चिकित्सीय जाँच शामिल है।",
-    "4. अनुस्थापन एवं अभिविन्यास:- जब की किसी नए कर्मचारी का संस्था में चयन किया जाता है तो उसे उस कार्य पर लगाया जाता है जिसके लिए वह उपयुक्त हो। अनुस्थापन एक महत्वपूर्ण प्रक्रिया है, क्योंकि इसके द्वारा ही सही कार्य पर सही व्यक्ति को"
+    "2. Recruitment: It is the process of searching for prospective employees from various sources of manpower availability and stimulating them to apply for jobs in the organisation.",
+    "3. Selection: Under this, suitable candidates are chosen for various jobs, which includes conducting employment tests, interviews, and medical examinations.",
+    "4. Placement and Orientation: When a new employee is selected in the organisation, they are placed on the job for which they are suitable. Placement is an important process because through it the right person"
    ]
   },
   {
    "type": "text",
-   "text": "नियुक्त किया जाता है। अभिविन्यास में नए कर्मचारी इसके द्वारा से परिचित कराया जाता है। नए कर्मचारी का उनकी इकाइयों, पर्यवेक्षकों और साथी कर्मचारियों से परिचय कराया जाता है। उन्हें काम के घंटो, छुट्टियाँ लेने की प्रक्रिया, चिकित्सा सुविधाओं इत्यादि की जानकारी भी दी जाती है। संस्था के इतिहास तथा संस्था में विभिन्न स्थानों पर उपलब्ध विभिन्न स्थानों पर उपलब्ध विभिन्न सुविधाओंं के विषय में बताया जाता है।"
+   "text": "is appointed to the right job. In orientation, the new employee is introduced to the organisation, their units, supervisors, and fellow employees. They are also informed about working hours, leave procedures, medical facilities, etc., and told about the history of the organisation and various facilities available at different places in the enterprise."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "5. प्रशिक्षण एवं विकास:- व्यवस्थित प्रशिक्षण कर्मचारियों के ज्ञान एवं कौशल में वृद्धि करने में सहायता करता है। कर्मचारियों के ज्ञान एवं कौशल को बढ़ाने के लिए विभिन्न विधियों का प्रयोग किया जाता है। विकास का अर्थ कर्मचारियों को सभी दृष्टियों में उन्नत व निपुण बनाना है। यह वह प्रक्रिया है जिसके द्वारा कर्मचारी अपना वर्तमान काम करने के लिए कौशल हासिल करते है और भविष्य में उच्चतर कार्य संभालने के लिए क्षमताओ को बढ़ाते है।",
-    "6. निष्पादन एवं मूल्यांकन:- इसके अंतर्गत कर्मचारियों के कार्यों का मूल्यांकन किया जाता है। कर्मचारियों को स्थानांन्तरण एवं पदोन्नति इसी पर आधारित है।"
+    "5. Training and Development: Systematic training helps increase the knowledge and skills of employees. Various methods are used to enhance employees' knowledge and skills. Development means helping employees grow in all respects. It is the process by which employees acquire skills to perform their current job and enhance capabilities to handle higher responsibilities in the future.",
+    "6. Performance Appraisal: Under this, the work of employees is evaluated. Transfer and promotion of employees are based on this."
    ]
   },
   {
    "type": "heading",
-   "text": "भर्ती",
+   "text": "Recruitment",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सम्भावित कर्मचारियों को भर्ती-दूँढने तथा संगठन में काम करने के लिए आवेदन करने के लिए प्रोत्साहित करने की प्रक्रिया है।"
+   "text": "Recruitment is the process of finding potential employees and encouraging them to apply for jobs in the organisation."
   },
   {
    "type": "text",
-   "text": "भर्ती केके स्त्रोत: -"
+   "text": "Sources of Recruitment:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. आन्तरिक स्त्रोत",
-    "2. बाह्य स्त्रोत भर्ती केके आंतरिक स्रोतः- आंतरिक स्रोत से तात्पर्य संगठन के भीतर प्रार्थियों को आमंत्रित करना है। भर्ती केके आन्तरिक स्रोतों की विधिया: -"
+    "1. Internal Sources",
+    "2. External Sources | Internal Sources of Recruitment: Internal sources refer to inviting applications from candidates within the organisation. Methods of Internal Sources of Recruitment:"
    ]
   },
   {
    "type": "def",
-   "term": "स्थानांतरण",
-   "text": "इसमें कर्मचारियों को एक जगह से दूसरी जगह भेज देना शामिल है जैसे एक विभाग से दूसरे विभाग में या एक पारी से दूसरी पारी में भेजना।",
+   "term": "Transfer",
+   "text": "It involves shifting an employee from one job to another, one department to another, or from one shift to another.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "पदोन्नति",
-   "text": "इसमें कर्मचारी को निम्न पद से उच्च पदों पर भेजा देना शामिल है। जिसमें कर्मचारियों की जिम्मेदारी, सुविधा तथा भुगतान बढ़ जाते है।",
+   "term": "Promotion",
+   "text": "It involves shifting an employee to a higher position carrying higher responsibilities, facilities, status, and pay.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अस्थायी अलगाव (लेले-ऑफ)",
-   "text": "अस्थायी रूप में अलग किये गये कर्मचारियों का वापिस काम पर बुलाने को अस्थायी अलगाव के सत्रोत से भर्ती करना (ले-ऑफ) कहा जाता है। यह वह कर्मचारी है, जिन्हें काम की कमी के फलस्वरूप संस्था से अस्थायी रूप से अलग किया गया था।",
+   "term": "Lay-off",
+   "text": "Calling back employees who were temporarily separated due to shortage of work is known as recruitment through lay-off. These are employees who were temporarily laid off from the organisation due to lack of work.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "आन्तरिक स्त्रोतों केके लाभ",
+   "text": "Merits of Internal Sources",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. कर्मचारी अपने कार्य निष्पादन के सुधार के लिए प्रेरित होते है।",
-    "2. आंतरिक भर्ती चयन प्रक्रिया को सरल कर देती है।",
-    "3. कर्मचारियों के प्रशिक्षण एवं विकास पर समय बर्बाद नहीं होता।",
-    "4. आन्तरिक भर्ती के स्त्रोत सस्ते है।"
+    "1. Employees are motivated to improve their performance.",
+    "2. Internal recruitment simplifies the process of selection and placement.",
+    "3. Time is not wasted on training and induction of employees.",
+    "4. Internal sources of recruitment are cheaper."
    ]
   },
   {
    "type": "heading",
-   "text": "आन्तरिक स्त्रोतों की सीमाएँ",
+   "text": "Limitations of Internal Sources",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. नयी प्रतिभाओ के संस्था में प्रवेश के अवसर कम होते है।",
-    "2. कर्मचारी अकर्मण्य हो जाते है।",
-    "3. कर्मचारियों के मध्य प्रतियोगिता में बाधा पड़ती है।",
-    "4. कर्मचारियों का लगतार स्थानांतरण संगठन की उत्पादकता को घटा सकता है। भर्ती केके बाह्य स्रोतः- जब कंपनी रिक्त पदों के लिए बाहर से आवेदन प्राप्त करती है तो उसे भर्ती के बाह्य स्रोत कहते हैं।"
+    "1. The scope for induction of fresh talent into the organisation is reduced.",
+    "2. Employees may become lethargic.",
+    "3. The spirit of competition among employees may be hampered.",
+    "4. Frequent transfers of employees may reduce the productivity of the organisation. External Sources of Recruitment: When an enterprise invites applications from outside for vacant posts, it is called external sources of recruitment."
    ]
   },
   {
    "type": "heading",
-   "text": "भर्ती केके बाह्य स्त्रोतों;",
+   "text": "External Sources of Recruitment:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. कैपस भर्ती- शिक्षण संस्थाएँ आज के समय में भर्ती का प्रमुख स्रोत हैं जिससे तकनीकी पेशेवर व प्रबंधकीय कार्य के लिए उम्मीदवारों को लेना आसान होता है। इसी के साथ ही बड़ी-बड़ी संस्थाएँ युवा व प्रतिभाशाली व्यक्तियों को प्र करने के इच्छा से इन संस्थाओ से संपर्क में रहती है।",
-    "2. प्रबंधक परामर्शदाता- प्रबंधकीय परामर्शक फर्मे संगठन की तकनीकी व्यवसायिक तथा प्रबंधकीय कर्मचारियों की भर्ती में सहायता करती है।",
-    "3. स्थापना एजेंसी- स्थापन एजेंसियों पूरे देश में कर्मचारियों की नियुक्ति में विशिष्टता प्राप्त हो व व्यक्तियों ब्यौरे रखती है। जिनके पास व्यक्तिगत योग्यताए व व्यक्तिगत कौशल होता है।",
-    "4. रोजगार कार्यालय- सरकार द्वारा संचालित रोजगार कार्यालय पद पाने के इच्छुक कर्मचारी व नियुक्ति के बीच एक कड़ी का र्य कर ्मचारी की मांग पूर्ति का मिलान करने में सहयोग करती है।",
-    "5. विज्ञापन- (अख़बार, पत्रिका, दूरदर्शन) रिक्त पदों के विज्ञापन पर संचार आजकल अधिक महत्त्वपूर्ण होता जा रहा है। अखबारों प्रकाशन उस समय प्रयोग किया जाता है जब आवश्यक पदों की नियुक्ति करनी होती है।",
-    "6. प्रत्यक्ष भर्ती- प्रत्यक्ष भर्ती के अंतर्गत संगठन के सूचना पट पर एक अधि सूचना लगाई जाती है जिससे संस्था के रिक्त कार्य पदों व विवरण किया जाता है। कार्य पाने के इच्छुक संस्था के बाहर एक सुनिश्चित तिथि पर इकट्ठे होते है तथा उनके चयन की प्रक्रिया उस स्थान पर की जाती है। प्रत्यक्ष भर्ती उन आकस्मिक पदों के लिए की जाती है जब अप्रशिक्षित व अकुशल कर्मचारी की आवश्यकता होती है। ऐसे कर्मचारी आकस्मिक अथवा बदली के नाम से जाने जाते है। इन कर्मचारियों का पारिश्रमिक प्रतिदिन मजदूरी के आधार पर दिया जाता है। यह स्रोत उस समय उचित रहता है जब कार्य का दबाब हो या स्थायी कर्मचारी अनुपस्थित हों।",
-    "7. श्रम ठेकेदार- श्रम ठेकेदार मजदूरों से संपर्क बनाए रखते हैं। कम समय के नोटिस पर भी अकुशल श्रमि को कमीशन के आधार पर उपलब्ध कराने से सक्षम होते है।",
-    "8. आकस्मिक बुलावा- कई बार संस्थापक रिक्त पद न होने पर भी समय-समय पर आवदेन मँगवाते रहते हैं ताकि जैसे ही कोई रिक्त पद होता है उनमें से योग्य व्यक्तियों को बुला लिया जाता है।"
+    "1. Campus Recruitment: Educational institutions today are a major source of recruitment from where it is easy to recruit candidates for technical, professional, and managerial jobs. Big organisations maintain close liaison with universities and colleges with the aim of recruiting young and talented individuals.",
+    "2. Management Consultants: Management consultancy firms assist organisations in recruiting technical, professional, and managerial personnel.",
+    "3. Placement Agencies - Placement agencies specialize in the recruitment of personnel across the country and maintain records of individuals who possess personal qualifications and skills.",
+    "4. Employment Exchange - Employment exchanges run by the government act as a link between job-seekers and employers and help in matching the demand and supply of personnel.",
+    "5. Advertising - (Newspapers, Magazines, Television) Advertising vacant posts through media is becoming increasingly important nowadays. Newspaper publication is used when essential posts need to be filled.",
+    "6. Direct Recruitment - Under direct recruitment, a notice is put up on the notice board of the organisation giving details of the vacant job positions in the enterprise. Job-seekers gather outside the premises of the organisation on a specified date, and the selection process is conducted on the spot. Direct recruitment is used for casual vacancies when untrained and unskilled workers are required. Such workers are known as casual or badli workers. These workers are paid remuneration on a daily wage basis. This source is suitable when there is pressure of work or when permanent workers are absent.",
+    "7. Labour Contractors - Labour contractors maintain close contacts with labourers and are able to provide unskilled workers at short notice on a commission basis.",
+    "8. Casual Callers - Many times, organisations keep receiving applications from time to time even when there are no vacancies, so that as soon as any vacancy arises, suitable candidates among them can be called."
    ]
   },
   {
    "type": "text",
-   "text": "लाभ- दूसरे स्रोतों के मुकाबले यह भर्ती का स्रोत सस्ता है।"
+   "text": "Merit - Compared to other sources, this source of recruitment is inexpensive."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "9. कर्मचारियों की सिफारिश- कई संस्थाएँ अपने कर्मचारियों द्वारा सिफारिश किए गए मित्रो और संबंधियो को रोजगार के अवसर प्रदान करती है। ये आवेदक अच्छे कर्मचारी माने जाते है, क्योंकि इनकी जाँच प्रारंभिक स्तर पर हो जाती है।",
-    "10. वेब प्रकाशन- इंटरनेट आजकल भर्ती का आम स्रोत माना जाता है। कुछ वेबसाइट विशेष रूप से बनाए जाते है जो कार्य पाने के इच्छ्क तथा नए प्रवेशको से संबंधित सूचनाएँ देते है जैसे – www.naukri भर्ती केके बहरी स्त्रोतों केके लाभ",
-    "1. योग्य कर्मचारी: - भर्ती के बाह्य स्त्रोत के प्रयोग से प्रबन्ध योग्य एवं प्रशिक्षत व्यक्तियों को संस्था के रिक्त पदों के लिए आवदेन का अवसर देती है।",
-    "2. विस्तृत विकल्प: - प्रबंधकों के पास विस्तृत विकल्प उपलब्ध होते है।",
-    "3. नयी प्रतिभाएँ:- नये विचारों का उपक्रम में समावेश होता है।",
-    "4. प्रतियोगिता की भावना:- कर्मचारियों में प्रतियोगिता की भावना का विकास होता है।"
+    "9. Recommendations of Employees - Many organisations provide employment opportunities to friends and relatives recommended by their existing employees. These applicants are considered good employees because they are screened at the preliminary level.",
+    "10. Web Publishing - The internet is considered a common source of recruitment these days. Certain websites are specifically designed to provide information regarding job-seekers and fresh entrants, such as www.naukri. Merits of External Sources of Recruitment",
+    "1. Qualified Personnel: - By using external sources of recruitment, the management gives qualified and trained persons an opportunity to apply for vacant jobs in the organisation.",
+    "2. Wider Choice: - Managers have a wider choice available.",
+    "3. Fresh Talent: - New ideas are infused into the enterprise.",
+    "4. Competitive Spirit: - A spirit of competition develops among the employees."
    ]
   },
   {
    "type": "heading",
-   "text": "बाहा स्त्रोत की कमियाँ / सीमाएँ",
+   "text": "Limitations / Drawbacks of External Sources",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. वर्तमान कर्मचारियों में असन्तोष की भावना:- संस्थान में काम करने वाले कर्मचारियों में असन्तोष फैलता है क्योंकि वे महसूस करते है। की उनकी पदोन्नति के मौके घाट गए है।",
-    "2. महंगी प्रक्रिया:- विज्ञापन आदि पर लागत अधिक आती है।",
-    "3. लम्बी प्रक्रिया:- भर्ती प्रक्रिया में ज्यादा समय लगता है।"
+    "1. Dissatisfaction among Existing Staff: - Dissatisfaction spreads among employees working in the organisation because they feel that their chances of promotion have been reduced.",
+    "2. Costly Process: - Heavy expenditure is incurred on advertisements, etc.",
+    "3. Lengthy Process: - The recruitment process takes a long time."
    ]
   },
   {
    "type": "def",
-   "term": "चयन",
-   "text": "चयन एक प्रक्रिया है जो संगठन के भीतर व बाहर से वर्तमान स्थिति एवं भविष्य की स्थिति के लिए उपयुक्त अभ्याधिरयों को चुनौती है।",
+   "term": "Selection",
+   "text": "Selection is a process of choosing suitable candidates from within or outside the organisation for present and future positions.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "चयन प्रक्रियो केके विभिन्न चरण: -"
+   "text": "Various Steps in the Selection Process: -"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. प्राथमिक जाँच:- आवेदन पत्रों के प्रप्त हो जाने के बाद एक जाँच समिति द्वारा आवेदन की योग्यता और अनुभव के संबंध में समूचित जाँच की जाती। आवेदकों को प्रारम्भिक परीक्षाओं के लिए बुलाया जाता है एवं अनूपयुक्त आवेदनों को अस्वीकार कर दिया जाता है।",
-    "2. चयन परीक्षाओं केके प्रकार i. बुद्धि परीक्षाएँ- यह उन महत्त्वपूर्ण मनोवैज्ञानिक परीक्षाओं में से एक है जिसका प्रयोग व्यक्ति के बुद्धिलब्धि स्तर को मापने के लिए किया जाता है यह व्यक्ति के सीखने की योग्यता अथवा निर्णय लेने तथा परखने की योग्यता को मापने का सूचक है। ii. कौशल परीक्षा- यह व्यक्ति के नए कौशल को सीख की संभावित कुशलता को मापती है। यह व्यक्ति के विकास करने की क्षमता का संकेत करती है। ऐसी परीक्षाएँ व्यक्ति के भविष्य में, सफलता के अंक को जानने का अच्छा संकेतक है। iii. व्यक्तियों परीक्षाएँ- व्यक्तित्व परीक्षाएँ व्यक्ति के संवेगों, प्रतिक्रियाओं, परिपक्वता तथा उनके जीवन-मूल्यों को जानने में संकेत देती है। ये परीक्षाएँ पूरे व्यक्तित्व को परखने में सहायक है। इसलिए इनका निर्माण तथा क्रियावंपन दोनों ही कठिन है। iv. व्यापार परीक्षा- ये परीक्षाएँ व्यक्ति के उपलब्ध कौशलों को मापती है। ये ज्ञान के स्तर तथा उनके क्षेत्र की व्यावसायिक तथा तकनीकी प्रशिक्षण की कुशलता को मापती है। कौशल परीक्षा तथा व्यापार परीक्षा में अंतर यह है की पहली परीक्षा व्यक्ति के कौशल अर्जित करने की संभावित क्षमता को मापती है तथा उन वास्तविक कौशलों को जो उनके पास पहले से ही है। v. अभिरूचि परीक्षा- हर व्यक्ति को किसी खास कार्य के प्रति आकर्षण रहता है। अभिरूचि परीक्षाओं का प्रयोग यह जानने के लिए किया जाता है की उसकी रूचि किस प्रकार की है अथवा उसका रुज्ञान किस प्रकार के कार्य की तरफ है।"
+    "1. Preliminary Screening: - After receiving the application forms, a screening committee thoroughly checks the applications regarding qualifications and experience. Applicants are called for preliminary tests and unsuitable applications are rejected.",
+    "2. Types of Selection Tests: i. Intelligence Tests - This is one of the important psychological tests used to measure the level of intelligence quotient of an individual. It is an indicator of a person's learning ability or the ability to make decisions and judgements. ii. Aptitude Test - It measures an individual's potential for learning new skills. It indicates the person's capacity to develop. Such tests are good indicators of a person's future success score. iii. Personality Tests - Personality tests provide clues to a person's emotions, reactions, maturity, and value system. These tests help in assessing the overall personality; hence, both their design and implementation are difficult. iv. Trade Test - These tests measure the existing skills of the individual. They measure the level of knowledge and proficiency in the area of professional and technical training. The difference between an aptitude test and a trade test is that the former measures the potential to acquire skills while the latter measures the actual skills that a person already possesses. v. Interest Tests - Every person has a fascination for some specific work. Interest tests are used to find out what kind of interest a person has or toward what kind of work his inclination lies."
    ]
   },
   {
    "type": "heading",
-   "text": "3. रोजगार साक्षात्कार:- इसके मुख्य उद्देश्य निम्नलिखित है",
+   "text": "3. Employment Interview: - Its main objectives are as follows",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "i. उम्मीदवार की उपयुक्तता ज्ञात कराना। ii. उम्मीदवार के बारे में अधिक सूचनाएँ प्राप्त करना।"
+   "text": "i. To assess the suitability of the candidate. ii. To obtain more information about the candidate."
   },
   {
    "type": "text",
-   "text": "iii. उम्मीदवार को काम की शर्तों सहित काम की रुपरेखा बताना।"
+   "text": "iii. To explain the outline of the job along with the terms and conditions of work to the candidate."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. संदर्भ जाँच:- अंतिम चयन से पूर्व भावी नियोक्ता सामान्यतः आवेदन द्वारा दिये गये संदर्भो की जाँच करता है। इसके अंतर्गत उम्मीदवार की पारिवारिक पृष्ठभूमि, पिछला रोजगार, शिक्षा, पुलिस रिकार्ड इत्यादि की पूरी छानबीन की जाती है।",
-    "5. चयन निर्णय:- जो उम्मीदवार रोजगार परीक्षा एवं साक्षात्कार उत्तीर्ण कर लेते है ताकि जिसके संदर्भो की जाँच हो सकती है, योग्यता के आधार पर उनकी एक सूची बनाई जाती है तथा चयन का अंतिम निर्णय लिया जाता है।",
-    "6. शारीरिक / डॉक्टर परीक्षण:- संस्था द्वारा नियुक्त एक योग्य चिकित्सक द्वारा यह प्रमाणित किया जाती है की उम्मीदवार संबंधित कार्य के लिए शारीरिक दृष्टि से उपयुक्त है या नही। उचित डॉक्टर परीक्षा से यह सुनिश्चित हो जाता है की कर्मचारी स्वस्थ है जिससे अनुपस्थिति दरें कम होगी।",
-    "7. पद प्रस्ताव:- उम्मीदवार द्वारा चयन प्रक्रिया की सभी बाधाओं को पार कर लेने के बाद उसे एक नियुक्ति पत्र देकर औपचारिक रूप से नियुक्त कर लिया जाता है। नौकरी की व्यापक शर्तें, वेतनमान इत्यादि नियुक्ति पत्र के अभिन्न अंग होते है।",
-    "8. रोजगार समझौता:- जब उम्मीदवार नौकरी का प्रस्ताव स्वीकार कर लेता है तो उसे दी गई समय सीमा के भीतर स्वीकृति देनी होती है। स्वीकृति देने के पश्चात नियोक्ता और उम्मीदवार दोनों रोजगार समझौता पर हस्ताक्षर करते है, जिसमें मुख्यतः पद परिचय, नियुक्ति की तिथि, वेतन, अवकाश संबंधी नियम, रोजगार समाप्ति की शर्ते आदि दी जाती।"
+    "4. Reference Checks: - Before final selection, the prospective employer generally checks the references given by the applicant. Under this, a thorough inquiry is made into the candidate's family background, previous employment, education, police record, etc.",
+    "5. Selection Decision: - A merit list is prepared of candidates who pass the employment test and interview and whose references have been checked, and the final selection decision is taken.",
+    "6. Medical / Physical Examination: - A qualified physician appointed by the organisation certifies whether the candidate is physically fit for the concerned job or not. A proper medical examination ensures that the employee is healthy, which reduces absenteeism rates.",
+    "7. Job Offer: - After the candidate clears all hurdles of the selection process, he is formally appointed by issuing an appointment letter. Broad terms and conditions of the job, pay scale, etc., are an integral part of the appointment letter.",
+    "8. Contract of Employment: - When the candidate accepts the job offer, he has to give acceptance within the given time limit. After giving acceptance, both the employer and the candidate sign a contract of employment, which mainly includes job title, date of appointment, pay, leave rules, conditions for termination of employment, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रशिक्षण एवं विकास",
+   "text": "Training and Development",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्रशिक्षण",
-   "text": "प्रशिक्षण किसी विशिष्ट कार्य को कुशलतापूर्वक करने के लिए कर्मचारियों की जानकारी एवं तकनीकी कौशल बढ़ाने की गतिविधि है तथा नए कर्मचारियों को उनके काम से परिचित करता है उनके ज्ञान और कौशल को बढ़ाता है।",
+   "term": "Training",
+   "text": "Training is an activity to increase the knowledge and technical skills of employees for performing a specific job efficiently, and it introduces new employees to their work and enhances their knowledge and skills.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "विकास",
-   "text": "प्रबंधकों की वर्तमान पदों पर संपूर्ण प्रभावपूर्णता में सुधार करने एवं भविष्य में अधिक जिम्मेंदारी उठाने के लिए तैयार करने से है।",
+   "term": "Development",
+   "text": "Refers to improving the overall effectiveness of managers in their present positions and preparing them to take on greater responsibilities in the future.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "प्रशिक्षण केके लाभ",
+   "text": "Benefits of Training",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "1. संगठन को लाभ",
+   "text": "1. Benefits to the Organisation",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. व्यस्थित सीखने केके अवसर:- प्रशिक्षण कर्मचारी को व्यवस्थित तरीके से सिखने का अवसर प्रदान करता है जिससे अपव्यय कम होता है।",
-    "2. अधिक लाभ:- कर्मचारी की उत्पादन की किस्म एवं मात्रा में सुधार होने से संस्था को अधिक भय होता है।",
-    "3. श्रम-परिवर्तन– श्रम-परिवर्तन दर एवं अनुपस्थिति में कमी:- प्रशिक्षित संस्था के वातावरण एवं अपने कार्य से अधिक संतुष्ट रहते है।",
-    "4. पर्यवेक्षण की कम जरुरत:- प्रशिक्षित कर्मचारी अपने-अपने कार्य में निपूर्ण हो जाते है।"
+    "1. Systematic Learning Opportunities: - Training provides employees with an opportunity to learn in a systematic manner, which reduces wastage.",
+    "2. Higher Profits: - Improvement in the quality and quantity of output of employees brings higher profits to the organisation.",
+    "3. Employee Turnover - Reduction in Employee Turnover Rate and Absenteeism: - Trained employees remain more satisfied with the environment of the organisation and their work.",
+    "4. Less Need for Supervision: - Trained employees become proficient in their respective jobs."
    ]
   },
   {
    "type": "heading",
-   "text": "2. कर्मचारियों को लाभ",
+   "text": "2. Benefits to the Employees",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. बेहतर कैशियर विकल्प:- कर्मचारी के ज्ञान एवं कौशल में सुधार से बेहतर, कैशियर विकल्प मिलते है।",
-    "2. बेहतर कमाई:- बेहतर प्रदर्शन से कर्मचारी की बेहतर कमाई होती है।",
-    "3. मनोबल में बढ़ावा:- कर्मचारी के संतुष्टि स्तर एवं मनोबल को बढ़ावा मिलता है।",
-    "4. दुर्घटनाओ में कमी:- मशीनों को चलाने की कला को सीख कर दुघर्टनाओ को कम किया जा सकता है। यह कला प्रशिक्षण द्वारा आती है।"
+    "1. Better Career Options: - Improvement in the knowledge and skills of the employee brings better career options.",
+    "2. Better Earnings: - Better performance leads to better earnings for the employee.",
+    "3. Boosts Morale: - It enhances the satisfaction level and morale of employees.",
+    "4. Reduction in Accidents: - Accidents can be reduced by learning the art of operating machines. This skill comes through training."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रशिक्षण और विकास",
+   "text": "Training and Development",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रशिक्षण किसी विशिष्ट कार्य को करने के लिए तकनीकी ज्ञान देने से संबंधित है। किन्तु विकास एक व्यापक क्रिया है जो व्यक्ति की सभी क्षेत्रो में वृद्धि से संबंधित है, तथापि यह दोनों परस्पर सम्बन्धित क्रियाएं है। प्रशिक्षण कर्मचारियों को कार्य कौशल सीखने में सहायता करता है, जबकि विकास कर्मचारियों के दृष्टिकोण को विस्तृत करता है। क्रसं,.संसं. आधार प्रशिक्षण विकास"
+   "text": "Training is related to imparting technical knowledge to perform a specific job, whereas development is a broader activity related to the growth of an individual in all areas; however, both are interrelated activities. Training helps employees learn job skills, while development broadens the outlook of employees. S.No. | Basis | Training | Development"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. परिभाषा इसका अर्थ किसी विशिष्ट कार्य करने के लिए इसका अर्थ कर्मचारियों को सभी दृष्टियों से निपुण कौशल और ज्ञान प्रदान करना है। बनाना है।",
-    "2. उेय इसका उद्देश्य कर्मचारियों को उनके वर्तमान विकास का संबंध भावी कार्यों के लिए क्षमताओं कार्य में कुशलता प्रदान करना है। और कुशलताओ का विकास करने से है।",
-    "3. विधयां प्रशिक्षण कार्य पर प्रशिक्षण विधियों द्वारा विकास सेमिनार, सम्मेलन जैसी विधियों पर प्रदान किया जाता है। आधरित है।",
-    "4. पहल अपने कर्मचारियों को प्रशिक्षण देने के लिए. अपनी उन्नति और विकास के लिए व्यक्ति स्वंय अधिकारी द्वारा पहल की जाती है। पहल करता है।",
-    "5. अवधि यह एकदीर्घकालीन प्रकिया है।"
+    "1. Definition: It means imparting skills and knowledge to perform a specific job. | It means making employees proficient in all respects.",
+    "2. Objective: Its objective is to provide efficiency to employees in their present job. | Development is concerned with developing capabilities and skills for future jobs.",
+    "3. Methods: Training is imparted through on-the-job training methods. | Development is based on methods such as seminars and conferences.",
+    "4. Initiative: The initiative to train employees is taken by the supervisor/authority. | The individual himself takes the initiative for his own advancement and development.",
+    "5. Duration: It is a long-term process."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रशिक्षण कार्यक्रम म अल्प अवधि के लिए",
+   "text": "Training programmes are for a short duration",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "चलाये जाते है।"
+   "text": "and are conducted accordingly."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "6. कृति जॉब धान कैशियर धान",
-    "7. अबंधकयतरबंधकयतर कमचारय का स्तर प्रशिक्षण की विधियाँ",
-    "1. आन दा जॉब विधियाँ:- यह उस जगह लागू होती है जब कर्मचारी वास्तव में काम कर रहे होते है- इसका अर्थ \"जब करो तब सीखो\"। इसकी मुख्य विधियाँ निम्नलिखित है:-",
-    "1. प्रशिक्षणार्थी कार्यक्र म:- इसके अंतर्गत प्रशिक्षणार्थी को किसी अनुभवी व्यक्ति के पर्यवेक्षण में रखा जाता है जो उसे आवश्यक कौशल सिखाता है और उसके निष्पादन को नियंत्रित करता है। प्रशिक्षणार्थी को इसके लिए निर्वाह भत्ता भी मिलता है जिससे वह \"सीखो और कमाओं\" योजना का लाभ उठा सकता है।",
-    "2. संयुक्त परीक्षण:- इस विधि के अंतर्गत शैक्षिक संस्थान अपने छात्रों को व्यवहारिक ज्ञान देने के लिए औद्योगिक उपक्रमों क साथ समझौता कर लेते है। उदाहरण के लिए चिकित्सा छात्रों को व्यवहारिक ज्ञान के लिए बड़े अस्पतालों में भेजा जाता है।",
-    "3. अभिविन्यास प्रशिक्षण:- यह प्रशिक्षण एक नए कर्मचारी को दिए गए प्रशिक्षण का एक प्रकार हैं, जिसमें नए कर्मचारी को अन्य कर्मचारियों व्यवसायिक परिवेश, नौकरी और व्यापार के साथ परिचित कराने के द्वारा, संस्थान में शीघ्रता से स्थापित होने में मदद की जाती है, प्रशिक्षण से इस प्रकार की अवधि कुछ घंटो से कुछ महीनों तक को सकती है।"
+    "6. Nature: Job-oriented | Career-oriented",
+    "7. Level of Employees: Non-managerial level | Managerial level. Methods of Training",
+    "1. On-the-Job Methods: - These apply where employees are actually working - it means \"learn while doing\". Its main methods are as follows: -",
+    "1. Apprenticeship Programmes: - Under this, the trainee is placed under the supervision of an experienced person who teaches him the necessary skills and controls his performance. The trainee also receives a stipend for this, enabling him to benefit from the \"learn and earn\" scheme.",
+    "2. Internship Training: - Under this method, educational institutions enter into an agreement with industrial enterprises to provide practical knowledge to their students. For example, medical students are sent to big hospitals for practical knowledge.",
+    "3. Orientation Training: This is a type of training given to a new employee, which helps them settle quickly into the organization by familiarizing them with other employees, the business environment, job role, and operations. The duration of such training can range from a few hours to a few months."
    ]
   },
   {
    "type": "text",
-   "text": "अभिविन्यास प्रशिक्षण, वास्तव में नवागंतुक का समूहीकरण करने के लिए और कंपनी के समग्र रणनीति, मानको के प्रदर्शन आदि के लिए सुअवसर प्रदान करता है, अगर यह ध्यान से किया जाये तो समय और लागत (प्रभावशीलता या दक्षता आदि में वृद्धि द्वारा) की बचत करता है।"
+   "text": "Orientation training provides an opportune moment for socializing the newcomer, acquainting them with the company's overall strategy, performance standards, etc. When conducted carefully, it saves time and cost by enhancing effectiveness and efficiency."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. कार्य सेसे परे प्रशिक्षण:- प्रशिक्षार्थियो को काम से अलग एक स्थान पर प्रशिक्षण दिया जाता है। इसका मुख्य आधार \"करने से पहले सीखना\" है।",
-    "1. प्रकोष्ठशाला प्रशिक्षण:- इसके अंतर्गत नए कर्मचारियों को प्रशिक्षण देने के उद्देश्य से, अलग से एक प्रशिक्षण केंद्र की स्थापना की जाती है। एक केंद्र में औजारों एवं मशीनों को इस ढंग से लगाया जाता है ताकि कारखाने जैसी परिस्थितियाँ उत्पन्न हो जाए।"
+    "2. Off-the-Job Training: Trainees are trained at a location separate from the actual workplace. Its core foundation is \"learning before doing.\"",
+    "1. Vestibule Training: Under this, a separate training center is established specifically for training new employees. Tools and machinery are arranged in such a center to simulate actual factory floor conditions."
    ]
   },
   {
@@ -403,19 +403,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "नियुक्तिकरण की आ"
+     "label": "Staffing"
     },
     {
      "icon": "ic_2",
-     "label": "मानव संसाधन प्रब"
+     "label": "Human Resource Management"
     },
     {
      "icon": "ic_3",
-     "label": "परिभाषा"
+     "label": "Definition"
     },
     {
      "icon": "ic_4",
-     "label": "मानव संसाधन प्रब"
+     "label": "Human Resource Management"
     }
    ]
   }

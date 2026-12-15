@@ -1,207 +1,207 @@
 {
- "title": "पाठ - 5 अधिकार",
- "subtitle": "RAJNITI SIDDHANT · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 5 Rights",
+ "subtitle": "POLITICAL THEORY · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 अधिकार",
+   "caption": "Chapter - 5 Rights",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "मध्यकाल में यूरोप में मनुष्य को अपने बारे में सोचने व निर्णय लेने की छूट नही थी। वह चर्च और सामन्तों आदेशानुसार ही काम करने के लिए बाध्य था। आधुनिक काल में मानवतावादी तथा उदारवादी विचारधारा के विकास के साथ अधिकारों की अवधारणा विकसित हुई और मनुष्य के साथ गरिमामय बर्ताव (नैतिकता से पेश आना) की बात कहीं जाने लगी और 10 दिसम्बर 1948 को संयुक्त राष्ट्र महासभा में मानवाधिकारों की सार्वभौमिक घोषणा को लागू किया जो अधिकार मानव होने के नाते मिलने चाहिए।"
+   "text": "In medieval Europe, people did not have the freedom to think and make decisions for themselves. They were bound to act only according to the orders of the Church and feudal lords. In the modern era, with the development of humanist and liberal ideology, the concept of rights evolved and dignified treatment (behaving ethically) toward human beings began to be emphasized. On 10 December 1948, the United Nations General Assembly adopted the Universal Declaration of Human Rights, outlining the rights that should be available simply by virtue of being human."
   },
   {
    "type": "text",
-   "text": "अधिकार- अधिकार व्यक्ति के कुछ कार्यों को स्वतंत्रता-पूर्वक करने की मांग है। किसी भी मांग को जब समाज स्वीकार कर लेता है और राज्य मान्यता (लागू) देता है तो वह मांग अधिकार बन जाती है। बस उस मांग को उचित और समाज के लिए कल्याणकारी होना आवश्यक है।"
+   "text": "Rights: A right is an entitlement or a justified claim of an individual to do certain activities freely. When society accepts a claim and the state recognises (enforces) it, that claim becomes a right. It is only necessary that the claim be reasonable and conducive to the welfare of society."
   },
   {
    "type": "heading",
-   "text": "मानव अधिकारों की विश्वव्यापी घोषणा",
+   "text": "Universal Declaration of Human Rights",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "विश्व के समस्त देशों के नागरिकों को अभी पूर्ण अधिकार नहीं मिले हैं। इसी दिशा में 10 दिसम्बर 1948 को संयुक्त राष्ट्र संघ की सामान्य सभा ने मानावाधिकरों की सार्वभौमिक घोषणा को स्वीकार कर लागू किया है गया है। मानव अधिकार दिवस - 10 दिसम्बर अधिकार क्यों आवश्यक?"
+   "text": "Citizens of all countries of the world have not yet received full rights. In this direction, on 10 December 1948, the General Assembly of the United Nations adopted and implemented the Universal Declaration of Human Rights. Human Rights Day - 10 December. Why are Rights Necessary?"
   },
   {
    "type": "text",
-   "text": "व्यक्ति की स्वतंत्रता और गरिमा की सुरक्षा के लिए लोकतांत्रिक सरकार को सुचारू रूप से चलाने के लिए व्यक्ति की प्रतिभा व क्षमता को विकसित करने के लिए व्यक्ति के सम्पूर्ण विकास के लिए अधिकार रहित व्यक्ति, बंद पिंजड़े में पक्षी के समान है।"
+   "text": "To protect the freedom and dignity of the individual; to run a democratic government smoothly; to develop the talent and capability of the individual; for the overall development of the individual. A person without rights is like a bird in a closed cage."
   },
   {
    "type": "heading",
-   "text": "अधिकारो की उत्पत्ति",
+   "text": "Origin of Rights",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. प्राकृतिक अधिकारों का सिद्धांत- जीवन, स्वतंत्रता और संपत्ति-प्राकृतिक अधिकार (17 (7वीं और 18 8वीं शताब्दी)",
-    "2. आधुनिक युग में- प्राकृतिक अधिकार अस्वीकार्य मानवाधिकार सामाजिक कल्याण की दृष्टि से महत्वपूर्ण अधिकारों के तत्व-",
-    "1. अधिकार व्याक्ति की मांग हैं,",
-    "2. समाज में ही सम्भव",
-    "3. समाज की देन",
-    "4. तर्क संगत एवं न्यायोचित",
-    "5. लोकहित",
-    "6. सीमित",
-    "7. सबको समान रूप से प्राप्त",
-    "8. अधिकार के साथ कर्त्तव्य भी",
-    "9. परिवर्तनशील",
-    "10. राज्य द्वारा संरक्षित।"
+    "1. Theory of Natural Rights: Life, liberty, and property—natural rights (17th and 18th centuries).",
+    "2. In the modern era: Natural rights are considered unacceptable; human rights are regarded as important from the perspective of social welfare. Elements of Rights-",
+    "1. Rights are claims of the individual,",
+    "2. Possible only in society",
+    "3. Gift of society",
+    "4. Rational and just",
+    "5. Public welfare",
+    "6. Limited",
+    "7. Available equally to all",
+    "8. Duties accompany rights",
+    "9. Changeable",
+    "10. Protected by the state."
    ]
   },
   {
    "type": "text",
-   "text": "अधिकारों के प्रकार"
+   "text": "Types of Rights"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. प्राकृतिक i. जीवन ii. स्वतंत्रता iii. सम्पत्ति",
-    "2. नैतिक अधिकार i. व्यक्ति की नैतिक भावनाओं से जुड़े अधिकार माता-पिता की सेवा करना, शिष्ट व्यव्हार, सच्चा चरित्र, आदर का भाव",
-    "3. कानूनी अधिकार i. सामाजिक अधिकार ii. राजनीतिक अधिकार iii. मौलिक अधिकार iv. आर्थिक अधिकार अधिकारों की दावेदारी सार्वभौम अधिकार – शिक्षा का अधिकार, अभिव्यक्ति की स्वतंत्रता कुछ कार्यकलाप, जिन्हें अधिकार नहीं माना जा सकता: वे कार्यकलाप जो समाज के स्वास्थ्य और कल्याण के लिए नुकसानदेह हैं।"
+    "1. Natural: i. Life, ii. Liberty, iii. Property",
+    "2. Moral Rights: i. Rights connected to a person's moral sentiments—serving parents, polite behaviour, true character, a sense of respect.",
+    "3. Legal Rights: i. Social rights, ii. Political rights, iii. Fundamental rights, iv. Economic rights. Claims of Rights: Universal Rights – Right to education, freedom of expression. Certain activities that cannot be regarded as rights: Activities that are harmful to the health and well-being of society."
    ]
   },
   {
    "type": "text",
-   "text": "नशीली या प्रतिबंधित दवाओं का सेवन"
+   "text": "Consumption of intoxicating or banned drugs"
   },
   {
    "type": "heading",
-   "text": "अधिकार और राज्य",
+   "text": "Rights and the State",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. अधिकार एकमात्र राज्य की सृष्टि",
-    "2. किसी अधिकार का कोई अस्तित्व नहीं जब तक उसे राज्य मान्यता न दें",
-    "3. अधिकारों की रक्षा राज्यों का दायित्व",
-    "4. राज्य अधिकारों को शक्तिशाली भी बनाता है और दुरूपयोग होने से भी रोकता है अधिकार और शक्तिशाली कैसे हों",
-    "1. संविधान लिखित हो",
-    "2. स्वतंत्र न्यायपालिका अधिकारों की संरक्षक",
-    "3. संघात्मक सरकार और शक्तियों का विभाजन",
-    "4. राज्य का नागरिकों के आंतरिक मामलों में कोई हस्तक्षेप नहीं",
-    "5. जनता की जागरूकता",
-    "6. स्वतंत्र प्रैस यदि राज्य अधिकारों को सुरक्षित करता हे तो उसे यह अधिकार भी प्राप्त होता है कि वह अधिकारों के दुरूपयोग को रोके इसलिए संविधान के अनुच्छेद 19(2) में मौलिक कर्तव्यों का भी वर्णन किया गया है।"
+    "1. Rights are solely the creation of the state",
+    "2. A right has no existence unless the state recognises it",
+    "3. Protection of rights is the responsibility of the state",
+    "4. The state strengthens rights as well as prevents their misuse. How can Rights be Made Stronger?",
+    "1. The constitution should be written",
+    "2. An independent judiciary as the guardian of rights",
+    "3. Federal government and separation of powers",
+    "4. No interference by the state in the internal affairs of citizens",
+    "5. Public awareness",
+    "6. Free press. If the state protects rights, it also has the authority to prevent the misuse of rights; therefore, fundamental duties/restrictions are also described in Article 19(2) of the Constitution."
    ]
   },
   {
    "type": "text",
-   "text": "अधिकार और कर्तव्य सिक् के दो पहलुओं की तरह है। एक पहलू अधिकार है तो दूसरा पहलू कर्तव्य। समाज में हमें जो अधिकार मिलते हैं उनके बदले में हमें कुछ ऋण चुकाने पड़ते है। ये ऋण ही हमारे कर्तव्य हैं।"
+   "text": "Rights and duties are like two sides of a coin. One side is rights and the other side is duties. In return for the rights we get in society, we have to repay certain debts. These debts are our duties."
   },
   {
    "type": "text",
-   "text": "अधिकार के स्रोत-"
+   "text": "Sources of Rights-"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. जन्म से प्राप्त",
-    "2. रीति रिवाज",
-    "3. विधान मण्डल",
-    "4. धर्म",
-    "5. संविधान अधिकारों का महत्व-",
-    "1. व्यक्ति की स्वतंत्रता को लागू करना",
-    "2. राज्य की निरंकुशता पर रोक",
-    "3. व्यक्ति के जीवन विकास में आवश्यक",
-    "4. समाज व राज्य के लिए उपयोगी",
-    "5. सरकार का सकारात्मक आदेश",
-    "6. व्यक्तियों का जीवन अच्छा और व्यवस्थित बनाना",
-    "7. सामाजिक व्यवस्था को बनाये रखना।"
+    "1. Acquired by birth",
+    "2. Customs and traditions",
+    "3. Legislature",
+    "4. Religion",
+    "5. Constitution. Importance of Rights-",
+    "1. Implementing individual freedom",
+    "2. Checking the autocracy of the state",
+    "3. Essential in the development of an individual's life",
+    "4. Useful for society and the state",
+    "5. Positive mandate for the government",
+    "6. Making individuals' lives better and orderly",
+    "7. Maintaining social order."
    ]
   },
   {
    "type": "text",
-   "text": "अधिकारो को शक्तिशाली बनाने के तरीके-"
+   "text": "Ways to Strengthen Rights-"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. लोकतंत्र",
-    "2. संविधान द्वारा मान्यता",
-    "3. स्वतन्त्र न्यायपालिका",
-    "4. कानून का शासन",
-    "5. शक्तियों का विकेन्द्रीयकरण",
-    "6. स्वतन्त्र प्रेस",
-    "7. सतत् जागरूकता अधिकारों पर प्रतिबन्ध का आधार-",
-    "1. सामाजिक हित",
-    "2. अन्य व्यक्तियों के हित के लिए",
-    "3. राज्य की सुरक्षा व स्वतंत्रता के लिए।"
+    "1. Democracy",
+    "2. Recognition by the Constitution",
+    "3. Independent judiciary",
+    "4. Rule of law",
+    "5. Decentralisation of powers",
+    "6. Free press",
+    "7. Continuous awareness. Grounds for Restrictions on Rights-",
+    "1. Social interest",
+    "2. For the interest of other individuals",
+    "3. For the security and freedom of the state."
    ]
   },
   {
    "type": "text",
-   "text": "कर्त्तव्य- कर्त्तव्य का अंग्रेज़ी duty शब्द debt से बना है जिसका अर्थ है ऋण। राज्य नागरिकों को अधिकारों के रूप में अनेक सुविधायें देता है। ये अधिकार नागरिक पर एक प्रकार से नागरिक पर ऋण है। इसको चुकाने के लिए नागरिक कर्त्तव्यों का पालन करते है। मनुष्य के अधिकारों को दूसरे मनुष्य के द्वारा मान्यता देना कर्तव्य है।"
+   "text": "Duty: The English word 'duty' is derived from 'debt', which means a loan or obligation. The state provides citizens with various facilities in the form of rights. These rights are, in a way, a debt on the citizen. To repay this debt, citizens perform their duties. Recognising the rights of one human being by another human being is duty."
   },
   {
    "type": "text",
-   "text": "कर्तव्य के प्रकार"
+   "text": "Types of Duties"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. नैतिक संविधान का आदर करना अपने परिवेश को स्वच्छ रखने का कर्त्तव्य | बच्चों को उचित शिक्षा माता-पिता व बुजुर्गों की सेवा करना परिवार की आवश्यकताओं को पूर्ण करना |",
-    "2. कानूनी कर्त्तव्य i. संविधान का सम्मान करना | ii. राष्ट्रीय ध्वज व राष्ट्रीय गान का सम्मान करना | iii. कानून व व्यवस्था बनाए रखना iv. नियमित रूप से कर देना v. देश की एकता तथा अखंडता व सुरक्षा बनाए रखना। vi. देश की रक्षा करना | vii. प्राकृतिक संसाधनों का समझदारी पूर्ण उपयोग।"
+    "1. Moral: Respecting the Constitution, duty to keep one's surroundings clean, proper education for children, serving parents and elders, fulfilling family needs.",
+    "2. Legal Duties: i. Respecting the Constitution, ii. Respecting the National Flag and National Anthem, iii. Maintaining law and order, iv. Paying taxes regularly, v. Maintaining the unity, integrity, and security of the country, vi. Defending the country, vii. Wise use of natural resources."
    ]
   },
   {
    "type": "text",
-   "text": "viii. ओजोन परत की हिफाजत करना।"
+   "text": "viii. Protecting the ozone layer."
   },
   {
    "type": "heading",
-   "text": "कुछ नए मानवाधिकार",
+   "text": "Some New Human Rights",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "देश में नए खातरों और चुनौतियां के उभरने के लिए नए मानवाधिकारों की सूचि |"
+   "text": "A list of new human rights in response to emerging threats and challenges in the country:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. स्वच्छ वायु सुरक्षित पेयजल तथा टिकाऊ विकास का अधिकार",
-    "2. सूचना के अधिकार का दावा",
-    "3. महिला सुरक्षा का अधिकार",
-    "4. समाज के कमजोर लोगों के लिए शौचालयों की व्यवस्था",
-    "5. बच्चों को खाद्य, संरक्षण शिक्षा का अधिकार",
-    "6. शालीन जीवन यापन के लिए आवश्यक स्थितियाँ"
+    "1. Right to clean air, safe drinking water, and sustainable development",
+    "2. Claim to the Right to Information",
+    "3. Right to women's safety",
+    "4. Provision of toilets for weaker sections of society",
+    "5. Right of children to food, protection, and education",
+    "6. Necessary conditions for leading a decent life"
    ]
   },
   {
    "type": "heading",
-   "text": "मानवाधिकारों की कीमत",
+   "text": "Cost of Human Rights",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. मनुष्य की सतत् जागरूकता।",
-    "2. किसी भी व्यक्ति को मनमाने ढंग से गिरफ्तार नहीं किया जा सकता गिरफ्तारी के लिए उचित कारण जरूरी है।",
-    "3. अपराधी से अपराध की स्वीकृति प्राप्त करने के लिए उत्पीड़न उचित नहीं।",
-    "4. नागरिक के लिए यह आवश्यक है कि यह सतर्क रहें, अपनी आँखे खुली रखें, अपने अधिकारों और स्वतंत्रता की रक्षा के लिए हमेशा जागरूक रहें।"
+    "1. Continuous vigilance of human beings.",
+    "2. No person can be arrested arbitrarily; a valid reason is necessary for arrest.",
+    "3. Torture to obtain a confession of crime from an accused person is not justified.",
+    "4. It is essential for citizens to stay alert, keep their eyes open, and always remain vigilant to protect their rights and freedom."
    ]
   },
   {
@@ -210,19 +210,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "मानव अधिकारों की"
+     "label": "Human Rights"
     },
     {
      "icon": "ic_4",
-     "label": "अधिकारो की उत्पत"
+     "label": "Origin of Rights"
     }
    ]
   }

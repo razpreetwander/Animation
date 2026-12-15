@@ -1,138 +1,138 @@
 {
- "title": "पाठ - 3 उत्पादन तथा लागत",
+ "title": "Chapter 3: Production and Costs",
  "subtitle": "MICROECONOMICS · GRADE 12 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- एक उत्पादक अथवा फर्म विभिन्न आगतों जैसे-श्रम, मशीन भूमि, कच्चा माल आदि को प्राप्त करता है। इन आगतों के मेल से वह निर्गत का उत्पादन करता हैं यह उत्पादन कहलाता हैं। वह निर्गत का उत्पादन करता हैं। यह उत्पादन कहलाता हैं। आगतों को प्राप्त करने के लिए उसे भुगतान करना पड़ता है इसे उत्पादन की लागत कहते हैं। जब वह निर्गत को बाज़ार में बेचता हैं तो उसे जो धन प्राप्त होता हैं वह संप्राप्ति कहलाता हैं। संप्राप्ति में से लागत घटाकर जो बचता है वह लाभ कहलाता है।"
+   "text": "Points to Remember: A producer or firm acquires various inputs such as labour, machinery, land, raw materials, etc. By combining these inputs, it produces output; this is called production. To acquire inputs, it has to make payments; this is called the cost of production. When it sells the output in the market, the money it receives is called revenue. What remains after deducting cost from revenue is called profit."
   },
   {
    "type": "text",
-   "text": "उत्पादन फलन एक फर्म को उत्पादन फलन उपयोग में लाए गए आगतों तथा फर्म द्वारा उत्पादित निर्गतों के मध्य का संबंध हैं। उऊन्य शब्दों में, उपयोग में लाए गये आगतों की विभिन्न मात्राओं के लिए यह निर्गत की अधिकतम मात्रा प्रदान कर सकता है, जिसका उत्पादन किया जा सकता है।"
+   "text": "Production Function: The production function of a firm is the relationship between the inputs used and the outputs produced by the firm. In other words, for various quantities of inputs used, it gives the maximum quantity of output that can be produced."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 3 उत्पादन तथा लागत",
+   "caption": "Chapter 3: Production and Costs",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्पादन = f(L, L₁, K, E)"
+   "text": "Output = f(L, L₁, K, E)"
   },
   {
    "type": "text",
-   "text": "जहाँ, L = भूमि, L1 = श्रम, K = पूँजी, E = उद्यम उत्पादन फलन दी हुई तकनीक के अन्तर्गत आगतों और निर्गतों के बीच भौतिक संबंध को स्पष्ट करता है। उत्पादन फलन को तकनीकी संबंध के रूप में परिभाषित किया जाता है, जो आगतों के विभिन्न संयोजनों द्वारा उत्पादन की अधिकतम संभव मात्राओं को दर्शाता हैं। जब अल्पकाल में अन्य साधन स्थिर रखते हुए एक परिवर्ती साधन (जैसे कच्चा माल, श्रम, बिजली) की मात्रा बढ़ाकर उत्पादन बढ़ाया जाता है।"
+   "text": "Where, L = Land, L1 = Labour, K = Capital, E = Enterprise. The production function explains the physical relationship between inputs and outputs under a given technology. A production function is defined as a technical relationship that shows the maximum possible quantities of output from various combinations of inputs, when in the short run output is increased by increasing the quantity of one variable factor (such as raw materials, labour, electricity) while keeping other factors fixed."
   },
   {
    "type": "text",
-   "text": "उत्पादन फलन के प्रकार"
+   "text": "Types of Production Function"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. अल्पकालीन उत्पादन फलन: जिसमें उत्पादन का एक साधन परिवर्तनशील होता है और अन्य स्थिर। इसमें एक साधन के"
+    "1. Short-Run Production Function: In which one factor of production is variable and others are fixed. In this, the law of"
    ]
   },
   {
    "type": "text",
-   "text": "प्रतिफल का नियम लागू होता है। इसमें उत्पादन को परिवर्तनशील साधन की इकाईयों को बढ़ाकर ही बढ़ाया जा सकता है।"
+   "text": "returns to a factor applies. In this, output can be increased only by increasing the units of the variable factor."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. दीर्घकालीन उत्पादन फलन: जिसमें उत्पादन के सभी साधन परिवर्तनशील होते हैं। इसमें पैमाने के प्रतिफल का नियम लागू"
+    "2. Long-Run Production Function: In which all factors of production are variable. In this, the law of returns to scale"
    ]
   },
   {
    "type": "text",
-   "text": "होता है। इसमें उत्पादन के सभी साधनों को बढाकर उत्पादन बढ़ाया जाता है।"
+   "text": "applies. In this, output is increased by increasing all factors of production."
   },
   {
    "type": "text",
-   "text": "कुल उत्पाद, औसत उत्पाद और सीमांत उत्पाद कुल उत्पाद (TP)- एक निश्चित समय अवधि में उत्पादन के साधनों की किसी विशेष मात्रा से फर्म द्वारा उत्पादित वस्तुओं व सेवाओं की कुल मात्रा को कुल उत्पाद कहते हैं। इसे कुल भौतिक उत्पाद (TPP) भी कहते हैं। उदाहरण के लिए यदि 10 श्रमिक मिलकर 100 कुर्सियाँ बनाते हैं तो कुल उत्पाद 100 है।"
+   "text": "Total Product, Average Product, and Marginal Product | Total Product (TP): In a fixed period of time, the total quantity of goods and services produced by a firm from a given quantity of factors of production is called Total Product. It is also called Total Physical Product (TPP). For example, if 10 workers together make 100 chairs, then the total product is 100."
   },
   {
    "type": "text",
-   "text": "TP = APP × Q (औसत उत्पाद × परिवर्ती साधन की इकाइयाँ) अथवा"
+   "text": "TP = APP × Q (Average Product × Units of variable factor) or"
   },
   {
    "type": "text",
-   "text": "TP = MPP (सीमान्त उत्पादकता जोड़) औसत उत्पाद (AP)- यह प्रति इकाई परिवर्ती साधन का कुल उत्पादन हैं कुल भौतिक उत्पाद को परिवर्ती साधन की इकाइयों से भाग देकर, इसे ज्ञात किया जाता हैं उदाहरण के लिए यदि 10 श्रमिक 100 मेज बनाते हैं, तो औसत उत्पाद (100/10) 10 के बराबर है।"
+   "text": "TP = ΣMPP (Sum of Marginal Physical Products) | Average Product (AP): It is the total output per unit of the variable factor. It is determined by dividing total physical product by the units of the variable factor. For example, if 10 workers make 100 tables, then the average product is equal to 10 (100/10)."
   },
   {
    "type": "text",
-   "text": "सीमान्त उत्पादन (MP)- परिवर्ती साधन की एक अतिरिक्त इकाई लगाने से कुल उत्पाद में होने वाली वृद्धि को सीमान्त उत्पाद कहते हैं। अन्य शब्दों में सीमान्त उत्पाद कुल उत्पाद में वह बढ़ोतरी है, जो परिवर्ती साधन की एक इकाई बढ़ाने के फलस्वरूप होती हैं। मान लो 10 श्रमिक मिलकर 100 कुर्सियाँ बनाते हैं और 11 श्रमिक 108 कुर्सियाँ बनाते हैं तो सीमान्त उत्पाद 8(108 - 100) है।"
+   "text": "Marginal Product (MP): The increase in total product caused by employing one additional unit of the variable factor is called Marginal Product. In other words, marginal product is that addition to total product which occurs as a result of increasing the variable factor by one unit. Suppose 10 workers together make 100 chairs and 11 workers make 108 chairs, then the marginal product is 8 (108 - 100)."
   },
   {
    "type": "text",
-   "text": "MP = TPn - TPn - 1 (n इकाइयों पर कुल उत्पाद - n - 1 इकाइयों पर कुल उत्पाद) कुल उत्पाद और सीमान्त उत्पाद में संबंध जब कुल उत्पाद बढ़ती दर से बढ़ता हैं तो सीमान्त उत्पाद भी बढ़ता है। जब कुल उत्पाद घटती दर से बढ़ता हैं तो सीमान्त उत्पाद घटता है, परन्तु धनात्मक रहता है। जब कुल उत्पाद अधिकतम होता हैं तो सीमान्त उत्पाद शून्य होता है। जब कुल उत्पाद घटने लगता है तो सीमान्त उत्पाद ऋणात्मक होता है।"
+   "text": "MP = TPn - TPn-1 (Total product at n units - Total product at n - 1 units) | Relationship between Total Product and Marginal Product: When total product increases at an increasing rate, marginal product also increases. When total product increases at a diminishing rate, marginal product decreases, but remains positive. When total product is maximum, marginal product is zero. When total product begins to decrease, marginal product is negative."
   },
   {
    "type": "text",
-   "text": "सीमान्त उत्पाद और औसत उत्पाद में संबंध जब सीमान्त उत्पाद > औसत उत्पाद, तो औसत उत्पाद बढ़ता हैं। सीमान्त उत्पाद औसत उत्पाद को उसके अधिकतम पर काटता है यानि जब औसत उत्पाद अधिकतम होता है तो"
+   "text": "Relationship between Marginal Product and Average Product: When Marginal Product > Average Product, Average Product increases. Marginal Product cuts Average Product at its maximum, that is, when Average Product is maximum,"
   },
   {
    "type": "text",
-   "text": "सीमान्त उत्पाद = औसत उत्पाद। जब सीमान्त उत्पाद < औसत उत्पाद, तो औसत उत्पाद घटता हैं। दोनों वक्रें (MP तथा AP) उल्टे 'U' आकार की होती हैं। एक साधन के प्रतिफल से तात्पर्य \"स्थिर साधनों के साथ परिवर्ती साधन की एक अतिरिक्त इकाई लगाने से कुल भौतिक उत्पाद में परिवर्तन से हैं।\" इस नियम के अनुसार, \"यदि अन्य साधनों का प्रयोग स्थिर रखते हुए किसी परिवर्तनशील साधन की इकाइयाँ बढ़ाई जाती हैं तो कुल भौतिक उत्पाद (TPP) पहले बढ़ती हुई दर से बढ़ता है, (पहले MPP बढ़ता है) फिर घटती हुई दर से बढ़ता हैं (MPP घटता है) तथा अन्त में TDP गिरने लगता हैं (MPP ऋणात्मक हो जाता है।)\""
+   "text": "Marginal Product = Average Product. When Marginal Product < Average Product, Average Product decreases. Both curves (MP and AP) are inverted 'U'-shaped. Returns to a factor means \"the change in total physical product resulting from employing an additional unit of a variable factor along with fixed factors.\" According to this law, \"If units of a variable factor are increased while keeping the use of other factors fixed, Total Physical Product (TPP) first increases at an increasing rate (first MPP increases), then increases at a diminishing rate (MPP decreases), and finally TPP starts falling (MPP becomes negative).\""
   },
   {
    "type": "def",
-   "term": "परिवर्तनशील अनुपात का नियम",
-   "text": "अल्पकाल में स्थिर साधनों की दी हुई मात्रा के साथ परिवर्ती कारक की अतिरिक्त इकाईयों का प्रयोग किया जाता है तो कुल उत्पादन में होने वाले परिवर्तन को कारक के प्रतिफल का नियम कहा जाता है। तालिका एवं रेखाचित्र द्वारा प्रस्तुतीकरण पूँजी की इकाइयाँ श्रम की इकाइयाँ कुल उत्पाद सीमान्त उत्पाद 5 1 10 (I-अवथा) 5 2 22 12 (I-अवथा) 5 3 37 15 (I-अवथा) 5 4 54 17 (I-अवथा) 5 5 69 15 (II-अवथा) 5 6 79 10 (II-अवथा) 5 7 84 5 (II-अवथा) 5 8 84 0 (II-अवथा) 5 9 79 -5 (III-अवथा) 5 10 69 -10 (III-अवथा) पहली अवस्था में TPP बढ़ती दर से बढ़ रहा है तथा MPP बढ़ रहा हैं। दूसरी अवस्था में TPP घटती दर से बढ़ रहा है तथा MPP घट रहा है परन्तु धनात्मक है। तीसरी अवस्था में TPP घट रहा हैं तथा MPP ऋणात्मक है।",
+   "term": "Law of Variable Proportions",
+   "text": "In the short run, when additional units of a variable factor are used with a given quantity of fixed factors, the resulting change in total product is called the Law of Returns to a Factor. | Presentation through Table and Diagram | Units of Capital | Units of Labour | Total Product | Marginal Product: 5 | 1 | 10 (Stage I); 5 | 2 | 22 | 12 (Stage I); 5 | 3 | 37 | 15 (Stage I); 5 | 4 | 54 | 17 (Stage I); 5 | 5 | 69 | 15 (Stage II); 5 | 6 | 79 | 10 (Stage II); 5 | 7 | 84 | 5 (Stage II); 5 | 8 | 84 | 0 (Stage II); 5 | 9 | 79 | -5 (Stage III); 5 | 10 | 69 | -10 (Stage III). In the first stage, TPP is increasing at an increasing rate and MPP is increasing. In the second stage, TPP is increasing at a diminishing rate and MPP is decreasing, yet positive. In the third stage, TPP is falling and MPP is negative.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लागत की अवधारणा निर्गत का उत्पादन करने के लिए फर्म को आगतों का प्रयोग करने की आवश्यकता होती है। आगतों को किये गए भुगतान का योग लागत कहलाता है। लागत का अर्थ एक अर्थशास्त्री तथा एक लेखाकार के लिए भिन्न-भिन्न होती हैं। लेखाकार के लिए लागत केवल स्पष्ट लागत होती है, जबकि अर्थ उत्पादन लागत में स्पष्ट तथा अस्पष्ट दोनों प्रकार की लागतों को शामिल करता हैं।"
+   "text": "Concept of Cost: To produce output, a firm needs to use inputs. The sum of payments made for inputs is called cost. The meaning of cost differs for an economist and an accountant. For an accountant, cost is only explicit cost, whereas an economist includes both explicit and implicit costs in the cost of production."
   },
   {
    "type": "text",
-   "text": "स्पष्ट तथा अस्पष्ट लागतें स्पष्ट लागतें वे लागतें हैं जिनकी अदायगी कर्म मुद्रा के रूप में करती है तथा जिन्हें लेखाकार अपनी पुस्तकों में खर्चों की सूची में शामिल करते हैं। अस्पष्ट लागतें वे लागते हैं जिनकी अदायगी फर्म मुद्रा के रूप में नहीं करती, बल्कि यह उत्पादक द्वारा उपलब्ध कराये गए अपने साधनों की अवसर लागत है। उदाहरण के लिए उत्पादक यदि अपनी भूमि पर फैक्टरी शुरू करता हैं तथा उसमें अपने धन से मशीनें आदि खरीदता है, तो उसे उस भूमि का किराया, उस धन पर ब्याज तथा अपना वेतन अवसर लागत के आधार पर अवश्य मिलना चाहिए। यह अस्पष्ट लागते हैं।"
+   "text": "Explicit and Implicit Costs: Explicit costs are those costs which the firm pays in monetary terms and which accountants include in the list of expenses in their books. Implicit costs are those costs which the firm does not pay in monetary terms; rather, they are the opportunity cost of the producer's own self-supplied factors. For example, if a producer starts a factory on their own land and buys machinery, etc., with their own funds, then they ought to receive rent for that land, interest on that money, and their own salary on the basis of opportunity cost. These are implicit costs."
   },
   {
    "type": "text",
-   "text": "अल्पकालीन लागत अल्पकाल में उत्पादन के कुल कारकों में परिवर्तन नहीं लाया जा सकता, अतः वे स्थिर रहते हैं। स्थिर कारकों की कुल लागत को कुल स्थिर लागत कहते हैं। अल्पकाल में फर्म कुछ आगतों को ही समायोजित करने में सक्षम होती है। इसके अनुसार ये कारण परिवर्ती आगतें कहलाती हैं। परिवर्ती कारकों की कुल लागत को कुल परिवर्ती लागत कहा जाता है।"
+   "text": "Short-Run Costs: In the short run, all factors of production cannot be changed; therefore, some remain fixed. The total cost of fixed factors is called Total Fixed Cost. In the short run, a firm is able to adjust only some inputs; accordingly, these factors are called variable inputs. The total cost of variable factors is called Total Variable Cost."
   },
   {
    "type": "text",
-   "text": "कुल लागत कुल स्थिर लागत तथा कुल परिवर्ती लागत का योग होती है।"
+   "text": "Total Cost is the sum of Total Fixed Cost and Total Variable Cost."
   },
   {
    "type": "text",
-   "text": "कुल लागत (TC) = कुल स्थिर लागत (TFC) + कुल परिवर्ती लागत (TVC) औसत कुल लागत (ATC)- निर्गत की प्रति इकाई मूल्य की कुल लागत हैं। यह कुल लागत में उत्पादित की गई मात्रा के कुल से विभाजित करके ज्ञात की जाती है।"
+   "text": "Total Cost (TC) = Total Fixed Cost (TFC) + Total Variable Cost (TVC) | Average Total Cost (ATC): It is the total cost per unit of output. It is found by dividing total cost by the total quantity produced."
   },
   {
    "type": "text",
-   "text": "औसत कुल परिवर्ती लागत (AVC)- निर्गत की प्रति इकाई मूल्य की कुल परिवर्ती लागत है। यह कुल परिवर्ती लागत को उत्पादित की गई मात्रा के कुल से विभाजित करके ज्ञात की जाती हैं।"
+   "text": "Average Variable Cost (AVC): It is the total variable cost per unit of output. It is found by dividing total variable cost by the total quantity produced."
   },
   {
    "type": "text",
-   "text": "औसत स्थिर लागत (AFC)- निर्गत की प्रति इकाई मूल्य की कुल स्थिर लागत हैं। यह कुल परिवर्ती लागत को उत्पादित की गई मात्रा के कुल से विभाजित करके ज्ञात की जाती है।"
+   "text": "Average Fixed Cost (AFC): It is the total fixed cost per unit of output. It is found by dividing total fixed cost by the total quantity produced."
   },
   {
    "type": "text",
-   "text": "अल्पकालीन औसत लागत (ATC) = औसत परिवर्ती लागत (AVC) + औसत स्थिर लागत (AFC) सीमान्त लागत को कुल लागत में परिवर्तन तथा प्रति इकाई निर्गत के परिवर्तन के अनुपात के रूप में परिभाषित किया जाता है।"
+   "text": "Short-Run Average Cost (ATC) = Average Variable Cost (AVC) + Average Fixed Cost (AFC) | Marginal Cost is defined as the ratio of the change in total cost to the change in quantity of output per unit."
   },
   {
    "type": "text",
-   "text": "अथवा Q TVC TFC TC AVC AFC ATC MC 6.80 7.43 8.46 9.40 3.33 2.5 1.66 1.42 1.25 1.11 1.10 11.33 9.50 8.80 8.66 8.85 9.25 9.77 10.40 अल्पकालीन लागतों के पारस्परिक सम्बन्ध कुल लागत वक्र तथा कुल परिवर्ती लागत वक्र एक दूसरे के समांतर होते हैं दोनों के बीच की लम्बवत्‌ दूरी कुल बंधी लागत के समान होती है। TFC वक्र भ-अक्ष के समांतर होता है जबकि TVC वक्र TC के समांतर होता है।"
+   "text": "Alternatively, Q, TVC, TFC, TC, AVC, AFC, ATC, MC: 6.80, 7.43, 8.46, 9.40, 3.33, 2.5, 1.66, 1.42, 1.25, 1.11, 1.10, 11.33, 9.50, 8.80, 8.66, 8.85, 9.25, 9.77, 10.40. Mutual relationships of short-run costs: Total cost curve and total variable cost curve are parallel to each other. The vertical distance between both is equal to total fixed cost. TFC curve is parallel to the horizontal axis, whereas TVC curve is parallel to TC."
   },
   {
    "type": "text",
-   "text": "उत्पादन स्तर में वृद्धि क साथ औसत बंधी लागत वक्र व औसत वक्र की बीच अंतर बढ़ता चला जाता है, इसके विपरीत औसत परिवर्ती लागत वक्र व औसत वक्र के बीच अंतर में उत्पादन वृद्धि के साथ-साथ कमी आती है, किन्तु इनके वक्र एक-दूसरे को कभी नहीं काटते क्योंकि औसत बंधी लागत कभी शून्य नहीं होती। सीमांत लागत तथा औसत परिवर्ती लागत में संबंध जब MC < AVC, AVC घटता है।"
+   "text": "With an increase in production level, the gap between average fixed cost curve and average curve increases; conversely, the gap between average variable cost curve and average curve decreases with an increase in production, but their curves never intersect each other because average fixed cost is never zero. Relationship between marginal cost and average variable cost: When MC < AVC, AVC falls."
   },
   {
    "type": "text",
-   "text": "जब MC = AVC, AVC न्यूनतम तथा स्थिर होता है। जब MC > AVC, AVC बढ़ता है। सीमांत लागत तथा औसत लागत में संबंध जब MC < AC, AC घटता है।"
+   "text": "When MC = AVC, AVC is at its minimum and constant. When MC > AVC, AVC rises. Relationship between marginal cost and average cost: When MC < AC, AC falls."
   },
   {
    "type": "text",
-   "text": "जब MC = AC, AC न्यूनतम तथा स्थिर होता है। जब MC > AC, AC बढ़ता है।"
+   "text": "When MC = AC, AC is at its minimum and constant. When MC > AC, AC rises."
   },
   {
    "type": "icons",
@@ -140,19 +140,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

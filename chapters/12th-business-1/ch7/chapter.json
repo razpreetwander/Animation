@@ -1,548 +1,548 @@
 {
- "title": "(भाग-1) पाठ-7 निर्देशन",
+ "title": "(Part-1) Chapter-7 Directing",
  "subtitle": "BUSINESS STUDIES I · GRADE 12 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "निर्देशन का अर्थ",
+   "text": "Meaning of Directing",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "निर्देशन का अभिप्राय संगठन में मानव संसाधन को निर्देश देना, उसका मार्गदर्शन करना, संदेशवाहन करना व उसे अभिप्रेरित करना हैं ताकि उद्देश्यों को प्राप्त किया जा सके।"
+   "text": "Directing refers to instructing, guiding, communicating, and motivating human resources in an organization so that organizational objectives can be achieved."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-1) पाठ-7 निर्देशन",
+   "caption": "(Part-1) Chapter-7 Directing",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "निर्देशन में निम्नलिखित सम्मिलित हैहै",
+   "text": "Directing includes the following:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. उच्चअधिकारी द्वारा अधिनस्थ को आदेश देना।",
-    "2. कर्मचारियों का प्र्यवेक्षण, जब वे काम कर रहे हों।",
-    "3. अधीनस्थों को और अधिक कुशलता से कार्य करने के लिए अभिप्रेरित करना।",
-    "4. संस्था के उद्देश्यों को प्राप्त करने के लिए अधीनस्थों को नेतृत्व करना।"
+    "1. Issuing orders and instructions by superiors to subordinates.",
+    "2. Supervising employees while they are at work.",
+    "3. Motivating subordinates to perform work more efficiently.",
+    "4. Providing leadership to subordinates to attain institutional goals."
    ]
   },
   {
    "type": "heading",
-   "text": "विशेषताएँ",
+   "text": "Characteristics",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निर्देशन गतिविधि को प्रारम्भ करता हैहै:- प्रबन्ध के अन्य कार्य गतिविधि हेतु आधार तैयार करते हैं परन्तु निर्देशन संगठन के भीतर कार्य को प्रारम्भ करता है।",
-    "2. निर्देशन प्रबन्ध केके प्रत्येक स्तर पर होता हैहै:- उच्चस्तरीय प्रबन्धक से लेकर निम्नस्तरीय प्रबन्धक तक सभी निर्देशन का र्य करते है।",
-    "3. निर्देशन एक निरंतर चलने वाली प्रक्रिया हैहै:- निर्देशन पर्यवेक्षण, संदेशवाहन, नेतृत्व एवं अभिप्रेरणा की निरंतर रूप से चलने वाली प्रक्रिया होती है। यह संगठन में जीवनभर चलती रहती है।",
-    "4. निर्देशन का प्रवाह ऊपर सेसे नीचे की ओर होता है। यह उच्च स्तरीय प्रबन्ध से शुरू होकर निम्नस्तरीय प्रबन्ध तक समाप्त होता है। निर्देशन का महत्त्व:- निर्देशन का महत्त्व निम्नलिखित तथ्यों से स्पष्ट होता है:-",
-    "1. यह गतिशीलता प्रदान करता हैहै:- संगठन में व्यक्ति केवल तब कार्य शुरू करते हैं जब वे अपने वरिष्ठ अधिकारियों से निर्देश प्राप्त करते है। यह निर्देशन कार्य ही हैं जो योजनाओं को परिणामों में बदलने हेतु वास्तविक कार्य का प्रारम्भ करता है।",
-    "2. कर्मचारियों केके प्रयासों को एकीकरण करना:- संगठन में सभी क्रियाएं एक-दूसरे से जुड़ी रहती है। अतः सभी क्रियाओं में समाजस्य स्थापित करना आवश्यक है। निर्देशन पर्यवेक्षण, दिशा-निर्देश व सलाह के द्वारा अधीनस्थों की गतिविधियों को समन्वित करता है।",
-    "3. यह अभिप्रेरणा का माध्यम हैहै:- संस्था के उद्देश्यों को अभिप्रेरित कर्मचारी ही पूरा कर सकते है। अभिप्रेरणा का काम प्रबंध के निर्देशन कार्य द्वारा सम्पन्न किया जाता है।",
-    "4. यह परिवर्तन को लागू करना सम्भव बनाता हैहै:- प्रायः कर्मचारी जिस तरह के ढाँचे में काम कर रहे होते है, वे उसमे कोई परिवर्तन स्वीकार नहीं करते। प्रबंधक निर्देशन के माध्यम से कर्मचारियों को इस प्रकार तैयार करते हैं की वे"
+    "1. Directing Initiates Action: Other management functions lay down the groundwork for action, but directing initiates actual work within the organization.",
+    "2. Directing Takes Place at Every Level of Management: From top-level managers down to lower-level managers, everyone performs the directing function.",
+    "3. Directing is a Continuous Process: Directing involves continuous supervision, communication, leadership, and motivation. It continues throughout the lifetime of the organization.",
+    "4. Flow of Directing is from Top to Bottom: It starts from top-level management and terminates at lower-level management. Importance of Directing: The importance of directing is highlighted by the following points:",
+    "1. It Initiates Action: Individuals in an organization begin working only when they receive instructions from their senior officers. It is the directing function that converts plans into actual work outcomes.",
+    "2. Integrating Employee Efforts: All activities in an organization are interrelated. Therefore, it is essential to establish harmony among all activities. Directing coordinates the activities of subordinates through supervision, guidance, and advice.",
+    "3. It is a Medium of Motivation: Only motivated employees can fulfill organizational objectives. The function of motivation is accomplished through the directing function of management.",
+    "4. It Makes Implementation of Changes Possible: Often, employees working within a particular structure do not readily accept changes. Managers prepare employees through directing so that they"
    ]
   },
   {
    "type": "text",
-   "text": "परिवर्तनों को स्वीकार करने लगते है।"
+   "text": "begin accepting changes."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "5. यह संगठन में संतुलन स्थापित करता हैहै:- कभी-कभी व्यक्तिगत व संस्थागत उद्देश्यों में संघर्ष पैदा हो जाता है। निर्देशन इन संघर्षों को दूर करता हैं और संगठन में संतुलन स्थापित करने में सहायता करता है। निर्देशन में तत्व: -",
-    "1. पर्यवेक्षण:- इसका अभिप्राय अपने अधीनस्थों के दिन-प्रतिदिन के काम की प्रगति की देखभाल करने एवं उनका मार्गदर्शन करने से है। पर्यवेक्षण में एक महत्त्वपूर्ण बात यह हैं की अधिकारी एवं अधीनस्थ में आमने-सामने होता है।",
-    "2. अभिप्रेरणा:- व्यावसायिक संगठन के दृष्टिकोण से अभिप्रेरणा से अभिप्राय संगठनात्मक उद्देश्यों को प्राप्त करने हेतु सभी स्तर के लिए तैयार करना है। इसमे व्यक्तियों की जरूरतों एवं इच्छाओं को जगाना भी सम्मिलित होता है। ताकि उनके व्यवहार को इच्छित दिशा में निर्देशित किया जा सके।",
-    "3. नेतृत्व:- नेतृत्व वह क्रिया हैं जिसके द्वारा किसी व्यक्ति को इस प्रकार प्रभावित किया जाता हैं की वह स्वेच्छा से संगठनात्मक उद्देश्यों को प्राप्त करने की ओर प्रयासरत हो जाता है। नेतृत्व किसी व्यक्ति की वह योग्यता हैं जिसके द्वारा वह अपने तथा उन्हें संगठनात्मक उद्देश्यों को प्राप्त करने हेतु अभिप्रेरित करत पाता है। सभी स्तर के प्रबन्धकों से यह आशा की जाती हैं की वे अपने अधीनस्थों को नेतृत्व प्रदान करें।",
-    "4. संप्रेषण:- संप्रेषण दो अथवा दो से अधिक व्यक्तियों के मध्य तथ्यों, विचारो सम्मतियों एवं भावनाओंं का विनिमय है। संप्रेक्षण विचारों सम्मतियों एवं भावनाओंं का विनिमय है। संप्रेषण विचारों को एक व्यक्ति से दूसरे व्यक्ति तक पहुँचने एवं समझाने की कला है।"
+    "5. It Establishes Balance in the Organization: Sometimes conflicts arise between personal and organizational objectives. Directing resolves these conflicts and helps establish balance in the organization. Elements of Directing:",
+    "1. Supervision: It implies overseeing the progress of day-to-day work of subordinates and guiding them. An important aspect of supervision is that there is face-to-face contact between the superior and the subordinate.",
+    "2. Motivation: From the perspective of business organizations, motivation means preparing all levels to achieve organizational objectives. This includes arousing the needs and desires of individuals so that their behavior can be directed toward desired directions.",
+    "3. Leadership: Leadership is the process by which an individual influences another person in such a way that they voluntarily strive to achieve organizational objectives. Leadership is an individual's ability through which they can motivate themselves and others to attain organizational goals. Managers at all levels are expected to provide leadership to their subordinates.",
+    "4. Communication: Communication is the exchange of facts, ideas, opinions, and feelings between two or more persons. Communication is the art of transmitting and understanding ideas from one person to another."
    ]
   },
   {
    "type": "heading",
-   "text": "पर्यवेक्षण",
+   "text": "Supervision",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "पर्यवेक्षण से अभिप्राय अपने अधीनस्थों की कार्य पर जाँच करना और उन्हें कार्य सम्बन्धी निर्देश और प्रशिक्षण देने से है।"
+   "text": "Supervision means inspecting the work of subordinates and providing them with work-related instructions and training."
   },
   {
    "type": "heading",
-   "text": "पर्यवेक्षण का महत्त्व/पर्यवेक्षक/ महत्त्व/पर्यवेक्षक की भूमिका",
+   "text": "Importance of Supervision / Role of a Supervisor",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. कर्मचारियों तथा प्रबंध केके मध्य कड़ी:- पर्यवेक्षण प्रबंधकों एवं श्रमिकों के बीच एक महत्त्वपूर्ण कड़ी के रूप में कार्य करता है, वह श्रमिकों को प्रबंध की नीतियाँ बताता है। तथा कर्मचारियों की समस्याओ पर प्रबंध का ध्यान आकर्षित करता है।",
-    "2. निर्देशों को जरी किया जाना:- नियंत्रण का आशय वास्तविक एवं नियोजित उत्पाद में तालमेल बैठना / बिठाना होता है। पर्यवेक्षण कार्य के निष्पादन को लक्ष्य के अनुसार किया जाना तय करता है।",
-    "3. अनुशासन बनाए रखना:- पर्यवेक्षक का कठोर पर्यवेक्षण एवं मार्गदर्शन कर्मचारियों को अधिक अनुशासित रहकर कार्य करने की प्रेरण देता है।",
-    "4. पर्यवेक्षक के मार्गदर्शन में श्रमिक निर्धारित समय सारणी का पालन करते हैं तथा योजनाओंं को सही दिशा में संचलित करते हैं।",
-    "5. प्रतिपुष्टि (फीडबैक): - पर्यवेक्षक कर्मचारियों के साथ करके उनकी सहायता करता है। सीधा संपर्क होने के कारण वे उनसे प्राप्त सुझावों व शिकायतों की जानकारी प्रबंध को देते हैं।",
-    "6. अभिप्रेरणा में वृद्धि:- अच्छी नेतृत्व क्षमता रखने वाला पर्यवेक्षक श्रमि को मनोबल को बढ़ा सकता है। पर्यवेक्षक अपनी सर्वोतम क्षमता से कर्मचारियों को कार्य करने के लिए प्रेरित करते है। पर्यवेक्षक एवं कर्मचारियों के सम्बन्ध होने से कर्मचारियों का प्रेरणा स्तर बढ़ता है। कर्मचारियों का मार्गदर्शन करते समय पर्यवेक्षक उन्हें अपनी सर्वोतम क्षमता से कार्य करने के लिए प्रेरित करते है।",
-    "7. संसाधनों का कुशलता उपयोग:- पर्यवेक्षक के अन्तगर्त विभिन्न क्रियाओ पर निगरानी रखी जाती है। ऐसी स्थिति में संसाधनों का बेहतर उपयोग संभव होता है।"
+    "1. Link Between Employees and Management: Supervision acts as an important link between managers and workers; it communicates management policies to workers and draws management's attention toward employee problems.",
+    "2. Issuing Instructions and Ensuring Execution: Controlling implies establishing harmony between actual and planned output. Supervision ensures that work execution is carried out according to targets.",
+    "3. Maintaining Discipline: Strict supervision and guidance by the supervisor inspire employees to work with greater discipline.",
+    "4. Under the guidance of the supervisor, workers follow the prescribed time schedule and direct plans along the correct path.",
+    "5. Feedback: Supervisors assist employees by working alongside them. Due to direct contact, they convey suggestions and complaints received from employees to management.",
+    "6. Enhancement of Motivation: A supervisor possessing good leadership skills can boost workers' morale. Supervisors inspire employees to work to the best of their abilities. Good relations between the supervisor and employees elevate the motivation level of employees.",
+    "7. Efficient Utilization of Resources: Various activities are monitored under the supervision of the supervisor. Under such conditions, optimal utilization of resources becomes possible."
    ]
   },
   {
    "type": "heading",
-   "text": "अभिप्रेरणा का अर्थ",
+   "text": "Meaning of Motivation",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अभिप्रेरणा का अर्थ उस प्रक्रिया से हैं जो इच्छित उद्देश्यों को पूरा करने हेतु लोगो को कार्य करने के लिए अभिप्रेरित करती है। अभिप्रेरणा लोगों की संतुष्टि की आवश्यकता पर निर्भर करती है। इसके द्वारा व्यक्तियों को उनकी जरूरतों का अनुभव इसलिए कराया जाता हैं की उन जरूरतों को पूरा करने के लिए वे कुछ कार्य करेंगे जो की संस्था के हित में होगा।"
+   "text": "Motivation refers to that process which inspires people to work to fulfill desired objectives. Motivation depends upon satisfying people's needs. Through this, individuals are made aware of their needs so that they perform work to fulfill those needs, which is in the interest of the organization."
   },
   {
    "type": "heading",
-   "text": "विशेषताएँ",
+   "text": "Characteristics",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. अभिप्रेरणा एक आंतरिक अनुभव हैहै:- सर्वप्रथम व्यक्ति के मस्तिष्क में कुछ आवश्यकताएँ जनम लेती हैं जिनका प्रभाव उसके व्यवहार पर पड़ता हैं और उनको पूरा करने के लिए व्यक्ति कुछ कार्य करने की सोचता है।",
-    "2. लक्ष्य निर्देशित व्यवहार:- यह व्यक्तियों को इस तरह से व्यवहार करने की प्रेरणा देता हैं जिससे वे अपने लक्ष्यों को प्राप्त कर सके।",
-    "3. सकारत्मक अथवा नकारात्मक:- सकारत्मक अभिप्रेरणा का आशय व्यक्तियों को बेहतर कार्य करने तथा कार्य को सराहने के लिए प्रोत्साहन देना होता है। नकारात्मक अभिप्रेरणा से व्यक्तियों को धमकी या दण्ड द्वारा कार्य पर बल दिया जाता है।",
-    "4. जटिल प्रक्रिया: यह एक कठिन प्रक्रिया हैं क्योंकि व्यक्तियों की आवश्यकताएँ भिन्न-भिन्न होती हैं तथा ये घटती- बढ़ती रहती है।",
-    "5. सतत् प्रक्रिया:- व्यक्ति आवश्यकताएँ असीमित होती हैं तथा सदैव बदलती रहती हैं। एक आवश्यकता को संतुष्ट होने पर दूसरी आवश्यकता उत्पन्न हो जाती हैं। इसलिए प्रबंध को अभिप्रेरणा कार्य सतत् रूप से करना होता है।"
+    "1. Motivation is an Internal Experience: First, certain needs arise in an individual's mind which influence their behavior, and the individual thinks of performing some work to fulfill them.",
+    "2. Goal-Directed Behavior: It inspires individuals to behave in a manner that enables them to achieve their goals.",
+    "3. Positive or Negative: Positive motivation implies encouraging individuals to perform better and appreciating their work. Negative motivation compels individuals to work through threats or punishments.",
+    "4. Complex Process: This is a difficult process because individuals' needs vary and keep fluctuating.",
+    "5. Continuous Process: Human needs are unlimited and constantly changing. When one need is satisfied, another need arises. Therefore, management must perform the motivation function continuously."
    ]
   },
   {
    "type": "heading",
-   "text": "अभिप्रेरणा का महत्त्व",
+   "text": "Importance of Motivation",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अभिप्रेरणा के महत्त्व को निमिन्लिखित लाभों से समझा जा सकता है।"
+   "text": "The importance of motivation can be understood from the following benefits:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. अभिप्रेरणा कर्मचारियों के निष्पादन स्तर में सुधार के साथ-साथ संगठन के सफल निष्पादन में सहायक है।",
-    "2. अभिप्रेरणा कर्मचारियों के नकारात्मक दृष्टिकोण को सकारात्मक दृष्टिकोण में बदलने में सहायक होता है।",
-    "3. अभिप्रेरणा कर्मचारियों के संस्था को छोड़कर जाने की दर को कम करती है।",
-    "4. अभिप्रेरणा संगठन में कर्मचारियों की अनुपस्थिति दर को कम करती है।",
-    "5. अभिप्रेरणा प्रबंध को नए परिवर्तनों को लागू करने में सहायता देती है।"
+    "1. Motivation helps in improving the performance level of employees as well as in the successful performance of the organization.",
+    "2. Motivation helps in converting the negative attitude of employees into a positive attitude.",
+    "3. Motivation reduces the employee labor turnover rate.",
+    "4. Motivation reduces the rate of employee absenteeism in the organization.",
+    "5. Motivation assists management in implementing new changes."
    ]
   },
   {
    "type": "heading",
-   "text": "मास्लो की विचारधारा- क्रम अभिप्रेरणा का सिदान्त",
+   "text": "Maslow's Need Hierarchy Theory of Motivation",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. लोगो का व्यवहार उनकी आवश्यकताओं से प्रभावित होता है।",
-    "2. लोगों की आवश्यकताएँ अनेक हैं और उनका क्रम निर्धारित किया जा सकता है।",
-    "3. संतुष्ट आवश्यकता से अभिप्रेरणा बंद हो जाती है।",
-    "4. लोग अपनी उच्च स्तरीय आवश्यकता पर तभी जाते हैं जब निम्न स्तरीय आवश्यकता संतुष्ट हो जाती है। मौदीक तथा गैर-मौदिक प्रोत्साहन: - प्रोत्साहन का अर्थ हैं वे सभी माप जो व्यक्तियों को अभिप्रेरित कर निष्पादन सुधारने में प्रयोग किए जाते है।"
+    "1. People's behavior is influenced by their needs.",
+    "2. People have multiple needs, and their hierarchy can be determined.",
+    "3. A satisfied need ceases to motivate.",
+    "4. People move to higher-level needs only when lower-level needs are satisfied. Monetary and Non-Monetary Incentives: Incentives refer to all measures used to motivate individuals and improve performance."
    ]
   },
   {
    "type": "heading",
-   "text": "मोद्रिक गैर मोद्रिक",
+   "text": "Monetary Non-Monetary",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जिनका मूल्याकंन मुद्रा के रूप में किया जा सके जिनका मुद्रा से कोई प्रत्यक्ष सम्बन्ध नही है |"
+   "text": "Those that can be measured in terms of money. Those that have no direct monetary relation."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. वेतन तथा भत्ता -वेतन महंगाई भता आदि",
-    "1. पद प्रतिष्टा-उच्च पद देना ताकि समाजिक व मान-समान आवश्कता पूरी हो |"
+    "1. Pay and Allowances: Basic pay, dearness allowance, etc.",
+    "1. Status: Providing a higher position to fulfill social and self-esteem needs."
    ]
   },
   {
    "type": "heading",
-   "text": "2.लाभ में भागीदारी-संस्था के लाभों में कर्मचारियों को",
+   "text": "2. Profit Sharing: Offering employees a share in the profits of the organization.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हिस्सा"
+   "text": "Share"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. संगठनिक वातावरण-अच्छा कार्य. वातावरण"
+    "2. Organizational Climate: Good working environment."
    ]
   },
   {
    "type": "text",
-   "text": "3.बोनस-वेतन के अतिरिक्त 3. जीवनवृति विकास के सुअवसर-कौशल में वृद्धि"
+   "text": "3. Bonus: Additional payment over salary. 3. Career Advancement Opportunities: Growth in skills."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. उत्पादकता सबंधित परिप्रमित- कार्य के अनुसार परिश्रमिक",
-    "4. पद संवर्धन-कार्य..._.. को और अधिक रुचिकर बनाना",
-    "5. अनुलाभ-कार भा, घर 5. कमचारय को मान-समान देने सबंधतकाय म",
-    "6. सहभागीदारी या स्टेंक- बाजार से कम कीमत पर अंश",
-    "6. पद सुरक्षा-स्थयी नौकरी",
-    "7. सेवा निवृति लाभ-पेंशन आदि 7. कर्मचारीयों की भागीदारी-निणय लेने में भागीदारी",
-    "8. कर्मचारीयो का सशक्तिकरण-ज्यादा स्वयातता व अधिकार देना"
+    "4. Productivity-linked Wage Incentives: Remuneration based on work output.",
+    "4. Job Enrichment: Making the job more interesting.",
+    "5. Perquisites: Car allowance, housing, etc. 5. Employee Recognition Programs.",
+    "6. Co-partnership / Stock Options: Shares offered at a price lower than market price.",
+    "6. Job Security: Permanent job.",
+    "7. Retirement Benefits: Pension, etc. 7. Employee Participation: Participation in decision-making.",
+    "8. Employee Empowerment: Granting greater autonomy and authority."
    ]
   },
   {
    "type": "text",
-   "text": "नेतृत्व नेतृत्व काम पर लोगो के व्यवहार को, संगठन के उद्देश्यों की प्राप्ति के लिए प्रभावित करने की प्रक्रिया है। सभी स्तरों पर प्रबंधक अपने अधीनस्थों का नेतृत्व करते है। नेतृत्व अपने अनुयायियों के साथ अच्छे सम्बन्धो को रखने की क्षमता को दशार्ता हैं तथा उन्हें संगठनात्मक उद्देश्यों की प्राप्ति हेतु योगदान करने के लिए प्रोत्साहित करता है।"
+   "text": "Leadership: Leadership is the process of influencing people's behavior at work to achieve organizational objectives. Managers at all levels lead their subordinates. Leadership demonstrates the ability to maintain good relations with followers and encourages them to contribute toward achieving organizational objectives."
   },
   {
    "type": "heading",
-   "text": "नेतृत्व की विशेषताएँँ",
+   "text": "Characteristics of Leadership",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "i. नेतृत्व किसी व्यक्ति की दूसरों को प्रभावित करने की योग्यता को दर्शाता है। ii. नेतृत्व, दूसरों के व्यवहार में परिवर्तन लाने का प्रयास करता है। iii. नेतृत्व नेता तथा अनुयायियों के मध्य उनको पारस्परिक संबंधों को दर्शाता है। iv. नेतृत्व संस्था के लक्ष्यों की प्राप्ति के लिए किया जाता है। v. नेतृत्व एक निरंतर चलने वाली क्रिया जाता है।"
+   "text": "i. Leadership indicates an individual's ability to influence others. ii. Leadership attempts to bring about changes in the behavior of others. iii. Leadership indicates interpersonal relations between the leader and followers. iv. Leadership is exercised for the achievement of organizational goals. v. Leadership is a continuous process."
   },
   {
    "type": "heading",
-   "text": "नेतृत्व की शैलियाँ",
+   "text": "Leadership Styles",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "नेतृत्व शैली से हमारा आशय नेता के सामान्य व्यवहार से है। व्यवहार का वह पैटर्न जो एक नेता के लिए समान्य रूप से प्रदर्शित करता हँ, नेतत्व की शैली कहलाता है। एक नेतृत्व शैली नेता के दर्शन व्यक्तिव, अनुभव एवं मूल्य प्रणाली का परिणाम है। यह अनुयायियों के प्रकार एवं संगठन के प्रचलित वातावरण पर भी निर्भर करती है।"
+   "text": "By leadership style, we mean a leader's general behavior. The pattern of behavior that a leader displays normally is called a leadership style. A leadership style is the result of the leader's philosophy, personality, experience, and value system. It also depends on the type of followers and the prevailing environment of the organization."
   },
   {
    "type": "heading",
-   "text": "समान्य रूप से नेतृत्व शैली तीन प्रकार की होती हैं",
+   "text": "Generally, leadership styles are of three types:",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निरंकुशवादी नेतृत्व",
-    "2. जनतांत्रिक या सहभागी नेतृत्व",
-    "3. अहस्क्षेप नेतृत्व"
+    "1. Autocratic Leadership",
+    "2. Democratic or Participative Leadership",
+    "3. Laissez-faire Leadership"
    ]
   },
   {
    "type": "heading",
-   "text": "1. निरंकुशवादी या सहभागी नेतृत्व",
+   "text": "1. Autocratic or Authoritarian Leadership",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "एक निरंकुश नेता आदेश देता है और इस बात पर देता है कि उन आदेशों को बिना किसी सुझाव या विरोध के माना जाए। वह बिना विचार-विमर्श किए, समूह के लिए नीतियाँ निर्धारित करता है। वह समूह को भविष्य की योजनाओं की जानकारी देने के स्थान पर उन्हें केवल उठाए जाने वाले अगले कदम बताता है। इस शैली के अंतर्गत सभी निर्णय लेने की शक्ति नेता के पास केंद्रीकृत होती है, जैसा की नीचे में प्रदर्शित है।"
+   "text": "An autocratic leader gives orders and insists that those orders be obeyed without any suggestions or opposition. They determine policies for the group without consultation. Instead of giving the group information about future plans, they tell them only the next step to be taken. Under this style, all decision-making power is centralized in the leader, as shown below."
   },
   {
    "type": "heading",
-   "text": "निरंकुशवाद नेतृत्व कब प्रयोग करना चाहिए?",
+   "text": "When should autocratic leadership be used?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "समूह से विचार-विमर्श के लिए पर्याप्त समय उपलब्ध न होने पर। जब नेता समूह का सबसे विदान हो।"
+   "text": "When sufficient time is not available for consultation with the group. When the leader is the most knowledgeable person in the group."
   },
   {
    "type": "heading",
-   "text": "2. जनतांत्रिक या लोकतान्त्रिक नेतृत्व",
+   "text": "2. Democratic or Participative Leadership",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "एक जनतांत्रिक नेता समूह से परामर्श के पश्चात ही आदेश देता हैं और समूह की स्वीकृति के बाद ही नीतियो को लागू करता है। ऐसा नेता बिना सुनिश्चित दीर्घकालीन योजना के अपने अधीनस्थों को कोई आदेश नहीं देता। जैसा की चित्र में प्रदर्शित है, ऐसा नेता समूह द्वारा लिए गये निर्णयों का समर्थन करता है। यह शैली कर्मचारियों को अपने कार्य के प्रति अभिप्रेरित करती है। इस शैली के प्रयोग से नेता और उसके अनुयायी, दोनों लाभान्वित होते है। यह शैली जहाँ एक तरफ अनुयायियों (अधीनस्थों) को टीम का हिस्सा बनने का अवसर देती है, वही दूसरी तरफ नेताओ (वरिष्ठों) को बेहतर निर्णय लेने में मदद करती है।"
+   "text": "A democratic leader gives orders after consultation with the group and implements policies only with the group's approval. Such a leader does not issue any orders to subordinates without a definite long-term plan. As shown in the figure, such a leader supports decisions taken by the group. This style motivates employees toward their work. Both the leader and their followers benefit from the use of this style. While this style gives followers (subordinates) an opportunity to become part of the team, it also helps leaders (superiors) make better decisions."
   },
   {
    "type": "heading",
-   "text": "जनतांत्रिक नेतृत्व शैली का प्रयोग कब करना चाहिए?",
+   "text": "When should democratic leadership style be used?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उन स्थितियों में जहाँ समूह के सदस्य कुशल हो और अपने ज्ञान को बाँटने के इच्छुक हो। जब योजना के निर्माण एवं क्रियान्वयन हेतु पर्याप्त समय उपलब्ध हो।"
+   "text": "In situations where group members are skilled and willing to share their knowledge. When sufficient time is available for plan formulation and execution."
   },
   {
    "type": "heading",
-   "text": "जनतांत्रिक नेतृत्व शैली का प्रयोग कब नहीं करना चाहिए?",
+   "text": "When should democratic leadership style not be used?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जब समूह के सदस्यों की भूमिकाएँ स्पष्ट न हो। जब समय की कमी हो।"
+   "text": "When the roles of group members are not clear. When there is a shortage of time."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "3. अहस्तक्षेप शैली इस नेतृत्व शैली के अंतर्गत नेता अपने अनुयायियों को पूरी स्वतंत्रता प्रदान करता है। ऐसा नेता शक्ति एवं अधिकारियों का प्रयोग कम करता है। समूह के सदस्य अपना कार्य अपने इच्छा एवं क्षमताओं के अनुसार करते हैं नेता का र्य बाह्य स्रोतों से सम्पर्क स्थापित करके सूचनाओंं को अधीनस्थों तक पहुँचाना एवं कार्य पूर्ण करने के आवश्यक संसाधन उपलब्ध करना होता है।"
+    "3. Laissez-faire Leadership: Under this leadership style, the leader gives complete freedom to followers. Such a leader makes minimal use of power and authority. Group members perform their work according to their own wishes and capabilities. The leader's role is to establish contact with external sources, convey information to subordinates, and provide necessary resources to complete the work."
    ]
   },
   {
    "type": "heading",
-   "text": "अहस्तक्षेप नेतृत्व शैली का प्रयोग कब करना चाहिए?",
+   "text": "When should laissez-faire leadership style be used?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अनुयायी अत्यधिक कुशल, अनुभवी एवं उच्च शिक्षा प्राप्त हों। अनुयायियोंको अपने कार्य में एवं कार्य को स्वयं सफलतापूर्वक करने में गर्व का अनुभव होता है। अनुयायी विश्वसनीय हो। स्टॉक विशेषज्ञों या सलाहकारों के रूप में बाहर के विशेषज्ञ की सहायता ली जा रही हो।"
+   "text": "When followers are highly skilled, experienced, and well-educated. When followers take pride in their work and in successfully executing tasks on their own. When followers are trustworthy. When outside experts are utilized as stock experts or advisors."
   },
   {
    "type": "heading",
-   "text": "अहस्तक्षेप नेतृत्व शैली का प्रयोग कब नहीं करना चाहिए?",
+   "text": "When should laissez-faire leadership style not be used?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "जब नेता की अनुपस्थिति में अनुयायी असुरक्षित महसूस करते हैं। जब नेता अपने अनुयायियो को नियमित प्रतिपुष्टि प्रदान करने में असक्षम हों।"
+   "text": "When followers feel insecure in the absence of the leader. When the leader is incapable of providing regular feedback to followers."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. संप्रेषण:- संप्रेषण एक ऐसी प्रक्रिया हैं जिसके अंतर्गत सन्देश को एक व्यक्ति से दूसरे व्यक्ति तक पहुँचाया जाता हैं ताकि वे पारस्परिक समझ बना सकें। प्रबंधक की निर्देशन क्षमता मुख्य रूप से प्रबंधक की संचार दक्षता पर निर्भर करती है। इसलिए संगठन सदैव प्रबंधको एवं कर्मचारियों की संचार दक्षता के विकास पर जोर देते है।",
-    "1. प्रेषक- जो अपने विचारो को प्राप्तकर्ता के पास भेजता है।",
-    "2. सन्देश- विचार, सुझाव, सूचना अदि।",
-    "3. एन्कोडिंग- यह सूचना को विचार चिन्हों जैसे शब्दों चित्रों आदि में बदलने की प्रक्रिया है।",
-    "4. माध्यम- कुटबद्ध सन्देश को प्राप्तकर्ता के पास भेजा जाता है।",
-    "5. डिकोडिंग- सन्देश प्राप्त करने के बाद प्राप्तकर्ता उसी तरह प्रेषक आशा करता है, सन्देश को समझने का प्रयास करता है।"
+    "4. Communication: Communication is a process through which messages are transmitted from one person to another so that they can establish mutual understanding. A manager's directing ability primarily depends on their communication competence. Therefore, organizations always emphasize developing the communication competence of managers and employees.",
+    "1. Sender: Who sends their ideas to the receiver.",
+    "2. Message: Ideas, suggestions, information, etc.",
+    "3. Encoding: This is the process of converting information into symbols such as words, pictures, etc.",
+    "4. Medium: The encoded message is transmitted to the receiver.",
+    "5. Decoding: After receiving the message, the receiver attempts to understand the message in the manner expected by the sender."
    ]
   },
   {
    "type": "text",
-   "text": "एनकोडिंग चिन्हों को प्रेक्षकों को भेजना की प्रक्रिया है।"
+   "text": "Encoding is the process of sending symbols to receivers."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "6. प्राप्तकर्ता- वह व्यक्ति जो प्रेक्षक के संप्रेषण को प्राप्त करता है।",
-    "7. प्रतिपुष्टि- प्राप्तकर्ता की सभी गतिविधियाँ सम्मिलित हैं जो यह संकेत करती हैं की उसने प्रेक्षक द्वारा भेजा गया सन्देश प्राप्त कर लिया है।",
-    "8. शोरगुल / ध्वनि- शोरगुल एक ऐसा तत्व हैं जो सूचना में बाधा डालता है।"
+    "6. Receiver: The person who receives the sender's communication.",
+    "7. Feedback: Includes all actions of the receiver indicating that they have received the message sent by the sender.",
+    "8. Noise: Noise is an element that creates interference in communication."
    ]
   },
   {
    "type": "heading",
-   "text": "संप्रेषण का महत्त्व",
+   "text": "Importance of Communication",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. समन्वय केके आधार केके रूप में काम करना:- सफलता प्राप्ति के लिए विभिन्न क्रियाओ में समन्वय आवश्यक है। इसके लिए सभी व्यक्तियों को इस बात को पूरी जानकारी होने चाहिए की उनकी क्रियाओ में कया सम्बंध हैं ऐसा केवल प्रभावपूर्ण संदेशवाहन द्वारा ही संभव है।",
-    "2. निर्णय लेने केके आधार केके रूप में काम करना:- निर्णय से सम्बंधित सूचनाओं को संदेशवाहन द्वारा ही प्राप्त किया जा सकता है।",
-    "3. प्रबंधकीय कुशलता को बढ़ाती हैहै:- निर्णय से सम्बंधित सूचनाओं को संदेशवाहन द्वारा ही प्राप्त किया जा सकता है।",
-    "4. सहयोग तथा औद्योगिक शांति को बढ़ावा:- संदेशवाहन के मध्यम से श्रमिक एवं प्रबंधक दोनों को अपनी-अपनी बात कहने का अवसर मिलता हैं जिससे औद्योगिक शांति एवं सहयोग को बढ़ावा मिलता है।",
-    "5. प्रभावशाली नेतृत्व की स्थापना:- प्रबंधक अपनी संदेशवाहन कला में सुधार करके एक कुशल नेता बन सकता हैं। लोगो को प्रभावित करते समय नेता को अच्छे संचार कौशल का उपयोग करना चाहिए।",
-    "6. संस्था को निर्बाध चलने में सहायता करती हैहै:- सभी संगठनिक अंत-क्रियाएँ सम्प्रेषण पर निर्भर करती है। अतः प्रभावी सम्प्रेषण व्यवस्था संस्था को निर्विहत चलने में सहायक सिद्ध होती है। औपचारिक संप्रेषण:- जब कार्यालय से सम्बंधित विचारो या सन्देश या सूचना का आदान-प्रदान पूर्व निर्धारित रास्ते से होता हैं तो इसे औपचारिक संप्रेषण कहते हैं। औपचारिक संप्रेषण का वर्गीकरण: -",
-    "1. लम्बवत्‌ संदेशवाहन- औपचारिक श्रृंखला के मध्यम से लम्बवत्‌ रूप में ऊपर की और व नीचे की और चलता है।",
-    "1. नीचे की और अथवा अधोमुखी संदेशवाहन- योजना, नीति, नियम",
-    "2. ऊपर की ओर अथवा ऊर्द्धमुखी संदेशवाहन-सुझाव, शिकायत",
-    "2. समतल संदेशवाहन:- औपचारिक श्रृंखला के माध्यम से समतल रूप में ही स्तर के दो व्यक्तियों के मध्य चलता है।"
+    "1. Acting as a Basis for Coordination: Coordination among various activities is essential for achieving success. For this, all individuals must have complete information about how their activities are related; this is possible only through effective communication.",
+    "2. Acting as a Basis for Decision-Making: Information related to decisions can be obtained only through communication.",
+    "3. Enhancing Managerial Efficiency: Information related to decisions is obtained through communication.",
+    "4. Promoting Cooperation and Industrial Peace: Through communication, both workers and management get an opportunity to express their views, which promotes industrial peace and cooperation.",
+    "5. Establishing Effective Leadership: A manager can become an efficient leader by improving their communication skills. While influencing people, a leader must use good communication skills.",
+    "6. Helping the Organization Run Smoothly: All organizational interactions depend on communication. Therefore, an effective communication system proves helpful in running the organization smoothly. Formal Communication: When the exchange of office-related ideas, messages, or information takes place through pre-determined channels, it is called formal communication. Classification of Formal Communication:",
+    "1. Vertical Communication: Flows vertically upward and downward through the formal chain.",
+    "1. Downward Communication: Plans, policies, rules",
+    "2. Upward Communication: Suggestions, grievances",
+    "2. Horizontal Communication: Flows horizontally among two persons at the same level through the formal chain."
    ]
   },
   {
    "type": "heading",
-   "text": "औपचारिक सम्प्रेषण केके लाभ",
+   "text": "Benefits of Formal Communication",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सूचनाओं का निश्चित रास्ते से प्रवाह",
-    "2. सूचनाओं के स्रोत की जानकारी में सुगमता।",
-    "3. उत्तरदायित्व निर्धारण में आसानी",
-    "4. नियंत्रण में सुगमता"
+    "1. Flow of information through fixed routes.",
+    "2. Ease in knowing the source of information.",
+    "3. Ease in determining responsibility.",
+    "4. Ease in control."
    ]
   },
   {
    "type": "heading",
-   "text": "औपचारिक सम्प्रेषण की सीमाऐ",
+   "text": "Limitations of Formal Communication",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. धीमी प्रक्रिया",
-    "2. व्यक्तिगत रूचि का अभाव",
-    "3. कार्य की अधिकता उअनौपचारिक संप्रेषण:- संचार की औपचारिक रेखाओं को अपनाए बिना किया जाने वाला संप्रेषण अनौपचारिक संप्रेषण होता है। अनौपचारिक संप्रेषण के अधीन सूचनाओं के प्रवाह की कोई निश्चित दिशा या मार्ग नहीं होता।"
+    "1. Slow process",
+    "2. Lack of personal interest",
+    "3. Heavy workload. Informal Communication: Communication taking place without following formal lines of communication is informal communication. Under informal communication, there is no fixed direction or route for the flow of information."
    ]
   },
   {
    "type": "heading",
-   "text": "अनौपचारिक संप्रेषण केके लाभ",
+   "text": "Benefits of Informal Communication",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. तीव्र संदेशवाहन सम्बन्धो में घनिष्ठता सामाजिक संतुष्टि औपचारिक संप्रेषण को प्रभावी बनाने में सहायक"
+    "1. Rapid communication, intimacy in relationships, social satisfaction, helpful in making formal communication effective."
    ]
   },
   {
    "type": "heading",
-   "text": "उअनौपचारिक संप्रेषण की सीमाए",
+   "text": "Limitations of Informal Communication",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. संदेशों की गलत प्रस्तुति",
-    "2. अफावाहों को बढ़ावा",
-    "3. असंगठित एवं अनियमित",
-    "4. महत्त्वपूर्ण सूचनाओं की गोपनीयता में कमी"
+    "1. Misrepresentation of messages",
+    "2. Promotion of rumors",
+    "3. Unorganized and irregular",
+    "4. Reduction in confidentiality of important information"
    ]
   },
   {
    "type": "heading",
-   "text": "औपचारिकक तथा अनौपचारिक संप्रेषण में अंतर",
+   "text": "Difference Between Formal and Informal Communication",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "क्रसं,.संसं. आधार औपचारिक अनौपचारिक"
+   "text": "S.No. Basis Formal Informal"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. आशय यह अधकार-दायिव पर आधारत है यह ययि के आपसी संबंधो पर आधारत है",
-    "2. वाहिका इसमे सेषणमागपूवनधरत होते है इसमसंेषण के मागनिधारत नही होते ये मानव सबंधो व भावनाओ से पनपते हैं |",
-    "3. गति इसमनिणय देरी से लये जाते है|इसम तुरंत व शीघ निणय होते है|",
-    "4. तियि से अययि तक बदल जाता है|"
+    "1. Meaning: Based on authority-responsibility relationships. Based on personal relationships among individuals.",
+    "2. Channel: Communication routes are pre-determined here. Communication routes are not fixed; they spring from human relations and emotions.",
+    "3. Speed: Decisions are taken slowly here. Immediate and quick decisions take place here.",
+    "4. Nature: It is rigid and cannot be easily modified."
    ]
   },
   {
    "type": "heading",
-   "text": "इसककृति कठोर होती है तथा इसमे सुधार",
+   "text": "Nature",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "नहीकिया जा सकता है |"
+   "text": "It cannot be easily modified."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "5. अभिव्यक्ति इसमें सन्देश लिखित रूप से व्यक्त किया जाता इसमें सन्देश मौखिक रूप से व्यक्त किया जाता है |"
+    "5. Expression: Message is expressed in written form. Message is expressed in oral form."
    ]
   },
   {
    "type": "heading",
-   "text": "है",
+   "text": "are",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रभावशाली सन्प्रेषण में बधाएँ",
+   "text": "Barriers to Effective Communication",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "भाषा संबंधी बाधाएँ",
-   "text": "शब्दों व भावों में सन्देश कूट लेखन व कूटवाचन समस्याओं तथा कठिनाइयों से जुड़ा है।",
+   "term": "Semantic Barriers",
+   "text": "Message encoding and decoding in words and feelings are associated with problems and difficulties.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "भाषा संबंधी मुख्य बाधाएँ निम्नलिखित है",
+   "text": "The main semantic barriers are as follows:",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. संदेशों की गलत व्याख्या-वांछित आशय प्रकट नहीं हो पाता।",
-    "2. भिन्न अर्थों वाले चिन्ह अथवा शब्दों के प्रयोग से सन्देश अर्थहीन हो जाता है।",
-    "3. त्रुटिपूर्ण अनुवाद अथवा रूपांतर से गलत सन्देश पहुँचता है।",
-    "4. अर्थहीन तकनीकी भाषा का प्रयोग अधीनस्थों को दुविधा में डाल देता है।",
-    "5. अस्पष्ट मान्यताओ को पीछे अलग-अलग मतलब निहित होते हैं जिससे अधीनस्थ दुविधा में आ जाते हैं। मनोवैज्ञानिक बाधाएँ:- मानसिक रूप से अशांत कोई भी पक्ष संदेशवाहन को सार्थक बनाने में रुकावट बन सकता है। मानसिक बाधाएँ इस प्रकार हैं।",
-    "1. समय से पूर्व मूल्यांकन गलत भी हो सकता है।",
-    "2. ध्यान की कमी के कारण सन्देश निष्प्रभावी हो जाता है।",
-    "3. प्रसारण द्वारा हानि तथा कमजोर ठहराव:- जब सन्देश कई लोगो के मध्य से होकर पहुँचता हैं तो प्राप्तकर्ता तक पहुँचते-पहुँचते संदेश का स्वरूप बिगड़ जाता हैं जिससे कम सटीक सूचना आगे बढ़ती है।",
-    "4. अविश्वास- इस प्रकार एक-दूसरे के सन्देश को उसके मूल भाव में नहीं समझ सकते।"
+    "1. Badly Expressed Message: Desired meaning fails to be conveyed.",
+    "2. Symbols or Words with Different Meanings make the message meaningless.",
+    "3. Faulty Translation or Transformation conveys a wrong message.",
+    "4. Use of meaningless technical jargon puts subordinates in confusion.",
+    "5. Unclarified Assumptions have different implications behind them, putting subordinates in confusion. Psychological Barriers: Any mentally disturbed party can act as an obstruction in making communication meaningful. Psychological barriers are as follows:",
+    "1. Premature Evaluation can also be wrong.",
+    "2. Lack of Attention renders the message ineffective.",
+    "3. Loss by Transmission and Poor Retention: When a message passes through several people, its form gets distorted by the time it reaches the receiver, leading to less accurate information being forwarded.",
+    "4. Distrust: Consequently, individuals cannot understand each other's message in its true spirit."
    ]
   },
   {
    "type": "heading",
-   "text": "संगठनात्मक बाधाएँं",
+   "text": "Organizational Barriers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "संगठनात्मक ढांचा कर्मचारियों के संदेशवाहन करने की योग्यता पर महत्त्वपूर्ण प्रभाव डालता है।"
+   "text": "Organizational structure has a significant impact on employees' ability to communicate."
   },
   {
    "type": "heading",
-   "text": "संगठनात्मक बाधाएँ के इस प्रकार है",
+   "text": "Organizational barriers are as follows:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. यदि संगठनात्मक नीतियाँ संचार के मुख्या प्रभाव का समर्थन नही करती हैं तो बाधा उत्पन्न हो सकती है।",
-    "2. नियम एवं अधिमियम- कठोर नियम एवं अधिनियम से लालफीताशाही, कार्य में विलम्ब हो सकता है।",
-    "3. पदवी / पद-अपने पद प्रति अधिक देने वाले प्रबन्धक, अपने अधीनस्थों को स्वतंत्र रूप से अपनी भावनाएँ नहीं करने देते।",
-    "4. संगठनात्मक ढाँचे की जटिलता-इससे विलंब एवं विदूषण होता है।"
+    "1. If organizational policies do not support the smooth flow of communication, barriers may arise.",
+    "2. Rules and Regulations: Rigid rules and regulations can lead to red-tapism and delays in work.",
+    "3. Status/Title: Managers giving excessive importance to their status do not allow subordinates to express their feelings freely.",
+    "4. Complexity in Organizational Structure: This causes delays and distortion."
    ]
   },
   {
    "type": "heading",
-   "text": "व्यक्तिगत बाधाएँ",
+   "text": "Personal Barriers",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अधिकारियों व अधीनस्थों के बीच की व्यक्तिगत बाधाएँ इस प्रकार है:-"
+   "text": "Personal barriers between superiors and subordinates are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. सत्ता के सामने चुनौती के भय के कारण उच्च अधिकारियों द्वारा निम्न अधिकारियों से सम्प्रेषण न करना।",
-    "2. अधिकारियों की अधीनस्थों के प्रति विश्वास की कमी।",
-    "3. सम्प्रेषण में अनिच्छा- यदि सूचना नकारात्मक है तो उसका प्रभाव उन पर ही पड़ेगा।",
-    "4. उपयुक्त प्रोत्साहन के अभाव के कारण अधीनस्थ संचार हेतु कदम नहीं उठाते।"
+    "1. Fear of challenge to authority causes superiors to refrain from communicating with lower-level officials.",
+    "2. Lack of confidence of superiors in subordinates.",
+    "3. Unwillingness to Communicate: If information is negative, its impact will fall upon them.",
+    "4. Due to lack of appropriate incentives, subordinates do not take initiatives for communication."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रभावी संप्रेषण केके लिए सुधार",
+   "text": "Measures for Effective Communication",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. संदेशवाहन से पहले विचारो अथवा लक्ष्यों को स्पष्ट करना।",
-    "2. प्राप्तकर्ता की आवश्यकताओं के अनुसार संप्रेषण।",
-    "3. संप्रेषण से पहले दूसरों से सलाह लेना।",
-    "4. सन्देश की भाषा शब्द व विषय वस्तु के प्रति जागरूक रहना।",
-    "5. प्राप्तकर्ता के लिए सहायक एवं मूल्यवान सन्देश प्रेषित करना।",
-    "6. उपयुक्त प्रतिपुष्टि सुनिश्चित करना-इससे संचार की सफलता को सुनिश्चित किया जा सकता है।",
-    "7. सन्देश की समानता- जब कभी पुराने संदेश के स्थान पर नया सन्देश भेजना हो तो इसमें परिवर्तन का वर्णन होना चाहिए।"
+    "1. Clarifying ideas or goals before communication.",
+    "2. Communicating according to the needs of the receiver.",
+    "3. Consulting others before communication.",
+    "4. Being aware of the language, words, and content of the message.",
+    "5. Conveying helpful and valuable messages for the receiver.",
+    "6. Ensuring proper feedback to guarantee the success of communication.",
+    "7. Consistency of Message: Whenever a new message is to be sent in place of an old one, changes should be explained."
    ]
   },
   {
@@ -551,19 +551,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "निर्देशन का अर्थ"
+     "label": "Meaning of Directing"
     },
     {
      "icon": "ic_2",
-     "label": "निर्देशन में निम"
+     "label": "Directing includes the following"
     },
     {
      "icon": "ic_3",
-     "label": "विशेषताएँ"
+     "label": "Characteristics"
     },
     {
      "icon": "ic_4",
-     "label": "पर्यवेक्षण"
+     "label": "Supervision"
     }
    ]
   }

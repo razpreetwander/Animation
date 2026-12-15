@@ -1,108 +1,108 @@
 {
- "title": "पाठ-17 वन हमारी जीवन रेखा",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 17 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-17 Forests: Our Lifeline",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 17 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "” हरे-भरे वन हमारे लिए उतने ही महत्वपूर्ण हैं, जितना हमारे फेफड़े हैं। अमेजन जंगल को पृथ्वी का फेफड़ा कहा जाता हैं।"
+   "text": "\"Lush green forests are as important to us as our lungs.\" The Amazon forest is called the lungs of the Earth."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "प्राकृतिक वनस्पति का वितरण:- वनस्पति की वृद्धि मुख्य रूप से तापमान और आर्द्रता पर निर्भर करती है",
-    "सदाहरित वन:- भारी वर्षा वाले क्षेत्रों में विशाल वृक्ष उग सकते हैं।",
-    "पर्णपाती वन:- आर्द्रता कम होती है और वृक्षों का आकार और उनकी सघनता कम हो जाती है।",
-    "घास स्थल:- सामान्य वर्षा वाले क्षेत्रों में छोटे आकार वाले वृक्ष और घास उगती है जिससे विश्व के घास स्थलों का निर्माण होता है।",
-    "वनस्पतिं:- बहुमूल्य संसाधन हैं। पौधे हमें इमारती लकड़ी देते हैं, ऑक्सीजन उतपन्न करते है, और फल , गोंद, कागज प्रदान करते है।",
-    "वनों के प्रकार: -"
+    "Distribution of Natural Vegetation: The growth of vegetation mainly depends on temperature and moisture.",
+    "Evergreen Forests: Huge trees can grow in areas of heavy rainfall.",
+    "Deciduous Forests: Moisture is lower, and the size of trees and their density decreases.",
+    "Grasslands: In areas of moderate rainfall, small-sized trees and grass grow, forming the grasslands of the world.",
+    "Vegetation: It is a valuable resource. Plants give us timber, produce oxygen, and provide fruits, gum, and paper.",
+    "Types of Forests:"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-17 वन हमारी जीवन रेखा",
+   "caption": "Chapter-17 Forests: Our Lifeline",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "1.शंकुधारी वन: उन हिमालय पर्वतीय क्षेत्रों में पाये जाते हैं।"
+   "text": "1. Coniferous Forests: Found in the Himalayan mountainous regions."
   },
   {
    "type": "text",
-   "text": "2.सदाबहार वन: पश्चिमी घाट पूर्वोत्तर भारत तथा अंडमान निकोबार द्वीप समूह में स्थित उच्च वर्षा क्षेत्रों में पाये जाते हैं।"
+   "text": "2. Evergreen Forests: Found in high rainfall areas located in the Western Ghats, North-East India, and the Andaman and Nicobar Islands."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. पर्णपाती वन: यह वन केवल उन्हीं क्षेत्रों में पाये जाते हैं जहां मध्यम स्तर की मौसमी वर्षा जो केवल कुछ ही महीनों तक होती है।",
-    "4. मैंग्रोव वन: नदियों के डेल्टा तथा तटों के किनारे उगते हैं। यह वृक्ष लवणयुक्‍त तथा शुद्ध जल सभी में वृद्धि करते हैं।"
+    "3. Deciduous Forests: These forests are found only in those areas where moderate seasonal rainfall occurs only for a few months.",
+    "4. Mangrove Forests: Grow along river deltas and coasts. These trees grow in both saline and fresh water."
    ]
   },
   {
    "type": "text",
-   "text": "5.भारत सरकार ने सन 1952 में वन संरक्षण नीति लागू किया वन्य प्राणी अधिनियम सन 1972 में लागू हुआ।"
+   "text": "5. The Government of India implemented the Forest Conservation Policy in 1952; the Wildlife Protection Act came into force in 1972."
   },
   {
    "type": "text",
-   "text": "राष्ट्रीय कृषि आयोग ने (सन 1976-1979) सामाजिक वानिकी को तीन भागों में बांटा है 1..फार्म वानिकी।"
+   "text": "The National Commission on Agriculture (1976-1979) divided social forestry into three parts: 1. Farm forestry."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. शहरी वानिकी।",
-    "3. ग्रामीण वानिकी।"
+    "2. Urban forestry.",
+    "3. Rural forestry."
    ]
   },
   {
    "type": "text",
-   "text": "देश का कुल वन आवरण 7,12,249 वर्ग किमी. है, जो देश के भौगोलिक क्षेत्र का 67% है। देश का वृक्ष आवरण 95,027 वर्ग किमी. है, जो भौगोलिक क्षेत्र का 2.89% है। भारतीय वन सर्वेक्षण विभाग’ का मुख्यालय उत्तराखंड के देहरादून में है जिसकी स्थापना जून 1981 में की गई।"
+   "text": "The total forest cover of the country is 7,12,249 sq km, which is 67% of the country's geographical area. The tree cover of the country is 95,027 sq km, which is 2.89% of the geographical area. The headquarters of the 'Forest Survey of India' is in Dehradun, Uttarakhand, which was established in June 1981."
   },
   {
    "type": "text",
-   "text": "15 वीं वन रिपोर्ट 2017 के आधार पर भारत के 24.39% क्षेत्रफल पर वन है। यह रिपोर्ट पर्यावरण, वन और जलवायु परिवर्तन मंत्रालय द्वारा निकाली जाती है।"
+   "text": "Based on the 15th Forest Report 2017, 24.39% of India's area is covered by forests. This report is released by the Ministry of Environment, Forest and Climate Change."
   },
   {
    "type": "def",
-   "term": "भारत में छ",
-   "text": "प्रकार के वन समूह हैं जैसे आर्द्र उष्णकटिंबंधीय वन, शुष्क उष्णकटिबंधीय, पर्वतीय उप-उष्णकटिंबंधीय, उप-अल्पाइन, उप शीतोष्ण तथा शीतोष्ण जिन्हें 16 मुख्य वन प्रकारों में उपविभाजित किया गया है।",
+   "term": "In India, six",
+   "text": "types of forest groups, such as Moist Tropical forests, Dry Tropical, Montane Sub-tropical, Sub-alpine, Sub-temperate and Temperate, which are subdivided into 16 main forest types.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पृथ्वी के 31% भूमि पर वन है और भारत में 24% भूमि पर वन हैं। वनों से हम प्रत्यक्ष एवं अप्रत्यक्ष रूप में"
+   "text": "Forests cover 31% of the Earth's land and 24% of India's land. From forests, we directly and indirectly"
   },
   {
    "type": "def",
-   "term": "अनेक लाभ प्राप्त करते हैं, जैसे",
-   "text": "प्रत्यक्ष लाभ स्वरूप हम वनों से इमारती काष्ठ, जलाऊ ईंधन, पशुओं के",
+   "term": "obtain many benefits, such as",
+   "text": "As direct benefits, we get timber, fuelwood, fodder for",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "लिए चारा, गोंद, लाख, फल, जड़ी",
-   "text": "बूटियाँ आदि प्राप्त करते हैं तो अप्रत्यक्ष रूप में वन वर्षा, बाढ़ की रोकथाम करते हैं, सुन्दर अभयारण्य एवं आकर्षक पर्यटक स्थल देते हैं।",
+   "term": "animals, gum, lac, fruits, and medicinal",
+   "text": "herbs, etc., while indirectly forests bring rainfall, prevent floods, and provide beautiful sanctuaries and attractive tourist spots.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "ह्यूमस",
-   "text": "एक गहरे रंग के पदार्थ में परिवर्तित कर देते हैं, जिसे ह्यूमस कहते हैं।",
+   "term": "Humus",
+   "text": "convert into a dark-coloured substance called humus.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अपघटक",
-   "text": "पादपों और जंतुओं के मृत शरीर को ह्यूमस में परिवर्तित करने वाले सूक्ष्म जीव, अपघटक कहलाते हैं। वन को हरे फेफड़े कहा जाता है। पादप ऑक्सीजन और कार्बन डाइऑक्साइड का संतुलन बनाते हैं। यदि वह नष्ट होंगे, तो वायु में कार्बन डाइऑक्साइड की मात्रा बढ़ेगी, जिससे पृथ्वी का ताप बढ़ेगा।",
+   "term": "Decomposers",
+   "text": "Microorganisms that convert dead bodies of plants and animals into humus are called decomposers. Forests are called green lungs. Plants maintain the balance of oxygen and carbon dioxide. If they are destroyed, the amount of carbon dioxide in the air will increase, which will raise the Earth's temperature.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "भारत में कुल क्षेत्रफल का लगभग 21% वन क्षेत्र है।"
+   "text": "About 21% of the total area in India is forest area."
   },
   {
    "type": "icons",
@@ -110,19 +110,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

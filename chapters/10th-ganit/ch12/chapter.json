@@ -1,39 +1,39 @@
 {
- "title": "पाठ 12. वृतों से सम्बंधित क्षेत्रफल",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 12. Areas Related to Circles",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 12.1",
+   "text": "Exercise 12.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. दो वृत्तों की त्रिज्या क्रमशः 19 cm और 9 cm हैं | उस वृत्त की त्रिज्या ज्ञात कीजिए जिसकी परिधि इन दोनों वृत्तों की परिधियों के योग के बराबर है |"
+   "text": "Q1. The radii of two circles are 19 cm and 9 cm respectively. Find the radius of the circle which has circumference equal to the sum of the circumferences of the two circles."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 12. वृतों से सम्बंधित क्षेत्रफल",
+   "caption": "Chapter 12. Areas Related to Circles",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल: पहले वृत्त की त्रिज्या R = 19 cm"
+   "text": "Solution: Radius of the first circle R = 19 cm"
   },
   {
    "type": "text",
-   "text": "दुसरे वृत्त की त्रिज्या r = 9 cm"
+   "text": "Radius of the second circle r = 9 cm"
   },
   {
    "type": "text",
-   "text": "नए वृत्त का परिमाप = पहले वृत्त का परिमाप + दुसरे वृत्त का परिमाप"
+   "text": "Circumference of the new circle = Circumference of the first circle + Circumference of the second circle"
   },
   {
    "type": "text",
-   "text": "नए वृत्त का परिमाप = 2πR1 + 2πr2"
+   "text": "Circumference of the new circle = 2πR1 + 2πr2"
   },
   {
    "type": "text",
@@ -57,23 +57,23 @@
   },
   {
    "type": "text",
-   "text": "Q2. दो वृत्तों की त्रिज्याएँ क्रमशः 8 cm और 6 cm हैं | उस वृत्त की त्रिज्या ज्ञात कीजिए जिसका क्षेत्रफल इन दोनों वृत्तों के क्षेत्रफलों के योग के बराबर है |"
+   "text": "Q2. The radii of two circles are 8 cm and 6 cm respectively. Find the radius of the circle having area equal to the sum of the areas of the two circles."
   },
   {
    "type": "text",
-   "text": "हल: पहले वृत्त की त्रिज्या R = 8 cm"
+   "text": "Solution: Radius of the first circle R = 8 cm"
   },
   {
    "type": "text",
-   "text": "दुसरे वृत्त की त्रिज्या r = 6 cm"
+   "text": "Radius of the second circle, r = 6 cm"
   },
   {
    "type": "text",
-   "text": "नए वृत्त का परिमाप = पहले वृत्त का परिमाप + दुसरे वृत्त का परिमाप"
+   "text": "Circumference of the new circle = Circumference of the first circle + Circumference of the second circle"
   },
   {
    "type": "text",
-   "text": "नए वृत्त का परिमाप = πR2 + πr2"
+   "text": "Area of the new circle = πR² + πr²"
   },
   {
    "type": "text",
@@ -97,22 +97,22 @@
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 12.3 एक तीरंदाजी लक्ष्य को दर्शाती है, जिसमें केंद्र से बाहर की ओर पाँच क्षेत्र GOLD, RED, BLUE, BLACK और WHITE चिन्हित हैं, जिनसे अंक अर्जित किए जा सकते हैं | GOLD अंक वाले क्षेत्र का व्यास 21 cm है तथा प्रत्येक अन्य पट्टी 10.5 cm चौड़ी है | अंक प्राप्त कराने वाले इन पाँचों क्षेत्रों में से प्रत्येक का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q3. Fig. 12.3 depicts an archery target marked with its five scoring regions from the centre outwards as GOLD, RED, BLUE, BLACK and WHITE. The diameter of the region representing GOLD score is 21 cm and each of the other bands is 10.5 cm wide. Find the area of each of the five scoring regions."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(ii) RED के लिए R = 21 cm और r = 21/2 cm"
+    "(ii) For RED, R = 21 cm and r = 21/2 cm"
    ]
   },
   {
    "type": "text",
-   "text": "RED का क्षेत्रफल = π(R² - r²) = (22/7)[21² - (21/2)²] = (22/7)[21² - 10.5²] = (22/7)(21 + 10.5)(21 - 10.5) [चूँकि a² - b² = (a + b)(a - b)]"
+   "text": "Area of RED = π(R² - r²) = (22/7)[21² - (21/2)²] = (22/7)[21² - 10.5²] = (22/7)(21 + 10.5)(21 - 10.5) [Since a² - b² = (a + b)(a - b)]"
   },
   {
    "type": "text",
@@ -122,12 +122,12 @@
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) BLUE के लिए R = 31.5 cm और r = 21 cm"
+    "(iii) For BLUE, R = 31.5 cm and r = 21 cm"
    ]
   },
   {
    "type": "text",
-   "text": "BLUE का क्षेत्रफल = π(R² - r²) = (22/7)[(31.5)² - (21)²] = (22/7)(31.5 + 21)(31.5 - 21) [चूँकि a² - b² = (a + b)(a - b)]"
+   "text": "Area of BLUE = π(R² - r²) = (22/7)[(31.5)² - (21)²] = (22/7)(31.5 + 21)(31.5 - 21) [Since a² - b² = (a + b)(a - b)]"
   },
   {
    "type": "text",
@@ -137,12 +137,12 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(iv) BLACK के लिए R = 42 cm और r = 31.5 cm"
+    "(iv) For BLACK, R = 42 cm and r = 31.5 cm"
    ]
   },
   {
    "type": "text",
-   "text": "BLACK का क्षेत्रफल = π(R² - r²) = (22/7)[(42)² - (31.5)²] = (22/7)(42 + 31.5)(42 - 31.5) [चूँकि a² - b² = (a + b)(a - b)]"
+   "text": "Area of BLACK = π(R² - r²) = (22/7)[(42)² - (31.5)²] = (22/7)(42 + 31.5)(42 - 31.5) [Since a² - b² = (a + b)(a - b)]"
   },
   {
    "type": "text",
@@ -150,185 +150,185 @@
   },
   {
    "type": "text",
-   "text": "Q4. किसी कार के प्रत्येक पहिये का व्यास 80 cm है | यदि यह कार 66 km प्रति घंटे की चाल से चाल रही है, तो 10 मिनट में प्रत्येक पहिया कितने चक्कर लगाती है?"
+   "text": "Q4. The wheels of a car are of diameter 80 cm each. How many complete revolutions does each wheel make in 10 minutes when the car is travelling at a speed of 66 km per hour?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "पहिये का व्यास = 80 cm"
+   "text": "Diameter of the wheel = 80 cm"
   },
   {
    "type": "text",
-   "text": "पहिये की त्रिज्या (r) = 40 cm"
+   "text": "Radius of the wheel (r) = 40 cm"
   },
   {
    "type": "text",
-   "text": "कार की चाल = 66 km प्रति घंटा"
+   "text": "Speed of the car = 66 km per hour"
   },
   {
    "type": "text",
-   "text": "= (66 × 1000)/60 m प्रति मिनट = 1100 m प्रति मिनट | 10 मिनट में तय दुरी = 1100 m × 10 = 11000 m"
+   "text": "= (66 × 1000)/60 m per minute = 1100 m per minute. Distance travelled in 10 minutes = 1100 m × 10 = 11000 m"
   },
   {
    "type": "text",
-   "text": "अब, एक चक्कर में तय दुरी = 2πr = 2 × (22/7) × 40 = 1760/7 cm या 1760/700 m"
+   "text": "Now, distance travelled in one revolution = 2πr = 2 × (22/7) × 40 = 1760/7 cm or 1760/700 m"
   },
   {
    "type": "text",
-   "text": "अतः 10 मिनट में चक्करों कि संख्या = (10 मिनट में तय दुरी) / (1 चक्कर में तय दुरी)"
+   "text": "Therefore, number of revolutions in 10 minutes = (Distance travelled in 10 minutes) / (Distance travelled in 1 revolution)"
   },
   {
    "type": "text",
-   "text": "Q5. निम्नलिखित में सही उत्तर चुनिए तथा अपने उत्तर का औचित्य दीजिए:"
+   "text": "Q5. Tick the correct answer in the following and justify your choice:"
   },
   {
    "type": "text",
-   "text": "यदि एक वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर है, तो उस वृत्त की त्रिज्या है:"
+   "text": "If the perimeter and the area of a circle are numerically equal, then the radius of the circle is:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(A) 2 मात्रक",
-    "(B) π मात्रक",
-    "(C) 4 मात्रक",
-    "(D) 7 मात्रक"
+    "(A) 2 units",
+    "(B) π units",
+    "(C) 4 units",
+    "(D) 7 units"
    ]
   },
   {
    "type": "text",
-   "text": "हल: वृत्त का परिमाप और क्षेत्रफल संख्यात्मक रूप से बराबर हैं -"
+   "text": "Solution: The perimeter and the area of the circle are numerically equal -"
   },
   {
    "type": "text",
-   "text": "इसलिए 2 π r = π r²"
+   "text": "Therefore, 2 π r = π r²"
   },
   {
    "type": "text",
-   "text": "या 2 = r [दोनों पक्षों का सरलीकरण करने पर ]"
+   "text": "or 2 = r [On simplifying both sides]"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "वृत्त की त्रिज्या 2 मात्रक है |",
+   "term": "Therefore,",
+   "text": "The radius of the circle is 2 units.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर: (A) 2 मात्रक"
+   "text": "Answer: (A) 2 units"
   },
   {
    "type": "text",
-   "text": "प्रश्नावली 12.2"
+   "text": "Exercise 12.2"
   },
   {
    "type": "text",
-   "text": "Q1. 6 cm त्रिज्या वाले एक वृत्त के एक त्रिज्यखंड का क्षेत्रफल ज्ञात कीजिए, जिसका कोण 60o है |"
+   "text": "Q1. Find the area of a sector of a circle with radius 6 cm if angle of the sector is 60°."
   },
   {
    "type": "text",
-   "text": "Q2. एक वृत्त, के चतुर्थांश का क्षेत्रफल ज्ञात कीजिए, जिसकी परिधि 22 cm है |"
+   "text": "Q2. Find the area of a quadrant of a circle whose circumference is 22 cm."
   },
   {
    "type": "text",
-   "text": "Q3. एक घड़ी की मिनट की सुई जिसकी लंबाई 14 cm है | इस सुई द्वारा 5 मिनट में रचित क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q3. The length of the minute hand of a clock is 14 cm. Find the area swept by the minute hand in 5 minutes."
   },
   {
    "type": "text",
-   "text": "Q4. 10 सेमी त्रिज्या वाले एक वृत्त की कोई जीवा केंद्र पर समकोण अंतरित करती है | निम्नलिखित के"
+   "text": "Q4. A chord of a circle of radius 10 cm subtends a right angle at the centre. Find the areas of the"
   },
   {
    "type": "heading",
-   "text": "क्षेत्रफल ज्ञात कीजिए",
+   "text": "following:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) संगत लघु वृत्तखंड (ii) संगत दीर्घ त्रिज्यखंड"
+    "(i) corresponding minor segment (ii) corresponding major sector"
    ]
   },
   {
    "type": "text",
-   "text": "Q5. त्रिज्या 21 cm वाले वृत्त का एक चाप केंद्र पर 60o का कोण अंतरित करता है | ज्ञात कीजिए:"
+   "text": "Q5. In a circle of radius 21 cm, an arc subtends an angle of 60° at the centre. Find:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) चाप की लंबाई",
-    "(ii) चाप दृवारा बनाए गए त्रिज्यखंड का क्षेत्रफल",
-    "(iii) संगत जीवा दूवारा बनाए गए वृत्तखंड का क्षेत्रफल"
+    "(i) the length of the arc",
+    "(ii) area of the sector formed by the arc",
+    "(iii) area of the segment formed by the corresponding chord"
    ]
   },
   {
    "type": "text",
-   "text": "Q6. 15 cm त्रिज्या वाले एक वृत्त की कोई जीवा केंद्र पर 60o का कोण अंतरित करती है | संगत लघु और दीर्घ वृत्तखंड़ों के क्षेत्रफल ज्ञात कीजिए"
+   "text": "Q6. A chord of a circle of radius 15 cm subtends an angle of 60° at the centre. Find the areas of the corresponding minor and major segments of the circle."
   },
   {
    "type": "text",
-   "text": "Q7. त्रिज्या 12 cm वाले एक वृत्त की कोई जीवा केंद्र पर 120o का कोण अंतरित करती है | संगत वृत्तखंड़ का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q7. A chord of a circle of radius 12 cm subtends an angle of 120° at the centre. Find the area of the corresponding segment of the circle."
   },
   {
    "type": "text",
-   "text": "Q8. 15 cm भुजा वाले एक वर्गाकार घास के मैदान के एक कोने पर लगे खूँटे से एक घोड़े को 5 m लंबी रस्सी से बाँध दिया गया है ( देखिए आकृति 12.11) | ज्ञात कीजिए:"
+   "text": "Q8. A horse is tied to a peg at one corner of a square shaped grass field of side 15 m by means of a 5 m long rope (see Fig. 12.11). Find:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) मैदान के उस भाग का क्षेत्रफल जहाँ घोडा चार सकता है |",
-    "(ii) चरे जा सकने वाले क्षेत्रफल में वृद्धि, यदि घोड़े को 5 m लंबी रस्सी के स्थान पर 10 m लंबी रस्सी से"
+    "(i) the area of that part of the field in which the horse can graze.",
+    "(ii) the increase in the grazing area if the rope were 10 m long instead of"
    ]
   },
   {
    "type": "text",
-   "text": "बाँध दिया जाए |"
+   "text": "5 m."
   },
   {
    "type": "text",
-   "text": "Q9. एक वृताकार ब्रुच (brooch) को चाँदी के तार से बनाया जाना है जिसका व्यास 35 mm है | तार को वृत्त के 5 व्यासों को बनाने में भी प्रयुक्त किया गया है जो उसे 10 बराबर त्रिज्यखंडों में विभाजित करता है"
+   "text": "Q9. A brooch is made with silver wire in the form of a circle with diameter 35 mm. The wire is also used in making 5 diameters which divide the circle into 10 equal sectors"
   },
   {
    "type": "heading",
-   "text": "जसाकि आकृति 12.12 में दर्शाया गया है | तो ज्ञात कीजिए",
+   "text": "as shown in Fig. 12.12. Find:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) कुल वांछित चाँदी के तार की लंबाई",
-    "(ii) ब्रूच के प्रत्येक त्रिज्यखंड का क्षेत्रफल"
+    "(i) the total length of the silver wire required.",
+    "(ii) the area of each sector of the brooch."
    ]
   },
   {
    "type": "text",
-   "text": "Q10. एक छतरी में आठ ताने हैं, जो बराबर दूरी पर लगे हुए हैं (देखिए आकृति 12.13 )| छतरी को 45 cm त्रिज्या वाला एक सपाट वृत्त मानते हुए, इसकी दो क्रमागत तानों के बीच का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q10. An umbrella has 8 ribs which are equally spaced (see Fig. 12.13). Assuming umbrella to be a flat circle of radius 45 cm, find the area between the two consecutive ribs of the umbrella."
   },
   {
    "type": "text",
-   "text": "Q11 किसी कार के दो वाइपर (wipers) हैं, परस्पर कभी आच्छादित नहीं होते हैं | प्रत्येक वाइपर की पट्टी की लंबाई 25 cm है और 115o के कोण तक घूम कर safi कर सकता है | 0व८घंओं की प्रत्येक बुहार के साथ जितना क्षेत्रफल साफ़ हो जाता है, वह ज्ञात कीजिए |"
+   "text": "Q11. A car has two wipers which do not overlap. Each wiper has a blade of length 25 cm sweeping through an angle of 115°. Find the total area cleaned at each sweep of the blades."
   },
   {
    "type": "text",
-   "text": "Q12. जहाजों को समुद्र में जलस्तर के नीचे स्थित चट्टानों की चेतावनी देने के लिए, एक लाइट हाउस (light house ) 80o कोण वाले एक त्रिज्यखंड में 16.5 km की दूरी तक लाल रंग का प्रकाश फैलाता है | समुद्र के उस भाग का क्षेत्रफल ज्ञात कीजिए जिसमें जहाजों को चेतावनी दी जा सके |"
+   "text": "Q12. To warn ships for underwater rocks, a lighthouse spreads a red coloured light over a sector of angle 80° to a distance of 16.5 km. Find the area of the sea over which the ships are warned."
   },
   {
    "type": "text",
-   "text": "Q13. एक गोल मेज़पोश पर छः समान डिज़ाइन बने हुए हैं जैसाकि आकृति 12.14 में दर्शाया गया है | यदि मेज़पोश की त्रिज्या 28 cm है, तो 0.35 रू. प्रति वर्ग सेंटीमीटर की दर से इन डिजाइनों को बनाने की लागत ज्ञात कीजिए |"
+   "text": "Q13. A round table cover has six equal designs as shown in Fig. 12.14. If the radius of the cover is 28 cm, find the cost of making the designs at the rate of ₹ 0.35 per cm²."
   },
   {
    "type": "text",
-   "text": "Q14. निम्नलिखित में सही उत्तर चुनिए:"
+   "text": "Q14. Tick the correct answer in the following:"
   },
   {
    "type": "text",
-   "text": "त्रिज्या R वाले के उस त्रिज्यखंड का क्षेत्रफल जिसका कोण po है, निम्नलिखित है:"
+   "text": "Area of a sector of angle p° of a circle with radius R is:"
   },
   {
    "type": "list",
@@ -342,125 +342,125 @@
   },
   {
    "type": "heading",
-   "text": "प्रश्नावलली 12.3",
+   "text": "Exercise 12.3",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "(जब तक अन्यथा न कहा जाए, π = 22/7 का प्रयोग कीजिए |)"
+   "text": "(Unless stated otherwise, use π = 22/7.)"
   },
   {
    "type": "text",
-   "text": "Q1. आकृति 12.19 मैं, छायांकित भाग का क्षेत्रफल ज्ञात कीजिए, यदि PQ = 24 cm, PR = 7 cm तथा O वृत्त का केंद्र है"
+   "text": "Q1. Find the area of the shaded region in Fig. 12.19, if PQ = 24 cm, PR = 7 cm and O is the centre of the circle."
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 12.20 में, छायांकित भाग का क्षेत्रफल ज्ञात कीजिए, यदि केंद्र O वाले दोनों सकेंद्रीय वृत्तों"
+   "text": "Q2. Find the area of the shaded region in Fig. 12.20, if radii of the two concentric circles with centre O"
   },
   {
    "type": "text",
-   "text": "की त्रिज्याएँ क्रमशः 7 cm और 14 cm हैं तथा angle AOC = 40o है |"
+   "text": "are 7 cm and 14 cm respectively and ∠AOC = 40°."
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 12.21 मैं छायांकित भाग का क्षेत्रफल ज्ञात कीजिए, यदि ABCD भुजा 14 cm का एक वर्ग तथा APD और BPC दो अर्धवृत्त हैं |"
+   "text": "Q3. Find the area of the shaded region in Fig. 12.21, if ABCD is a square of side 14 cm and APD and BPC are semicircles."
   },
   {
    "type": "text",
-   "text": "Q4. आकृति 12.22 में, छायांकित भाग का क्षेत्रफल ज्ञात कीजिए, जहाँ भुजा 12 cm वाले एक समबाहु त्रिभुज के शीर्ष O को केंद्र मान कर 6 सेमी त्रिज्या वाला एक वृत्तीय चाप खींचा गया है |"
+   "text": "Q4. Find the area of the shaded region in Fig. 12.22, where a circular arc of radius 6 cm has been drawn with vertex O of an equilateral triangle of side 12 cm as centre."
   },
   {
    "type": "text",
-   "text": "Q5. भुजा 4 cm वाले एक वर्ग के प्रत्येक कोने से 1 cm त्रिज्या वाले वृत्त का एक चतुर्थाश काटा गया है तथा बीच में 2 cm व्यास का एक वृत्त भी काटा गया है, जैसाकि आकृति 12.23 में दर्शाया गया है | वर्ग के शेष भाग का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q5. From each corner of a square of side 4 cm a quadrant of a circle of radius 1 cm is cut and also a circle of diameter 2 cm is cut as shown in Fig. 12.23. Find the area of the remaining portion of the square."
   },
   {
    "type": "text",
-   "text": "Q6. एक वृत्ताकार मेज़पोश, जिसकी त्रिज्या 32 cm है, में एक समबाहु त्रिभुज ABC छोड़ते हुए एक डिज़ाइन बना हुआ है, जैसाकि आकृति 12.24 में दिखाया गया है | इस छायांकित डिज़ाइन का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q6. In a circular table cover of radius 32 cm, a design is formed leaving an equilateral triangle ABC in the middle as shown in Fig. 12.24. Find the area of the design."
   },
   {
    "type": "text",
-   "text": "Q7. आकृति 12.25 मैं, ABCD भुजा 14 cm वाला एक वर्ग है | A,B,C और D को केंद्र मानकर, चार वृत्त इस प्रकार खींचे गए हैं कि प्रत्येक वृत्त तीन शेष वृत्तों में से दो वृत्तों को बाहय रूप से स्पर्श करता है | छायांकित भाग का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q7. In Fig. 12.25, ABCD is a square of side 14 cm. With centres A, B, C and D, four circles are drawn such that each circle touches externally two of the remaining three circles. Find the area of the shaded region."
   },
   {
    "type": "text",
-   "text": "Q8. आकृति 12.26 एक दौड़ने का पथ ( racing track) दर्शाती है, जिसके बाएँ और दाएँ सिरे अर्धवृत्ताकार हैं|"
+   "text": "Q8. Fig. 12.26 depicts a racing track whose left and right ends are semicircular."
   },
   {
    "type": "text",
-   "text": "दोनों आंतरिक समांतर रेखाखंड़ों के बीच की दूरी 60 m है तथा इनमें से प्रत्येक रेखाखंड 106 m लंबा है | यदि यह पथ 10 m चौड़ा है, तो ज्ञात कीजिए |"
+   "text": "The distance between the two inner parallel line segments is 60 m and they are each 106 m long. If the track is 10 m wide, find:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) पथ के आंतरिक किनारों के अनुदिश एक पूरा चक्कर लगाने में चली गई दूरी",
-    "(ii) पथ क्षेत्रफल"
+    "(i) the distance around the track along its inner edge",
+    "(ii) the area of the track"
    ]
   },
   {
    "type": "text",
-   "text": "Q9. आकृति 12.27 में, AB और CD केंद्र O वाले एक वृत्त के दो परस्पर लंब व्यास हैं तथा OD छोटे"
+   "text": "Q9. In Fig. 12.27, AB and CD are two diameters of a circle (with centre O) perpendicular to each other and OD is the"
   },
   {
    "type": "text",
-   "text": "वृत्त का व्यास है | यदि OA = 7 cm है, तो छायांकित भाग का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "diameter of the smaller circle. If OA = 7 cm, find the area of the shaded region."
   },
   {
    "type": "text",
-   "text": "Q10. एक समबाहु त्रिभुज ABC का क्षेत्रफल 17320.5 cm2 है | इस त्रिभुज के प्रत्येक शीर्ष को केंद्र मानकर त्रिभुज कीं भुजा के आधे के बराबर की त्रिज्या लेकर एक वृत्त खींचा जाता है ( देखिए आकृति"
+   "text": "Q10. The area of an equilateral triangle ABC is 17320.5 cm². With each vertex of the triangle as centre, a circle is drawn with radius equal to half the length of the side of the triangle (see Fig."
   },
   {
    "type": "heading",
-   "text": "12.28 )| छायांकित भाग का क्षेत्रफल ज्ञात कीजिए | (π = 3.14 )",
+   "text": "12.28). Find the area of the shaded region. (Use π = 3.14 and",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "√3 = 1.73205 ल्लीजिए |)"
+   "text": "√3 = 1.73205)"
   },
   {
    "type": "text",
-   "text": "Q11. एक वर्गाकार रुमाल पर, नौ वृत्ताकार डिज़ाइन बने हैं, जिनमें से प्रत्येक की त्रिज्या 7 cm है (देखिए आकृति 12.29) | रुमाल के शेष भाग का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q11. On a square handkerchief, nine circular designs each of radius 7 cm are made (see Fig. 12.29). Find the area of the remaining portion of the handkerchief."
   },
   {
    "type": "text",
-   "text": "Q12. आकृति 12.30 में, OACB केंद्र O और त्रिज्या 3.5 cm वाले एक वृत्त का चतुर्थाश है | यदि OD"
+   "text": "Q12. In Fig. 12.30, OACB is a quadrant of a circle with centre O and radius 3.5 cm. If OD"
   },
   {
    "type": "text",
-   "text": "= 2 cm है, तो निम्नलिखित के क्षेत्रफल ज्ञात कीजिए:"
+   "text": "= 2 cm, find the area of the"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) चतुर्थाश OACB",
-    "(ii) छायांकित भाग |"
+    "(i) quadrant OACB,",
+    "(ii) shaded region."
    ]
   },
   {
    "type": "text",
-   "text": "Q13. आकृति 12.31 में, एक चतुर्थाश ओप्ब्क्के अन्तर्गत एक वर्ग OACB बना हुआ है | यदि OA = 20"
+   "text": "Q13. In Fig. 12.31, a square OACB is inscribed in a quadrant OPBQ. If OA = 20"
   },
   {
    "type": "text",
-   "text": "cm है, तो छायांकित भाग का क्षेत्रफल ज्ञात कीजिए | (π = 3.14 लीजिए |)"
+   "text": "cm, find the area of the shaded region. (Use π = 3.14.)"
   },
   {
    "type": "text",
-   "text": "Q14. AB और CD केंद्र O तथा त्रिज्याओं 21 cm और 7 cm वाले दो सकेंद्रीय वृत्तों के क्रमशः दो चाप हैं"
+   "text": "Q14. AB and CD are respectively arcs of two concentric circles of radii 21 cm and 7 cm and centre O"
   },
   {
    "type": "text",
-   "text": "(देखिए आकृति 12.32) | यदि angle AOB = 30o है, तो छायांकित भाग का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "(see Fig. 12.32). If ∠AOB = 30°, find the area of the shaded region."
   },
   {
    "type": "text",
-   "text": "Q15. आकृति 12.33 में, ABC त्रिज्या 14 cm वाले एक वृत्त का चतुर्थाश है तथा BC को व्यास मान कर एक अर्धवृत्त खींचा गया है | छायांकित भाग का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q15. In Fig. 12.33, ABC is a quadrant of a circle of radius 14 cm and a semicircle is drawn with BC as diameter. Find the area of the shaded region."
   },
   {
    "type": "text",
-   "text": "Q16. आकृति 12.34 में, छायांकित डिज़ाइन का क्षेत्रफल ज्ञात कीजिए, जो 8 cm त्रिज्याओं वाले वृत्तों के चतुर्थाशों के बीच उभयनिष्ठ है |"
+   "text": "Q16. Calculate the area of the designed region in Fig. 12.34 common between the two quadrants of circles of radius 8 cm each."
   },
   {
    "type": "icons",
@@ -468,19 +468,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 12.1"
+     "label": "Exercise 12.1"
     },
     {
      "icon": "ic_2",
-     "label": "क्षेत्रफल ज्ञात "
+     "label": "Find the area"
     },
     {
      "icon": "ic_3",
-     "label": "जसाकि आकृति 12.1"
+     "label": "as shown in Fig. 12.1"
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावलली 12.3"
+     "label": "Exercise 12.3"
     }
    ]
   }

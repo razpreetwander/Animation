@@ -1,142 +1,142 @@
 {
- "title": "आनुवंशिकी",
+ "title": "Genetics",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अध्ययन है आनुवंशिकता/वंशागति विभिन्नता/विविधता विभिन्न लक्षणों का पूर्ण विश्वसनीयता यह जनक और संतति के लक्षणों की असमानता के साथ वंशागत होना। की अवस्था है।"
+   "text": "It is the study of Heredity / Inheritance and Variation / Diversity. Heredity: The transmission of characters from parents to offspring with full fidelity. Variation: The state of dissimilarity in the traits of parents and offspring."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "आनुवंशिकी",
+   "caption": "Genetics",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "(Somatic) शारीरिक कोशिका विभिन्नता (Gametic) जनन कोशिका विभिन्नता Variation Variation"
+   "text": "Somatic Variation and Gametic Variation"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "यह शारीरिकी कोशिका में आती है।",
-    "ये अगली पीढ़ी में स्थानान्तरित नहीं होते",
-    "जैव विकास में सहायक नहीं है।",
-    "इन्हें उपार्जित लक्षण भी कहा जाता है।"
+    "It occurs in somatic cells.",
+    "These are not transferred to the next generation.",
+    "Does not help in biological evolution.",
+    "These are also called acquired traits."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : कानों में छेद करना, कुत्तों में पूँछ काटना"
+   "text": "Example: Piercing of ears, cutting the tail in dogs."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "यह जनन कोशिका में आती है।",
-    "यह अगली पीढ़ी में स्थानान्तरित होते हैं।",
-    "जैव विकास में सहायक हैं।",
-    "इन्हें आनुवंशिक लक्षण भी कहा जाता है।"
+    "It occurs in germ cells.",
+    "These are transferred to the next generation.",
+    "Helps in biological evolution.",
+    "These are also called inherited traits."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : मानव के बालों का रंग, मानव शरीर की लम्बाई"
+   "text": "Example: Human hair colour, human height."
   },
   {
    "type": "heading",
-   "text": "जनन के दौरान विभिन्नताओं का संचयन",
+   "text": "Accumulation of Variation During Reproduction",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "विभिन्नताएँ जनन द्वारा परिलक्षित होती हैं चाहे जन्तु अलैंगिक जनन (Asexual Reproduction) लैंगिक जनन (Sexual Reproduction) ↓ ↓"
+   "text": "Variations are reflected through reproduction whether the organism undergoes Asexual Reproduction or Sexual Reproduction ↓ ↓"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "विभिन्नताएँ कम होंगी",
-    "विविधता अपेक्षाकृत अधिक होगी",
-    "डी-एन-ए- प्रतिकृति के समय न्यून त्रुटियों • क्रास संकरण के द्वारा, गुणसूत्र क्रोमोसोम के कारण उत्पन्न होती हैं। के विसंयोजन द्वारा, म्यूटेशन (उत्परिवर्तन) के द्वारा।"
+    "Variations will be few",
+    "Diversity will be relatively high",
+    "Arises due to small inaccuracies in DNA copying • Arises through cross-breeding, segregation of chromosomes, and mutation."
    ]
   },
   {
    "type": "heading",
-   "text": "विभिन्नता के लाभ",
+   "text": "Advantages of Variation",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) प्रकृति की विविधता के आधार पर विभिन्नता जीवों को विभिन्न प्रकार के लाभ हो सकते हैं। उदाहरण-ऊष्णता को सहन करने की छमता वाले जीवपणुओं को अधिक गर्मी से बचने की संभावना अधिक होती है।",
-    "(ii) पर्यावरण कारकों द्वारा उत्तम परिवर्त का चयन जैव विकास प्रक्रम का आधार बनाता है।",
-    "स्वतंत्र (Free earlabe) एवं जुड़े कर्णपालि (Attached ear lobe) मानव समष्टि में पाए जाने वाले दो परिवर्त हैं।"
+    "(i) Depending on the nature of variations, different individuals would have different kinds of advantages. Example—Bacteria that can withstand heat will survive better in a heat wave.",
+    "(ii) Selection of variants by environmental factors forms the basis for evolutionary processes.",
+    "Free earlobe and attached earlobe are two variants found in human populations."
    ]
   },
   {
    "type": "heading",
-   "text": "मेंडल का योगदान",
+   "text": "Mendel's Contribution",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "मेंडल ने वंशागति के कुछ मुख्य नियम प्रस्तुत किए। मेंडल को आनुवंशिकी के जनक के नाम से जाना जाता है। मेंडल ने मटर के पौधे के विपर्यासी (7 विकल्पी) लक्षणों का अध्ययन किया जो स्थूल रूप से दिखाई देते हैं।"
+   "text": "Mendel gave the main rules for inheritance of traits. Mendel is known as the Father of Genetics. Mendel studied seven pairs of contrasting (alternative) characters of pea plants that were clearly visible."
   },
   {
    "type": "heading",
-   "text": "लक्षण",
+   "text": "Character",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रभावी विशेषक अप्रभावी विशेषक बीज का आकार गोल झुर्रीदार बीज का रंग पीला हरा फूल का रंग बैंगनी सफेद फली का आकार फूली हुई सिकुड़ी हुई"
+   "text": "Dominant trait Recessive trait Seed shape Round Wrinkled Seed colour Yellow Green Flower colour Violet White Pod shape Full Constricted"
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "फली का रंग हरा पीला पुष्प की स्थिति अक्षीय अंत्य पुष्प की स्थिति लंबा बौना चित्र—मेंडल द्वारा अध्ययन किए गए मटर के पौधे के विपर्यास विशेषकों के सात जोड़े।"
+   "text": "Pod colour Green Yellow Flower position Axial Terminal Plant height Tall Dwarf Figure—Seven pairs of contrasting traits in pea plants studied by Mendel."
   },
   {
    "type": "heading",
-   "text": "मेंडल द्वारा मटर के पौधे का चयन",
+   "text": "Selection of Pea Plant by Mendel",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "मेंडल ने मटर के पौधे का चयन निम्नलिखित गुणों के कारण किया—"
+   "text": "Mendel selected the pea plant due to the following characteristics:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) मटर के पौधों में विपर्यासी विकल्पी लक्षण स्थूल रूप से दिखाई देते हैं।",
-    "(ii) इनका जीवन काल छोटा होता है।",
-    "(iii) सामान्यतः स्वपरागण होता है परन्तु कृत्रिम तरीके से परपरागण भी कराया जा सकता है।",
-    "(iv) एक ही पीढ़ी में अनेक बीज बनाता है।"
+    "(i) Pea plants have clearly visible contrasting alternative traits.",
+    "(ii) They have a short life span.",
+    "(iii) Normally self-pollination occurs, but cross-pollination can also be done artificially.",
+    "(iv) Produces many seeds in a single generation."
    ]
   },
   {
    "type": "heading",
-   "text": "मेंडल द्वारा अध्ययन किए गए मटर के पौधे के 7 विपर्यास विशेषक",
+   "text": "7 Contrasting Traits of Pea Plant Studied by Mendel",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "क्र- सं- लक्षण विपर्यास विशेषक"
+   "text": "S. No. Character Contrasting Traits"
   },
   {
    "type": "list",
@@ -147,12 +147,12 @@
   },
   {
    "type": "heading",
-   "text": "तने की ऊँचाई",
+   "text": "Stem height",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "लंबा/बौना"
+   "text": "Tall / Dwarf"
   },
   {
    "type": "list",
@@ -163,12 +163,12 @@
   },
   {
    "type": "heading",
-   "text": "फूल का रंग",
+   "text": "Flower colour",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "बैंगनी/सफेद"
+   "text": "Violet / White"
   },
   {
    "type": "list",
@@ -179,12 +179,12 @@
   },
   {
    "type": "heading",
-   "text": "फूल की स्थिति",
+   "text": "Flower position",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अक्षीय/सत्य"
+   "text": "Axial / Terminal"
   },
   {
    "type": "list",
@@ -195,12 +195,12 @@
   },
   {
    "type": "heading",
-   "text": "फली का आकार",
+   "text": "Pod shape",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "फूला/सिकुड़ा"
+   "text": "Full / Constricted"
   },
   {
    "type": "list",
@@ -211,12 +211,12 @@
   },
   {
    "type": "heading",
-   "text": "फली का रंग",
+   "text": "Pod colour",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "हरा/पीला"
+   "text": "Green / Yellow"
   },
   {
    "type": "list",
@@ -227,12 +227,12 @@
   },
   {
    "type": "heading",
-   "text": "बीज का आकार",
+   "text": "Seed shape",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "गोल/मुर्झया"
+   "text": "Round / Wrinkled"
   },
   {
    "type": "list",
@@ -243,76 +243,76 @@
   },
   {
    "type": "heading",
-   "text": "बीज का रंग",
+   "text": "Seed colour",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पीला/हरा"
+   "text": "Yellow / Green"
   },
   {
    "type": "heading",
-   "text": "I. एकल संकरण (मोनोहाइब्रिड)",
+   "text": "I. Monohybrid Cross",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मटर के दो पौधों के एक जोड़ी विकल्पी लक्षणों के मध्य क्रास संकरण को एकल संकर क्रास कहा जाता है।"
+   "text": "A cross between two pea plants involving one pair of contrasting traits is called a monohybrid cross."
   },
   {
    "type": "text",
-   "text": "उदाहरण—लंबे पौधे तथा बौने पौधे के मध्य संकरण"
+   "text": "Example—Cross between a tall plant and a dwarf plant."
   },
   {
    "type": "heading",
-   "text": "एकल संकरण Monohybrid Cross",
+   "text": "Monohybrid Cross",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "अवलोकन",
+   "text": "Observations",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) प्रथम संतति F₁ पीढ़ी में सभी पौधे लंबे थे।",
-    "(2) F₂ पीढ़ी में 3/4 लंबे पौधे वे 1/4 बौने पौधे थे",
-    "(3) जीनोटाइप F₂ – 3 : 1 (3 लंबे पौधे : 1 बौना पौधा) जीनोटाइप F₃ – 1 : 2 : 1 TT, Tt, tt का संयोजन 1: 2 : 1 अनुपात में प्राप्त होता है।"
+    "(1) In the first-generation F₁ progeny, all plants were tall.",
+    "(2) In the F₂ progeny, 3/4 were tall plants and 1/4 were dwarf plants.",
+    "(3) Phenotype F₂ – 3 : 1 (3 tall plants : 1 dwarf plant). Genotype F₂ – 1 : 2 : 1 (TT, Tt, tt combination is obtained in the ratio 1 : 2 : 1)."
    ]
   },
   {
    "type": "heading",
-   "text": "निष्कर्ष",
+   "text": "Conclusions",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. TT व Tt दोनों लंबे पौधे हैं, यद्यपि tt बौना पौधा है।",
-    "2. T की एक प्रति पौधों को लंबा बनाने के लिए पर्याप्त है। जबकि बौनेपन के लिए t की दोनों प्रतियाँ tt होनी चाहिए।",
-    "3. T जैसे लक्षण प्रभावी लक्षण कहलाते हैं, t जैसे लक्षण अप्रभावी लक्षण कहलाते हैं।"
+    "1. Both TT and Tt are tall plants, while only tt is a dwarf plant.",
+    "2. A single copy of 'T' is enough to make the plant tall, while both copies have to be 't' for the plant to be short.",
+    "3. Traits like 'T' are called dominant traits, while those that behave like 't' are called recessive traits."
    ]
   },
   {
    "type": "heading",
-   "text": "II द्वि-संकरण द्वि/विकल्पीय संकरण (Dihybrid Cross)",
+   "text": "II. Dihybrid Cross",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मटर के दो पौधों के दो जोड़ी विकल्पी लक्षणों के मध्य क्रास चित्र—द्विसंकर क्रॉस के परिणाम जिनमें जनक दो जोड़े विपरीत विशेषकों में भिन्न थे जैसे बीच का रंग और बीच की आकृति।"
+   "text": "A cross between two pea plants involving two pairs of contrasting traits. Figure—Results of a dihybrid cross where parents differed in two pairs of contrasting traits, namely seed colour and seed shape."
   },
   {
    "type": "text",
-   "text": "F₂ गोल, पीले बीज"
+   "text": "F₂ Round, yellow seeds"
   },
   {
    "type": "heading",
@@ -321,7 +321,7 @@
   },
   {
    "type": "text",
-   "text": "गोल, हरे बीज"
+   "text": "Round, green seeds"
   },
   {
    "type": "heading",
@@ -330,8 +330,8 @@
   },
   {
    "type": "def",
-   "term": "झुर्रीदार, पीले बीज",
-   "text": "झुर्रीदार, हरे बीज",
+   "term": "Wrinkled, yellow seeds",
+   "text": "Wrinkled, green seeds",
    "color": "red"
   },
   {
@@ -341,323 +341,323 @@
   },
   {
    "type": "text",
-   "text": "इस प्रकार से दो अलग अलग (बीजों की आकृति एवं रंग) को स्वतंत्र वंशानुगति होती है। लक्षण अपने आपको किस प्रकार व्यक्त करते हैं।"
+   "text": "Thus, two separate traits (shape and colour of seeds) are independently inherited. How do these traits get expressed?"
   },
   {
    "type": "heading",
-   "text": "कोशिका के डी-एन-ए",
+   "text": "Cellular DNA",
    "color": "green"
   },
   {
    "type": "text",
-   "text": " जीन (डी-एन-ए- की रचनात्मक एवं क्रियात्मक इकाई)  सूचना स्रोत  प्रोटीन संश्लेषण प्रोटीन विभिन्न लक्षणों की अभिव्यक्ति को नियंत्रित करती है। (इंजाइम व हॉर्मोन) जीन T (प्रभावी लक्षण) → इंजाइम का दक्षता से → पर्याप्त मात्र में → लंबे पौधे कार्य करना हॉर्मोन बनाना जीन t (अप्रभावी लक्षण) → इंजाइम का कम दक्षता → अपर्याप्त मात्र में → बौने पौधे से कार्य करना हॉर्मोन बनाना"
+   "text": "↓ Gene (structural and functional unit of DNA) ↓ Information source ↓ Protein synthesis Proteins control the expression of various traits (enzymes and hormones). Gene T (Dominant trait) → Enzyme works efficiently → Produces sufficient hormone → Tall plants Gene t (Recessive trait) → Enzyme works less efficiently → Produces insufficient hormone → Dwarf plants"
   },
   {
    "type": "heading",
-   "text": "लिंग निर्धारण",
+   "text": "Sex Determination",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लिंग निर्धारण के लिए उत्तरदायी कारण कुछ प्राणियों में लिंग निर्धारण अंडे कुछ प्राणियों जैसे कि मानव में लिंग निर्धारण के ऊष्मायन ताप पर निर्भर करता है लिंग सूत्र पर निर्भर करता है। XX (मादा)"
+   "text": "Factors responsible for sex determination: In some animals, sex determination relies on the temperature at which fertilised eggs are kept. In some animals such as human beings, sex determination depends on sex chromosomes: XX (female)"
   },
   {
    "type": "text",
-   "text": "उदाहरण : घोंघा तथा XY (नर)"
+   "text": "Example: Snails and XY (male)"
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "मानव में लिंग निर्धारण",
+   "text": "Sex Determination in Human Beings",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "आधे बच्चे लड़के एवं आधे लड़की हो सकते हैं। सभी बच्चे चाहे वह लड़का हो अथवा लड़की अपनी माता से X गुणसूत्र प्राप्त करते हैं। अतः बच्चों का लिंग निर्धारण इस बात पर निर्भर करता है कि उन्हें अपने पिता से किस प्रकार का गुणसूत्र प्राप्त हुआ है। जिस बच्चे को अपने पिता से X गुणसूत्र वंशानुगत हुआ है वह लड़की एवं जिसे पिता से Y गुणसूत्र वंशागत होता है, वह लड़का होता है।"
+   "text": "Half the children will be boys and half will be girls. All children will inherit an X chromosome from their mother regardless of whether they are boys or girls. Thus, the sex of the children will be determined by what they inherit from their father. A child who inherits an X chromosome from her father will be a girl, and one who inherits a Y chromosome from him will be a boy."
   },
   {
    "type": "heading",
-   "text": "जैव विकास",
+   "text": "Evolution",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "विकास—वह निरन्तर धीमी गति से होने वाला प्रक्रम जो हजारों करोड़ों वर्ष पूर्व जीवों में शुरू हुआ जिससे नई स्पीशीज का उद्भव हुआ।"
+   "text": "Evolution—A continuous slow process that began in organisms millions of years ago, leading to the emergence of new species."
   },
   {
    "type": "heading",
-   "text": "स्थिति—I",
+   "text": "Situation—I",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "लाल भंृगों का समूह ↓ जनन के द्वारा रंग में परिवर्तन सभी भंृग लाल एक भंृग हरा केवल एक हरा जनन ↓ ↓ कौवों द्वारा लाल भंृग संतति भंृग हरा का लक्षण ↓ ↓ भृंगों की संख्या में कमी हरे भंृगों का झड़ियों से मेल, कौवों द्वारा भक्षण में कमी ↓ हरे भृंगों की संख्या में बढ़ोत्तरी निष्कर्ष—हरे भृंगों को प्राकृतिक चयन का फायदा हुआ क्योंकि वे हरी झड़ियों में दृश्य नहीं थे। यह प्राकृतिक चयन कौओं द्वारा किया गया। प्राकृतिक चयन भंृग समष्टि में अनुकूल दर्शा रहा है जिससे समष्टि पर्यावरण में और अच्छी तरह से रह सके।"
+   "text": "Group of red beetles ↓ Colour variation arises during reproduction All beetles red One beetle green Only one green Reproduction ↓ ↓ Crows eat red beetles Green colour passed to progeny ↓ ↓ Reduction in number of beetles Green beetles blend with green bushes, less eaten by crows ↓ Increase in number of green beetles Conclusion—Green beetles got the survival advantage of natural selection as they were not visible in green bushes. This natural selection was exerted by crows. Natural selection is directing evolution in the beetle population, making it fit better in its environment."
   },
   {
    "type": "heading",
-   "text": "स्थिति—II",
+   "text": "Situation—II",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लाल भंृगों का समूह ↓ जनन द्वारा रंग में परिवर्तन ↓ ↓ सभी भंृग लाल एक नीला भंृग (केवल एक नीला) ↓ जनन ↓ जनन नीले भंृगों की संख्या में बढ़ोत्तरी लाल भंृगों की संख्या में बढ़ोत्तरी ↓ कौए लाल तथा नीले भृंगों को पहचान कर खा जाते हैं ↓ भंृगों की संख्या में कमी आती है (लाल भंृग, नीले से अधिक) ↓ अचानक हाथी आता है, भंृगों सहित झड़ी को रौंद देता है ↓ संयोग से नीले भंृग बच जाते हैं। निष्कर्ष—रंग परिवर्तन से अस्तित्व के लिए कोई लाभ नहीं मिला। यह संयोग ही था कि दुर्घटना के कारण एक रंग की भंृग समष्टि बच गई जिससे समष्टि का स्वरूप बदल गया। अतः छोटी समष्टि में दुर्घटनाएँ किसी जीन की आवृत्ति को प्रभावित कर सकती हैं जबकि उनका उत्तरजीविता हेतु कोई लाभ न हो।"
+   "text": "Group of red beetles ↓ Colour variation during reproduction ↓ ↓ All beetles red One blue beetle (only one blue) ↓ Reproduction ↓ Reproduction Number of blue beetles increases Number of red beetles increases ↓ Crows can see both red and blue beetles and eat them ↓ Number of beetles decreases (red beetles more than blue) ↓ Suddenly an elephant comes by and stamps on the bushes where the beetles live ↓ By chance, the blue beetles survive Conclusion—The colour variation gave no survival advantage. It was simply a matter of chance that due to an accident a beetle population of one colour survived, changing the common characteristic of the population. Thus, accidents in small populations can change the frequency of some genes in a population, even if they give no survival advantage."
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "स्थिति—III लाल भंृगों का समूह ↓ भृंगों के आवास (झड़ियों) पादप रोग लग जाता है ↓ भृंगों के औसत भार में अल्प पोषित की वजह से कमी ↓ भृंगों की संख्या में निरन्तर गिरावट ↓ पौधों का रोग समाप्त हो जाता है ↓ भंृगों की संख्या तथा भार में फिर से वृद्धि निष्कर्ष—भंृगों की जनसंख्या में कोई आनुवंशिक परिवर्तन नहीं आता। जनसंख्या में प्रभाव कुछ समय के लिए पर्यावरण के कारण आया था।"
+   "text": "Situation—III Group of red beetles ↓ Bushes (habitat of beetles) suffer from a plant disease ↓ Average weight of beetles decreases due to poor nourishment ↓ Continuous decline in beetle population ↓ Plant disease is eliminated ↓ Number and weight of beetles increase again Conclusion—No genetic change occurs in the beetle population. The effect on the population was temporary due to environmental factors."
   },
   {
    "type": "heading",
-   "text": "उपार्जित एवं आनुवंशिक लक्षण",
+   "text": "Acquired and Inherited Traits",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उपार्जित लक्षण"
+   "text": "Acquired Traits"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. ये लक्षण जीवों द्वारा अपने जीवन में प्राप्त किये जाते हैं।",
-    "2. ये जनन कोशिकाओं के डी-एन-ए-",
-    "(DNA) में कोई अंतर नहीं लाते व अगली पीढ़ी को वंशानुगत/स्थानान्तरित नहीं होते।",
-    "3. जैव विकास में सहायक नहीं है।"
+    "1. These traits are acquired by organisms during their lifetime.",
+    "2. They do not bring any change in the DNA",
+    "of the germ cells and are not inherited/transferred to the next generation.",
+    "3. Do not help in biological evolution."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : अल्प पोषित भंृग के धार में कमी।"
+   "text": "Example: Reduction in weight of undernourished beetles."
   },
   {
    "type": "heading",
-   "text": "जाति उद्भव किस प्रकार होता है ?",
+   "text": "How does Speciation take place?",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. जीन प्रवाह —उन दो समष्टियों के बीच होता है जो पूरी तरह से अलग नहीं हो पाती है किंतु आंशिक रूप से अलग-अलग हैं।"
+    "1. Gene flow—Occurs between two populations that are partly, but not completely separated."
    ]
   },
   {
    "type": "heading",
-   "text": "आनुवंशिक लक्षण",
+   "text": "Inherited Traits",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. ये लक्षण जीवों की वंशानुगत प्राप्त होते हैं।",
-    "2. ये जनन कोशिकाओं में घटित होते हैं तथा अगली पीढ़ी में स्थानान्तरित होते हैं।",
-    "3. जैव विकास में सहायक है।"
+    "1. These traits are inherited by organisms from their parents.",
+    "2. These occur in the germ cells and are transferred to the next generation.",
+    "3. Help in biological evolution."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण : मानव के आँखों व बालों के रंग।"
+   "text": "Example: Eye and hair colour in humans."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. आनुवंशिक विचलन—किसी एक समष्टि की उत्तरोत्तर पीढ़ियों में जींस की बारंबरता से अचानक परिवर्तन का उत्पन होना।",
-    "3. प्राकृतिक चुनाव—वह प्रक्रम जिसमें प्रकृति उन जीवों का चुनाव कर बढ़ावा देती है जो बेहतर अनुकूलन करते हैं।",
-    "4. भौगोलिक पृथक्करण—जनसंख्या में नदी, पहाड़ आदि के कारण आता है। इससे दो उपसमष्टि के मध्य अंतर्जनन नहीं हो पाता।"
+    "2. Genetic drift—Sudden change in the frequency of genes in successive generations of a population.",
+    "3. Natural selection—The process by which nature selects and promotes those organisms that are better adapted.",
+    "4. Geographical isolation—Caused in a population by rivers, mountains, etc. Due to this, interbreeding cannot take place between two subpopulations."
    ]
   },
   {
    "type": "heading",
-   "text": "आनुवंशिक विचलन",
+   "text": "Genetic Drift",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "समष्टि Z उपसमष्टि Z₁ भौगोलिक रूप से उपसमष्टि Z₂ विलग नदी, पहाड़ इत्यादि"
+   "text": "Population Z Subpopulation Z₁ Geographically Subpopulation Z₂ isolated by river, mountain, etc."
   },
   {
    "type": "text",
-   "text": "उत्तरोत्तर पीढ़ियाँ ↓ विभिन्न परिवर्तनों का संग्रहरण उपसमष्टि Z₁ और उपसमष्टि Z₂ ↓ आनुवंशिक विचलन (Genetic drift) ↓ प्राकृतिक विचलन (Natural Selection) ↓ उपसमष्टि Z₁ और उपसमष्टि Z₂ अंतर्जनन में असमर्थ नयी स्पीशीज 1 नयी स्पीशीज 2 आनुवंशिक विचलन का कारण"
+   "text": "Successive generations ↓ Accumulation of different variations Subpopulation Z₁ and Subpopulation Z₂ ↓ Genetic drift ↓ Natural selection ↓ Subpopulation Z₁ and Subpopulation Z₂ unable to interbreed New Species 1 New Species 2 Causes of Genetic Drift"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. यदि DNA में परिवर्तन पर्याप्त है",
-    "2. गुणसूत्रें की संख्या में परिवर्तन"
+    "1. If the change in DNA is severe enough.",
+    "2. Change in the number of chromosomes."
    ]
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "विकासीय संबंध योजना",
+   "text": "Tracing Evolutionary Relationships",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. समजात अभिलक्षण—विभिन्न जीवों में यह अभिलक्षण जिनकी आधारभूत संरचना लगभग एक समान होती है। यद्यपि विभिन्न जीवों में उनके कार्य भिन्न-भिन्न होते हैं। उदाहरण—पक्षियों, सरीसृप, जल-स्थलचर, स्तनधारियों के पदों की आधारभूत संरचना एक समान है, किन्तु यह विभिन्न कशेरूकी जीवों में भिन्न-भिन्न कार्य के लिए होते हैं। समजात अंग यह प्रदर्शित करते हैं कि इन अंगों की मूल उत्पत्ति एक ही प्रकार के पूर्वजों से हुई है व जैव विकास का प्रमाण देते हैं।",
-    "2. समरूप अभिलक्षण—वह अभिलक्षण जिनकी संरचना व संघटकों में अंतर होता है, सभी की उत्पत्ति भी समान नहीं होती किन्तु कार्य समान होता है। उदाहरण—पक्षी के अग्रपाद एवं चमगादड़ के अग्रपाद। समरूप अंग यह प्रदर्शित करते हैं कि जन्तुओं के अंग जो समान कार्य करते हैं, अलग-अलग पूर्वजों से विकसित हुए हैं।",
-    "3. जीवाश्म—जीव के परिरक्षित अवशेष जीवाश्म कहलाते हैं। उदाहरण-जैसे कोई मृत कीट गर्म मिट्टी में सूख कर कठोर हो जाए। उदाहरण— आमोनाइट - जीवाश्म-अकशेरूकी"
+    "1. Homologous characteristics—Characteristics in different organisms that have a similar basic structure, even though they perform different functions in different organisms. Example—The basic structure of the limbs of birds, reptiles, amphibians, and mammals is similar, though they have been modified to perform different functions in various vertebrates. Homologous organs show that these organs originated from a common ancestor and provide evidence for evolution.",
+    "2. Analogous characteristics—Characteristics that have different structures and components, and different origins, but perform the same function. Example—Wings of a bird and wings of a bat. Analogous organs show that organs performing similar functions in different animals evolved from different ancestors.",
+    "3. Fossils—The preserved traces of living organisms are called fossils. Example—A dead insect getting trapped in hot mud and drying to become hard. Examples— Ammonite - Fossil-invertebrate"
    ]
   },
   {
    "type": "text",
-   "text": "ट्राइलोबाइट - जीवाश्म-अकशेरूकी नाइटिया - जीवाश्म-मछली राजोसौरस - जीवाश्म-डाइनोसॉर कपाल"
+   "text": "Trilobite - Fossil-invertebrate Knightia - Fossil-fish Rajasaurus - Fossil-dinosaur skull"
   },
   {
    "type": "heading",
-   "text": "जीवाश्म कितने पुराने हैं",
+   "text": "How old are fossils?",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. खुदाई करने पर पृथ्वी की सतह के निकट वाले जीवाश्म गहरे स्तर पर पाए गए जीवाश्मों की अपेक्षा अधिक नए होते हैं।",
-    "2. फॉसिल डेटिंग—जिसमें जीवाश्म में पाए जाने वाले किसी एक तत्व के विभिन्न समस्थानिकों का अनुपात के आधार पर जीवाश्म का समय निर्धारण किया जाता है।"
+    "1. On digging into the earth, fossils found closer to the surface are more recent than the fossils found in deeper layers.",
+    "2. Fossil dating—Detecting the ratios of different isotopes of the same element in the fossil material to determine the age of the fossil."
    ]
   },
   {
    "type": "heading",
-   "text": "विकास एवं वर्गीकरण",
+   "text": "Evolution and Classification",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विकास एवं वगीकरण दोनों आपस में जुड़े हैं।"
+   "text": "Evolution and classification are interlinked."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. जीवों का वर्गीकरण उनके विकास के संबंधों का प्रतिबिंब है।",
-    "2. दो स्पीशीज के मध्य जितने अधिक अभिलक्षण समान होंगे उनका संबंध भी उतना ही निकट का होगा।",
-    "3. जितनी अधिक समानताएँ उनमें होंगी उनका उद्भव भी निकट अतीत में समान पूर्वजों से हुआ होगा।",
-    "4. जीवों के मध्य समानताएँ हमें उन जीवों को एक समूह में रखने और उनके अध्ययन का अवसर प्रदान करती हैं।"
+    "1. Classification of species is in fact a reflection of their evolutionary relationship.",
+    "2. The more characteristics two species have in common, the more closely they are related.",
+    "3. The more closely they are related, the more recently they will have had a common ancestor.",
+    "4. Similarities among organisms allow us to group them together and study their characteristics."
    ]
   },
   {
    "type": "heading",
-   "text": "विकास के चरण",
+   "text": "Evolution by Stages",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "विकास क्रमिक रूप से अनेक पीढ़ियों में हुआ।"
+   "text": "Evolution occurred gradually over many generations."
   },
   {
    "type": "heading",
-   "text": "I. योग्यता को लाभ",
+   "text": "I. Fitness Advantage",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "आँख का विकास—जटिल अंगों का विकास डी-एन-ए- में मात्र एक परिवर्तन द्वारा संभव नहीं है, ये क्रमिक रूप से अनेक पीढ़ियों में होता है।"
+   "text": "Evolution of Eye—Complex organs cannot be generated by a single DNA change; they are created bit-by-bit over generations."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "प्लैनेरिया में अति सरल आँख होती है।",
-    "कीटों में जटिल आँख होती है।",
-    "मानव में द्विनेत्री आँख होती है।"
+    "Planaria has very simple eyes.",
+    "Insects have compound eyes.",
+    "Humans have binocular eyes."
    ]
   },
   {
    "type": "heading",
-   "text": "II. गुणता के लाभ",
+   "text": "II. Functional Advantage",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "पंखों का विकास",
-   "text": "पंख (पर)—ठंडे मौसम में ऊष्मारोधन के लिए विकसित हुए थे, कालांतर में उड़ने के लिए भी उपयोगी हो गए।",
+   "term": "Evolution of Feathers",
+   "text": "Feathers—Initially evolved for providing insulation in cold weather; later, they became useful for flight.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उदाहरण—डाइनोसॉर के पंख थे, पर पंखों से उड़ने में समर्थ नहीं थे। पक्षियों ने परों को उड़ने के लिए अपनाया।"
+   "text": "Example—Dinosaurs had feathers, although they could not fly using the feathers. Birds seem to have later adapted the feathers to flight."
   },
   {
    "type": "heading",
-   "text": "कृत्रिम चयन",
+   "text": "Artificial Selection",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बहुत अधिक भिन्न दिखने वाली संरचनाएं एक समान परिकल्प में विकसित हो सकती है। दो हजार वर्ष पूर्व मनुष्य जंगली गोभी को एक खाद्य पौधे के रूप में उगाता था तथा उसने चयन द्वारा इससे विभिन्न सब्जियाँ विकसित की। इसे कृत्रिम चयन कहते हैं।"
+   "text": "Very dissimilar looking structures may evolve from a common ancestral design. More than two thousand years ago, humans cultivated wild cabbage as a food plant and generated different vegetables from it by selection. This is called artificial selection."
   },
   {
    "type": "heading",
-   "text": "चित्र - जंगली गोभी का विकास",
+   "text": "Figure - Evolution of wild cabbage",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकता एवं जैव विकास",
+   "text": "Heredity and Evolution",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "आण्विक जातिवृत—(i) यह इस विचार पर निर्भर करता है कि जनन के दौरान डी-एन-ए- में होने वाले परिवर्तन विकास की आधारभूत घटना है। (ii) दूरस्थ संबंधी जीवों के डी-एन-ए- में विभिन्नताएँ अधिक संख्या में संचित होंगी।"
+   "text": "Molecular Phylogeny—(i) It is based on the idea that changes in DNA during reproduction are the basic events in evolution. (ii) Organisms which are more distantly related will accumulate a greater number of differences in their DNA."
   },
   {
    "type": "heading",
-   "text": "मानव विकास",
+   "text": "Human Evolution",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "मानव विकास के अध्ययन के मुख्य साधन उत्खनन समय निर्धारण डी-एन-ए- अनुक्रम का निर्धारण जीवाश्म अध्ययन मानव (प्राचीनतम) सदस्य अफ्रीका मूल में खोजा गया फिलीपींस इंडोनेशिया पश्चिमी एशिया मध्य आॉस्ट्रेलिया के द्वीपों एशिया विभिन्न समूह कभी आगे व पीछे गए ↓ समूह कई बार परस्पर विलग हो गए ↓ कभी अलग होकर विभिन्न दिशाओं में आगे बढ़े ↓ कुछ वापिस आकर परस्पर मिल गए"
+   "text": "Main tools for studying human evolution: Excavating, time-dating, determining DNA sequences, studying fossils. Earliest members of the human species have been traced back to Africa, moving to the Philippines, Indonesia, West Asia, Central Asia, and islands of Australia. Different groups moved forwards and backwards ↓ Groups separated from each other several times ↓ Sometimes separated to move in different directions ↓ Some returned to mix with each other"
   },
   {
    "type": "heading",
-   "text": "आनुवंशिकी परिभाषाएँ",
+   "text": "Definitions in Genetics",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. जीन—मेंडल ने जीन को ‘कारक’ अथवा ‘फैक्टर’ कहा। जीन आनुवंशिकता की इकाई है।",
-    "2. युग्म विकल्पी (अलील)—विकल्पी विपरीत लक्षणों के संकेतक जोड़े को युग्म विकल्पी"
+    "1. Gene—Mendel called a gene a 'factor'. A gene is the unit of heredity.",
+    "2. Allele—A pair of alternative forms of a gene representing contrasting traits is called an allele."
    ]
   },
   {
    "type": "text",
-   "text": "(अलील) कहा जाता है। ये एक ही जीन के थोड़ा सा भिन्न रूप होते हैं।"
+   "text": "These are slightly different forms of the same gene."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. विषमयुग्मजी (हैटरोजाइगस)—वे जीव जिनमें विपरीत विशेषकों के अलील होते हैं। Tt.",
-    "4. समयुग्मजी (होमोजाइगस)—वे जीव जिनमें समान विशेषकों के अलील होते हैं। जैसे—TT, tt.",
-    "5. प्रभाविता (डोमिनेंस)—वह जीन जो F₁ पीढ़ी में प्रकट होता है।",
-    "6. अप्रभावी (रेसिसिव)—वह जीन जो प्रभावी जीन के समक्ष प्रकट नहीं होता।",
-    "7. जीनी प्ररूप (जीनोटाइप)—जीव का जीन वे आधार पर प्रारूप; जैसे—TT या tt.",
-    "8. दृश्य प्ररूप (फीनोटाइप)—जीव का बाहरी दृश्य के आधार पर प्ररूप; जैसे—लंबे पौधे, बौने पौधे।",
-    "9. सूक्ष्म विकास—छोटे क्षेत्र में होने वाला विकास। उदाहरण—भंृगों (beetles) के शरीर के रंग में परिवर्तन।",
-    "10. स्पीशीज—जनसंख्या में समान जीवों का समूह जो आपस में निषेचन कर, उत्पादक जीव बनाता है।",
-    "11. गुणसूत्र—धागे जैसी संरचनाएँ जो कोशिका के केन्द्र में पाई जाती हैं, जिसमें कोशिका की आनुवंशिक सूचना होती है।",
-    "12. डी-एन-ए-—डी आक्सी-राइबोज न्यूक्लिक अम्ल, यह गुणसूत्र में उपस्थित होता है।"
+    "3. Heterozygous—Organisms that carry alleles for contrasting traits, e.g., Tt.",
+    "4. Homozygous—Organisms that carry alleles for identical traits, e.g., TT, tt.",
+    "5. Dominance—The gene that expresses itself in the F₁ generation.",
+    "6. Recessive—The gene that does not express itself in the presence of a dominant gene.",
+    "7. Genotype—The genetic constitution of an organism, e.g., TT or tt.",
+    "8. Phenotype—The observable physical appearance of an organism, e.g., tall plants, dwarf plants.",
+    "9. Microevolution—Evolution occurring on a small scale. Example—Change in body colour of beetles.",
+    "10. Species—A group of similar organisms in a population capable of interbreeding to produce fertile offspring.",
+    "11. Chromosome—Thread-like structures found in the nucleus of a cell that carry the genetic information of the cell.",
+    "12. DNA—Deoxyribo Nucleic Acid; it is present in chromosomes."
    ]
   },
   {
@@ -666,19 +666,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "आनुवंशिकता एवं ज"
+     "label": "Heredity and Evolution"
     },
     {
      "icon": "ic_2",
-     "label": "जनन के दौरान विभ"
+     "label": "Accumulation of Variation During Reproduction"
     },
     {
      "icon": "ic_3",
-     "label": "विभिन्नता के लाभ"
+     "label": "Advantages of Variation"
     },
     {
      "icon": "ic_4",
-     "label": "मेंडल का योगदान"
+     "label": "Mendel's Contribution"
     }
    ]
   }

@@ -1,90 +1,90 @@
 {
- "title": "पाठ-13 गति एवं समय",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-13 Motion and Time",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "गति:- समय के साथ किसी वस्तु की स्थिति में परिवर्तन को गति कहते हैं। प्रथ् वी का सूर्य के चारो ओर परिक्रमा करने की गति",
-    "वर्तुल गति, आवर्ती गति, घूर्णन गति तीन प्रकार की गतियाँ है।",
-    "चाल:- किसी वस्तु द्वारा एकांक समय में तय की गई दूरी को उसकी चाल कहते हैं। चाल से हमें पता चलता है कि कौन तेज चल रहा है।"
+    "Motion: The change in position of an object with time is called motion. Motion of the Earth revolving around the Sun.",
+    "Circular motion, periodic motion, and rotational motion are three types of motion.",
+    "Speed: The distance covered by an object in unit time is called its speed. Speed tells us who is moving faster."
    ]
   },
   {
    "type": "heading",
-   "text": "कुल तय की गई दूरी",
+   "text": "Total distance covered",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-13 गति एवं समय",
+   "caption": "Chapter-13 Motion and Time",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "चाल = ————————- कुल लिया गया समय"
+   "text": "Speed = ————————- Total time taken"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "समय की माप:- बहुत ही घटनाएँ, निश्चित अंतरालों के पश्चात स्वयं दोहराती हैं।",
-    "सूर्योदय – एक दिन",
-    "\"अमावस्या – एक महीना",
-    "\"पृथ्वी की परिक्रमा – एक वर्ष",
-    "०घड़ियों में आवर्ती गति का उपयोग किया जाता है।",
-    "सरल लोलक:- एक सिरा दृढ़ आधार से बंधा हो और दुसरे सिरे पर यदि एक बिंदु द्रव्यमान को लटका दिया जाए तो इस प्रकार की व्यवस्था को सरल लोलक कहते है।",
-    "लोलक:- किसी खूंटी से लटके ऐसे भार को लोलक कहते हैं यदि कोई पिंड आवर्त गति करते हुए एक निश्चित पथ पर किसी निश्चित बिंदु के सापेक्ष इधर-उधर गति दोलन गति कहते हैं।",
-    "आवर्तकाल:- सरल लोलक एक दोलन पूरा करने में जितना समय लगाता है।",
-    "प्रचीन काल:- संसार के विभिन्‍न भागों में समय मापन के लिए बहुत-सी युक्तियों का उपयोग किया जाता था। घूपघड़ी, रेत-घड़ी, जल-घड़ी आदि। जंतरमंतर, नई दिल्‍ली में धूपघड़ी है।",
-    "चाल मापना:- किसी वस्तु द्वारा एकांक समय में तय की गई दूरी को चाल कहते हैं। चालमापी:- मीटर के कोने में km/h लिखा होता है।",
-    "पाथमापी:- वाहन द्वारा तय की गई दूरी को मापता है।",
-    "दूरी-समय:– किसी पिण्ड द्वारा तय की गई कुल दूरी तथा उस दूरी को तय करने में लगे कुल समय के अनुपात को उस पिंण्ड की औसत चाल कहते हैं।",
-    "चाल:- किसी व्यक्ति/यातायात/यातायात के साधन द्वारा इकाई समय में चली गई दूरी, चाल कहलाती हैं।"
+    "Measurement of Time: Many events repeat themselves after fixed intervals.",
+    "Sunrise – One day",
+    "New moon – One month",
+    "Revolution of the Earth – One year",
+    "Periodic motion is used in clocks.",
+    "Simple Pendulum: If one end is tied to a rigid support and a point mass is suspended at the other end, such an arrangement is called a simple pendulum.",
+    "Pendulum: Such a weight hanging from a peg is called a pendulum. If a body performs periodic motion back and forth along a fixed path relative to a fixed point, it is called oscillatory motion.",
+    "Time Period: The time taken by a simple pendulum to complete one oscillation.",
+    "Ancient Times: Many devices were used to measure time in different parts of the world, such as sundials, sand clocks, water clocks, etc. There is a sundial at Jantar Mantar, New Delhi.",
+    "Measuring Speed: The distance covered by an object in unit time is called speed. Speedometer: km/h is written at the corner of the meter.",
+    "Odometer: Measures the distance covered by the vehicle.",
+    "Distance-Time: The ratio of the total distance covered by a body to the total time taken to cover that distance is called the average speed of that body.",
+    "Speed: The distance travelled by a person or means of transport in unit time is called speed."
    ]
   },
   {
    "type": "def",
-   "term": "चाल का सूत्र",
-   "text": "चाल = दूरी / समय",
+   "term": "Formula for Speed",
+   "text": "Speed = Distance / Time",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "दूरी:- किसी व्यक्ति/यातायात/यातायात के साधन द्वारा स्थान परिवर्तन को तय की गई दूरी कहा जाता हैं।"
+    "Distance: The change in position by a person or means of transport is called distance covered."
    ]
   },
   {
    "type": "def",
-   "term": "दूरी का सूत्र",
-   "text": "दूरी = चाल × समय",
+   "term": "Formula for Distance",
+   "text": "Distance = Speed × Time",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "समय:- किसी व्यक्ति/यातायात/यातायात के साधन द्वारा इकाई चाल से चली गई दूरी, उसके समय को निर्धारित करती हैं।"
+    "Time: The distance travelled by a person or means of transport at unit speed determines its time."
    ]
   },
   {
    "type": "def",
-   "term": "समय का सूत्र",
-   "text": "समय = दूरी / चाल",
+   "term": "Formula for Time",
+   "text": "Time = Distance / Speed",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "वस्तुओं की गति को उनको दूरी-समय ग्राफ़ द्वारा चित्रात्मक रूप में प्रस्तुत किया जा सकता है।",
-    "भारतवर्ष में समय अनुरक्षण सेवा, नई दिल्‍ली की राष्ट्रीय भौतिकी प्रयोशाला द्वारा प्रदान की जाती है।"
+    "The motion of objects can be presented in pictorial form by their distance-time graph.",
+    "In India, the timekeeping service is provided by the National Physical Laboratory, New Delhi."
    ]
   },
   {
@@ -93,19 +93,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "कुल तय की गई दूर"
+     "label": "Total distance covered"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

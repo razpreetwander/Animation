@@ -1,199 +1,199 @@
 {
- "title": "पाठ - 2 स्वतंत्रता",
- "subtitle": "RAJNITI SIDDHANT · GRADE 11 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 2 Freedom",
+ "subtitle": "POLITICAL THEORY · GRADE 11 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 2 स्वतंत्रता",
+   "caption": "Chapter - 2 Freedom",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "स्वतंत्रता क्या है?"
+   "text": "What is Freedom?"
   },
   {
    "type": "def",
-   "term": "सामान्यतः",
-   "text": "स्वतंत्रता को प्रतिबंधों तथा सीमाओं के अभाव के रुप में माना जाता है। इसे मानव के 'जो चाहे सो करे के अधिकार का पर्यायवाची समझा जाता है। हाब्स ने इसे अर्थात ' जो चाहों सो करो’ की स्थिति को स्वच्छदता की स्थिति कहा है जो प्राकृतिक अवस्था में उपलब्ध होती है। दूसरे शब्दों में, स्वतंत्रता का अर्थ है मानव को उस कार्य को करने का अधिकार जो वह करने के योग्य है। व्यक्ति की आत्म अभिव्यक्ति की योग्यता का विस्तार करना तथा ऐसी परिस्थितियों का होना जिसमें लोग अपनी प्रतिभा का विकास कर सकें। वार्कर के अनुसार, व्यक्तियों की स्वतंत्रता अन्य व्यक्तियों की स्वतंत्रताओं के साथ जुड़ी हुई है। स्वतंत्रता व्यक्तित्व विकास की सुविधा + तर्कसंगम बंधन। बीसवीं शताब्दी में महात्मा गांधी, नेल्सन मण्डेला तथा आंग सान सू, की आदि व्यक्तियों ने शासन वे भेदभाव, शोषणात्मक व दमनात्मकारी नीतियों का विरोध कर स्वतंत्रता को अपने जीवन का आदर्श बनाया।",
+   "term": "Generally",
+   "text": "Freedom is regarded as the absence of constraints and limitations. It is understood as synonymous with a human being's right to 'do whatever one wants'. Hobbes called this state of 'doing whatever one wants' a state of licence, which is found in the state of nature. In other words, freedom means the right of a person to do that which they are worthy of doing. It means expanding the ability of individuals to express themselves and creating conditions in which people can develop their talents. According to Barker, the freedom of individuals is linked with the freedom of other individuals. Freedom = facility for personality development + reasonable constraints. In the twentieth century, figures like Mahatma Gandhi, Nelson Mandela, and Aung San Suu Kyi opposed discriminatory, exploitative, and oppressive policies of regimes and made freedom the ideal of their lives.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "स्वतंत्रता के आयामः- स्वतंत्रता दो आयाम है- (i) नकारात्मक व (ii) सकारात्मक नकारात्मक स्वतंत्रता- नकरात्मक भाव में इसका यह निहितार्थ है कि जहां तक संभव हो प्रतिबंधों का अभाव हो | क्योंकि प्रतिबंध व्यक्तिगत स्वतंत्रता में कटौती करते है। इसलिए इच्छानुसार कार्य करने की छूट हो और व्यक्ति के कार्यों पर किसी प्रकार का प्रतिबंध न हो | समर्थक है जॉन स्टअर्ट मिल और एफ.ए. हायक आदि। सकारात्मक स्वतत्रता"
+   "text": "Dimensions of Freedom: Freedom has two dimensions— (i) Negative and (ii) Positive. Negative Freedom: In its negative sense, it implies that there should be an absence of constraints as far as possible, because constraints curtail personal freedom. Therefore, there should be freedom to act as one wishes and no restriction on the actions of an individual. Its supporters include John Stuart Mill and F.A. Hayek, among others. Positive Freedom:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. नियमों व कानूनों के अंतर्गत ऐसी व्यवस्था जिससे मनुष्य अपना विकास कर सके।",
-    "2. यदि राज्य सार्वजनिक कल्याण का लक्ष्य प्राप्त करना चाहता है तो प्रतिबन्ध अनिवार्य है। मानव समाज मे रहता है, उसके कार्य अन्य लोगों की स्वतंत्रता को प्रभावित करते है। इसलिए इसका जीवन बंधनों द्वारा विनियमित होना चाहिए। तर्कयुक्त बंधनों की उपस्थिति। समथर्ता है टी.एच. ग्रीन व प्रो. ईसायाह बर्लिन\" प्रतिबंधों के स्रोत:-"
+    "1. Such an arrangement under rules and laws through which human beings can develop themselves.",
+    "2. If the state wants to achieve the goal of public welfare, constraints are essential. Human beings live in society, and their actions affect the freedom of other people. Therefore, their lives should be regulated by constraints. Presence of reasonable constraints. Its supporters are T.H. Green and Prof. Isaiah Berlin. Sources of Constraints:"
    ]
   },
   {
    "type": "text",
-   "text": "प्रतिबंधों के स्रोत- व्यक्ति की स्वतंत्रता पर प्रतिबंध प्रभुत्व व बाहरी नियंत्रण से लग सकते है। यह प्रतिबंध बलपूर्वक या सरकारे कानूनों द्वारा लगा सकती है। जैसे दक्षिण अफ्रीका में रंगभेद की व्यवस्था या समाजिक असमानता (जातिप्रथा) भी स्वतंत्रता पर प्रतिबंध हो सकता है। अत्याधिक आर्थिक समानता भी प्रतिबंध का एक स्रोत हो सकती है।"
+   "text": "Sources of Constraints: Constraints on the freedom of an individual may arise from domination and external control. These constraints may be imposed by force or by governments through laws. For example, the system of apartheid in South Africa or social inequality (the caste system) can also be a constraint on freedom. Extreme economic inequality can also be a source of constraint."
   },
   {
    "type": "heading",
-   "text": "प्रतिबंधों की आवश्यकता",
+   "text": "Why Do We Need Constraints?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "मुक्त समाज में अपने विचारों को बनाए रखने व जीने के अपने तरीके विकसित करने दुसरे व्यक्ति के अधिकारों की पूर्ति हेतू सारवजनिक कल्याण के लक्ष्य हेतु टकराव की स्थिति को रोकने के लिए सिमित संसाधनों के उचित बटवारें के लिए हानि सिद्धान्त- जॉन स्टूअर्ट मिल ने अपने निबंध ऑन लिबर्टी में जिस मुद्दे को उठाया है राजनीति सिद्धान्त में उसे हानि सिद्धान्त के नाम से जाना जाता है। किसी के कार्य करने की स्वतंत्रता में हस्तक्षेप करने का इकलौता लक्ष्य आत्म रक्षा है या किसी अन्य को हानि से बचाना हो सकता है।"
+   "text": "To uphold one's views and develop one's own way of living in a free society; to respect the rights of other individuals; for the goal of public welfare; to prevent situations of conflict; for the fair distribution of limited resources. Harm Principle: The issue raised by John Stuart Mill in his essay 'On Liberty' is known in political theory as the Harm Principle. The sole end for interfering with the liberty of action of any person is self-protection or to prevent harm to others."
   },
   {
    "type": "heading",
-   "text": "उदारवादियों के अनुसार स्वतंत्रता",
+   "text": "Freedom According to Liberals",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "व्यक्ति स्वतंत्रता को अधिक महत्व व्यक्ति की आर्थिक सामाजिक राजनीतिक स्वतंत्रता पर बल मुक्त बाज़ार व राज्य की न्यूनतम भूमिका के पक्षधर किंतअब कल्याणकारी राज्य की भूमिका को महत्त्व देते है। समाजवादियों के अनुसार - स्वतंत्रता का आर्थिक पहलू अधिक महत्त्वपूर्ण है।"
+   "text": "Greater importance to individual freedom; emphasis on economic, social, and political freedom of the individual; advocates of free market and minimal role of the state, though they now give importance to the role of a welfare state. According to Socialists: The economic aspect of freedom is more important."
   },
   {
    "type": "heading",
-   "text": "स्वतंत्रता के पहलू",
+   "text": "Aspects of Freedom",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. नकारात्मक पक्ष:- इसमें व्यक्ति के कार्यों पर केाई प्रतिबन्ध नही होता है। इच्छानुसार करने की छूट।",
-    "2. सकारात्मक पक्ष:- नियमों व कानूनों के अन्तर्गत ऐसी अवस्था जिससे मनुष्य अपना विकास कर सके।"
+    "1. Negative Aspect: In this, there is no restriction on the actions of the individual; freedom to act as one wishes.",
+    "2. Positive Aspect: Such a condition under rules and laws in which human beings can develop themselves."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तरदायित्वों के अनुसार स्वतंत्रता- व्यक्ति को अधिक, आर्थिक सामाजिक, राजनीतिक स्वतंत्रता पर बल तथा राज्य की कल्याणकारी भूमिका को बढ़ावा।"
+   "text": "Freedom according to Liberals: Greater emphasis on individual, economic, social, and political freedom, and promotion of the welfare role of the state."
   },
   {
    "type": "text",
-   "text": "समाजवादियों के अनुसार स्वतंत्रता- स्वतंत्रता के आर्थिक पक्ष को बढ़ावा।"
+   "text": "Freedom according to Socialists: Promotion of the economic aspect of freedom."
   },
   {
    "type": "heading",
-   "text": "स्वतंत्रता के प्रकार",
+   "text": "Types of Freedom",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्राकृतिक स्वतंत्रता व्यक्तिगत स्वतंत्रता राजनीतिक स्वतंत्रता आर्थिक स्वतंत्रता राष्ट्रीय स्वतंत्रता"
+   "text": "Natural Freedom, Personal Freedom, Political Freedom, Economic Freedom, National Freedom"
   },
   {
    "type": "heading",
-   "text": "उदारवादी बनाम मॉकसवादी धारणा",
+   "text": "Liberal vs. Marxist Concept",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ऐतिहासिक रूप से उदारवाद ने मुक्त बाजार और राज्य की न्यूनतम का पक्ष लिया है। हालांकि अब वे कल्याणकारी राज्य की भूमिका को स्वीकार करते है और मानते है कि सामाजिक और आर्थिक असमानताओं को कम करने वाले उपायों की जरूरत है। सकारात्मक उदारवादी (हॉब्स लॉक तथा लास्की) समर्थन करते है कि कानून व्यक्तियों की स्वतंत्रता की रक्षा करता हैं। सार्वजनिक हित में व्यक्तियों को सर्वोत्तम विकास के अवसर उपलब्ध कराने के लिए उचित प्रतिबंधों का समर्थन।"
+   "text": "Historically, liberalism has favoured a free market and a minimal role for the state. However, now they accept the role of a welfare state and believe that measures are needed to reduce social and economic inequalities. Positive liberals (Hobbes, Locke, and Laski) argue that law protects the freedom of individuals, and they support reasonable constraints to provide individuals with the best opportunities for development in the public interest."
   },
   {
    "type": "text",
-   "text": "उदारवादी व्यक्तिगत स्वतंत्रता को समानता जैसे मूल्यों से अधिक वरीयता देते है। वे आमतोर पर राजनीतिक सत्ता का भी संदेह की नजर से देखते है। मार्क्सवादी (समाजवादी) सामाजिक जीवन के ढांचे में उपलब्ध आर्थिक स्वतंत्रता को महत्त्व देते है। स्वतंत्रता की मार्क्सवादी धरणा सभी लोगों के लिए इसके समान हितों की कामना करती है। वर्गों के बोझ से दबे बुर्जुआ समाज में उसके निहितार्थ भिन्न वर्गों के लिए भिन्न होते है।"
+   "text": "Liberals give priority to individual freedom over values like equality. They generally view political authority with suspicion as well. Marxists (Socialists) attach importance to economic freedom within the framework of social life. The Marxist concept of freedom desires equal interests for all people. In a bourgeois society burdened by classes, its implications differ for different classes."
   },
   {
    "type": "text",
-   "text": "इसलिए जब तक पूंजीवादी व्यवस्था के याप्रमाजवादी व्यवस्था नहीं आ जाती तब तक वास्तविक स्वतंत्रता संभव नहीं है।"
+   "text": "Therefore, until a socialist system replaces the capitalist system, true freedom is not possible."
   },
   {
    "type": "heading",
-   "text": "स्वतंत्रता सम्बन्धी जे.एस.मिल के विचार",
+   "text": "J.S. Mill's Views on Freedom",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "व्यक्ति की कार्य-"
+   "text": "Actions of an Individual-"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. स्वसबद्ध॑ कार्य- वे कार्य जिनके प्रभाव केवल इन कार्यों को करने वाले व्यक्ति पर पडते है। इन कार्यों व निर्णयों के मामले में राज्य या किसी बाहरी सत्ता का कोई हस्तक्षेप करने की जरूरत नहीं है",
-    "2. परसंबद्ध कार्य - वे कर्ता के आलावा बाकी लोगों पर भी प्रभाव डालते है। ऐसे कार्य जो दूसरे को नुकसान पहुंचा सकते है उन पर राज्य बाहरी प्रतिबंध लगा सकता है।"
+    "1. Self-regarding actions: Those actions whose consequences affect only the person performing those actions. In the matter of these actions and decisions, there is no need for interference by the state or any external authority.",
+    "2. Other-regarding actions: Those actions which affect other people besides the actor. On such actions that can cause harm to others, the state can impose external constraints."
    ]
   },
   {
    "type": "def",
-   "term": "हानि का सिद्धांत",
-   "text": "परसंबद्ध कार्यों से किसी दूसरे को हानि हो सकती है इस कारण से उस पर औचित्यपूर्ण प्रतिबंध लगाया जा सकता है। राज्य का किसी व्यक्ति के कार्यों व इच्छा के खिलाफ प्रतिबंध लगाने का उद्देश्य किसी अन्य को हानि से बचाना होता हैं",
+   "term": "Harm Principle",
+   "text": "Other-regarding actions can cause harm to someone else; for this reason, justifiable constraints can be imposed on them. The purpose of the state imposing constraints against a person's actions and will is to protect others from harm.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "स्वतंत्रता पर प्रतिबन्ध के आधार",
+   "text": "Grounds for Restrictions on Freedom",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. देश की सुरक्षा",
-    "2. विदेशो के साथ मैत्री सम्बन्ध",
-    "3. मानहानि",
-    "4. न्यायालय की अवमानना",
-    "5. देश की एकता एवं अखण्डता"
+    "1. Security of the country",
+    "2. Friendly relations with foreign countries",
+    "3. Defamation",
+    "4. Contempt of court",
+    "5. Unity and integrity of the country"
    ]
   },
   {
    "type": "heading",
-   "text": "अभिव्यक्ति की स्वतंत्रता",
+   "text": "Freedom of Expression",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "वाल्तेयर के निम्नलिखित कथन से अभिव्यक्ति की स्वतंत्रता का महत्व आंका जा सकता है।"
+   "text": "The importance of freedom of expression can be gauged from the following statement of Voltaire:"
   },
   {
    "type": "text",
-   "text": "\"तुम जो कहते हो मै उसका समर्थन नहीं करता लेकिन मैं मरते दम तक तुम्हारे करने के अधिकार का बचाव करूँगा।\" ओब्रे मेनन की रामायण रिटोल्ड, मीनाथूराम बोलते नाटक सलमान रश्दी की सेटानिक वर्सेज और फिल्म द लास्ट टेम्टेशन ऑफ क्राइस्ट का समाज के विभिन्न वर्गों से जबरदस्त विरोध हुआ जिसके चलते यह प्रतिबंधित हुए शांति व व्यवस्था के लिये प्रतिबंध आसान लेकिन अल्पकालीन समाधान है किंतआदत के रूप में इसका विकास गलत है। अभिव्यक्ति की स्वतंत्रता का मुद्दा अहस्तक्षेप के लघुत्तम क्षेत्र से जुड़ा है।"
+   "text": "\"I disapprove of what you say, but I will defend to the death your right to say it.\" Aubrey Menen's 'Ramayana Retold', the play 'Mee Nathuram Godse Boltoy', Salman Rushdie's 'The Satanic Verses', and the film 'The Last Temptation of Christ' faced strong protests from various sections of society, leading to their ban. Banning is an easy but short-term solution for peace and order, though developing it as a habit is wrong. The issue of freedom of expression is linked to the minimum area of non-interference."
   },
   {
    "type": "text",
-   "text": "जान स्टुअर्ट मिल ने अपनी पुस्तक 'आन लिबर्टी में सबल तर्क रखते हुए अभिव्यक्ति की स्वतंत्रता उन्हें भी होनी चाहिए जिनके विचार आज की स्थितियों में गलत और भ्रामक लग रहे हो।"
+   "text": "John Stuart Mill, in his book 'On Liberty', gave strong arguments that freedom of expression should also be available to those whose views appear false and misleading in today's circumstances."
   },
   {
    "type": "heading",
-   "text": "चार सबल तर्क",
+   "text": "Four Strong Arguments",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "1) कोई भी विचार पूरी से गलत नहीं होता। उसमें सच्चाई का भी कुछ अंश होता है। 2) सत्य स्वंय के उत्पन्न नहीं होता बल्कि विरोधी विचारों के टकराव से पैदा होता है। 3) जब किसी विचार के समक्ष एक विरोधी विचार आता है तभी उसी विचार की विश्वसनीयता सिद्ध होती है। 4) आज जो सत्य है, वह हमेशा सत्य नही रह सकता। या कई बार जो विचार आज स्वीकार्य नही है वह आने वाले समय के लिए मूल्यवान हो सकते है। अभिव्यक्ति की स्वतंत्रता पर कई बार प्रतिबंध अल्पकालीन रूप में समस्या का समाधान बन जाते है तथा तत्कालीन मांग को पूरा कर देते है लेकिन समाज में स्वतंत्रता की दूरगामी संभावनाओं की दृष्टि से यह बहुत खतरनाक है।"
+   "text": "1) No idea is completely false; it contains some element of truth as well. 2) Truth does not emerge by itself, but is born out of the conflict of opposing ideas. 3) It is only when an idea faces an opposing view that its credibility is proved. 4) What is true today may not always remain true, or sometimes ideas that are unacceptable today may prove valuable for times to come. Bans on freedom of expression often provide a short-term solution to a problem and meet an immediate demand, but they are very dangerous for the long-term prospects of freedom in society."
   },
   {
    "type": "heading",
-   "text": "स्वतंत्रता की रक्षा के उपाय",
+   "text": "Measures to Safeguard Freedom",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. लोकतान्त्रिक शासन",
-    "2. मौलिक अधिकार",
-    "3. कानून का शासन",
-    "4. न्यायपालिका की स्वतंत्रता",
-    "5. शक्तियों का विकेंद्रीकरण",
-    "6. शक्तिशाली विरोधी दल",
-    "7. आर्थिक समानता",
-    "8. विशेषाधिकार न होना",
-    "9. जागरूक जनमत"
+    "1. Democratic governance",
+    "2. Fundamental rights",
+    "3. Rule of law",
+    "4. Independence of the judiciary",
+    "5. Decentralisation of powers",
+    "6. Strong opposition party",
+    "7. Economic equality",
+    "8. Absence of special privileges",
+    "9. Alert public opinion"
    ]
   },
   {
@@ -202,19 +202,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "प्रतिबंधों की आव"
+     "label": "Need for Constraints"
     },
     {
      "icon": "ic_4",
-     "label": "उदारवादियों के अ"
+     "label": "According to Liberals"
     }
    ]
   }

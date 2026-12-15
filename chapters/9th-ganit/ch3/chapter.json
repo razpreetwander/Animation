@@ -1,114 +1,114 @@
 {
- "title": "पाठ 3. निर्देशांक ज्यामिति",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 3. Coordinate Geometry",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.1",
+   "text": "Exercise 3.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. एक अन्य व्यक्ति को आप अपने अध्ययन मेज पर रखे टेबल लैंप की स्थिति किस तरह बताएँगे?"
+   "text": "Q1. How will you describe the position of a table lamp on your study table to another person?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 3. निर्देशांक ज्यामिति",
+   "caption": "Chapter 3. Coordinate Geometry",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल: माना कि टेबल लैंप सामने (बैठने वाली जगह) से 2 फीट है और दायें किनारे से 1 फीट है तो du की स्थिति (2,1) होगी!"
+   "text": "Solution: Suppose the table lamp is 2 feet from the front (sitting edge) and 1 foot from the right edge, then the position of the lamp will be (2, 1)."
   },
   {
    "type": "text",
-   "text": "Q2. (सड़क योजना): एक नगर में दो मुख्य सड़कें हैं, जो नगर के ंद्र पर मिलती हैं। ये दो सड़कें उत्तर-दक्षिण की दिशा और पूर्व-पश्चिम की दिशा में हैं नगर की अन्य सभी सड़कें इन मुख्य सड़कों के समांतर परस्पर 200 मीटर की"
+   "text": "Q2. (Street Plan): A city has two main roads which cross each other at the centre of the city. These two roads are along the North-South direction and East-West direction. All the other streets of the city run parallel to these roads and are 200 m"
   },
   {
    "type": "text",
-   "text": "दूरी पर हैं। प्रत्येक दिशा में लगभग पाँच सड़कें हैं। 1 सेंटीमीटर = 200 मीटर का पैमाना लेकर अपनी नोट बुक में नगर का एक मॉडल बनाइए। सड़कों को एकल रेखाओं से निरूपित कीजिए।"
+   "text": "apart. There are about five streets in each direction. Using 1 cm = 200 m, draw a model of the city on your notebook. Represent the roads by single lines."
   },
   {
    "type": "text",
-   "text": "आपके मॉडल में एक-दूसरे को काटती हुई अनेक क्रॉस-स्ट्रीट (चौराहे) हो सकती हैं। एक विशेष क्रॉस-स्ट्रीट दो सड़कों से बनी है, जिनमें से एक उत्तर-दक्षिण दिशा में जाती है और दूसरी पद पश्चिम की दिशा में। प्रत्येक क्रॉस-स्ट्रीट का निर्देशन इस प्रकार किया जाता हैः यदि दूसरी सड़क उत्तर-दक्षिण दिशा में जाती है और पाँचवीं सड़क पूर्व-पश्चिम दिशा में जाती है और ये एक क्रॉसिंग पर मिलती हैं, तब इसे हम क्रॉस-स्ट्रीट (2, 5) कहेंगे। इसी परंपरा से यह ज्ञात कीजिए कि"
+   "text": "There can be many cross-streets in your model intersecting each other. A particular cross-street is made by two streets, one running in the North-South direction and another in the East-West direction. Each cross-street is referred to in the following manner: If the 2nd street runs in the North-South direction and the 5th in the East-West direction and they meet at a crossing, then we will call this cross-street (2, 5). Using this convention, find:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) कितनी क्रॉस-स्ट्रीटों को (4, 3) माना जा सकता है।",
-    "(ii) कितनी क्रॉस-स्ट्रीटों को (3, 4) माना जा सकता है।"
+    "(i) how many cross-streets can be referred to as (4, 3).",
+    "(ii) how many cross-streets can be referred to as (3, 4)."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.2",
+   "text": "Exercise 3.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित प्रश्नों में से प्रत्येक प्रश्न का उत्तर दीजिएः"
+   "text": "Q1. Write the answer of each of the following questions:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) कार्तीय तल में किसी बिन्दु की स्थिति निर्धरित करने वाली क्षेतिज और उर्ध्वाधर रेखाओं के क्या नाम हैं?",
-    "(ii) इन दो रेखाओं से बने तल के प्रत्येक भाग के नाम बताइए।",
-    "(iii) उस बिन्दु का नाम बताइए जहाँ ये दो रेखाएँ प्रतिच्छेदित होती हैं।"
+    "(i) What is the name of horizontal and the vertical lines drawn to determine the position of any point in the Cartesian plane?",
+    "(ii) What is the name of each part of the plane formed by these two lines?",
+    "(iii) Write the name of the point where these two lines intersect."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) क्षेतिज रेखा का नाम: x- >-अक्ष और उर्ध्वांधिर रेखा का नाम: y- ४-अक्ष"
+    "(i) Name of the horizontal line: x-axis, and name of the vertical line: y-axis"
    ]
   },
   {
    "type": "heading",
-   "text": "(ii) x- >-अक्ष और y- 3{&f से बने तल के प्रत्येक भाग का नाम",
+   "text": "(ii) Name of each part of the plane formed by the x-axis and y-axis:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) प्रथम चतुर्थाश",
-    "(b) द्वितीय चतुर्थाश",
-    "(c) तृतीय चतुर्थाश",
-    "(d) चतुर्थ चतुर्थाश",
-    "(iii) मूल बिंदु जिसका निर्देशांक (0,0) होता है |"
+    "(a) First quadrant",
+    "(b) Second quadrant",
+    "(c) Third quadrant",
+    "(d) Fourth quadrant",
+    "(iii) Origin, whose coordinates are (0, 0)."
    ]
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 3.14 देखकर निम्नलिखित को लिखिए:"
+   "text": "Q2. See Fig. 3.14, and write the following:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) B के निर्देशांक",
-    "(ii) C के निर्देशांक",
-    "(iii) निर्देशांक (-3, -5) द्वारा पहचाना गया बिंदु",
-    "(iv) निर्देशांक (2, -4) द्वारा पहचाना गया बिंदु",
-    "(v) D का भुज",
-    "(vi) बिंदु H के निर्देशांक",
-    "(vii) बिंदु L के निर्देशांक",
-    "(viii) बिंदु M के निर्देशांक"
+    "(i) The coordinates of B",
+    "(ii) The coordinates of C",
+    "(iii) The point identified by the coordinates (-3, -5)",
+    "(iv) The point identified by the coordinates (2, -4)",
+    "(v) The abscissa of the point D",
+    "(vi) The coordinates of the point H",
+    "(vii) The coordinates of the point L",
+    "(viii) The coordinates of the point M"
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -126,50 +126,50 @@
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 3.3",
+   "text": "Exercise 3.3",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "औ"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q1. किस चतुर्थांश में या किस अक्ष पर बिन्दु (– 2, 4), (3, – 1), (– 1, 0), (1, 2) और (– 3, – 5) स्थित हैं? कार्तीय तल पर इनका स्थान निर्धरण करके अपने उत्तर सत्यापित कीजिए।"
+   "text": "Q1. In which quadrant or on which axis do each of the points (–2, 4), (3, –1), (–1, 0), (1, 2) and (–3, –5) lie? Verify your answer by locating them on the Cartesian plane."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "(– 2, 4) द्वितीय चतुर्थाश में है |"
+   "text": "(–2, 4) lies in the second quadrant."
   },
   {
    "type": "def",
    "term": "(3,",
-   "text": "1) चतुर्थ चतुर्थाश में है |",
+   "text": "(3, –1) lies in the fourth quadrant.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "(– 1, 0) x - अक्ष पर स्थित है |"
+   "text": "(–1, 0) lies on the x-axis."
   },
   {
    "type": "text",
-   "text": "(1, 2) प्रथम चतुर्थाश में स्थित है |"
+   "text": "(1, 2) lies in the first quadrant."
   },
   {
    "type": "def",
    "term": "(– 3,",
-   "text": "5) तृतीय चतुर्थाश में स्थित है |",
+   "text": "(–3, –5) lies in the third quadrant.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. अक्षों पर दूरी का उपयुक्त एकक लेकर नीचे सारणी में दिए गए बिन्दुओं को तल पर आलेखित कीजिएः"
+    "2. Plot the points given in the following table on the plane, choosing suitable units of distance on the axes:"
    ]
   },
   {
@@ -178,19 +178,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 3.1"
+     "label": "Exercise 3.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली 3.2"
+     "label": "Exercise 3.2"
     },
     {
      "icon": "ic_3",
-     "label": "(ii) x- >-अक्ष"
+     "label": "(ii) x-axis"
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावली 3.3"
+     "label": "Exercise 3.3"
     }
    ]
   }

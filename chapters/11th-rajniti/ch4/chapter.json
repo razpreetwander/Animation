@@ -1,169 +1,169 @@
 {
- "title": "पाठ - 4 सामाजिक न्याय",
- "subtitle": "RAJNITI SIDDHANT · GRADE 11 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 4 Social Justice",
+ "subtitle": "POLITICAL THEORY · GRADE 11 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 4 सामाजिक न्याय",
+   "caption": "Chapter - 4 Social Justice",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्राचीन काल से भारत तथा चीन के विद्वानों ने न्याय की व्याख्या अपनी व्यवस्था के अनुसार की। यूनान के दार्शनिक प्लैटो ने अपनी पुस्तक रिपब्लिक में न्याय के सिद्धान्त पर अपने विचार दिये।"
+   "text": "Since ancient times, scholars in India and China interpreted justice according to their own systems. The Greek philosopher Plato gave his views on the theory of justice in his book 'The Republic'."
   },
   {
    "type": "text",
-   "text": "न्याय- न्याय अंग्रेज़ी शब्द Justice लेटिन भाषा के शब्द से निकला है जिसका अर्थ बन्धन या बाँधना (Bond of Tie) अर्थात्‌ न्याय समाज में व्यक्ति को व्यक्ति से बांधने की व्यवस्था है। आज न्याय का अर्थ है जो उचित हो (Just) किसी समाज में जो उचित है जो व्यक्तिगत व सामाजिक हितों में सामंजस्य उत्पन्न करता हो जो निष्पक्ष, स्वार्थहीन तथा तर्कसगंत है।"
+   "text": "Justice: The English word 'Justice' is derived from the Latin word meaning 'bond or tie', meaning that justice is a system that binds one individual to another in society. Today, justice means what is just—what creates harmony between individual and social interests in a society, and what is impartial, selfless, and rational."
   },
   {
    "type": "text",
-   "text": "न्याय का संबंध हमारे जीवन व सार्वजनिक जीवन से जुड़े नियमों से होता है। जिसके द्वारा सामाजिक लाभ कर्तव्यों का बंटवारा किया जाता है। प्राचीन भारतीय समाज में न्याय धर्म के साथ जुडा था जिसकी स्थापना राजा का परम कर्तव्य था | चीनी दार्शनिक कन्फ्यूशस के अनुसार गलत करने वालों को दण्डित व भले लोगों को पुरस्कृत करके न्याय की स्थापना की जानी चाहिये। प्लेटों ने अपनी पुस्तक 'द रिपब्लिक' में न्याय की चर्चा की है। सुकरात के अनुसार यदि सभी अन्यायी हो जायेगे तो कोई भी सुरक्षित नहीं रहेगा | साधारण शब्दों में हर व्यक्ति को उसका वाजिब हिस्सा देना न्याय है। जर्मनी दार्शनिक इमैनुएल के अनुसार हर व्यक्ति का प्राप्य उसकी प्रतिभा या विकास के लिये अवसरों की प्राप्ति है।"
+   "text": "Justice is concerned with the rules connected to our lives and public life, through which social benefits and duties are distributed. In ancient Indian society, justice was associated with dharma, whose establishment was the supreme duty of the king. According to the Chinese philosopher Confucius, justice should be established by punishing wrongdoers and rewarding good people. Plato discussed justice in his book 'The Republic'. According to Socrates, if everyone becomes unjust, no one will remain safe. In simple words, giving every person their due share is justice. According to the German philosopher Immanuel Kant, every person's due is receiving opportunities for the development of their talent."
   },
   {
    "type": "heading",
-   "text": "सामाजिक न्याय की स्थापना क तीन सिद्धांत",
+   "text": "Three Principles for Establishing Social Justice",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "समान लोगों के प्रति समान बर्ताव",
-   "text": "सभी के लिये समान अधिकार तथा भेदभाव की मनाही हे | नागरिकों को उनके वर्ग जाति नस्ल या लिंग के आधार पर नहीं बल्कि उनके काम व कार्यकलापों के आधार पर जांचा जाना चाहिये अगर भिन्न जातियों के दो व्यक्ति एक ही काम कर रहें हो तो उन्हें समान पारिश्रमिक मिलना चाहिए।",
+   "term": "Equal Treatment for Equals",
+   "text": "Equal rights for all and prohibition of discrimination. Citizens should be judged not on the basis of their class, caste, race, or gender, but on the basis of their work and actions. If two persons from different castes do the same work, they should receive equal remuneration.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "समानुपातिक न्याय",
-   "text": "कुछ परिस्थितियां ऐसी भी हो सकती है जहां समान बर्ताव अन्याय होगा जैसा परीक्षा में बैठने वाले सभी छात्रों को एक जैसे अंक दिये जायें। यह न्याय नहीं हो सकता अत: मेहनत कौशल व संभावित खतरे आदि को ध्यान में रखकर अलग-अलग पारिश्रमिक दिया जाना न्याय संगत होगा |",
+   "term": "Proportionate Justice",
+   "text": "There may also be situations where equal treatment would be unjust, such as giving the same marks to all students appearing in an examination. This cannot be justice; therefore, taking into account effort, skill, and possible risk, giving different remuneration would be just.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "विशेष जरूरतों का विशेष ख्याल",
-   "text": "जब कर्त्तव्यों व पारिश्रमिक का निर्धारण किया जाये तो लोगों की विशेष जरूरतों का ख्याल रखा जाना चाहिए। जो लोग कुछ महत्वपूर्ण संदर्भों मं समान नहीं है उनके साथ भिन्न ढंग से बर्ताव करके उनका ख्याल किया जाना चाहिए।",
+   "term": "Recognition of Special Needs",
+   "text": "When determining duties and remuneration, the special needs of people should be taken into account. Those who are not equal in some important respects should be taken care of by treating them differently.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "न्यायपूर्ण बंटवारा",
+   "text": "Just Distribution",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सामाजिक न्याय का अर्थ वस्तुओं और सेवाओं के न्यायपूर्ण वितरण से भी है। यह वितरण समाज के विभिन्न समूहों और व्यक्तियों के बीच होता है ताकि नागरिकों को जीने का समान धरातल मिल सकें, जैसा भारत में छुआछूत प्रथा का उन्मूलन आरक्षण की व्यवस्था तथा कुछ राज्य सरकारों द्वारा उठाये गये भूमि सुधार जैसे कदम है।"
+   "text": "Social justice also means the just distribution of goods and services. This distribution takes place among different groups and individuals in society so that citizens can get a level playing field to live, such as the abolition of untouchability in India, the system of reservation, and steps like land reforms taken by some state governments."
   },
   {
    "type": "def",
-   "term": "रॉल्स का न्याय सिद्धांत",
-   "text": "- “अज्ञानता के आवरण' द्वारा रॉल्स ने न्याय सिद्धांत का प्रतिपादन किया है। यदि व्यक्ति को यह अनुमान न हो कि किसी समाज में उसकी क्या स्थिति होगी और उसे समाज को संगटित करने कार्य तथा नीति निर्धारण करने को दिया जाये तो वह अवश्य ही ऐसी सर्वश्रेष्ठ नीति बनायेगा जिसमें 'समाज के प्रत्येक वर्ग को सुविधाएं दी जा सकेगी। सामाजिक न्याय की स्थापना के लिए अमीर गरीब के दरम्यान गहरी खाई को कम करना समाज के सभी लोगों के लिये जीवन की न्यूनतम बुनियादी स्थितियां आवास, शुद्ध पेयजल, न्यूनतम मजदूरी शिक्षा व भोजन मुहैया कराना आवश्यक है।",
+   "term": "Rawls's Theory of Justice",
+   "text": "Rawls propounded his theory of justice through the 'Veil of Ignorance'. If a person has no idea what their position will be in a society and is asked to organise society and frame policies, they will certainly frame the best possible policy in which facilities can be provided to every section of society. To establish social justice, it is necessary to reduce the deep gap between the rich and the poor and to provide the minimum basic conditions of life—housing, clean drinking water, minimum wages, education, and food—to all people in society.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "मुक्त बाजार बनाम राज्य का हस्तक्षेप",
+   "text": "Free Market vs. State Intervention",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "मुक्त बाजार खुली प्रतियोगिता द्वारा योग्य व सक्षम व्यक्तियों को सीधा फायदा पहुंचाने का व राज्य के हस्तक्षेप के विरोधी है। ऐसे में यह बहस तेज हो जाती है कि कया अक्षम और सुविधा विहीन वर्गों की जिम्मेदारी सरकार की होनी चाहिये क्योंकि मुक्त बाजार के अनुसार प्रतिस्पर्धा नहीं कर सकते।"
+   "text": "Supporters of the free market favour directly benefitting capable and competent individuals through open competition and oppose state intervention. In such a situation, the debate intensifies as to whether the responsibility for the incapable and disadvantaged sections should rest with the government, because they cannot compete according to the free market."
   },
   {
    "type": "heading",
-   "text": "भारत में सामाजिक न्याय की स्थापना के लिये उठाये गये कदम",
+   "text": "Steps Taken to Establish Social Justice in India",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "निशुल्क व अनिवार्य प्राथमिक शिक्षा पंचवर्षीय योजनाएं अन्तयोदय योजनाएं वंचित वर्गों को आर्थिक सामाजिक सुरक्षा मौलिक अधिकारों में प्रावधान राज्य के नीति निर्देशक तत्वों में प्रयास"
+   "text": "Free and compulsory primary education, Five-Year Plans, Antyodaya schemes, economic and social security for deprived sections, provisions in Fundamental Rights, efforts through the Directive Principles of State Policy."
   },
   {
    "type": "heading",
-   "text": "न्याय के तत्व",
+   "text": "Elements of Justice",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सत्य,",
-    "2. स्वतन्त्रता,",
-    "3. समानता,",
-    "4. प्राकृतिक अनिवार्यतायें सामाजिक न्याय:- मनुष्य- मनुष्य में भेद न हो, सबको व्यक्तित्व विकास के अवसर प्राप्त हो, कानून के सामने सभी समान हो, तथा वंचित वर्गों को विशेष सुविधाये प्राप्त हो।"
+    "1. Truth,",
+    "2. Freedom,",
+    "3. Equality,",
+    "4. Natural necessities. Social Justice: No discrimination between human beings, everyone gets opportunities for personality development, all are equal before the law, and deprived sections receive special facilities."
    ]
   },
   {
    "type": "heading",
-   "text": "अन्याय के प्रकार",
+   "text": "Types of Injustice",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. सामाजिक अन्याय,",
-    "2. राजनीतिक अन्याय",
-    "3. कानूनी अन्याय",
-    "4. आर्थिक अन्याय"
+    "1. Social injustice,",
+    "2. Political injustice",
+    "3. Legal injustice",
+    "4. Economic injustice"
    ]
   },
   {
    "type": "heading",
-   "text": "आर्थिक न्याय की स्थापना के उपाय",
+   "text": "Measures to Establish Economic Justice",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. न्यूनतम आवश्यकताओं की पूर्ति",
-    "2. व्यक्ति से सामर्थ्य के अनुसार कार्य",
-    "3. समान काम का समान वेतन",
-    "4. राज्य का हस्तक्षेप",
-    "5. आर्थिक सुरक्षा"
+    "1. Fulfilment of minimum needs",
+    "2. Work according to a person's capacity",
+    "3. Equal pay for equal work",
+    "4. State intervention",
+    "5. Economic security"
    ]
   },
   {
    "type": "heading",
-   "text": "राजनीतिक न्याय की स्थापना के उपाय",
+   "text": "Measures to Establish Political Justice",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. लोकतान्त्रिक शासन",
-    "2. राजनीतिक दलो का निर्माण",
-    "3. स्वतन्त्र और निष्पक्ष प्रेस",
-    "4. राजनीतिक अधिकार",
-    "5. समयान्नतराल चुनाव"
+    "1. Democratic governance",
+    "2. Formation of political parties",
+    "3. Free and fair press",
+    "4. Political rights",
+    "5. Periodic elections"
    ]
   },
   {
    "type": "heading",
-   "text": "भारत में सामाजिक न्याय की स्थापना के कदम",
+   "text": "Steps to Establish Social Justice in India",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निशुल्क एवं अनिवार्य प्राथमिकता शिक्षा",
-    "2. पंचवर्षीय योजनायें",
-    "3. किसान सहायता",
-    "4. अन्तयोदय योजना",
-    "5. वंचित वर्गों को आर्थिक सामाजिक सुरक्षा"
+    "1. Free and compulsory primary education",
+    "2. Five-Year Plans",
+    "3. Assistance to farmers",
+    "4. Antyodaya scheme",
+    "5. Economic and social security for deprived sections"
    ]
   },
   {
@@ -172,19 +172,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "सामाजिक न्याय की"
+     "label": "Establishment of Social Justice"
     },
     {
      "icon": "ic_4",
-     "label": "न्यायपूर्ण बंटवा"
+     "label": "Just Distribution"
     }
    ]
   }

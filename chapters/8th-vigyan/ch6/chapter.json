@@ -1,5 +1,5 @@
 {
- "title": "6. दहन एवं ज्वाला",
+ "title": "6. Combustion and Flame",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,289 +7,289 @@
    "type": "list",
    "color": "green",
    "items": [
-    "वह रासायनिक प्रक्रम जिसमें कोई पदार्थ ऑक्सीजन से अभिक्रिया कर उष्मा देता है दहन कहलाता है।",
-    "जिन पदार्थों का दहन होता हैं वे दाह्य कहलाते है इन्हे ईंधन भी कहते है।",
-    "सूर्य में ऊष्मा और प्रकाश नाभकिय संलयन अभिक्रिया के द्वारा उत्पन्न होते है| |",
-    "वह न्युनतम ताप जिस पर कोई पदार्थ जलने लगता है, वहतापउस पदार्थ का ज्वलन ताप कहलाता है।",
-    "कागज के कप को दी जाने वाली उष्मा, चालन द्वारा जल में चली जाती है। अतः जल की उपस्थिति में ताप कागज के ज्वलन ताप तक पहुँच ही नहीं पाता। इसलिए वह जल ही नहीं पाता।",
-    "जलने के लिए तीन उपयोगी बात है () ज्वलनशील पदार्थ (॥) ज्वलन ताप",
-    "(iii) ऑक्सीजन |",
-    "वियुत उपकरण और पेट्रोल जैसे ज्वलनशील पदार्थों में लगी आग को बुझाने के लिए कार्बन डाइआक्साइड जैसे अग्निशामक का प्रयोग किया जाता है |",
-    "आग पर तुरन्त काबु पाने के लिए ऑक्सीजन संपर्क को काट दिया जाता है इसके लिए कई प्रचलित विधियों है जैसे पानी डालना, कार्बन डाइआक्साइड का छिडकाव करना, इनसे ज्वलन ताप भी तुरन्त कम जाता है।",
-    "कार्बन डाइआक्साइड से विद्युत उपकरणों को कोई हानि नहीं पहुँचती जबकि पानी डालने पर जल विद्युत का चालन कर सकता है।",
-    "ऑक्सीजन से भारी होने के कारण CO2 आग को एक कंबल की तरह लपेट लेती है। इससे ईंधन और ऑक्सीजन के बीच संपर्क टूट जाता है और आग पर नियंत्रण हो जाता है।",
-    "दहन तीन प्रकार के होते है। () तीव्र दहन (0) स्वतः दहन (7) विस्फोट |",
-    "मोमबती जलने पर ज्वाला का निर्माण करता है जबकि लकड़ी का कोयला नहीं करता।",
-    "ज्वाला के तीन भिन्न क्षेत्र निम्न है: (i) अदीस क्षेत्र (ii) दीस क्षेत्र (iii) ज्योतिहीन क्षेत्र |",
-    "सोन और चॉदी को पिघलाने के लिए स्वर्णकार ज्वाला के अदीस क्षेत्र का उपयोग करता है क्योंकि यह सबसे अधिक ताप वाला क्षेत्र होता है।",
-    "किसी ईंधन के 1 किलोग्राम के पूर्ण दहन से प्रास उष्मा उर्जा की मात्रा, उसका उष्मीय मान कहलाता है। इसका मात्रक किलोजूल प्रति किलोग्राम है।",
-    "विश्व ऊष्णन (ग्लोबल वार्मिंग) का मुख्य कारण CO2 है |",
-    "ईंधनों के अपूर्ण दहन से कार्बन मोनोक्साइड जैसा बिषैला गैस बनता हैं।",
-    "ईंधनों के दहन से होने वाले हानिकारक प्रभाव - (i) दमा और श्वास रोग उत्पन्न करते है। (ii) इनके अपूर्ण दहन से कार्बनमोनोक्साइड जैसा विषैला गैस निकलता है जिससे कमरे में सोये हूए व्यक्ति की मृत्यु हो सकती है।",
-    "(iii) इनसे निकलने वाले कार्बन डाइआक्साइड से विश्व ऊष्णन बढ़ता हैं |",
-    "(iv) इनके कारण ही अम्लीय वर्षा होती है।",
-    "सल्फर और नाइट्रोजन के ऑक्साइड अम्लीय वर्षा का मुख्य कारण है।",
-    "अम्लीय वर्षा फसलों को नष्ट कर देती है। मृदा को अम्लीय बना देती हैं। अम्लीय वर्षा का पानी नदी या तालाब में मिल जाय तो जीव नष्ट हो सकते है।",
-    "और नाइट्रोजन के ऑक्साइड वर्षा जल में घुल जाते है तथा अम्ल बनाते है। ऐसी वर्षा अम्लीय वर्षा कहलाती है।",
-    "एलपीजी जलने पर 'धुँआ नहीं छोडता जबकि लकडी जलने पर धुँआ छोडता है। यही कारण है कि एलपीजी को एक स्वच्छ ईंधन माना जाता है |"
+    "A chemical process in which a substance reacts with oxygen to give off heat is called combustion.",
+    "Substances that undergo combustion are said to be combustible; they are also called fuel.",
+    "In the sun, heat and light are produced by nuclear fusion reactions.",
+    "The lowest temperature at which a substance catches fire is called its ignition temperature.",
+    "The heat supplied to the paper cup is transferred to water by conduction. So, in the presence of water, the ignition temperature of paper is not reached. Hence, it does not burn.",
+    "There are three essential requirements for burning: (i) Combustible substance (ii) Ignition temperature",
+    "(iii) Oxygen.",
+    "For fires involving electrical equipment and inflammable materials like petrol, carbon dioxide is used as a fire extinguisher.",
+    "To control fire immediately, the contact with oxygen is cut off. There are several common methods for this, such as pouring water or spraying carbon dioxide; these also quickly bring down the ignition temperature.",
+    "Carbon dioxide does not harm electrical equipment, whereas pouring water may conduct electricity.",
+    "CO₂, being heavier than oxygen, covers the fire like a blanket. Since the contact between the fuel and oxygen is cut off, the fire is controlled.",
+    "There are three types of combustion: (i) Rapid combustion (ii) Spontaneous combustion (iii) Explosion.",
+    "A candle produces a flame on burning, whereas charcoal does not.",
+    "The three different zones of a flame are: (i) Non-luminous zone (ii) Luminous zone (iii) Dark zone.",
+    "Goldsmiths use the outermost (non-luminous) zone of a flame for melting gold and silver because it is the hottest zone.",
+    "The amount of heat energy produced on complete combustion of 1 kg of a fuel is called its calorific value. Its unit is kilojoule per kg.",
+    "CO₂ is the main cause of global warming.",
+    "Incomplete combustion of fuels produces a poisonous gas called carbon monoxide.",
+    "Harmful effects of burning fuels: (i) Cause asthma and respiratory diseases. (ii) Their incomplete combustion releases a poisonous gas like carbon monoxide, which can kill a person sleeping in a room.",
+    "(iii) Carbon dioxide released from them increases global warming.",
+    "(iv) They also cause acid rain.",
+    "Oxides of sulphur and nitrogen are the main cause of acid rain.",
+    "Acid rain destroys crops, makes soil acidic, and if acid rain water flows into a river or pond, aquatic organisms can die.",
+    "Oxides of sulphur and nitrogen dissolve in rain water and form acids. Such rain is called acid rain.",
+    "LPG does not release smoke on burning, whereas wood releases smoke on burning. This is why LPG is considered a clean fuel."
    ]
   },
   {
    "type": "heading",
-   "text": "लघु-उत्तरीय प्रश्न",
+   "text": "Short-Answer Questions",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "6. दहन एवं ज्वाला",
+   "caption": "6. Combustion and Flame",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1- दहन किसे कहते है?"
+   "text": "Q 1- What is combustion?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वह रासायनिक प्रक्रम जिसमें कोई पदार्थ ऑक्सीजन से अभिक्रिया कर ऊष्मा देता है दहन कहलाता है।"
+   "text": "Answer - A chemical process in which a substance reacts with oxygen to give off heat is called combustion."
   },
   {
    "type": "text",
-   "text": "प्रश्न 2- दाह्य या ईंधन क्या है?"
+   "text": "Q 2- What is a combustible substance or fuel?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जिन पदार्थों का दहन होता हैं वे दाह्म कहलाते है इन्हे ईंधन भी कहते है।"
+   "text": "Answer - Substances that undergo combustion are called combustible; they are also called fuel."
   },
   {
    "type": "text",
-   "text": "प्रश्न 3- सूर्य में ऊष्मा और प्रकाश किस अभिक्रिया के द्वारा उत्पन्न होते है?"
+   "text": "Q 3- By which reaction are heat and light produced in the sun?"
   },
   {
    "type": "text",
-   "text": "उत्तर - नाभकिय संलयन अभिक्रिया के द्वारा।"
+   "text": "Answer - By nuclear fusion reactions."
   },
   {
    "type": "text",
-   "text": "प्रश्न 4- ज्वलन ताप किसे कहते है?"
+   "text": "Q 4- What is ignition temperature?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वह न्युनतम ताप जिस पर कोई पदार्थ जलने लगता है, वहतापउस पदार्थ का ज्वलन ताप कहलाता है।"
+   "text": "Answer - The lowest temperature at which a substance catches fire is called its ignition temperature."
   },
   {
    "type": "text",
-   "text": "प्रश्न 5- वियुत उपकरण और पेट्रोल जैसे ज्वलनशील पदार्थों में लगी आग को बुझाने के लिए किस अग्निशामक का प्रयोग किया जाता है?"
+   "text": "Q 5- Which fire extinguisher is used to extinguish fires involving electrical equipment and inflammable materials like petrol?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कार्बन डाइआक्साइड का।"
+   "text": "Answer - Carbon dioxide."
   },
   {
    "type": "text",
-   "text": "प्रश्न 6- मोमबती जलने पर ज्वाला का निर्माण करता है जबकि लकड़ी का कोयला नहीं करता। क्यों?"
+   "text": "Q 6- A candle produces a flame on burning, whereas charcoal does not. Why?"
   },
   {
    "type": "text",
-   "text": "उत्तर - दहन के समय जो पदार्थ वाष्पित होते है वे ज्वाला का निर्माण करते है।"
+   "text": "Answer - Substances which vapourise during burning give flames."
   },
   {
    "type": "text",
-   "text": "मोमबती वाष्पित होता है जबकि लकड़ी का कोयला वाष्पित नहीं होता।"
+   "text": "Wax vapourises, whereas charcoal does not vapourise."
   },
   {
    "type": "text",
-   "text": "प्रश्न 7- सोन और चॉदी को पिघलाने के लिए स्वर्णकार ज्वाला के किस क्षेत्र का उपयोग करता है और क्यो?"
+   "text": "Q 7- Which zone of a flame does a goldsmith use for melting gold and silver, and why?"
   },
   {
    "type": "text",
-   "text": "उत्तर - अदीस क्षेत्र का। क्‍योंकि यह सबसे अधिक ताप वाला क्षेत्र होता है।"
+   "text": "Answer - The non-luminous zone, because it is the hottest zone."
   },
   {
    "type": "text",
-   "text": "प्रश्न 8- विश्व ऊष्णन (ग्लोबल वार्मिंग) का मुख्य कारण क्या है?"
+   "text": "Q 8- What is the main cause of global warming?"
   },
   {
    "type": "text",
-   "text": "उत्तर - CO2"
+   "text": "Answer - CO₂"
   },
   {
    "type": "text",
-   "text": "प्रश्न 9- ईंधनों के अपूर्ण दहन से कौन सा बिषैला गैस बनता हैं।"
+   "text": "Q 9- Which poisonous gas is formed by the incomplete combustion of fuels?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कार्बन मोनोक्साइड।"
+   "text": "Answer - Carbon monoxide."
   },
   {
    "type": "text",
-   "text": "प्रश्न 10- अम्लीय वर्षा का मुख्य कारण क्या है?"
+   "text": "Q 10- What is the main cause of acid rain?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सल्फर और नाइट्रोजन के ऑक्साइड अम्लीय वर्षा का मुख्य कारण है।"
+   "text": "Answer - Oxides of sulphur and nitrogen are the main cause of acid rain."
   },
   {
    "type": "text",
-   "text": "प्रश्न 11- कारण बताइए।"
+   "text": "Q 11- Give reasons."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) एलपीजी लकड़ी से अच्छा घरेलु ईंधन हैं।"
+    "(i) LPG is a better domestic fuel than wood."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर - एलपीजी जलने पर धुँआ नहीं छोडता जबकि लकडी जलने पर धुँआ छोडता है।"
+   "text": "Answer - LPG does not release smoke on burning, whereas wood releases smoke on burning."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1- कागज के कप में पानी को उबालने पर कागज जलता नहीं क्यों?"
+   "text": "Q 1- Why does paper not burn when water is boiled in a paper cup?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कागज के कप को दी जाने वाली ऊष्मा, चालन द्वारा जल में चली जाती है।"
+   "text": "Answer - The heat supplied to the paper cup is transferred to water by conduction."
   },
   {
    "type": "text",
-   "text": "अतः जल की उपस्थिति में ताप कागज के ज्वलन ताप तक पहुँच ही नहीं पाता |"
+   "text": "So, in the presence of water, the ignition temperature of paper is not reached."
   },
   {
    "type": "text",
-   "text": "इसलिए वह जल ही नहीं पाता।"
+   "text": "Hence, it does not burn."
   },
   {
    "type": "text",
-   "text": "प्रश्न 2- जलने के लिए तीन उपयोगी बात लिखिए?"
+   "text": "Q 2- Write the three essential conditions for burning."
   },
   {
    "type": "text",
-   "text": "उत्तर -"
+   "text": "Answer -"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) ज्वननशील पदार्थ",
-    "(ii) ज्वलन ताप",
-    "(iii) ऑक्सीजन"
+    "(i) Combustible substance",
+    "(ii) Ignition temperature",
+    "(iii) Oxygen"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 3- आग पर तुरन्त काबु कैसे पाया जा सकता है?"
+   "text": "Q 3- How can fire be controlled immediately?"
   },
   {
    "type": "text",
-   "text": "उत्तर - आग पर तुरन्त काबु पाने के लिए ऑक्सीजन संपर्क को काट दिया जाता है इसके लिए कई प्रचलित विधियों है जैसे पानी डालना, कार्बन डाइआक्साइड का छिड़काव करना, इनसे ज्वलन ताप भी तुरन्त कम जाता है।"
+   "text": "Answer - To control fire immediately, the contact with oxygen is cut off. There are several common methods for this, such as pouring water or spraying carbon dioxide; these also quickly lower the ignition temperature."
   },
   {
    "type": "text",
-   "text": "प्रश्न4 - वियुत उपकरणों में लगी आग को बुझाने के लिए कार्बन डाइआक्साइड के छिडकाव के क्या लाभ है?"
+   "text": "Q 4- What are the advantages of spraying carbon dioxide to extinguish fires in electrical equipment?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कार्बन डाइआक्साइड से वियुत उपकरणों को कोई हानि नहीं पहुँचती जबकि पानी डालने पर जल विद्युत का चालन कर सकता है।"
+   "text": "Answer - Carbon dioxide does not harm electrical equipment, whereas pouring water may conduct electricity."
   },
   {
    "type": "text",
-   "text": "प्रश्न 5- कार्बन डाइआक्साइड कैसे एक अच्छा अग्निशामक है?"
+   "text": "Q 5- How is carbon dioxide a good fire extinguisher?"
   },
   {
    "type": "text",
-   "text": "या"
+   "text": "Or"
   },
   {
    "type": "text",
-   "text": "प्रश्न 5- समझाइए कि CO2 किस प्रकार आग को नियंत्रित करती है?"
+   "text": "Q 5- Explain how CO₂ is able to control fires."
   },
   {
    "type": "text",
-   "text": "उत्तर - ऑक्सीजन से भारी होने के कारण CO2 आग को एक कंबल की तरह लपेट लेती है। इससे ईंधन और ऑक्सीजन के बीच संपर्क टुट जाता है और आग पर नियंत्रण हो जाता है।"
+   "text": "Answer - CO₂, being heavier than oxygen, covers the fire like a blanket. Since the contact between the fuel and oxygen is cut off, the fire is controlled."
   },
   {
    "type": "text",
-   "text": "प्रश्न 6- दहन कितने प्रकार के होते है?"
+   "text": "Q 6- How many types of combustion are there?"
   },
   {
    "type": "text",
-   "text": "उत्तर - दहन तीन प्रकार के होते है।"
+   "text": "Answer - There are three types of combustion."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) तीव्र दहन",
-    "(iii) स्वतः दहन",
-    "(iii) विस्फोट"
+    "(i) Rapid combustion",
+    "(ii) Spontaneous combustion",
+    "(iii) Explosion"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 7- ज्वाला के तीन भिन्न क्षेत्र कौन कौन से है?"
+   "text": "Q 7- What are the three different zones of a flame?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ज्वाला के तीन भिन्न क्षेत्र निम्न है।"
+   "text": "Answer - The three different zones of a flame are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) अदीस क्षेत्र",
-    "(ii) दीस क्षेत्र",
-    "(iii) ज्योतिहीन क्षेत्र"
+    "(i) Non-luminous zone",
+    "(ii) Luminous zone",
+    "(iii) Dark zone"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 8- उर्जा के ऊष्मीय मान से आप क्या समझते है? इसका मात्रक लिखें।"
+   "text": "Q 8- What do you understand by the calorific value of a fuel? Write its unit."
   },
   {
    "type": "text",
-   "text": "उत्तर - किसी ईंधन के 1 किलोग्राम के पूर्ण दहन से प्रास उष्मा उर्जा की मात्रा, उसका ऊष्मीय मान कहलाता है। इसका मात्रक किलोजूल प्रति किलोग्राम (त८८8) है।"
+   "text": "Answer - The amount of heat energy produced on complete combustion of 1 kg of a fuel is called its calorific value. Its unit is kilojoule per kg (kJ/kg)."
   },
   {
    "type": "text",
-   "text": "प्रश्न 9- ईंधनों के दहन से होने वाले हानिकारक प्रभावों का वर्णन करों।"
+   "text": "Q 9- Describe the harmful effects of burning fuels."
   },
   {
    "type": "text",
-   "text": "ऊत्तर - ईंधनों के दहन से होने वाले हानिकारक प्रभाव -"
+   "text": "Answer - Harmful effects of burning fuels:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) दमा और श्वास रोग उत्पन्न करते है।",
-    "(ii) इनके अपूर्ण दहन से कार्बनमोनोक्साइड जैसा विषैला गैस निकलता है जिससे कमरे में सोये हुूए व्यक्ति की मृत्यु हो सकती है।",
-    "(iii) इनसे निकलने वाले कार्बन डाइआक्साइड से विश्व ऊष्णन बढ़ता हैं।",
-    "(iv) इनके कारण ही अम्लीय वर्षा होती है।"
+    "(i) Cause asthma and respiratory diseases.",
+    "(ii) Their incomplete combustion releases a poisonous gas like carbon monoxide, which can kill a person sleeping in a room.",
+    "(iii) Carbon dioxide released from them increases global warming.",
+    "(iv) They also cause acid rain."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 10- अम्लीय वर्षा के क्या हानिकारक प्रभाव है?"
+   "text": "Q 10- What are the harmful effects of acid rain?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ये फसलों को नष्ट कर देती है। मृदा को अम्लीय बना देती हैं। अम्लीय वर्षा का पानी नदी या तालाब में मिल जाय तो जीव नष्ट हो सकते है।"
+   "text": "Answer - It destroys crops and makes the soil acidic. If acid rain water flows into a river or pond, organisms can die."
   },
   {
    "type": "text",
-   "text": "प्रश्न 11- अम्लीय वर्षा क्या है?"
+   "text": "Q 11- What is acid rain?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सल्फर और नाइट्रोजन के ऑक्साइड वर्षा जल में घुल जाते है तथा अम्ल बनाते है। ऐसी वर्षा अम्लीय वर्षा कहलाती है।"
+   "text": "Answer - Oxides of sulphur and nitrogen dissolve in rain water and form acids. Such rain is called acid rain."
   },
   {
    "type": "icons",
@@ -297,19 +297,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "लघु-उत्तरीय प्रश"
+     "label": "Short-Answer Questions"
     },
     {
      "icon": "ic_2",
-     "label": "अतिरिक्त प्रश्नो"
+     "label": "Additional Questions"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,285 +1,285 @@
 {
- "title": "• प्रकाश सरल (सीधी) रेखाओं में गमन करता है। • प्रकाश विद्युत चंुबकीय तरंग है इसलिए इसे संचरण के लिए माध्यम की आवश्यकता नहीं",
+ "title": "• Light travels in straight lines. • Light is an electromagnetic wave, so it does not require a medium to propagate.",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "प्रकाश वह ऊर्जा है जिसके द्वारा हम वस्तुओं को देख सकते हैं।"
+   "text": "Light is the form of energy by which we can see objects."
   },
   {
    "type": "heading",
-   "text": "प्रकाश के गुण",
+   "text": "Properties of Light",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "• प्रकाश सरल (सीधी) रेखाओं में गमन करता है।...",
+   "caption": "• Light travels in straight lines.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पड़ती।"
+   "text": "require."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "प्रकाश अपारदर्शी वस्तुओं की तीक्ष्ण छाया बनाता है।",
-    "प्रकाश की चाल निर्वात में सबसे अधिक है : 3 × 108 m/s प्रकाश का परावर्तन—उच्च कोटि की पालिश किया हुआ पृष्ठ—जैसे की दर्पण अपने पर पड़ने वाले अधिकांश प्रकाश की परावर्तित कर देता है।"
+    "Light casts sharp shadows of opaque objects.",
+    "The speed of light is maximum in vacuum: 3 × 10⁸ m/s. Reflection of Light—A highly polished surface, such as a mirror, reflects most of the light falling on it."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रकाश के परावर्तन के नियम",
+   "text": "Laws of Reflection of Light",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) आपतन कोण, परावर्तन कोण के बराबर होता है।",
-    "(ii) आपतित किरण, दर्पण के आपतन बिन्दु पर अभिलंब तथा परावर्तित किरण सभी एक ही तल में होते हैं।"
+    "(i) The angle of incidence is equal to the angle of reflection.",
+    "(ii) The incident ray, the normal to the mirror at the point of incidence, and the reflected ray, all lie in the same plane."
    ]
   },
   {
    "type": "text",
-   "text": "प्रतिबिंब—प्रतिबिंब वहाँ बनता है जिस बिंदु पर कम से दो परावर्तित किरणें प्रतिच्छेदित होती हैं या प्रतिच्छेदित प्रतीत होती हैं।"
+   "text": "Image—An image is formed at the point where at least two reflected rays actually meet or appear to meet."
   },
   {
    "type": "heading",
-   "text": "प्रकाश-परावर्तन तथा अपवर्तन",
+   "text": "Light – Reflection and Refraction",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "आभासी प्रतिबिंब"
+   "text": "Virtual Image"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) यह तब बनता है जब प्रकाश की किरणें प्रतिच्छेदित होती प्रतीत होती हैं।",
-    "(ii) इसे परदे पर प्राप्त नहीं कर सकते।",
-    "(iii) आभासी प्रतिबिंब सीधा बनता है।"
+    "(i) It is formed when light rays appear to meet.",
+    "(ii) It cannot be obtained on a screen.",
+    "(iii) A virtual image is always erect."
    ]
   },
   {
    "type": "heading",
-   "text": "वास्तविक प्रतिबिंब",
+   "text": "Real Image",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) यह तब बनता है जब प्रकाश की किरणें वास्तव में प्रतिच्छेदित होती हैं।",
-    "(ii) इसे परदे पर प्राप्त कर सकते हैं।",
-    "(iii) वास्तविक प्रतिबिंब उल्टा बनता है।"
+    "(i) It is formed when light rays actually meet.",
+    "(ii) It can be obtained on a screen.",
+    "(iii) A real image is always inverted."
    ]
   },
   {
    "type": "heading",
-   "text": "समतल दर्पण द्वारा प्राप्त प्रतिबिंब",
+   "text": "Image Formed by a Plane Mirror",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "आभासी एवं सीधा होता है।",
-    "प्रतिबिंब का आकार वस्तु के आकार के बराबर होता है।",
-    "प्रतिबिंब दर्पण के उतने पीछे बनता है जितनी वस्तु की दर्पण से दूरी होती है।",
-    "प्रतिबिंब पार्श्व परिवर्तित होता है। पार्श्व परिवर्तन—इसमें वस्तु का दायां भाग बायां प्रतीत होता है और बायां भाग दायां। गोलीय दर्पण—गोलीय दर्पण का परावर्तक तल अंदर की ओर या बाहर की ओर वक्रित होता है। गोलीय दर्पण जिसका परावर्तक पृष्ठ अंदर की ओर अर्थात् गोले के केंद्र की ओर वक्रित है वह अवतल दर्पण कहलाता है।"
+    "Always virtual and erect.",
+    "The size of the image is equal to that of the object.",
+    "The image formed is as far behind the mirror as the object is in front of it.",
+    "The image is laterally inverted. Lateral inversion—In this, the right side of the object appears as the left side and the left side appears as the right side. Spherical Mirror—The reflecting surface of a spherical mirror may be curved inwards or outwards. A spherical mirror, whose reflecting surface is curved inwards, that is, faces towards the centre of the sphere, is called a concave mirror."
    ]
   },
   {
    "type": "text",
-   "text": "गोलीय दर्पण जिसका परावर्तक पृष्ठ बाहर की ओर वक्रित है, उत्तल दर्पण कहलाता है।"
+   "text": "A spherical mirror whose reflecting surface is curved outwards, is called a convex mirror."
   },
   {
    "type": "heading",
-   "text": "गोलीय दर्पण में सामान्यतः प्रयुक्त होने वाले कुछ शब्द",
+   "text": "Some Common Terms Used in Spherical Mirrors",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ध्रुव—गोलीय दर्पण के परावर्तक पृष्ठ के केंद्र को दर्पण का ध्रुव कहते हैं। यह दर्पण के पृष्ठ पर स्थित होता है। ध्रुव की प्रायः P अक्षर से निरूपिात करते हैं। मुख्य अक्ष—गोलीय दर्पण के ध्रुव तथा वक्रता त्रिज्या से गुजरने वाली एक सीधी रेखा को मुख्य अक्ष कहते हैं। मुख्य अक्ष दर्पण के ध्रुव पर अभिलंब हैं। वक्रता केंद्र—गोलीय दर्पण का परावर्तक पृष्ठ एक गोले का भाग है। इस गोले का केंद्र गोलीय दर्पण का वक्रतता केंद्र कहलाता है। यह अक्षर C से निरूपित किया जाता है।"
+   "text": "Pole—The centre of the reflecting surface of a spherical mirror is a point called the pole. It lies on the surface of the mirror. The pole is usually represented by the letter P. Principal axis—A straight line passing through the pole and the centre of curvature of a spherical mirror is called the principal axis. The principal axis is normal to the mirror at its pole. Centre of curvature—The reflecting surface of a spherical mirror forms a part of a sphere. This sphere has a centre. This point is called the centre of curvature of the spherical mirror. It is represented by the letter C."
   },
   {
    "type": "text",
-   "text": "वक्रता त्रिज्या—गोलीय दर्पण का परावर्तक पृष्ठ जिस गोले का भाग है, उसकी त्रिज्या दर्पण की वक्रता त्रिज्या कहलाती है। इसे अक्षर R से निरूपित किया जाता है। द्वारक (Aperture)—गोलीय दर्पण के परावर्तक पृष्ठतल की वृत्ताकार सीमारेखा का व्यास दर्पण का द्वारक (Aperture) कहलाता है। इसे MN से दर्शाया जाता है।"
+   "text": "Radius of curvature—The radius of the sphere of which the reflecting surface of a spherical mirror forms a part, is called the radius of curvature of the mirror. It is represented by the letter R. Aperture—The diameter of the reflecting surface of a spherical mirror is called its aperture. It is represented by MN."
   },
   {
    "type": "text",
-   "text": "मुख्य फोकस—मुख्य अक्ष पर वह बिंदु जहाँ मुख्य अक्ष के समांतर किरणें आकर मिलती हैं या परावर्तित किरणें मुख्य अक्ष पर एक बिंदु से आती हुई महसूस होती हैं वह बिंदू गोलीय दर्पण का मुख्य फोकस कहलाता है। गोलीय दर्पण के ध्रुव तथा मुख्य फोकस के मध्य की दूरी फोकस दूरी कहलाती है। इसे अक्षर F द्वारा निरूपित करते हैं।"
+   "text": "Principal focus—A point on the principal axis where rays parallel to the principal axis meet after reflection or appear to come from a point on the principal axis is called the principal focus of the spherical mirror. The distance between the pole and the principal focus of a spherical mirror is called the focal length. It is represented by the letter f."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "छोटे द्वारक के गोलीय दर्पणों के लिए वक्रता त्रिज्या फोकस दूरी से दुगुनी होती है। हम इस संबंध को R = 2F द्वारा व्यक्त करते हैं।"
+    "For spherical mirrors of small apertures, the radius of curvature is found to be equal to twice the focal length. We put this as R = 2f."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रकाश-परावर्तन तथा अपवर्तन",
+   "text": "Light – Reflection and Refraction",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "अवतल दर्पण के किरण आरेख बनाने के कुछ नियम",
+   "text": "Rules for Drawing Ray Diagrams of a Concave Mirror",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) दर्पण के मुख्य अक्ष के समांतर प्रकाश किरण परावर्तन के पश्चात अवतल दर्पण के मुख्य फोकस से गुजरेगी।",
-    "(2) अवतल दर्पण के मुख्य फोकस से गुजरने वाली किरण परावर्तन के पश्चात मुख्य अक्ष के समांतर निकलेगी।",
-    "(3) अवतल दर्पण के वक्रता केन्द्र से गुजरने वाली किरण परावर्तन के पश्चात उसी दिशा में वापस परावर्तित हो जाती है।",
-    "(4) अवतल दर्पण के बिंदु P की ओर मुख्य अक्ष से तिर्यक दिशा में आपतित किरण तिर्यक दिशा में ही परावर्तित होती है। आपतित तथा परावर्तित किरणें आपतन बिंदु पर मुख्य अक्ष से समान कोण बनाती है।"
+    "(1) A ray parallel to the principal axis, after reflection, will pass through the principal focus in case of a concave mirror.",
+    "(2) A ray passing through the principal focus of a concave mirror, after reflection, will emerge parallel to the principal axis.",
+    "(3) A ray passing through the centre of curvature of a concave mirror, after reflection, is reflected back along the same path.",
+    "(4) A ray incident obliquely to the principal axis, towards a point P (pole of the mirror), on the concave mirror is reflected obliquely. The incident and reflected rays follow the laws of reflection at the point of incidence (point P), making equal angles with the principal axis."
    ]
   },
   {
    "type": "heading",
-   "text": "अवतल दर्पण द्वारा बिंब की विभिन्न स्थितियों के लिए बने प्रतिबिंब",
+   "text": "Image formation by a concave mirror for different positions of the object",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बिंब की सिथति प्रतिबिंब की स्थिति प्रतिबिंब का प्रतिबिंब की प्रकृति आकार"
+   "text": "Position of the object | Position of the image | Size of the image | Nature of the image"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) अनंत पर फोकस F पर अत्यधिक छोटा वास्तविक तथा उलटा बिंदु साइज",
-    "(ii) C से परे F तथा C के बीच छोटा वास्तविक तथा उलटा",
-    "(iii) C पर C पर समान साइज वास्तविक तथा उलटा",
-    "(iv) C तथा F के बीच C से परे बड़ा वास्तविक तथा उलटा",
-    "(iv) F पर अनंत पर अत्यधिक बड़ा वास्तविक तथा उलटा",
-    "(vi) P तथा F के बीच दर्पण के पीछे विवर्धित बड़ा आभासी तथा सीधा बिंब की सिथति किरण आरेख",
-    "1. अनंत पर",
-    "2. C से परे",
-    "3. C पर"
+    "(i) At infinity | At the focus F | Highly diminished, point-sized | Real and inverted",
+    "(ii) Beyond C | Between F and C | Diminished | Real and inverted",
+    "(iii) At C | At C | Same size | Real and inverted",
+    "(iv) Between C and F | Beyond C | Enlarged | Real and inverted",
+    "(v) At F | At infinity | Highly enlarged | Real and inverted",
+    "(vi) Between P and F | Behind the mirror | Enlarged | Virtual and erect | Position of object | Ray diagram",
+    "1. At infinity",
+    "2. Beyond C",
+    "3. At C"
    ]
   },
   {
    "type": "heading",
-   "text": "प्रकाश-परावर्तन तथा अपवर्तन",
+   "text": "Light – Reflection and Refraction",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "4. C तथा F के बीच",
-    "5. F पर",
-    "6. P तथा F के बीच"
+    "4. Between C and F",
+    "5. At F",
+    "6. Between P and F"
    ]
   },
   {
    "type": "heading",
-   "text": "अवतल दर्पणों के उपयोग",
+   "text": "Uses of Concave Mirrors",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) सामान्यतः टॉर्च, सर्चलाइट तथा वाहनों की हैडलाइट में प्रकाश का शक्तिशाली समांतर किरण पुंज प्राप्त करने के लिए किया जाता है।",
-    "(2) दंत विशेषज्ञ अवतल दर्पणों का उपयोग मरीजों के दाँतों का बड़ा प्रतिबिंब देखने के लिए करते हैं।",
-    "(3) इन्हें प्रायः चेहरे का बड़ा प्रतिबिंब देखने के लिए शेविंग दर्पणों के रूप में उपयोग किया जाता है।",
-    "(4) सौर भट्टियों में सूर्य के प्रकाश को केंद्रित करने के लिए बड़े अवतल दर्पणों का उपयोग किया जाता है।"
+    "(1) Commonly used in torches, search-lights and vehicles headlights to get powerful parallel beams of light.",
+    "(2) Dentists use concave mirrors to see large images of the teeth of patients.",
+    "(3) Often used as shaving mirrors to see a larger image of the face.",
+    "(4) Large concave mirrors are used to concentrate sunlight to produce heat in solar furnaces."
    ]
   },
   {
    "type": "heading",
-   "text": "उत्ताल दर्पण",
+   "text": "Convex Mirror",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. उत्तल दर्पण के मुख्य अक्ष के समांतर प्रकाश किरण परावर्तन के पश्चात दर्पण के मुख्य फोकस से अपसरित होती प्रतीत होगी।",
-    "2. उत्तल दर्पण के मुख्य फोकस से गुजरने वाला किरण परावर्तन के पश्चात मुख्य अक्ष के समांतर निकलेगी।",
-    "3. उत्तल दर्पण के वक्रता केन्द्र की ओर निर्देशित किरण परावर्तन के पश्चात उसी दिशा में वापस परावर्तित हो जाती है।",
-    "4. उत्तल दर्पण के बिंदु P की ओर मुख्य अक्ष से तिर्यक दिशा में आपतित किरण तिर्यक दिशा में ही परावर्तित होती है। आपतित तथा परावर्तित किरणें आपतन बिंदु पर मुख्य अक्ष से समान कोण बनाती है।"
+    "1. A ray parallel to the principal axis, after reflection, will appear to diverge from the principal focus in case of a convex mirror.",
+    "2. A ray which is directed towards the principal focus of a convex mirror, after reflection, will emerge parallel to the principal axis.",
+    "3. A ray directed in the direction of the centre of curvature of a convex mirror, after reflection, is reflected back along the same path.",
+    "4. A ray incident obliquely to the principal axis, towards a point P (pole of the mirror), on a convex mirror is reflected obliquely. The incident and reflected rays make equal angles with the principal axis at the point of incidence."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रकाश-परावर्तन तथा अपवर्तन",
+   "text": "Light – Reflection and Refraction",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्ताल दर्पण द्वारा बने प्रतिबिंब की प्रकृति, स्थिति तथा आपेक्षिक आकार क्रम बिंब की स्थिति प्रतिबिंब की स्थिति प्रतिबिंब का प्रतिबिंब की सं- आकार प्रकृति"
+   "text": "Nature, position and relative size of the image formed by a convex mirror: S. No. | Position of the object | Position of the image | Size of the image | Nature of the image"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. अनन्त पर फोकस पर दर्पण अत्याधिक छोटा आभासी तथा सीधा के पीछे बिंदु के आकार का",
-    "2. अनन्त तथा दर्पण P तथा F के बीच छोटा आभासी तथा सीधा के ध्रुव P के बीच दर्पण के पीछे"
+    "1. At infinity | At the focus F, behind the mirror | Highly diminished, point-sized | Virtual and erect",
+    "2. Between infinity and the pole P of the mirror | Between P and F, behind the mirror | Diminished | Virtual and erect"
    ]
   },
   {
    "type": "heading",
-   "text": "किरण आरेख",
+   "text": "Ray Diagram",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. अनन्त पर",
-    "2. अनन्त तथा दर्पण के ध्रुव P के बीच"
+    "1. At infinity",
+    "2. Between infinity and the pole P of the mirror"
    ]
   },
   {
    "type": "heading",
-   "text": "उत्ताल दर्पणों के उपयोग",
+   "text": "Uses of Convex Mirrors",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. उत्तल दर्पणों का उपयोग सामान्यतः वाहनों में किया जाता है। इनमें ड्राइवर अपने पीछे के वाहनों को देख सकते हैं। उत्तल दर्पणों को इसलिए प्राथमिकता दी जाती हैं क्योंकि ये सदैव सीधा तथा छोटा प्रतिबिंब बनाते हैं और ड्राइवर को अपने पीछे के बहुत बड़े क्षेत्र को देखने में समर्थ बनाते हैं।",
-    "2. दुकानों में इनका इस्तेमाल सिक्योरिटी दर्पण के रूप में किया जाता है।"
+    "1. Convex mirrors are commonly used as rear-view (wing) mirrors in vehicles. These mirrors are fitted on the sides of the vehicle, enabling the driver to see traffic behind him/her to facilitate safe driving. Convex mirrors are preferred because they always give an erect, though diminished, image and allow the driver to view a much larger area.",
+    "2. They are used as security mirrors in shops."
    ]
   },
   {
    "type": "heading",
-   "text": "गोलीय दर्पणों द्वारा परावर्तन के लिए चिन्ह परिपाटी",
+   "text": "Sign Convention for Reflection by Spherical Mirrors",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) बिंब हमेशा दर्पण के बाइं ओर रखा जाता है। इसका अर्थ है कि दर्पण पर बिंब से प्रकाश बाइं ओर से आपतित होता है।",
-    "(ii) मुख्य अक्ष के समांतर सभी दूरियाँ दर्पण के ध्रुव से मापी जाती हैं।",
-    "(iii) मूल बिंदु के दाइं ओर (+ x – अक्ष के अनुदिश) मापी गई सभी दूरियाँ धनात्मक मानी जाती हैं जबकि मूल बिंदु के बाइं ओर (– x – अक्ष के अनुदिश) मापी गई दूरियाँ ऋणात्मक मानी जाती हैं।",
-    "(iv) मुख्य अक्ष के लंबवत तथा ऊपर की ओर (+ y – अक्ष के अनुदिश) मापी जाने वाली दूरियाँ धनात्मक मानी जाती हैं।",
-    "(v) मुख्य अक्ष के लंबवत तथा नीचे की ओर (– y – अक्ष के अनुदिश) मापी जाने वाली दूरियाँ ऋणात्मक मानी जाती हैं।",
-    "बिंब की दूरी (u) हमेशा ऋणात्मक होती है।",
-    "अवतल दर्पण की फोकस दूरी हमेशा ऋणात्मक होती है।",
-    "उत्तल दर्पण की फोकस दूरी हमेशा धनात्मक होती है। दर्पण सूत्र—"
+    "(i) The object is always placed to the left of the mirror. This implies that the light from the object falls on the mirror from the left-hand side.",
+    "(ii) All distances parallel to the principal axis are measured from the pole of the mirror.",
+    "(iii) All the distances measured to the right of the origin (along + x-axis) are taken as positive while those measured to the left of the origin (along – x-axis) are taken as negative.",
+    "(iv) Distances measured perpendicular to and above the principal axis (along + y-axis) are taken as positive.",
+    "(v) Distances measured perpendicular to and below the principal axis (along – y-axis) are taken as negative.",
+    "Object distance (u) is always negative.",
+    "The focal length of a concave mirror is always negative.",
+    "The focal length of a convex mirror is always positive. Mirror Formula—"
    ]
   },
   {
    "type": "text",
-   "text": "1 1 1 v u f + = v = प्रतिबिंब की दूरी u = बिंब की दूरी f = फोकस दूरी आवर्धन—गोलीय दर्पण द्वारा उत्पन्न वह आपेक्षिक विस्तार है जिससे ज्ञन होता है कि कोई प्रतिबिंब बिंब की अपेक्षा कितना गुना आवर्धित है, इसे प्रतिबिंब की ऊँचाई तथा बिंब की ऊँचाई के अनुपात रूप में व्यक्त किया जाता है।"
+   "text": "1/v + 1/u = 1/f, where v = image distance, u = object distance, f = focal length. Magnification—Magnification produced by a spherical mirror gives the relative extent to which the image of an object is magnified with respect to the object size. It is expressed as the ratio of the height of the image to the height of the object."
   },
   {
    "type": "heading",
-   "text": "प्रकाश-परावर्तन तथा अपवर्तन",
+   "text": "Light – Reflection and Refraction",
    "color": "orange"
   },
   {
@@ -290,14 +290,14 @@
    "type": "list",
    "color": "red",
    "items": [
-    "यदि ‘m’ ऋणात्मक है तो प्रतिबिंब वास्तविक होता है।",
-    "यदि ‘m’ धनात्मक है तो प्रतिबिंब आभासी बनता है।",
-    "यदि hi = h₀ तो m = 1 – प्रतिबिंब का आकार बिंब के बराबर है।",
-    "यदि hi > h₀ तो m > 1 – प्रतिबिंब बिंब से बड़ा होता है।",
-    "यदि hi < h₀ तो m < 1 – प्रतिबिंब बिंब से छोटा होता है। समतल दर्पण का आवर्धन सदैव + 1 होता है (+) साइन आभासी प्रतिबिंब दर्शाता है। (1) दर्शाता है कि प्रतिबिंब का आकार बिंब के आकार के बराबर है।",
-    "यदि m = + ve और m < 1 तो दर्पण उत्तल है।",
-    "यदि m = + ve और m > 1 तो दर्पण अवतल है।",
-    "यदि m = – ve और तो दर्पण अवतल है।"
+    "If 'm' is negative, the image is real.",
+    "If 'm' is positive, the image is virtual.",
+    "If hi = h₀, then m = 1 – size of the image is equal to that of the object.",
+    "If hi > h₀, then m > 1 – image is larger than the object.",
+    "If hi < h₀, then m < 1 – image is smaller than the object. Magnification of a plane mirror is always +1; the (+) sign indicates a virtual image, and (1) indicates that the size of the image is equal to the size of the object.",
+    "If m = +ve and m < 1, then the mirror is convex.",
+    "If m = +ve and m > 1, then the mirror is concave.",
+    "If m = –ve, then the mirror is concave."
    ]
   },
   {
@@ -306,19 +306,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रकाश के गुण"
+     "label": "Properties of Light"
     },
     {
      "icon": "ic_2",
-     "label": "प्रकाश के परावर्"
+     "label": "Laws of Reflection of Light"
     },
     {
      "icon": "ic_3",
-     "label": "प्रकाश-परावर्तन "
+     "label": "Light – Reflection and Refraction"
     },
     {
      "icon": "ic_4",
-     "label": "वास्तविक प्रतिबि"
+     "label": "Real Image"
     }
    ]
   }

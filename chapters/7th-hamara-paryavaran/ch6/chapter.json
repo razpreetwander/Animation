@@ -1,184 +1,184 @@
 {
- "title": "पाठ-6 प्राकृतिक वनस्पतिं एवं वन्य जीवन",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6: Natural Vegetation and Wildlife",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "ऊँचाई में परिवर्तन के साथ जलवायु में परिवर्तन होता है तथा इसके कारण प्राकृतिक वनस्पति में भी बदलाव आता है वनस्पति की वृद्धि तापमान एवंनमि पर निर्भर करती है।"
+   "text": "With changes in height, the climate changes and this brings changes in natural vegetation as well. The growth of vegetation depends on temperature and moisture."
   },
   {
    "type": "text",
-   "text": "प्राकृतिक वनस्पति को तीन भागों में बाँटा गया है।"
+   "text": "Natural vegetation is generally classified into three broad categories."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-6 प्राकृतिक वनस्पतिं एवं वन्य जीवन",
+   "caption": "Chapter 6: Natural Vegetation and Wildlife",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. वन:- जो वृक्ष तापमान एवं परिपूर्ण वर्षा वाले क्षेत्रों में उगते है। सघन एवं खुले वन विकसित होते हैं।",
-    "2. घासस्थल:- जो मध्यम वर्षा वाले क्षेत्र में विकसित होते हैं।",
-    "3. काँटेदार:- काँटेदार झाड़ एवं झाड़ियाँ केवल शुष्क क्षेत्रों में पैदा होते है।"
+    "1. Forests: Trees grow in areas with suitable temperature and plentiful rainfall, forming dense and open forests.",
+    "2. Grasslands: These grow in regions of moderate rainfall.",
+    "3. Shrubs: Thorny shrubs and scrubs grow only in dry regions."
    ]
   },
   {
    "type": "heading",
-   "text": "वनस्पति के प्रकार",
+   "text": "Types of Vegetation",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "उष्णकटिंबंधीय सदाबहार वन",
-   "text": "इन वनों को उष्णकटिबंधीय वर्षा वन भी कहते हैं। ये घने वन भूमध्य रेखा एवं उष्णकटिबंध के पास पाए जाते हैं। ये क्षेत्र गर्म होते हैं एवं पूरे वर्ष यहाँ अत्यधिक वर्षा होती है।",
+   "term": "Tropical Evergreen Forests",
+   "text": "These forests are also called tropical rainforests. These thick forests occur near the equator and close to the tropics. These regions are hot and receive heavy rainfall throughout the year.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "यहाँ का मौसम कभी शुष्क नहीं होता, इसलिए यहाँ के पेड़ो की पत्तियाँ पूरी तरह नहीं झड़ती। इसलिए इन्हें सदाबहार कहते हैं।"
+   "text": "Since there is no particular dry season here, the trees do not shed their leaves altogether, which is why they are called evergreen."
   },
   {
    "type": "text",
-   "text": "काफी घने वृक्षों की मोटी वितान के कारण दिन के समय भी सूर्य का प्रकाश वन के अंदर तक नहीं पहुँच पाता है।"
+   "text": "Due to the thick canopies of closely spaced trees, sunlight does not penetrate inside the forest even during the day."
   },
   {
    "type": "text",
-   "text": "आमतौर पर यहाँ दृढ़ वृक्ष जैसे रोज़वुड, आबनूस, महगांई आदि पाए जाते हैं।"
+   "text": "Hardwood trees like rosewood, ebony, and mahogany are commonly found here."
   },
   {
    "type": "def",
-   "term": "उष्णकटिंबंधीय पर्णपाती वन",
-   "text": "इन वनों को मानसूनी वन भी कहते हैं। जो भारत, उत्तरी आस्ट्रेलिया एवं मध्य अमेरिका के बड़े हिस्सों में पाए जाते हैं। इन क्षेत्रों में मौसमी परिवर्तन होते रहते हैं।",
+   "term": "Tropical Deciduous Forests",
+   "text": "These are also known as monsoon forests and are found across large parts of India, northern Australia, and Central America. These regions experience seasonal changes.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जल संरक्षित रखने के लिए शुष्क मौसम में यहाँ के वृक्ष पत्तियाँ झाड़ देते हैं। इन वनों में पाए जाने वाले दृढ़ काष्ठ वृक्षों में साल, सागवान, नीम,शीशम हैं।"
+   "text": "Trees here shed their leaves in the dry season to conserve water. Hardwood trees found in these forests include sal, teak, neem, and shisham."
   },
   {
    "type": "text",
-   "text": "इनसें फर्नीचर, यातायात एवं निर्माण सामग्री बनाने के लिए बहुत उपयोगी होते हैं।"
+   "text": "Hardwood trees are extremely useful for making furniture, transport vehicles, and construction materials."
   },
   {
    "type": "text",
-   "text": "इन प्रदेशों में आमतौर पर पाए जाने वाले जानवर हैं – बाघ, शेर, बंदर आदि।"
+   "text": "Animals commonly found in these regions are tigers, lions, monkeys, etc."
   },
   {
    "type": "def",
-   "term": "शीतोष्ण सदाबहार वन",
-   "text": "ये वन मध्य अक्षांश के तटीय प्रदेशों में स्थित हैं ये सामान्यत: महाद्वीपों के पूर्वी किनारों पर पाए जाते हैं।",
+   "term": "Temperate Evergreen Forests",
+   "text": "These forests are located in the mid-latitudinal coastal regions and are commonly found along the eastern margins of the continents.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "जैसे दक्षिण -पूर्व अमेरिका, दक्षिण चीन एवं दक्षिण -पूर्वी ब्राजील। यहाँ बांज, चीड़ एवं यूकेलिप्टस जैसे दृढ़ एवं मुलायम दोनों प्रकार के पेड़ पाए जाते हैं।"
+   "text": "For example, in south-east USA, South China, and south-east Brazil. Both hard and soft wood trees like oak, pine, and eucalyptus are found here."
   },
   {
    "type": "def",
-   "term": "शीतोष्ण पर्णपाती वन",
-   "text": "उच्च अक्षांश की ओर बढ़ने पर अधिक शीतोष्ण पर्णपाती वन मिलते हैं।",
+   "term": "Temperate Deciduous Forests",
+   "text": "As we move towards higher latitudes, more temperate deciduous forests are found.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "ये उत्तर-पूर्वी अमेरिका, चीन, न्यूजीलैंड, चिली एवं पश्चिमी यूरोप के तटीय प्रदेशों में पाए जाते हैं।"
+   "text": "These are found in north-eastern USA, China, New Zealand, Chile, and the coastal regions of Western Europe."
   },
   {
    "type": "text",
-   "text": "ये अपनी पतियाँ शुष्क मौसम में झाड़ देते हैं। यहाँ बांज, ऐश, बीच पेड़ पाए जाते हैं।"
+   "text": "They shed their leaves in the dry season. Common trees found here are oak, ash, and beech."
   },
   {
    "type": "text",
-   "text": "हिरण, लोमड़ी, भेड़िये जानवर और फ़िजेंट तथा मोनाल पक्षी पाए जाते हैं।"
+   "text": "Deer, foxes, and wolves are common animals, while pheasants and monals are birds found here."
   },
   {
    "type": "def",
-   "term": "भूमध्यसागरीय वनस्पति",
-   "text": "यहाँ भूमध्यसागरीय वनस्पतियाँ पाई जाती हैं। यह अधिकतर यूरोप, अफ्रीका एवं एशिया के भूमध्यसागर के समीप वाले प्रदेशो में पाई जाती हैं।",
+   "term": "Mediterranean Vegetation",
+   "text": "Mediterranean vegetation is found here, mostly in regions around the Mediterranean Sea in Europe, Africa, and Asia.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "ये वनस्पतियाँ भूमध्यसागर के बाहरी प्रदेशों जैसे – संयुक्त राज्य अमेरिका के लिफोर्निया, दक्षिणी- पश्चिमी अफ्रीका, दक्षिण-पश्चिमी दक्षिण अमेरिका एवं दक्षिण-पश्चिमी आस्ट्रेलिया में भी पाई जाती हैं।"
+   "text": "This kind of vegetation is also found outside the actual Mediterranean region in California in the USA, south-west Africa, south-western South America, and south-west Australia."
   },
   {
    "type": "text",
-   "text": "इन प्रदेशों में गर्म -शुष्क, ग्रीष्म एवं वर्षा वाली मृदु शीत ऋतुएँ होती है।"
+   "text": "These regions experience hot dry summers and mild rainy winters."
   },
   {
    "type": "text",
-   "text": "इन क्षेत्रों आमतौर पर संतरा, अंजीर, जैतून एवं अंगूर जैसे नींबु-वंश खट्टे (सिट्रस ) के फल पैदा किए जाते है।"
+   "text": "Citrus fruits such as oranges, figs, olives, and grapes are commonly cultivated in these areas."
   },
   {
    "type": "def",
-   "term": "शंकुधारी वन",
-   "text": "-उत्तरी गोलार्ध के उच्च अक्षांशो ( 50 -70सेल्सियस ) में शंकुधारी वन पाए जाते हैं। इन्हें ‘ टेगा ‘ भी कहते हैं।",
+   "term": "Coniferous Forests",
+   "text": "In the higher latitudes (50°–70°) of the Northern Hemisphere, coniferous forests are found. These are also called 'Taiga'.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ये वन अधिक ऊँचाइयों पर भी पाए जाते हैं। ये वृक्ष हिमालय में पाए जाते हैं। ये लंबे, नरम काष्ठ वाले सदाबहार वृक्ष होते हैं।"
+   "text": "These forests are also seen at higher altitudes and are found in the Himalayas. They are tall, softwood evergreen trees."
   },
   {
    "type": "text",
-   "text": "इन वृक्षों के काष्ठ का उपयोग लुगदी बनाने, अखबारी कागज़, तथा नरम काष्ठ का उपयोग माचिस एवं पैकिंग के लिए बक्से बनाने के लिए भी किया जाता हैं। चीड़, देवदार मुख्य पेड़ और मिंक, ध्रुवीय भालू जानवर पाए जाते हैं।"
+   "text": "The woods of these trees are very useful for making pulp, which is used for manufacturing paper and newsprint; softwood is also used for making matchboxes and packing boxes. Chir, pine, and cedar are the main trees, while mink and polar bear are among the animals found here."
   },
   {
    "type": "def",
-   "term": "उष्णकटिंबंधीय घासस्थल",
-   "text": "ये वन भूमध्य रेखा के किसी भी तरफ उग जाते हैं और भूमध्य रेखा के दोनों ओर से उष्णकटिबंघ क्षेत्र तक फैले हैं। यहाँ वनस्पति निम्न से मध्य वर्षा वाले क्षेत्रों में पैदा होती है।",
+   "term": "Tropical Grasslands",
+   "text": "These grasslands occur on either side of the equator and extend up to the tropics. This vegetation grows in areas of moderate to low rainfall.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "यह घास काफ़ी ऊँची लगभग 3 से 4 मित्र की ऊँचाई तक बढ़ सकती है।"
+   "text": "The grass here can grow very tall, about 3 to 4 metres in height."
   },
   {
    "type": "text",
-   "text": "यहाँ हाथी, ज़ेबरा, जिराफ़, हिरण, तेंदुआ आदि जानवर पाए जाते हैं।"
+   "text": "Elephants, zebras, giraffes, deer, and leopards are common animals found here."
   },
   {
    "type": "def",
-   "term": "पूर्वी अफ्रीका",
-   "text": "सवाना, ब्राजील – कंपोस, वेनेजुएला – लानोस",
+   "term": "East Africa",
+   "text": "Savanna, Brazil – Campos, Venezuela – Llanos",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "शीतोष्ण घासस्थल",
-   "text": "ये मध्य अक्षांशीय क्षेत्रों और महाद्वीपों के भीतरी भागों में पाए जाते हैं। यहाँ घास आमतौर पर छोटी एवं पौष्टिक होती है। शीतोष्ण प्रदेशों में सामान्यत: जंगली मैंस, बाइसन, एंटीलोप पाए जाते हैं।",
+   "term": "Temperate Grasslands",
+   "text": "These are found in the mid-latitudinal zones and in the interior parts of the continents. The grass here is usually short and nutritious. Wild buffaloes, bisons, and antelopes are common in the temperate region.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अर्जेन्टीना",
-   "text": "पैंपास, उत्तरी अमेरिका – प्रेयरी, दक्षिण अफ्रीका – वेल्ड स्टेपी, आस्ट्रेलिया – डान",
+   "term": "Argentina",
+   "text": "Pampas, North America – Prairie, South Africa – Veld, Steppe, Australia – Downs",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "कँटीली झाड़ियाँ",
-   "text": "शुष्क रेगिस्तान प्रदेशों में पाई जाती हैं। उष्णकटिबंधीय रेगिस्तान, महाद्वीपों के पश्चिमी किनारों पर पाए जाते हैं। तीव्र गर्मी एवं बहुत कम वर्षा के कारण यहाँ वनस्पतियों की कमी रहती है।",
+   "term": "Thorny Bushes",
+   "text": "These are found in dry desert-like regions. Tropical deserts are located on the western margins of the continents. The vegetation cover is scarce here because of scanty rain and scorching heat.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "श्रुवीय प्रदेश",
-   "text": "अत्यधिक ठंडा इलाका यहाँ बहुत सीमित प्राकृतिक वनस्पति मिलती है। यहाँ केवल काई, लाइकेन एवं छोटी झड़ियाँ पाई जाती हैं। ये अल्पकालिक पग्रीष्म ऋतु के दौरान विकसित होती हैं।",
+   "term": "Polar Region",
+   "text": "In extremely cold regions, the growth of natural vegetation is very limited. Only mosses, lichens, and very small shrubs are found here, growing during the very short summer.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इसे टुंड्रा प्रकार की वनस्पति कहा जाता है। ये वनस्पतियाँ यूरोप, एशिया एवं उत्तरी अमेरिका के ध्रुवीय प्रदेशों में पाई जाती है।"
+   "text": "This is called Tundra type of vegetation. This vegetation is found in the polar areas of Europe, Asia, and North America."
   },
   {
    "type": "text",
-   "text": "यहाँ सील, वालरस,ध्रुवीय भालू, घ्रुवीय उल्लू बर्फीली लोमड़ी आदि जानवर पाए जाते है।"
+   "text": "The animals found here include seals, walruses, polar bears, snowy owls, and arctic foxes."
   },
   {
    "type": "icons",
@@ -186,19 +186,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "वनस्पति के प्रका"
+     "label": "Types of Vegetation"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

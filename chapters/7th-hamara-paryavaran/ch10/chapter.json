@@ -1,78 +1,78 @@
 {
- "title": "पाठ-10 रेगिस्तान में जीवन",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 10: Life in the Deserts",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "रेगिस्तान",
-   "text": "यह एक शुष्क प्रदेश हैं जहाँ अत्यधिक उच्च अथवा निम्न तापमान एवं विरल वनस्पति हैं। तापमान के आधार पर रेगिस्तान गर्म या ठंडे हो सकते है। भारत में गर्म रेगिस्तान – थार और भारत में ठंडा",
+   "term": "Desert",
+   "text": "It is an arid region characterised by extremely high or low temperatures and has scarce vegetation. Depending on the temperatures, there can be hot deserts or cold deserts. Hot desert in India – Thar, and cold in India",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "रेगिस्तान",
-   "text": "लद्दाख -विश्व का गर्म रेगिस्तान सहारा -एशिया का गर्म रेगिस्तान गोबी –भारत का गर्म रेगिस्तान थार",
+   "term": "Desert",
+   "text": "Ladakh – World's hot desert: Sahara – Asia's desert: Gobi – India's hot desert: Thar",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-10 रेगिस्तान में जीवन",
+   "caption": "Chapter 10: Life in the Deserts",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "गर्म रेगिंस्तान-सहारा",
-   "text": "अफ्रीका महाद्वीप के उत्तरी अफ्रीका के बड़े भू-भाग पर फैला विश्व का सबसे बड़ा रेगिस्तान है। यह लगभग 8.54 लाख वर्ग किलोमीटर के क्षेत्र में फैला हुआ सहारा रेगिस्तान ग्यारह देशों से घिरा हुआ हैं। ये देश है -अल्जीरिया, चाड, मिस्र, लीबिया, माली मॉरिटानिया, मोरक्को, नाइजर, सूडान, ट्यूनीशिया एवं पश्चिमी सहारा।",
+   "term": "The Hot Desert – Sahara",
+   "text": "Covering a large part of North Africa, it is the world's largest desert. Spreading over an area of around 8.54 lakh sq. km, the Sahara Desert is surrounded by eleven countries: Algeria, Chad, Egypt, Libya, Mali, Mauritania, Morocco, Niger, Sudan, Tunisia, and Western Sahara.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "सहारा मरुस्थल रेत, बालू की परत, बजरी के मैदान, नग्न सतह के उत्थित पठार, ये सतह 2,500 मीटर से भी अधिक ऊँची हैं।"
+   "text": "The Sahara desert has vast stretches of sands, gravel plains, and elevated plateaus with bare rocky surface; these rocky surfaces may be more than 2500 m high at some places."
   },
   {
    "type": "def",
-   "term": "सहारा रेगिस्तान",
-   "text": "आज का सहारा रेगिस्तान एक समय पूर्णतया हरा-भरा मैदान था। सहारा की गुफाओं से प्राप्त चित्रों से ज्ञात होता है की यहाँ नदियाँ तथा मगर पाए जाते थे। हाथी, शेर, जिराफ़, शतुरमुर्ग, भेड़ , पशु, बकरियाँ सामान्य जानवर थे।",
+   "term": "Sahara Desert",
+   "text": "Today's Sahara was once a lush green plain. Cave paintings in Sahara show that there used to be rivers with crocodiles. Elephants, lions, giraffes, ostriches, sheep, cattle, and goats were common animals.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जलवायु परिवर्तन ने इसे बहुत गर्म व् शुष्क प्रदेश में बदल दिया है।"
+   "text": "Change in climate has transformed it into a very hot and dry region."
   },
   {
    "type": "text",
-   "text": "सहारा के अल अजीजिया क्षेत्र में, जो त्रिपोली, लीबिया के दक्षिणी भाग में स्थित है, यहाँ सबसे अधिक तापमान 1922 में 57.7 सेल्सियस दर्ज किया गया था।"
+   "text": "Al Azizia in the Sahara desert, south of Tripoli, Libya, recorded the highest temperature of 57.7°C in 1922."
   },
   {
    "type": "def",
-   "term": "जलवायु",
-   "text": "सहारा रेगिस्तान जलवायु अत्यधिक गर्म व् शुष्क है। यहाँ की वर्षा ऋतु अल्पकाल के लिए होती है। यहाँ बादल रहित निर्मल होता है। यहाँ नमी संचय होने की अपेक्षा तेजी से वाष्पित हो जाती है।",
+   "term": "Climate",
+   "text": "The climate of the Sahara desert is scorching hot and parched dry. It has a short rainy season. The sky is cloudless and clear. Here, moisture evaporates faster than it accumulates.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "दिन में तापमान 50 सेल्सियस से ऊपर पहुँच जाता है, रातें अत्यधिक ठंडी होती है तथा तापमान गिरकर हिमांक बिंदु, लगभग 0 सेल्सियस तक पहुँच जाता है।"
+   "text": "Temperatures during the day may soar above 50°C, while the nights may be freezing cold with temperatures nearing the freezing point, almost 0°C."
   },
   {
    "type": "def",
-   "term": "वनस्पति एवं प्राणिजात",
-   "text": "कैक्ट्स, खजूर के पेड़ एवं एकेशिया पाए जाते हैं। ऊँट, लकड़बग्घा, सियार, लोमड़ी, बिच्छू, साँपो की विभन्‍न जातियाँ एवं छिपकलियाँ यहाँ के प्रमुख जीव-जंतु हैं।",
+   "term": "Flora and Fauna",
+   "text": "Cactus, date palms, and acacia are found here. Camels, hyenas, jackals, foxes, scorpions, many varieties of snakes, and lizards are the prominent animal species living here.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "मोरक्को में टैफिलालेट मरुघान ऐसा ही विशाल मरुघान है, जो 13,000 वर्ग किलोमीटर के क्षेत्र में फैला है।"
+   "text": "The Tafilalet Oasis in Morocco is a large oasis with an area of about 13,000 sq. km."
   },
   {
    "type": "text",
-   "text": "ये उपजाऊ क्षेत्र होते हैं। इनके आसपास निवास करते हैं एवं खजूर के पेड़ तथा अन्य फसलें उगाते हैं।"
+   "text": "These are fertile areas. People settle around these water bodies and grow date palms and other crops."
   },
   {
    "type": "text",
-   "text": "मरुघान-खजूर के पेड़ो से घिरे हरित द्वीप पाए जाते है।"
+   "text": "Oasis – green islands with date palms surrounding them are found."
   },
   {
    "type": "icons",
@@ -80,19 +80,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

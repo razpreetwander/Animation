@@ -1,22 +1,22 @@
 {
- "title": "पाठ 8. चतुर्भुज",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 8. Quadrilaterals",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 8.1",
+   "text": "Exercise 8.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. एक चतुर्भुज के कोण 3: 5: 9:13 के अनुपात में हैं | इस चतुर्भुज के सभी कोण ज्ञात कीजिए |"
+   "text": "Q1. The angles of a quadrilateral are in the ratio 3 : 5 : 9 : 13. Find all the angles of the quadrilateral."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 8. चतुर्भुज",
+   "caption": "Chapter 8. Quadrilaterals",
    "color": "green"
   },
   {
@@ -26,7 +26,7 @@
   },
   {
    "type": "text",
-   "text": "माना ∠A = 3x,"
+   "text": "Let ∠A = 3x,"
   },
   {
    "type": "text",
@@ -34,7 +34,7 @@
   },
   {
    "type": "text",
-   "text": "∠C = 9x और"
+   "text": "∠C = 9x and"
   },
   {
    "type": "text",
@@ -42,7 +42,7 @@
   },
   {
    "type": "text",
-   "text": "∴∠A + ∠B + ∠C + ∠D = 360o (किसी चतुर्भुज के चारों कोणों का योग 360० होता है )"
+   "text": "∴ ∠A + ∠B + ∠C + ∠D = 360° (Sum of the four angles of a quadrilateral is 360°)"
   },
   {
    "type": "text",
@@ -54,7 +54,7 @@
   },
   {
    "type": "text",
-   "text": "अत: सभी कोण"
+   "text": "Therefore, all angles"
   },
   {
    "type": "text",
@@ -74,7 +74,7 @@
   },
   {
    "type": "text",
-   "text": "Q2. यदि एक समांतर चतुर्भुज के विकर्ण बराबर हों, तो दर्शाइए कि वह एक आयत है |"
+   "text": "Q2. If the diagonals of a parallelogram are equal, then show that it is a rectangle."
   },
   {
    "type": "heading",
@@ -83,55 +83,55 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समांतर चतुर्भुज है |",
+   "term": "Given",
+   "text": "ABCD is a parallelogram.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "जिसके विकर्ण AC = BD है |"
+   "text": "whose diagonals AC = BD."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "ABCD एक आयत है |",
+   "term": "To prove",
+   "text": "ABCD is a rectangle.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔABD तथा ΔABC में",
+   "term": "Proof",
+   "text": "In ΔABD and ΔABC",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "AD = BC (समांतर चतुर्भुज की सम्पुख भुजा)"
+   "text": "AD = BC (Opposite sides of a parallelogram)"
   },
   {
    "type": "text",
-   "text": "AB = AB (उभयनिष्ट)"
+   "text": "AB = AB (Common)"
   },
   {
    "type": "text",
-   "text": "BD = AC (दिया है) SSS सर्वांगसमता नियम से ΔABD ≅ ΔABC"
+   "text": "BD = AC (Given) By SSS congruence rule, ΔABD ≅ ΔABC"
   },
   {
    "type": "text",
-   "text": "∴ ∠A = ∠B (By CPCT) …… (1) चूँकि ABCD एक समांतर चतुर्भुज है |"
+   "text": "∴ ∠A = ∠B (By CPCT) . (1) Since ABCD is a parallelogram,"
   },
   {
    "type": "text",
-   "text": "∴ AD || BC और AB एक तिर्यक रेखा है |"
+   "text": "∴ AD || BC and AB is a transversal."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠A + ∠B = 180o (अंत: आसन्न कोणों का योग)",
+   "term": "Therefore,",
+   "text": "∠A + ∠B = 180° (Sum of co-interior angles)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "⇒∠A + ∠A = 180o..समीo (1) से"
+   "text": "⇒ ∠A + ∠A = 180° . from Eq. (1)"
   },
   {
    "type": "text",
@@ -139,17 +139,17 @@
   },
   {
    "type": "text",
-   "text": "⇒∠A = 90o (वह समांतर चतुर्भुज जिसकी एक कोण समकोण हो आयत कहलाता है)"
+   "text": "⇒ ∠A = 90° (A parallelogram in which one angle is a right angle is called a rectangle)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ABCD एक आयत है | proved",
+   "term": "Therefore,",
+   "text": "ABCD is a rectangle. (Proved)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q3. दर्शाइए कि यदि एक चतुर्भुज के विकर्ण परस्पर समकोण पर समद्धिभाजित करें, तो वह एक समचतुर्भुज होता है।"
+   "text": "Q3. Show that if the diagonals of a quadrilateral bisect each other at right angles, then it is a rhombus."
   },
   {
    "type": "heading",
@@ -158,50 +158,50 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक चतुर्भुज है |",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जिसके विकर्ण AC तथा BD एक दुसरे को बिंदु O"
+   "text": "whose diagonals AC and BD bisect each other at point O,"
   },
   {
    "type": "text",
-   "text": "पर समद्धिभाजित करते हैं | जहाँ ∠COD = 90o है"
+   "text": "where ∠COD = 90°"
   },
   {
    "type": "text",
-   "text": "और AO = CO तथा BO = DO है |"
+   "text": "and AO = CO and BO = DO."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "ABCD एक आयत है |",
+   "term": "To prove",
+   "text": "ABCD is a rectangle.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔAOB तथा ΔCOD में",
+   "term": "Proof",
+   "text": "In ΔAOB and ΔCOD",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "AO = CO (दिया है)"
+   "text": "AO = CO (Given)"
   },
   {
    "type": "text",
-   "text": "BO = DO (दिया है)"
+   "text": "BO = DO (Given)"
   },
   {
    "type": "text",
-   "text": "∠AOB = ∠COD (शिषभिमुख कोण)"
+   "text": "∠AOB = ∠COD (Vertically opposite angles)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SAS सर्वांगसमता नियम से ΔAOB ≅ ΔCOD",
+   "term": "Therefore,",
+   "text": "By SAS congruence rule, ΔAOB ≅ ΔCOD",
    "color": "orange"
   },
   {
@@ -210,37 +210,37 @@
   },
   {
    "type": "text",
-   "text": "तथा ∠BAO = ∠DCO (एकांतर कोण) (By CPCT) “ AB || CD......... (2) (एकांतर कोण बराबर हो तो रेखाएँ समांतर होती है ) समीo (1) तथा (2) से ABCD एक समांतर चतुर्भुज है |"
+   "text": "and ∠BAO = ∠DCO (Alternate angles) (By CPCT) ∴ AB || CD . (2) (If alternate angles are equal, then the lines are parallel) From Eq. (1) and (2), ABCD is a parallelogram."
   },
   {
    "type": "text",
-   "text": "(यदि किसी चतुर्भुज की सम्पुख भुजाओं का एक युग्म बराबर एवं THR हो तो वह समान्तर चतुर्भुज होता है |)"
+   "text": "(If a pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram.)"
   },
   {
    "type": "text",
-   "text": "+ AD = BC........... (3) (समांतर चतुर्भुज की सम्मुख भुजा बराबर होती है) अब ΔAOD तथा ΔCOD में"
+   "text": "∴ AD = BC . (3) (Opposite sides of a parallelogram are equal) Now in ΔAOD and ΔCOD"
   },
   {
    "type": "text",
-   "text": "AO = CO (दिया है)"
+   "text": "AO = CO (Given)"
   },
   {
    "type": "text",
-   "text": "DO = DO (उभयनिष्ठ)"
+   "text": "DO = DO (Common)"
   },
   {
    "type": "text",
-   "text": "∠AOD = ∠COD (90o प्रत्येक)"
+   "text": "∠AOD = ∠COD (90° each)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SAS सर्वांगसमता नियम से ΔAOD ≅ ΔCOD",
+   "term": "Therefore,",
+   "text": "By SAS congruence rule, ΔAOD ≅ ΔCOD",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "∴ AD = CD (By CPCT) …… (4) समीo (1), (3) तथा (4) से हम पाते हैं |"
+   "text": "∴ AD = CD (By CPCT) . (4) From Eq. (1), (3) and (4), we get"
   },
   {
    "type": "text",
@@ -248,13 +248,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ABCD एक समचतुर्भुज है | (Proved) (वह THR चतुर्भुज जिसकी प्रत्येक भुजा बराबर हो समचतुर्भुज होता है |)",
+   "term": "Therefore,",
+   "text": "ABCD is a rhombus. (Proved) (A parallelogram whose each side is equal is a rhombus.)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q4. दर्शाइए कि एक वर्ग के विकर्ण बराबर होते हैं और परस्पर समकोण पर समद्धिभाजित करते हैं |"
+   "text": "Q4. Show that the diagonals of a square are equal and bisect each other at right angles."
   },
   {
    "type": "heading",
@@ -263,88 +263,88 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक वर्ग है जिसके विकर्ण AC तथा BD एक दुसरे को बिंदु O पर प्रतिच्छेद करते है |",
+   "term": "Given",
+   "text": "ABCD is a square whose diagonals AC and BD intersect each other at point O.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) AO = CO तथा BO = DO",
+    "(i) AO = CO and BO = DO",
     "(ii) AOB = 90o"
    ]
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔAOB तथा ΔCOD में",
+   "term": "Proof",
+   "text": "In ΔAOB and ΔCOD",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "AB = CD (वर्ग की भुजा)"
+   "text": "AB = CD (Side of a square)"
   },
   {
    "type": "text",
-   "text": "∠BAO = ∠DCO (एकांतर कोण)"
+   "text": "∠BAO = ∠DCO (Alternate angles)"
   },
   {
    "type": "text",
-   "text": "∠AOB = ∠COD (शिषभिमुख कोण)"
+   "text": "∠AOB = ∠COD (Vertically opposite angles)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ASA सर्वांगसमता नियम से ΔAOB ≅ ΔCOD",
+   "term": "Therefore,",
+   "text": "By ASA congruence rule, ΔAOB ≅ ΔCOD",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "∴ AO = CO तथा BO = DO (By CPCT)........... (1)"
+   "text": "∴ AO = CO and BO = DO (By CPCT) . (1)"
   },
   {
    "type": "def",
-   "term": "पुन",
-   "text": "ΔAOB तथा ΔBOC में",
+   "term": "Again,",
+   "text": "In ΔAOB and ΔBOC",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "AB = BC (वर्ग की भुजा)"
+   "text": "AB = BC (Side of a square)"
   },
   {
    "type": "text",
-   "text": "BO = BO (उभयनिष्ठ)"
+   "text": "BO = BO (Common)"
   },
   {
    "type": "text",
-   "text": "AO = CO समीo (1) से"
+   "text": "AO = CO from Eq. (1)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SSS सर्वांगसमता नियम से ΔAOB ≅ ΔBOC",
+   "term": "Therefore,",
+   "text": "By SSS congruence rule, ΔAOB ≅ ΔBOC",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "LAOB =COB (By CPCT)........... (2)",
+   "term": "Therefore,",
+   "text": "LAOB =COB (By CPCT). (2)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अब ∠AOB + ∠COB = 180o (रैखिक TH)"
+   "text": "Now ∠AOB + ∠COB = 180° (Linear pair)"
   },
   {
    "type": "text",
-   "text": "⇒∠AOB + ∠AOB = 180o समी0 (2) से"
+   "text": "⇒ ∠AOB + ∠AOB = 180° from Eq. (2)"
   },
   {
    "type": "text",
@@ -356,7 +356,7 @@
   },
   {
    "type": "text",
-   "text": "Q5. दर्शाइए कि यदि एक चतुर्भुज के विकर्ण बराबर हो और परस्पर समद्धिभाजित करें, तो वह एक वर्ग होता है |"
+   "text": "Q5. Show that if the diagonals of a quadrilateral are equal and bisect each other, then it is a square."
   },
   {
    "type": "heading",
@@ -365,42 +365,42 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एकचतुर्भुज है जिसमें विकर्ण AC = BD है और एक",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral in which diagonals AC = BD and",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "दुसरे को बिंदु O पर प्रतिच्छेद करते है | जहाँ AO = CO तथा BO = DO है | िै"
+   "text": "intersect each other at point O, where AO = CO and BO = DO."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "ABCD एक वर्ग है |",
+   "term": "To prove",
+   "text": "ABCD is a square.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔAOB तथा ΔCOD में",
+   "term": "Proof",
+   "text": "In ΔAOB and ΔCOD",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "AO = CO (दिया है)"
+   "text": "AO = CO (Given)"
   },
   {
    "type": "text",
-   "text": "BO = DO (दिया है)"
+   "text": "BO = DO (Given)"
   },
   {
    "type": "text",
-   "text": "∠AOB = ∠COD (शिषभिमुख कोण)"
+   "text": "∠AOB = ∠COD (Vertically opposite angles)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SAS सर्वांगसमता नियम से ΔAOB ≅ ΔCOD",
+   "term": "Therefore,",
+   "text": "By SAS congruence rule, ΔAOB ≅ ΔCOD",
    "color": "red"
   },
   {
@@ -409,71 +409,71 @@
   },
   {
    "type": "text",
-   "text": "तथा ∠BAO = ∠DCO (एकांतर कोण) (By CPCT) ∴ AB || CD......... (2) (एकांतर कोण बराबर हो तो रेखाएँ समांतर होती है ) समीo (1) तथा (2) से ABCD एक समांतर चतुर्भुज है |"
+   "text": "and ∠BAO = ∠DCO (Alternate angles) (By CPCT) ∴ AB || CD . (2) (If alternate angles are equal, then the lines are parallel) From Eq. (1) and (2), ABCD is a parallelogram."
   },
   {
    "type": "text",
-   "text": "(यदि किसीचतुभुज की सम्मुख भुजाओं का एक युग्म बराबर एवं समान्तर हो तो वह JAR चतुर्भुज होता है |)"
+   "text": "(If a pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram.)"
   },
   {
    "type": "text",
-   "text": "+ AD = BC........... (3) (समांतर चतुर्भुज की सम्मुख भुजा बराबर होती है) अब ΔAOD तथा ΔCOD में"
+   "text": "∴ AD = BC . (3) (Opposite sides of a parallelogram are equal) Now in ΔAOD and ΔCOD"
   },
   {
    "type": "text",
-   "text": "AO = CO (दिया है)"
+   "text": "AO = CO (Given)"
   },
   {
    "type": "text",
-   "text": "DO = DO (उभयनिष्ठ)"
+   "text": "DO = DO (Common)"
   },
   {
    "type": "text",
-   "text": "∠AOD = ∠COD (90o प्रत्येक)"
+   "text": "∠AOD = ∠COD (90° each)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SAS सर्वांगसमता नियम से ΔAOD ≅ ΔCOD",
+   "term": "Therefore,",
+   "text": "By SAS congruence rule, ΔAOD ≅ ΔCOD",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "+ AD = CD (By CPCT) …… (4) समीo (1), (3) तथा (4) से हम पाते हैं |"
+   "text": "∴ AD = CD (By CPCT) . (4) From Eq. (1), (3) and (4), we get"
   },
   {
    "type": "text",
-   "text": "AB = BC = CD = AD........... (5) अब, ΔABD तथा ΔABC में"
+   "text": "AB = BC = CD = AD . (5) Now, in ΔABD and ΔABC"
   },
   {
    "type": "text",
-   "text": "AD = BC (वर्ग की सम्मुख भुजा)"
+   "text": "AD = BC (Opposite sides of a square)"
   },
   {
    "type": "text",
-   "text": "AB = AB (उभयनिष्ठ)"
+   "text": "AB = AB (Common)"
   },
   {
    "type": "text",
-   "text": "BD = AC (दिया है) SSS सर्वांगसमता नियम से ΔABD ≅ ΔABD"
+   "text": "BD = AC (Given) By SSS congruence rule, ΔABD ≅ ΔABC"
   },
   {
    "type": "text",
-   "text": "∴ ∠A = ∠B (By CPCT) …… (6) चूँकि ABCD एक वर्ग है |"
+   "text": "∴ ∠A = ∠B (By CPCT) . (6) Since ABCD is a square,"
   },
   {
    "type": "text",
-   "text": "∴ AD || BC और AB एक तिर्यक रेखा है |"
+   "text": "∴ AD || BC and AB is a transversal."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠A + ∠B = 180o (अंत: आसन्न कोणों का योग)",
+   "term": "Therefore,",
+   "text": "∠A + ∠B = 180° (Sum of co-interior angles)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "⇒∠A + ∠A = 180o..समीo (6) से"
+   "text": "⇒ ∠A + ∠A = 180° . from Eq. (6)"
   },
   {
    "type": "text",
@@ -481,18 +481,18 @@
   },
   {
    "type": "text",
-   "text": "⇒∠A = 90o.......... (7) समीo (5) तथा (7) से स्पष्ट है कि ABCD एक वर्ग है | Proved"
+   "text": "⇒ ∠A = 90° . (7) From Eq. (5) and (7), it is clear that ABCD is a square. (Proved)"
   },
   {
    "type": "text",
-   "text": "Q6. समांतर चतुर्भुज ABCD का विकर्ण AC कोण A को समद्धविभाजित करता है | दर्शाइए कि"
+   "text": "Q6. Diagonal AC of a parallelogram ABCD bisects ∠A. Show that"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) यह 2CC को भी समद्विभाजित करता है |",
-    "(ii) ABCD एक समचतुर्भुज है |"
+    "(i) it bisects ∠C also,",
+    "(ii) ABCD is a rhombus."
    ]
   },
   {
@@ -502,51 +502,51 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समांतर चतुभुज है जिसका विकर्ण AC कोण A को समद्धिभाजित करता है |",
+   "term": "Given",
+   "text": "ABCD is a parallelogram whose diagonal AC bisects ∠A.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) AC, ∠C को भी समद्धिभाजित करता है |",
-    "(ii) ABCD एक समचतुर्भुज है |"
+    "(i) AC bisects ∠C also.",
+    "(ii) ABCD is a rhombus."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) ΔABC तथा ΔDAC में,"
+    "(i) In ΔABC and ΔDAC,"
    ]
   },
   {
    "type": "text",
-   "text": "∠BAC = ∠BAC (दिया है)"
+   "text": "∠BAC = ∠DAC (Given)"
   },
   {
    "type": "text",
-   "text": "∠B = ∠D (समांतर चतुर्भुज के सम्पुख कोण बराबर होते है )"
+   "text": "∠B = ∠D (Opposite angles of a parallelogram are equal)"
   },
   {
    "type": "text",
-   "text": "AC = AC (उभयनिष्ठ)"
+   "text": "AC = AC (Common)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ASA सर्वांगसमता नियम से ΔABC ≅ ΔDAC",
+   "term": "Therefore,",
+   "text": "By ASA congruence rule, ΔABC ≅ ΔDAC",
    "color": "green"
   },
   {
@@ -555,28 +555,28 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "विकर्ण AC, 2cC को समद्धविभाजित करता है |",
+   "term": "Therefore,",
+   "text": "Diagonal AC bisects ∠C.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(ii) पुन: AB = AD (By CPCT)............................... (1)"
+    "(ii) Again, AB = AD (By CPCT) . (1)"
    ]
   },
   {
    "type": "text",
-   "text": "चूँकि ABCD एक समांतर चतुर्भुज है |"
+   "text": "Since ABCD is a parallelogram,"
   },
   {
    "type": "text",
-   "text": "∴ AB = CD (समांतर चतुर्भुज की सम्पुख भुजा )......(2) और"
+   "text": "∴ AB = CD (Opposite sides of a parallelogram) . (2) and"
   },
   {
    "type": "text",
-   "text": "BC = AD (समांतर चतुर्भुज की सम्पुख भुजा )......(3) समीकरण (1), (2) तथा (3) से"
+   "text": "BC = AD (Opposite sides of a parallelogram) . (3) From equations (1), (2) and (3)"
   },
   {
    "type": "text",
@@ -584,13 +584,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ABCD एक समचतुर्भुज है | (Proved)",
+   "term": "Therefore,",
+   "text": "ABCD is a rhombus. (Proved)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q7. ABCD एक समचत भुज है | दर्शाइए कि AC कोणों A और C दोनों को समद्धिभाजित करता है तथा विकर्ण BD कोणों B तथा D दोनों को समद्धिभाजित करता है |"
+   "text": "Q7. ABCD is a rhombus. Show that diagonal AC bisects ∠A as well as ∠C and diagonal BD bisects ∠B as well as ∠D."
   },
   {
    "type": "heading",
@@ -599,86 +599,86 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समचतुर्भुज चतुर्भुज है |",
+   "term": "Given",
+   "text": "ABCD is a rhombus.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) AC, ∠A तथा ∠C को भी समद्धिभाजित करता है |",
-    "(ii) BD, ∠B तथा ∠D को भी समद्धविभाजित करता है |"
+    "(i) AC bisects ∠A and ∠C also.",
+    "(ii) BD bisects ∠B and ∠D also."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) ΔABC तथा ΔADC में,"
+    "(i) In ΔABC and ΔADC,"
    ]
   },
   {
    "type": "text",
-   "text": "AB = AD (समचतुर्भुज की भुजाएँ)"
+   "text": "AB = AD (Sides of a rhombus)"
   },
   {
    "type": "text",
-   "text": "∠B = ∠D (समचतुर्भुज के सम्मुख कोण बराबर होते है )"
+   "text": "∠B = ∠D (Opposite angles of a rhombus are equal)"
   },
   {
    "type": "text",
-   "text": "AC = AC (उभयनिष्ठ)"
+   "text": "AC = AC (Common)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SAS सर्वांगसमता नियम से ΔABC ≅ ΔADC",
+   "term": "Therefore,",
+   "text": "By SAS congruence rule, ΔABC ≅ ΔADC",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "+.BAC =.DAC (By CPCT)................ (1)"
+   "text": "+.BAC =.DAC (By CPCT). (1)"
   },
   {
    "type": "text",
-   "text": "+.BCA =.DCA (By CPCT)................(2) समीo (1) तथा (2) से विकर्ण AC, ∠A तथा ∠C को समद्धिभाजित करता है |"
+   "text": "∴ ∠BCA = ∠DCA (By CPCT) . (2) From Eq. (1) and (2), diagonal AC bisects ∠A and ∠C."
   },
   {
    "type": "text",
-   "text": "इसी प्रकार हम"
+   "text": "Similarly, we"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(ii) BD, ८8B तथा ८0D को भी समद्विभाजित करता है |"
+    "(ii) BD bisects ∠B and ∠D also,"
    ]
   },
   {
    "type": "text",
-   "text": "को भी सिद्ध कर सकते हैं |"
+   "text": "can also prove."
   },
   {
    "type": "text",
-   "text": "Q8. ABCD एक आयत है जिसमें विकर्ण AC दोनों कोण A और C को समद्धविभाजित करता है | दर्शाइए कि:"
+   "text": "Q8. ABCD is a rectangle in which diagonal AC bisects ∠A as well as ∠C. Show that:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) ABCD एक वर्ग है |",
-    "(ii) विकर्ण BD दोनों कोण B और D को समद्धविभाजित करता है"
+    "(i) ABCD is a square",
+    "(ii) diagonal BD bisects ∠B as well as ∠D."
    ]
   },
   {
@@ -688,96 +688,96 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक आयत है जिसमें विकर्ण AC दोनों कोण A और C को समद्धविभाजित करता है |",
+   "term": "Given",
+   "text": "ABCD is a rectangle in which diagonal AC bisects ∠A as well as ∠C.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) ABCD एक वर्ग है |",
-    "(ii) विकर्ण BD दोनों कोण B और D को समद्धिभाजित करता है |"
+    "(i) ABCD is a square",
+    "(ii) diagonal BD bisects ∠B as well as ∠D."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "िै",
+   "text": "—",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) चूँकि ABCD एक आयत है |"
+    "(i) Since ABCD is a rectangle,"
    ]
   },
   {
    "type": "text",
-   "text": "∴ AB = CD.................. (1) आयत की आयत सम्मुख भुजा"
+   "text": "∴ AB = CD . (1) Opposite sides of a rectangle"
   },
   {
    "type": "text",
-   "text": "और AD = BC.................. (2) आयत की सम्पुख भुजा अब, ΔABC तथा ΔACD में,"
+   "text": "and AD = BC . (2) Opposite sides of a rectangle. Now, in ΔABC and ΔACD,"
   },
   {
    "type": "text",
-   "text": "∠BAC = ∠DAC (दिया है ) चूँकि AC कोण A और C को समद्विभाजित करता है |"
+   "text": "∠BAC = ∠DAC (Given) since AC bisects ∠A and ∠C."
   },
   {
    "type": "text",
-   "text": "AC = AC (उभयनिष्ठ)"
+   "text": "AC = AC (Common)"
   },
   {
    "type": "text",
-   "text": "∠B = ∠D (प्रत्येक 90o ) आयत के कोण A.A.S सर्वांगसमता नियम से ΔABC ≅ ΔACD"
+   "text": "∠B = ∠D (90° each) Angles of a rectangle. By AAS congruence rule, ΔABC ≅ ΔACD"
   },
   {
    "type": "text",
-   "text": "∴ AB = AD..................... (3) (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग) समीकरण (1), (2) और (3) से"
+   "text": "∴ AB = AD . (3) (By CPCT / Corresponding Parts of Congruent Triangles) From equations (1), (2) and (3)"
   },
   {
    "type": "text",
-   "text": "AB = BC = CD = AD चूँकि ABCD एक आयत है और इसकी प्रत्येक भुजा बराबर भी है |"
+   "text": "AB = BC = CD = AD Since ABCD is a rectangle and each of its sides is equal,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ABCD एक वर्ग है | Proved",
+   "term": "Therefore,",
+   "text": "ABCD is a square. (Proved)",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) ΔABD तथा ΔCBD में,"
+    "(ii) In ΔABD and ΔCBD,"
    ]
   },
   {
    "type": "text",
-   "text": "AB = BC (वर्ग की भुजा)"
+   "text": "AB = BC (Side of a square)"
   },
   {
    "type": "text",
-   "text": "BD = BD (उभयनिष्ठ)"
+   "text": "BD = BD (Common)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠C (प्रत्येक 90o ) वर्ग के कोण S.A.S सर्वांगसमता नियम से ΔABD ≅ ΔCBD Δ ∠"
+   "text": "∠A = ∠C (90° each) Angles of a square. By SAS congruence rule, ΔABD ≅ ΔCBD"
   },
   {
    "type": "text",
-   "text": "Q9. समांतर चतुर्भुज ABCD के विकर्ण BD पर दो बिंदु P और Q इस प्रकार स्थित हैं कि DP = BQ है। दर्शाइए कि"
+   "text": "Q9. In parallelogram ABCD, two points P and Q are taken on diagonal BD such that DP = BQ. Show that"
   },
   {
    "type": "list",
@@ -787,7 +787,7 @@
     "(ii) AP = CQ",
     "(iii) Δ AQB = Δ CPD",
     "(iv) AQ = CP",
-    "(v) APCQ एक समान्तर चतुर्भुज है |"
+    "(v) APCQ is a parallelogram."
    ]
   },
   {
@@ -797,13 +797,13 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समांतर चतुर्भुज है और DP = BQ है |",
+   "term": "Given",
+   "text": "ABCD is a parallelogram and DP = BQ.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
@@ -814,85 +814,85 @@
     "(ii) AP = CQ",
     "(iii) Δ AQB ≅ Δ CPD",
     "(iv) AQ = CP",
-    "(v) APCQ एक THR चतुर्भुज है |"
+    "(v) APCQ is a parallelogram."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रणाम",
+   "text": "Proof:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) Δ APD तथा Δ CQB में"
+    "(i) In ΔAPD and ΔCQB"
    ]
   },
   {
    "type": "text",
-   "text": "AD = BC (समांतर चतुर्भुज की सम्मुख भुजा)"
+   "text": "AD = BC (Opposite sides of a parallelogram)"
   },
   {
    "type": "text",
-   "text": "DP = BQ (दिया है )"
+   "text": "DP = BQ (Given)"
   },
   {
    "type": "text",
-   "text": "∠ADP = ∠CBQ (एकांतर अत: कोण)"
+   "text": "∠ADP = ∠CBQ (Alternate interior angles)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "S.A.S सर्वांगसमता नियम से ∴ Δ APD ≅ Δ CQB",
+   "term": "Therefore,",
+   "text": "By S.A.S. congruence rule, ∴ ΔAPD ≅ ΔCQB",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) अत: AP = CQ................... (1) (By CPCT / /सर्वागसम त्रिभुज के संगत भाग)",
-    "(iii) Δ AQB तथा Δ CPD में"
+    "(ii) Therefore, AP = CQ . (1) (By CPCT / Corresponding Parts of Congruent Triangles)",
+    "(iii) In ΔAQB and ΔCPD"
    ]
   },
   {
    "type": "text",
-   "text": "AB = DC (समांतर चतुर्भुज की सम्मुख भुजा)"
+   "text": "AB = DC (Opposite sides of a parallelogram)"
   },
   {
    "type": "text",
-   "text": "BQ = DP (दिया है )"
+   "text": "BQ = DP (Given)"
   },
   {
    "type": "text",
-   "text": "∠ABQ = ∠CDP (एकांतर अत: कोण)"
+   "text": "∠ABQ = ∠CDP (Alternate interior angles)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "S.A.S सर्वांगसमता नियम से ∴ Δ AQB ≅ Δ CPD",
+   "term": "Therefore,",
+   "text": "By S.A.S. congruence rule, ∴ ΔAQB ≅ ΔCPD",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) अत: AQ = CP................... (2) (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग)",
-    "(v) समीo (1) तथा (2) से"
+    "(iv) Therefore, AQ = CP . (2) (By CPCT / Corresponding Parts of Congruent Triangles)",
+    "(v) From Eq. (1) and (2)"
    ]
   },
   {
    "type": "text",
-   "text": "APCQ एक THR चतुर्भुज है |"
+   "text": "APCQ is a parallelogram."
   },
   {
    "type": "heading",
-   "text": "Q10. ABCD एक समांतर चतुर्भज है तथा AP और CQ",
+   "text": "Q10. ABCD is a parallelogram and AP and CQ",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "शीर्षों A और C से विकर्ण BD पर क्रमशः लम्ब हैं। दर्शाइए कि"
+   "text": "are perpendiculars from vertices A and C on diagonal BD. Show that"
   },
   {
    "type": "list",
@@ -909,13 +909,13 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समांतर चतुर्भज है तथा AP और CQ शीर्षों A और C से विकर्ण BD पर क्रमशः लम्ब हैं।",
+   "term": "Given",
+   "text": "ABCD is a parallelogram and AP and CQ are perpendiculars from vertices A and C on diagonal BD.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "purple"
   },
   {
@@ -928,64 +928,64 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) Δ APB तथा Δ CQD में,"
+    "(i) In ΔAPB and ΔCQD,"
    ]
   },
   {
    "type": "text",
-   "text": "AB = CD (समांतर चतुर्भुज की सम्पुख भुजा)"
+   "text": "AB = CD (Opposite sides of a parallelogram)"
   },
   {
    "type": "text",
-   "text": "∠ABP = ∠CDQ (एकांतर अत: कोण)"
+   "text": "∠ABP = ∠CDQ (Alternate interior angles)"
   },
   {
    "type": "text",
-   "text": "∠APB = ∠CQD (प्रत्येक 90o) अत:, ASA सर्वांगसमता नियम से Δ APB ≅ Δ CQD"
+   "text": "∠APB = ∠CQD (90° each) Therefore, by ASA congruence rule, ΔAPB ≅ ΔCQD"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) इसलिए, AP = CQ (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग)"
+    "(ii) Therefore, AP = CQ (By CPCT / Corresponding Parts of Congruent Triangles)"
    ]
   },
   {
    "type": "text",
-   "text": "Q11. ΔABC और ΔDEF में, AB = DE, AB||DF, BC = EF और BC||EF है | शीर्षों A, B और C को"
+   "text": "Q11. In ΔABC and ΔDEF, AB = DE, AB || DE, BC = EF and BC || EF. Vertices A, B and C are"
   },
   {
    "type": "def",
-   "term": "क्रमश",
-   "text": "शीर्षों D, E और F से जोड़ा जाता है | दर्शाइए कि",
+   "term": "respectively. Show that",
+   "text": "joined to vertices D, E and F",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) चतुर्भुज ABED एक समांतर चतुर्भुज है।",
-    "(ii) चतुर्भुज BEFC एक समांतर चतुर्भुज है।",
-    "(iii) AD || CF और AD = CF है|"
+    "(i) quadrilateral ABED is a parallelogram",
+    "(ii) quadrilateral BEFC is a parallelogram",
+    "(iii) AD || CF and AD = CF"
    ]
   },
   {
    "type": "text",
-   "text": "(iv चतुर्भुज ACFD एक समांतर चतुर्भुज है।"
+   "text": "(iv) quadrilateral ACFD is a parallelogram"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(v) AC = DF है |",
-    "(vi) Δ ABC = Δ DEF है |"
+    "(v) AC = DF",
+    "(vi) ΔABC ≅ ΔDEF."
    ]
   },
   {
@@ -995,135 +995,135 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ΔABC और ΔDEF में, AB = DE, AB||DF, BC = EF और BC||EF है |",
+   "term": "Given",
+   "text": "In ΔABC and ΔDEF, AB = DE, AB || DE, BC = EF and BC || EF.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) चतुर्भुज ABED एक समांतर चतुर्भुज है।",
-    "(ii) चतुर्भुज BEFC एक समांतर चतुर्भुज है।",
-    "(iii) AD || CF और AD = CF है|"
+    "(i) quadrilateral ABED is a parallelogram",
+    "(ii) quadrilateral BEFC is a parallelogram",
+    "(iii) AD || CF and AD = CF"
    ]
   },
   {
    "type": "text",
-   "text": "(iv चतुर्भुज ACFD एक समांतर चतुर्भुज है।"
+   "text": "(iv) quadrilateral ACFD is a parallelogram"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(v) AC = DF है |",
-    "(vi) Δ ABC ≅ Δ DEF है |"
+    "(v) AC = DF",
+    "(vi) ΔABC ≅ ΔDEF."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) चतुर्भुज ABED में"
+    "(i) In quadrilateral ABED"
    ]
   },
   {
    "type": "text",
-   "text": "AB = DE और AB||DF दिया है |"
+   "text": "AB = DE and AB || DE is given."
   },
   {
    "type": "text",
-   "text": "∴ चतुर्भुज ABED एक समांतर चतुर्भुज है |"
+   "text": "∴ Quadrilateral ABED is a parallelogram."
   },
   {
    "type": "text",
-   "text": "( यदि किसी चतुर्भुज की सम्पुख भुजाओं का एक युग्म बराबर और समांतर हो तो वह समांतर चतुर्भुज होता है ) अब, चूँकि ABED एक समांतर चतुर्भुज है |"
+   "text": "(If a pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram) Now, since ABED is a parallelogram,"
   },
   {
    "type": "text",
-   "text": "∴ AD = BE और AD|| BE.........(1) (समांतर चतुर्भुज की TART भुजा बराबर और समांतर होती है)"
+   "text": "∴ AD = BE and AD || BE . (1) (Opposite sides of a parallelogram are equal and parallel)"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) इसीप्रकार से, चतुर्भुज BEFC में"
+    "(ii) Similarly, in quadrilateral BEFC"
    ]
   },
   {
    "type": "text",
-   "text": "BC = EF और BC||EF दिया है |"
+   "text": "BC = EF and BC || EF is given."
   },
   {
    "type": "text",
-   "text": "∴ चतुभुज BEFC एक समांतर चतुर्भुज है |"
+   "text": "∴ Quadrilateral BEFC is a parallelogram."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "CF = BE और CF||BE........... (2) (समांतर चतुर्भुज की सम्मुख)",
+   "term": "Therefore,",
+   "text": "CF = BE and CF || BE . (2) (Opposite sides of a parallelogram)",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iii) समीo (1) तथा (2) से"
+    "(iii) From Eq. (1) and (2)"
    ]
   },
   {
    "type": "text",
-   "text": "AD || CF और AD = CF है|"
+   "text": "AD || CF and AD = CF"
   },
   {
    "type": "text",
-   "text": "(चूँकि सम्पुख भुजाओं का एक TH बराबर और समांतर है) ∴ -चतुर्भुज ACFD एक समांतर चतुर्भुज है।"
+   "text": "(since a pair of opposite sides is equal and parallel) ∴ Quadrilateral ACFD is a parallelogram."
   },
   {
    "type": "text",
-   "text": "इसलिए, AC = DF और AC||DF.......... (3)"
+   "text": "Therefore, AC = DF and AC || DF . (3)"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(vi) Δ ABC और Δ DEF में,"
+    "(vi) In ΔABC and ΔDEF,"
    ]
   },
   {
    "type": "text",
-   "text": "AB = DE (दिया है)"
+   "text": "AB = DE (Given)"
   },
   {
    "type": "text",
-   "text": "BC = EF (दिया है)"
+   "text": "BC = EF (Given)"
   },
   {
    "type": "text",
-   "text": "AC = DF (समीo 3 से) िे S.S.S सर्वांगसमता नियम से Δ ABC ≅ Δ DEF Proved"
+   "text": "AC = DF (From Eq. 3) By S.S.S. congruence rule, ΔABC ≅ ΔDEF (Proved)"
   },
   {
    "type": "text",
-   "text": "Q12. ABCD एक समलम्ब है, जिसमें AB || DC और AD = BC है | दर्शाइए कि"
+   "text": "Q12. ABCD is a trapezium in which AB || DC and AD = BC. Show that"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) ()2A=2B A = ()2A=2B B",
+    "(i)2A=2B A =2A=2B B",
     "(ii) 2C=2D C = (ii)2C=2D D",
     "(iii) Δ ABC = Δ BAD",
-    "(iv) विकर्ण AC = विकर्ण BD है |"
+    "(iv) diagonal AC = diagonal BD."
    ]
   },
   {
@@ -1133,17 +1133,17 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समलम्ब है,",
+   "term": "Given",
+   "text": "ABCD is a trapezium,",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जिसमें AB || DC और AD = BC है |"
+   "text": "in which AB || DC and AD = BC."
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
@@ -1153,36 +1153,36 @@
     "(i) ∠ A = ∠ B",
     "(ii) ∠ C = ∠ D",
     "(iii) Δ ABC ≅ Δ BAD",
-    "(iv) विकर्ण AC = विकर्ण BD है |"
+    "(iv) diagonal AC = diagonal BD."
    ]
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "AD के समांतर CE खिंचा |",
+   "term": "Construction",
+   "text": "Drew CE parallel to AD.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "AB || DC....................... (1) दिया है |",
+   "term": "Proof",
+   "text": "AB || DC . (1) Given.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "AD || CE...................... (2) रचना से [चूँकि सम्मुख भुजाओं का प्रत्येक युग्म समांतर हो तो वो समांतर चतुर्भुज होता है] |] समीकरण (1) तथा (2) से AECD एक समांतर चतुर्भुज है |"
+   "text": "AD || CE . (2) By construction [since if each pair of opposite sides is parallel, then it is a parallelogram] From equations (1) and (2), AECD is a parallelogram."
   },
   {
    "type": "text",
-   "text": "∴ AD = CE.............. (3) [समांतर चतुर्भुज AECD की सम्पुख भुजा]"
+   "text": "∴ AD = CE . (3) [Opposite sides of parallelogram AECD]"
   },
   {
    "type": "text",
-   "text": "जबकि, AD = BC................... (4) दिया है |"
+   "text": "Whereas, AD = BC . (4) Given."
   },
   {
    "type": "text",
-   "text": "समीo (3) तथा (4) से"
+   "text": "From Eq. (3) and (4)"
   },
   {
    "type": "text",
@@ -1190,46 +1190,46 @@
   },
   {
    "type": "text",
-   "text": "2222 = £33............... (5) (बराबर भुजाओं के सम्मुख कोण... ) AB || CD दिया है और BC एक तिर्यक रेखा है |"
+   "text": "∴ ∠2 = ∠3 . (5) (Angles opposite to equal sides.) AB || CD is given and BC is a transversal."
   },
   {
    "type": "text",
-   "text": "∴ ∠2 = ∠5.............. (6) [अंत: एकांतर कोण] समीo (5) तथा (6) से हमें प्राप्त होता है |"
+   "text": "∴ ∠2 = ∠5 . (6) [Alternate interior angles] From Eq. (5) and (6), we get"
   },
   {
    "type": "text",
-   "text": "∠3 = ∠5................... (7) अब DBEC में,"
+   "text": "∠3 = ∠5 . (7) Now in ΔBEC,"
   },
   {
    "type": "text",
-   "text": "बहिष्कोंण ∠1 = ∠3 + ∠4"
+   "text": "Exterior angle ∠1 = ∠3 + ∠4"
   },
   {
    "type": "text",
-   "text": "या ∠1 = ∠5 + ∠4 समीo (7) से"
+   "text": "or ∠1 = ∠5 + ∠4 from Eq. (7)"
   },
   {
    "type": "text",
-   "text": "या ∠B = ∠ECD............ (8) चूँकि, AECD एक समांतर चतुर्भुज है |"
+   "text": "or ∠B = ∠ECD . (8) Since AECD is a parallelogram,"
   },
   {
    "type": "text",
-   "text": "∴ ∠A = ∠ECD............... (9) [समांतर चतुर्भुज के सम्मुख कोण] समीo (8) और (9) से"
+   "text": "∴ ∠A = ∠ECD . (9) [Opposite angles of a parallelogram] From Eq. (8) and (9)"
   },
   {
    "type": "text",
-   "text": "2#A = 28...B.........(10) Proved (i)"
+   "text": "2#A = 28.B.(10) Proved (i)"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) पुन:, ८0D = ८६E [समांतर चतुर्भुज के सम्मुख कोण]"
+    "(ii) Again, ∠D = ∠E [Opposite angles of a parallelogram]"
    ]
   },
   {
    "type": "text",
-   "text": "या 4DD = <3......... (11)3......... (11) समीo (7) और (11) से"
+   "text": "or ∠D = ∠3 . (11) From Eq. (7) and (11)"
   },
   {
    "type": "text",
@@ -1237,334 +1237,334 @@
   },
   {
    "type": "text",
-   "text": "या ∠D = ∠C proved(ii) औ"
+   "text": "or ∠D = ∠C (Proved (ii))"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iii) Δ ABC और Δ BAD में"
+    "(iii) In ΔABC and ΔBAD"
    ]
   },
   {
    "type": "text",
-   "text": "AD = BC (दिया है)"
+   "text": "AD = BC (Given)"
   },
   {
    "type": "text",
-   "text": "AB = AB (उभयनिष्ट भुजा')"
+   "text": "AB = AB (Common side)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠B समीo (10) से"
+   "text": "∠A = ∠B from Eq. (10)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "SAS सर्वांगसमता नियम से Δ ABC ≅ Δ BAD",
+   "term": "Therefore,",
+   "text": "By SAS congruence rule, ΔABC ≅ ΔBAD",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) विकर्ण AC = विकर्ण BD (By CPCT / /सर्वांगसम त्रिभुज के संगत भाग)"
+    "(iv) Diagonal AC = diagonal BD (By CPCT / Corresponding Parts of Congruent Triangles)"
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 8.2",
+   "text": "Exercise 8.2",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. ABCD एक चतुर्भुज है जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं | AC उसका एक विकर्ण है | दर्शाइए कि"
+   "text": "Q1. ABCD is a quadrilateral in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA. AC is a diagonal. Show that"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक चतुर्भुज है जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं |",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "(यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है)."
+   "text": "(If any one pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram)."
   },
   {
    "type": "text",
-   "text": "इसलिए PQRS एक UTR चतुर्भुज है |"
+   "text": "Therefore, PQRS is a parallelogram."
   },
   {
    "type": "text",
-   "text": "Q2. ABCD एक समचतुर्भुज है और P, Q, R और S क्रमशः भुजाओं AB, BC, CD और DA के मध्य-बिंदु है। दर्शाइए कि चतुर्भुज PQRS एक आयत है।"
+   "text": "Q2. ABCD is a rhombus and P, Q, R and S are the mid-points of the sides AB, BC, CD and DA respectively. Show that the quadrilateral PQRS is a rectangle."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समचतुर्भुज है और P, Q, R और S क्रमशः भुजाओं AB, BC, CD और DA के मध्य-बिंदु है।",
+   "term": "Given",
+   "text": "ABCD is a rhombus and P, Q, R and S are the mid-points of the sides AB, BC, CD and DA respectively.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "PQRS एक आयत है |"
+   "text": "PQRS is a rectangle."
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "त्रिभुज ADC में",
+   "term": "Proof",
+   "text": "In triangle ADC",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "AD तथा CD का मध्यबिंदु क्रमश",
-   "text": "S तथा R है | (दिया है ) (यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है).",
+   "term": "Mid-points of AD and CD respectively",
+   "text": "are S and R respectively. (Given) (If any one pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram).",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इसलिए PQRS एक THR चतुर्भुज है |"
+   "text": "Therefore, PQRS is a parallelogram."
   },
   {
    "type": "text",
-   "text": "चूँकि ABCD एक समचतुर्भुज है |"
+   "text": "Since ABCD is a rhombus,"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠AOD = 90०"
+   "text": "Therefore, ∠AOD = 90°"
   },
   {
    "type": "text",
-   "text": "या ∠MON = 90० (समचतुर्भुज के विकर्ण एक दुसरे को समकोण पर समद्धिभाजित करते हैं!) अब SR || AC और SP || BD है तो SMON भी एक समान्तर चतुर्भुज है |"
+   "text": "or ∠MON = 90° (Diagonals of a rhombus bisect each other at right angles) Now SR || AC and SP || BD, so SMON is also a parallelogram."
   },
   {
    "type": "heading",
-   "text": "इसलिए ∠MSN = ∠MON = 90० (समांतर चतुर्भुज के सम्मुख कोण बराबर होते हैं)",
+   "text": "Therefore, ∠MSN = ∠MON = 90° (Opposite angles of a parallelogram are equal)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "या ∠PSR = 90०"
+   "text": "or ∠PSR = 90°"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "PQRS एक आयत है | Proved",
+   "term": "Therefore,",
+   "text": "PQRS is a rectangle. (Proved)",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q3. ABCD एक आयत है, जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं | दर्शाइए कि चतुर्भुज PQRS एक समचतुर्भुज है |"
+   "text": "Q3. ABCD is a rectangle and P, Q, R and S are mid-points of the sides AB, BC, CD and DA respectively. Show that the quadrilateral PQRS is a rhombus."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक आयत है, जिसमें P, Q, R और S क्रमश: भुजाओं AB, BC, CD और DA के मध्य-बिंदु हैं |",
+   "term": "Given",
+   "text": "ABCD is a rectangle in which P, Q, R and S are mid-points of the sides AB, BC, CD and DA respectively.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "PQRS एक समचतुर्भुज है |"
+   "text": "PQRS is a rhombus."
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "A को C से मिलाया |",
+   "term": "Construction",
+   "text": "Joined A to C.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "त्रिभुज ADC में",
+   "term": "Proof",
+   "text": "In triangle ADC",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "AD तथा CD का मध्यबिंदु क्रमश",
-   "text": "S तथा R है | (दिया है )",
+   "term": "Mid-points of AD and CD respectively",
+   "text": "are S and R. (Given)",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "मध्य-बिंदु प्रमेय से (यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है).",
+   "term": "Therefore,",
+   "text": "By Mid-point Theorem (If any one pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram).",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसलिए PQRS एक THR चतुर्भुज है |"
+   "text": "Therefore, PQRS is a parallelogram."
   },
   {
    "type": "text",
-   "text": "अब, चूँकि ABCD एक आयत है |"
+   "text": "Now, since ABCD is a rectangle,"
   },
   {
    "type": "text",
-   "text": "इसलिए, AB || CD या SQ || CD...(i) (क्योंकि S तथा Q AD तथा BC के मध्य-बिंदु है |) इसीप्रकार AD || PR...... (ii)"
+   "text": "Therefore, AB || CD or SQ || CD . (i) (since S and Q are mid-points of AD and BC) Similarly, AD || PR . (ii)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "समीकरण (i) तथा (ii) से DSOR एक THR चतुर्भुज है |",
+   "term": "Therefore,",
+   "text": "From equations (i) and (ii), DSOR is a parallelogram.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠SOR = ∠D (IHR चतुर्भुज कि सम्पुख भुजा)"
+   "text": "Therefore, ∠SOR = ∠D (Opposite angles of a parallelogram)"
   },
   {
    "type": "text",
-   "text": "जबकि, ∠D = 90० (आयत का प्रत्येक कोण)"
+   "text": "Whereas, ∠D = 90° (Each angle of a rectangle)"
   },
   {
    "type": "text",
-   "text": "इसलिए ∠SOR = 90० चूँकि PQRS एक समांतर चतुभुज है जिसके विकर्ण समकोण पर प्रतिच्छेद करते हैं |"
+   "text": "Therefore, ∠SOR = 90°. Since PQRS is a parallelogram whose diagonals intersect at right angles,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "PQRS एक समचतुर्भुज है | (वह समांतर चतुर्भुज जिसके विकर्ण समकोण पर प्रतिच्छेद करते हैं समचतुर्भुज कहलाता है |)",
+   "term": "Therefore,",
+   "text": "PQRS is a rhombus. (A parallelogram whose diagonals intersect at right angles is called a rhombus.)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q4. ABCD एक समलंब है, जिसमें AB || DC है। साथ ही, BD एक विकर्ण है और E भुजा AD का मध्य-बिंदु है। E से होकर एक रेखा AB के समांतर खींची गई है, जो BC को F पर प्रतिच्छेद करती है। दशाइएकि F भुजा BC का मध्य-बिंदु है।"
+   "text": "Q4. ABCD is a trapezium in which AB || DC, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB intersecting BC at F. Show that F is the mid-point of BC."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समलंब है, जिसमें AB || DC है।",
+   "term": "Given",
+   "text": "ABCD is a trapezium in which AB || DC.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "साथ ही, BD एक विकर्ण है और E भुजा AD का मध्य-बिंदु है। E से होकर एक रेखा AB के समांतर खींची गई है, जो BC को F पर प्रतिच्छेद करती है।"
+   "text": "Also, BD is a diagonal and E is the mid-point of AD. A line is drawn through E parallel to AB intersecting BC at F."
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: CF = BF"
+   "text": "To prove: CF = BF"
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "D को B से मिलाया जो EF को G पर प्रतिच्छेद करता है |",
+   "term": "Construction",
+   "text": "Joined D to B which intersects EF at G.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "DABD में, AB || EF..... (i) (दिया है) और E भुजा AD का मध्य-बिंदु है |"
+   "text": "In ΔABD, AB || EF . (i) (Given) and E is the mid-point of side AD."
   },
   {
    "type": "text",
-   "text": "(किसी न्रिभज की एक भुजा के मध्य-बिंदु से दूसरी भुजा के समांतर खिंची गई रेखा तीसरी भुजा को समद्धिभाजित करती है)"
+   "text": "(The line drawn through the mid-point of one side of a triangle, parallel to another side bisects the third side)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "मध्य-बिंदु प्रमेय 8.10 से इसलिए बिंदु G भुजा BD का मध्य-बिंदु है |.... (i) अब AB || CD....... (ii) (दिया है) समीकरण (i) तथा (ii) से CD || EF और बिंदु G भुजा BD का मध्य-बिंदु है [समीकरण (i) से]",
+   "term": "Therefore,",
+   "text": "By Mid-point Theorem (Theorem 8.10), therefore point G is the mid-point of side BD . (i) Now AB || CD . (ii) (Given) From equations (i) and (ii), CD || EF and point G is the mid-point of side BD [from equation (i)]",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "मध्य-बिंदु प्रमेय 8.10 से DBCD में F भुजा BC का मध्य-बिंदु है |",
+   "term": "Therefore,",
+   "text": "By Mid-point Theorem (Theorem 8.10), in ΔBCD, F is the mid-point of side BC.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इसलिए CF = BF proved"
+   "text": "Therefore, CF = BF (Proved)"
   },
   {
    "type": "text",
-   "text": "Q5. एक समांतर चतुर्भुज ABCD में E और F क्रमश: भुजाओं AB और CD के मध्य-बिंदु हैं | दर्शाइए कि रेखाखंड AF और EC विकर्ण BD को समत्रिभाजित करते हैं |"
+   "text": "Q5. In a parallelogram ABCD, E and F are the mid-points of sides AB and CD respectively. Show that the line segments AF and EC trisect the diagonal BD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "एक समांतर चतुर्भुज ABCD HE E और F",
+   "term": "Given",
+   "text": "In a parallelogram ABCD, E and F",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "क्रमश",
-   "text": "भुजाओं AB और CD के मध्य-बिंदु हैं |",
+   "term": "respectively. Show that",
+   "text": "are the mid-points of sides AB and CD.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "DP = PQ = QB",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "DABP में, E भुजा AB का मध्य-बिंदु है और AF||EC दिया है |"
+   "text": "In ΔABP, E is the mid-point of side AB and AF || EC is given."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "मध्य-बिंदु प्रमेय 8.10 से Q भुजा PB का मध्य-बिंदु है |",
+   "term": "Therefore,",
+   "text": "By Mid-point Theorem (Theorem 8.10), Q is the mid-point of side PB.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "PQ = QB.......... (i) (किसी त्रिभुज की एक भुजा के मध्य-बिंदु से दूसरी भुजा के समांतर खिंची गई रेखा तीसरी भुजा को समद्धविभाजित करती है) अब, DCDQ में, F भुजा CD का मध्य-बिंदु है और AF||EC दिया है |",
+   "term": "Therefore,",
+   "text": "PQ = QB . (i) (The line drawn through the mid-point of one side of a triangle, parallel to another side bisects the third side) Now, in ΔCDQ, F is the mid-point of side CD and AF || EC is given.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "मध्य-बिंदु प्रमेय 8.10 से P भुजा DQ का मध्य-बिंदु है |",
+   "term": "Therefore,",
+   "text": "By Mid-point Theorem (Theorem 8.10), P is the mid-point of side DQ.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसलिए, DP = PQ........ (ii) समीकरण (i) तथा (ii) से"
+   "text": "Therefore, DP = PQ . (ii) From equations (i) and (ii)"
   },
   {
    "type": "text",
@@ -1572,129 +1572,129 @@
   },
   {
    "type": "text",
-   "text": "Q6. Tee कि किसी चतुर्भुज की सम्मुख भुजाओं के मध्य-बिंदुओं को मिलाने वाले रेखाखंड परस्पर समद्धिभाजित करते ह।"
+   "text": "Q6. Show that the line segments joining the mid-points of the opposite sides of a quadrilateral bisect each other."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक चतुर्भुज है जिसके भुजाएँ AB, BC, CD और DA का मध्य-बिंदु क्रमश:",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral whose sides AB, BC, CD and DA have mid-points",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "P, Q, R और S है |"
+   "text": "P, Q, R and S respectively."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "विकर्ण PR और SQ एक दुसरे को समद्विभाजित करते हैं |",
+   "term": "To prove",
+   "text": "Diagonals PR and SQ bisect each other.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "P, Q, R और S को मिलाया और A को C से मिलाया |",
+   "term": "Construction",
+   "text": "Joined P, Q, R and S, and joined A to C.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "िी ओे ोईी औ ो",
+   "text": "—",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "(यदि किसी चतुर्भुज के सम्मुख भुजाओं के एक युग्म में से कोई भी एक युग्म बराबर और समान्तर हो तो वो समान्तर चतुर्भुज होता है)."
+   "text": "(If any one pair of opposite sides of a quadrilateral is equal and parallel, then it is a parallelogram)."
   },
   {
    "type": "text",
-   "text": "इसलिए PQRS एक THR चतुर्भुज है |"
+   "text": "Therefore, PQRS is a parallelogram."
   },
   {
    "type": "text",
-   "text": "अब चूँकि PQRS एक समांतर चतुर्भुज है तो इसके विकर्ण PR और SQ एक दुसरे को समद्धविभाजित करते हैं |"
+   "text": "Now since PQRS is a parallelogram, its diagonals PR and SQ bisect each other."
   },
   {
    "type": "text",
-   "text": "(समांतर चतुर्भुज के विकर्ण एक दुसरे को समद्धिभाजित करते है |)"
+   "text": "(The diagonals of a parallelogram bisect each other.)"
   },
   {
    "type": "text",
-   "text": "Q7. ABC एक त्रिभुज है जिसका कोण C समकोण है | कर्ण AB के मध्य-बिंदु M से होकर BC के समांतर खिंची गई रेखा AC को D पर प्रतिच्छेद करती है | दर्शाइए कि"
+   "text": "Q7. ABC is a triangle right angled at C. A line through the mid-point M of hypotenuse AB and parallel to BC intersects AC at D. Show that"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक त्रिभुज है जिसका कोण C समकोण है | कर्ण AB के मध्य-बिंदु M से होकर BC के समांतर खिंची गई रेखा AC को D पर प्रतिच्छेद करती है |",
+   "term": "Given",
+   "text": "ABC is a triangle right angled at C. A line through the mid-point M of hypotenuse AB and parallel to BC intersects AC at D.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "(i) DABC में M भुजा AB का मध्य-बिंद है और MD || BC है |",
+   "term": "Proof",
+   "text": "(i) In ΔABC, M is the mid-point of side AB and MD || BC.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "मध्य-बिंदु प्रमेय 8.10 से (किसी त्रिभुज की एक भुजा के मध्य-बिंदु से दूसरी भुजा के समांतर खिंची गई रेखा तीसरी भुजा को समद्धविभाजित करती है) इसलिए, D भुजा AC का मध्य-बिंदु है |",
+   "term": "Therefore,",
+   "text": "By Mid-point Theorem (Theorem 8.10) (The line drawn through the mid-point of one side of a triangle, parallel to another side bisects the third side), therefore, D is the mid-point of side AC.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AD = CD........ (i)",
+   "term": "Therefore,",
+   "text": "AD = CD. (i)",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) MD || BC दिया है और AC एक तिर्यक रेखा है |"
+    "(ii) MD || BC is given and AC is a transversal."
    ]
   },
   {
    "type": "text",
-   "text": "इसलिए ∠ADM = ∠ACB (संगत कोण)"
+   "text": "Therefore, ∠ADM = ∠ACB (Corresponding angles)"
   },
   {
    "type": "text",
-   "text": "या ∠ADM = 90° [चूँकि ∠ACB = 90°] अतः MD ⊥ AC है |"
+   "text": "or ∠ADM = 90° [since ∠ACB = 90°]. Hence MD ⊥ AC."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) ΔADM तथा ΔCDM में"
+    "(iii) In ΔADM and ΔCDM"
    ]
   },
   {
    "type": "text",
-   "text": "AD = CD ....... समी० (i) से"
+   "text": "AD = CD . from Eq. (i)"
   },
   {
    "type": "text",
-   "text": "MD = MD (उभयनिष्ठ भुजा)"
+   "text": "MD = MD (Common side)"
   },
   {
    "type": "text",
-   "text": "∠ADM = ∠CDM (प्रत्येक 90°)"
+   "text": "∠ADM = ∠CDM (90° each)"
   },
   {
    "type": "heading",
-   "text": "SAS सर्वांगसमता नियम से",
+   "text": "By SAS congruence rule",
    "color": "red"
   },
   {
@@ -1704,27 +1704,27 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, MA = CM .... (ii) By CPCT नियम से"
+   "text": "Therefore, MA = CM . (ii) By CPCT rule"
   },
   {
    "type": "text",
-   "text": "अब MA + MB = AB"
+   "text": "Now MA + MB = AB"
   },
   {
    "type": "text",
-   "text": "या MA + MA = AB [चूँकि MA = MB]"
+   "text": "or MA + MA = AB [since MA = MB]"
   },
   {
    "type": "text",
-   "text": "या 2 MA = AB"
+   "text": "or 2MA = AB"
   },
   {
    "type": "text",
-   "text": "या MA = (1/2) AB"
+   "text": "or MA = (1/2) AB"
   },
   {
    "type": "text",
-   "text": "या CM = MA = (1/2) AB समी० (ii) से"
+   "text": "or CM = MA = (1/2) AB from Eq. (ii)"
   },
   {
    "type": "icons",
@@ -1732,7 +1732,7 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 8.1"
+     "label": "Exercise 8.1"
     },
     {
      "icon": "ic_2",
@@ -1740,11 +1740,11 @@
     },
     {
      "icon": "ic_3",
-     "label": "सिद्ध करना है"
+     "label": "To prove"
     },
     {
      "icon": "ic_4",
-     "label": "प्रमाण"
+     "label": "Proof"
     }
    ]
   }

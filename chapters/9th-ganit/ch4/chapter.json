@@ -1,47 +1,47 @@
 {
- "title": "पाठ 4. दो चरों में रेखिक समीकरण",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4. Linear Equations in Two Variables",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रनावाली 4.1",
+   "text": "Exercise 4.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. एक नोटबुक की कीमत एक कलम की कीमत से दो गुनी है। इस कथन को निरूपित करने के लिए दो चरों वाला एक रैखिक समीकरण लिखिए।"
+   "text": "Q1. The cost of a notebook is twice the cost of a pen. Write a linear equation in two variables to represent this statement."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 4. दो चरों में रेखिक समीकरण",
+   "caption": "Chapter 4. Linear Equations in Two Variables",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "(संकेत मान लीजिए, नोटबुक की कीमत x xT है और कलम की कीमत y रु है)।"
+   "text": "(Hint: Take the cost of a notebook to be ₹ x and that of a pen to be ₹ y)."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना पेन की कीमत = y रुपया है"
+   "text": "Let the cost of a pen = ₹ y"
   },
   {
    "type": "text",
-   "text": "और नोटबुक की कीमत = x रुपया है"
+   "text": "and the cost of a notebook = ₹ x"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार,"
+   "text": "According to the question,"
   },
   {
    "type": "text",
-   "text": "नोटबुक की कीमत = 2 ( पेन की कीमत )"
+   "text": "Cost of a notebook = 2 (Cost of a pen)"
   },
   {
    "type": "text",
@@ -53,11 +53,11 @@
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित रैखिक समीकरणों को ax + by + c = 0 के रूप में व्यक्त कीजिए और प्रत्येक स्थिति में a, b"
+   "text": "Q2. Express the following linear equations in the form ax + by + c = 0 and indicate the values of a, b"
   },
   {
    "type": "heading",
-   "text": "और c के मान बताइए",
+   "text": "and c in each case:",
    "color": "orange"
   },
   {
@@ -76,7 +76,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -87,7 +87,7 @@
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -95,17 +95,17 @@
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "a = 2, b = 3, c = - 9.35",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हल: (ii) x –5y – 10 = 0"
+   "text": "Solution: (ii) x – 5y – 10 = 0"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -113,15 +113,15 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = 1, b = -5, c = -10"
+   "text": "Therefore, a = 1, b = -5, c = -10"
   },
   {
    "type": "text",
-   "text": "हल: (iii) –2x + 3y = 6"
+   "text": "Solution: (iii) –2x + 3y = 6"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -129,15 +129,15 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = – 2, b = 3, c = – 6"
+   "text": "Therefore, a = –2, b = 3, c = –6"
   },
   {
    "type": "text",
-   "text": "हल: (iv) x = 3y"
+   "text": "Solution: (iv) x = 3y"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -145,15 +145,15 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = 1, b = –3, c= 0"
+   "text": "Therefore, a = 1, b = –3, c = 0"
   },
   {
    "type": "text",
-   "text": "हल: (v) 2x = –5y"
+   "text": "Solution: (v) 2x = –5y"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -161,15 +161,15 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = 2, b = 5, c = 0"
+   "text": "Therefore, a = 2, b = 5, c = 0"
   },
   {
    "type": "text",
-   "text": "हल: (vi) 3x + 2 = 0"
+   "text": "Solution: (vi) 3x + 2 = 0"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -177,15 +177,15 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = 3, b = 0, c = 2"
+   "text": "Therefore, a = 3, b = 0, c = 2"
   },
   {
    "type": "text",
-   "text": "हल: (vii) y – 2 = 0"
+   "text": "Solution: (vii) y – 2 = 0"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -193,15 +193,15 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = 0, b = 1, c = -2"
+   "text": "Therefore, a = 0, b = 1, c = -2"
   },
   {
    "type": "text",
-   "text": "हल: (Viii) 5 = 2x"
+   "text": "Solution: (viii) 5 = 2x"
   },
   {
    "type": "text",
-   "text": "दिए गए समीकरण को ax + by + c = 0 के रूप में व्यक्त करने पर"
+   "text": "Expressing the given equation in the form ax + by + c = 0,"
   },
   {
    "type": "text",
@@ -209,41 +209,41 @@
   },
   {
    "type": "text",
-   "text": "अत:, a = 2, b = 0, c = -5"
+   "text": "Therefore, a = 2, b = 0, c = -5"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 4.2",
+   "text": "Exercise 4.2",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "िोौिै औ ो"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित विकल्पों में से कौन-सा विकल्प सत्य है, और क्यों?"
+   "text": "Q1. Which one of the following options is true, and why?"
   },
   {
    "type": "text",
-   "text": "y = 3x + 5 का"
+   "text": "y = 3x + 5 has"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) एक अद्वितीय हल है,",
-    "(ii) केवल दो हल है,",
-    "(iii) अपरिमित रूप से अनेक हल हैं |"
+    "(i) a unique solution,",
+    "(ii) only two solutions,",
+    "(iii) infinitely many solutions."
    ]
   },
   {
    "type": "text",
-   "text": "हल: (iii) अपरिमित रूप से अनेक हल हैं |"
+   "text": "Solution: (iii) infinitely many solutions."
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित समीकरणों में से प्रत्येक समीकरण के चार हल लिखिए:"
+   "text": "Q2. Write four solutions for each of the following equations:"
   },
   {
    "type": "list",
@@ -256,28 +256,28 @@
   },
   {
    "type": "heading",
-   "text": "अत: x और y का दिए गए समीकरण के लिए चार हल निम्नलिखित है",
+   "text": "Therefore, four solutions of x and y for the given equation are as follows:",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "अत: x और y का दिए गए समीकरण के लिए चार हल निम्नलिखित है",
+   "text": "Therefore, four solutions of x and y for the given equation are as follows:",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "अत: x और y का दिए गए समीकरण के लिए चार हल निम्नलिखित है",
+   "text": "Therefore, four solutions of x and y for the given equation are as follows:",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "x और y का दिए गए समीकरण के लिए चार हल निम्नलिखित है",
+   "term": "Therefore,",
+   "text": "Four solutions of x and y for the given equation are as follows:",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q3. बताइए कि निम्नलिखित हलों में कौन-कौन समीकरण x – 2y = 4 के हल है और कौन-कौन नहीं है:"
+   "text": "Q3. Check which of the following are solutions of the equation x – 2y = 4 and which are not:"
   },
   {
    "type": "list",
@@ -290,13 +290,13 @@
   },
   {
    "type": "def",
-   "term": "Q(i) (0,2) समीकरण x",
-   "text": "2y = 4 का हल है अथवा नहीं",
+   "term": "Q(i) (0, 2) for equation x",
+   "text": "is a solution of x – 2y = 4 or not.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल: x = 0 और y = 2 रखने पर x – 2y = 4"
+   "text": "Solution: Substituting x = 0 and y = 2 in x – 2y = 4,"
   },
   {
    "type": "text",
@@ -308,23 +308,23 @@
   },
   {
    "type": "text",
-   "text": "RHS = 4 इसलिए, LHS ≠ RHS"
+   "text": "RHS = 4. Therefore, LHS ≠ RHS"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "(0, 2) दिए गए समीकरण का हल नहीं है |",
+   "term": "Therefore,",
+   "text": "(0, 2) is not a solution of the given equation.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "Q(ii) (2,0) समीकरण x",
-   "text": "2y = 4 का हल है अथवा नहीं",
+   "term": "Q(ii) (2, 0) for equation x",
+   "text": "is a solution of x – 2y = 4 or not.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हल: x – 2y = 4 Ax x = 2 और y = 0 रखने पर"
+   "text": "Solution: Substituting x = 2 and y = 0 in x – 2y = 4,"
   },
   {
    "type": "text",
@@ -340,23 +340,23 @@
   },
   {
    "type": "text",
-   "text": "जबकि RHS = 4 है इसलिए, LHS ≠ RHS"
+   "text": "whereas RHS = 4. Therefore, LHS ≠ RHS"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "(2, 0) दिए गए समीकरण का हल नहीं है |",
+   "term": "Therefore,",
+   "text": "(2, 0) is not a solution of the given equation.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "Q(iii) (4,0) समीकरण x",
-   "text": "2y = 4 का हल है अथवा नहीं",
+   "term": "Q(iii) (4, 0) for equation x",
+   "text": "is a solution of x – 2y = 4 or not.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "हल: समीकरण x – 2y = 4 में x = 4 और y = 0 रखने पर"
+   "text": "Solution: Substituting x = 4 and y = 0 in the equation x – 2y = 4,"
   },
   {
    "type": "text",
@@ -372,27 +372,27 @@
   },
   {
    "type": "text",
-   "text": "जबकि RHS = 4"
+   "text": "whereas RHS = 4"
   },
   {
    "type": "text",
-   "text": "यहाँ LHS = RHS है"
+   "text": "Here, LHS = RHS"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "(4, 0) दिए गए समीकरण का हल है |",
+   "term": "Therefore,",
+   "text": "(4, 0) is a solution of the given equation.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "Q(v) बताइए (1,1) समीकरण x",
-   "text": "2y = 4 का हल है अथवा नहीं",
+   "term": "Q(v) Check whether (1, 1) is a solution of equation x",
+   "text": "is a solution of x – 2y = 4 or not.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हल: समीकरण x – 2y = 4 में x = 1 और y = 1 रखने पर"
+   "text": "Solution: Substituting x = 1 and y = 1 in the equation x – 2y = 4,"
   },
   {
    "type": "text",
@@ -412,21 +412,21 @@
   },
   {
    "type": "text",
-   "text": "जबकि RHS = 4 है"
+   "text": "whereas RHS = 4"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "(1,1) समीकरण x – 2y = 4 का हल नहीं है |",
+   "term": "Therefore,",
+   "text": "(1, 1) is not a solution of the equation x – 2y = 4.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q4. k का मान ज्ञात कीजिए जबकि x = 2, y = 1 समीकरण 2x + 3y = k का एक हल हो |"
+   "text": "Q4. Find the value of k, if x = 2, y = 1 is a solution of the equation 2x + 3y = k."
   },
   {
    "type": "text",
-   "text": "हल: 2x + 3y = k x = 2 और y = 1 रखने पर"
+   "text": "Solution: Substituting x = 2 and y = 1 in 2x + 3y = k,"
   },
   {
    "type": "text",
@@ -446,16 +446,16 @@
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 4.3",
+   "text": "Exercise 4.3",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ोेिैीोीि"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q1. दो चरों वाले निम्नलिखित रैखिक समीकरणों में से प्रत्येक का आलेख खींचिए:"
+   "text": "Q1. Draw the graph of each of the following linear equations in two variables:"
   },
   {
    "type": "list",
@@ -469,53 +469,53 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) x + y = 4"
+   "text": "Solution: (i) x + y = 4"
   },
   {
    "type": "def",
    "term": "⇒ y = 4",
-   "text": "x x का मान क्रमश: 0, 1, तथा 2 रखने पर y का मान क्रमश: 4, 3 और 2 प्राप्त होता है जिसकी सारणी निम्न है |",
+   "text": "On substituting x = 0, 1, and 2 respectively, the values of y obtained are 4, 3 and 2 respectively, whose table is given below.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल: (ii) x – y = 2"
+   "text": "Solution: (ii) x – y = 2"
   },
   {
    "type": "text",
-   "text": "⇒ x = 2 + y समीकरण में y का मान 1, 2 और 3 रखने पर y का मान क्रमश: 3, 4 और 5 प्राप्त होता है जिसकी सारणी निम्न है -"
+   "text": "⇒ x = 2 + y On substituting y = 1, 2 and 3 in the equation, the values of x obtained are 3, 4 and 5 respectively, whose table is given below -"
   },
   {
    "type": "text",
-   "text": "हल: (iii) y = 3x"
+   "text": "Solution: (iii) y = 3x"
   },
   {
    "type": "def",
-   "term": "समीकरण में x का मान 0, 1 और",
-   "text": "1 रखने पर क्रमश y का मान 0, 3 और -3 प्राप्त होता है -",
+   "term": "Substituting the values of x as 0, 1 and",
+   "text": "and -1 respectively, the values of y obtained are 0, 3 and -3 respectively -",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल: (iv) 3 = 2x + y"
+   "text": "Solution: (iv) 3 = 2x + y"
   },
   {
    "type": "def",
    "term": "⇒ y = 3",
-   "text": "2x समीकरण में x का मान 0, 1 और -1 रखने पर y का मान क्रमश: 3, 1 और 5 प्राप्त होता है जिसकी सारणी निम्न है -",
+   "text": "On substituting x = 0, 1 and -1 in the equation y = 3 - 2x, the values of y obtained are 3, 1 and 5 respectively, whose table is given below -",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. बिंदु (2, 14) से होकर जाने वाली दो रेखाओं के समीकरण लिखिए | इस प्रकार की और कितनी रेखाएँ हो सकती है, और क्यों?"
+   "text": "Q2. Give the equations of two lines passing through (2, 14). How many more such lines are there, and why?"
   },
   {
    "type": "text",
-   "text": "हल: बिंदु (2, 14) में x = 2 और y = 14 है"
+   "text": "Solution: In the point (2, 14), x = 2 and y = 14"
   },
   {
    "type": "heading",
-   "text": "अत: इस मान को संतुष्ट करने वाले दो समीकरण निम्न है",
+   "text": "Therefore, two equations satisfying this value are as follows:",
    "color": "purple"
   },
   {
@@ -524,25 +524,25 @@
   },
   {
    "type": "def",
-   "term": "और x",
-   "text": "y = -12 इस प्रकार की अनंत रेखाए हो सकती है क्योंकि ये रेखाएँ एक ही बिंदु (2, 14) से गुजरेंगी |",
+   "term": "and x",
+   "text": "y = -12. There can be infinitely many such lines because these lines pass through the same point (2, 14).",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q3. यदि बिंदु (3, 4) समीकरण 3y = ax + 7 के आलेख पर स्थित है, तो a का मान ज्ञात कीजिए |"
+   "text": "Q3. If the point (3, 4) lies on the graph of the equation 3y = ax + 7, find the value of a."
   },
   {
    "type": "text",
-   "text": "हल: 3y = ax + 7"
+   "text": "Solution: 3y = ax + 7"
   },
   {
    "type": "text",
-   "text": "बिंदु (3, 4) म x = 3 और y = 4 है |"
+   "text": "In the point (3, 4), x = 3 and y = 4."
   },
   {
    "type": "text",
-   "text": "समीकरण 3y = ax + 7 में x और y का मान रखने पर"
+   "text": "Substituting the values of x and y in the equation 3y = ax + 7,"
   },
   {
    "type": "text",
@@ -562,23 +562,23 @@
   },
   {
    "type": "text",
-   "text": "Q4. एक नगर में टैक्सी का किराया निम्नलिखित है: पहले किलोमीटर का किराया 8 रु है और उसके बाद की दूरी के लिए प्रति किलोमीटर का किराया 5 रु है। यदि तय की गई दूरी x किलोमीटर हो, और कुल किराया y रु हो, तो इसका एक रैखिक समीकरण लिखिए और उसका आलेख खींचिए।"
+   "text": "Q4. The taxi fare in a city is as follows: For the first kilometre, the fare is ₹ 8 and for the subsequent distance it is ₹ 5 per km. Taking the distance covered as x km and total fare as ₹ y, write a linear equation for this information, and draw its graph."
   },
   {
    "type": "text",
-   "text": "हल: तय की गई दुरी = x km"
+   "text": "Solution: Distance covered = x km"
   },
   {
    "type": "text",
-   "text": "कुल किराया = y रु"
+   "text": "Total fare = ₹ y"
   },
   {
    "type": "text",
-   "text": "प्रश्नानुसार,"
+   "text": "According to the question,"
   },
   {
    "type": "text",
-   "text": "पहले किलोमीटर का किराया + 5(तय की गई दुरी - 1) = y"
+   "text": "Fare for the first km + 5(Distance covered - 1) = y"
   },
   {
    "type": "text",
@@ -598,15 +598,15 @@
   },
   {
    "type": "text",
-   "text": "⇒ y = 5x + 3 समीकरण में x का मान 0, -1 तथा 1 रखने पर y का मान क्रमश: 3, -2 और 8 प्राप्त होता है |"
+   "text": "⇒ y = 5x + 3 On substituting x = 0, -1 and 1 in the equation, the values of y obtained are 3, -2 and 8 respectively."
   },
   {
    "type": "text",
-   "text": "Q5. निम्नलिखित आलेखों में से प्रत्येक के लिए दिए गए विकल्पों से सही समीकरण का चयन कीजिए:"
+   "text": "Q5. For each of the following graphs, choose the correct equation from the given choices:"
   },
   {
    "type": "text",
-   "text": "आकृति 4. 6 के ाणपिकृतिय: केलिए आकृति 4.7 के लिए"
+   "text": "For Fig. 4.6 and Fig. 4.7:"
   },
   {
    "type": "list",
@@ -620,7 +620,7 @@
   },
   {
    "type": "text",
-   "text": "हल: आकृति 4.6 के लिए"
+   "text": "Solution: For Fig. 4.6"
   },
   {
    "type": "list",
@@ -631,7 +631,7 @@
   },
   {
    "type": "text",
-   "text": "आकृति 4.7 के लिए"
+   "text": "For Fig. 4.7"
   },
   {
    "type": "list",
@@ -642,38 +642,38 @@
   },
   {
    "type": "text",
-   "text": "Q6. एक अचर बल लगाने पर एक पिंड द्वारा किया गया कार्य पिंड द्वारा तय की गई दूरी के अनुक्रमानुपाती होता है। इस कथन को दो चरों वाले एक समीकरण के रूप में व्यक्त कीजिए और अचर बल 5 मात्रक लेकर इसका आलेख खींचिए। यदि पिंड द्वारा तय की गई दूरी"
+   "text": "Q6. If the work done by a body on application of a constant force is directly proportional to the distance travelled by the body, express this in the form of an equation in two variables and draw the graph of the same by taking the constant force as 5 units. If the distance travelled by the body is"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) 2 मात्रक (ii) 0 मात्रक"
+    "(i) 2 units (ii) 0 unit"
    ]
   },
   {
    "type": "text",
-   "text": "हो, तो आलेख से किया हुआ कार्य ज्ञात कीजिए।"
+   "text": "then find the work done from the graph."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना किया गया कार्य = y"
+   "text": "Let the work done = y"
   },
   {
    "type": "text",
-   "text": "पिंड द्वारा विस्थापन = x मीटर"
+   "text": "Displacement of the body = x metres"
   },
   {
    "type": "text",
-   "text": "अचर बल = 5 इकाई"
+   "text": "Constant force = 5 units"
   },
   {
    "type": "text",
-   "text": "किया गया कार्य = बल × विस्थापन"
+   "text": "Work done = Force × Displacement"
   },
   {
    "type": "text",
@@ -681,22 +681,22 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, y = 5x"
+   "text": "Therefore, y = 5x"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) जब तय दुरी 2 मात्रक है तब"
+    "(i) When the distance travelled is 2 units, then"
    ]
   },
   {
    "type": "text",
-   "text": "x = 2 रखने पर"
+   "text": "Substituting x = 2,"
   },
   {
    "type": "text",
-   "text": "अत: y = 5x"
+   "text": "Therefore, y = 5x"
   },
   {
    "type": "text",
@@ -704,18 +704,18 @@
   },
   {
    "type": "text",
-   "text": "⇒ y = 10 किया गया कार्य 10 मात्रक"
+   "text": "⇒ y = 10 Work done = 10 units"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) जब तय की गई दुरी 0 मात्रक है तब"
+    "(ii) When the distance travelled is 0 unit, then"
    ]
   },
   {
    "type": "text",
-   "text": "x = 0 रखने पर"
+   "text": "Substituting x = 0,"
   },
   {
    "type": "text",
@@ -723,105 +723,105 @@
   },
   {
    "type": "text",
-   "text": "⇒ y = 0 किया गया कार्य 0 मात्रक आलेख के लिए x का मान -1, 0 और 1 रखने पर y का मान क्रमश: - 5, 0 और 5 प्राप्त होता है |"
+   "text": "⇒ y = 0 Work done = 0 unit. For the graph, on substituting x = -1, 0 and 1, the values of y obtained are -5, 0 and 5 respectively."
   },
   {
    "type": "text",
-   "text": "Q7. एक विद्यालय की कक्षा IX की छात्राएं यामिनी और फातिमा ने मिलकर भूकंप पीि़डत व्यक्तियों की सहायता के लिए प्रधानमंत्री राहत कोष में 100 रु अंशदान दिया। एक रैखिक समीकरण लिखिए जो इन आंकड़ों को संतुष्ट करती हो। (आप औे ीेीि उनका अंशदान x रु और y रु मान सकते हैं)।)। इस समीकरण का आलेख खींचिए।"
+   "text": "Q7. Yamini and Fatima, two students of Class IX of a school, together contributed ₹ 100 towards the Prime Minister's Relief Fund to help the earthquake victims. Write a linear equation which satisfies this data. (You may take their contributions as ₹ x and ₹ y.) Draw the graph of the same."
   },
   {
    "type": "text",
-   "text": "हल: माना यामिनी द्वारा योगदान = x रु"
+   "text": "Solution: Let the contribution by Yamini = ₹ x"
   },
   {
    "type": "text",
-   "text": "और फातिमा द्वारा योगदान = y रु"
+   "text": "and the contribution by Fatima = ₹ y"
   },
   {
    "type": "text",
-   "text": "दोनों के द्वारा दिया गया अंशदान = 100 00°%"
+   "text": "Total contribution by both = ₹ 100"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "प्रश्नानुसार, x + y = 10 y = 100 - x समीकरण में x का मान 10, 20 और 30 रखने पर y का मान क्रमश: 90, 80 और 70 प्राप्त होता है |",
+   "term": "Therefore,",
+   "text": "According to the question, x + y = 100, y = 100 - x. On substituting x = 10, 20 and 30 in the equation, the values of y obtained are 90, 80 and 70 respectively.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q8. अमरीका और कनाडा जैसे देशों में तापमान फारेनहाइट में मापा जाता है, जबकि भारत जैसे देशों में तापमान सेल्सियस में मापा जाता है। यहाँ फारेनहाइट को सेल्सियस में TUT करने वाला एक रैखिक समीकरण दिया गया"
+   "text": "Q8. In countries like USA and Canada, temperature is measured in Fahrenheit, whereas in countries like India, it is measured in Celsius. Here is a linear equation that converts Fahrenheit to Celsius:"
   },
   {
    "type": "heading",
-   "text": "है",
+   "text": "are",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) सेल्सियस को x- »-अक्ष और फारेनहाइट को y- ४-अक्ष मानकर ऊपर दिए गए रैखिक"
+    "(i) Taking Celsius on the x-axis and Fahrenheit on the y-axis, draw the graph of the linear"
    ]
   },
   {
    "type": "text",
-   "text": "समीकरण का आलेख खींचिए।"
+   "text": "equation given above."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) यदि तापमान 30°C है, तो फारेनहाइट में तापमान क्या होगा?"
+    "(ii) If the temperature is 30°C, what is the temperature in Fahrenheit?"
    ]
   },
   {
    "type": "text",
-   "text": "िैोेो"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) यदि तापमान 95°F है, तो सेल्सियस में तापमान क्या होगा?",
-    "(iv) यदि तापमान 0°C है, तो फारेनहाइट में तापमान क्या होगा? और यदि तापमान 0°F है, तो"
+    "(iii) If the temperature is 95°F, what is the temperature in Celsius?",
+    "(iv) If the temperature is 0°C, what is the temperature in Fahrenheit and if the temperature is 0°F, what is the"
    ]
   },
   {
    "type": "text",
-   "text": "सेल्सियस में तापमान क्या होगा?"
+   "text": "temperature in Celsius?"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(v) क्या ऐसा भी कोई तापमान है जो फारेनहाइट और सेल्सियस दोनों के लिए संख्यात्मकत:"
+    "(v) Is there a temperature which is numerically"
    ]
   },
   {
    "type": "text",
-   "text": "समान है? यदि हाँ, तो उसे ज्ञात कीजिए।"
+   "text": "the same in both Fahrenheit and Celsius? If yes, find it."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "इसीप्रकार x का मान 20 और 30 रखने पर y का मान 68 और 86 प्राप्त होगा जिसकी तालिका निम्न है |"
+   "text": "Similarly, on substituting x = 20 and 30, the values of y obtained will be 68 and 86, whose table is given below."
   },
   {
    "type": "def",
-   "term": "तालिका",
-   "text": "x = 10, 20, 30 तथा y = 50, 68, 86",
+   "term": "Table",
+   "text": "x = 10, 20, 30 and y = 50, 68, 86",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "आलेख - समीकरण y = (9/5)x + 32 पर बिन्दु (10, 50), (20, 68), (30, 86) एक सरल रेखा बनाते हैं |"
+   "text": "Graph - The points (10, 50), (20, 68), (30, 86) on the equation y = (9/5)x + 32 form a straight line."
   },
   {
    "type": "text",
-   "text": "हल: (v) माना t वह तापमान है जो सेल्सियस और फारेनहाईट दोनों में संख्यात्मक रूप से समान है |"
+   "text": "Solution: (v) Let t be the temperature which is numerically the same in both Celsius and Fahrenheit."
   },
   {
    "type": "icons",
@@ -829,19 +829,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रनावाली 4.1"
+     "label": "Exercise 4.1"
     },
     {
      "icon": "ic_2",
-     "label": "और c के मान"
+     "label": "and the values of C"
     },
     {
      "icon": "ic_3",
-     "label": "प्रश्नावली 4.2"
+     "label": "Exercise 4.2"
     },
     {
      "icon": "ic_4",
-     "label": "अत: x और y का"
+     "label": "Therefore, the values of x and y"
     }
    ]
   }

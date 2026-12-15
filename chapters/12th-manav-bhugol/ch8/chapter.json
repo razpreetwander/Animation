@@ -1,64 +1,64 @@
 {
- "title": "पाठ - 8 परिवहन और संचार",
+ "title": "Chapter 8: Transport and Communication",
  "subtitle": "HUMAN GEOGRAPHY · GRADE 12 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र परिवहन के साधन-"
+   "text": "Concept Map | Modes of Transport:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 8 परिवहन और संचार",
+   "caption": "Chapter 8: Transport and Communication",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) स्थल- सड़क, रेलवे, पाइप लाईन",
-    "(ii) जल- सागरीय महासागरीय",
-    "(iii) वायु- राष्ट्रीय, अंतर्राष्ट्रीय रेल लाइनों का वर्गीकरण"
+    "(i) Land – Roadways, Railways, Pipelines",
+    "(ii) Water – Sea and Oceanic",
+    "(iii) Air – National, International | Classification of Railway Lines"
    ]
   },
   {
    "type": "text",
-   "text": "(चौड़ाई के आधार पर गेज बड़ी लाइन मानक लाइन मीटर लाइन 1.5 मी. या अधक 1.44 मीटर 1 मीटर पाठ एक नजर में महत्त्वपूर्ण बिंदु"
+   "text": "(On the basis of width) Gauge: Broad Gauge: 1.5 m or more; Standard Gauge: 1.44 m; Metre Gauge: 1 m | Chapter at a Glance | Key Points"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. वस्तुओं तथा व्यक्तियों को एक स्थान से दूसरे स्थान तक ले जाने की प्रक्रिया को परिवहन कहते हैं। परिवहन की क्रिया के लिए मनुष्यों, पशुओं तथा विभिन्न प्रकार के वाहनों का उपयोग किया जाता है। सूचनाओं के आदान-प्रदान की क्रिया को संचार कहते"
+    "1. The process of carrying goods and people from one place to another is called transport. Humans, animals, and various types of vehicles are used for the activity of transport. The activity of exchanging information is called communication."
    ]
   },
   {
    "type": "text",
-   "text": "हैं। संचार की क्रिया में सूचनाओं को उनके उद्गम स्थान से गंतव्य स्थान तक किसी चैनल के माध्यम से पहुंचाया जाता है। डाक सेवाएं, टेलीफोन तार, फैक्स, इंटरनेट और उपग्रह संचार के प्रमुख साधन हैं।"
+   "text": "In the activity of communication, information is transmitted from its point of origin to its destination through a channel. Postal services, telephone, telegraph, fax, internet, and satellites are the major means of communication."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. संचार तथा परिवहन, आधुनिक युग में आर्थिक विकास के अभिन्न अंग बन गए हैं। प्राकृतिक संसाधन, आर्थिक क्रियाएं तथा बाजार, एक स्थान पर कम ही पाए जाते हैं। इसीलिए परिवहन तथा संचार के साधन उत्पादक केंद्रों तथा उपभोक्ता केंद्रों के मध्य संबंध स्थापित करते हैं।",
-    "3. वस्तुओं तथा व्यक्तियों को एक स्थान से दूसरे स्थान तक ले जाने की प्रक्रिया को परिवहन कहते हैं। आधुनिक में मनुष्य के जीवन के लिए आवश्यक दिन-प्रतिदिन की क्रियाओं एवं व्यापार के लिये परिवहन के साधनों का होना एक आवश्यकता बन गई है |",
-    "4. परिवहन की कई विधायें होती है जैसे जल, स्थल, एवं वायु | इन संसाधनों से हमे दूर या नजदीक में यात्रियों या माल का परिवहन कर सकते है |",
-    "5. सड़क परिवहन सर्वाधिक उपयोग में आने वाली परिवहन का माध्यम है | सडकें कच्ची और पक्की दोनों प्रकार की होती है | किसी भी देश के आर्थिक स्तर का सड़कों की गुणवत्ता एवं घनत्व पर असर पड़ता है |",
-    "6. रेलमार्ग बहुत बड़ी मात्रा में यात्रियों एवं माल ले जाने का काम करते हैं विश्व में लगभग 13 लाख कि.मी. लम्बे रेल यातायात मार्ग है |",
-    "7. पार महाद्वीपीय रेलमार्ग उन रेलमार्गों को कहते है जो महाद्वीप के एक छोर को दुसरे छोर से मिलते है |",
-    "8. ये रेलमार्ग किसी महाद्वीप / देश के कृषि क्षेत्रों को औद्योगिक क्षेत्रों से जोड़ने का महत्त्वपूर्ण कार्य करते हैं |",
-    "9. जल परिवहन सस्ता एवं अंतर्राष्ट्रीय व्यापार का आधार है |",
-    "10. संचार की क्रिया में सूचनाओं को उनके उद्गम स्थान से गंतव्य स्थान तक किसी चैनल के माध्यम से पहुँचाया जाता है | डाक सेवायें, टेलीफोन, तार, फैक्स इन्टरनेट और उपग्रह संचार के प्रमुख साधन है |",
-    "11. विश्व की कुल मोटर वाहन चलाने योग्य सड़कों की लम्बाई मात्र 150 लाख किलोमीटर है | इसका 33 प्रतिशत भाग अमेरिका में पाया जाता है |",
-    "12. आज संचार माध्यमों से दी गई मौसम की जानकारी व भविष्यवाणी लोगों के लिए वरदान बन गई है |",
-    "13. इन्टरनेट के विस्तार ने विश्व के आर्थिक एवं सामाजिक परिदृश्य को बहुत प्रभावित किया है |"
+    "2. Communication and transport have become integral parts of economic development in the modern era. Natural resources, economic activities, and markets are rarely found at one place. Therefore, means of transport and communication establish links between production centres and consumption centres.",
+    "3. The process of carrying goods and people from one place to another is called transport. In modern times, having means of transport has become a necessity for essential day-to-day activities of human life and for trade.",
+    "4. There are several modes of transport, such as water, land, and air. Through these resources, we can transport passengers or goods over long or short distances.",
+    "5. Road transport is the most widely used mode of transport. Roads are of both unmetalled and metalled types. The economic level of any country affects the quality and density of its roads.",
+    "6. Railways carry huge quantities of passengers and freight; there are about 13 lakh km of railway traffic routes in the world.",
+    "7. Trans-continental railways are those railway lines that connect one end of a continent to the other end.",
+    "8. These railways perform the important function of connecting the agricultural regions of a continent or country with its industrial regions.",
+    "9. Water transport is cheap and forms the basis of international trade.",
+    "10. In the activity of communication, information is transmitted from its point of origin to its destination through a channel. Postal services, telephone, telegraph, fax, internet, and satellites are the major means of communication.",
+    "11. The total length of motorable roads in the world is only 150 lakh km, of which 33 per cent is found in America.",
+    "12. Today, weather information and forecasts provided through communication media have become a boon for people.",
+    "13. The expansion of the internet has greatly influenced the economic and social scenario of the world."
    ]
   },
   {
@@ -67,19 +67,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

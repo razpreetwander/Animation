@@ -1,730 +1,730 @@
 {
- "title": "(भाग-2) पाठ-11 विपणन प्रबन्ध",
+ "title": "(Part-2) Chapter-11 Marketing Management",
  "subtitle": "BUSINESS STUDIES II · GRADE 12 · NCERT · CHAPTER 11 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "बाज़ार",
+   "text": "Market",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "बाज़ार एक ऐसा स्थान है जहाँ क्रेता एवं विक्रेता मिलते हैं तथा क्रय एवं विक्रय करने के कार्य करते हैं। परम्परागत रूप से बाज़ार एक ऐसा स्थान माना जाता था क्रेता एवं विक्रेता किसी उत्पाद या किसी सेवा के आदान-प्रदान में लगे हुए हो। परन्तु अब व्यवसाय टेलीफोन, मेल, इन्टरनेट आदि के माध्यम से संचालित लिया जाता है। आधुनिक विपणन अर्थ में विपणन शब्द का व्यापक आशय है। यह किसी वस्तु या सेवा के वास्तविक एवं सम्मिलित क्रेताओं के समूह को संदर्भित करता है।"
+   "text": "A market is a place where buyers and sellers meet and conduct buying and selling activities. Traditionally, a market was considered a place where buyers and sellers engaged in the exchange of a product or service. But nowadays business is conducted through telephone, mail, internet, etc. In the modern marketing sense, the term marketing has a broader connotation. It refers to the group of actual and potential buyers of a product or service."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-2) पाठ-11 विपणन प्रबन्ध",
+   "caption": "(Part-2) Chapter-11 Marketing Management",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "विपणनकर्ता या विक्रेता",
-   "text": "- यदि ग्राहक संतुष्टि का तलाशकर्ता है तो विपणनकर्ता सुतुष्टि का प्रदाता होता है। विपणनकर्ता वह व्यक्ति व संगठन हो सकता है तो वस्तु या उपलब्ध कराता है तथा ग्राहकों की आवश्यकताओं को सन्तुष्ट करने के लिए इन्हें ग्राहकों को प्रस्तावित करता है।",
+   "term": "Marketer or Seller",
+   "text": "If the customer is a seeker of satisfaction, the marketer is a provider of satisfaction. A marketer can be a person or organization that provides products or services and offers them to customers to satisfy their needs.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "विपणन",
+   "text": "Marketing",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "यह एक सामाजिक प्रक्रिया है जहाँ लोग मुद्रा अथवा कोई वस्तु उसके लिए महत्त्वपूर्ण हो, के बदले वस्तुओं एवं सेवाओं का आदन-प्रदान करते हैं। कोई भी वस्तु किसी दूसरे के लिए कीमती है, उसका विपणन किया जा सकता है।"
+   "text": "This is a social process where people exchange goods and services for money or anything of value to them. Anything that is valuable to someone can be marketed."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. भौतिक उत्पाद- टी.वी. सेल फ़ोन आदि।",
-    "2. सेवाएँ- विभिन्न पदों के लिए उम्मीदवारों का चुनाव",
-    "3. व्यक्ति- विभिन्न पदों के लिए उम्मीदवारों का चुनाव",
-    "4. स्थान- आगरा, ताजमहल आदि।"
+    "1. Physical Products: TV, cell phone, etc.",
+    "2. Services: Selecting candidates for various posts",
+    "3. Persons: Selecting candidates for various posts",
+    "4. Places: Agra, Taj Mahal, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "विपणन की महत्वपूर्ण विशेषताएँ",
+   "text": "Important Characteristics of Marketing",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "1. अपेशा एवं आवश्यकता",
+   "text": "1. Need and Want",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अपेशा",
-   "text": "किसी कमी को महसूस करना",
+   "term": "Want",
+   "text": "Feeling of deprivation",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "आवश्यकता",
-   "text": "किसी महसूस की जाने वाली कमी का सम्भावित पूर्तिकर्ता वस्तु या सेवा",
+   "term": "Need",
+   "text": "Potential supplier of a felt deprivation, product or service",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "विपणनकर्ता का र्य",
-   "text": "आवश्यकताओं को पहचानकर उनकी पूर्ति करना।",
+   "term": "Marketer's Function",
+   "text": "Identifying needs and fulfilling them.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. उत्पाद का सृजन:- उत्पाद तथा सेवाओं का सम्पूर्ण प्रस्ताव।",
-    "3. ग्राक केके योग्य मूल्य:- ज्यादा लाभ/ मुद्रा के बदले महत्व।",
-    "4. विनिमय पद्धति:- उत्पाद तथा सेवाओं का मुद्रा अथवा किसी मूल्यवान वस्तु के साथ आदान प्रदान।",
-    "5. विपणन प्रबन्ध का आशय एवं अवधारणा",
-    "6. विपणन प्रबन्ध का आशय विपणन कार्यों से है।"
+    "2. Creating a Product: Complete offering of products and services.",
+    "3. Customer Value: Higher benefit / value in exchange for money.",
+    "4. Exchange Mechanism: Exchange of products and services for money or something of value.",
+    "5. Meaning and Concept of Marketing Management",
+    "6. Meaning of Marketing Management refers to marketing functions."
    ]
   },
   {
    "type": "text",
-   "text": "विपणन प्रबन्ध व्यापार के महत्वपूर्ण कार्य क्षेत्र है। विपणन प्रबंध वस्तुओं तथा सेवाओं के नियोजन, संगठन, निर्देशन तथा गतिविधियों के नियंत्रण कि प्रक्रिया है ताकि ग्राहक की आवश्यकताएँ संतुष्ट की जा सके एवं संगठनात्मक उद्देश्यों को प्राप्त किया जा सके। विपणन प्रबन्ध निम्नलिखित कदमों या गतिविधियों को समाहित करता है।"
+   "text": "Marketing management is an important functional area of business. Marketing management is the process of planning, organizing, directing, and controlling activities relating to goods and services so as to satisfy customer needs and achieve organizational objectives. Marketing management encompasses the following steps or activities:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. लक्षित बाज़ार का चयन करना:- उदाहरण के लिए विनिर्माता 5 वर्ष तक के बच्चों हेतु रेडिमेड गारमेन्ट बनाया जाना चुन सकता है।",
-    "2. लक्षित बाज़ारों में मांग का निर्माण करना एवं ग्राहकों को आकर्षित करना:- ग्राहकों की संख्या को उनकी आवश्यकताओं एवं मांग का अनुमान लगाकर बढ़ाया जाता है।",
-    "3. ग्राहक हेतु बेहतर मूल्य:- उत्पाद को प्रतियोगियों से बेहतर बनाना। इस प्रकार विपणन प्रबंध उत्पाद एवं सेवाओं में बेहतर मूल्य प्रदान करता है। विपणन एवं विक्रय:- एक तुलना"
+    "1. Selecting Target Market: For example, a manufacturer may choose to make readymade garments for children up to 5 years of age.",
+    "2. Creating Demand in Target Markets and Attracting Customers: The number of customers is increased by estimating their needs and demand.",
+    "3. Better Value for Customer: Making the product better than competitors. Thus, marketing management provides better value in products and services. Marketing and Selling: A Comparison"
    ]
   },
   {
    "type": "heading",
-   "text": "विपणन एवं विक्रयण का आशय एवं अवधारणा",
+   "text": "Meaning and Concept of Marketing and Selling",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विपणन एक व्यापक शब्द है। यह विभिन्न गतिविधियों के समूह को संदर्भित करता है, जिसमें विक्रय भी एक भाग होता है। विपणनकर्ता बिक्री करने से पूर्व विभिन्न कार्य जैसे उत्पादन के प्रकार एवं डिजाइनिंग का नियोजन करना, कीमत का निर्धारण, वितरण माध्यम का चयन आदि कार्य करता है। विक्रयण प्रचार, संवर्द्धन एवं विक्रय कला के माध्यम से माल एवं बिक्री को संदर्भित करता है। विक्रयण का मुख्य उद्देश्य ग्राहक को उत्पाद बेचना होता है। विक्रयण से उत्पाद को रोकड़ में बदला जा सकता है।"
+   "text": "Marketing is a broader term. It refers to a group of various activities in which selling is also a part. Before making sales, a marketer performs various activities such as planning product types and design, pricing, selecting distribution channels, etc. Selling refers to sale of goods through promotion, publicity, and salesmanship. The main objective of selling is to sell products to customers. Selling converts products into cash."
   },
   {
    "type": "heading",
-   "text": "विक्रयण तथा विपणन में अंतर",
+   "text": "Difference Between Selling and Marketing",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "क्रसं,.संसं. आधार विक्रयण विपणन 1 |क्षेत्र की आवश्यकताओं की पहचान करना, कीमत तय करना विक्रयण विपणन प्रक्रिया का केवल एक भाग है।"
+   "text": "S.No. | Basis | Selling | Marketing 1. Scope: Selling is only a part of the marketing process | Identifying needs, fixing price,"
   },
   {
    "type": "heading",
-   "text": "विपणन एक व्यापक शब्द है जिसमें गतिविधियों जैसे-ग्राहकों",
+   "text": "Marketing is a wider term which includes activities such as customers'",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इत्यादि।"
+   "text": "etc."
   },
   {
    "type": "heading",
-   "text": "2 ना ध्यान देना विक्रेता को ग्राहक को हस्तांतरित",
+   "text": "2. Focus: Transferring from seller to customer",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "माल के अधपय व वामिव को करना।"
+   "text": "the possession and ownership of goods."
   },
   {
    "type": "heading",
-   "text": "ाहककआवयकतासंतुि को अधकतम करने पर जोर",
+   "text": "Emphasizes maximizing the satisfaction of customer needs",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "देता है।"
+   "text": "and prioritizes it."
   },
   {
    "type": "text",
-   "text": "मायमउपाद को वरीयता दी जाती है। ाहक को राजा माना जाता है। ाहकसंतुि के मायम से (उद्देश्य) अधिकतम विक्रय करना होता है। लाभ कमाना होता है।"
+   "text": "Product is given priority. The customer is treated as king. Objective: Earning profit through maximizing sales vs earning profit through customer satisfaction."
   },
   {
    "type": "heading",
-   "text": "4 गतिविधय",
+   "text": "4. Activities",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "यह उपाद से शु होता है तथा वातविकउपादनारंभ होने से शु हो जाता है तथा बिक्री पर समाप्त होता है। विक्रय होने के बाद भी जारी रहता है।"
+   "text": "It starts with the product and ends with the sale | It starts before actual production begins and continues even after the sale is made."
   },
   {
    "type": "heading",
-   "text": "5 रणनीतियां वियसंवनतकनीकसमवत पिणन यास",
+   "text": "5. Strategies: Sales promotion techniques | Integrated marketing efforts",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "विपणन प्रबंध दर्शन"
+   "text": "Marketing Management Philosophies"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उत्पादन प्रबंध दर्शन"
+    "1. Production Management Philosophy"
    ]
   },
   {
    "type": "text",
-   "text": "मात्रा पर बल"
+   "text": "Emphasis on quantity"
   },
   {
    "type": "def",
-   "term": "ध्यान",
-   "text": "उपलब्धता एवं वहनीराता",
+   "term": "Dhyana",
+   "text": "Availability and affordability",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "2. उत्पाद दर्शन",
+   "text": "2. Product Concept",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "बल",
-   "text": "गुणवत्ता पर",
+   "term": "Emphasis",
+   "text": "On quality",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "ध्यान",
-   "text": "निरंतर गुणवत्ता सुधार पर",
+   "term": "Dhyana",
+   "text": "On continuous quality improvement",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "3. विक्रय दर्शन",
+   "text": "3. Selling Concept",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "बल",
-   "text": "विक्रय मात्रा पर",
+   "term": "Emphasis",
+   "text": "On sales volume",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "ध्यान",
-   "text": "ग्राहकों को आकर्षित करने पर आक्रामक संवर्द्धन तकनीकों का प्रयोग",
+   "term": "Dhyana",
+   "text": "Use of aggressive promotional techniques to attract customers",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. विपणन अवधारणा:- आवश्यकता को पहचानकर उसे संतुष्ट करना"
+    "4. Marketing Concept: - Identifying the need and satisfying it"
    ]
   },
   {
    "type": "def",
-   "term": "ध्यान",
-   "text": "ग्राहक कि संतुष्टि",
+   "term": "Dhyana",
+   "text": "Customer satisfaction",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "5. सामाजिक विपणन अवधारणा",
+   "text": "5. Societal Marketing Concept",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "विपणन अवधारणा कजा विस्तार, सामाजिक कल्याण को ध्यान में रखते हुए ग्राहक कि संतुष्टि विपणन के सामाजिक, नैतिक एवं पर्यावर्णीय पक्षों को ध्यान में रखना विपणन प्रबंध दर्शनों में अन्तर दर्शन / आधार उत्पाद अवधारणा समाज अवधारणा मूलक उत्पादन विक्रय विपणन अवधारणा"
+   "text": "Extension of the marketing concept; customer satisfaction keeping social welfare in mind; keeping in view the social, ethical, and environmental aspects of marketing. Differences among Marketing Management Philosophies: Philosophy / Basis | Production | Product | Selling | Marketing | Societal Concept"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. कारखाना बाज़ार / समाज प्रारंभ बिंदु",
-    "2. उत्पाद की मात्रा | निष्पादन उत्पाद का मुख्य उत्पाद में लि उपभोक्ता की केद्र बिंदु वृद्धि आवश्यकताएँ उत्पाद की गुणवत्ता, उपभोक्ता की"
+    "1. Starting Point: Factory | Market / Society",
+    "2. Main Focus: Quantity of product | Quality and performance of product | Existing product | Customer needs | Customer needs and"
    ]
   },
   {
    "type": "text",
-   "text": "स्वरूप समाज कल्याण आवश्यकताएँ द तथा"
+   "text": "features, customer needs and social welfare"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. साधन उपलब्धता एवं उत्पाद मे. सुधार उत्पाद की"
+    "3. Means: Availability and product improvements, product"
    ]
   },
   {
    "type": "text",
-   "text": "क्रय क्षमता विक्रय एवं एकीकृत विक्रय प्रवर्तन विपणन एकीकृत विपणन"
+   "text": "affordability, selling and promotion, integrated marketing"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. समात्ति. मात्रा से लाभ उत्पादन की मात्रा | उत्पाद कीगुणवत्ता से द्वारा लाभ अर्जन. लाभ प्राप्ति विक्रय की. | ग्राहक की"
+    "4. Ends: Profit through volume of production | Profit through product quality | Profit through sales volume | Profit through customer"
    ]
   },
   {
    "type": "text",
-   "text": "प्राप्ति प्राप्ति संतुष्ट संतुष्टि से लाभ उपभोक्ता संतुष्टि संतुष्टि एवं कल्याण से लाभ प्राप्ति"
+   "text": "satisfaction | Profit through customer satisfaction and social welfare"
   },
   {
    "type": "heading",
-   "text": "विपणन के कार्य / विपणन गतिविधियाँ",
+   "text": "Functions of Marketing / Marketing Activities",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. विपणन अनुसंधान:- सूचनाओं को एकत्रित करना तथा विश्लेषण करना। ग्राहक क्या खरीदना चाहता है? कब खरीदना चाहता है? कितनी मात्रा में कहाँ खरीदना चाहता है?",
-    "2. विपणन नियोजन:- विपणन योजनाओं का निर्माण जिसमें उत्पाद का स्तर बढ़ाने, उत्पादों का संवर्द्धन करने इत्यादि"
+    "1. Marketing Research: - Gathering and analysing information. What does the customer want to buy? When does he want to buy? In what quantity and where does he want to buy?",
+    "2. Marketing Planning: - Formulation of marketing plans which should include increasing the level of product, promoting products, etc."
    ]
   },
   {
    "type": "text",
-   "text": "की योजनाएँ शामिल होनी चाहिए तथा इन उद्देश्यों को प्राप्त करने के लिए गतिविधियों का र्यक्रम म बनाना चाहिए।"
+   "text": "plans should be included, and a programme of activities should be prepared to achieve these objectives."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "3. उत्पाद का रूपांकन एवं विकास:- विपणन कर्ताओं को यह निर्णय लेना चाहिए कि किस उत्पाद का निर्माण करें? किस मॉडल तथा आकर का चुनाव करें? इत्यादि ताकि ग्राहक कि आवश्यकताओं की संतुष्टि हो पाए।",
-    "4. मानकीकरण एवं ग्रेडिंग:- मानकीकरण से हमरा आशय पूर्वनिर्धारित विशिष्टताओं से युक्त उत्पादों का उत्पादन करने से है जिससे एक रूपता एवं नियमितता बनी रहे। इससे उत्पादों का निरीक्षण, परीक्षण एवं मूल्यांकन की आवश्यकता कम हो जाती है। ग्रेडिंग से तात्पर्य उत्पादों को विभिन्न समूहों में वर्गीकृत करने की प्रक्रिया से है। ग्रेडिंग उन उत्पादों की करना आवश्यक हो जाता है जिनका उत्पादन पूर्वनिर्धारित मानकों के अनुसार करना संभव नहीं हो पता जैसे:- कृषि उत्पाद।",
-    "5. पैकेजिंग एवं लेबलिंग:- उत्पाद के लिए पैकेट तथा लेबलिंग का निर्माण।",
-    "6. ब्रांडिंग:- निर्माणकर्ता को पहचान पाने तथा प्रतियोगियों के उत्पाद से अलग पहचान बनाना। उदाहरण:- वीडियोकॉन वाशिंग मशीन, ऊषा पंखे, लक्स साबुन।",
-    "7. उत्पादों का मूल्य निर्धारण:- मूल्य निर्धारण उद्देश्यों को निश्चित करना, मूल्य रणनीतियों, मूल्य स्तरों आदि का निर्धारण।",
-    "8. ग्राहक सहायता सेवायें:- विक्रयोपरांत सेवायें।",
-    "9. संवर्द्धन:- ग्राहकों को उत्पाद के बारे में जानकारी प्रदान करना एवं उत्पाद क्रय करने हेतु प्रोत्साहित करना।",
-    "10. भौतिक वितरण:- वितरण वाहिकाओं एवं उत्पादों के भौतिक गमन से संबंधित निर्णय।",
-    "11. यातायातः- उत्पाद का भौतिक स्थानान्तरण।",
-    "12. संचयन एवं संग्रहण:- उत्पादन एवं पूर्ति का सुगम प्रवाह बनाएँ रखने हेतु आवश्यक।"
+    "3. Product Designing and Development: - Marketers should decide which product to manufacture, which model and size to choose, etc., so that the needs of customers can be satisfied.",
+    "4. Standardisation and Grading: - Standardisation refers to producing goods with predetermined specifications so that uniformity and consistency are maintained. This reduces the need for inspection, testing, and evaluation of products. Grading refers to the process of classifying products into different groups. Grading becomes necessary for those products whose production is not possible according to predetermined standards, such as agricultural products.",
+    "5. Packaging and Labelling: - Designing the package and labelling for the product.",
+    "6. Branding: - Helping to identify the manufacturer and creating a distinct identity from competitors' products. Examples: - Videocon washing machine, Usha fans, Lux soap.",
+    "7. Pricing of Products: - Determining pricing objectives, pricing strategies, price levels, etc.",
+    "8. Customer Support Services: - After-sales services.",
+    "9. Promotion: - Providing information about the product to customers and encouraging them to buy the product.",
+    "10. Physical Distribution: - Decisions relating to channels of distribution and physical movement of products.",
+    "11. Transportation: - Physical transfer of the product.",
+    "12. Storage and Warehousing: - Necessary to maintain a smooth flow of production and supply."
    ]
   },
   {
    "type": "heading",
-   "text": "विपणन मिश्र केके तत्त्व",
+   "text": "Elements of Marketing Mix",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "विपणन मिश्रण के तत्वों को चार वर्गों में वर्गीकृत किया गया है। ये तत्व इस प्रकार हैं:-"
+   "text": "The elements of the marketing mix have been classified into four categories. These elements are as follows: -"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) उत्पाद, (2) मूल्य, (3) स्थान, (4) संवर्द्धन इन तत्वों को प्रचलित रूप से विपणन के चार P's के नाम से जाना जाता है।"
+    "(1) Product, (2) Price, (3) Place, (4) Promotion. These elements are popularly known as the four P's of marketing."
    ]
   },
   {
    "type": "heading",
-   "text": "विपणन",
+   "text": "Marketing",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उपादमूयथानसंवधन उत्पाद मिश्रण अरे निर्धारण ट्रेड की पैकेजिंग लेबलिंग मूल्य वितरण के माध्यम निर्धारण ०. माध्यमों के स्तर मूल्य ०. माध्यमों ध्यमों के चुनाव को निर्धारित करने रणनीतियाँ वाले कारक भौतिक वितरण के निर्णय विज्ञापन विक्रय सपधन वैयक्तिक क्रय अनार जन-संबंध विपणन मिश्रण केके तत्त्व / घटक"
+   "text": "Product, Price, Place, Promotion | Product Mix: Branding, Trademark, Packaging, Labelling | Price: Pricing, Pricing strategies | Place: Channels of distribution, Levels of channels, Factors determining choice of channels, Physical distribution decisions | Promotion: Advertising, Sales promotion, Personal selling, Publicity, Public relations | Elements / Components of Marketing Mix"
   },
   {
    "type": "heading",
-   "text": "1. उत्पाद मिश्रण:- मुख्यत तत्त्व निम्नलिखित. हैं",
+   "text": "1. Product Mix: - Main elements are as follows",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "ब्रांडिंग",
+   "text": "Branding",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "को हम नाम, चिन्ह, हस्ताक्षर अथवा उत्पाद के डिजाइन को प्रयोग करने की प्रक्रिया के रूप में स्पष्ट कर सकते है।"
+   "text": "can be explained as the process of using a name, sign, mark, or design of a product."
   },
   {
    "type": "text",
-   "text": "उदाहरण:- पेप्सी, नाईक आदि।"
+   "text": "Examples: - Pepsi, Nike, etc."
   },
   {
    "type": "heading",
-   "text": "एक अच्छे ब्राण्ड नाम केके गुण",
+   "text": "Qualities of a Good Brand Name",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "साधारण एवं सूक्ष्म",
-   "text": "ब्रांड का नाम छोटा होना चाहिए। जैसे-टाटा, बाटा।",
+   "term": "Simple and short",
+   "text": "The brand name should be short. For example - Tata, Bata.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सरल उच्चारण",
-   "text": "ब्राप्ड का नाम छोटा होना चाहिए जो आसानी से बोला जा सके जैसे लक्स, डालडा।",
+   "term": "Easy pronunciation",
+   "text": "The brand name should be short so that it can be spoken easily, such as Lux, Dalda.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सुझावात्मक",
-   "text": "ब्राप्ड का नाम ऐसा होना चाहिए जो उत्पाद के गुण बताये जैसे उजाला अधिक सफेदी बताता है।",
+   "term": "Suggestive",
+   "text": "The brand name should be such that it tells the qualities of the product, such as Ujala suggests greater whiteness.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "भिन्न",
-   "text": "ब्रांड का नाम ऐसा होना चाहिए जो अन्य ब्रांडो से भिन्न हो जिससे वस्तु को आसानी से पहचाना जा सके।",
+   "term": "Distinctive",
+   "text": "The brand name should be such that it is different from other brands so that the commodity can be easily identified.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "ब्रांड केके लाभ",
+   "text": "Advantages of Brand",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ब्रांड नाम से विज्ञापन में आसानी रहती है। उत्पाद कि स्थायी पहचान बन जाती है। उपभोक्ता आसानी से पहचान जाता है। पुनः विक्रय को प्रोत्साहन मिलता है। ब्राण्डिंग उत्पाद के विशेष स्तर को सुनिश्चित करता है। यदि गुणवत्ता के कोई अन्तर होता है तो ग्राहक उत्पादकों या वितरणकर्ताओं से शिकायत कर सकते हैं।"
+   "text": "A brand name makes advertising easy. A permanent identity of the product is created. The consumer identifies it easily. Repeat sales are encouraged. Branding ensures a special level of product quality. If there is any difference in quality, customers can complain to the producers or distributors."
   },
   {
    "type": "def",
-   "term": "पैकेजिंग",
-   "text": "- उत्पाद का डिब्बा अथवा कागज़ तैयार करना। अच्छी पैकेजिंग अक्सर उत्पाद को बेचने में मदद करती है। इसलिए इसे शांत विक्रयकर्ता कहा जाता है।",
+   "term": "Packaging",
+   "text": "- Preparing the box or wrapper of the product. Good packaging often helps in selling the product. Therefore, it is called a silent salesman.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "पैकेजिंग का र्य",
+   "text": "Levels of Packaging",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "प्राथमिक पैकेजे",
-   "text": "उत्पाद का निकटतम पैकेज होता है।",
+   "term": "Primary Package",
+   "text": "It is the immediate package of the product.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "टॉफी का प्लास्टिक कवर, माचिस बॉक्स",
+   "term": "For example",
+   "text": "Plastic wrapper of a toffee, matchbox",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "द्वितीयक पैकेज",
-   "text": "उत्पाद को प्रयोग किये जाने तक सुरक्षा की दृष्टिकोण से अतिरिक्त पर्त चढ़ाई जाती है, जैसे टूथपेस्ट कि ट्यूब को एक अतिरिक्त कार्ड, बोर्ड बॉक्स में बन्द किया जाता है।",
+   "term": "Secondary Package",
+   "text": "An additional layer is applied from the viewpoint of protection until the product is used, such as a tube of toothpaste is enclosed in an additional cardboard box.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "परिवहन पैकेज",
-   "text": "परिवहन एवं भण्डारण की प्रक्रिया में उत्पाद को सुरक्षित रखना होता है। जैसे-टूथपेस्ट के बोक्सों को कारपोरेटेड बाकसों में बन्द करके भेजा जाता है।",
+   "term": "Transportation Package",
+   "text": "It is meant to keep the product safe in the process of transportation and storage. For example, boxes of toothpaste are packed and sent in corrugated boxes.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "पैकेजिंग केके कार्य",
+   "text": "Functions of Packaging",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. उत्पाद पहचान:- पैकेजिंग का उत्पाद का र्य करती है।",
-    "2. उत्पाद सुरक्षा:- पैकेजिंग का मुख्य कार्य धूल, मकोड़े, नमी व टूट-फूट से सुरक्षा प्रदान करना है।",
-    "3. सुविधा:- पैकेजिंग उत्पाद को एक स्थान से दूसरे स्थान पर ले जाने, स्टॉक करने व उपभोग रखने में सुविधा प्रदान करती है।"
+    "1. Product Identification: - Packaging performs the function of identifying the product.",
+    "2. Product Protection: - The main function of packaging is to provide protection from dust, insects, moisture, and breakage.",
+    "3. Convenience: - Packaging provides convenience in carrying the product from one place to another, stocking it, and using it."
    ]
   },
   {
    "type": "heading",
-   "text": "पैकेजिंग केके लाभ या महत्त्व",
-   "color": "red"
-  },
-  {
-   "type": "list",
-   "color": "orange",
-   "items": [
-    "1. स्वास्थ्य व स्वछता बनाए रखने का स्तर ऊँचा होता हैहै:- लोग के स्वास्थ्य के प्रति अधिक सचेत होने के कारण वे पैकड वस्तुएं खरीदना पसंद करते है। क्योंकि इनमें मिलावट कि सम्भावना कम होती है।",
-    "2. नवीनता केके अवसर:- पैकेजिंग के लगातार बढ़ते उपयोग से इस क्षेत्र में शोधकर्ताओं को नवीनता का अवसर प्राप्त हुए है।",
-    "3. उत्पादों का विभेदीकरण:- पैकेज के रंग, पदार्थ व आकार के कारण विक्रेता उत्पादों में अंतर कर सकता है।"
-   ]
-  },
-  {
-   "type": "heading",
-   "text": "लेबलिंग",
-   "color": "green"
-  },
-  {
-   "type": "text",
-   "text": "लेबलिंग का अर्थ है पैकेज पर पहचान चिन्ह अंकित करना। लेबल सूचना का स्रोत होता है जिस पर उत्पाद का नाम निर्माता का नाम, निर्माता का नाम, उत्पाद के तत्त्व समापन और निर्माण की तिथि, प्रयोग के लिए समान्य निर्देश, भार, मूल्य इत्यादि जैसी सूचनाएँ होती है।"
-  },
-  {
-   "type": "heading",
-   "text": "लेबल निम्नलिखित कार्यों पर निष्पादन करते हैं",
-   "color": "blue"
-  },
-  {
-   "type": "def",
-   "term": "उत्पाद को पहचानना",
-   "text": "विभिन्न प्रकार के उपलब्ध उत्पादों में से उत्पाद को पहचानने में लेबल, ग्राहकों की सहायता करता है। सूचना का स्रोतः- निर्माता उत्पाद से संबंधित सभी सूचनाएँ छापता है।",
-   "color": "blue"
-  },
-  {
-   "type": "def",
-   "term": "श्रेणीयन में सहायता",
-   "text": "लेबल की सहायता से उत्पादों को विभिन्न वर्गों में वर्गीकृत किया जा सकता है। जैसे:- Brook Bond, Red Lable, Brook Bond: Yello Lable, Brook Bond Green lable इत्यादि।",
-   "color": "orange"
-  },
-  {
-   "type": "def",
-   "term": "विक्रय को बढ़ाना",
-   "text": "आकर्षक और रंगीन लेबल ग्राहक को लुभाते है और उसे उत्पाद खरीदने के लिए प्रोत्साहित करते है।",
-   "color": "purple"
-  },
-  {
-   "type": "def",
-   "term": "वैधानिक आवश्यकता",
-   "text": "वैधानिक रूप से सभी उत्पादों पर Batch Number तत्त्व, अधिकतम फूटकर मूल्य, भार छापना अनिवार्य है तथा सिगरेट के पैकेट पर वैधानिक चेतावनी की यह स्वास्थ्य के लिए हानिकारक है, जहरीली और खतरनाक सामग्री के मामले में उचित सुरक्षा चेतावनियों का डालना अनिवार्य है।",
-   "color": "red"
-  },
-  {
-   "type": "list",
-   "color": "green",
-   "items": [
-    "2. मूल्य मिश्रण:- कीमत ऐसा मूल्य है जिसे क्रेता द्वारा उत्पाद या सेवा के बदले विक्रेता को दिया जाता है। ग्राहक इस तत्त्व के प्रति अत्यन्त संवेदनशील होता है। वस्तु कि कीमत वस्तु द्वारा प्रस्तावित प्रतियोगिता के अनुरूप होती है तथा ग्राहक उत्पाद से मिलने वाली उपयोगिता के बराबर कीमत देने के लिए सदैव तैयार रहता है।"
-   ]
-  },
-  {
-   "type": "text",
-   "text": "मूल्य निर्णय को निम्नलिखित घटक प्रभावित करते हैहै।"
-  },
-  {
-   "type": "def",
-   "term": "कीमत निर्धारण केके उद्देश्य",
-   "text": "- यदि लाभ अधिकतमीकरण का उद्देश्य फर्म तय करती हैं तो वह मूल्य को अत्यधिक बढ़ाएगी। यदि फर्म कटु प्रतिस्पर्द्धा बॉक्सर में बनी रहना चाहती है तो वह कम मूल्य रखेगी। यदि फार्म बाज़ार में भागीदारी बढ़ाना चाहती है तो वह मूल्य कम रखेगी। उत्पादन लागतः- पूर्ति कि अपेशा माँग अधिक होने कि स्थिति में मूल्य अपेक्षाकृत अधिक निश्चित किया जा सकता है।",
-   "color": "orange"
-  },
-  {
-   "type": "def",
-   "term": "प्रतियोगी फर्मों का मूल्य",
-   "text": "मूल्य निर्धारण के समय प्रतियोगी फर्मो को मूल्य पर विचार किया जाना अति आवश्यक है।",
-   "color": "purple"
-  },
-  {
-   "type": "def",
-   "term": "सरकारी नियम",
-   "text": "यदि किसी वस्तु अथवा सेवा का मूल्य सरकारी नियमों के अनुसार निश्चित किया जाना जरूरी है।",
-   "color": "red"
-  },
-  {
-   "type": "list",
-   "color": "green",
-   "items": [
-    "3. स्थान मिश्रण / भौतिक वितरण मिश्रण:- निर्माता से उपभोक्ता तक वस्तुओं कि भौतिक गतिशीलता से संबंधित सभी गति विधियाँ। जैसे:-",
-    "1. आदेश का प्रकियण:- ग्राहकों के आर्डर को समय पर उपलब्ध करवाना जिससे व्यावसायिक लाभ एवं साख बढ़ेगी।",
-    "2. परिवहन:- वस्तुओं को एक स्थान से दूसरे स्थान पर, जहाँ इनकी आवश्यकता होती है, पहुंचकर वस्तुओं की उपयोगिता में वृद्धि करता है।",
-    "3. संग्रहित माल पर नियंत्रण:- स्टॉक में कितना माल हमेशा बनाए रखा जाए, यह वितरण उद्देश्यों को प्राप्त करने के लिए आवश्यक है तथा लागत एवं ग्राहक संतुष्टि में संतुलन बना रहे।",
-    "4. भंडारण:- गोदाम संग्रहण की आवश्यकता इसलिए उत्पन्न होती है क्योंकि उत्पाद के उत्पादन समय तथा उपभोग के समय में बड़ा अंतर होता है।"
-   ]
-  },
-  {
-   "type": "heading",
-   "text": "प्रत्यक्ष माध्यम- निर्माता -> ग्राहक",
-   "color": "orange"
-  },
-  {
-   "type": "text",
-   "text": "अप्रत्यक्ष माध्यम- निर्माता फुटकर व्यापारी -> ग्राहक निर्माता थोक विक्रेता फुटकर व्यापारी -> ग्राहक निर्माता -+ एजेंट थोक विक्रेता फुटकर व्यापारी -* ग्राहक वितरण माध्यम केके चुनाव को निर्धारित करने वाले कारक वितरण माध्यम चुनाव एक अत्यंत महत्वपूर्ण विपणन निर्णय है जो कि संगठन के निष्पादन को प्रभावित करता है- कि एक संगठन प्रत्यक्ष विपणन स्रोत का चुनाव करेगा अथवा लम्बे स्रोतों का चुनाव करेगा जिसमें अनेक मध्य शामिल होंगे यह अनेक कारकों से प्रभावित होता है।"
-  },
-  {
-   "type": "heading",
-   "text": "वितरण माध्यम केके चुनाव को प्रभावित करने वाले कारक",
-   "color": "purple"
-  },
-  {
-   "type": "list",
-   "color": "red",
-   "items": [
-    "(i) बाज़ार का आकार एवं प्रकृति – अधिक (i) उत्पाद का इकाई मूल्य महंगा – (i) कंपनी की वित्तीय शक्ति ग्राहक – लम्बी वाहिका कम ग्राहक: छोटी वाहिका रास्ता – लम्बी मजबूत छोटी वाहिका कमजोर- वाहिका लम्बी वाहिका",
-    "(ii) भौगौलिक संकेन्द्रण उपभोक्ता सीमित े – छोटी वाहिका फैले हुए डर ग्राहक – लबी वाहिका",
-    "(ii) अधिक जटिल छोटी वाहिका (ii) नियंत्रण का स्तर – अधिक- कम जटिल – लम्बी वाहिका छोटी वाहिका कम-लम्बी वाहिका",
-    "(iii) आदेशों का आकार कम – लम्बी वाहिका अधिक-छोटी वाहिका",
-    "(iii) उत्पाद उर कि प्रकृति शीघ्र नाशवान-छोटी व हिका गैर क्षयशील- क्षयशील लम्बी वाहिका",
-    "(iii) नियंत्रण नियंत्रण का स्तर अधिक छोटी वाहिका कम-लम्बी वाहिका"
-   ]
-  },
-  {
-   "type": "def",
-   "term": "संवर्द्धन",
-   "text": "विपणन कर्ता द्वारा संचार के विभिन्न उपकरण या तत्वों को अपने ग्राहकों को सुचना देने तथा उनके आग्रह करने हेतु अपनाया जाता है।",
-   "color": "green"
-  },
-  {
-   "type": "heading",
-   "text": "उपकरण / तत्त्व",
-   "color": "red"
-  },
-  {
-   "type": "def",
-   "term": "विज्ञापन",
-   "text": "- संवर्द्धन सर्वाधिक प्रभावी उपकरण माना जाता है। यह संचार का अवैयक्तिक रूप है जो विपणनकर्ता द्वारा अपने उत्पाद या सेवा के संवर्द्धन के लिए अपनाया जाता है। जिसके लिए भुगतान किया जाता है। सर्वाधिक विधियाँ- समाचार पत्र, पत्रिकाएँ, टेलीविज़न, रेडियो।",
-   "color": "orange"
-  },
-  {
-   "type": "heading",
-   "text": "विज्ञापन केके विरुद्ध आक्षेप",
-   "color": "green"
-  },
-  {
-   "type": "text",
-   "text": "विज्ञापन अत्यत उपयोगी होने के बाद भी आक्षेपों से परे नहीं है। विज्ञापन की आलोचनाएँ इसके दुरूपयोग के कारण होती है। विज्ञापन के प्रति निम्नलिखित आक्षेप लगये जाते है:-"
-  },
-  {
-   "type": "list",
-   "color": "green",
-   "items": [
-    "1. लागतों में वृद्धि:- विज्ञापन करने के लिए संस्था को बहुत अधिक धन खर्च करना पड़ता है। इससे उत्पादन लागतों में वृद्धि होती है। इस खर्च को पूरा करने के लिए वस्तु की कीमत में वृद्धि करनी पड़ती है।",
-    "2. क्रेताओं को भ्रमित करना:- कई बार विज्ञापन को तोड़-मरोड़कर दिखाया जाता है। यह सभी विज्ञापन अपनी वस्तु को सर्वोत्तम बताकर ग्राहकों में भ्रम उत्पन्न करते है। इसलिए चयन करना कठिन हो जाता है।",
-    "3. घटिया उत्पादों की बिक्री को प्रोत्साहित करना:- विज्ञापन द्वारा प्रत्येक विक्रेता अपने उत्पाद को बढ़िया बताता है। अतः क्रेता यह निर्णय नही कर पाता कि वास्तव में कौन सा उत्पाद बढ़िया है। जिसके कारण कई बार पूरे दाम देने पर भी अच्छी क्वालिटी का माल नहीं मिल पाता।"
-   ]
-  },
-  {
-   "type": "heading",
-   "text": "विज्ञापन का महत्व",
-   "color": "blue"
-  },
-  {
-   "type": "heading",
-   "text": "ग्राहकों की संतुष्टि और विश्वास में वृद्धि",
-   "color": "orange"
-  },
-  {
-   "type": "text",
-   "text": "उत्पाद की मांग बढ़ाने में सहायक बाज़ार हिस्सा बढ़ाने में सहायक रोजगार बढ़ाने में सहायक आर्थिक विकास में सहायक विभिन्न प्रकार के उत्पादों की जानकारी शोषण का भय नही"
-  },
-  {
-   "type": "def",
-   "term": "कुछ विज्ञापन रूचिकर नही होते",
-   "text": "कई बार विज्ञापन में अभद्र भाषा एवं चित्रों का प्रयोग किया जाता है। इससे लोगों की भावनाओं को ठेस पहुँचती है।",
-   "color": "red"
-  },
-  {
-   "type": "def",
-   "term": "सामाजिक मूल्यों को कम करना",
-   "text": "विज्ञापन सामाजिक मूल्यों को घटाकर भौति मूल्यों को बढ़ावा देता है। यह ग्राहकों को अधिक से अधिक उत्पादों को क्रय करने कि प्रेरणा देता है। इसे एक सामाजिक बुराई मानते हुए कहा जा सकता है कि विज्ञापन से सामाजिक मूल्यों की अवहेलना होती है। आज के बदले हुए आर्थिक वातावरण में विज्ञापन-विपणन का एक महत्वपूर्ण है जिसके बिना ग्राहकों को वस्तु की जानकारी देना असंभव होगा। इसलिए ये कहना गलत होगा कि सभी विज्ञापन सामाजिक बर्बादी है।",
-   "color": "green"
-  },
-  {
-   "type": "def",
-   "term": "व्यक्तिगत विक्रय",
-   "text": "व्यक्तिगत विक्रय का अभिप्राय किसी वस्तु के संभावित क्रेताओं से व्यक्तिगत संपर्क स्थापित करना है।",
-   "color": "blue"
-  },
-  {
-   "type": "text",
-   "text": "व्यक्तिगत विक्रय की विश्लेषण: -"
-  },
-  {
-   "type": "list",
-   "color": "purple",
-   "items": [
-    "1. व्यक्तिगत संपर्क स्थापित होता है।",
-    "2. मौखिक वार्तालाप।",
-    "3. संदेहों का तुरंत समाधान।",
-    "4. अतिरिक्त सूचनाओं की प्राप्ति।",
-    "5. संबंधो का विकास होता है।"
-   ]
-  },
-  {
-   "type": "heading",
-   "text": "एक अच्छे विक्रय कर्ता केके गुण",
-   "color": "purple"
-  },
-  {
-   "type": "list",
-   "color": "green",
-   "items": [
-    "1. शारीरिक गुण:- शारीरिक गुणों के अन्तर्गत व्यक्तित्व, कार्य शक्ति, स्वास्थ्य एवं सहनशीलता को शामिल किया जाता है।",
-    "2. मानसिक गुण:- मानसिक गुणों में चातुर्य, तीव्र स्मरण शक्ति, पहल करने की शक्ति एव आत्मविश्वास शामिल किया जाता है।",
-    "3. तकनीकी क्षमताएँ:- उसे अपने उत्पाद के गुणों, मूल्य और उपलब्ध विकल्पों के बारे में पूर्ण एवं अद्यतन जानकारी होना चाहिए। उसे अपनी फर्म द्वारा किए जाने वाले कार्यों की प्रकृति के बारे में भी जागरूक होना चाहिए।",
-    "4. अच्छी सम्प्रेषण कौशल:- वह ग्राहकों के साथ एक अच्छी बातचीत स्थापित करने में सक्षम होना चाहिए। उसे ग्राहकों से पूर्ण विश्वास के साथ सम्प्रेषण करना चाहिए और उनकी सभी जिज्ञासाओं एवं समस्याओं का संतोषजनक समाधान करने में सक्षम होना चाहिए।",
-    "5. ईमानदारी:- यह एक अच्छे विक्रयकर्ता का अत्यन्त महत्त्वपूर्ण गुण है। अपनी फर्म की अच्छी साख स्थापित करने के लिए उसे पूर्ण रूप से ईमानदार एवं कर्तव्यनिष्ठ होना चाहिए। एक विक्रयकर्ता जो निकुष्ट गुणवत्ता की वस्तुएं विक्रय करता है, अधिक मूल्य वसूलता है, गलत सूचनाएँ प्रदान करता है अथवा अतिश्योक्ति पूर्ण दावे करता है, दीर्घकाल में अपने फर्म की ख्याति में गिरावट का कारण करता है।",
-    "6. आभार:- एक विनम्र विक्रयकर्ता के लिए अपने ग्राहक का विश्वास जीतना एवं अपने उत्पाद को बेचना आसान होता है।",
-    "7. लगन:- एक विक्रयकर्ता में कभी न हार मानने की प्रवृत्ति होनी चाहिए क्योंकि उसका मुख्य उद्देश्य ग्राहकों को अधिक विक्रय करना होता है।",
-    "8. विश्वास जीतने की क्षमता:- एक विक्रयकर्ता में अपने ग्राहकों में यह विश्वास उत्पन्न करने की क्षमता होनी चाहिए कि वे जो उत्पाद खरीद रहे है, वह बाज़ार में उपलब्ध सबसे अच्छा उत्पाद है। विक्रय संवर्धन:- वह लघु आवधिक प्रेरक जो ग्राहकों को उत्पाद अथवा सेवाओं को तुरंत क्रय करने के लिए उकसाते हैं।"
-   ]
-  },
-  {
-   "type": "heading",
-   "text": "विक्रय संवर्धन की तकनीकें",
+   "text": "Advantages or Importance of Packaging",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. कटौती:- ज्यादा माल खत्म करने के लिए विशेष मूल्य पर उत्पाद प्रस्तावित करना।",
-    "2. छूट:- मूल्यों पर छूट देकर क्रेताओं को ज्यादा क्रय करने के लिए प्ररित करना।",
-    "3. नमूनों का वितरण:- ग्राहक को मुफ्त नमूना देना, उसे उत्पाद का प्रयोग करने तथा उसके आदी हो जाने के लिए तैयार करना।",
-    "4. लक्की ड्रॉ:- उदाहरण:- वस्त्रों के क्रय पर लक्की ड्रॉ के कूपन देना तथा कार जीतने का प्रस्ताव। विपणन कर्ता द्वारा संचार के विभिन्न उपकरण या तत्वों को अपने ग्राहकों को अपने ग्राहकों को सूचना देना तथा उनसे आग्रह करने हेतु अपनाया जाता है।",
-    "5. 0 प्रतिशत पर पूरा वित प्रदान करना।",
-    "6. प्रतियोगिता करवाना।",
-    "7. उत्पाद संयोजन करना:- एक उत्पाद के क्रय किये जाने पर अन्य उत्पाद को उपहार में दिया जाना।",
-    "8. तत्काल ड्रा एवं उपहार देना:- इस विधि के अन्तर्गत एक विशेष उत्पाद खरीदने पर उसी समय एक कार्ड को खुरचने के लिए कहा जाता है और उस पर वस्तु उपहार के रूप में दी जाती है।",
-    "9. मात्रात्मक उपहार देना:- यह विशेष क्रय पैकेज पर सामान के अतिरिक्त मात्रा देने को प्रस्तावित करने के संबंध में होता है। जैसे-तीन सिंथोल साबुन खरीदने पर एक साबुन मुफ्त।",
-    "10. वापसी:- पुराने क्रय का कोई प्रमाण जैसे:- रैपर,रसीद आदि प्रस्तुत करने पर ग्राहक को नए क्रय के समय उत्पाद के मूल्य में कुछ कमी करना।",
-    "11. उपयोग योग्य लाभ:- रू. 5000 के मूल्य के उत्पाद क्रय करने पर दो Movie टिकट प्रदान करना।"
+    "1. Rising Standards of Health and Sanitation: - Because people are more conscious about health, they prefer buying packed goods as the possibility of adulteration in them is less.",
+    "2. Innovational Opportunities: - Due to the continuously increasing use of packaging, researchers have got opportunities for innovation in this field.",
+    "3. Product Differentiation: - Because of the colour, material, and size of the package, the seller can differentiate between products."
    ]
   },
   {
    "type": "heading",
-   "text": "जन संपर्क अवधारणा",
+   "text": "Labelling",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जन संपर्क अवधारणा के अनुसार विभिन्न प्रकार के कार्यक्रमों का प्रयोग करके व कंपनी की साख की सुरक्षा एवं उत्पाद हेतु कार्य करना शामिल है। यह ग्राहकों, शेयरधारकों, कर्मचारियों, आपूर्तिकर्ताओं, निवेशकों आदि के साथ संबंधों को मजबूत बनाने का माध्यम है। यह समाचारों द्वारा, कॉर्पोरेट जगत के नेताओं द्वारा दिए गये भाषणों के जरिए खेल, संगीत, सेमीनार आदि के आयोजन द्वारा किया जाता है। जन संपर्क अवधारणा बहुत सी कार्यनीतियों का समामेलन है। इसमें सवतंत्र मीडिया सूत्रों का इस्तेमाल अनुकूल क्वरेल पाने के लिए किया जाता है। विशिष्ट उत्पादों, सेवाओं और घटनाओं आदि से लेकर पूर्ण संगठन के ब्रांड को प्रत्साहित करना शामिल है।"
+   "text": "Labelling means putting identification marks on the package. A label is a source of information containing details such as the name of the product, name of the manufacturer, ingredients of the product, expiry and manufacturing dates, general instructions for use, weight, price, etc."
   },
   {
    "type": "heading",
-   "text": "इस्तेमाल किए जाने वाले जनसंपर्क साधन इस प्रकार हैहै",
+   "text": "Labels perform the following functions",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "Identifying the Product",
+   "text": "A label helps customers identify the product among various types of available products. Source of Information: - The manufacturer prints all information related to the product.",
+   "color": "blue"
+  },
+  {
+   "type": "def",
+   "term": "Helps in Grading",
+   "text": "With the help of labels, products can be classified into different grades. For example: - Brooke Bond Red Label, Brooke Bond Yellow Label, Brooke Bond Green Label, etc.",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "Promoting Sales",
+   "text": "Attractive and colourful labels attract the customer and encourage him to buy the product.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "Statutory Requirement",
+   "text": "Legally, it is mandatory to print the Batch Number, ingredients, Maximum Retail Price, and weight on all products, as well as the statutory warning on cigarette packets that it is injurious to health, and to include appropriate safety warnings in the case of poisonous and hazardous materials.",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "2. Price Mix: - Price is that value which is paid by the buyer to the seller in exchange for a product or service. The customer is extremely sensitive to this element. The price of a commodity corresponds to the competition offered by the commodity, and the customer is always ready to pay a price equal to the utility derived from the product."
+   ]
+  },
+  {
+   "type": "text",
+   "text": "The following factors affect pricing decisions."
+  },
+  {
+   "type": "def",
+   "term": "Pricing Objectives",
+   "text": "- If a firm decides on the objective of profit maximisation, it will raise the price very high. If the firm wants to survive in a market of cut-throat competition, it will keep a low price. If the firm wants to increase its market share, it will keep the price low. Production Cost and Demand: - When demand is higher compared to supply, a relatively higher price can be fixed.",
+   "color": "orange"
+  },
+  {
+   "type": "def",
+   "term": "Price of Competing Firms",
+   "text": "At the time of price fixation, it is essential to consider the prices of competing firms.",
+   "color": "purple"
+  },
+  {
+   "type": "def",
+   "term": "Government Regulations",
+   "text": "If the price of any good or service has to be fixed according to government regulations.",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "3. Place Mix / Physical Distribution Mix: - All activities related to the physical movement of goods from the producer to the consumer. Such as: -",
+    "1. Order Processing: - Making customers' orders available on time, which will increase business profits and goodwill.",
+    "2. Transportation: - Adds utility to goods by taking them from one place to another where they are needed.",
+    "3. Inventory Control: - How much stock should always be maintained is essential for achieving distribution objectives and maintaining a balance between cost and customer satisfaction.",
+    "4. Warehousing: - The need for warehousing arises because there is a large gap between the time of production and the time of consumption of a product."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Direct Channel - Manufacturer -> Customer",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Indirect Channel - Manufacturer -> Retailer -> Customer; Manufacturer -> Wholesaler -> Retailer -> Customer; Manufacturer -> Agent -> Wholesaler -> Retailer -> Customer. Factors Determining Choice of Channels of Distribution: Choice of distribution channel is a very important marketing decision that affects the performance of the organisation. Whether an organisation will choose a direct marketing source or long sources involving many intermediaries is influenced by several factors."
+  },
+  {
+   "type": "heading",
+   "text": "Factors Affecting Choice of Channels of Distribution",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "red",
+   "items": [
+    "(i) Size and Nature of Market: More customers - Longer channel; Fewer customers - Shorter channel | (i) Unit Value of Product: Expensive - Shorter channel; Inexpensive - Longer channel | (i) Financial Strength of the Company: Strong - Shorter channel; Weak - Longer channel",
+    "(ii) Geographical Concentration: Consumers concentrated in a limited area - Shorter channel; Scattered customers - Longer channel",
+    "(ii) More complex - Shorter channel; Less complex - Longer channel | (ii) Degree of Control: High - Shorter channel; Low - Longer channel",
+    "(iii) Size of Orders: Small - Longer channel; Large - Shorter channel",
+    "(iii) Nature of Product: Perishable - Shorter channel; Non-perishable - Longer channel",
+    "(iii) Control: Degree of control high - Shorter channel; Low - Longer channel"
+   ]
+  },
+  {
+   "type": "def",
+   "term": "Promotion",
+   "text": "Various tools or elements of communication are adopted by a marketer to inform and persuade its customers.",
+   "color": "green"
+  },
+  {
+   "type": "heading",
+   "text": "Tools / Elements",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "Advertising",
+   "text": "- Considered the most effective tool of promotion. It is an impersonal form of communication adopted by a marketer to promote its product or service, which is paid for. Most common media - newspapers, magazines, television, radio.",
+   "color": "orange"
+  },
+  {
+   "type": "heading",
+   "text": "Objections Against Advertising",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "Even after being extremely useful, advertising is not free from objections. Criticisms of advertising occur due to its misuse. The following objections are levelled against advertising: -"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "1. Adds to Cost: - To advertise, the organisation has to spend a lot of money. This increases production costs. To meet this expenditure, the price of the commodity has to be increased.",
+    "2. Confuses the Buyers: - Many times an advertisement is shown in a distorted manner. All such advertisements create confusion among customers by claiming their product to be the best. Therefore, making a choice becomes difficult.",
+    "3. Encourages Sale of Inferior Products: - Through advertising, every seller describes his product as superior. Hence, the buyer cannot decide which product is actually good, due to which sometimes even after paying full price, goods of good quality are not obtained."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Importance of Advertising",
+   "color": "blue"
+  },
+  {
+   "type": "heading",
+   "text": "Enhances customer satisfaction and confidence",
+   "color": "orange"
+  },
+  {
+   "type": "text",
+   "text": "Helps in increasing demand for the product | Helps in increasing market share | Helps in increasing employment | Helps in economic development | Information about various types of products | No fear of exploitation"
+  },
+  {
+   "type": "def",
+   "term": "Some advertisements are in bad taste",
+   "text": "Many times indecent language and pictures are used in advertisements. This hurts the sentiments of the people.",
+   "color": "red"
+  },
+  {
+   "type": "def",
+   "term": "Undermining Social Values",
+   "text": "Advertising lowers social values and promotes materialistic values. It motivates customers to buy more and more products. Considering it a social evil, it can be said that advertising leads to the disregard of social values. In today's changed economic environment, advertising is an important part of marketing without which it would be impossible to inform customers about products. Therefore, it would be wrong to say that all advertising is a social waste.",
+   "color": "green"
+  },
+  {
+   "type": "def",
+   "term": "Personal Selling",
+   "text": "Personal selling means establishing personal contact with prospective buyers of a product.",
+   "color": "blue"
+  },
+  {
+   "type": "text",
+   "text": "Features of Personal Selling: -"
+  },
+  {
+   "type": "list",
+   "color": "purple",
+   "items": [
+    "1. Personal contact is established.",
+    "2. Oral conversation.",
+    "3. Immediate resolution of doubts.",
+    "4. Obtaining additional information.",
+    "5. Development of relationships."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Qualities of a Good Salesman",
+   "color": "purple"
+  },
+  {
+   "type": "list",
+   "color": "green",
+   "items": [
+    "1. Physical Qualities: - Physical qualities include personality, stamina, health, and tolerance.",
+    "2. Mental Qualities: - Mental qualities include tactfulness, sharp memory, initiative, and self-confidence.",
+    "3. Technical Capabilities: - He should have complete and up-to-date information about the qualities, price, and available options of his product. He should also be aware of the nature of work done by his firm.",
+    "4. Good Communication Skills: - He should be able to establish a good conversation with customers. He should communicate with customers with full confidence and be capable of satisfactorily resolving all their queries and problems.",
+    "5. Honesty: - This is an extremely important quality of a good salesman. To establish the good reputation of his firm, he must be completely honest and dutiful. A salesman who sells inferior quality goods, charges higher prices, gives false information, or makes exaggerated claims causes a decline in the goodwill of his firm in the long run.",
+    "6. Courtesy: - It is easier for a polite salesman to win the trust of his customer and sell his product.",
+    "7. Persistence: - A salesman should have a never-give-up attitude because his main objective is to make more sales to customers.",
+    "8. Capacity to Win Trust: - A salesman should have the ability to create confidence in his customers that the product they are buying is the best product available in the market. Sales Promotion: - Short-term incentives that induce customers to purchase products or services immediately."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Techniques of Sales Promotion",
+   "color": "red"
+  },
+  {
+   "type": "list",
+   "color": "orange",
+   "items": [
+    "1. Rebate: - Offering a product at a special price to clear off excess stock.",
+    "2. Discount: - Motivating buyers to purchase more by offering discounts on prices.",
+    "3. Sampling: - Giving a free sample to the customer to prepare him to use the product and become accustomed to it.",
+    "4. Lucky Draw: - Example: - Giving lucky draw coupons on the purchase of clothes and an offer to win a car. Various tools or elements of communication are adopted by a marketer to inform and persuade its customers.",
+    "5. Providing full finance at 0 percent.",
+    "6. Organising contests.",
+    "7. Product Combinations: - Giving another product as a gift upon the purchase of one product.",
+    "8. Instant Draws and Assigned Gifts: - Under this method, on purchasing a particular product, the customer is asked to scratch a card on the spot and the item on it is given as a gift.",
+    "9. Quantity Gift: - This relates to offering an extra quantity of goods on a special purchase package. For example, one soap free on purchasing three Cinthol soaps.",
+    "10. Refunds: - Giving some reduction in the price of a product at the time of a new purchase when the customer presents some proof of an earlier purchase, such as a wrapper, receipt, etc.",
+    "11. Usable Benefit: - Providing two movie tickets on purchasing products worth Rs. 5,000."
+   ]
+  },
+  {
+   "type": "heading",
+   "text": "Public Relations Concept",
+   "color": "green"
+  },
+  {
+   "type": "text",
+   "text": "According to the public relations concept, it involves using various types of programmes and working to protect the company's goodwill and products. It is a medium for strengthening relationships with customers, shareholders, employees, suppliers, investors, etc. It is carried out through news, speeches delivered by corporate leaders, and by organising sports, music, seminars, etc. The public relations concept is an amalgamation of many strategies. In this, independent media sources are used to obtain favourable coverage. It includes promoting everything from specific products, services, and events to the brand of the entire organisation."
+  },
+  {
+   "type": "heading",
+   "text": "The public relations tools used are as follows",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रेस रिलीज / प्रेस विज्ञापित:- एक संगठन से संबंधित घटना, अभिनय या समाचार योग्य विषय को प्रेस के द्वारा सूचित करना, प्रेस रिलीज कहलाता है। यह कहानी की तरह आकर्षक शीर्षक के साथ मीडिया स्रोतों जैसे टेलीविज़न, रेडियो, इन्टरनेट के द्वारा सभी तक पहुँचाया जाता है।",
-    "2. प्रेस किट:- यह कंपनी के द्वारा विभिन्न सदस्यों को कंपनी के उत्पादों और सेवाओं की रूपरेखा देने वाला व्यापक स्रोत है। इनमें निम्न जानकारियाँ दी जाती है:- कम्पनी की संक्षिप्त जीवनी वरिष्ट प्रबंधन की रूपरेखा ग्राहकों से टिप्पणी कंपनी से संबंधित ग्राहकों और पत्रिकाओं में दिए गए लेख आदि।",
-    "3. विवरणिका:- यह संगठन द्वारा प्रकाशित पुस्तिका है जिसमें संगठन की पृष्ठ भूमि, उसकी आचार संहिता, दृष्टिकोण, मिशन, उसके अतीत, वर्तमान और भविष्य की परियोजनाओं आदि की जानकारी होती है। उदाहरण- नए कर्मचारियों को दी जाने वाली विवरणिका जिसमें संगठन का सार होता है।",
-    "4. News Letter / समाचार पत्र:- यह नियमित अंतराल पर विशेष प्रकार के व्यक्तियों के लिए केन्द्रित प्रकाशन है। यह कम औपचारिकता से प्रस्तुत किया गया है।"
+    "1. Press Release: - Informing the press about an event, campaign, or newsworthy subject related to an organisation is called a press release. It is conveyed to everyone like a story with an attractive headline through media sources such as television, radio, and the internet.",
+    "2. Press Kit: - It is a comprehensive source provided by the company to various members giving an outline of the company's products and services. It provides the following information: - a brief profile of the company, an outline of senior management, remarks from customers, and company-related articles published in magazines, etc.",
+    "3. Brochure: - It is a booklet published by the organisation containing information about the organisation's background, its code of ethics, vision, mission, and its past, present, and future projects, etc. Example - a brochure given to new employees containing a summary of the organisation.",
+    "4. Newsletter: - It is a publication focused on a specific type of people at regular intervals. It is presented with less formality."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- कॉलेज में नियमित रूप से घटने वाली गतिविधियाँ समूह समजता द्वारा दी जाती है।"
+   "text": "Example: - Activities taking place regularly in a college are provided by the group/association."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "5. घटनाएँ:- घटनाओं में समाचारों के लिए कुछ खास होता है इसमें स्थान समय, व्यक्ति, गतिविधियाँ शामिल है, एक घटना में कई-छोटी घटनाएँ शामिल हो, सकती है जैसे:- भाषण प्रतियोगिता आदि।",
-    "6. सम्मेलन और सेमिनार:- सम्मेलन और सेमिनार लोगों को संगठन के बारे में जागरूक करने के लिए आयोजित किये जाते है। उदाहरण के लिए यात्रा आयोजन कम्पनियाँ आमतौर पर संभावित ग्राहकों को फोन द्वारा संपर्क करती हैं व उन्हें विभिन्न क्षेत्रों के लिए यात्रा करने के पैकेज बताती है।",
-    "7. वेबसाइट:- एक संगठन के लिए उसकी वेबसाइट बाह्य दुनिया के लिए खिड़की कि तरह काम करती है। यह सिर्फ सदस्यों के इस्तेमाल के लिए ही नहीं परन्तु गैर सदस्यों के लिए भी कम्पनी के बारे में सीधा जानकारी प्राप्त करने का साधन है।"
+    "5. Events: - Events have something special for news; they include place, time, people, and activities. One event may include several small events, such as a speech competition, etc.",
+    "6. Conferences and Seminars: - Conferences and seminars are organised to make people aware about the organisation. For example, travel organising companies usually contact prospective customers by phone and tell them about travel packages for various regions.",
+    "7. Website: - For an organisation, its website works like a window to the outside world. It is a medium for obtaining direct information about the company not only for members but also for non-members."
    ]
   },
   {
    "type": "heading",
-   "text": "एक संगठन में जनसंपर्क अवधारणा (Public Relations) की भूमिका",
+   "text": "Role of Public Relations in an Organisation",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. व्यापर के सुव्यवस्थित ढंग से चलने एवं उद्देश्यों की प्राप्ति हेतु।",
-    "2. कम्पनी की छवि के निर्माण से उत्पादों पर भी अनुकूल प्रभाव डालना।",
-    "3. स्थापित उत्पादों में रुचि बनाए रखने और नए उत्पाद की बाज़ार में भूमिका बनाने के लिए।",
-    "4. प्रतिकूल प्रचार का सामना करते उत्पादों की छवि को सकारात्मक करना। उदाहरण के लिए शीतल पेय की बड़ी कम्पनियाँ पेप्सी, कोका कोला जब कीटनाशक पाए जाने पर विवाद में फंसी थी तो विभिन्न क्षेत्रों से उन्हें आलोचना सहनी पड़ी थी। क्षति को नियंत्रित करने के लिए \"PR\" का बड़े स्तर पर इस्तेमाल किया गया था।",
-    "5. यह नए और मौजूदा उत्पादों को बढ़ावा देने में विज्ञापन के पूरक का र्य करता है।"
+    "1. For the smooth functioning of business and achievement of objectives.",
+    "2. Creating a favourable impact on products as well by building the company's image.",
+    "3. Maintaining interest in established products and launching new products in the market.",
+    "4. Turning the image positive for products facing adverse publicity. For example, when major soft drink companies Pepsi and Coca-Cola were embroiled in controversy over pesticides being found, they had to face criticism from various quarters. Public relations was used on a large scale to control the damage.",
+    "5. It acts as a supplement to advertising in promoting new and existing products."
    ]
   },
   {
@@ -733,19 +733,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "बाज़ार"
+     "label": "Market"
     },
     {
      "icon": "ic_2",
-     "label": "विपणन"
+     "label": "Marketing"
     },
     {
      "icon": "ic_3",
-     "label": "विपणन की महत्वपू"
+     "label": "Important Aspects of Marketing"
     },
     {
      "icon": "ic_4",
-     "label": "अपेशा एवं आवश्यक"
+     "label": "Wants and Needs"
     }
    ]
   }

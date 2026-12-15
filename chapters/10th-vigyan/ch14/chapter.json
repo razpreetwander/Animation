@@ -1,5 +1,5 @@
 {
- "title": "• ऊर्जा के विभिन्न रूप हैं तथा ऊर्जा के एक रूप को दूसरे रूप में परिवर्तित किया ज",
+ "title": "• Energy exists in various forms, and one form of energy can be converted into another form.",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 14 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,385 +7,385 @@
    "type": "list",
    "color": "green",
    "items": [
-    "ऊर्जा के विभिन्न रूप हैं तथा ऊर्जा के एक रूप को दूसरे रूप में परिवर्तित किया जा सकता है।",
-    "ऊर्जा का स्रोत, एक लम्बी अवधि तक सुविधाजनक रूप से ऊर्जा की पर्याप्त मात्र प्रदान करता है।"
+    "Energy exists in various forms, and one form of energy can be converted into another form.",
+    "A good source of energy provides an adequate amount of useful energy at a steady rate over a long period of time."
    ]
   },
   {
    "type": "heading",
-   "text": "• ऊर्जा की आवश्यकता",
+   "text": "• Need for Energy",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "• ऊर्जा के विभिन्न रूप हैं तथा ऊर्जा के एक ...",
+   "caption": "• Energy exists in various forms, and one form of.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "खाना बनाने के लिए",
-    "प्रकाश उत्पन्न करने के लिए",
-    "यातायात के लिए",
-    "मशीनों को चलाने के लिए",
-    "उद्योगों एवं कृषि कार्य में।"
+    "For cooking food",
+    "For producing light",
+    "For transportation",
+    "For running machines",
+    "In industries and agricultural activities."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के उत्ताम स्रोत के लक्षण",
+   "text": "Characteristics of a Good Source of Energy",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) प्रति एंकाक द्रव्यमान, अधिक कार्य करे (उच्च कैलोरोफिक माप)",
-    "(2) सस्ता एवं सरलता से सुलभ हो।",
-    "(3) भण्डारण तथा परिवहन में आसान हो।",
-    "(4) प्रयोग करने में आसान तथा सुरक्षित हो।",
-    "(5) पर्यावरण को प्रदूषित न करे।"
+    "(1) Do a large amount of work per unit volume or mass (high calorific value).",
+    "(2) Be cheap and easily accessible.",
+    "(3) Be easy to store and transport.",
+    "(4) Be convenient and safe to use.",
+    "(5) Should not pollute the environment."
    ]
   },
   {
    "type": "heading",
-   "text": "इंधन",
+   "text": "Fuel",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "वह पदार्थ जो जलने पर ऊष्मा तथा प्रकाश देता है, इंधन कहलाता है।"
+    "A substance that produces heat and light on burning is called a fuel."
    ]
   },
   {
    "type": "heading",
-   "text": "अच्छे इंधन के गुण",
+   "text": "Characteristics of a Good Fuel",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) उच्च कैलोरोफिक माप",
-    "(2) अधिक धुआँ या हानिकारक गैसें उत्पन्न न करे।",
-    "(3) मध्यम ज्वलन ताप होना चाहिए।"
+    "(1) High calorific value.",
+    "(2) Should not produce excess smoke or harmful gases.",
+    "(3) Should have a moderate ignition temperature."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के स्रोत",
+   "text": "Sources of Energy",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(4) सस्ता व आसानी से उपलब्ध हो।",
-    "(5) आसानी से जले।",
-    "(6) भडारण व परिवहन में आसान हो।"
+    "(4) Cheap and easily available.",
+    "(5) Burns easily.",
+    "(6) Easy to store and transport."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के स्रोत",
+   "text": "Sources of Energy",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "पारंपरिक स्रोत वैकल्पिक/गैर पारंपरिक स्रोत"
+   "text": "Conventional Sources | Alternative / Non-Conventional Sources"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "जीवाश्म इंधन (कोयला, पेट्रोलियम) • सौर ऊर्जा (सौर कुकर सौर पैनल)",
-    "तापीय विद्युत संयंत्र",
-    "समुद्रों से ऊर्जा-ज्वारीय, तरंग,",
-    "जल विद्युत संयंत्र महासागरीय",
-    "जैव मात्र (बायो मास)",
-    "भूतापीय ऊर्जा",
-    "पवन ऊर्जा",
-    "नाभिकीय ऊर्जा"
+    "Fossil fuels (coal, petroleum) • Solar energy (solar cooker, solar panels)",
+    "Thermal power plants",
+    "Energy from the sea – tidal, wave,",
+    "Hydro power plants | Ocean thermal energy",
+    "Bio-mass",
+    "Geothermal energy",
+    "Wind energy",
+    "Nuclear energy"
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के पारंपरिक स्रोत",
+   "text": "Conventional Sources of Energy",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ऊर्जा के वे स्रोत जो जनसाधारण द्वारा वषों से प्रयोग किए जाते हैं, ऊर्जा पारंपरिक स्रोत कहलाते हैं।"
+   "text": "Those sources of energy which have been used extensively by the general public for a long time are called conventional sources of energy."
   },
   {
    "type": "text",
-   "text": "उदाहरण-जीवाश्म इंधन बायो मास।"
+   "text": "Example—Fossil fuels, bio-mass."
   },
   {
    "type": "heading",
-   "text": "I. जीवाश्म इंधन",
+   "text": "I. Fossil Fuels",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "जीवाश्म से प्राप्त इंधन उदाहरण-कोयला, पैट्रोलियम, जीवाश्म इंधन कहलाते हैं।",
-    "लाखों वषों में उत्पादन, सीमित भण्डारण, अनवीकरणीय स्रोत।",
-    "भारतवर्ष में विश्व का 6% कोयला भण्डार है जो कि वर्तमान दर से खर्च करने पर अधिकतम 250 वषों तक बने रहेंगे।"
+    "Fuels obtained from fossils, e.g., coal and petroleum, are called fossil fuels.",
+    "Formed over millions of years, limited reserves, non-renewable sources.",
+    "India has 6% of the world's coal reserves, which at the current rate of consumption will last for a maximum of about 250 years."
    ]
   },
   {
    "type": "heading",
-   "text": "जीवाश्म इंधन जलाने पर उत्पन्न प्रदूषण/हानियाँ",
+   "text": "Pollution / Disadvantages of Burning Fossil Fuels",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) जीवाश्म इंधन के जलने से मुक्त कार्बन, नाइट्रोजन एवं सल्फर के आॉक्साइड वायुप्रदूषण तथा अम्लवर्षा का कारण बनते हैं जोकि जल एवं मृदा के संसाधनों को प्रभावित करती है।",
-    "(2) उत्पन्न कार्बन डाइ-आॉक्साइड ग्रीन हाउस प्रभाव को उत्पन्न करती है जिससे कि धरती पर अत्यधिक गर्मी हो जाती है।"
+    "(1) The oxides of carbon, nitrogen and sulphur that are released on burning fossil fuels are acidic oxides. These lead to air pollution and acid rain, which affects our water and soil resources.",
+    "(2) Carbon dioxide produced causes the greenhouse effect, leading to excessive warming of the Earth."
    ]
   },
   {
    "type": "heading",
-   "text": "जीवाश्म इंधन से उत्पन्न प्रदूषण को कम करने के उपाय",
+   "text": "Measures to Reduce Pollution from Fossil Fuels",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. दहन प्रक्रम की दक्षता में वृद्धि कर।",
-    "2. विविध तकनीकों का प्रयोग कर, दहन के फलस्वरूप उत्पन्न गैसों के वातावरण में पलायन को कम करना।"
+    "1. Increasing the efficiency of the combustion process.",
+    "2. Using various techniques to reduce the escape of harmful gases and ashes into the surroundings."
    ]
   },
   {
    "type": "heading",
-   "text": "तापीय विद्युत संयंत्र",
+   "text": "Thermal power plants",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "जीवाश्म इंधन को जलाकर तापीय ऊर्जा घरों में ताप विद्युत उत्पन्न की जाती है।",
-    "तापीय विद्युत संयत्र कोयले तथा तेल के क्षेत्रें के निकट स्थापित किए जाते हैं, जिससे परिवहन पर होने वाले व्यय को कम कर सकें।",
-    "कोयले तथा पैट्रोलियम की अपेक्षा विद्युत संचरण अधिक दक्ष होता है।"
+    "Thermal electricity is generated in thermal power plants by burning fossil fuels.",
+    "Many thermal power plants are set up near coal or oil fields to reduce the cost of transporting fuel.",
+    "Transmission of electricity is more efficient than transporting coal or petroleum over the same distance."
    ]
   },
   {
    "type": "heading",
-   "text": "जल विद्युत संयंत्र",
+   "text": "Hydro Power Plants",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जल विद्युत संयंत्र, गिरते हुए जल की स्थितिज ऊर्जा को विद्युत ऊर्जा में रूपांतरित करते हैं।",
-    "जल विद्युत संयंत्र, बाँधों से संबद्ध है। क्योंकि जल प्रपातों की संख्या बहुत कम है।",
-    "भारत में ऊर्जा की मांग का 25% की पूर्ति जल-विद्युत संयत्रें से की जाती है।"
+    "Hydro power plants convert the potential energy of falling water into electricity.",
+    "Hydro power plants are associated with dams, because there are very few waterfalls.",
+    "In India, 25% of our energy requirement is met by hydro power plants."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) पर्यावरण को कोई हानि नहीं।",
-    "(2) जल विद्युत ऊर्जा एक नवीकरणीय ऊर्जा स्रोत।",
-    "(3) बाँधों के निर्माण से बाढ़ रोकना तथा सिंचाई करना सुलभ।"
+    "(1) No harm to the environment.",
+    "(2) Hydroelectric energy is a renewable source of energy.",
+    "(3) Construction of dams makes flood control and irrigation convenient."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) बाँधाें के निर्माण से कृषियोग्य भूमि तथा मानव आवास डूबने के कारण नष्ट हो जाते हैं।",
-    "(2) पारिस्थितिक तंत्र नष्ट हो जाते हैं।",
-    "(3) पेड़ पौधों, वनस्पति का जल में डूबने से अवायवीय परिस्थितियों में सड़ने से मीथेन गैस का उत्पन्न होना जो कि ग्रीन हाउस गैस है।",
-    "(4) विस्थापित लोगों के संतोषजनक पुनर्वास की समस्या।"
+    "(1) Agricultural land and human habitation are destroyed due to submergence caused by the construction of dams.",
+    "(2) Ecosystems are destroyed.",
+    "(3) The vegetation that is submerged rots under anaerobic conditions and gives rise to methane gas, which is a greenhouse gas.",
+    "(4) Problem of satisfactory rehabilitation of displaced people."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के स्रोत",
+   "text": "Sources of Energy",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के पारंपरिक स्रोतों के उपयोग के लिए प्रौद्योगिकी में सुधार",
+   "text": "Improvements in the Technology for Using Conventional Sources of Energy",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "I. जैव मात्र (बायो मास) कृषि व जन्तु अपशिष्ट जिन्हें इंधन के रूप में उपयोग किया जाता है जैसे-लकड़ी, गोबर, सूखे तने, पत्ते आदि।"
+   "text": "I. Bio-mass: Agricultural and animal wastes used as fuel, such as wood, cow-dung, dry stems, leaves, etc."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) लकड़ी : लकड़ी जैव मात्र का एक रूप है जिसे लम्बे समय से इंधन के रूप में प्रयोग किया जाता है।"
+    "(i) Wood: Wood is a form of bio-mass that has been used as a fuel for a long time."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जलने पर बहुत अधिक धुआँ उत्पन्न करती है।",
-    "अधिक ऊष्मा का न देना अतः उपकरणों की तकनीकी में सुधार करके परंपरागत ऊर्जा स्रोतों की दक्षता बढ़ाई जा सकती है। जैसे-लकड़ी से चारकोल बनाना।"
+    "It produces a lot of smoke on burning.",
+    "It does not produce much heat. Therefore, by improving the technology of devices, the efficiency of conventional energy sources can be increased, such as making charcoal from wood."
    ]
   },
   {
    "type": "def",
-   "term": "चारकोल",
-   "text": "लकड़ी को वायु की सीमित आपूर्ति में जलाने से उसमें उपसिथत जल तथा वाष्पशील पदार्थ बाहर निकल जाते हैं और अवशेष के रूप में चारकोल प्राप्त होता है।",
+   "term": "Charcoal",
+   "text": "When wood is burnt in a limited supply of air, water and volatile materials present in it get removed and charcoal is left behind as the residue.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "की सीमित लकड़ी चारकाले मात्र चारकोल, लकड़ी से बेहतर इंधन है क्योंकि।",
-    "बिना ज्वाला के जलता है।",
-    "अपेक्षाकृत कम धुआँ निकलता है।",
-    "ऊष्मा उत्पन्न करने की क्षमता अधिक होती है। गोबर के उपले : जैव मात्र का एक रूप परन्तु इंधन के रूप में प्रयोग करने में कई हानियाँ, जैसे-",
-    "बहुत अधिक धुआँ उत्पन्न करना",
-    "पूरी तरह दहन न होने के कारण राख का बनना",
-    "परन्तु तकनीकी सहायता से, गोबर का उपयोग गोबर गैस संयत्र में होने पर वह एक सस्ता व उत्तम इंधन बन जाता है। बायो गैस : गोबर, फसलों के कटने के पश्चात बचे अवशिष्ट, सब्जियों के अपशिष्ट तथा वाहित मल जब आॉक्सीजन की अनुपस्थिति में अपघटित होते हैं तो बायो गैस का निर्माण होता है। अपघटन के फलस्वरूप मेथैन, कार्बन डाई-आक्साइड, हाइड्रोजन तथा हाइड्रोजन सल्फाइड जैसी गैसें उत्पन्न होती हैं। जैव गैस को संपाचित्र के ऊपर बनी टंकी में संचित किया जाता है, जिसे पाइपों द्वारा उपयोग के लिए निकाला जाता है।"
+    "Charcoal is a better fuel than wood because:",
+    "It burns without flames.",
+    "Comparatively less smoke is produced.",
+    "It has higher heat generation efficiency. Cow-dung cakes: A form of bio-mass, but using them as fuel has several disadvantages, such as—",
+    "Producing a lot of smoke",
+    "Formation of ash due to incomplete combustion",
+    "However, with technological help, when cow-dung is used in a gobar gas plant, it becomes a cheap and excellent fuel. Bio-gas: When cow-dung, residues left after harvesting crops, vegetable waste and sewage are decomposed in the absence of oxygen, bio-gas is produced. As a result of decomposition, gases such as methane, carbon dioxide, hydrogen and hydrogen sulphide are generated. Bio-gas is stored in the gas tank built above the digester, from which it is drawn through pipes for use."
    ]
   },
   {
    "type": "heading",
-   "text": "बायो गैस के लाभ",
+   "text": "Advantages of Bio-gas",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) जैव गैस एक उत्तम इंधन है क्योंकि इसमें 75% तक मेथैन गैस होती है।",
-    "(2) धुआँ उत्पन्न किए बिना जलती है।",
-    "(3) जलने के पश्चात कोयला तथा लकड़ी की भांति राख जैसा अपशिष्ट शेष नहीं बचता।",
-    "(4) तापन क्षमता का उच्च होना।",
-    "(5) बायो गैस का प्रयोग प्रकाश के स्रोत के रूप में किया जाता है।",
-    "(6) संयंत्र में शेष बची स्लरी में नाइट्रोजन तथा फास्फोरस प्रचुर मात्र में होते हैं जो कि उत्तम खाद के रूप में काम आती है।"
+    "(1) Bio-gas is an excellent fuel as it contains up to 75% methane gas.",
+    "(2) It burns without producing smoke.",
+    "(3) Unlike coal and wood, it leaves no residue like ash after burning.",
+    "(4) Its heating capacity is high.",
+    "(5) Bio-gas is used as a source of lighting.",
+    "(6) The slurry left behind in the plant is rich in nitrogen and phosphorus, which serves as an excellent manure."
    ]
   },
   {
    "type": "heading",
-   "text": "(7) अपशिष्ट पदाथों के निपटारे का सुरक्षित उपाय",
+   "text": "(7) It is a safe method of waste disposal.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "पवन ऊर्जा",
+   "text": "Wind energy",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "सूर्य विकिरणों द्वारा भूखंडों तथा जलाशयों के असमान गर्म होने के कारण वायु में गति उत्पन्न होती है तथा पवनों का प्रवाह होता है।",
-    "पवनों की गतिज ऊर्जा का उपयोग पवन चक्कियों द्वारा निम्न कायों में किया जाता है।",
-    "(a) जल को कुओं से खींचने में",
-    "(b) अनाज चक्कियों के चलाने में",
-    "(c) टरबाइन को घूमाने में जिससे जनित्र द्वारा वैद्युत उत्पन्न की जा सके।",
-    "परंतु एकल पवन चक्की से बहुत कम उत्पादन होता है, इसीलिए बहुत सारी पवन चक्कियों को एक साथ स्थापित किया जाता है और यह स्थान पवन ऊर्जा फार्म कहलाता है।"
+    "Unequal heating of the landmass and water bodies by solar radiation generates air movement and causes winds to blow.",
+    "The kinetic energy of the wind is used by windmills to perform the following tasks:",
+    "(a) Lifting water from wells",
+    "(b) Running grain mills",
+    "(c) Rotating a turbine to generate electricity through a generator.",
+    "However, the output of a single windmill is quite small, so a large number of windmills are erected together, and this place is called a wind energy farm."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के स्रोत",
+   "text": "Sources of Energy",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "पवन चक्की चलाने हेतु पवन गति 15-20 किमी प्रति घंटा होनी आवश्यक है।",
-    "पवन ऊर्जा के लाभ",
-    "1. पर्यावरण हितैषी",
-    "2. नवीकरणीय ऊर्जा का उत्तम स्रोत",
-    "3. विद्युत ऊर्जा उत्पन्न करने में बार-बार खर्चा या लागत न होना।",
-    "पवन ऊर्जा की सीमाएँ",
-    "1. पवन ऊर्जा फार्म के लिए अत्यधिक भूमिक्षेत्र की आवश्यकता।",
-    "2. लगातार 15-20 किमी घंटा पवन गति की आपूर्ति होना।",
-    "3. अत्यधिक प्रारम्भिक लागत होना।",
-    "4. पवन चक्की के ब्लेड्स की प्रबंधन लागत अधिक होना।",
-    "डेनमार्क को “पवनों का देश” कहते हैं।",
-    "भारत का पवन ऊर्जा द्वारा विद्युत उत्पन्न करने में 5 वाँ स्थान है।",
-    "तमिलनाडु में कन्याकुमारी के निकट भारत का विशालतम पवन ऊर्जा फार्म स्थापित किया गया है जो 380 MW विद्युत उत्पन्न करता है।"
+    "To operate a windmill, the wind speed must be 15-20 km per hour.",
+    "Advantages of Wind Energy",
+    "1. Environment-friendly",
+    "2. Excellent source of renewable energy",
+    "3. No recurring expenses for the production of electrical energy.",
+    "Limitations of Wind Energy",
+    "1. Requirement of a very large area of land for a wind energy farm.",
+    "2. Continuous supply of wind speed of 15-20 km per hour.",
+    "3. Very high initial cost.",
+    "4. High maintenance cost of windmill blades.",
+    "Denmark is called the \"country of winds\".",
+    "India ranks 5th in generating electricity through wind energy.",
+    "The largest wind energy farm in India has been established near Kanyakumari in Tamil Nadu, which generates 380 MW of electricity."
    ]
   },
   {
    "type": "heading",
-   "text": "वैकल्पिक/गैर परंपरागत ऊर्जा स्रोत",
+   "text": "Alternative or Non-conventional Sources of Energy",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "प्रौद्योगिकी में उन्नति के साथ ही ऊर्जा की माँग में दिन-प्रतिदिन वृद्धि है। अतः ऊर्जा के वैकल्पिक स्रोंतों की आवश्यकता है।"
+    "With advancement in technology, the demand for energy is increasing day by day. Therefore, there is a need for alternative sources of energy."
    ]
   },
   {
    "type": "heading",
-   "text": "कारण",
+   "text": "Reason",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) जीवाश्म इंधन सीमित मात्र में उपलब्ध है, यदि वर्तमान दर से हम उनका उपयोग करते रहे तो वे शीघ्र समाप्त हो जायेंगे।",
-    "(2) जीवाश्म इंधनों पर निर्भरता को कम करने हेतु जिससे कि वे लम्बे समय तक चल सकें।",
-    "(3) पर्यावरण को बचाने व प्रदूषण दर को कम करने हेतु।"
+    "(1) Fossil fuels are available in limited quantities; if we continue to use them at the present rate, they will soon be exhausted.",
+    "(2) To reduce dependence on fossil fuels so that they can last for a longer time.",
+    "(3) To save the environment and reduce the rate of pollution."
    ]
   },
   {
    "type": "heading",
-   "text": "सौर ऊर्जा",
+   "text": "Solar Energy",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सूर्य ऊर्जा का एक प्रमुख स्रोत है। सूर्य से प्राप्त ऊर्जा को सौर ऊर्जा कहते हैं। सौर स्थिरांक - 1.4 kJ/s/m² or 1.4 kW/m² पृथ्वी के सतह पर प्रति वर्ग मीटर क्षेत्रफल पर 1 सेकेण्ड में आने वाली सौर ऊर्जा को सौर स्थिरांक कहते हैं। इसका मान 1.4 kW/m² है।"
+   "text": "The Sun is a major source of energy. The energy obtained from the Sun is called solar energy. Solar constant - 1.4 kJ/s/m² or 1.4 kW/m². The solar energy reaching per square metre of the Earth's surface in 1 second is called the solar constant. Its value is 1.4 kW/m²."
   },
   {
    "type": "heading",
-   "text": "सौर ऊर्जा युक्तियाँ",
+   "text": "Solar Energy Devices",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) सौर कुकर सौर ऊर्जा को ऊष्मा के रूप में एकत्रित करके उपयोग करना।",
-    "(2) सौर जल तापक",
-    "(3) सौर सैल - सौर ऊर्जा को विद्युत में रूपांतरित करना।"
+    "(1) Solar cooker: Collecting and using solar energy in the form of heat.",
+    "(2) Solar water heater",
+    "(3) Solar cell - Converting solar energy into electricity."
    ]
   },
   {
@@ -395,331 +395,331 @@
   },
   {
    "type": "heading",
-   "text": "सौर तापक युक्तियों में",
+   "text": "In solar heating devices:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) काला पृष्ठ अधिक ऊष्मा अवशोषित करता है अतः इन युक्तियों में काले रंग का प्रयोग किया जाता है।",
-    "(2) सूर्य की किरणों फोकसित करने के लिए दर्पणों तथा काँच की शीट का प्रयोग किया जाता है जिससे पौधाघर प्रभाव उत्पन्न हे जाता है तथा उच्च ताप उत्पन्न हो जाता है। बाक्स रूपी सौर कुकर : ऊष्मारोधी पदार्थ का बक्सा लेकर आंतरिक धरातल तथा दीवारों पर काला पेन्ट करते हैं। बाक्स को काँच की शीट से ढकते हैं। समतल दर्पण को इस प्रकार समायोजित किया जाता है कि अधिकतम सूर्य का प्रकाश परावर्तित होकर बाक्स में उच्चताप बना सके।",
-    "2 – 3 घंटे में बाक्स के अन्दर का ताप 100º C – 140ºC तक हो जाता है।"
+    "(1) A black surface absorbs more heat, therefore black colour is used in these devices.",
+    "(2) Mirrors and a glass sheet are used to focus the sun's rays, which produces the greenhouse effect and generates a high temperature. Box-type solar cooker: A box of heat-insulating material is taken and its inner surface and walls are painted black. The box is covered with a glass sheet. A plane mirror is adjusted in such a way that maximum sunlight is reflected to create a high temperature inside the box.",
+    "In 2 – 3 hours, the temperature inside the box reaches 100ºC – 140ºC."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) कोयला/पैट्रोलियम जैसे जीवाश्म इंधनों की बचत।",
-    "(2) प्रदूषण नहीं फैलता।",
-    "(3) खाद्य पदाथों के पोषक तत्व नष्ट नहीं होते।",
-    "(4) एक से अधिक खाना एक साथ बनाया जा सकता है।"
+    "(1) Saving of fossil fuels like coal/petroleum.",
+    "(2) Does not spread pollution.",
+    "(3) Nutrients of food items are not destroyed.",
+    "(4) More than one food item can be cooked at the same time."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) रात के समय सौर कुकर का उपयोग नहीं किया जा सकता।",
-    "(2) बारिश के समय इसका उपयोग नहीं किया जा सकता।",
-    "(3) सूर्य के प्रकाश का निरंतर समायोजन करना आवश्यक है ताकि यह उसके दर्पण पर सीधा पड़े।",
-    "(4) तलने व बेकिंग हेतु उपयोग नहीं कर सकते।"
+    "(1) Solar cooker cannot be used at night.",
+    "(2) It cannot be used during rainy weather.",
+    "(3) Continuous adjustment of sunlight is required so that it falls directly on its mirror.",
+    "(4) Cannot be used for frying and baking."
    ]
   },
   {
    "type": "heading",
-   "text": "सौर सेल",
+   "text": "Solar Cell",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "सौर सेल सौर ऊर्जा को सीधे विद्युत में रूपान्तरित करते हैं।",
-    "एक प्ररूपी सौर सेल 0.5 से 1V देता है जो लगभग 0.7 W (विद्युत शक्ति) उत्पन्न कर सकता है।",
-    "जब बहुत अधिक संख्या में सौर सेलों को संयोजित करते हैं तो यह व्यवस्था सौर पैनल कहलाती है।"
+    "Solar cells convert solar energy directly into electricity.",
+    "A typical solar cell gives 0.5 to 1V, which can generate about 0.7 W of electrical power.",
+    "When a very large number of solar cells are combined, this arrangement is called a solar panel."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के स्रोत",
+   "text": "Sources of Energy",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "समुद्रीं से ऊर्जा ज्वारीय ऊर्जा तरंग ऊर्जा महासागरीय तापीय ऊर्जा ज्वारीय ऊर्जा तरंग ऊर्जा महासागरीय तापीय ऊर्जा सोलर सैल (लाभ) (हानियाँ)"
+   "text": "Energy from the Sea: Tidal Energy, Wave Energy, Ocean Thermal Energy. Solar Cell (Advantages) (Disadvantages)"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. कोई गतिमान पुर्जा नहीं होता।",
-    "1. उत्पादन की प्रक्रिया महंगी",
-    "2. प्रचलन और रख-रखाव की लागत",
-    "2. विशिष्ट श्रेणी के सिलिकॉन की अत्यन्त कम उपलब्धता सीमित",
-    "3. बिना किसी फोकसन युक्ति के काफी 3. सौर सेलों को परस्पर संयोजित करने संतोषजनक कार्य हेतु प्रयुक्त सिल्वर अत्यन्त महंगा",
-    "4. सुदूर स्थानों में भी स्थापित कर पाना",
-    "5. पर्यावरण हितैषी"
+    "1. Has no moving parts.",
+    "1. The manufacturing process is expensive.",
+    "2. Low operating and maintenance cost.",
+    "2. Availability of special grade silicon is very limited.",
+    "3. Works quite satisfactorily without any focussing device. 3. Silver used for interconnecting solar cells is very expensive.",
+    "4. Can also be set up in remote locations.",
+    "5. Environment-friendly."
    ]
   },
   {
    "type": "heading",
-   "text": "सौर सेल के उपयोग",
+   "text": "Uses of Solar Cells",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) मानव निर्मित उपग्रहों में सौर सेलों का उपयोग।",
-    "(2) रेडियो तथा बेतार संचार यंत्रें, सुदूर क्षेत्रें के टी- वी- रिले केन्द्रों में सौर सेल पैनल का उपयोग होता है।",
-    "(3) ट्रेफिक सिग्नलों, परिकलन तंत्र (Calculator) तथा बहुत से खिलौनों में सौर सेल का उपयोग।"
+    "(1) Use of solar cells in artificial satellites.",
+    "(2) Solar cell panels are used in radio and wireless communication systems and TV relay centres in remote areas.",
+    "(3) Use of solar cells in traffic signals, calculators and many toys."
    ]
   },
   {
    "type": "text",
-   "text": "ज्वार भाटे में जल के स्तर के चढ़ने और गिरने से ज्वारीय ऊर्जा प्राप्त होती है।"
+   "text": "Tidal energy is obtained from the rise and fall of water level during high and low tides."
   },
   {
    "type": "text",
-   "text": "ज्वारीय ऊर्जा का दोहन सागर के किसी संकीर्ण क्षेत्र पर बांध का निर्माण करके किया जाता है।"
+   "text": "Tidal energy is harnessed by constructing a dam across a narrow opening to the sea."
   },
   {
    "type": "heading",
-   "text": "समुद्र तट के निकट विशाल",
+   "text": "Huge waves near the sea-shore.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "तरंगों की गतिज ऊर्जा का प्रयोग कर विद्युत उत्पन्न की जाती है।"
+   "text": "Electricity is generated by using the kinetic energy of waves."
   },
   {
    "type": "text",
-   "text": "तरंग ऊर्जा से टरबाइन को घुमाकर विद्युत उत्पन्न करने के लिए उपयोग होता है। ताप में अंतर का उपयोग (पृष्ठ जल तथा गहराई जल में ताप का अंतर) सागरीय तापीय ऊर्जा रूपांतरण विद्युत संयंत्र (OTEC) में ऊर्जा प्राप्त करने के लिए किया जाता है। पृष्ठ के तप्त जल का उपयोग अमोनिया को उबालने में किया जाता है। द्रवों की वाष्प जनित्र के टरबाइन को घुमाकर विद्युत उत्पन्न करती है।"
+   "text": "Wave energy is used to rotate a turbine to generate electricity. The difference in temperature (temperature difference between surface water and deep water) is used to obtain energy in Ocean Thermal Energy Conversion (OTEC) power plants. The warm surface water is used to boil ammonia. The vapours of the liquid rotate the turbine of a generator to produce electricity."
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बाँध निर्मित किए जा सकने वाले स्थान सीमित हैं।"
+   "text": "The sites where dams can be built are limited."
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "तरंग ऊर्जा का व्यावहारिक उपयोग वहीं संभव है जहाँ तंरगें अत्यंत प्रबल हों।"
+   "text": "Practical use of wave energy is possible only where the waves are very strong."
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "महासागरीय तापीय ऊर्जा का दक्षतापूर्ण व्यापारिक दोहन अत्यन्त कठिन है।"
+   "text": "Efficient commercial exploitation of ocean thermal energy is very difficult."
   },
   {
    "type": "heading",
-   "text": "भूतापीय ऊर्जा",
+   "text": "Geothermal energy",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "‘भू’ का अर्थ है ‘धरती’ तथा ‘तापीय’ का अर्थ है ‘ऊष्मा’",
-    "पृथ्वी के तप्त स्थानों पर भू-गर्भ में उपस्थित ऊष्मीय ऊर्जा को भूतापीय ऊर्जा कहते हैं।",
-    "जब भूमिगत जल तप्त स्थलों के संपर्क में आता है तो भाप उत्पन्न होती है। जब यह भाप चट्टानों के बीच में फंस जाती ही तो इसका दाब बढ़ जाता है। उच्च दाब पर यह भाप पाइपों द्वारा निकाली जाती है जो टरबाइन को घुमाती है तथा विद्युत उत्पन्न की जाती है।"
+    "'Geo' means 'Earth' and 'thermal' means 'heat'.",
+    "The thermal energy present inside the Earth's crust at hot spots is called geothermal energy.",
+    "When underground water comes in contact with the hot spots, steam is generated. When this steam gets trapped between rocks, its pressure increases. This steam at high pressure is extracted through pipes, which rotates a turbine and electricity is generated."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) इसके द्वारा विद्युत उत्पादन की लागत अधिक नहीं है।",
-    "(2) प्रदूषण नहीं होता।"
+    "(1) The cost of power production through it is not high.",
+    "(2) It does not cause pollution."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) भूतापीय ऊर्जा सीमित स्थानों पर ही उपलब्ध है।",
-    "(2) तप्त स्थलों की गहराई में पाइप पहुँचाना मुश्किल एवं महँगा होता है।",
-    "न्यूजीलैंड तथा संयुक्त राज्य अमेरिका में भूतापीय ऊर्जा पर आधारित कई विद्युत शक्ति संयंत्र कार्य कर रहे हैं।"
+    "(1) Geothermal energy is available only at limited places.",
+    "(2) Reaching pipes deep into the hot spots is difficult and expensive.",
+    "A number of power plants based on geothermal energy are operational in New Zealand and the United States of America."
    ]
   },
   {
    "type": "heading",
-   "text": "नाभिकीय ऊर्जा",
+   "text": "Nuclear energy",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "नाभिकीय अभिक्रिया के दौरान मुक्त होने वाली ऊर्जा नाभिकीय ऊर्जा कहलाती है।",
-    "यह ऊर्जा दो प्रकार की अभिक्रियाओं द्वारा प्राप्त की जा सकती है-",
-    "(1) नाभिकीय विखंडन",
-    "(2) नाभिकीय संलयन"
+    "The energy released during a nuclear reaction is called nuclear energy.",
+    "This energy can be obtained by two types of reactions—",
+    "(1) Nuclear fission",
+    "(2) Nuclear fusion"
    ]
   },
   {
    "type": "heading",
-   "text": "नाभिकीय विखंडन",
+   "text": "Nuclear Fission",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "विखंडन का अर्थ है टूटना।",
-    "नाभिकीय विखंडन वह प्रक्रिया है जिसमें भारी परमाणु (जैसे-यूरेनियम, प्लूटोनियम अथवा थोरियम) के नाभिक को निम्न उर्जा न्यूट्रान से बमबारी कराकर हल्के नाभिकों में तोड़ा जाता है।",
-    "इस प्रक्रिया में विशाल मात्र में ऊर्जा मुक्त होती है।",
-    "यूरेनियम-235 का प्रयोग छड़ों के रूप में नाभिकीय संयंत्रें में इंधन की तरह होता है।"
+    "Fission means to split.",
+    "Nuclear fission is the process in which the nucleus of a heavy atom (such as uranium, plutonium or thorium) is bombarded with low-energy neutrons to split it into lighter nuclei.",
+    "In this process, a tremendous amount of energy is released.",
+    "Uranium-235 is used in the form of rods as fuel in nuclear power plants."
    ]
   },
   {
    "type": "heading",
-   "text": "ऊर्जा के स्रोत",
+   "text": "Sources of Energy",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "कार्यशैली",
+   "text": "Working",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "नाभिकीय संयंत्रें में, नाभिकीय इंधन स्वपोषी विखंडन श्रृंखला अभिक्रिया का एक भाग होते हैं, जिसमें नियंत्रित दर पर ऊर्जा मुक्त होती है। इस मुक्त ऊर्जा का उपयोग भाप बनाकर विद्युत उत्पन्न करने में किया जाता है।"
+   "text": "In nuclear power plants, nuclear fuel is part of a self-sustaining fission chain reaction in which energy is released at a controlled rate. This released energy is used to produce steam and generate electricity."
   },
   {
    "type": "heading",
-   "text": "नाभिकीय विद्युत संयंत्र",
+   "text": "Nuclear Power Plants",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) तारापुर (महाराष्ट्र)",
-    "(2) राणा प्रताप सागर (राजस्थान)",
-    "(3) कलपक्कम (तमिलनाडु)",
-    "(4) नरौरा (उत्तर प्रदेश)",
-    "(5) काकरापार (गुजरात)",
-    "(6) कैगा (कर्नाटक)"
+    "(1) Tarapur (Maharashtra)",
+    "(2) Rana Pratap Sagar (Rajasthan)",
+    "(3) Kalpakkam (Tamil Nadu)",
+    "(4) Narora (Uttar Pradesh)",
+    "(5) Kakrapar (Gujarat)",
+    "(6) Kaiga (Karnataka)"
    ]
   },
   {
    "type": "heading",
-   "text": "नाभिकीय संलयन",
+   "text": "Nuclear Fusion",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "दो हल्के नाभिकों (सामान्यतः हाइड्रोजन) को जोड़कर एक भारी नाभिक (हीलियम) बनाना जिसमें भारी मात्र में ऊर्जा उत्पन्न हो, नाभिकीय संलयन कहलाती है। ²H + ₁ ²H → ₂ ³He + ₀ ¹n + ऊष्मा",
-    "नाभिकीय संलयन हेतु अत्याधिक ताप व दाब की आवश्यकता होती है।",
-    "सूर्य तथा अन्य तारों की विशाल ऊर्जा का स्रोत नाभिकीय संलयन है।",
-    "हाइड्रोजन बम भी ‘नाभिकीय संलयन अभिक्रिया’ पर आधारित होता है।"
+    "Joining two lighter nuclei (usually hydrogen) to make a heavier nucleus (helium), producing a huge amount of energy, is called nuclear fusion. ²H + ₁ ²H → ₂ ³He + ₀ ¹n + Heat",
+    "Extremely high temperature and pressure are required for nuclear fusion.",
+    "The source of the tremendous energy of the Sun and other stars is nuclear fusion.",
+    "The hydrogen bomb is also based on the 'nuclear fusion reaction'."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) नाभिकीय इंधन की अल्प मात्र के विखंडन से ऊर्जा की अत्याधिक मात्र मुक्त होती है।",
-    "(2) CO₂ जैसी ग्रीन हाउस गैसें उत्पन्न नहीं होतीं।"
+    "(1) Fission of a very small amount of nuclear fuel releases a tremendous amount of energy.",
+    "(2) Greenhouse gases like CO₂ are not produced."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) नाभिकीय विद्युत शक्ति संयंत्रें के प्रतिष्ठापन की अत्याधिक लागत है।",
-    "(2) नाभिकीय विकिरण के रिसाव का डर बना रहता है।",
-    "(3) नाभिकीय अपशिष्टों के समुचित भंडारण तथा निपटारा न होने की अवस्था में पर्यावरण संदूषण का खतरा।",
-    "(4) यूरेनियम की सीमित उपलब्धता।"
+    "(1) The cost of installation of nuclear power plants is very high.",
+    "(2) There is a constant fear of leakage of nuclear radiation.",
+    "(3) Risk of environmental contamination in case of improper storage and disposal of nuclear wastes.",
+    "(4) Limited availability of uranium."
    ]
   },
   {
    "type": "heading",
-   "text": "पर्यावरण विषयक सरोकार",
+   "text": "Environmental Consequences",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "किसी भी प्रकार की ऊर्जा का अधिक प्रयोग करने से वातावरण पर बुरा प्रभाव पड़ता है। अतः हमें ऐसे ऊर्जा स्रोत का ध्यान करना चाहिए जिससे-"
+   "text": "Excessive use of any kind of energy has an adverse effect on the environment. Therefore, we should look for an energy source such that—"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) ऊर्जा प्राप्त करने में सरलता हो",
-    "(2) सस्ता हो",
-    "(3) प्रदूषण मुक्त हो तथा",
-    "(4) ऊर्जा स्रोत से ऊर्जा प्राप्त करने की उपलब्ध प्रौद्योगिकी की दक्षता हो। दूसरे शब्दों में, ऊर्जा का कोई भी स्रोत पूर्णतः प्रदूषण मुक्त नहीं है। हम यह कह सकते हैं कि कोई स्रोत दूसरे स्रोत की अपेक्षा अधिक स्वच्छ है।"
+    "(1) It is easy to obtain energy from it",
+    "(2) It is economical",
+    "(3) It is pollution-free, and",
+    "(4) The available technology to extract energy from the energy source is efficient. In other words, no source of energy is completely pollution-free. We can say that one source is cleaner than another."
    ]
   },
   {
    "type": "heading",
-   "text": "उदाहरण",
+   "text": "Examples",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सौर सेल का वास्तविक प्रचालन प्रदूषण मुक्त है परन्तु यह हो सकता है कि युक्ति के संयोजन में पर्यावरणीय क्षति हुई हो। कोई ऊर्जा स्रोत हमारे लिए कब तक बना रह सकता है ?"
+   "text": "The actual operation of a solar cell is pollution-free, but it is possible that environmental damage occurred during the assembly of the device. How long can an energy source last us?"
   },
   {
    "type": "heading",
-   "text": "ऊर्जा स्रोत",
+   "text": "Sources of Energy",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ऊर्जा के वे स्रोत जिनका पुनर्जनन हो सकता है। तथा ये लम्बे समय तक समाप्त नहीं होते।"
+   "text": "Those sources of energy which can be regenerated and do not get exhausted for a long time."
   },
   {
    "type": "text",
-   "text": "उदाहरण-पवन ऊर्जा, जल ऊर्जा।"
+   "text": "Example-Wind energy, hydro energy."
   },
   {
    "type": "icons",
@@ -727,19 +727,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• ऊर्जा की आवश्य"
+     "label": "• Need for energy"
     },
     {
      "icon": "ic_2",
-     "label": "ऊर्जा के उत्ताम "
+     "label": "Good sources of energy"
     },
     {
      "icon": "ic_3",
-     "label": "इंधन"
+     "label": "Fuel"
     },
     {
      "icon": "ic_4",
-     "label": "अच्छे इंधन के गु"
+     "label": "Characteristics of a good fuel"
     }
    ]
   }

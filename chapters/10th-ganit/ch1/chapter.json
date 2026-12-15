@@ -1,51 +1,51 @@
 {
- "title": "पाठ 1. वास्तविक संख्याएँ",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1. Real Numbers",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.1",
+   "text": "Exercise 1.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्र०.1. युक्लिड विभाजन अल्गोरिथम के प्रयोग से HCF ज्ञात कीजिये |"
+   "text": "Q1. Use Euclid's division algorithm to find the HCF of:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 1. वास्तविक संख्याएँ",
+   "caption": "Chapter 1. Real Numbers",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) 135 और 225",
-    "(ii) 196 और 38220",
-    "(iii) 867 और 255"
+    "(i) 135 and 225",
+    "(ii) 196 and 38220",
+    "(iii) 867 and 255"
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) 135 और 225"
+    "(1) 135 and 225"
    ]
   },
   {
    "type": "text",
-   "text": "a = 225, b = 135 (सबसे बड़ी संख्या को a तथा सबसे छोटी संख्या को b मानते है } युक्लिड विभाजन अल्गोरिथम के प्रयोग से"
+   "text": "a = 225, b = 135 (Taking the larger number as a and the smaller number as b) Using Euclid's division algorithm,"
   },
   {
    "type": "text",
-   "text": "a = bq + r (तब)"
+   "text": "a = bq + r (then)"
   },
   {
    "type": "text",
@@ -57,11 +57,11 @@
   },
   {
    "type": "text",
-   "text": "90 = 45 × 2 + 0 जब हमें r=0 प्राप्त हो जाता है तो हम आगे हल करना बंद कर देते है }"
+   "text": "90 = 45 × 2 + 0 When we obtain r = 0, we stop solving further."
   },
   {
    "type": "text",
-   "text": "b = 45 + फिर उसमे से b का मान HCF होता है 2."
+   "text": "b = 45, then the value of b is the HCF. 2."
   },
   {
    "type": "text",
@@ -69,30 +69,30 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(ii) 196 और 38220"
+    "(ii) 196 and 38220"
    ]
   },
   {
    "type": "text",
-   "text": "a = 38220, b = 196 सबसे बड़ी संख्या को a तथा सबसे छोट% संख्या को b मानते है } युक्लिड विभाजन अल्गोरिथम के प्रयोग से"
+   "text": "a = 38220, b = 196 Taking the larger number as a and the smaller number as b, using Euclid's division algorithm,"
   },
   {
    "type": "text",
-   "text": "a = bq + r (तब)"
+   "text": "a = bq + r (then)"
   },
   {
    "type": "text",
-   "text": "38220= 196 ×195 + 0 जब हमेंबन0 r=0 प्राप्त हो जाता है तो हम आगे हल करना बंद कर देते है }"
+   "text": "38220 = 196 × 195 + 0 When we obtain r = 0, we stop solving further."
   },
   {
    "type": "text",
-   "text": "b = 196 फिर उसमे से b का मान HCF होता है 2."
+   "text": "b = 196, then the value of b is the HCF. 2."
   },
   {
    "type": "text",
@@ -100,76 +100,76 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(iii) 867 और 255"
+    "(iii) 867 and 255"
    ]
   },
   {
    "type": "text",
-   "text": "a = 867, b = 255 (सबसे बड़ी संख्या को a तथा सबसे छोट% संख्या को b मानते है } युक्लिड विभाजन अल्गोरिथम के प्रयोग से"
+   "text": "a = 867, b = 255 (Taking the larger number as a and the smaller number as b) Using Euclid's division algorithm,"
   },
   {
    "type": "text",
-   "text": "a = bq + r (तब)"
+   "text": "a = bq + r (then)"
   },
   {
    "type": "text",
-   "text": "38220= 196 ×195 + 0 जब हमेंवल0 r=0 प्राप्त हो जाता है तो हम आगे हल करना बंद कर देते है }"
+   "text": "38220 = 196 × 195 + 0 When we obtain r = 0, we stop solving further."
   },
   {
    "type": "text",
-   "text": "b = 196 फिर उसमे से b का मान HCF होता है 2"
+   "text": "b = 196, then the value of b is the HCF. 2"
   },
   {
    "type": "text",
-   "text": "HCF = 196 प्र०2. दर्शाइए कि कोई भी धनात्मक विषम पूर्णाक 6q + 1, या 6q + 3, या 6q + 5, के रूप का होता है जहाँ q कोई पूर्णाक है |"
+   "text": "HCF = 196 Q2. Show that any positive odd integer is of the form 6q + 1, or 6q + 3, or 6q + 5, where q is some integer."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दर्शाना है",
-   "text": "a = 6q + 1, 6q+3 या 6q+5",
+   "term": "To show:",
+   "text": "a = 6q + 1, 6q + 3 or 6q + 5",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "माना कि a कोई धनात्मक विषम पूर्णांक है; जहाँ b = 6 होगा, जब हम 6 से a को विभाजित करते है जो शेषफल क्रमश: 0, 1, 2, 3, 4 और 5 पाते है; जहाँ 0 ≤ r < b यहाँ a एक विषम संख्या है इसलिए शेषफल भी विषम संख्या प्राप्त होता है |"
+   "text": "Let a be any positive odd integer, where b = 6. When we divide a by 6, we get remainders 0, 1, 2, 3, 4, and 5 respectively, where 0 ≤ r < b. Since a is an odd number, the remainder obtained is also an odd number."
   },
   {
    "type": "text",
-   "text": "शेषफल होगा 1 या 3 या 5 युक्लिड विभाजन अल्गोरिथम के प्रयोग से हम पाते है;"
+   "text": "The remainder will be 1, or 3, or 5. Using Euclid's division algorithm, we obtain:"
   },
   {
    "type": "text",
-   "text": "a = 6q + 1, 6q+3 या 6q+5 प्र०3. किसी परेड में 616 सदस्यों वाली एक सेना (आर्मी) की टुकड़ी को 32 सदस्यों वाले एक आर्मी बैंड के पीछे मार्च करना है | दोनों समूहों को समान संख्या वाले स्तंभों में मार्च करना है | उन स्तंभों की अधिकतम संख्या कया है, जिसमें वे मार्च कर सकते है?"
+   "text": "a = 6q + 1, 6q + 3 or 6q + 5 Q3. An army contingent of 616 members is to march behind an army band of 32 members in a parade. The two groups are to march in the same number of columns. What is the maximum number of columns in which they can march?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "स्तंभों की अधिकतम संख्या = HCF (616, 32)"
+   "text": "Maximum number of columns = HCF (616, 32)"
   },
   {
    "type": "text",
-   "text": "a = 616, b = 32 सबसे बड़ी संख्या को a तथा सबसे छोट% संख्या को b मानते है } युक्लिड विभाजन अल्गोरिथम के प्रयोग से"
+   "text": "a = 616, b = 32 Taking the larger number as a and the smaller number as b, using Euclid's division algorithm,"
   },
   {
    "type": "text",
-   "text": "a = bq + r (तब)"
+   "text": "a = bq + r (then)"
   },
   {
    "type": "text",
-   "text": "616 = 32 ×19 + 8 जब r=0 प्राप्त हो जाता है तो हम आगे हल करना बंद कर देते है }"
+   "text": "616 = 32 × 19 + 8 When r = 0 is obtained, we stop solving further."
   },
   {
    "type": "text",
@@ -177,7 +177,7 @@
   },
   {
    "type": "text",
-   "text": "b = 8 {b का मान HCF होता हैं)"
+   "text": "b = 8 (The value of b is the HCF)"
   },
   {
    "type": "text",
@@ -185,15 +185,15 @@
   },
   {
    "type": "text",
-   "text": "इसलिए स्तंश्रों क) अधिकतम संख्या = 8 प्र०4..4. यूक्लिड विभाजन प्रमेयि का प्रयोग करके दर्शाइए कि किसी धनात्मक पूर्णाक का वर्ग, किसी पूर्णाक m के लिए 3m या 3m + 1 के रूप का होता है |"
+   "text": "Therefore, the maximum number of columns = 8 Q4. Use Euclid's division lemma to show that the square of any positive integer is either of the form 3m or 3m + 1 for some integer m."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दर्शाना है",
+   "term": "To show:",
    "text": "a² = 3m or 3m + 1",
    "color": "blue"
   },
@@ -203,15 +203,15 @@
   },
   {
    "type": "text",
-   "text": "माना कि a कोई धनात्मक पूर्णाक है जहाँ b = 3 और r = 0, 1, 2 क्योंकि 0 ≤ r < 3"
+   "text": "Let a be any positive integer where b = 3 and r = 0, 1, 2 because 0 ≤ r < 3"
   },
   {
    "type": "text",
-   "text": "तब a = 3q + r कुछ पूर्णाक के लिए q ≥ 0"
+   "text": "Then a = 3q + r for some integer q ≥ 0"
   },
   {
    "type": "text",
-   "text": "इसलिए, a = 3q + 0 or 3q + 1 or 3q + 2 अब हम पाते है;"
+   "text": "Therefore, a = 3q + 0 or 3q + 1 or 3q + 2. Now we get:"
   },
   {
    "type": "text",
@@ -232,35 +232,35 @@
   },
   {
    "type": "text",
-   "text": "यदि m = (3q²) or (3q² + 2q) or (3q² + 4q + 1) हो तो हम पाते है कि;"
+   "text": "If m = (3q²) or (3q² + 2q) or (3q² + 4q + 1), then we get:"
   },
   {
    "type": "text",
-   "text": "a² = 3m or 3m + 1 or 3m + 1 प्र०5. यूक्लिड विभाजन प्रमेयि का प्रयोग करके दर्शाइए कि किसी धनात्मक पूर्णाक का घन 9m, 9m + 1 या 9m + 8 के रूप का होता है |"
+   "text": "a² = 3m or 3m + 1 or 3m + 1 Q5. Use Euclid's division lemma to show that the cube of any positive integer is of the form 9m, 9m + 1 or 9m + 8."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना, a कोई धनात्मक पूर्णाक है; युकिल्ड विभाजन प्रमेयिका के प्रयोग से;"
+   "text": "Let a be any positive integer. Using Euclid's division lemma:"
   },
   {
    "type": "text",
-   "text": "a = bq + r जहाँ; 0 ≤ r < b"
+   "text": "a = bq + r where 0 ≤ r < b"
   },
   {
    "type": "text",
-   "text": "b = 9 रखने पर"
+   "text": "Putting b = 9"
   },
   {
    "type": "text",
-   "text": "a = 9q + r जहाँ; 0 ≤ r < 9"
+   "text": "a = 9q + r where 0 ≤ r < 9"
   },
   {
    "type": "text",
-   "text": "जब r = 0 हो;"
+   "text": "When r = 0:"
   },
   {
    "type": "text",
@@ -268,11 +268,11 @@
   },
   {
    "type": "text",
-   "text": "a³ = (9q)³ = 9(81q³) या 9m जहाँ m = 81q³"
+   "text": "a³ = (9q)³ = 9(81q³) or 9m, where m = 81q³"
   },
   {
    "type": "text",
-   "text": "जब r = 1 हो"
+   "text": "When r = 1:"
   },
   {
    "type": "text",
@@ -284,11 +284,11 @@
   },
   {
    "type": "text",
-   "text": "= 9m + 1 जहाँ m = 81q³ + 27q² + 3q"
+   "text": "= 9m + 1, where m = 81q³ + 27q² + 3q"
   },
   {
    "type": "text",
-   "text": "जब r = 2 हो तो"
+   "text": "When r = 2:"
   },
   {
    "type": "text",
@@ -300,22 +300,22 @@
   },
   {
    "type": "text",
-   "text": "= 9m + 2 जहाँ m = 81q³ + 54q² + 12q"
+   "text": "= 9m + 2, where m = 81q³ + 54q² + 12q"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "किसी धनात्मक पूर्णाक का घन 9m, 9m + 1 या 9m + 8 के रूप का होता है |",
+   "term": "Therefore,",
+   "text": "The cube of any positive integer is of the form 9m, 9m + 1 or 9m + 8.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.2",
+   "text": "Exercise 1.2",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित संख्याओं को अभाज्य गुणनखंड के रूप में व्यक्त कीजिये:"
+   "text": "Q1. Express each number as a product of its prime factors:"
   },
   {
    "type": "list",
@@ -326,11 +326,11 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "140 का अभाज्य गुणनखंड"
+   "text": "Prime factorisation of 140"
   },
   {
    "type": "text",
@@ -345,11 +345,11 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "156 का अभाज्य गुणनखंड"
+   "text": "Prime factorisation of 156"
   },
   {
    "type": "text",
@@ -364,11 +364,11 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "3825 का अभाज्य गुणनखंड"
+   "text": "Prime factorisation of 3825"
   },
   {
    "type": "text",
@@ -383,11 +383,11 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "5005 का अभाज्य गुणनखंड"
+   "text": "Prime factorisation of 5005"
   },
   {
    "type": "text",
@@ -402,19 +402,19 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "7429 का अभाज्य गुणनखंड = 17 x 19 x 23"
+   "text": "Prime factorisation of 7429 = 17 × 19 × 23"
   },
   {
    "type": "text",
-   "text": "Q2. पूर्णांकों के निम्नलिखित युग्मों के LCM and HCF ज्ञात कीजिए तथा इसकी जाँच कीजिए कि दो संख्याओं का"
+   "text": "Q2. Find the LCM and HCF of the following pairs of integers and verify that"
   },
   {
    "type": "text",
-   "text": "गुणनफल = LCM × HCF है|"
+   "text": "product of the two numbers = LCM × HCF."
   },
   {
    "type": "list",
@@ -425,7 +425,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -437,7 +437,7 @@
   },
   {
    "type": "text",
-   "text": "सार्व गुणनखंड = 13"
+   "text": "Common factor = 13"
   },
   {
    "type": "text",
@@ -445,11 +445,11 @@
   },
   {
    "type": "text",
-   "text": "LCM = 2 × 7 × 13 = 182 अब, जाँच,"
+   "text": "LCM = 2 × 7 × 13 = 182. Now, verification:"
   },
   {
    "type": "text",
-   "text": "दो संख्याओं का गुणनफल = LCM × HCF"
+   "text": "Product of the two numbers = LCM × HCF"
   },
   {
    "type": "text",
@@ -461,7 +461,7 @@
   },
   {
    "type": "text",
-   "text": "2366 = 2366 इति सिद्धम |"
+   "text": "2366 = 2366 Hence proved."
   },
   {
    "type": "list",
@@ -472,7 +472,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -484,7 +484,7 @@
   },
   {
    "type": "text",
-   "text": "सार्व गुणनखंड = 2"
+   "text": "Common factor = 2"
   },
   {
    "type": "text",
@@ -492,11 +492,11 @@
   },
   {
    "type": "text",
-   "text": "LCM = 2 × 2 × 3 × 5 × 17 × 23 = 23460 अब, जाँच,"
+   "text": "LCM = 2 × 2 × 3 × 5 × 17 × 23 = 23460. Now, verification:"
   },
   {
    "type": "text",
-   "text": "दो संख्याओं का गुणनखंड = LCM × HCF"
+   "text": "Product of the two numbers = LCM × HCF"
   },
   {
    "type": "text",
@@ -508,7 +508,7 @@
   },
   {
    "type": "text",
-   "text": "46920 = 46920 इति सिद्धम |"
+   "text": "46920 = 46920 Hence proved."
   },
   {
    "type": "list",
@@ -519,7 +519,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -531,7 +531,7 @@
   },
   {
    "type": "text",
-   "text": "सार्व गुणनखंड = 2 × 3"
+   "text": "Common factor = 2 × 3"
   },
   {
    "type": "text",
@@ -539,11 +539,11 @@
   },
   {
    "type": "text",
-   "text": "LCM = 2 × 2 × 2× 2 × 3 × 3 × 3 × 7 = 3024 जाँच,"
+   "text": "LCM = 2 × 2 × 2 × 2 × 3 × 3 × 3 × 7 = 3024. Verification:"
   },
   {
    "type": "text",
-   "text": "दो संख्याओं का गुणनफल = LCM × HCF"
+   "text": "Product of the two numbers = LCM × HCF"
   },
   {
    "type": "text",
@@ -555,11 +555,11 @@
   },
   {
    "type": "text",
-   "text": "18144 = 18144 इति सिद्धम |"
+   "text": "18144 = 18144 Hence proved."
   },
   {
    "type": "text",
-   "text": "Q3. अभाज्य गुणनखंड विधि द्वारा निम्नलिखित पूर्णाकों के LCM और HCF ज्ञात कीजिए |"
+   "text": "Q3. Find the LCM and HCF of the following integers by applying the prime factorisation method."
   },
   {
    "type": "list",
@@ -570,7 +570,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -586,7 +586,7 @@
   },
   {
    "type": "text",
-   "text": "सार्व गुणनखंड = 3"
+   "text": "Common factor = 3"
   },
   {
    "type": "text",
@@ -605,7 +605,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -636,7 +636,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -648,7 +648,7 @@
   },
   {
    "type": "text",
-   "text": "25 = 5 × 5 यहाँ 1 को छोड़कर अन्य कोई सार्व गुणनखंड नहीं है |"
+   "text": "25 = 5 × 5 Here there is no common factor other than 1."
   },
   {
    "type": "text",
@@ -668,11 +668,11 @@
   },
   {
    "type": "text",
-   "text": "Q4. HCF (306, 657) = 9, दिया है | LCM (306, 657) ज्ञात कीजिए |"
+   "text": "Q4. Given that HCF (306, 657) = 9, find LCM (306, 657)."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -688,31 +688,31 @@
   },
   {
    "type": "text",
-   "text": "Q5. जाँच कीजिए कि क्या किसी प्राकृत संख्या n के लिए संख्या 6n अंक 0 पर समाप्त हो सकती है |"
+   "text": "Q5. Check whether 6ⁿ can end with the digit 0 for any natural number n."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "6n का अभाज्य गुणनखंड = (2 × 3 )n जबकि, कोई प्राकृत संख्या जो शून्य पर समाप्त होती है उसके अभाज्य गुणनखंड (2 × 5 )n के रूप का होता है |"
+   "text": "Prime factorisation of 6ⁿ = (2 × 3)ⁿ, whereas any natural number ending with zero has its prime factorisation of the form (2 × 5)ⁿ."
   },
   {
    "type": "text",
-   "text": "अत:, 6n शून्य पर समाप्त नहीं होगी |"
+   "text": "Therefore, 6ⁿ cannot end with zero."
   },
   {
    "type": "text",
-   "text": "Q6. व्याख्या कीजिए 7 × 11 × 13 + 13 और 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 भाज्य संख्या क्यों है?"
+   "text": "Q6. Explain why 7 × 11 × 13 + 13 and 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5 are composite numbers."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना A = 7 × 11 × 13 + 13"
+   "text": "Let A = 7 × 11 × 13 + 13"
   },
   {
    "type": "text",
@@ -728,17 +728,17 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "यह एक भाज्य संख्या है क्योंकि इसके अभाज्य गुणनखंड में 1 को छोड़कर अन्य दो गुणनखंड हैं |",
+   "term": "Therefore,",
+   "text": "It is a composite number because its prime factorisation has two factors other than 1.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इसीप्रकार,"
+   "text": "Similarly,"
   },
   {
    "type": "text",
-   "text": "माना B = 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5"
+   "text": "Let B = 7 × 6 × 5 × 4 × 3 × 2 × 1 + 5"
   },
   {
    "type": "text",
@@ -754,33 +754,33 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "यह भी एक भाज्य संख्या है क्योंकि इसके भी अभाज्य गुणनखंड में 1 को छोड़कर अन्य दो गुणनखंड हैं |",
+   "term": "Therefore,",
+   "text": "This is also a composite number because its prime factorisation also has two factors other than 1.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q7. किसी खेल के मैदान के चारों ओर एक वृत्ताकार पथ है। इस मैदान का एक चक्कर लगाने में सोनिया को 18 मिनट लगते हैं, जबकि इसी मैदान का एक चक्कर लगाने में रवि को 12 मिनट लगते हैं। मान लीजिए वे दोनों एक ही स्थान और एक ही समय पर चलना प्रारंभ करके एक ही दिशा में चलते हैं। कितने समय बाद वे पुनः प्रारंभिक स्थान पर मिलेंगे?"
+   "text": "Q7. There is a circular path around a sports field. Sonia takes 18 minutes to drive one round of the field, while Ravi takes 12 minutes for the same. Suppose they both start at the same point and at the same time, and go in the same direction. After how many minutes will they meet again at the starting point?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "एक चक्कर में सोनिया 18 मिनट लेती हैं |"
+   "text": "Sonia takes 18 minutes for one round."
   },
   {
    "type": "text",
-   "text": "रवि एक चक्कर में 12 लगाता है |"
+   "text": "Ravi takes 12 minutes for one round."
   },
   {
    "type": "text",
-   "text": "वे दोनों एक ही स्थान पर LCM(18, 12) मिनट के बाद मिलेंगे |"
+   "text": "They both will meet at the same point after LCM(18, 12) minutes."
   },
   {
    "type": "heading",
-   "text": "अत",
+   "text": "Therefore,",
    "color": "red"
   },
   {
@@ -797,48 +797,48 @@
   },
   {
    "type": "text",
-   "text": "= 36 मिनट |"
+   "text": "= 36 minutes."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.3",
+   "text": "Exercise 1.3",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. सिद्ध कीजिए कि √5 एक अपरिमेय संख्या है |"
+   "text": "Q1. Prove that √5 is irrational."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "इसके विपरीत मान ल्लीजिए कि √5 एक परिमेय संख्या है |"
+   "text": "Let us assume, to the contrary, that √5 is rational."
   },
   {
    "type": "text",
-   "text": "हम किसी भी परिमेय संख्या को p/q के रूप मैं व्यक्त कर सकते है जहाँ p तथा q दो पूर्णाक है और q ≠ 0 है |"
+   "text": "We can express any rational number in the form p/q, where p and q are two integers and q ≠ 0."
   },
   {
    "type": "text",
-   "text": "इसलिए,"
+   "text": "therefore,"
   },
   {
    "type": "def",
-   "term": "यहाँ 5 a² को विभाजित करता है अत",
-   "text": "5 a को भी विभाजित करेगा |....(1) [ प्रमेय 1.3 दूवारा ]",
+   "term": "Here 5 divides a², therefore",
+   "text": "5 will also divide a. .(1) [By Theorem 1.3]",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "a = 5c माना [ क्योंकि a 5 द्वारा विभाजित होता है अर्थात a का 5 कोई गुनाखंड है |]",
+   "term": "Therefore,",
+   "text": "Let a = 5c [Since a is divisible by 5, i.e., 5 is a factor of a.]",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "5b² = a² में a = 5c रखने पर"
+   "text": "Substituting a = 5c in 5b² = a²"
   },
   {
    "type": "text",
@@ -854,133 +854,133 @@
   },
   {
    "type": "def",
-   "term": "यहाँ 5 b² को विभाजित करता है अत",
-   "text": "5 b को भी विभाजित करेगा |....(2) [ प्रमेय 1.3 दूवारा ] समीकरण (1) तथा (2) से हम पाते है कि 5 a तथा b दोनों को विभाजित करता है जिसमें 5 एक उभयनिष्ठ गुणनखंड है |",
+   "term": "Here 5 divides b², therefore",
+   "text": "5 will also divide b. .(2) [By Theorem 1.3] From equations (1) and (2), we find that 5 divides both a and b, so 5 is a common factor.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इससे हमारी इस तथ्य का विरोधाभास प्राप्त होता है कि a तथा b में 1 के अतिरिक्त कोई उभयनिष्ठ गुणनखंड नहीं है |"
+   "text": "This contradicts the fact that a and b have no common factor other than 1."
   },
   {
    "type": "text",
-   "text": "यह विरोधाभासी परिणाम हमारी गलत कल्पना से प्राप्त हुआ है कि"
+   "text": "This contradiction has arisen because of our incorrect assumption that √5 is rational."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "√5 एक अपरिमेय संख्या है |",
+   "term": "Therefore,",
+   "text": "√5 is irrational.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q2. सिद्ध कीजिए कि 3 + 2√5 एक अपरिमेय संख्या है |"
+   "text": "Q2. Prove that 3 + 2√5 is irrational."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "इसके विपरीत मान ल्लीजिए कि 3 + 2√5 एक परिमेय संख्या है |"
+   "text": "Let us assume, to the contrary, that 3 + 2√5 is rational."
   },
   {
    "type": "text",
-   "text": "हम किसी भी परिमेय संख्या को p/q के रूप मैं व्यक्त कर सकते है जहाँ p तथा q दो पूर्णाक है और q ≠ 0 है |"
+   "text": "We can express any rational number in the form p/q, where p and q are two integers and q ≠ 0."
   },
   {
    "type": "text",
-   "text": "इसलिए, और p तथा q को उभयनिष्ठ गुणनखंड से विभाजित कर एक सह-अभाज्य संख्या a तथा b प्राप्त कर सकते हैं |"
+   "text": "Therefore, by dividing p and q by their common factor, we can obtain coprime numbers a and b."
   },
   {
    "type": "text",
-   "text": "चूँकि a तथा b पूर्णीक है और 2 तथा 3 भी पूर्णांक है |"
+   "text": "Since a and b are integers, and 2 and 3 are also integers."
   },
   {
    "type": "text",
-   "text": "इससे एक विरोधाभासी परिणाम प्राप्त होता है कि √5 परिमेय संख्या है |"
+   "text": "This leads to a contradiction that √5 is a rational number."
   },
   {
    "type": "text",
-   "text": "ऐसा विरोधाभासी परिणाम हमारी गलत कल्पना से प्राप्त हुआ है कि 3 + 2√5 एक परिमेय संख्या है |"
+   "text": "This contradiction has arisen because of our incorrect assumption that 3 + 2√5 is a rational number."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "3 + 2√5 एक अपरिमेय संख्या है |",
+   "term": "Therefore,",
+   "text": "3 + 2√5 is an irrational number.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "यहाँ 2 b² को विभाजित करता है अत",
-   "text": "2, b को भी विभाजित करेगा |....(1) [ प्रमेय 1.3 दूवारा ]",
+   "term": "Here 2 divides b², therefore",
+   "text": "2 will also divide b. .(1) [By Theorem 1.3]",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "b = 2c माना [ क्योंकि a 5 दूवारा विभाजित होता है | ]",
+   "term": "Therefore,",
+   "text": "Let b = 2c [since a is divisible by 5.]",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "यहाँ 2 a² को विभाजित करता है अत",
-   "text": "2 a को भी विभाजित करेगा |....(2) [ प्रमेय 1.3 दूवारा ] समीकरण (1) तथा (2) से हम पाते है कि 2 a तथा b दोनों को विभाजित करता है जिसमें 2 एक उभयनिष्ठ गुणनखंड है |",
+   "term": "Here 2 divides a², therefore",
+   "text": "2 will also divide a. .(2) [By Theorem 1.3] From equations (1) and (2), we find that 2 divides both a and b, so 2 is a common factor.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इससे हमारी इस तथ्य का विरोधाभास प्राप्त होता है कि a तथा b में 1 के अतिरिक्त कोई उभयनिष्ठ गुणनखंड नहीं है, क्योंकि हमने a तथा b को सह-अभाज्य प्राप्त किया था |"
+   "text": "This contradicts the fact that a and b have no common factor other than 1, because we had taken a and b to be co-prime."
   },
   {
    "type": "text",
-   "text": "यह विरोधाभासी परिणाम हमारी गलत कल्पना से प्राप्त हुआ है कि इसके विपरीत मान लीजिए कि 7√5 एक परिमेय संख्या है | हम किसी भी परिमेय संख्या को p/q के रूप में व्यक्त कर सकते है जहाँ p तथा q दो पूर्णांक है और q ≠ 0 है |"
+   "text": "This contradiction has arisen because of our incorrect assumption; on the contrary, let us assume that 7√5 is a rational number. We can express any rational number in the form p/q, where p and q are two integers and q ≠ 0."
   },
   {
    "type": "text",
-   "text": "इसलिए, p/q = 7√5"
+   "text": "Therefore, p/q = 7√5"
   },
   {
    "type": "text",
-   "text": "p तथा q को उभयनिष्ठ गुणनखंड से विभाजित करके 7√5 = a/b प्राप्त कर सकते है जहाँ a और b सहअभाज्य (co-prime) है |"
+   "text": "Dividing p and q by their common factor, we can get 7√5 = a/b, where a and b are co-prime."
   },
   {
    "type": "text",
-   "text": "अतः 7√5 = a/b या 7√5 b = a या a/(7b) = √5 चूँकि a तथा b पूर्णांक है और 7 भी पूर्णांक है | इसलिए a/(7b) एक परिमेय संख्या है जबकि दांया पक्ष √5 एक अपरिमेय संख्या है | इससे एक विरोधाभासी परिणाम प्राप्त होता है कि √5 परिमेय संख्या है | ऐसा विरोधाभासी परिणाम हमारी गलत कल्पना से प्राप्त हुआ है कि 7√5 एक परिमेय संख्या है | अतः 7√5 एक अपरिमेय संख्या है |"
+   "text": "Therefore, 7√5 = a/b or 7√5 b = a or a/(7b) = √5. Since a and b are integers and 7 is also an integer, therefore a/(7b) is a rational number, whereas the right-hand side √5 is an irrational number. This gives a contradictory result that √5 is a rational number. This contradiction has arisen because of our incorrect assumption that 7√5 is a rational number. Hence, 7√5 is an irrational number."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.4",
+   "text": "Exercise 1.4",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. बिना लंबी विभाजन प्रक्रिया किए बताइए कि निम्नलिखित परिमेय संख्याओं के दशमलव प्रसार सांत हैं या असांत"
+   "text": "Q1. Without actually performing the long division, state whether the following rational numbers will have a terminating decimal expansion or a non-terminating"
   },
   {
    "type": "heading",
-   "text": "आवर्ती हैं",
+   "text": "repeating decimal expansion:",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "हर का अभाज्य गुणनखंड 5⁵ है और इसे 2m × 5n के रूप में व्यक्त किया जा सकता है अत: यह एक सांत दशमलव प्रसार है |"
+   "text": "The prime factorisation of the denominator is 5⁵ and it can be expressed in the form 2m × 5n, therefore it is a terminating decimal expansion."
   },
   {
    "type": "text",
-   "text": "हर का अभाज्य गुणनखंड 2³ है और इसे 2m × 5n के रूप में व्यक्त किया जा सकता है अत: यह एक सांत दशमलव प्रसार है |"
+   "text": "The prime factorisation of the denominator is 2³ and it can be expressed in the form 2m × 5n, therefore it is a terminating decimal expansion."
   },
   {
    "type": "text",
-   "text": "हर का अभाज्य गुणनखंड 5 × 7 × 13 है और इसे 2m × 5n के रूप में व्यक्त नहीं किया जा सकता है अत: यह एक असांत दशमलव प्रसार है |"
+   "text": "The prime factorisation of the denominator is 5 × 7 × 13 and it cannot be expressed in the form 2m × 5n, therefore it is a non-terminating decimal expansion."
   },
   {
    "type": "text",
-   "text": "हर का अभाज्य गुणनखंड 2⁶ × 5² है और यह 2m × 5n के रूप में व्यक्त है अत: यह एक सांत दशमलव प्रसार है |"
+   "text": "The prime factorisation of the denominator is 2⁶ × 5² and it is in the form 2m × 5n, therefore it is a terminating decimal expansion."
   },
   {
    "type": "list",
@@ -991,16 +991,16 @@
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Prime Factorisation of 343 = 7 × 7 × 7 = 7³ 343 का अभाज्य गुणनखंड 7 × 7 × 7 है |"
+   "text": "Prime factorisation of 343 = 7 × 7 × 7 = 7³."
   },
   {
    "type": "text",
-   "text": "⇒ 29 / 7³ 7³ को 2ⁿ × 5ᵐ के रूप में व्यक्त नहीं किया जा सकता है इसलिए 29/343 एक शांत दशमलव प्रसार नहीं है |"
+   "text": "⇒ 29 / 7³. 7³ cannot be expressed in the form 2ⁿ × 5ᵐ, therefore 29/343 is not a terminating decimal expansion."
   },
   {
    "type": "list",
@@ -1011,12 +1011,12 @@
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हर 2³ 5² का अभाज्य गुणनखंड को 2ⁿ × 5ᵐ के रूप में व्यक्त किया जा सकता है इसलिए 23/(2³5²) एक शांत दशमलव प्रसार है |"
+   "text": "The prime factorisation of the denominator 2³ 5² can be expressed in the form 2ⁿ × 5ᵐ, therefore 23/(2³5²) is a terminating decimal expansion."
   },
   {
    "type": "list",
@@ -1027,12 +1027,12 @@
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "2² 5⁷ 7⁵ को 2ⁿ × 5ᵐ के रूप में व्यक्त नहीं किया जा सकता है इसलिए 129/(2²5⁷7⁵) एक शांत दशमलव प्रसार नहीं है |"
+   "text": "2² 5⁷ 7⁵ cannot be expressed in the form 2ⁿ × 5ᵐ, therefore 129/(2²5⁷7⁵) is not a terminating decimal expansion."
   },
   {
    "type": "list",
@@ -1043,12 +1043,12 @@
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हर 5 को 2ⁿ × 5ᵐ के रूप में व्यक्त किया जा सकता है इसलिए 6/15 या 2/5 एक शांत दशमलव प्रसार है |"
+   "text": "The denominator 5 can be expressed in the form 2ⁿ × 5ᵐ, therefore 6/15 or 2/5 is a terminating decimal expansion."
   },
   {
    "type": "list",
@@ -1059,41 +1059,41 @@
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "50 का अभाज्य गुणनखंड = 5 × 5 × 2 है |"
+   "text": "Prime factorisation of 50 = 5 × 5 × 2."
   },
   {
    "type": "text",
-   "text": "अतः 35/50 = (5 × 7)/(5 × 5 × 2) = 7/(5 × 2) हर 5 × 2 पहले ही 2ⁿ × 5ᵐ के रूप में है अतः यह शांत दशमलव प्रसार है |"
+   "text": "Therefore, 35/50 = (5 × 7)/(5 × 5 × 2) = 7/(5 × 2). The denominator 5 × 2 is already in the form 2ⁿ × 5ᵐ, therefore it is a terminating decimal expansion."
   },
   {
    "type": "text",
-   "text": "Q2. ऊपर दिए गए प्रश्न में उन परिमेय संख्याओं के दशमलव प्रसारों को लिखिए जो सांत हैं |"
+   "text": "Q2. Write down the decimal expansions of those rational numbers in Question 1 above which have terminating decimal expansions."
   },
   {
    "type": "text",
-   "text": "हल: प्रश्न संख्या 1 मैं सांत दशमलव प्रसार वाले प्रश्न निम्नलिखित हैं |"
+   "text": "Solution: The sub-questions having terminating decimal expansions in Question 1 are:"
   },
   {
    "type": "text",
-   "text": "(i), (ii), (iii), (iv), (vi), (viii) और (ix)"
+   "text": "(i), (ii), (iii), (iv), (vi), (viii) and (ix)"
   },
   {
    "type": "text",
-   "text": "हल : (iv) 15/1600 = 15/(2⁶ × 5²)"
+   "text": "Solution: (iv) 15/1600 = 15/(2⁶ × 5²)"
   },
   {
    "type": "heading",
-   "text": "15/(2⁶ × 5²) के हर को 2ⁿ × 5ⁿ के रूप में व्यक्त करने पर",
+   "text": "Expressing the denominator of 15/(2⁶ × 5²) in the form 2ⁿ × 5ⁿ",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "⇒ (15/(2⁶ × 5²) × (5⁴/5⁴) (5 के घात को बराबर करने के लिए)",
+   "text": "⇒ (15/(2⁶ × 5²) × (5⁴/5⁴) (to make the powers of 5 equal)",
    "color": "red"
   },
   {
@@ -1102,16 +1102,16 @@
   },
   {
    "type": "text",
-   "text": "हल : (viii) 6/15 = (2 × 3)/(5 × 3) = 2/5"
+   "text": "Solution: (viii) 6/15 = (2 × 3)/(5 × 3) = 2/5"
   },
   {
    "type": "heading",
-   "text": "2/5 के हर को 2ⁿ × 5ⁿ के रूप में व्यक्त करने पर: ⇒ (2/5) × (2/2) = 4/10 = 0.4",
+   "text": "Expressing the denominator of 2/5 in the form 2ⁿ × 5ⁿ: ⇒ (2/5) × (2/2) = 4/10 = 0.4",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "हल : (ix) 35/50 = (5 × 7)/(5 × 5 × 2) = 7/(5 × 2) = 7/10 = 0.7 Ans",
+   "text": "Solution: (ix) 35/50 = (5 × 7)/(5 × 5 × 2) = 7/(5 × 2) = 7/10 = 0.7",
    "color": "blue"
   },
   {
@@ -1120,7 +1120,7 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 1.1"
+     "label": "Exercise 1.1"
     },
     {
      "icon": "ic_2",
@@ -1128,11 +1128,11 @@
     },
     {
      "icon": "ic_3",
-     "label": "प्रश्नावली 1.2"
+     "label": "Exercise 1.2"
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावली 1.3"
+     "label": "Exercise 1.3"
     }
    ]
   }

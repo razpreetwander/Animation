@@ -1,67 +1,67 @@
 {
- "title": "पाठ-7 मौसम, जलवायु तथा जलवायु के अनुरूप जंतुओं द्वारा अनुकूलन",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-7 Weather, Climate and Adaptations of Animals to Climate",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "दैनिक मौसम की रिपोर्ट में पिछले 24 घण्टों के ताप, आर्ट्रता और वर्षा के बारे में जानकारी होती है।",
-    "मौसम:- किसी स्थान पर तापमान, आर्द्रता, वर्षा वेग आदि के संदर्भ में वायुमंडल की प्रतिदिन की परिस्थिति उस स्थान का मौसम कहलाती है। तापमान, आर्द्रता और अन्य कारक मौसम के घटक कहलाते है।",
-    "मौसम की रिपोर्ट भारत मौसम विज्ञान विभाग द्वारा तैयार की जाती हैं।",
-    "मौसम की रिपोर्ट के लिए अधिकतम-न्यूनतम तापमापी का उपयोग किया जाता है।",
-    "मौसम में सभी परिवर्तन सूर्य के कारण होते है।",
-    "जलवायु:- किसी स्थान पर अनेक वर्षों में मापी गई मौसम की औसत दशा को जलवायु कहते हैं।",
-    "आर्द्रता:- वायु में किसी भी समय जलवाष्य मात्रा को 'आर्द्रता ‘कहते है। जब वायु में जलवाष्प की मात्रा अत्यधिक होती है, तो उसे आर्ट्र कहते है।",
-    "जब वायु में जलवाष्प की मात्रा कम होती है, तो उसे शुष्क कहते है।",
-    "लद्दाख़ -लेह – ठंडा",
-    "राजस्थान – चुरू – गर्म",
-    "मेघालय- मासिनराम- वर्षा",
-    "मानसून का आगमन – केरल",
-    "मानसून की वापसी – तमिलनाडु"
+    "The daily weather report carries information about the temperature, humidity and rainfall during the past 24 hours.",
+    "Weather: The day-to-day condition of the atmosphere at a place with respect to the temperature, humidity, rainfall, wind speed, etc., is called the weather at that place. The temperature, humidity, and other factors are called the elements of the weather.",
+    "The weather reports are prepared by the Meteorological Department of India.",
+    "A maximum-minimum thermometer is used for weather reports.",
+    "All changes in the weather are caused by the sun.",
+    "Climate: The average weather pattern measured over many years at a place is called climate.",
+    "Humidity: The amount of water vapour in the air at any time is called 'humidity'. When the amount of water vapour in the air is very high, it is called humid.",
+    "When the amount of water vapour in the air is low, it is called dry.",
+    "Ladakh - Leh – Cold",
+    "Rajasthan – Churu – Hot",
+    "Meghalaya - Mawsynram – Rainy",
+    "Onset of Monsoon – Kerala",
+    "Withdrawal of Monsoon – Tamil Nadu"
    ]
   },
   {
    "type": "text",
-   "text": "वर्षा को वर्षामापी नामक यंत्र से मापा जाता है।"
+   "text": "Rainfall is measured by an instrument called the rain gauge."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-7 मौसम, जलवायु तथा जलवायु के अनुरूप जंत...",
+   "caption": "Chapter-7 Weather, Climate and Adaptations of Animals to Climate",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "जलवायु और अनुकूलन:- जंतु उन स्थितियों में जीने के लिए अनुकूलित होते हैं, जिनमें वे रहते हैं।",
-    "अनुकूलन:- जिन विशिष्ट संरचनाओं अथवा स्वभाव की उपस्थिति किसी पौधे अथवा जंतु को उसके परिवेश में रहने के योग्य बनाती है, अनुकूलन कहलाता हैं।",
-    "०स्थलीय आवास:- स्थल ( जमीन ) पर पाए जाने वाले पौधों एवं जंतुओं के आवास को स्थलीय आवास कहते हैं।"
+    "Climate and Adaptation: Animals are adapted to survive in the conditions in which they live.",
+    "Adaptation: The presence of specific structures or habits which enable a plant or an animal to live in its surroundings is called adaptation.",
+    "• Terrestrial Habitat: The habitats of plants and animals that live on land are called terrestrial habitats."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- वन, घास के मैदान, मरुस्थल, तटीय एवं पर्वतीय क्षेत्र आदि।"
+   "text": "Examples: Forests, grasslands, deserts, coastal and mountain regions, etc."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "जलीय आवास:- जलाशय, दलदल, झील, नदियाँ, एवं समुद्र, जहाँ पौधे एवं जंतु जल में रहते हैं, जलीय आवास कहलाता है।",
-    "अनुकूलित:- जंतु उन परिस्थितियों के लिए अनुकूलित होते हैं, जिनमें वह वास करते हैं।",
-    "चरम जलवायवी:- उष्णकटिबंधीय और ध्रुवीय क्षेत्र, जहाँ की चरम जलवायवी परिस्थितियाँ होती हैं।",
-    "ध्रुवीय क्षेत्र:- ध्रुवों में वर्ष के छः महीने तक सूर्यास्त नहीं होता है शेष छः महीने तक सूर्योदय नहीं होता है।",
-    "ध्रुवीय क्षेत्र:- ये क्षेत्र सदैव बर्फ़ से ढके रहते है। उत्तरी ध्रुव और दक्षिणी ध्रुव। बियर और पेंग्विन यहाँ रहते है।, ग्रीनलैंड, आइसलैंड, नार्वें, स्वीडन, फिंनलैंड, अमेरिका में अलास्का और रूस के साइबेरियाई क्षेत्र हैं।",
-    "ध्रुवीय क्षेत्र:- जंतु कुछ विशेष गुणों के कारण जैसे, शरीर पर श्वेत (सफेद) फर, सूंघने की तीव्र शक्ति , त्वचा के नीचे वसा की परत, तैरने और चलने के लिए चौड़े और लंबे नखरों आदि के कारण अत्यधिक सर्द जलवायु के लिए अनुकूलित होते है।",
-    "उष्णकटिंबंधीय वर्षावन:- उष्णकटिबंधीय क्षेत्रों की जलवायु सामान्यतः गर्म होती है, क्योंकि ये क्षेत्र भूमध्यरेखा के आस-पास स्थित होते है।",
-    "सर्दियों में तापमान सामान्यतः: 15 C से अधिक रहता है। गर्मियों में तापमान 40 C से अधिक हो जाता है। इन क्षेत्रों में प्रचुर मात्रा में वर्षा होती है।",
-    "भारत मे पश्चिमी घाटों और असम में पाए जाते हैं।",
-    "सतत गर्मी और वर्षा के कारण इस क्षेत्र में विभिन्‍न प्रकार के पादप और जंतु पाए जाते हैं।",
-    "उष्णकटिबंघीय वर्षावनों में जंतु इस प्रकार अनुकूलित होते हैं कि उन्हें अन्य प्रकार के जंतुओं से भिन्न भोजन और आश्रय की आवश्यकता होती है, ताकि उनमें परस्पर स्पर्धा कम से कम हो।",
-    "उष्णकटिबंधीय वर्षावनों में रहने वाले जंतुओं के कुछ अनुकूलनों में वृक्षों पर आवास, मजबूत पूँछ का विकास, लंबी और विशाल चोंच, चटख रंग, तीखे पैटर्न/प्रतिरूप/ पैटर्न/प्रतिरूप, तीव्र स्वर ध्वनि ( तेज आवाज़ ), फलों का आहार, सुनने की संवेदनशील शक्ति, तीव्र दृष्टि, मोटी त्वचा ( खाल ), परभक्षियों से बचने के लिए छद्मावरण की क्षमता आदि सम्मिलित हैं।"
+    "Aquatic Habitat: Ponds, swamps, lakes, rivers and oceans, where plants and animals live in water, are called aquatic habitats.",
+    "Adapted: Animals are adapted to the conditions in which they live.",
+    "Extreme Climates: The tropical and polar regions, which have severe climatic conditions.",
+    "Polar Regions: At the poles, the sun does not set for six months of the year and for the other six months it does not rise.",
+    "Polar Regions: These regions are covered with snow. The North Pole and the South Pole. Polar bears and penguins live here. Countries belonging to the polar regions are Greenland, Iceland, Norway, Sweden, Finland, Alaska in the U.S.A. and Siberian region of Russia.",
+    "Polar Regions: Animals are adapted to this extremely cold climate due to special features such as white fur on the body, strong sense of smell, a layer of fat under the skin, and wide and large paws for swimming and walking.",
+    "Tropical Rainforests: The tropical region has generally a hot climate because these regions are located around the equator.",
+    "In winters, the temperature generally remains higher than 15°C. In summers, the temperature crosses 40°C. These regions get plenty of rainfall.",
+    "In India, they are found in the Western Ghats and Assam.",
+    "Because of continuous warmth and rain, a wide variety of plants and animals are found in this region.",
+    "Animals in the tropical rainforests are adapted such that they require different food and shelter from other types of animals so that there is minimum competition among them.",
+    "Some adaptations of animals living in tropical rainforests include living on trees, development of strong tails, long and large beaks, bright colours, sharp patterns, loud voice, diet of fruits, sensitive hearing, sharp eyesight, thick skin, and ability to camouflage to escape predators, etc."
    ]
   },
   {
@@ -70,19 +70,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

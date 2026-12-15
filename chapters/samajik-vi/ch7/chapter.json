@@ -1,5 +1,5 @@
 {
- "title": "पाठ-7 नगर प्रशासन",
+ "title": "Chapter-7 Urban Administration",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,28 +8,28 @@
    "blocks": [
     {
      "type": "def",
-     "term": "नगर निगम –",
-     "text": "नगर प्रशासन चलाने वाली संस्था को नगर निगम कहते हैं इसके तीन प्राधिकरण हैं परिषद स्थाई समिति आयुक्त इसके अंतर्गत चुंगी कर ग्रह कर मनोरंजन का कर आते हैं यह महानगरों के प्रशासन के लिए जिम्मेदार होता है और जिन शहरों की जनसंख्या 5 लाख या उससे ज्यादा हो वहां यह पाए जाते हैं।",
+     "term": "Municipal Corporation –",
+     "text": "The institution that runs urban administration is called a Municipal Corporation. It has three authorities: Council, Standing Committee, and Commissioner. Octroi tax, house tax, and entertainment tax come under it. It is responsible for the administration of metropolitan cities and is found in cities with a population of 5 lakh or more.",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "नगर पालिका –",
-     "text": "यह भी एक प्रशासनिक इकाई होती है यह एक शहर कस्बे या गांव या उनमें से छोटे समूह रूप में होती है।",
+     "term": "Municipality (Nagar Palika) –",
+     "text": "This is also an administrative unit; it exists in the form of a city, town, village, or a small group of them.",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "purple",
      "items": [
-      "यह नगरपालिका भारत में मुख्य रूप से शहर के रूप में जाना जाता है।",
-      "इसमें जनसंख्या 20000 से अधिक होती है किंतु यह महानगर नहीं होते।"
+      "This municipality is mainly known as a town or city in India.",
+      "It has a population of more than 20,000, but it is not a metropolitan city."
      ]
     },
     {
      "type": "def",
-     "term": "नगर पंचायत –",
-     "text": "ऐसे क्षेत्र के लिए जो ग्रामीण क्षेत्र से नगर क्षेत्र में परिवर्तित हो रहा है।",
+     "term": "Nagar Panchayat –",
+     "text": "For an area that is transitioning from a rural area to an urban area.",
      "color": "green"
     }
    ]
@@ -39,21 +39,21 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पार्षद –",
-     "text": "नगर निगम प्रशासन शहर को अलग-अलग भागों में बांटा जाता है और हर वार्ड में एक पार्षद का चुनाव होता है पार्षद मिलकर समितियां बनाते हैं जो डिटेल निर्णय लेती हैं नगर निगम के सदस्य को पार्षद बोलते हैं तथा इसका चुनाव आम निर्वाचन के आधार पर होता है।",
+     "term": "Councillor –",
+     "text": "In Municipal Corporation administration, the city is divided into different wards and ward councillors get elected. The councillors together form committees that take detailed decisions. A member of the Municipal Corporation is called a Councillor and is elected on the basis of general elections.",
      "color": "orange"
     },
     {
      "type": "list",
      "color": "orange",
      "items": [
-      "न्यूनतम आयु 21 वर्ष",
-      "मेयर के लिए आयु 30 आवश्यक है",
-      "तीनो स्तर का गठन 5 वर्ष के लिए होता है और भंग की स्थिति में 6 माह के अंदर चुनाव करना आवश्यक है।",
-      "SC/ST जनसंख्या के अनुपात में आरक्षण",
-      "महिला के लिए 33% न्यूनतम आरक्षण",
-      "OBC राज्य विधान मंडल के अनुसार आरक्षण",
-      "अध्यक्ष का चुनाव प्रत्यक्ष व अप्रत्यक्ष दोनो प्रकार से हो सकता है और उपाध्यक्ष सदस्य खुद चुनते है।"
+      "Minimum age 21 years",
+      "Age 30 years is required for Mayor",
+      "All three levels are constituted for 5 years, and in case of dissolution, elections must be held within 6 months.",
+      "Reservation in proportion to SC/ST population",
+      "Minimum 33% reservation for women",
+      "Reservation for OBC as per State Legislature",
+      "The Chairperson can be elected both directly and indirectly, and the Vice-Chairperson is elected by the members themselves."
      ]
     },
     {
@@ -67,8 +67,14 @@
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "city_corp", "label": "नगर निगम व पालिका" },
-      { "icon": "mayor_chair", "label": "5 वर्ष व आरक्षण" }
+      {
+       "icon": "city_corp",
+       "label": "Municipal Corporation & Municipality"
+      },
+      {
+       "icon": "mayor_chair",
+       "label": "5 Years & Reservation"
+      }
      ]
     }
    ]

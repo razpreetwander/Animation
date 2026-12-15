@@ -1,161 +1,161 @@
 {
- "title": "पाठ - 12 खेलों में प्रशिक्षण",
+ "title": "Chapter - 12 Training in Sports",
  "subtitle": "PHYSICAL EDUCATION · GRADE 12 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिन्दु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. शक्ति:- परिभाषा, प्रकार तथा शक्ति में सुधार के तरीके- आइसोमीट्रीक तथा आइसोकाइनेटिक",
-    "2. सहन क्षमताः- परिभाषा, प्रकार तथा सहन क्षमता को विकसित करने को तरीके - निरंतर प्रशिक्षण, अंतराल प्रशिक्षण तथा फार्टलेक प्रशिक्षण",
-    "3. गतिः- परिभाषा प्रकार तथा गति विकसित करने को तरीको त्वरण तथा पेस दौड़े",
-    "4. लचक:- परिभाषा, प्रकार तथा लचक की बढ़ाने या सुधारने की विधियाँ",
-    "5. समन्वय तथा तालमेल संबधी:- परिभाषा और प्रकार",
-    "6. सर्किट ट्रेनिंग और एलटिट्यूड ट्रेनिंग:- परिचय तथा इसके प्रभाव",
-    "1. शक्ति (Strength) [किसी प्रतिरोध का सामना करने की मांसपेशियो की योग्यता]",
-    "1. गतिशील शक्ति अधिकतम शक्ति विस्फोटक शक्ति सहन क्षमता शक्ति",
-    "2. स्थिर शक्ति",
-    "2. सहन क्षमता बिना थके किसी शारीरिक क्रि या गतिविधि की लंबी अवधि तक जारी रखने की शारीरिक योग्यता",
-    "1. गतिविधि की प्रकृति केके अनुसार सहन क्षमता मूलभूत सहन क्षमता सामान्य सहन क्षमता विशिष्ट सहन क्षमता",
-    "2. गतिविधि की अवधि केके अनुसार सह क्षमता गति सहन क्षमता > 45 sec तक चलने वाली स्प्रिंट अल्प अवधि सहन क्षमता > 45 sec - 2 min -> 800 मध्यम अवधि सहन क्षमता > 2 min - 11 min - 1500 दीर्घ अवधि सहन क्षमता -> 11 min से अधिक - 5000 m 10,000 m, क्रॉस कंट्री, मैराथन दौड़",
-    "3. गति (कम से कम समय में अधिक दूरी तय करने की क्षमता) प्रतिक्रिया योग्यता"
+    "1. Strength: Definition, types, and methods of improving strength - Isometric and Isokinetic",
+    "2. Endurance: Definition, types, and methods of developing endurance - Continuous training, interval training, and Fartlek training",
+    "3. Speed: Definition, types, and methods of developing speed - Acceleration and pace runs",
+    "4. Flexibility: Definition, types, and methods of increasing or improving flexibility",
+    "5. Coordinative abilities: Definition and types",
+    "6. Circuit training and Altitude training: Introduction and their effects",
+    "1. Strength (The ability of muscles to face a resistance)",
+    "1. Dynamic strength (maximum strength, explosive strength, strength endurance)",
+    "2. Static strength",
+    "2. Endurance: The physical ability to continue a physical activity or movement for a long duration without fatigue",
+    "1. According to the nature of the activity: Basic endurance, general endurance, specific endurance",
+    "2. According to the duration of the activity: Speed endurance > 45 sec sprints, short-term endurance > 45 sec - 2 min -> 800m, medium-term endurance > 2 min - 11 min -> 1500m, long-term endurance > 11 min -> 5000m, 10,000m, cross country, marathon race",
+    "3. Speed (The ability to cover maximum distance in minimum time): Reaction ability"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 12 खेलों में प्रशिक्षण",
+   "caption": "Chapter - 12 Training in Sports",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "त्वरण योग्यता शारीरिक क्रियाओं की गति गति क्षमता योग्यता गतिसहन क्षमता"
+   "text": "Acceleration ability, locomotory ability, speed ability, speed endurance"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. लचक केके प्रकार"
+    "4. Types of Flexibility"
    ]
   },
   {
    "type": "text",
-   "text": "(किसी व्यक्ति के शरीर के जोड़ों की गतियों के विस्तार को लचक कहते है)"
+   "text": "(The range of motion of the body's joints is called flexibility)"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. अक्रिय लचक (बाहरी सहायता से शरीर के जोड़ों की गति करने की योग्यता)",
-    "2. सक्रिय लचक (बिना किसी बाहरी सहायता के शरीर के स्थिर लचक जोड़ों की गति करने की योग्यता गतिशील लचक)",
-    "5. समन्वय तथा तालमेल संबधी योग्यताएँ"
+    "1. Passive flexibility (The ability to move body joints with external assistance)",
+    "2. Active flexibility (The ability to move body joints without any external assistance - static flexibility, dynamic flexibility)",
+    "5. Coordinative abilities"
    ]
   },
   {
    "type": "text",
-   "text": "(व्यक्ति की ऐसी योग्यता जो उसे विभिन्न गति क्रियाएँ सुचारू तथा प्रभावशाली ढंग से करने के योग्य बनाती है।) प्रकार- अनुस्थापन योग्यता संयोजन योग्यता प्रतिक्रिया योग्यता संतुलन योग्यता लयात्मक योग्यता अनुकूलन योग्यता विभेदन योग्यता"
+   "text": "(An individual's ability that enables them to perform various motor actions smoothly and effectively.) Types: Orientation ability, coupling ability, reaction ability, balance ability, rhythmic ability, adaptation ability, differentiation ability"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "6. परिधि प्रशिक्षण विधि परिधि प्रशिक्षण विधि में उच्च तीव्रता वाली ऐरोबिक्स का प्रयोग शरीर अनुकूलित या प्रतिरोध प्रशिक्षण के लिए किया जाता है इसका लक्ष्य शक्ति तथा माँसपेशीय सहनक्षमता बढ़ाना है। परिधि प्रशिक्षण एक ऐसी प्रशिक्षण विधि है जिसमें विभिन्न व्यायामों को यन्त्रों तथा बिना यन्त्रों तथा बिना यन्त्रों के निश्चित मात्रा में किया जाता है।"
+    "6. Circuit Training Method: In the circuit training method, high-intensity aerobics are used for body conditioning or resistance training. Its goal is to increase strength and muscular endurance. Circuit training is a training method in which various exercises are performed with or without apparatus in a set quantity."
    ]
   },
   {
    "type": "heading",
-   "text": "उद्देश्य",
+   "text": "Objectives",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "परिधि प्रशिक्षण का मुख्य उद्देश्य सहनशीलता शक्ति, लचक और गतिशीलता बढ़ाना है।"
+   "text": "The main objective of circuit training is to increase endurance, strength, flexibility, and mobility."
   },
   {
    "type": "heading",
-   "text": "परिधि प्रशिक्षण केके लाभ (Advantages of Ciruit Training)",
+   "text": "Advantages of Circuit Training",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. परिधि प्रशिक्षण की विधि Indoor या Outdoor भी हो सकती है। वर्षा ऋतु में यह प्रशिक्षण बड़े कमरे में भी किया जा सकता है।",
-    "2. खेल-संबंधी उपकरण आसानी से प्राप्त किए जा सकता है।",
-    "3. यह विधि सीखने में बहुत आसान है। कोई भी खिलाड़ी अपने-आप प्रशिक्षण ले सकता है।",
-    "4. इस प्रशिक्षण को करने से खिलाड़ी बहुत कम समय में अच्छे परिणाम दे सकता है।",
-    "5. प्रशिक्षण की यह विधि बहुत रूचिकर है।",
-    "6. इसमें विभिन्न व्यायामों को करने के लिए अधिक समय की आवश्यकता नहीं होती।",
-    "7. एक ही समय में बहुत से खिलाड़ियों को प्रशिक्षण दिया जा सकता है।",
-    "8. इस विधि में प्रशिक्षण आसानी से प्रशिक्षण को देख सकता है। और उसका निरीक्षण भी कर सकता है।",
-    "9. सीखने वाले खिलाड़ियों की योग्यता के अनुसार प्रशिक्षण बढ़ाया व घटाया जा सकता है।",
-    "10. शरीर के सभी अंगों का व्यायाम हो सकता है।"
+    "1. Circuit training can be conducted indoors or outdoors. During the rainy season, this training can be conducted in a large hall.",
+    "2. Sports-related equipment is easily accessible.",
+    "3. This method is very easy to learn. Any athlete can train independently.",
+    "4. By performing this training, athletes can achieve good results in a very short time.",
+    "5. This method of training is very interesting.",
+    "6. It does not require much time to perform various exercises.",
+    "7. Many athletes can be trained at the same time.",
+    "8. In this method, the trainer can easily observe and monitor the training.",
+    "9. Training can be increased or decreased according to the ability of the learning athletes.",
+    "10. All parts of the body receive exercise."
    ]
   },
   {
    "type": "heading",
-   "text": "परिधि प्रशिक्षण केके व्यायामों केके उदाहरण",
+   "text": "Examples of Circuit Training Exercises",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. एक ही स्थान पर दौड़ना।",
-    "2. 15-20 बार को फंकना तथा पकड़ना।",
-    "3. 30-50 मीटर तक अपने साथी की कन्धों पर ले जाना।",
-    "4. 15-20 बार एक ही जगह जम्प करना।",
-    "5. 5-10 बार Chin-ups करना।",
-    "6. 50 मीटर तक तेज दौड़ना।",
-    "7. 10-20 बार Push-ups करना।",
-    "8. 10-20 बार खड़े-खडे कूदना।",
-    "9. 10-20 बार Sit-ups करना।",
-    "10. 1-2 मिनट तक रस्सी कूदना।",
-    "11. 15-20 बार Dips लगाना।",
-    "12. वजन के साथ आधी बैठक लगाना।",
-    "13. एक या दो बार रस्से पर चढ़ना।",
-    "14. बेन्च प्रेस करना।",
-    "15. बैठे-बैठे वजन को प्रेस करना।"
+    "1. Running in place.",
+    "2. Throwing and catching a ball 15-20 times.",
+    "3. Carrying a partner on the shoulders for 30-50 meters.",
+    "4. Jumping in place 15-20 times.",
+    "5. Doing 5-10 chin-ups.",
+    "6. Sprinting 50 meters.",
+    "7. Doing 10-20 push-ups.",
+    "8. Standing jumps 10-20 times.",
+    "9. Doing 10-20 sit-ups.",
+    "10. Skipping rope for 1-2 minutes.",
+    "11. Doing 15-20 dips.",
+    "12. Half squats with weight.",
+    "13. Rope climbing once or twice.",
+    "14. Bench press.",
+    "15. Seated chest press."
    ]
   },
   {
    "type": "def",
-   "term": "समुद्र तल सेसे अत्यधिक ऊँचाई",
-   "text": "का अर्थ, “स्थान को समुद्र तल से ऊँचाई” हाई एलटी प्रशिक्षण का अर्थ है, खिलाड़ियों की गामक क्षमता बढ़ाने के लिए प्रशिक्षण व अभ्यास समुद्र तल से ऊँचे स्थान पर करवाई जाए।",
+   "term": "Extreme altitude above sea level",
+   "text": "Meaning \"height above sea level\". High altitude training means training and practicing athletes to increase their motor capacities at locations high above sea level.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "समुद्र तल सेसे ऊँचाई प्रशिक्षण विधि",
+   "text": "Altitude training method",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रभाव"
+   "text": "Effects"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सकारात्मक",
-    "1. लाल रक्त कणिकाओं के हारमोंस को संख्या बढ़ाना",
-    "2. लाल रक्त कणिकाओं का बढ़ाना",
-    "3. लाल रक्त कणिकाओं के आकार में बढ़ोतरी",
-    "4. VO₂max का बढ़ाना",
-    "5. फेफड़ों के आकार का बढ़ाना",
-    "6. थकान को दूसर भगाना",
-    "7. फेफड़ों के आयतन का बढ़ाना",
-    "2. नकारात्मक",
-    "1. वातावरण तनाव के कारण शरीर के रोग मुक्त संस्थान पर नकारात्मक प्रभाव",
-    "2. तनाव हार्मोन्‍्स (कोरटीसोल) का बढ़ाना",
-    "3. मांसपेशीय का कम होने उपपाचक क्रिया के कारण"
+    "1. Positive",
+    "1. Increasing red blood cell count / hormone numbers",
+    "2. Increase in red blood cells",
+    "3. Increase in the size of red blood cells",
+    "4. Increase in VO₂ max",
+    "5. Increase in lung size",
+    "6. Ward off fatigue",
+    "7. Increase in lung volume",
+    "2. Negative",
+    "1. Negative impact on the disease-free immune system of the body due to environmental stress",
+    "2. Increase in stress hormone (cortisol)",
+    "3. Reduction in musculature due to catabolic activity"
    ]
   },
   {
@@ -164,19 +164,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिन्दु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "उद्देश्य"
+     "label": "Objectives"
     },
     {
      "icon": "ic_3",
-     "label": "परिधि प्रशिक्षण "
+     "label": "Circuit training"
     },
     {
      "icon": "ic_4",
-     "label": "परिधि प्रशिक्षण "
+     "label": "Circuit training"
     }
    ]
   }

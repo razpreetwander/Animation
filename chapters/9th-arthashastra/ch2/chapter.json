@@ -1,192 +1,192 @@
 {
- "title": "पाठ 2. संसाधन के रूप में लोग",
- "subtitle": "ARTHASHASTRA · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2. People as Resource",
+ "subtitle": "ECONOMICS · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न: सर्व शिक्षा अभियान क्या है?"
+   "text": "Q. What is Sarva Shiksha Abhiyan?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 2. संसाधन के रूप में लोग",
+   "caption": "Chapter 2. People as Resource",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: यह एक शिक्षा अभियान है जिसने उद्देश्य है कि 2010 तक 6 से १४ वर्ष आयु वर्ग सभी स्कूली बच्चे को प्राथमिक शिक्षा अवश्य प्रदान कि जाए |"
+   "text": "Ans. It is an education campaign aimed at providing elementary education to all children in the age group of 6 to 14 years by 2010."
   },
   {
    "type": "text",
-   "text": "प्रश्न: शिशु मृत्यु दर को कैसे घटाया जा सकता है?"
+   "text": "Q. How can infant mortality rate be reduced?"
   },
   {
    "type": "text",
-   "text": "उत्तर: शिशु मृत्यु दर को घटाया के निम्नलिखित कारण के:-"
+   "text": "Ans. Infant mortality rate can be reduced in the following ways:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) शिशुओं को संक्रमण ऐ रक्षा कि जाते है |",
-    "(2) बच्चे के लिए अच्छे भोजन और पोषण की व्यवस्था की जानी चाहिए |",
-    "(3) माताओं को शिशु पालन में प्रशिक्षित करना चाहिए |"
+    "(1) Protecting children from infection.",
+    "(2) Ensuring good food and nutrition for children.",
+    "(3) Training mothers in child care."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: बेरोजगारी से आप क्या समझाते है?"
+   "text": "Q. What do you understand by unemployment?"
   },
   {
    "type": "text",
-   "text": "उत्तर: बेरोजगारी उस समय विद्यमान कही जाती है जब प्रचलित मजदुर कि दर पर काम करने के इच्छुक लोग रोजगार नही पा सकते |"
+   "text": "Ans. Unemployment is said to exist when people who are willing to work at the going wages cannot find jobs."
   },
   {
    "type": "text",
-   "text": "प्रश्न: आर्थिक और गैर आर्थिक क्रियाओ में क्या अंतर है?"
+   "text": "Q. What is the difference between economic and non-economic activities?"
   },
   {
    "type": "text",
-   "text": "उत्तर: धन या आय कमाने के उद्देश्य से की गई क्रियाएँ कहते है | इसके विपरीत अन्य उदेश्यों जैसे प्यार, सहानुभूति, कर्तव्य, देशप्रमे के लिय कि जाने वाली क्रियाएँ गैर आर्थिक क्रियाएँ कहलाती है |"
+   "text": "Ans. Activities performed with the aim of earning money or income are called economic activities. On the contrary, activities performed for other purposes like love, sympathy, duty, or patriotism are called non-economic activities."
   },
   {
    "type": "text",
-   "text": "प्रश्न: संसाधन के रूप में लोग से आप क्या समझते है?"
+   "text": "Q. What do you understand by 'People as Resource'?"
   },
   {
    "type": "text",
-   "text": "उत्तर: संसाधन के रूप मैं लोग से अभिप्राय देश के कार्यशील लोग है जिनमे निपुणत तथा योग्यता है | संसाधन के रूप में लोग सकल राष्ट्रीय उत्पाद में योगदान देते है | संसाधन के रूप मैं लोग एक बड़ी जनसंख्या का सकरात्मक पक्ष है"
+   "text": "Ans. 'People as Resource' is a way of referring to a country's working people in terms of their existing productive skills and abilities. People as a resource contribute to the Gross National Product. 'People as Resource' is the positive side of a large population"
   },
   {
    "type": "def",
-   "term": "जिसका प्राय",
-   "text": "अवहेलना कि जाती है |",
+   "term": "that is often",
+   "text": "overlooked.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न: शिक्षित बेरोजगारी भारत के लिए एक विशेष समस्या है कैसे?"
+   "text": "Q. How is educated unemployment a peculiar problem of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत में हर वर्ष 5 लाख युवक रोजगार की तलाश में निकलते है जबकि भारत में रोजगार के अवसर निम्न है जिससे प्रतिवर्ष लाखों शिक्षित बेरोजगार की संख्या मैं निरंतर वृद्धि होती चली जा रही है | अंत: शिक्षित बेरोजगार कि संख्या में बेतहासा वृद्धि एक समस्या है |"
+   "text": "Ans. Every year 5 lakh youth in India go out in search of employment, whereas employment opportunities in India are low, due to which the number of educated unemployed is continuously increasing every year. Thus, the rapid rise in the number of educated unemployed is a major problem."
   },
   {
    "type": "text",
-   "text": "प्रश्न: शिक्षित बेरोजगार भारत के लिए समस्या है कैसे?"
+   "text": "Q. How is educated unemployment a problem for India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत में हर वर्ष 5 लाख युवक रोजगार की तलाश में निकलते है, जबकि भारत में रोजगार के अवसर निम्न है जिससे प्रतिवर्ष लाखों शिक्षित बेरोजगारों कि संख्या में निरंतर वृद्धि होती चली जा रही है | अंत: शिक्षित बेरोजगार कि संख्या मैं बेतहासा वृद्धि एक समस्या है |"
+   "text": "Ans. Every year 5 lakh youth in India go out in search of employment, whereas employment opportunities in India are low, due to which the number of educated unemployed is continuously increasing every year. Thus, the rapid rise in the number of educated unemployed is a major problem."
   },
   {
    "type": "text",
-   "text": "प्रश्न: किस पूँजी को आप सबसे अच्छी मानते है?- भूमी, श्रम, भौतिक पूँजी और मानव पूँजी?"
+   "text": "Q. Which capital would you consider the best — land, labour, physical capital, and human capital?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मानव पूँजी सबसे अच्छी पूँजी है क्योंकि यह पूँजी लोगों की भौतिक क्षमता, निपुणता, ज्ञान, आदि जो उसे और अधिक उत्पादन में सहायक करते है. यह पूँजी श्रम, भूमी, भौतिक पूँजी से भी श्रेष्ठ है | इस पूँजी के बिना अन्य पूँजियाँ व्यर्थ है |"
+   "text": "Ans. Human capital is the best capital because it represents the physical capacity, skill, knowledge, etc., of people that help in making them more productive. This capital is superior to labour, land, and physical capital. Without this capital, other capitals are useless."
   },
   {
    "type": "text",
-   "text": "प्रश्न: प्रच्छन्न और मौसमी बेरोजगार में क्या अंतर है?"
+   "text": "Q. What is the difference between disguised unemployment and seasonal unemployment?"
   },
   {
    "type": "text",
-   "text": "उत्तर: प्रच्छन्न बेरोजगार वह बेरोजगार है जहाँ उन्हें काम तो मिलता है परन्तु उन्हें प्रच्छन्न रूप से काम पर रखा जाता है उनकी आवश्यकता न के बरागर होता है | ऐसा प्रायः कषिगत कार्य में होता है | यदि इस व्यक्ति को हटा दिया जाए टो खेती की उत्पादकता मैं कोई कमी नहीं आती | इसके विपरीत मौसमी बेरोजगार तब होता है जब लोग वर्ष के कुछ महीनों में रोजगार प्राप्त नहीं कर पाते | कृषि पर आक्षित लोग प्रायः इस तरह की समस्या से जूझते है | वर्ष में कुछ व्यस्त मौसम होता है जब बुआई कटाई निराई आदि होती है | कुछ विशेष महीनों में कृषि पर आधारित लोगो को काम नहीं मिल पाता | अंतः साल के कुछ महीनो में वे बेकार रहते है | इसे ही मौसमी बेरोजगार कहते है |"
+   "text": "Ans. Disguised unemployment is a situation where people appear to be employed, but they are employed in a disguised manner where their requirement is negligible. This usually happens in agricultural activities. If this person is removed, the productivity of the field will not decline. On the contrary, seasonal unemployment happens when people are not able to find jobs during some months of the year. People dependant upon agriculture usually face such kind of problem. There are certain busy seasons when sowing, harvesting, weeding, and threshing are done. Certain months do not provide much work to the people dependant on agriculture. Thus, they remain unemployed for some months of the year. This is called seasonal unemployment."
   },
   {
    "type": "text",
-   "text": "प्रश्न: आर्थिक और गैर आर्थिक क्रियाओं में क्या अंतर है?"
+   "text": "Q. What is the difference between economic and non-economic activities?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "आर्थिक क्रियाएँ गैर- आर्थिक क्रियाएँ",
+   "text": "Economic Activities | Non-economic Activities",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. धन या आय कमाने के उद्देश्य से कि गई 1. इसके विपरीत अन्य उद्देश्य जैसे- प्यार, सहानुभूति, कर्तव्य, देशप्रमे के क्रियाएँ आर्थिक क्रियाएँ कहलाती है | लिए की जाने वाले क्रियाएँ गैर आर्थिक क्रियाएँ कहलाती है |",
-    "2. यवसाय, नौकर, मजदुर आद | 2. खाना पकाने, भाई बहन क देख भाल करने आद |"
+    "1. Activities performed with the aim of earning money or income are called economic activities. | 1. On the contrary, activities performed for other purposes such as love, sympathy, duty, or patriotism are called non-economic activities.",
+    "2. Business, service, labour, etc. | 2. Cooking food, looking after siblings, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1: 'संसाधन के रूप में लोग' से आप क्या समझते हैं?"
+   "text": "Q1. What do you understand by 'people as a resource'?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: मानव संसाधन भूमि और भौतिक पूँजी जैसे अन्य संसाधनों से कैसे भिन्न है?"
+   "text": "Q2. How is human resource different from other resources like land and physical capital?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: मानव पूँजी निर्माण मैं शिक्षा की क्या भूमिका है?"
+   "text": "Q3. What is the role of education in human capital formation?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 4: मानव पूँजी निर्माण में स्वास्थ्य की क्या भूमिका है?"
+   "text": "Q4. What is the role of health in human capital formation?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 5: किसी व्यक्ति के कामयाब जीवन मैं स्वास्थ्य की क्या भूमिका है?"
+   "text": "Q5. What part does health play in the individual's working life?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 6: प्राथमिक, द्वितीयक और तृतीयक क्षेत्रकों में किस तरह की विभिन्‍न आर्थिक क्रियाएँ संचालित की जाती हैं ?"
+   "text": "Q6. What are the various activities undertaken in the primary, secondary and tertiary sectors?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 7: आर्थिक और गैर- आर्थिक क्रियाओं में क्या अंतर है?"
+   "text": "Q7. What is the difference between economic activities and non-economic activities?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 8: महिलाएँ क्यों निम्न वेतन वाले कार्यों ने नियोजित होती हैं?"
+   "text": "Q8. Why are women employed in low paid work?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 9: बेरोजगारी शब्द की आप कैसे व्याख्या करेंगे?"
+   "text": "Q9. How will you explain the term unemployment?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 10: प्रछनन्‍न और मौसमी बेरोजगारी में क्या अंतर है?"
+   "text": "Q10. What is the difference between disguised unemployment and seasonal unemployment?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 11: शिक्षित बेरोजगारी भारत के लिए एक विशेष समस्या क्यों हैं?"
+   "text": "Q11. Why is educated unemployed, a peculiar problem of India?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 12: आप के विचार से भारत किस क्षेत्रक में रोजगार के सर्वाधिक अवसर सृजित कर सकता है?"
+   "text": "Q12. In which field do you think India can build the maximum employment opportunity?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 13: क्या आप शिक्षा प्रणाली में शिक्षित बेरोजगारों की समस्या दूर करने के लिए कुछ उपाय सुझा सकते हैं?"
+   "text": "Q13. Can you suggest some measures in the education system to mitigate the problem of the educated unemployed?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 14: क्या आप कुछ ऐसे गांवों की कल्पना कर सकते हैं जहाँ पहले रोजगार का कोई अवसर नहीं था, लेकिन बाद मैं बहुतायत में हो गया?"
+   "text": "Q14. Can you imagine some village which initially had no job opportunities but later came up with many?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 15: किस पूँजी को आप सबसे अच्छा मानते हैं - भूमि, श्रम, भौतिक पूँजी और मानव पूँजी? क्यों?"
+   "text": "Q15. Which capital would you consider the best — land, labour, physical capital and human capital? Why?"
   },
   {
    "type": "icons",
@@ -194,19 +194,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_2",
-     "label": "आर्थिक क्रियाएँ"
+     "label": "Economic activities"
     },
     {
      "icon": "ic_3",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_4",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     }
    ]
   }

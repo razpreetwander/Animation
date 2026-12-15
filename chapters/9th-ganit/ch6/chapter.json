@@ -1,31 +1,31 @@
 {
- "title": "पाठ 6. रेखाएँ और कोण",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6. Lines and Angles",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अभ्यास 6.1",
+   "text": "Exercise 6.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. आकृति. 6.13 में, रेखाएँ AB और CD बिंदु O पर प्रतिच्छेद करती हैं | यदि ८#0८AOC + ८ BOE = 70° है"
+   "text": "Q1. In Fig. 6.13, lines AB and CD intersect at O. If ∠AOC + ∠BOE = 70°"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 6. रेखाएँ और कोण",
+   "caption": "Chapter 6. Lines and Angles",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "और ८800BOD = 40° है तो ८80६BOE और प्रतिवर्तीCOE ज्ञात कीजिए |"
+   "text": "and ∠BOD = 40°, find ∠BOE and reflex ∠COE."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -33,7 +33,7 @@
   },
   {
    "type": "text",
-   "text": "∠AOC = ∠BOD (शीर्षभिमुख कोण)"
+   "text": "∠AOC = ∠BOD (Vertically opposite angles)"
   },
   {
    "type": "text",
@@ -41,7 +41,7 @@
   },
   {
    "type": "text",
-   "text": "∠AOC + ∠ BOE = 70° (दिया है)"
+   "text": "∠AOC + ∠BOE = 70° (Given)"
   },
   {
    "type": "text",
@@ -53,11 +53,11 @@
   },
   {
    "type": "text",
-   "text": "∠BOE = 30° चूँकि, AOB एक सरल रेखा है |"
+   "text": "∠BOE = 30° Since AOB is a straight line,"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠AOC + ∠COE +∠BOE = 180° (रैखिक युग्म)"
+   "text": "therefore, ∠AOC + ∠COE + ∠BOE = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -73,7 +73,7 @@
   },
   {
    "type": "text",
-   "text": "प्रतिवर्ती ∠COE = 360 - 110°"
+   "text": "Reflex ∠COE = 360° - 110°"
   },
   {
    "type": "text",
@@ -81,27 +81,27 @@
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 6.14 में, रेखाएँ XY और MN बिंदु O पर प्रतिच्छेद करती हैं | यदि.POY = 90° और a: b = 2: 3 है तो c ज्ञात कीजिए |"
+   "text": "Q2. In Fig. 6.14, lines XY and MN intersect at O. If ∠POY = 90° and a : b = 2 : 3, find c."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "∠POY=90° (दिया है)"
+   "text": "∠POY = 90° (Given)"
   },
   {
    "type": "text",
-   "text": "माना ∠a और ∠b = 2x और 3x है |"
+   "text": "Let ∠a and ∠b be 2x and 3x."
   },
   {
    "type": "text",
-   "text": "चूँकि, XOY एक सरल रेखा है |"
+   "text": "Since XOY is a straight line,"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠a + ∠b + ∠POY = 180° (रैखिक युग्म)"
+   "text": "therefore, ∠a + ∠b + ∠POY = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -125,7 +125,7 @@
   },
   {
    "type": "text",
-   "text": "अब, ∠a = 2 x 18°"
+   "text": "Now, ∠a = 2 × 18°"
   },
   {
    "type": "text",
@@ -137,11 +137,11 @@
   },
   {
    "type": "text",
-   "text": "= 54° यहाँ, MON भी एक सरल रेखा है |"
+   "text": "= 54° Here, MON is also a straight line."
   },
   {
    "type": "text",
-   "text": "∠b + ∠c = 180°( 80%(रैखिक युग्म)"
+   "text": "∠b + ∠c = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -157,36 +157,36 @@
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.15 में, ८490२PQR = ~PRQ है, सिद्ध कीजिए किPQS = «कराPRT है |"
+   "text": "Q3. In Fig. 6.15, ∠PQR = ∠PRQ, then prove that ∠PQS = ∠PRT."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "∠PQR = ∠PRQ िै",
+   "term": "Given",
+   "text": "∠PQR = ∠PRQ",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "∠PQS = ∠PRT",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∠PQS + ∠PQR = 180°.................. (1) रैखिक gH"
+   "text": "∠PQS + ∠PQR = 180°. (1) Linear pair"
   },
   {
    "type": "text",
-   "text": "∠PRT + ∠PRQ = 180°.................. (2) रैखिक gH समीकरण (1) तथा (2) से"
+   "text": "∠PRT + ∠PRQ = 180°. (2) Linear pair From equations (1) and (2),"
   },
   {
    "type": "text",
@@ -194,76 +194,76 @@
   },
   {
    "type": "text",
-   "text": "Or, ∠PQS + ∠PQR = ∠PRT + ∠PQR (∠PQR = ∠PRQ दिया है)"
+   "text": "Or, ∠PQS + ∠PQR = ∠PRT + ∠PQR (∠PQR = ∠PRQ is given)"
   },
   {
    "type": "text",
-   "text": "Or, ∠PQS = ∠PRT सिद्ध हुआ |"
+   "text": "Or, ∠PQS = ∠PRT. Proved."
   },
   {
    "type": "text",
-   "text": "Q4. आकृति 6.16 में, यदि x + y = w + y है, तो सिद्ध कीजिए कि AOB एक सरल रेखा है|"
+   "text": "Q4. In Fig. 6.16, if x + y = w + z, then prove that AOB is a line."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
+   "term": "Given",
    "text": "x + y = w + z",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "AOB एक सरल रेखा है |",
+   "term": "To prove",
+   "text": "AOB is a straight line.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "x + y + w + z = 360०",
+   "term": "Proof",
+   "text": "x + y + w + z = 360°",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अथवा x + y + x + y = 360०"
+   "text": "or x + y + x + y = 360°"
   },
   {
    "type": "text",
-   "text": "⇒ 2x + 2y = 360०"
+   "text": "⇒ 2x + 2y = 360°"
   },
   {
    "type": "text",
-   "text": "⇒ 2(x + y) = 360०"
+   "text": "⇒ 2(x + y) = 360°"
   },
   {
    "type": "text",
-   "text": "⇒ x + y = 180० (रैखिक gm) जब कोई Td दो कोणों का योग 180० होता है तो रेखा सीधी एवं सरल होती है |"
+   "text": "⇒ x + y = 180° (Linear pair) When the sum of two adjacent angles is 180°, the line is a straight line."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AOB एक सरल रेखा है | Proved िेैिो औे ी",
+   "term": "Therefore,",
+   "text": "AOB is a straight line. Proved.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q5. आकृति 6.17 में, POQ एक रेखा है | किरण OR रेखा PQ पर लम्ब है | किरणों OP और OR के बीच में OS"
+   "text": "Q5. In Fig. 6.17, POQ is a line. Ray OR is perpendicular to line PQ. OS between rays OP and OR"
   },
   {
    "type": "heading",
-   "text": "एक अन्य किरण है | सिद्ध कीजिए",
+   "text": "is another ray. Prove that",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "दिया है: POQ एक रेखा है और OR ⊥ PQ तथा OS ∠POR के बीच एक किरण है",
+   "text": "Given: POQ is a line and OR ⊥ PQ, and OS is a ray between ∠POR",
    "color": "red"
   },
   {
@@ -272,38 +272,38 @@
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "∠ROQ = 90० ( दिया है )",
+   "term": "Proof",
+   "text": "∠ROQ = 90° (Given)",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अब, ∠POR + ∠ROQ = 180०.... Xfa% युग्म"
+   "text": "Now, ∠POR + ∠ROQ = 180°. Linear pair"
   },
   {
    "type": "text",
-   "text": "या ∠POR + 90० = 180०"
+   "text": "or ∠POR + 90° = 180°"
   },
   {
    "type": "text",
-   "text": "या ∠POR = 180० - 90०"
+   "text": "or ∠POR = 180° - 90°"
   },
   {
    "type": "text",
-   "text": "या ∠POR = 90०"
+   "text": "or ∠POR = 90°"
   },
   {
    "type": "text",
-   "text": "∠ROS = ∠POR - ∠POS............... (1) और"
+   "text": "∠ROS = ∠POR - ∠POS. (1) and"
   },
   {
    "type": "text",
-   "text": "∠ROS = ∠QOS - ∠ROQ............... (2) समीकरण (1) तथा (2) को जोड़ने पर"
+   "text": "∠ROS = ∠QOS - ∠ROQ. (2) Adding equations (1) and (2),"
   },
   {
    "type": "text",
@@ -311,36 +311,36 @@
   },
   {
    "type": "text",
-   "text": "अथवा 2∠ROS = ∠QOS - 90० + 90० - ∠POS"
+   "text": "or 2∠ROS = ∠QOS - 90° + 90° - ∠POS"
   },
   {
    "type": "text",
-   "text": "अथवा 2∠ROS = ∠QOS - ∠POS Proved"
+   "text": "or 2∠ROS = ∠QOS - ∠POS. Proved."
   },
   {
    "type": "text",
-   "text": "Q6. यह दिया है कि ८ XYZ = 64° है और XY को बिंदु P तक बढाया गया है | दी हुई सुचना से एक आकृति खींचिए | यदि किरण YQ, ८ ZYP को समद्धविभाजित करती है, तो ८ XYQ और प्रतिवर्ती ८ QYP के मान ज्ञात कीजिए |"
+   "text": "Q6. It is given that ∠XYZ = 64° and XY is produced to point P. Draw a figure from the given information. If ray YQ bisects ∠ZYP, find ∠XYQ and reflex ∠QYP."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "∠ XYZ = 64° ोिीै YQ, ∠ ZYP को समद्धविभाजित करती है; इसलिए"
+   "text": "∠XYZ = 64°. YQ bisects ∠ZYP; therefore,"
   },
   {
    "type": "text",
-   "text": "∠ QYP = ∠ ZYQ............ (1) XY को बिंदु P तक बढाया गया है |"
+   "text": "∠QYP = ∠ZYQ. (1) XY is produced to point P."
   },
   {
    "type": "text",
-   "text": "∴ XYP एक सरल रेखा है |"
+   "text": "∴ XYP is a straight line."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠ XYZ + ∠ QYP + ∠ ZYQ = 180° (रैखिक gm)",
+   "term": "Therefore,",
+   "text": "∠XYZ + ∠QYP + ∠ZYQ = 180° (Linear pair)",
    "color": "orange"
   },
   {
@@ -377,28 +377,28 @@
   },
   {
    "type": "text",
-   "text": "प्रतिवर्ती ∠ QYP = 360° - 58° = 302°"
+   "text": "Reflex ∠QYP = 360° - 58° = 302°"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 6.2",
+   "text": "Exercise 6.2",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ि औे ीि औ िै"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q1. आकृति 6.28 में, x और y के मान ज्ञात कीजिए और फिर दर्शाइए कि AB || CD है।"
+   "text": "Q1. In Fig. 6.28, find the values of x and y and then show that AB || CD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "x + 50° = 180° (रैखिक gm)"
+   "text": "x + 50° = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -406,42 +406,42 @@
   },
   {
    "type": "text",
-   "text": "⇒ x = 130° y = 130° x = y = 130° (एकांतर कोण गुणधर्म से ) AB || CD"
+   "text": "⇒ x = 130°, y = 130°, x = y = 130° (By alternate interior angles property) AB || CD"
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 6.29 में, यदि AB || CD, CD || EF और y: z = 3: 7 है, तो x का मान ज्ञात कीजिए |"
+   "text": "Q2. In Fig. 6.29, if AB || CD, CD || EF and y : z = 3 : 7, find x."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "AB || CD........ (1) दियाहै; है; CD || EF......... (2) दियाहै; है; समीकरण (1) तथा (2) से हम पाते है कि AB || EF..........(3)"
+   "text": "AB || CD. (1) Given; CD || EF. (2) Given; From equations (1) and (2), we get AB || EF.(3)"
   },
   {
    "type": "text",
-   "text": "∴ x = z........ (4) एकांतर कोण"
+   "text": "∴ x = z. (4) Alternate interior angles"
   },
   {
    "type": "text",
-   "text": "अब, y = 3k तथा z = 7k माना"
+   "text": "Now, let y = 3k and z = 7k"
   },
   {
    "type": "heading",
-   "text": "AB || CD दिया है;",
+   "text": "AB || CD is given;",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "∴ x + y = 180° (एक ही ओर के अंत",
-   "text": "कोणों का योग )",
+   "term": "∴ x + y = 180° (Sum of interior",
+   "text": "angles on the same side)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अथवा z + y = 180°"
+   "text": "or z + y = 180°"
   },
   {
    "type": "text",
@@ -457,27 +457,27 @@
   },
   {
    "type": "text",
-   "text": "चूँकि x = z समी० (4) से"
+   "text": "Since x = z from Eq. (4)"
   },
   {
    "type": "text",
-   "text": "∴ x = 7k = 7 × 18° = 126° उत्तर"
+   "text": "∴ x = 7k = 7 × 18° = 126° Answer"
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.30 में, यदि AB || CD, EF। CD और ८ GED = 126° है,तो ८ AGE, ८७६GEF और 2 FGE ज्ञात कीजिए |"
+   "text": "Q3. In Fig. 6.30, if AB || CD, EF ⊥ CD and ∠GED = 126°, find ∠AGE, ∠GEF and ∠FGE."
   },
   {
    "type": "text",
-   "text": "हल: ∠GED = 126° AB || CD दिया है |"
+   "text": "Solution: ∠GED = 126°, AB || CD is given."
   },
   {
    "type": "text",
-   "text": "∴ ∠AGE = ∠GED (एकांतर कोण)"
+   "text": "∴ ∠AGE = ∠GED (Alternate interior angles)"
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "∠AGE = 126°",
    "color": "green"
   },
@@ -503,11 +503,11 @@
   },
   {
    "type": "text",
-   "text": "∠GEF = 36° अब,"
+   "text": "∠GEF = 36°. Now,"
   },
   {
    "type": "text",
-   "text": "∠AGE + ∠FGE = 180° ( रैखिक युग्म )"
+   "text": "∠AGE + ∠FGE = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -523,54 +523,54 @@
   },
   {
    "type": "text",
-   "text": "∠AGE = 126°, ∠GEF = 36° और ∠FGE = 54°"
+   "text": "∠AGE = 126°, ∠GEF = 36° and ∠FGE = 54°"
   },
   {
    "type": "text",
-   "text": "Q4.आकृति 6.31 में, यदिPQ || ST, ८ PQR = 110° और ८ RST = 130° है, तोQRS ज्ञात कीजिए |"
+   "text": "Q4. In Fig. 6.31, if PQ || ST, ∠PQR = 110° and ∠RST = 130°, find ∠QRS."
   },
   {
    "type": "def",
-   "term": "[संकेत",
-   "text": "बिंदु R से होकर ST के समांतर एक रेखा खिचिए |",
+   "term": "[Hint:",
+   "text": "Draw a line parallel to ST through point R.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "बिंदु R से होकर XY || ST खिंचा |",
+   "term": "Construction",
+   "text": "Drew XY || ST through point R.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "PQ || ST.............. (1) दिया है |"
+   "text": "PQ || ST. (1) Given."
   },
   {
    "type": "heading",
-   "text": "XY || ST.................(2) रचना से",
+   "text": "XY || ST.(2) By construction",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "समी० (1) तथा (2) से",
+   "text": "From Eqs. (1) and (2),",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "PQ || XY................. (3)"
+   "text": "PQ || XY. (3)"
   },
   {
    "type": "heading",
-   "text": "XY || ST रचना से",
+   "text": "XY || ST by construction",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "∠RST + ∠SRY = 180° (एक ही ओर के अंत:कोणों का योग )",
+   "text": "∠RST + ∠SRY = 180° (Sum of interior angles on the same side of the transversal)",
    "color": "blue"
   },
   {
@@ -587,12 +587,12 @@
   },
   {
    "type": "heading",
-   "text": "PQ || XY................. (3) से",
+   "text": "From PQ || XY. (3)",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∴ ∠PQR = ∠QRY (एकांतर कोण)"
+   "text": "∴ ∠PQR = ∠QRY (Alternate interior angles)"
   },
   {
    "type": "text",
@@ -612,97 +612,97 @@
   },
   {
    "type": "text",
-   "text": "Q5 आकृति6.32 में, यदि AB || CD, ८ APQ = 50° और «८ PRD = 127° है,तो x और Y ज्ञात कीजिए |"
+   "text": "Q5. In Fig. 6.32, if AB || CD, ∠APQ = 50° and ∠PRD = 127°, find x and y."
   },
   {
    "type": "text",
-   "text": "हल: ∠ APQ = 50° और ∠ PRD = 127° AB || CD दिया है |"
+   "text": "Solution: ∠APQ = 50° and ∠PRD = 127°, AB || CD is given."
   },
   {
    "type": "text",
-   "text": "∴ ∠APQ = ∠PQR ( एकांतर कोण )"
+   "text": "∴ ∠APQ = ∠PQR (Alternate interior angles)"
   },
   {
    "type": "text",
-   "text": "या x = 50°"
+   "text": "or x = 50°"
   },
   {
    "type": "def",
-   "term": "पुन",
-   "text": "∠APR = ∠PRD ( एकांतर कोण )",
+   "term": "Again,",
+   "text": "∠APR = ∠PRD (Alternate interior angles)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "या y + 50° = 127°"
+   "text": "or y + 50° = 127°"
   },
   {
    "type": "text",
-   "text": "या y = 127° - 50°"
+   "text": "or y = 127° - 50°"
   },
   {
    "type": "text",
-   "text": "या y = 77° x = 50° और y = 77°"
+   "text": "or y = 77°, x = 50° and y = 77°"
   },
   {
    "type": "text",
-   "text": "Q6.आकृति6.33 में,PQ और RS दो है जो एक दूसरे के सामान्तर रखे गए है | या आपतन किरण (incident ray )AB, दपण PQ से B पर टकराती है और प्रवार्तित किरण (reflected ray ) पथ BC पर टकराती है तथा पुनः CDके अनुदिश प्रवार्तित हो जाती है | सिद्ध कीजिए कि AB||CD है |"
+   "text": "Q6. In Fig. 6.33, PQ and RS are two mirrors placed parallel to each other. An incident ray AB strikes the mirror PQ at B, the reflected ray moves along the path BC and strikes the mirror RS at C and again reflects back along CD. Prove that AB || CD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "िै औ ोैि"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "किया है",
-   "text": "PQ || RS और AB एक आपतन कोण है, CD एक परावर्तित किरण है |",
+   "term": "Given",
+   "text": "PQ || RS and AB is an incident ray, CD is a reflected ray.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: AB || CD"
+   "text": "To prove: AB || CD"
   },
   {
    "type": "heading",
-   "text": "रचना",
+   "text": "Construction",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "BM ⊥ PQ और CN ⊥ RS खिंचा |"
+   "text": "Drew BM ⊥ PQ and CN ⊥ RS."
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "BM ⊥ PQ and CN ⊥ RS ∴ BM || CM और BC एक तिर्यक रेखा है |"
+   "text": "BM ⊥ PQ and CN ⊥ RS, ∴ BM || CN and BC is a transversal."
   },
   {
    "type": "text",
-   "text": "∴ ∠2 = ∠ 3............ (1) (एकांतर अंत:कोण ) जबकि हम जानते है कि -"
+   "text": "∴ ∠2 = ∠3. (1) (Alternate interior angles) While we know that -"
   },
   {
    "type": "text",
-   "text": "आपतन कोण = परावर्तन कोण, जहाँ BM और CN अभिलंब हैं |"
+   "text": "Angle of incidence = Angle of reflection, where BM and CN are normals."
   },
   {
    "type": "text",
-   "text": "∴ ∠1 = ∠ 2.............. (2) इसीप्रकार,"
+   "text": "∴ ∠1 = ∠2. (2) Similarly,"
   },
   {
    "type": "text",
-   "text": "∴ ∠3 = ∠ 4.............. (3) JHto(l)(1) (2) और (3) से हम पाते है |"
+   "text": "∴ ∠3 = ∠4. (3) From Eqs. (1), (2) and (3), we get"
   },
   {
    "type": "text",
-   "text": "∠1 = ∠ 4................ (4) समी० (1) तथा (4) को जोड़ने पर"
+   "text": "∠1 = ∠4. (4) Adding Eqs. (1) and (4),"
   },
   {
    "type": "text",
@@ -710,30 +710,30 @@
   },
   {
    "type": "def",
-   "term": "∠ABC = ∠ BCD (एकांतर अत",
-   "text": "कोण) इसलिए, AB || CD Proved",
+   "term": "∠ABC = ∠BCD (Alternate interior",
+   "text": "angles) Therefore, AB || CD. Proved.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 6.3",
+   "text": "Exercise 6.3",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. आकृति 6.39 में, Δ PQR की भुजाओं QP और RQ को क्रमश: बिदुओं S और T तक बढाया गया है |"
+   "text": "Q1. In Fig. 6.39, sides QP and RQ of ΔPQR are produced to points S and T respectively."
   },
   {
    "type": "text",
-   "text": "यदिSPR = 135° है और 2 PQT = 110° है, तो ∠ PRQ ज्ञात कीजिए |"
+   "text": "If ∠SPR = 135° and ∠PQT = 110°, find ∠PRQ."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "∠QPR + ∠SPR = 180° (Xf&® युग्म )"
+   "text": "∠QPR + ∠SPR = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -745,11 +745,11 @@
   },
   {
    "type": "text",
-   "text": "⇒ ∠QPR = 45° इसीप्रकार,"
+   "text": "⇒ ∠QPR = 45° Similarly,"
   },
   {
    "type": "text",
-   "text": "∠PQR + ∠TQP = 180° (&% युग्म )"
+   "text": "∠PQR + ∠TQP = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -761,7 +761,7 @@
   },
   {
    "type": "text",
-   "text": "⇒ ∠PQR = 70° अब त्रिभुज PQR में,"
+   "text": "⇒ ∠PQR = 70° Now in triangle PQR,"
   },
   {
    "type": "text",
@@ -785,39 +785,39 @@
   },
   {
    "type": "text",
-   "text": "Q2. आकृत 6.40 में, 2 X = 62° और XYZ = 54° है | यदि YO और ZO क्रमश: Δ XYZ के ८ XYZ और ८ XZY के समद्विभाजक है, तो 2 OZY और «८ YOZ ज्ञात कीजिए |"
+   "text": "Q2. In Fig. 6.40, ∠X = 62°, ∠XYZ = 54°. If YO and ZO are the bisectors of ∠XYZ and ∠XZY respectively of ΔXYZ, find ∠OZY and ∠YOZ."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.41 6.44में, यदि AB || DE, ८ BAC = 35° और ८ CDE = 53° है तो ८ DCE ज्ञात कीजिए |"
+   "text": "Q3. In Fig. 6.41, if AB || DE, ∠BAC = 35° and ∠CDE = 53°, find ∠DCE."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q4. आकृति, 6.42 में, यदि रेखाएँ PQ और RS बिंदु T पर इस प्रकार"
+   "text": "Q4. In Fig. 6.42, if lines PQ and RS intersect at point T, such"
   },
   {
    "type": "text",
-   "text": "प्रतिच्छेद करती है किPRT = 40°, ८ RPT = 95° और ८ TSQ = 75° है तो ८ SQT ज्ञात कीजिए |"
+   "text": "that ∠PRT = 40°, ∠RPT = 95° and ∠TSQ = 75°, find ∠SQT."
   },
   {
    "type": "text",
-   "text": "Q5. आकृति 6.43 में यदि PQ L PS, PQ || SR, ८ SQR = 28° और ८ QRT = 65° है तो x और y के मान ज्ञात कीजिए |"
+   "text": "Q5. In Fig. 6.43, if PQ ⊥ PS, PQ || SR, ∠SQR = 28° and ∠QRT = 65°, then find the values of x and y."
   },
   {
    "type": "text",
-   "text": "Q6. आकृति 6.44 में, Δ PQR कि भुजा QR को बिंदु S तक बढाया गया है | यदि 2PQR और"
+   "text": "Q6. In Fig. 6.44, the side QR of ΔPQR is produced to a point S. If the bisectors of ∠PQR and"
   },
   {
    "type": "text",
-   "text": "८ PRS के समद्विभाजक बिंदु T पर मिलते है, तो सिद्ध कीजिए कि ८ QTR = ½ ८ QPR है |"
+   "text": "∠PRS meet at point T, then prove that ∠QTR = ½ ∠QPR."
   },
   {
    "type": "icons",
@@ -825,19 +825,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अभ्यास 6.1"
+     "label": "Exercise 6.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रमाण"
+     "label": "Proof"
     },
     {
      "icon": "ic_3",
-     "label": "एक अन्य किरण है"
+     "label": "is another ray"
     },
     {
      "icon": "ic_4",
-     "label": "दिया है: POQ एक"
+     "label": "Given: POQ is a"
     }
    ]
   }

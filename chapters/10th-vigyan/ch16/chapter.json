@@ -1,294 +1,294 @@
 {
- "title": "प्राकृतिक संसाधन प्रबंधन",
+ "title": "Management of Natural Resources",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 16 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "प्राकृतिक संसाधन—वे संसाधन जो हमें प्रकृति ने दिए हैं और जीवों के द्वारा इस्तेमाल किए जाते हैं। जैसे मिट्टी, वायु, जल, कोयला, पेट्रोलियम, वन्य जीवन, वन।"
+   "text": "Natural resources—Those resources that nature has given us and are used by living beings. Such as soil, air, water, coal, petroleum, wildlife, forests."
   },
   {
    "type": "heading",
-   "text": "प्राकृतिक संसाधन के प्रकार",
+   "text": "Types of Natural Resources",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "प्राकृतिक संसाधन प्रबंधन",
+   "caption": "Management of Natural Resources",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "समाप्य संसाधन असमाप्य संसाधन ये बहुत सीमित मात्र में पाए जाते हैं ये असीमित मात्र में पाए जाते हैं व समाप्त और समाप्त हो सकते हैं। नहीं होंगे।"
+   "text": "Exhaustible resources: These are found in very limited quantities and can be exhausted. Inexhaustible resources: These are found in unlimited quantities and will not be exhausted."
   },
   {
    "type": "text",
-   "text": "उदाहरण—कोयला, पेट्रोलियम।"
+   "text": "Examples—Coal, petroleum."
   },
   {
    "type": "text",
-   "text": "उदाहरण—वायु।"
+   "text": "Example—Air."
   },
   {
    "type": "text",
-   "text": "प्राकृतिक संसाधन प्रबंधन—प्राकृतिक संसाधनों को बचाए रखने के लिए इनके प्रबंधन की आवश्यकता होती है ताकि यह अगली कई पीढ़ियों तक उपलब्ध हो सके और संसाधनों का शोषण न हो। पर्यावरण को बचाने के लिए राष्ट्रीय तथा अन्तर्राष्ट्रीय अधिनियम हैं। गंगा कार्य परियोजना—यह कार्ययोजना करोड़ों रूपयों का एक प्रोजेक्ट है। इसे सन् 1985 में गंगा स्तर सुधारने के लिए बनाया गया।"
+   "text": "Management of Natural Resources—Management of natural resources is needed to preserve them so that they remain available for several future generations and resources are not exploited. There are national and international laws to protect the environment. Ganga Action Plan—This action plan is a multi-crore project. It was started in 1985 to improve the water quality of the Ganga."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जल की गुणवत्ता या प्रदूषण मापन हेतु कुछ कारक हैं—",
-    "(1) जल का PH जो आसानी से सार्व सूचक की मदद से मापा जा सकता है।",
-    "(2) जल में कोलिफार्म जीवाणु (जो मानव की आंत्र में पाया जाता है) की उपस्थिति जल का संदूषित होना दिखाता है।"
+    "Some factors to measure water quality or pollution are—",
+    "(1) pH of water, which can easily be measured with the help of a universal indicator.",
+    "(2) Presence of coliform bacteria (which are found in human intestines) in water indicates contamination of water."
    ]
   },
   {
    "type": "heading",
-   "text": "पुनः चक्रण",
+   "text": "Recycling",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "कूड़े से पुनः चक्रण हो जाने वाले पदाथों (प्लास्टिक, काँच, धातु) को अलग करके आवश्यकता की वस्तुएँ बनाना।"
+   "text": "Separating recyclable materials (plastic, glass, metal) from garbage to make items of need."
   },
   {
    "type": "heading",
-   "text": "पुनः उपयोग",
+   "text": "Reuse",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "चीजों को फेंकने के बदले उनका बार-बार इस्तेमाल करें।"
+   "text": "Use things again and again instead of throwing them away."
   },
   {
    "type": "heading",
-   "text": "पर्यावरण को बचाने के लिए तीन प्रकार के R",
+   "text": "Three types of R to save the environment",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "3R कम उपयोग"
+   "text": "3R: Reduce"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) जब आवश्यकता न हो तब पंखे और बल्ब का स्विच बंद करना।",
-    "(2) टपकते नल को ठीक करना",
-    "(3) आहार/भोजन को न फेंकना।",
-    "पुनः इस्तेमाल/उपयोग, पुनः चक्रण से बेहतर है क्योंकि इसमें ऊर्जा की बचत होती है।",
-    "हमें संसाधनों के प्रबंधन की आवश्यकता है क्योंकि—",
-    "(1) ये बहुत ही सीमित हैं।",
-    "(2) स्वास्थ्य सेवाओं में सुधार के कारण जनसंख्या में वृद्धि हो रही है और इसके कारण सभी संसाधनों की मांग में भी वृद्धि हो रही है। संपोषित विकास—संपोषित विकास की संकल्पना मनुष्य की वर्तमान आवश्यकताओं की पूर्ति और विकास के साथ-साथ भावी संतति के लिए संसाधनों का संरक्षण भी करती है।",
-    "प्राकृतिक संसाधनों की व्यवस्था करते समय ध्यान देना होगा—",
-    "(1) दीर्घकालिक दृष्टिकोण—ये प्राकृतिक संसाधन भावी पीढ़ियों तक उपलब्ध हो सके।",
-    "(2) इनका वितरण सभी समूहों में समान रूप से हो, न कि कुछ प्रभावशाली लोगों को ही इसका लाभ हो।",
-    "(3) अपशिष्टों के सुरक्षित निपटान का भी प्रबन्ध होना चाहिए।"
+    "(1) Switching off the fan and bulb when not needed.",
+    "(2) Repairing leaking taps.",
+    "(3) Not throwing away food.",
+    "Reuse is better than recycling because it saves energy.",
+    "We need to manage resources because—",
+    "(1) They are very limited.",
+    "(2) Due to improvement in health services, population is increasing and because of this, the demand for all resources is also increasing. Sustainable development—The concept of sustainable development satisfies the current needs and development of humans while conserving resources for future generations.",
+    "While managing natural resources, attention has to be paid to—",
+    "(1) Long-term perspective—so that these natural resources can remain available for future generations.",
+    "(2) Their distribution should be equal among all groups, rather than only a few influential people benefiting from them.",
+    "(3) Arrangement for safe disposal of wastes should also be made."
    ]
   },
   {
    "type": "heading",
-   "text": "वन एवं वन्य जीवन संरक्षण",
+   "text": "Forest and Wildlife Conservation",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "वन, जैव विविधता के तप्त स्थल हैं। जैव विविधता को संरक्षित रखना प्राकृतिक संरक्षण के प्रमुख उद्देश्यों में से एक है क्योंकि विविधता के नष्ट होने से पारिस्थितिक स्थायित्व (ecological balance) नष्ट हो सकता है। जैव विविधता—जैव विविधता किसी एक क्षेत्र में पाई जाने वाली विविध स्पीशीज की संख्या है जैसे पुष्पी पादप, पक्षी, कीट, सरीसृप, जीवाणु आदि।"
+   "text": "Forests are biodiversity hotspots. Conserving biodiversity is one of the primary objectives of nature conservation because loss of diversity can destroy ecological stability. Biodiversity—Biodiversity is the number of different species found in an area, such as flowering plants, birds, insects, reptiles, bacteria, etc."
   },
   {
    "type": "heading",
-   "text": "सरकारी वन विभाग",
+   "text": "Government Forest Department",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "सरकार जिसके पास वनों का स्वामित्व हैं तथा वनों को नियंत्रित करते हैं।"
+   "text": "The government, which owns the forests and controls the forests."
   },
   {
    "type": "heading",
-   "text": "उद्योगपति",
+   "text": "Industrialists",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "जो वनों से प्राप्त उत्पादों का उपयोग करते हैं।"
+   "text": "Who use the products obtained from forests."
   },
   {
    "type": "heading",
-   "text": "वन्य जीवन व प्रकृति प्रेमी",
+   "text": "Wildlife and nature enthusiasts",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जो प्रकृति को बचाना चाहते हैं। तप्त स्थल—ऐसा क्षेत्र जहाँ अनेक प्रकार की संपदा पाई जाती है। दावेदार—ऐसे लोग जिनका जीवन, कार्य किसी चीज पर निर्भर हो, वे उसके दावेदार होते हैं।"
+   "text": "Who want to save nature. Hotspot—An area where many types of biological wealth are found. Stakeholders—People whose life or work depends on something are its stakeholders."
   },
   {
    "type": "heading",
-   "text": "दावेदार (वनों पर उनकी निर्भरता)",
+   "text": "Stakeholders (Their dependence on forests)",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "स्थानीय लोग अपनी आवश्यकता के लिए वनों पर आश्रित कुछ ऐसे उदाहरण जहाँ निवासियों ने वन संरक्षण में मुख्य भूमिका निभाई है।"
+   "text": "Local people depend on forests for their needs. Some examples where residents have played a major role in forest conservation:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) खेजरी वृक्ष—अमृता देवी विश्नोई ने 1731 में राजस्थान के जोधपुर के एक गाँव में खेजरी वृक्षों को बचाने के लिए 363 लोगों के साथ अपने आप को बलिदान कर दिया था। भारत सरकार ने जीव संरक्षण के लिए अमृता देवी विश्नोई राष्ट्रीय पुरस्कार की घोषणा की जो उनकी स्मृति में दिया जाता है।",
-    "(2) चिपको आंदोलन—यह आंदोलन गढ़वाल के ‘रेनी’ नाम के गाँव में हुआ था। वहाँ की महिलाएँ उसी समय वन पहुँच गइं जब ठेकेदार के आदमी वृक्ष काटने लगे थे। महिलाएँ पेड़ों से चिपक कर खड़ी हो गइं और ठेकेदार के आदमियों को वृक्ष काटने से रोक लिया। यह आंदोलन तीव्रता से बहुत से समुदायों में फैल गया और सरकार को वन संसाधनों के उपयोग के लिए प्राथमिकता निश्चित करने पर पुनः विचार करने पर मजबूर कर दिया।",
-    "(3) पश्चिम बंगाल के वन विभाग ने क्षयित हुए साल के वृक्षों को अराबाड़ी वन क्षेत्र में नया जीवन दिया।"
+    "(1) Khejri trees—Amrita Devi Bishnoi sacrificed herself along with 363 people in 1731 to save khejri trees in a village in Jodhpur, Rajasthan. The Government of India announced the Amrita Devi Bishnoi National Award for Wildlife Conservation, which is given in her memory.",
+    "(2) Chipko Movement—This movement took place in a village named 'Reni' in Garhwal. The women there reached the forest at the very moment the contractor's men began cutting the trees. The women stood hugging the trees and stopped the contractor's men from cutting them. This movement spread rapidly among many communities and forced the government to reconsider fixing priorities for the use of forest resources.",
+    "(3) The Forest Department of West Bengal revived the degraded sal trees in the Arabari forest area."
    ]
   },
   {
    "type": "heading",
-   "text": "सभी के लिए जल",
+   "text": "Water for All",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जल पृथ्वी पर पाए जाने वाले सभी जीवों की मूलभूत आवश्यकता है।",
-    "वर्षा हमारे लिए जल का एक महत्वपूर्ण स्रोत है।",
-    "भारत के कई क्षेत्रें में बाँध, तालाब और नहरें सिंचाई के लिए उपयोग किए जाते हैं। बांध—बांध में जल संग्रहण काफी मात्र में किया जाता है जिसका उपयोग सिंचाई में ही नहीं बल्कि विद्युत उत्पादन में भी किया जाता है।"
+    "Water is a basic necessity for all living beings found on Earth.",
+    "Rain is an important source of water for us.",
+    "In many regions of India, dams, ponds and canals are used for irrigation. Dam—A large amount of water is stored in a dam, which is used not only for irrigation but also for generating electricity."
    ]
   },
   {
    "type": "text",
-   "text": "कई बड़ी नदियों के जल प्रवाह को नियंत्रित करने के लिए बांध बनाए गए हैं; जैसे—"
+   "text": "Dams have been constructed to control the flow of water of many large rivers; such as—"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) टेहरी बांध—नदी भगीरथी (गंगा)",
-    "(b) सरदार सरोवर बांध—नर्मदा नदी",
-    "(c) भाखड़ा नांगल बांध—सतलुज नदी।"
+    "(a) Tehri Dam—River Bhagirathi (Ganga)",
+    "(b) Sardar Sarovar Dam—Narmada River",
+    "(c) Bhakra Nangal Dam—Satluj River."
    ]
   },
   {
    "type": "heading",
-   "text": "बांधों के लाभ",
+   "text": "Advantages of Dams",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) सिंचाई के लिए पर्याप्त जल सुनिश्चित करना।",
-    "(2) विद्युत उत्पादन",
-    "(3) क्षेत्रें में जल का लगातार वितरण करना।"
+    "(1) Ensuring adequate water for irrigation.",
+    "(2) Generation of electricity.",
+    "(3) Continuous distribution of water in regions."
    ]
   },
   {
    "type": "heading",
-   "text": "बांधों से हानियाँ",
+   "text": "Disadvantages of Dams",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सामाजिक समस्याएँ",
+   "text": "Social problems",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) बड़ी संख्या में किसान एवं आदिवासी विस्थापित होते हैं।",
-    "(2) उन्हें मुआवजा भी नहीं मिलता।"
+    "(1) A large number of farmers and tribals are displaced.",
+    "(2) They do not even get compensation."
    ]
   },
   {
    "type": "heading",
-   "text": "पर्यावरण समस्याएँ",
+   "text": "Environmental problems",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) वनों का क्षय होता है।",
-    "(2) जैव विविधता को हानि होती है।",
-    "(3) पर्यावरण संतुलन बिगड़ता है।"
+    "(1) Deforestation occurs.",
+    "(2) Loss of biodiversity.",
+    "(3) Environmental balance gets disturbed."
    ]
   },
   {
    "type": "heading",
-   "text": "आर्थिक समस्याएँ",
+   "text": "Economic problems",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) जनता का अत्यधिक धन लगता है।",
-    "(2) उस अनुपात में लाभ नहीं होता। जल संग्रहण—इसका मुख्य उद्देश्य है भूमि एवं जल के प्राथमिक स्रोतों का विकास करना।",
-    "वर्षा जल संचयन—वर्षा जल संचयन से वर्षा जल को भूमि के अंदर भौम जल के रूप में संरक्षित किया जाता है।",
-    "जल संग्रहण भारत में बहुत प्राचीन संकल्पना है।",
-    "कुछ पुराने जल संग्रहण के तरीके हैं—"
+    "(1) Huge amount of public money is spent.",
+    "(2) Benefits are not obtained in that proportion. Water Harvesting—Its main objective is to develop primary sources of land and water.",
+    "Rainwater Harvesting—Through rainwater harvesting, rainwater is conserved underground as groundwater.",
+    "Water harvesting is a very ancient concept in India.",
+    "Some old water harvesting methods are—"
    ]
   },
   {
    "type": "text",
-   "text": "तकनीक राज्य खादिन, बड़े पात्र, नाड़ी राजस्थान बंधारस एवं ताल महाराष्ट्र बंथिस मध्य प्रदेश, उत्तर प्रदेश आहार, पाइन बिहार एरिस तमिलनाडु कुल्ह हिमाचल प्रदेश बावड़ी दिल्ली"
+   "text": "Technique | State: Khadin, large tanks, Nadi — Rajasthan; Bandharas and Tals — Maharashtra; Bundhis — Madhya Pradesh, Uttar Pradesh; Ahar, Pyne — Bihar; Eris — Tamil Nadu; Kulh — Himachal Pradesh; Bawri — Delhi"
   },
   {
    "type": "heading",
-   "text": "भौम जल के रूप में संरक्षण के लाभ",
+   "text": "Advantages of conservation as groundwater",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) पानी का वाष्पीकरण नहीं होता।",
-    "(2) यह कुओं को भरता है।",
-    "(3) पौधों को नमी पहुँचाता है।",
-    "(4) मच्छरों के जनन की समस्या नहीं होती।",
-    "(5) यह जंतुओं के अपशिष्ट के संदूषण से सुरक्षित रहता है।"
+    "(1) Water does not evaporate.",
+    "(2) It recharges wells.",
+    "(3) It provides moisture to plants.",
+    "(4) There is no problem of mosquito breeding.",
+    "(5) It remains safe from contamination by animal waste."
    ]
   },
   {
    "type": "heading",
-   "text": "कोयला और पेट्रोलियम",
+   "text": "Coal and Petroleum",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "कोयला और पेट्रोलियम अनविकरणीय प्राकृतिक संसाधन हैं।",
-    "इन्हें जीवाश्म इंधन भी कहते हैं।",
-    "निर्माण—(कोयला) 300 मिलियन वर्ष पूर्व पृथ्वी में वनस्पति अवशेषों के अपघटन से कोयले का निर्माण हुआ। पेट्रोलियम—पेट्रोलियम का निर्माण समुद्र में रहने वाले जीवों के मृत अवशेषों के अपघटन से हुआ। यह अपघटन उच्च दाब और उच्च ताप के कारण हुआ और पेट्रोलियम के निर्माण में लाखों वर्ष लगे।",
-    "कोयला और पेट्रोल भविष्य में समाप्त हो जायेंगे।",
-    "(a) कोयला—वर्तमान दर से प्रयोग करने पर कोयला अगले 200 वर्ष तक ही उपलब्ध रह सकता है।",
-    "(b) पेट्रोलियम—वर्तमान दर से प्रयोग करने पर पेट्रोलियम केवल अगले 40 वषों तक ही मिलेगा।"
+    "Coal and petroleum are non-renewable natural resources.",
+    "They are also called fossil fuels.",
+    "Formation—(Coal) Coal was formed 300 million years ago by the decomposition of plant remains inside the Earth. Petroleum—Petroleum was formed by the decomposition of dead remains of organisms living in the sea. This decomposition occurred due to high pressure and high temperature, and it took millions of years for petroleum to form.",
+    "Coal and petroleum will be exhausted in the future.",
+    "(a) Coal—If used at the present rate, coal can remain available only for the next 200 years.",
+    "(b) Petroleum—If used at the present rate, petroleum will be available only for the next 40 years."
    ]
   },
   {
    "type": "heading",
-   "text": "जीवाश्म इंधन के प्रयोग से होने वाली हानियाँ",
+   "text": "Disadvantages caused by the use of fossil fuels",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. वायु प्रदूषण—कोयले और हाइड्रोकार्बन के दहन से बड़ी मात्र में कार्बन मोनोआॉक्साइड, कार्बन डाइआॉक्साइड, नाइट्रोजन आॉक्साइड उत्पन्न होती हैं जो वायु को प्रदूषित करती हैं।",
-    "2. बीमारियाँ—यह प्रदूषित वायु कई प्रकार की श्वसन समस्याएँ उत्पन्न करती है और कई रोग; जैसे-दमा, खाँसी का कारण बनती हैं।",
-    "3. वैश्विक ऊष्मण—जीवाश्म इंधनों के दहन से CO2 गैस उत्पन्न होती है जो ग्रीन हाउस गैस है और विश्व ऊष्मणता उत्पन्न करती है।",
-    "जीवाश्म इंधनों के प्रयोग में मितव्ययता बरतनी चाहिए।",
-    "(a) ये समाप्य और सीमित हैं।",
-    "(b) एक बार समाप्त होने के बाद ये निकट भविष्य में उपलब्ध नहीं हो पायेंगे क्योंकि इनके निर्माण की प्रक्रिया बहुत ही धीमी होती है और उसमें कई वर्ष लगते हैं।",
-    "जीवाश्म इंधन के प्रयोग को सीमित करने के उपाय—",
-    "(a) जिन विद्युत उपकरणों का उपयोग नहीं हो रहा हो उनका स्विच बंद करें।",
-    "(b) घरों में CFL का उपयोग करें जिस से बिजली की बचत हो।",
-    "(c) निजी वाहन की अपेक्षा सार्वजनिक यातायात का प्रयोग करना।",
-    "(d) लिफ्ट की अपेक्षा सीढ़ी का उपयोग करना।",
-    "(e) जहाँ हो सके सोलर कुकर का प्रयोग करना।"
+    "1. Air Pollution—Combustion of coal and hydrocarbons produces large amounts of carbon monoxide, carbon dioxide and nitrogen oxides, which pollute the air.",
+    "2. Diseases—This polluted air causes various respiratory problems and causes several diseases; such as asthma, cough.",
+    "3. Global Warming—Combustion of fossil fuels produces CO₂ gas, which is a greenhouse gas and causes global warming.",
+    "Economy should be exercised in the use of fossil fuels.",
+    "(a) They are exhaustible and limited.",
+    "(b) Once exhausted, they will not be available in the near future because their process of formation is very slow and takes many years.",
+    "Measures to limit the use of fossil fuels—",
+    "(a) Switch off electrical appliances that are not in use.",
+    "(b) Use CFLs in homes so that electricity is saved.",
+    "(c) Use public transport instead of private vehicles.",
+    "(d) Use stairs instead of a lift.",
+    "(e) Use a solar cooker wherever possible."
    ]
   },
   {
@@ -297,19 +297,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्राकृतिक संसाधन"
+     "label": "Natural resources"
     },
     {
      "icon": "ic_2",
-     "label": "पुनः चक्रण"
+     "label": "Recycling"
     },
     {
      "icon": "ic_3",
-     "label": "पुनः उपयोग"
+     "label": "Reuse"
     },
     {
      "icon": "ic_4",
-     "label": "पर्यावरण को बचान"
+     "label": "Saving the environment"
     }
    ]
   }

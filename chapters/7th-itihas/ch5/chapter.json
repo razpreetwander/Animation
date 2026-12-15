@@ -1,55 +1,55 @@
 {
- "title": "पाठ - 5 शासक और इमारतें",
- "subtitle": "HAMARE ATEET II · GRADE 7 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 5 - Rulers and Buildings",
+ "subtitle": "OUR PASTS II (HISTORY) · GRADE 7 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "कुतुबमीनार",
-   "text": "कुतूबतमीनार पाँच मंजिली इमारत है। कुत्बुउद्दीन ऐबक ने लगभग 1199 में इसका निर्माण करवाया था। शेष मंज़िलो का निर्माण 1229 के आस-पास इल्तुतमिश द्वारा करवाया गया। अभिलेखों की पट्टियाँ इसके पहले छज्जे के नीचे छोटे मेहराब तथा ज्यामितीय रूपरेखाओं द्वारा निर्मित नमूने को देखें । ये अभिलेख अरबी में है। मीनार का बाहरी हिस्सा घुमावदार तथा कोणीय है। ऐसी सतह पर अभिलेख लिखने के लिए काफ़ी परिशुद्ता की आवश्यकता होती थी सर्वार्धिक योग्य कारीगर ही इस कार्य को संपन्न कर सकते थे।",
+   "term": "Qutb Minar",
+   "text": "The Qutb Minar is a five-storeyed monument. Qutbuddin Aybak had its construction started around 1199, and the remaining storeys were built around 1229 under Iltutmish. Observe the pattern beneath the first balcony formed by small arches and geometric designs. These bands of inscriptions are written in Arabic. The outer surface of the minaret is both curved and angular, so carving inscriptions onto such a surface demanded great accuracy that only the finest artisans could achieve.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "आठवीं और अठारहवीं शताब्दियों",
-   "text": "के बीच राजाओं तथा उनके अधिकारियों ने दो तरह की इमारतें का निर्माण किया। पहली इस दुनिया - इमारतों को सुरक्षित , संरक्षित और दूसरी दुनिया में आराम-विराम की भव्य जगहें , महल तथा मकबरे थे। दूसरी श्रेणी में , मंदिर मसजिद , हौज , कुँए , सातवीं और दसवीं शताब्दी के मध्य वास्तुकार भवनों में और अधिक कमरे , दरवाज़े और खिड़कियाँ बनाने लगे। छत , दरवाज़े और खिड़कियाँ अभी भी दो उर्ध्वाधर खंभों के आर-पार एक अनुप्रस्थ शहतीर रखकर बनाए जाते थे। वस्तुकला की यह शैली ‘ अनुप्रस्थ टोडा निर्माण ‘ कहलाई जाती है। आठवीं से तेरहवीं शताब्दी के बीच मंदिरों , मसजिदों , मकबरों तथा सीढ़ीदार कुओं ( बावली ) से जुड़े भवनों के निर्माण में इस शैली का प्रयोग हुआ। बारहवीं शताब्दी में दो प्रौद्योगिकीय एवं शैली संबंधी परिवर्तन दिखाई पड़ने लगते है -",
+   "term": "Between the eighth and eighteenth centuries",
+   "text": "kings and their officials constructed two categories of buildings. The first comprised grand, secure, and sheltered structures for rest in this world and the next — forts, palaces, and tombs. The second category included temples, mosques, tanks, and wells. Between the seventh and tenth centuries, architects began incorporating more rooms, doors, and windows into structures. Roofs, doors, and windows were still built by laying a horizontal beam across two vertical columns, an architectural style known as trabeate or corbelled construction. Between the eighth and thirteenth centuries, this style was used in temples, mosques, tombs, and buildings attached to stepped wells (baolis). From the twelfth century, two technological and stylistic shifts emerged:",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 शासक और इमारतें",
+   "caption": "Chapter 5 - Rulers and Buildings",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. दरवाजों और खिड़कियों के ऊपर की अधिसरचना का भार कभी-कभी मेहराबों पर डाल दिया जाता था। वास्तुकला का यह ‘ चापाकार ‘ रूप था।",
-    "2. निर्माण कार्य में चूना-पत्थर , सीमेंट का प्रयोग बढ़ गया। उच्च श्रेणी की सीमेंट होती थी , जिसमें पत्थर के टुकड़ो के मिलाने से कंकरीट बनती थी। इसकी वजह से विशाल ढाँचों का निर्माण सरलता और तेज़ी से होने लगा। मंदिरो ,"
+    "1. The weight of the superstructure above doors and windows was sometimes transferred onto arches; this architectural form was termed arcuate.",
+    "2. The use of limestone cement in construction grew. This high-grade cement mixed with stone fragments formed concrete, enabling large structures to be built more easily and quickly. Temples,"
    ]
   },
   {
    "type": "def",
-   "term": "मसजिदों और हौजों का निर्माण",
-   "text": "मंदिरो और मसजिदों का निर्माण बहुत सुंदर तरीके से किया जाता था क्योंकि वे उपासना के स्थल थे। वे अपने संरक्षक की शक्ति , धन-वैभव तथा भक्ति भाव का भी प्रदर्शन करते थे। उदाहरण के लिए , राजराजेश्वर मंदिर को लिया जा सकता है। एक अभिलेख से इस बात का संकेत मिलता है की इस मंदिर का निर्माण राजा राजदेव ने अपने देवता राजराजेस्वरम की उपासना हेतु किया था। मुसलमान सुल्तान तथा बादशाह स्वयं को भगवान के अवतार होने का दावा तो नहीं करते थे किंतु फ़ारसी दरबारी इतिहासों में सुल्तान का वर्णन ‘ अल्लाह की परछाई ‘ के रूप में हुआ है। दिल्ली की एक मसजिद के अभिलेख से पता चलता है की अल्लाह ने अलाउद्दीन को शासक इसलिए चुना था , क्योंकि उसमें अतीत के महान विधिकर्ताओं मूसा और सुलेमान की विशिष्टताएँ मौजूद थी। सुल्तान इल्तुतमिश ने देहली-ए -कुहना के एकदम निकट एक विशाल तालाब का निर्माण करके व्यापक सम्मान प्राप्त किया। इस विशाल जलाशय को हौज-ए -सुल्तानी अथवा ‘ राजा का तालाब ‘ कहा जाता था।",
+   "term": "Building Mosques and Tanks",
+   "text": "Temples and mosques were crafted with great beauty because they served as places of worship while also displaying the power, wealth, and devotion of their patrons. For instance, the Rajarajeshvara temple: an inscription indicates that King Rajarajadeva built it to worship his deity, Rajarajeshvaram. Muslim Sultans and emperors did not claim to be incarnations of God, yet Persian court histories described the Sultan as the 'Shadow of God'. An inscription from a Delhi mosque states that Allah chose Alauddin as ruler because he possessed the virtues of great ancient lawgivers like Moses and Solomon. Sultan Iltutmish earned widespread esteem by constructing a vast reservoir right beside Dehli-i Kuhna, known as Hauz-i Sultani or the 'King's Reservoir'.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "बाग , मकबरे तथा किले",
-   "text": "मुगलों के अधीन वास्तुकला और अधिक जटिल हो गई। बाबर , हुमायूँ , अकबर , जहाँगीर , और विशेष रूप से शाहजहाँ , साहित्य , कला और वास्तुकला में व्यक्तिगत रूचि लेते थे। अपनी आत्मकथा में बाबर ने औपचारिक बागों की योजनओं और उनके बनाने में अपनी रूचि का वर्णन किया है। अकसर ये बाग दीवार से घिरे होते थे तथा चार समान हिस्सों में बँटे होने के कारण ये चारबाग कहलाते थे। चारबाग बनाने की परंपरा अकबर के समय से शुरू हुई। कुछ सर्वाधिक सुंदर चरबागों को कश्मीर , आगरा और दिल्ली म जहाँगीर और शाहजहाँ ने बनवाया था। अकबर के शासनकाल में कई तरह के वास्तुकलात्मक नवाचार हुए। हुमायूँ के मकबरे में सबसे पहली बार दिखने वाला केंद्रीय गुंबद ( जो बहुत ऊँचा था ) और ऊँचा मेहराबदार प्रवेशद्वार ( पिश्तक ) मुगल वास्तुकला के महत्वपूर्ण रूप बन गए। हुमायूँ का मकबरा 1562-1571 के बीच निर्मित इस इमारत का निर्माण लाल बलुआ पत्थर से हुआ था तथा इसके किनारे सफेद संगमरमर से बने थे। शाहजहाँ के शासनकला के दौरान मुगल वास्तुकला के विभनन तत्व एक विशाल सदमभावपूर्ण संश्लेषण में मिला गए। विशेष रूप से आगरा और दिल्‍ली में।",
+   "term": "Gardens, Tombs and Forts",
+   "text": "Architecture became even more intricate under the Mughals. Babur, Humayun, Akbar, Jahangir, and particularly Shah Jahan took personal interest in literature, art, and architecture. In his autobiography, Babur recorded his plans for formal gardens and his fondness for creating them. Enclosed by walls and divided into four equal quarters, these gardens became known as chahar bagh. The tradition of laying out chahar baghs began under Akbar, and Jahangir and Shah Jahan built some of the finest ones in Kashmir, Agra, and Delhi. Akbar's reign saw many architectural innovations: the tall central dome and lofty arched gateway (pishtaq), first seen in Humayun's tomb, became prominent features of Mughal architecture. Built between 1562 and 1571, Humayun's tomb was constructed using red sandstone edged with white marble. During Shah Jahan's reign, diverse elements of Mughal architecture were blended into a grand, harmonious synthesis, particularly in Agra and Delhi.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सर्वजनिक और व्यक्तिगत सभा हेतु समारोह कक्षों ( दिवान-ए -खास और दिवान-ए -आम ) की योजना बनाई जाती थी। शासन के आरंमिक वर्षों में शाहजहाँ की राजधानी आगरा थी। इस शहर में विश्ष्ट वर्गों ने अपने घरों का निर्माण यमुना नदी के तटों पर करवाया था। शाहजहाँ न अपने शासन की भव्यतम वास्तुकलात्मक उपलब्धि ताजमहल के नक्शे में नदी-तट-बाग की योजना अपनाई। आगरा का ताजमहल का निर्माण 1643 में पूरा हुआ।"
+   "text": "Ceremonial halls for public and private gatherings (diwan-i khas and diwan-i am) were carefully designed. In the early years of Shah Jahan's reign, Agra was the capital, where elites constructed their residences along the banks of the Yamuna river. In designing the Taj Mahal — the supreme architectural achievement of his reign — Shah Jahan adopted the river-front garden layout. Construction of the Taj Mahal at Agra was completed in 1643."
   },
   {
    "type": "def",
-   "term": "क्षेत्र व साम्राज्य",
-   "text": "आठवीं व अठारहवीं शताब्दियों के बीच जब निर्माण संबंधी गतिविधियों में बढ़ोतरी हुई, तो विभनन क्षेत्रों के बीच विचारों का भी पर्याप्त आदान-प्रदान हुआ। विशाल साप्राज्यों के निर्माण ने विभिन्‍न क्षेत्रों को उनके शासन के अधीन ला दिया।",
+   "term": "Region and Empire",
+   "text": "As building activity expanded between the eighth and eighteenth centuries, ideas were also widely exchanged across regions. The rise of vast empires brought diverse regions under their rule.",
    "color": "blue"
   },
   {
@@ -58,19 +58,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

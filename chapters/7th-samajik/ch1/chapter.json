@@ -1,110 +1,110 @@
 {
- "title": "पाठ - 1 समानता",
- "subtitle": "SAMAJIK EVAM RAJNITI · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1 - On Equality",
+ "subtitle": "SOCIAL AND POLITICAL LIFE II (CIVICS) · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "लोकतांत्रिक सरकार के मुख्य तत्व",
-   "text": "लोगों की भागीदारी संघर्ष का शांतिपूर्ण समाधान,समानता और न्याय।",
+   "term": "Key Elements of a Democratic Government",
+   "text": "People's participation, peaceful resolution of conflict, equality, and justice.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "भारत एक लोकतंत्रीय देश है। ‘ समानता ‘ लोकतंत्र की मुख्य विशेषता है और इसकी कार्यप्रणाली सभी पहलुओं को प्रभावित करती है।"
+   "text": "India is a democratic country. Equality is a core feature of democracy and shapes every aspect of how it functions."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 समानता",
+   "caption": "Chapter 1 - On Equality",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "मताधिकार की समानता",
-   "text": "भारत लोकतांत्रिक देश है जहाँ सभी वयस्कों को मत देने का अधिकार है ; चाहे उनका धर्म कोई भी हो, शिक्षा का स्तर या जाति कुछ भी हो, वे गरीब हों या अमीर सभी को मताधिकार का अधिकार है।",
+   "term": "Equal Right to Vote",
+   "text": "India is a democracy in which every adult holds the right to vote — regardless of religion, level of education, caste, or whether rich or poor, everyone enjoys suffrage.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सार्वभौमिक व्यस्क मताधिकार",
-   "text": "सभी नागरिक जो अपनी जाति या शिक्षा, धर्म, रंग, नस्ल और आर्थिक क स्थितियों की परवाह किए बिना 18 या उससे अधिक उम्र के हैं तो वो वोट देने के लिए स्वतंत्र हैं।",
+   "term": "Universal Adult Franchise",
+   "text": "All citizens aged 18 years or above are free to cast their vote irrespective of caste, education, religion, colour, race, or economic status.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "यह सभी लोकतंत्रों का आवश्यक पहलू है। ये समानता के विचार पर आधारित है।"
+   "text": "This is a vital aspect of every democracy, resting on the principle of equality."
   },
   {
    "type": "def",
-   "term": "अन्य प्रकार की असमानता",
-   "text": "निर्धन होने के अतिरिक्त भारत मैं लोगों को अन्य कारणों से भी आसमानता का सामना करना पड़ता है।",
+   "term": "Other Forms of Inequality",
+   "text": "Apart from poverty, people in India also face inequality on several other grounds.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "(1). जातिगत व्यवस्था ( न्यूज पेपर में वैवाहिक विज्ञापन) (2). धर्मों के आधार पर (3). लिंग ग व जन्म स्थान के आधार पर"
+   "text": "(1) The caste system (such as matrimonial advertisements in newspapers); (2) Based on religion; (3) Based on gender and place of birth."
   },
   {
    "type": "def",
-   "term": "मानवीय गरिमा",
-   "text": "जब लोगों के साथ आसमानता का व्यवहार होता है तो उनके सम्मान को ठेस पहुंचती है",
+   "term": "Human Dignity",
+   "text": "When individuals are treated unequally, their dignity is hurt.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "भारतीय लोकतंत्र में समानता",
-   "text": "सविधान सभी व्यक्तियों को समान मानता है जिसका अर्थ होता है देश के व्यक्ति चाहे वह पुरुष हो या स्त्री किसी भी जाति, धर्म, शिक्षक, और आर्थिक क पृष्ठभूमि से संबंध रखते हो वह सब समान माने जाएंगे।",
+   "term": "Equality in Indian Democracy",
+   "text": "The Constitution regards all individuals as equal, meaning every person in the country — man or woman, from any caste, religion, educational, or economic background — is considered equal.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "संविधान.ारा प्रावधान",
+   "text": "Provisions of the Constitution",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "(1). कानून की दृष्टि में हर व्यक्ति समान है।"
+   "text": "(1) Every person is equal in the eyes of the law."
   },
   {
    "type": "text",
-   "text": "(2). किसी भी प्रकार से धर्म,जाति, वंश,जन्म स्थान,लिंग ग के आधार पर भेदभाव नहीं होगा।"
+   "text": "(2) There shall be no discrimination on grounds of religion, caste, race, place of birth, or gender."
   },
   {
    "type": "text",
-   "text": "(3). सार्वजनिक स्थानों पर जाने का अधिकार (4). अस्पृश्यता का उन्मूलन समानता के अधिकार को दो प्रकार से लागू किया गया है।"
+   "text": "(3) Right of access to public places; (4) Abolition of untouchability. The right to equality has been implemented in two ways:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "कानून.ारा",
-    "सरकार की योजनाओं व कार्यक्रमों.ारा [ मध्याह्नन भोजन योजना ] मिड डे मील:— सर्वप्रथम तमिलनाडु में लागू 2001 में उच्चतम न्यायालय.ारा सभी राज्यों में लागू"
+    "Through laws",
+    "Through government schemes and programmes: Midday Meal Scheme — first implemented in Tamil Nadu, and implemented across all states in 2001 by order of the Supreme Court."
    ]
   },
   {
    "type": "text",
-   "text": "नागरिक अधिकार आंदोलन( सिंविल राइट्स मूवमेंट)"
+   "text": "Civil Rights Movement"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "एक आंदोलन जो संयुक्त राज्य अमेरिका में 1950 के दशक के अंत में प्रार॑ंम हुआ और जिसमें अफ्रीका अमेरिका लोगों ने नस्ल गत भेदभाव को समाप्त कैसे और समान अधिकारों की मांग की",
-    "1965 के नागरिक अधिकार अधिनियम के नस्ल धर्म और राष्ट्रीय मूल के आधार पर भेदभाव को निषेध कर दिया।"
+    "A movement that started in the United States in the late 1950s in which African-American people demanded an end to racial discrimination and equal rights.",
+    "The Civil Rights Act of 1965 prohibited discrimination based on race, religion, and national origin."
    ]
   },
   {
    "type": "text",
-   "text": "1995 भारत सरकार विंकलांगता अधिनियम:—"
+   "text": "Government of India Disabilities Act, 1995:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "विकलांग व्यक्तियों को समान अधिकार",
-    "निशुल्क शिक्षा सरकार उन्हें मुख्यधारा से जुड़े"
+    "Equal rights for persons with disabilities",
+    "Free education, with the government integrating them into the mainstream."
    ]
   },
   {
@@ -113,19 +113,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "संविधान.ारा प्रा"
+     "label": "Provisions of the Constitution"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

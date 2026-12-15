@@ -1,113 +1,113 @@
 {
- "title": "पाठ 14. सांख्यिकी",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 14 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 14. Statistics",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 14 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 14.1",
+   "text": "Exercise 14.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. विधार्थियों के एक समूह द्वारा अपने पर्यावरण संचेतना अभियान के अन्तर्गत एक सर्वेक्षण किया गया, जिसमें उन्होंने एक मोहल्ले के 20 घरों में लगे हुए पौधों से संबंधित निम्नलिखित आँकड़े एकत्रित किए | प्रति घर पौधों की संख्या ज्ञात कीजिए |"
+   "text": "Q1. A survey was conducted by a group of students as a part of their environment awareness programme, in which they collected the following data regarding the number of plants in 20 houses in a locality. Find the mean number of plants per house."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 14. सांख्यिकी",
+   "caption": "Chapter 14. Statistics",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "माध्य ज्ञात करने के लिए आपने किस विधि का प्रयोग किया और क्यों?",
+   "text": "Which method did you use for finding the mean, and why?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q2. किसी फैक्ट्री के 50 श्रमिकों मज़दूरी के निम्नलिखित बंटन पर विचार कीजिए:"
+   "text": "Q2. Consider the following distribution of daily wages of 50 workers of a factory:"
   },
   {
    "type": "text",
-   "text": "एक उपयुक्त विधि का प्रयोग करते हुए, इस फैक्ट्री के श्रमिकों की माध्य दैनिक मज़दूरी ज्ञात कीजिए |"
+   "text": "Find the mean daily wages of the workers of the factory by using an appropriate method."
   },
   {
    "type": "text",
-   "text": "हल: प्रत्येक अंतराल के लिए वर्ग-चिन्ह को इस सूत्र से जात करेंगे कल्पित माध्य विधि (Assume mean Method) से"
+   "text": "Solution: For each interval, we find the class mark using this formula by the Assumed Mean Method"
   },
   {
    "type": "heading",
-   "text": "डतां = - 480 + - 280 + 0 + 120 + 400 = - 760 + 520 = - 240",
+   "text": "Σfᵢdᵢ = -480 + (-280) + 0 + 120 + 400 = -760 + 520 = -240",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "2 = 50 और a = 150"
+   "text": "Σfᵢ = 50 and a = 150"
   },
   {
    "type": "text",
-   "text": "Q3. निम्नलिखित बंटन एक मोहल्ले के बच्चों के दैनिक जेबखर्च दर्शाता है | माध्य जेबखर्च 18 रू है | लुप्त बारंबारता f"
+   "text": "Q3. The following distribution shows the daily pocket allowance of children of a locality. The mean pocket allowance is ₹ 18. Find the missing"
   },
   {
    "type": "heading",
-   "text": "ज्ञात कीजिए",
+   "text": "frequency f.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "कल्पित माध्य विधि (Assume mean Method) से"
+   "text": "By the Assumed Mean Method"
   },
   {
    "type": "text",
-   "text": "टी = 2f - 40, 2 = 44 + f और a = 18,"
+   "text": "Σfᵢdᵢ = 2f - 40, Σfᵢ = 44 + f and a = 18,"
   },
   {
    "type": "text",
-   "text": "Q4. किसी अस्पताल्र में, एक डॉक्टर द्वारा 30 महिलाओं की जाँच की गई और उनके हृदय स्पंदन (beat) की प्रति मिनट संख्या नोट करके नीचे दर्शाए अनुसार संक्षिप्त रूप में लिखी गई | एक उपयुक्त विधि चुनते हुए, इन महिलाओं के हृदय"
+   "text": "Q4. Thirty women were examined in a hospital by a doctor and the number of heart beats per minute were recorded and summarised as follows. Find the"
   },
   {
    "type": "heading",
-   "text": "स्पंदन की प्रति मिनट माध्य संख्या ज्ञात कीजिए",
+   "text": "mean heart beats per minute for these women, choosing a suitable method.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "कल्पित माध्य विधि (Assume mean Method) से"
+   "text": "By the Assumed Mean Method"
   },
   {
    "type": "text",
-   "text": "20 = 12, 2) = 30 और a = 75.5,"
+   "text": "Σfᵢdᵢ = 12, Σfᵢ = 30 and a = 75.5,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "महिलाओं के हृदय स्पंदन की प्रति मिनट माध्य संख्या = 75.9 है |",
+   "term": "Therefore,",
+   "text": "The mean number of heart beats per minute for the women is 75.9.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q5. किसी फुटकर बाज़ार में;, फल विक्रेता पेटियों में रखे आम बेच रहें थे | इन पेटियों में आमों की संख्याएँ भिन्न - भिन्न थी | पेटियों की संख्या के अनुसार, आमों का बंटन निम्नलिखित था:"
+   "text": "Q5. In a retail market, fruit vendors were selling mangoes kept in packing boxes. These boxes contained varying number of mangoes. The following was the distribution of mangoes according to the number of boxes:"
   },
   {
    "type": "text",
-   "text": "एक पेटी में रखे आमों की माध्य संख्या ज्ञात कीजिए | आपने माध्य ज्ञात करने की किस विधि का प्रयोग किया है?"
+   "text": "Find the mean number of mangoes kept in a packing box. Which method of finding the mean did you choose?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "दी गयी श्रूखला समावेशी (inclusive) है जहाँ वर्ग-अंतरालों में। 1 का अंतर है | अत: द गयी श्रृंखला को अपवर्जी (exclusive) श्रृंखला में बदलेंगे |"
+   "text": "The given series is inclusive where there is a gap of 1 between the class intervals. Therefore, we will convert the given series into an exclusive series."
   },
   {
    "type": "text",
@@ -119,122 +119,122 @@
   },
   {
    "type": "text",
-   "text": "= 57.1875 या 57.19"
+   "text": "= 57.1875 or 57.19"
   },
   {
    "type": "text",
-   "text": "आमों की माध्य संख्या = 57.19"
+   "text": "Mean number of mangoes = 57.19"
   },
   {
    "type": "text",
-   "text": "Q6. निम्नलिखित सारणी किसी मोहल्ले के 25 परिवारों में भोजन पर हुए दैनिक व्यय को दर्शाती है:"
+   "text": "Q6. The table below shows the daily expenditure on food of 25 households in a locality:"
   },
   {
    "type": "text",
-   "text": "एक उपयुक्त विधि द्वारा भोजन पर हुआ माध्य व्यय ज्ञात कीजिए |"
+   "text": "Find the mean daily expenditure on food by a suitable method."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "पग-विचलन विधि (Step-deviation Method) से माध्य",
+   "text": "Mean by the Step-deviation Method",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Σfiui = - 7, Σfi = 25, h = 50, a = 225 पग-विचलन विधि के सूत्र मैं उपरोक्त मानों (values) को रखने पर"
+   "text": "Σfᵢuᵢ = -7, Σfᵢ = 25, h = 50, a = 225. Substituting the above values in the formula of the step-deviation method"
   },
   {
    "type": "text",
-   "text": "Q7. वायु में सल्फर डाई - ऑक्साइड (SO ) की सान्द्रता (भाग प्रति मिलियन में ) को ज्ञात करने के लिए, एक नगर के मोहल्लों से आँकड़े एकत्रित किए गये, जिन्हें नीचे प्रस्तुत किया गया है:"
+   "text": "Q7. To find out the concentration of SO₂ in the air (in parts per million), the data was collected for localities in a certain city and is presented below:"
   },
   {
    "type": "text",
-   "text": "वायु में SO2 की सांद्रता का माध्य ज्ञात कीजिए |"
+   "text": "Find the mean concentration of SO₂ in the air."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "पग-विचलन विधि (Step-deviation Method) से माध्य",
+   "text": "Mean by the Step-deviation Method",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Σfiui = - 31, Σfi = 30, h = 0.04, a = 0.14 पग-विचलन विधि के सूत्र मैं उपरोक्त मानों (values) को रखने पर"
+   "text": "Σfᵢuᵢ = -31, Σfᵢ = 30, h = 0.04, a = 0.14. Substituting the above values in the formula of the step-deviation method"
   },
   {
    "type": "text",
-   "text": "वायु में सल्फर डाई-ऑक्साइड (SO ) की सान्द्रता का माध्य = 0.099"
+   "text": "Mean concentration of sulphur dioxide (SO₂) in the air = 0.099"
   },
   {
    "type": "text",
-   "text": "Q8. किसी कक्षा अध्यापिका ने पुरे सत्र के लिए अपनी कक्षा के 40 विधार्थियों कि अनुपस्थिति निम्नलिखित रूप में रिकॉर्ड (record) की | एक विधार्थी जितने दिन अनुपस्थित रहा उनका माध्य ज्ञात कीजिए:"
+   "text": "Q8. A class teacher has the following absentee record of 40 students of a class for the whole term. Find the mean number of days a student was absent:"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "विद्यार्थी की अनुपस्थित का माध्य = 12.48 दिन"
+   "text": "Mean number of days a student was absent = 12.48 days"
   },
   {
    "type": "text",
-   "text": "Q9. निम्नलिखित सारणी 35 नगरों कि साक्षरता दर (प्रतिशत में ) दर्शाती है | माध्य साक्षरता दर ज्ञात कीजिए:"
+   "text": "Q9. The following table gives the literacy rate (in percentage) of 35 cities. Find the mean literacy rate:"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "पग-विचलन विधि (Step-deviation Method) से माध्य",
+   "text": "Mean by the Step-deviation Method",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Σfiui = - 2, Σfi = 35, h = 10, a = 70 पग-विचलन विधि के सूत्र मैं उपरोक्त मानों (values) को रखने पर"
+   "text": "Σfᵢuᵢ = -2, Σfᵢ = 35, h = 10, a = 70. Substituting the above values in the formula of the step-deviation method"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "माध्य साक्षरता दर = 69.43 %",
+   "term": "Therefore,",
+   "text": "Mean literacy rate = 69.43%",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 14.2",
+   "text": "Exercise 14.2",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित सारणी किसी अस्पताल में एक विशेष वर्ष में भर्ती हुए रोगियों की आयु को दर्शाती है:"
+   "text": "Q1. The following table shows the ages of the patients admitted in a hospital during a year:"
   },
   {
    "type": "text",
-   "text": "उपरोक्त आँकड़ों के बहुलक और माध्य ज्ञात कीजिए | दोनों केन्द्रीय प्रवृत्ति कि मापों की तुलना कीजिए और उनकी व्याख्या कीजिए |"
+   "text": "Find the mode and the mean of the data given above. Compare and interpret the two measures of central tendency."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "कल्पित माध्य विधि (Assume Mean Method) और बहुलक के लिए सारणी:"
+   "text": "Table for the Assumed Mean Method and Mode:"
   },
   {
    "type": "heading",
-   "text": "बहुलक (Mode) के लिए सारणी से",
+   "text": "From the table for Mode",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "बहुलक वर्ग = 35 - 45"
+   "text": "Modal class = 35 - 45"
   },
   {
    "type": "text",
@@ -242,7 +242,7 @@
   },
   {
    "type": "text",
-   "text": "बहुलक वर्ग की बारंबारता (f1) = 23,"
+   "text": "Frequency of the modal class (f₁) = 23,"
   },
   {
    "type": "list",
@@ -253,50 +253,50 @@
   },
   {
    "type": "text",
-   "text": "वर्ग-आकार (h) = 10"
+   "text": "Class size (h) = 10"
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित आँकड़े, 225 बिजली उपकरणों के प्रेक्षित जीवन काल (घंटों में ) कि सूचना देते हैं:"
+   "text": "Q2. The following data gives the information on the observed lifetimes (in hours) of 225 electrical components:"
   },
   {
    "type": "text",
-   "text": "उपकरणों का बहुलक जीवनकाल ज्ञात कीजिए |"
+   "text": "Determine the modal lifetimes of the components."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "वर्ग 60 - 80 की सबसे अधिक बारंबारता 61 है, अत: बहुलक वर्ग 60 - 80 है |"
+   "text": "The class 60 - 80 has the maximum frequency 61, therefore the modal class is 60 - 80."
   },
   {
    "type": "text",
-   "text": "इसलिए, l = 60, f1 = 61, f0 = 52, f2 = 38 और h = 20"
+   "text": "Therefore, l = 60, f₁ = 61, f₀ = 52, f₂ = 38 and h = 20"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "उपकरणों का बहुलक जीवनकाल 65.63 है |",
+   "term": "Therefore,",
+   "text": "The modal lifetime of the components is 65.63.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q3. निम्नलिखित आँकड़े किसी गाँव के 200 परिवारों के कुल मासिक घरेलू व्यय के बंटन को दर्शाते है | इन परिवारों का बहुलक मासिक व्यय ज्ञात कीजिए | साथ ही, माध्य मासिक व्यय भी ज्ञात कीजिए |"
+   "text": "Q3. The following data gives the distribution of total monthly household expenditure of 200 families of a village. Find the modal monthly expenditure of the families. Also, find the mean monthly expenditure:"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "बहुलक (mode) के लिए",
+   "text": "For Mode",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "वर्ग 1500 - 2000 की बारंबारता सबसे अधिक 40 बार है अत: l = 1500"
+   "text": "The class 1500 - 2000 has the maximum frequency 40, therefore l = 1500"
   },
   {
    "type": "text",
@@ -316,26 +316,26 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "परिवारों का बहुलक मासिक व्यय = ` 1847.83",
+   "term": "Therefore,",
+   "text": "Modal monthly expenditure of the families = ₹ 1847.83",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "माध्य (mean) के लिए पग-विचलन विधि से",
+   "text": "For Mean by the step-deviation method",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q4. निम्नलिखित बंटन भारत के उच्चतर माध्यमिक स्कूलों में, राज्यों के अनुसार, शिक्षक - विधार्थी अनुपात को दर्शाता है | इन आँकड़ों के बहुलक और माध्य ज्ञात कीजिए | दोनों मापकों की व्याख्या कीजिए |"
+   "text": "Q4. The following distribution gives the state-wise teacher-student ratio in higher secondary schools of India. Find the mode and mean of this data. Interpret the two measures."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "उपरोक्त सारणी के अनुसार"
+   "text": "According to the above table"
   },
   {
    "type": "text",
@@ -343,11 +343,11 @@
   },
   {
    "type": "text",
-   "text": "बहुलक (Mode) = 30.6"
+   "text": "Mode = 30.6"
   },
   {
    "type": "heading",
-   "text": "माध्य (Mean) के लिए",
+   "text": "For Mean",
    "color": "purple"
   },
   {
@@ -356,93 +356,93 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "आंकड़ों का माध्य = 29.22 और बहुलक (Mode) = 30.6",
+   "term": "Therefore,",
+   "text": "Mean of the data = 29.22 and Mode = 30.6",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q5. दिया हुआ बंटन विश्व के कुछ श्रेष्टतम बल्लेबाज़ों द्वारा एकदिवसीय अंतराष्ट्रीय क्रिकेट मैचों में बनाए गए रनों को"
+   "text": "Q5. The given distribution shows the number of runs scored by some top batsmen of the world in one-day international cricket"
   },
   {
    "type": "heading",
-   "text": "दर्शाता है",
+   "text": "matches.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इन आँकड़ों का बहुलक ज्ञात कीजिए |"
+   "text": "Find the mode of the data."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "वर्ग 4000 - 5000 की आवृति सबसे अधिक बार हुई है इसलिए, बहुलक वर्ग 4000 - 5000 है और"
+   "text": "The class 4000 - 5000 has the maximum frequency, therefore the modal class is 4000 - 5000 and"
   },
   {
    "type": "text",
-   "text": "/ = 4000, f1 = 18, f0 = 4, f2 = 9 और h = 1000"
+   "text": "l = 4000, f₁ = 18, f₀ = 4, f₂ = 9 and h = 1000"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "दिए गए ऑआँकडों का बहुलक (mode) = 4608.695 रन",
+   "term": "Therefore,",
+   "text": "Mode of the given data = 4608.695 runs",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q6. एक विधार्थी ने एक सड़क के किसी स्थान से होकर जाती हुई करों कि संख्याएँ नोट कि और उन्हें नीचे दी हुई सारणी के रूप में व्यक्त किया | सारणी में दिया प्रत्येक प्रेक्षण 3 मिनट के अंतराल में उस स्थान से होकर जाने वाली करों कि संख्याओं से संबंधित है | ऐसे 100 अंतरालों पर प्रेक्षण लिए गए | इन आँकड़ों का बहुलक ज्ञात कीजिए |"
+   "text": "Q6. A student noted the number of cars passing through a spot on a road for 100 periods each of 3 minutes and summarised it in the table given below. Find the mode of the data:"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "वर्ग 40 - 50 की आवृति सबसे अधिक 20 बार हुई है इसलिए, बहुलक वर्ग 40 - 50 है और"
+   "text": "The class 40 - 50 has the maximum frequency 20, therefore the modal class is 40 - 50 and"
   },
   {
    "type": "text",
-   "text": "/ = 40, f1 = 20, f0 = 12, f2 = 11 और h = 10"
+   "text": "l = 40, f₁ = 20, f₀ = 12, f₂ = 11 and h = 10"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "दिए गए ऑआँकडों का बहुलक (mode) = 44.7 कारें |",
+   "term": "Therefore,",
+   "text": "Mode of the given data = 44.7 cars.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 14.3",
+   "text": "Exercise 14.3",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित बारंबारता बंटन किसी मोहल्ले के 68 उपभोक्ताओं की बिजली कि मासिक खपत दर्शाता है | इन आँकड़ों के माध्यक, माध्य और बहुलक ज्ञात कीजिए | इनकी तुलना कीजिए |"
+   "text": "Q1. The following frequency distribution gives the monthly consumption of electricity of 68 consumers of a locality. Find the median, mean and mode of the data and compare them."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "माध्यक (Median) के लिए",
+   "text": "For Median",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "34 संचयी बारंबारता के 42 में शामिल है |"
+   "text": "34 lies in the cumulative frequency 42."
   },
   {
    "type": "text",
-   "text": "इसलिए, माध्यक वर्ग 125 - 145 है |"
+   "text": "Therefore, the median class is 125 - 145."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "l = 125, f = 20, cf = 22 (माध्यक वर्ग से ठीक ऊपर वाला संचयी बारंबारता) और",
+   "term": "Therefore,",
+   "text": "l = 125, f = 20, cf = 22 (cumulative frequency of the class preceding the median class) and",
    "color": "red"
   },
   {
@@ -451,44 +451,44 @@
   },
   {
    "type": "heading",
-   "text": "बहुलक के लिए",
+   "text": "For Mode",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "सारणी से हमें ज्ञात होता है कि वर्ग 125 - 145 की बारंबारता सबसे अधिक है इसलिए बहुलक वर्ग 125 - 145 है"
+   "text": "From the table we find that the class 125 - 145 has the maximum frequency, therefore the modal class is 125 - 145."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "l = 125, f₀ = 13, f₁ = 20, f₂ = 14 और h = 20",
+   "term": "Therefore,",
+   "text": "l = 125, f₀ = 13, f₁ = 20, f₂ = 14 and h = 20",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "माध्यक = 137, माध्य = 137.058 और बहुलक = 135.76"
+   "text": "Median = 137, Mean = 137.058 and Mode = 135.76"
   },
   {
    "type": "text",
-   "text": "Q2. यदि नीचे दिए हुए बंटन का माध्यक 28.5 हो तो x और y के मान ज्ञात कीजिए:"
+   "text": "Q2. If the median of the distribution given below is 28.5, find the values of x and y:"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "दिया है, माध्यक = 28.5,"
+   "text": "Given, Median = 28.5,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "28.5 वर्ग-अन्तराल 20 - 30 में शामिल है |",
+   "term": "Therefore,",
+   "text": "28.5 lies in the class interval 20 - 30.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसलिए, l = 20, f = 20, h = 10 और cf = 5 + x"
+   "text": "Therefore, l = 20, f = 20, h = 10 and cf = 5 + x"
   },
   {
    "type": "text",
@@ -496,11 +496,11 @@
   },
   {
    "type": "text",
-   "text": "अब, 45 + x + y = 60"
+   "text": "Now, 45 + x + y = 60"
   },
   {
    "type": "text",
-   "text": "अथवा x + y = 60 - 45"
+   "text": "or x + y = 60 - 45"
   },
   {
    "type": "text",
@@ -508,7 +508,7 @@
   },
   {
    "type": "text",
-   "text": "8 + y = 15 समी० (1) से"
+   "text": "8 + y = 15 from Eq. (1)"
   },
   {
    "type": "text",
@@ -520,104 +520,104 @@
   },
   {
    "type": "text",
-   "text": "x = 8, और y = 7"
+   "text": "x = 8, and y = 7"
   },
   {
    "type": "text",
-   "text": "Q3. एक जीवन बीमा एजेंट 100 पॉलिसी धारकों कि आयु के बंटन के निम्नलिखित आँकड़े ज्ञात करता है | माध्यक आयु परिकलित कीजिए, यदि पॉलिसी केवल उन्हीं व्यक्तियों को दी जाती है, जिनकी आयु 18 वर्ष या उससे अधिक हो, 60 वर्ष से कम हो |"
+   "text": "Q3. A life insurance agent found the following data for distribution of ages of 100 policy holders. Calculate the median age, if policies are given only to persons having age 18 years onwards but less than 60 years."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q4. एक पौधे कि 40 पत्तियों कि लंबाइयाँ निकटतम मिलीमीटरों में मापी जाती है तथा प्राप्त ऑकड़ों को निम्नलिखित"
+   "text": "Q4. The lengths of 40 leaves of a plant are measured correct to the nearest millimetre, and the data obtained is"
   },
   {
    "type": "heading",
-   "text": "सारणी के रूप में निरुपित किया जाता है",
+   "text": "represented in the following table:",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "पत्तियों की माध्यक लंबाई ज्ञात कीजिए |"
+   "text": "Find the median length of the leaves."
   },
   {
    "type": "def",
-   "term": "संकेत",
-   "text": "माध्यक ज्ञात करने के लिए, आँकड़ों को सतत वर्ग अंतरालों में बदलना पड़ेगा, क्योंकि सूत्र में वर्ग अंतरालों को सतत मन गया है | तब ये वर्ग 117.5 - 126.5 - 135.5,...,171.5 - 180.5 में बदल जाते हैं |",
+   "term": "Hint",
+   "text": "To find the median, the data needs to be converted into continuous class intervals, because the formula assumes continuous class intervals. The classes then change to 117.5 - 126.5, 126.5 - 135.5, ., 171.5 - 180.5.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q5. निम्नलिखित सारणी 400 नियाँन लैंपों के जीवनकालों (life time) को प्रदर्शित करती है:"
+   "text": "Q5. The following table gives the distribution of the life time of 400 neon lamps:"
   },
   {
    "type": "text",
-   "text": "एक लैंप का माध्यक जीवन काल ज्ञात कीजिए |"
+   "text": "Find the median life time of a lamp."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q6. एक स्थानीय टेलीफ़ोन निर्देशिका से 100 कुलनाम (surnames) लिए और उनमें प्रयुक्त अंग्रेज़ी वर्णमाला के अक्षरों"
+   "text": "Q6. 100 surnames were randomly picked up from a local telephone directory and the frequency distribution of the number of letters in the English alphabets in the surnames was"
   },
   {
    "type": "heading",
-   "text": "की संख्या का निम्नलिखित बारंबारता बंटन प्राप्त हुआ",
+   "text": "obtained as follows:",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "कुलनामों में माध्यक अक्षरों कि संख्या ज्ञात कीजिए | कुलनामों में माध्य अक्षरों कि संख्या ज्ञात कीजिए | साथ ही, कुलनामों का बहुलक ज्ञात कीजिए |"
+   "text": "Determine the median number of letters in the surnames. Find the mean number of letters in the surnames. Also, find the modal size of the surnames."
   },
   {
    "type": "text",
-   "text": "Q7. नीचे दिया हुआ बंटन एक कक्षा के 30 विधार्थियों के भार दर्शा रहा है | विधार्थियों का माध्यक भार ज्ञात कीजिए |"
+   "text": "Q7. The distribution below gives the weights of 30 students of a class. Find the median weight of the students."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 14.4",
+   "text": "Exercise 14.4",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित बंटन किसी फैक्ट्री के 50 श्रमिकों कि दैनिक आय दर्शाता है:"
+   "text": "Q1. The following distribution gives the daily income of 50 workers of a factory:"
   },
   {
    "type": "text",
-   "text": "\"उपरोक्त बंटन को एक कम प्रकार ' के संचयी बारंबारता बंटन में बदलिए और उसका तोरण खींचिए |"
+   "text": "Convert the distribution above to a less than type cumulative frequency distribution, and draw its ogive."
   },
   {
    "type": "text",
-   "text": "Q2. किसी कक्षा के 35 विधार्थियों कि मेडिकल जाँच के समय, उनके भार निम्नलिखित रूप में रिकॉर्ड किए गए:"
+   "text": "Q2. During the medical check-up of 35 students of a class, their weights were recorded as follows:"
   },
   {
    "type": "text",
-   "text": "उपरोक्त आँकड़ों के 'लिए कम प्रकार का तोरण' खींचिए | इसके बाद माध्यक भार ज्ञात कीजिए |"
+   "text": "Draw a less than type ogive for the given data. Hence obtain the median weight."
   },
   {
    "type": "text",
-   "text": "Q3. निम्नलिखित सारणी किसी गाँव के 100 फार्मों में हुआ प्रति हेक्टेयर (ha) गेंहूँ का उत्पादन दर्शाते हैं:"
+   "text": "Q3. The following table gives production yield per hectare (ha) of wheat of 100 farms of a village:"
   },
   {
    "type": "text",
-   "text": "इस बंटन को 'अधिक के प्रकार के ' बंटन में बदलिए और फिर उसका तोरण खींचिए |"
+   "text": "Change the distribution to a more than type distribution, and draw its ogive."
   },
   {
    "type": "icons",
@@ -625,19 +625,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 14.1"
+     "label": "Exercise 14.1"
     },
     {
      "icon": "ic_2",
-     "label": "माध्य ज्ञात करने"
+     "label": "To find the mean"
     },
     {
      "icon": "ic_3",
-     "label": "डतां = - 480 + -"
+     "label": "Σfᵢdᵢ = -480 + (-"
     },
     {
      "icon": "ic_4",
-     "label": "ज्ञात कीजिए"
+     "label": "frequency f."
     }
    ]
   }

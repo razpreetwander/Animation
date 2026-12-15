@@ -1,249 +1,249 @@
 {
- "title": "(भाग-2) पाठ-12 उपभोक्ता संरक्षण",
+ "title": "(Part-2) Chapter-12 Consumer Protection",
  "subtitle": "BUSINESS STUDIES II · GRADE 12 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "उपभोक्ताओ को उत्पादकों एवं विक्रेताओं के अनुचित व्यवहारों से बचाना उपभोक्ता संरक्षण कहलाता है। इसके माध्यम से न केवल उपभोक्ताओं को उनके अधिकारों एवं उत्तरदायित्वों के बारे में शिक्षित किया जाता है अपितु उनकी शिकायतों का निवारण भी किया जाता है। आमतौर पर ग्राहण निम्निलिखित तरीयों से शोषित किए जातें हैं: - (1) मिलावट (2) घटिया गुणवत्ता आदि।"
+   "text": "Protecting consumers from the unfair practices of producers and sellers is called consumer protection. Through this, consumers are not only educated about their rights and responsibilities, but their complaints are also redressed. Generally, customers are exploited in the following ways: - (1) Adulteration (2) Inferior quality, etc."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ताओं केके दृष्टिकोण सेसे उपभोक्ता संरक्षण का महत्व",
+   "text": "Importance of Consumer Protection from the Consumers' Point of View",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-2) पाठ-12 उपभोक्ता संरक्षण",
+   "caption": "(Part-2) Chapter-12 Consumer Protection",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. उपभोक्ताओं की अज्ञानता:- अधिकांश उपभोक्ताओं को अपने अधिकारों एवं उपलब्ध समाधानों का ज्ञान नहीं होने के कारण उनका शोषण किया जाता है अतः उपभोक्ताओं को शोषण से बचाने के लिए उपभोक्ता संरक्षण की आवश्यकता है।",
-    "2. असंगठित उपभोक्ता:- भारत में उपभोक्ता अभी भी असंगठित है तथा यहाँ उपभोक्ता संगठनों की कमी भी है जिसके कारण उपभोक्ता संरक्षण आवश्यक है।",
-    "3. उपभोक्ताओं का व्यापक शोषण:- उपभोक्ताओं को बड़े स्तर पर अनुचित व्यवहार का सामना करना पड़ रहा है इसलिए उनका संरक्षण आवश्यक है।"
+    "1. Consumer Ignorance: - Most consumers are exploited because they do not have knowledge of their rights and available reliefs; therefore, consumer protection is needed to save consumers from exploitation.",
+    "2. Unorganised Consumers: - Consumers in India are still unorganised and there is also a shortage of consumer organisations here, due to which consumer protection is necessary.",
+    "3. Widespread Exploitation of Consumers: - Consumers are facing unfair practices on a large scale, therefore their protection is necessary."
    ]
   },
   {
    "type": "heading",
-   "text": "व्यवसाय केके दृष्टिकोण सेसे उपभोक्ता संरक्षण का महत्त्व",
+   "text": "Importance of Consumer Protection from the Point of View of Business",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. व्यवसाय का दीर्घ अवधिक हित:- वैश्वीकरण के पश्चात अब प्रतियोगिता विश्व स्तर की हो गई है। अतः व्यवसाय बाजार का बड़ा अंश केवल तभी जीता जा सकता है जब वे अपने उपभोक्ताओं की आवश्यकताओं को ध्यान में रखते हुए अपने उत्पाद का विकास करे।",
-    "2. नैतिक औचित्य:- यह किसी भी व्यवसाय की नैतिक जिम्मेदारी होती है की वह उपभोक्ता के हितों की रक्षा करे तथा किसी भी प्रकार की गलत गतिविधियों, जैसे दोषपूर्ण तथा असुरक्षित उत्पाद, मिलावट, झूठ तथा धोखेबाज विज्ञापन इत्यादि से बचे।",
-    "3. व्यवसाय समाज केके संसाधनों का प्रयोग करता हैहै:- प्रत्येक व्यवसाय द्वारा समाज के संसाधनों को प्रयोग किया जाता है, अतः यह उनका कर्त्तव्य हो जाता है की समाज के हित में कार्य करे।",
-    "4. समाजिक उत्तरदायित्व:- व्यवसाय का विभिन्न समूहों जैसे स्वामियों, कर्मचारियों, सरकार, उपभोक्ताओं आदि के प्रति सामाजिक उत्तरदायित्व है। अतः उपभोक्ताओं को उचित कीमत पर सही गुणवत्ता वाली वस्तुएँ उपलब्ध की जानी चाहिए।",
-    "5. सरकारी हस्तक्षेप:- यदि कोई व्यवसाय, अनुचित व्यापार व्यहार करता है, तो सरकार हस्तक्षेप करती है और व्यवसाय की ख्याति का नुकसान होता है।"
+    "1. Long-term Interest of Business: - After globalisation, competition has now become global. Hence, businesses can win a large share of the market only when they develop their products keeping the needs of their consumers in mind.",
+    "2. Moral Justification: - It is the moral responsibility of any business to protect the interests of consumers and stay away from any kind of wrong activities, such as defective and unsafe products, adulteration, false and deceptive advertisements, etc.",
+    "3. Business Uses Society's Resources: - Every business uses the resources of society, so it becomes their duty to work in the interest of society.",
+    "4. Social Responsibility: - Business has social responsibility towards various groups such as owners, employees, government, consumers, etc. Therefore, goods of right quality should be made available to consumers at reasonable prices.",
+    "5. Government Intervention: - If a business indulges in unfair trade practices, the government intervenes and the goodwill of the business suffers a loss."
    ]
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता संरक्षण कानून 1986",
+   "text": "Consumer Protection Act, 1986",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "उपभोक्ता का अर्थ",
-   "text": "कोई भी व्यक्ति जो माल या सेवाएँ प्रतिफल के रूप में प्राप्त करता है या उनका प्रयोग करता है। लेकिन इसमें पुनः बिक्री या वाणिज्यिक उद्देश्यों के लिए प्राप्त माल या सेवाएँ शामिल नहीं है।",
+   "term": "Meaning of Consumer",
+   "text": "Any person who obtains or uses goods or services for consideration. However, this does not include goods or services obtained for resale or commercial purposes.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उपभोक्ता संरक्षण अधिनियम, 1986"
+   "text": "The Consumer Protection Act, 1986"
   },
   {
    "type": "def",
-   "term": "उपभोक्ता संरक्षण का अर्थ",
-   "text": "उपभोक्ता संरक्षण अधिनियम, 1986 के अनुसार उपभोक्ता संरक्षण का अर्थ है।",
+   "term": "Meaning of Consumer Protection",
+   "text": "Meaning of Consumer Protection according to the Consumer Protection Act, 1986:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उपभोक्ताओं के विभिन्न अधिकारों को मान्यता देकर उपभोक्ताओं के हितों का संरक्षण एवं संवर्द्धन करना।",
-    "2. जिला, राज्य और राष्ट्रीय स्तर पर त्रि-स्तरीय प्रवर्तन तंत्र की स्थापना करके उपभोक्ताओं की शिकायतों का आसान, तीव्र एवं मितव्ययी समाधान करना है।"
+    "1. Protecting and promoting the interests of consumers by recognising various rights of consumers.",
+    "2. Providing easy, speedy, and economical redressal of consumer grievances by establishing a three-tier enforcement machinery at the district, state, and national levels."
    ]
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता केके अधिकार",
+   "text": "Consumer Rights",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उपभोक्ता संरक्षण अधिनियम 1986 में उपभोक्ताओं को छः अधिकार दिये गए हैहै, जो निम्निलिखित हैहै: -"
+   "text": "Six rights have been given to consumers in the Consumer Protection Act, 1986, which are as follows: -"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सुरक्षा का अधिकार:- इसका अभिप्राय है स्वास्थ्य के लिए हानिकारक उत्पादों तथा सेवाओं के विरुद्ध संरक्षण प्राप्त करना। (उदाहरण आइएसआई चिन्ह वाले बिजली के उपकरणों का उपयोग) उपभोक्ता को ऐसी वस्तुओं तथा सेवाओं से सुरक्षा का अधिकार होता है जिनसे उसे कोई हानि हो सकती है।",
-    "2. सूचना प्राप्त करने का अधिकार:- इसका अभिप्राय है उपभोक्ता का वस्तुओं एवं सेवाओं की गुणवत्ता आदि के संबंध में पूर्ण सूचना प्राप्त करना ताकि वह खरिदने से पूर्व ठीक निर्णय ले सके। उदाहरण केके लिए:- उत्पाद की मात्रा, शुद्धता, प्रयोग में बढ़ती जाने वाली सावधानियाँ, पुनप्रयोग, संभावित जोखिम एव साइडफेक्ट।",
-    "3. चुनाव / चयन का अधिकार:- उपभोक्ता को उपलब्ध वस्तुओं तथा सेवाओं में से अपनी इच्छानुसार चयन / चुनाव करने का अधिकार है। वह किसी भी संस्था द्वारा उत्पादित किसी भी किस्म की वस्तु पसंद कर सकता है। कोई भी व्यक्ति उसकी पसंद को अनुचित ढंग से प्रभावित करता है, यह उसके अधिकार में विघ्न माना जाता है।",
-    "4. शिकायत का अधिकार:- उपभोक्ता को अधिकार है की वह वस्तुओं अथवा सेवाओं से अंसतुष्ट होने की स्थिति में उपयुक्त मंच के समक्ष शिकायत दर्ज कर सके।",
-    "5. क्षतिपूर्ति का अधिकार:- उपभोक्ता को अधिकार है की यदि किसी वस्तु अथवा सेवा से उसे कोई हानि हुई है तो वह क्षतिपूर्ति / उपचार पा सकता है। इसके लिए सरकार द्वारा त्रि-स्तरीय प्रवर्तन तंत्र की स्थापना की गई है जो की जिला, राज्य और राष्ट्रीय स्तर पर कार्य करती है।",
-    "6. उपभोक्ता शिक्षा का अधिकार:- उपभोक्ता को आजीवन भली प्रकार सूचना प्राप्त करने तथा जानकारी प्राप्त करने का"
+    "1. Right to Safety: - This means getting protection against products and services that are harmful to health. (Example: using electrical appliances with an ISI mark.) A consumer has the right to safety against such goods and services from which he may suffer any harm.",
+    "2. Right to Information: - This means the consumer obtaining complete information regarding the quality, etc., of goods and services so that he can make the right decision before buying. For example: - quantity of the product, purity, precautions to be taken in use, reuse, potential risks, and side effects.",
+    "3. Right to Choose: - A consumer has the right to select/choose as per his wish from the available goods and services. He can prefer any variety of goods produced by any enterprise. If any person unfairly influences his choice, it is considered an interference in his right.",
+    "4. Right to Complain / Right to be Heard: - A consumer has the right to file a complaint before an appropriate forum in the event of being dissatisfied with goods or services.",
+    "5. Right to Seek Redressal: - A consumer has the right to get compensation/relief if he has suffered any loss from any good or service. For this, a three-tier enforcement machinery has been established by the government, which functions at the district, state, and national levels.",
+    "6. Right to Consumer Education: - The consumer has the right to remain well-informed and acquire knowledge throughout life."
    ]
   },
   {
    "type": "text",
-   "text": "अधिकार है। इसके माध्यम से उपभोक्ता जागरूक बना रहता है। उपभोक्ताओं को जन संचार माध्यमों से अधिकारों और उपलब्ध उपचारों से अवगत कराया जाना चाहिए। भारत सरकार ने विद्यालय शिक्षा पाठ्यक्रम में उपभोक्ता शिक्षा को शामिल किया है तथा मिडिया का सहारा भी ले रही है। उपभोक्ताओं को अपने अधिकारों की जानकरी देने के लिए।"
+   "text": "Through this, the consumer remains aware. Consumers should be made aware of their rights and available reliefs through mass media. The Government of India has included consumer education in school curricula and is also taking the help of media to inform consumers about their rights."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ताओं केके दायित्व / जिम्मेदारी",
+   "text": "Consumer Responsibilities",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. उपभोक्ता को अपने अधिकारों का उपयोग करना चाहिए:- उपभोक्ता को बाजार से क्रय की गई वस्तुओं अथवा सेवाओं के संबंध में अपने अधिकारों की जानकारी होनी चाहिए ताकि उनका प्रयोग किया जा सके।",
-    "2. उपभोक्ता को सावधान उपभोक्ता होना चाहिए:- उत्पाद अथवा सेवाएँ क्रय करते समय उपभोक्ता को सदैव जागरूक रहना चाहिए ताकि शोषण से बचा जा सके।",
-    "3. उपभोक्ता को शिकायत अवश्य दर्ज करवानी चाहिए:- प्राप्त की गई किसी वस्तु अथवा सेवा में कमी निकलने पर उपभोक्ता को उपयुक्त फोरम में अपनी शिकायत अवश्य दर्ज करवानी चाहिए।",
-    "4. केश-मेमो लेना चाहिए:- उपभोक्ता को कैश मीमो पर जोर देना चाहिए जो कि क्रय का सबूत होती है, जिससे बाद में शिकायत हो सकेऔर हर्जाना मिल सके।",
-    "5. उपभोक्ता को गुणवत्ता जागरूक होना चाहिए:- उपभोक्ता को केवल मानक वस्तुएँ ही खरीदनी चाहिए जैसे बिजली के उपकरण पर आईएसआई चिन्ह, खाद्य उत्पादों पर एफपीओ तथा गहनों पर हालमार्क का चिन्ह आदि देखकर ही खरीदना चाहिए। यानि की उसे वस्तु की गुणवत्ता के संबंध में सदैव जागरूक रहना चाहिए।",
-    "6. विज्ञापन विंसगतियों की जानकारी:- उपभोक्ता को विज्ञापन सम्बन्धित विंसगतियों को प्रयोजक की जानकारी में लाना चाहिए और उसे बन्द करवाना चाहिए।",
-    "7. अपने कानूनी अधिकारों का प्रयोग करना:- यदि निर्माता या क्रेता द्वारा उपभोक्ता के किसी अधिकार का उल्लंघन किया जाता हो तो उपभोक्ता को उपभोक्ता संरक्षण अधिकनियम 1986 के अंतर्गत गठित कानूनी तंत्र में अपनी शिकायत दर्ज करानी चाहिए। उपभोक्ता संरक्षपण अधिनियम, 1986 की निशेषता और प्रावधान:- शिकायत कोन दर्ज करवा सकता हैहै? उचित उपभोक्ता फोरम में शिकायत निम्नांकित द्वारा की जा सकती है:-",
-    "1. किस उपभोक्ता द्वारा",
-    "2. किसी पंजीकृत उपभोक्ता संघ द्वारा",
-    "3. केन्द्रीय अथवा राज्य सरकार द्वारा",
-    "4. एक जैसे हित वाले कई उपभोक्ताओं की ओर से एक अधिक उपभोक्ताओं द्वारा",
-    "5. मृत उपभोक्ता के कानूनी प्रतिनिधि द्वारा किसके खिलाफ शिकायत दर्ज कराई जा सकती हैहै? उपभोक्ता संरक्षण अधिनियम 1986, हर बड़े, छोटे, निजी या सार्वजनिक उपक्रमों, सहकारी क्षेत्र निर्माता, व्यापारी थोक विक्रेता, खुदरा विक्रेता, माल की सेवाएँ, सभी पर लागू होता है।"
+    "1. Consumer Must Exercise His Rights: - A consumer should be aware of his rights regarding the goods or services bought from the market so that they can be used.",
+    "2. Consumer Must Be a Cautious Consumer: - While buying products or services, the consumer should always remain aware so that exploitation can be avoided.",
+    "3. Consumer Must File a Complaint: - When a defect is found in any good or service obtained, the consumer must file a complaint in an appropriate forum.",
+    "4. Must Take a Cash Memo: - A consumer should insist on a cash memo, which is proof of purchase, so that a complaint can be made later and compensation can be obtained.",
+    "5. Consumer Must Be Quality-Conscious: - A consumer should buy only standardised goods, such as checking the ISI mark on electrical appliances, the FPO mark on food products, and the Hallmark on jewellery, etc. That is, he should always remain aware regarding the quality of the good.",
+    "6. Information on Discrepancies in Advertisements: - A consumer should bring discrepancies related to advertisements to the notice of the sponsor and get them stopped.",
+    "7. Exercising Legal Rights: - If any right of a consumer is violated by a manufacturer or seller, the consumer should file his complaint before the legal machinery constituted under the Consumer Protection Act, 1986. Features and Provisions of the Consumer Protection Act, 1986: - Who Can File a Complaint? A complaint before the appropriate consumer forum can be made by the following: -",
+    "1. By any consumer",
+    "2. By any registered consumer association",
+    "3. By the Central or State Government",
+    "4. By one or more consumers on behalf of many consumers having the same interest",
+    "5. By a legal representative of a deceased consumer. Against Whom Can a Complaint Be Filed? The Consumer Protection Act, 1986 applies to all large, small, private or public enterprises, cooperative sector, manufacturers, traders, wholesalers, retailers, and goods and services."
    ]
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित केके लिखाफ शिकायत दर्ज कराई जा सकती हैहै",
+   "text": "A complaint can be filed against the following",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "1. किसी दोषपूर्ण माल केके बिक्रेता या निमार्ता",
+   "text": "1. Seller or manufacturer of any defective goods",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "दोष",
-   "text": "माल की शुद्धता, मात्रा या गुणवत्ता में कमी दोष कहलाती है।",
+   "term": "Limitations",
+   "text": "Shortcoming in the purity, quantity, or quality of goods is called a defect.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. ऐसा आपूर्तिकर्ता जिसकी सेवाओं में किसी भी रूप में कमी हो:-"
+    "2. A supplier whose services have a deficiency in any form: -"
    ]
   },
   {
    "type": "def",
-   "term": "कमी",
-   "text": "सेवाओं में अपूर्णता, गुणवत्ता, सेवाओं, की प्रकृति अथवा प्रदर्शन में कमी। उपभोक्ता संरक्षण अधिनियम, 1986 कमी को निम्न रूप में परिभाषित करती है। \"कोई गलती, दोष, कमी, गुणवत्ता, प्रकृति या प्रदर्शन में उपर्यापत्तता\"। सेवा वह है जो आपूर्तिकर्ता द्वारा निःशुल्क नहीं प्रदान की गई। किसी बैंक द्वारा",
+   "term": "Deficiency",
+   "text": "Imperfection, shortcoming in quality, nature, or performance of services. The Consumer Protection Act, 1986 defines deficiency as: \"any fault, defect, shortcoming, inadequacy in quality, nature, or performance\". A service is one that has not been provided free of charge by the supplier. By a bank",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उदाहरण के लिए एक चैक बुक करने में देरी, चैक के नकदीकरण में देरी।"
+   "text": "For example, delay in issuing a cheque book, delay in encashment of a cheque."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता संरक्षण अधिनियम 1986 केके अंतर्गत उपचार एजेनसियाँ",
+   "text": "Redressal Agencies under the Consumer Protection Act, 1986",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उपभोक्ता की शिकायतों का समाधान कराने हेतु उपभोक्ता संरक्षण अधिनियम एक त्रिस्तरीय तंत्र की स्थापना सरकार द्वारा"
+   "text": "To redress consumer complaints, a three-tier machinery under the Consumer Protection Act by the government"
   },
   {
    "type": "heading",
-   "text": "की गई",
+   "text": "was established.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "DIrect Appeal राष्ट्रीय आयोग Direct Appeal राय आयोग Direct Appeal जला मंच उपचार ऐजेंसियाँ जिला मंच राज्य अयोग राष्ट्रीय आयोग स्थापना. | राज्य सरकार द्वारा राज्य सरकार केंद्रीय राज्य द्वारा सरकार द्वारा सदस्य... | अन्य सदस्यः02=02 अध्यक्षन=1 (जिनमे से कम से कम एक महिला) अध्यक्ष=1 अन्य सदस्य+02=02 (जिनमे से कम से कम एक महिला) अध्यक्ष=1 अन्य सदस्य-02=02 अन्य सदस्य>= कम से (जिनमे से कम से कम एक महिला) मूल्य तथा रूपये से मुआवजा ज्यादा और 20 लाख रूपये तक 20 लाख एक करोड़ तक एक करोड़ से ज्यादा शिकायत हैडल करने की प्रक्रिया शिकायत प्राप्ति-+ विरोधी पक्ष को सूचना माल को प्रयोशाला जैसा की जिला भेजना यदि माल दोषपूर्ण दोषपूर्ण है तो शिकायत करने वाले को मंच जिला मंच"
+   "text": "Direct Appeal: National Commission | Direct Appeal: State Commission | Direct Appeal: District Forum. Redressal Agencies: District Forum | State Commission | National Commission. Establishment: By the State Government | By the State Government | By the Central Government. Members: President = 1, Other members = 2 (of whom at least one is a woman) | President = 1, Other members = 2 (of whom at least one is a woman) | President = 1, Other members >= 2 (of whom at least one is a woman). Value and Compensation: Up to Rs. 20 lakh | More than Rs. 20 lakh and up to Rs. 1 crore | More than Rs. 1 crore. Complaint Handling Procedure: Receipt of complaint -> Notice to the opposite party -> Sending goods to laboratory -> If goods are defective, providing relief to the complainant (State Commission and National Commission: same as District Forum)."
   },
   {
    "type": "def",
-   "term": "उचित उपचार जैसे",
-   "text": "हर्जाना देना, दोष दूर करना आदि। पर जैसा की जिला मंच पर जिला मंच पर निर्णय के निर्णय के 30 निर्णय के 30 दिनों विरुद्ध... | निर्णय के 30 दिनों में राज्य आयोग में दिनों राष्ट्रीय... | सर्वोच्च न्यायालय अपील आयोग में में",
+   "term": "Appropriate relief such as",
+   "text": "paying compensation, removing the defect, etc. (Same as in the District Forum). Against the decision: Appeal to the State Commission within 30 days of the decision | Appeal to the National Commission within 30 days of the decision | Appeal to the Supreme Court within 30 days of the decision.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "नोट",
-   "text": "सर्वोच्य न्यायालय तक केवल वही मुकद्दमा जा सकता है जिसको सीधा राज्य या राष्ट्रीय आयोग में दर्ज किया गया है। जिला मंच पर दर्ज मुकद्दमा, राष्ट्रीय आयोग तक ख़त्म हो जाता है।",
+   "term": "Note",
+   "text": "Only those cases can reach the Supreme Court that were originally filed directly in the State or National Commission. A case filed in the District Forum concludes at the National Commission.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता संरक्षण कानून का सीमा क्षेत्र”",
+   "text": "Scope of the Consumer Protection Act",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "यह कानून सभी वस्तुओं और सेवाओं पर लागू होता है केवल वाणिज्यिक उद्देश्यों को छोड़कर, चाहे वे निजी, पब्लिक था सहकारी क्षेत्र द्वारा उपलब्ध करवाई गई हो। इसके अन्तर्गत जन उपयोगी सेवाएँ भी शामिल है। इस कानून के तहत कोई भी अन्तः उपभोक्ता, पंजीकृत उपभोक्ता संघ, राज्य या केंद्रीय सरकार शिकायत दर्ज करवा सकता है। शिकायत व्यक्तिगत रूप से या डाक द्वारा दर्ज करवाई जा सकती है। शिकायत दर्ज करवाने की कोई फीस नहीं है। शिकायत माल में दोष या सेवाओं में कमी से सम्बंधित हो सकती है यह कीमत विभेद या अनुचित व्यापर व्यवहार से भी सम्बंधित हो सकती है।"
+   "text": "This Act applies to all goods and services except those meant for commercial purposes, whether provided by the private, public, or cooperative sector. It also covers public utility services. Under this Act, any consumer, registered consumer association, or State or Central Government can file a complaint. A complaint can be filed in person or by post. There is no fee for filing a complaint. A complaint may relate to defects in goods or deficiency in services; it may also relate to price discrimination or unfair trade practices."
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता को उपलब्ध उपचार",
+   "text": "Reliefs Available to Consumers",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. वस्तु अथवा सेवा की कमी को ठीक करना।",
-    "2. खराब वस्तु को बदल कर नई ठीक/सही वस्तु उपलब्ध करना।",
-    "3. उत्पाद के लिए दिए गए मूल्य को वापस करना।",
-    "4. उपभोक्ता को खराब वस्तु/सेवा/सेवा से होना वाली हानि की क्षतिपूर्ति करना।",
-    "5. अनुचित व्यापारिक व्यवहार को रोकना तथा उसकी पुनरावृत्ति न करना।",
-    "6. खराब तथा खतरनाक वस्तुओ की बिक्री पर रोक लगाना।",
-    "7. उपभोक्ता कल्याण कोष अथवा किसी व्यक्ति के पास धनराशि (घटिया माल के मूल्यों से 5 प्रतिशत से कम नहीं) जमा करना।",
-    "8. सुधार करके विज्ञापन को प्रस्तुत करना, ताकि विज्ञापन के प्रभाव को खत्म किया जा सके। कुछ महत्वपूर्ण उपभोक्ता संरक्षण संघों व गैर-सरकारी संगठन, जो उपभोक्ता संरक्षण कर रहे हैहै:-",
-    "1. उपभोक्ता समन्वय परिषद, दिल्ली।",
-    "2. कॉमन कॉज दिल्ली।",
-    "3. उपभोक्ता शिक्षा के हित में ऐच्छिक संगठन, दिल्ली।",
-    "4. मुम्बई ग्राहक पंचायत",
-    "5. उपभोक्ता संघ, कोलकता",
-    "6. उपभोक्ता एकता एंव प्रन्यास समिति, जयपुर इन उपभोक्ता संगठनों एंव गैर-सरकारी संगठनों द्वारा किये जाने वाले प्रमुख कार्य निम्नलिखित हैहै:-",
-    "1. प्रशिक्षण कार्यक्रम, म, सेमिनार तथा कार्यशाला आयोजित करके आम जनता को उपभोक्ता अधिकारों के सम्बन्ध में शिक्षा देना।",
-    "2. इस सम्बन्ध में प्रकाशन तथा पत्रिकाएँ जारी करना ताकि उपभोक्ता को जागरूक किया जा सके।",
-    "3. उपयुक्त उपभोक्ता न्यायालय में उपभोक्ता की ओर से शिकायत दर्ज करना।",
-    "4. निकृष्ट, मिलावटी पदार्थों इत्यादि के खिलाफ जागरूकता फैलाने के उदेश्य से, प्रदर्शनी आयोजित करना।",
-    "5. उपभोक्ताओ को क़ानूनी सहयता तथा उपचार कराने हेतु सहयता देना।",
-    "6. शोषणकारी एंव अनुचित व्यवहारों का सामना करने के लिए उपभोक्ताओ को प्रेरित करना।",
-    "7. खाद्य पदार्थों में मिलावट, दवाओं के दुरूपयोग के सम्बन्ध में फिल्‍म केसैट तैयार करना।"
+    "1. To remove the defect in goods or deficiency in service.",
+    "2. To replace the defective product with a new, defect-free one.",
+    "3. To refund the price paid for the product.",
+    "4. To pay compensation for any loss or injury suffered by the consumer due to the defective goods or deficient service.",
+    "5. To discontinue unfair trade practices and not repeat them.",
+    "6. To stop the sale of defective and hazardous goods.",
+    "7. To deposit an amount (not less than 5 percent of the value of such defective goods) in the Consumer Welfare Fund or with any specified person.",
+    "8. To issue corrective advertisements to neutralise the effect of a misleading advertisement. Some important consumer protection associations and non-governmental organisations working for consumer protection are:",
+    "1. Consumer Coordination Council, Delhi.",
+    "2. Common Cause, Delhi.",
+    "3. Voluntary Organisation in Interest of Consumer Education (VOICE), Delhi.",
+    "4. Mumbai Grahak Panchayat.",
+    "5. Consumer Association, Kolkata.",
+    "6. Consumer Unity and Trust Society (CUTS), Jaipur. The major functions performed by these consumer organisations and non-governmental organisations are as follows:",
+    "1. Educating the general public about consumer rights by organising training programmes, seminars, and workshops.",
+    "2. Bringing out publications and periodicals in this regard so that consumers can be made aware.",
+    "3. Filing complaints in appropriate consumer courts on behalf of consumers.",
+    "4. Organising exhibitions to spread awareness against inferior and adulterated products, etc.",
+    "5. Providing legal assistance to consumers and helping them obtain redressal.",
+    "6. Motivating consumers to stand up against exploitative and unfair practices.",
+    "7. Producing film cassettes regarding adulteration in food items and misuse of medicines."
    ]
   },
   {
    "type": "heading",
-   "text": "उपभोक्ता संरक्षा तरीके एंव साधन",
+   "text": "Ways and Means of Consumer Protection",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सरकार",
-   "text": "सरकार विभिन्न प्रावधान बनाकर उपभोक्ताओं का हित संरक्षित करती है। जैसे उपभोक्ता संरक्षण अधिनियम 1986 वस्तु विक्रय अधिनियम, 1930 भारती मानक अधिनयम ब्यूरो 1986 आदि उपभोक्ता शिकायत पर हजनि दिलवाने का त्रिपक्षीय तंत्र है। उपभोक्ता संगठनः- ये संगठन व्यवसायों पर दवाब बना सकते है कि गलत क्रियाविधियों तथा उपभोक्ताओं के शोषण से दूर रहे। उदाहरण:-",
+   "term": "Government",
+   "text": "The government protects consumer interests by enacting various provisions, such as the Consumer Protection Act, 1986, the Sale of Goods Act, 1930, the Bureau of Indian Standards Act, 1986, etc. There is a three-tier machinery for providing compensation on consumer complaints. Consumer Organisations: These organisations can pressurise businesses to stay away from malpractices and exploitation of consumers. Examples:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उपभोक्ता समन्वय परिषद, दिल्ली।",
-    "2. सामान्य संघ दिल्ली",
-    "3. उपभोक्ता संघ कोलकाता",
-    "4. मुंबई ग्राहक पंचायत, मुंबई आदि। व्यव्साहिक संगठनः- व्यापर, वाणिज्य एंव कारोबार का संघ जैसे भारतीय वाणिज्य मंडल का महासंघ तथा भारतीय उद्यम परिसंघ ने अपने सदस्यों के लिए ग्राहकों से व्यवहार करने के लिए आचार संहिता लागू की है।"
+    "1. Consumer Coordination Council, Delhi.",
+    "2. Common Cause, Delhi",
+    "3. Consumer Association, Kolkata",
+    "4. Mumbai Grahak Panchayat, Mumbai, etc. Business Associations: Associations of trade, commerce, and business, such as the Federation of Indian Chambers of Commerce and Industry (FICCI) and the Confederation of Indian Industry (CII), have implemented a code of conduct for their members on dealing with customers."
    ]
   },
   {
@@ -252,19 +252,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "उपभोक्ताओं केके "
+     "label": "Of Consumers"
     },
     {
      "icon": "ic_2",
-     "label": "व्यवसाय केके दृष"
+     "label": "Business Perspective"
     },
     {
      "icon": "ic_3",
-     "label": "उपभोक्ता संरक्षण"
+     "label": "Consumer Protection"
     },
     {
      "icon": "ic_4",
-     "label": "उपभोक्ता केके अध"
+     "label": "Consumer Rights"
     }
    ]
   }

@@ -1,22 +1,22 @@
 {
- "title": "पाठ 1. संख्या पद्धति",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1. Number Systems",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.1",
+   "text": "Exercise 1.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. 3 और 4 के बीच में छ: परिमेय संख्याएँ ज्ञात कीजिए |"
+   "text": "Q2. Find six rational numbers between 3 and 4."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 1. संख्या पद्धति",
+   "caption": "Chapter 1. Number Systems",
    "color": "green"
   },
   {
@@ -26,25 +26,25 @@
   },
   {
    "type": "def",
-   "term": "हमें छ",
-   "text": "संख्याएँ प्राप्त करना है |",
+   "term": "We have to find six",
+   "text": "numbers are to be found.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसलिए, 6 + 1 = 7 अब, 3 और 4 को परिमेय संख्या के रूप में व्यक्त करने पर,"
+   "text": "Therefore, 6 + 1 = 7. Now, expressing 3 and 4 as rational numbers,"
   },
   {
    "type": "text",
-   "text": "Q4. नीचे दिए गए कथन सत्य हैं या असत्य? कारण के साथ अपने उत्तर दीजिए।"
+   "text": "Q4. State whether the following statements are true or false? Give reasons for your answers."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) प्रत्येक प्राकृत संख्या एक पूर्ण संख्या होती है।",
-    "(ii) प्रत्येक पूर्णांक एक पूर्ण संख्या होती है।",
-    "(iii) प्रत्येक परिमेय संख्या एक पूर्ण संख्या होती है।"
+    "(i) Every natural number is a whole number.",
+    "(ii) Every integer is a whole number.",
+    "(iii) Every rational number is a whole number."
    ]
   },
   {
@@ -56,173 +56,173 @@
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) प्रत्येक प्राकृत संख्या एक पूर्ण संख्या होती है। (सत्य)"
+    "(i) Every natural number is a whole number. (True)"
    ]
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "क्योंकि पूर्ण संख्या में सभी प्राकृत संख्याएँ शामिल हैं |",
+   "term": "Reason",
+   "text": "Because all natural numbers are included in whole numbers.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) प्रत्येक quits एक पूर्ण संख्या होती है। (असत्य)"
+    "(ii) Every integer is a whole number. (False)"
    ]
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "क्योंकि पूर्णांक में ऋणात्मक पूर्णांक भी होते हैं जबकि पूर्ण संख्याओं में कोई भी संख्या ऋणात्मक नहीं होता हैं |",
+   "term": "Reason",
+   "text": "Because integers also include negative integers, whereas no whole number is negative.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) प्रत्येक परिमेय संख्या एक पूर्ण संख्या होती है। (असत्य)"
+    "(iii) Every rational number is a whole number. (False)"
    ]
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "परिमेय संख्या में अन्य कई प्रकार के संख्याएँ आती है जिनकों पूर्ण संख्या के जैसे प्रदर्शित नहीं किया जा सकता है |",
+   "term": "Reason",
+   "text": "Rational numbers include many other types of numbers which cannot be represented like whole numbers.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.2",
+   "text": "Exercise 1.2",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. नीचे दिए गए कथन सत्य हैं या असत्य हैं? कारण के साथ अपने उत्तर दीजिए।"
+   "text": "Q1. State whether the following statements are true or false? Justify your answers."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) प्रत्येक अपरिमेय संख्या एक वास्तविक संख्या होती है।"
+    "(i) Every irrational number is a real number."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) प्रत्येक अपरिमेय संख्या एक वास्तविक संख्या होती है। (सत्य)"
+    "(i) Every irrational number is a real number. (True)"
    ]
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "क्योंकि वास्तविक संख्याओं में अपरिमेय संख्याएँ भी होती है |",
+   "term": "Reason",
+   "text": "Because real numbers also contain irrational numbers.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) संख्या रेखा का प्रत्येक fag के रूप का होता है, जहाँ m एक प्राकृत संख्या है।"
+    "(ii) Every point on the number line is of the form √m, where m is a natural number."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) संख्या रेखा का प्रत्येक बिन्दु के रूप का होता है, जहाँ m एक प्राकृत संख्या है। (असत्य)"
+    "(ii) Every point on the number line is of the form √m, where m is a natural number. (False)"
    ]
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "संख्या रेखा पर दोनों ऋणात्मक एवं धनात्मक संख्याएँ होती है, परन्तु प्रत्येक बिंदु पर एक वर्गमूल संख्या हो यह संभव नहीं है |",
+   "term": "Reason",
+   "text": "On the number line there are both negative and positive numbers, but it is not possible that there is a square root number at every point.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iii) प्रत्येक वास्तविक संख्या एक अपरिमेय संख्या होती है।"
+    "(iii) Every real number is an irrational number."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) प्रत्येक वास्तविक संख्या एक अपरिमेय संख्या होती है। (असत्य)"
+    "(iii) Every real number is an irrational number. (False)"
    ]
   },
   {
    "type": "def",
-   "term": "कारण",
-   "text": "क्योंकि वास्तविक संख्याओं के समूह में परिमेय सा संख्याएँ एवं अपरिमेय संख्याएँ दोनों होती हैं | केवल अपरिमेय संख्या नहीं होती हैं |",
+   "term": "Reason",
+   "text": "Because the set of real numbers contains both rational numbers and irrational numbers, not only irrational numbers.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q2. क्या सभी धनात्मक पूर्णांकों के वर्गमूल अपरिमेय होते हैं? यदि नहीं, तो एक ऐसी संख्या के वर्गमूल का उदाहरण दीजिए जो एक परिमेय संख्या है।"
+   "text": "Q2. Are the square roots of all positive integers irrational? If not, give an example of the square root of a number that is a rational number."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "सभी धनात्मक quien! के वर्गमूल अपरिमेय नहीं होते हैं, हम धनात्मक पूर्णांक 1, 2, 3, 4, 5, 6, 7, 8, और 9 का उदाहरण लेते है |"
+   "text": "The square roots of all positive integers are not irrational; we take the examples of positive integers 1, 2, 3, 4, 5, 6, 7, 8, and 9."
   },
   {
    "type": "text",
-   "text": "√1 = 1 (परिमेय)"
+   "text": "√1 = 1 (Rational)"
   },
   {
    "type": "text",
-   "text": "√2 = √2 (अपरिमेय)"
+   "text": "√2 = √2 (Irrational)"
   },
   {
    "type": "text",
-   "text": "√3 = √3 (अपरिमेय)"
+   "text": "√3 = √3 (Irrational)"
   },
   {
    "type": "text",
-   "text": "√4 = 2 (परिमेय)"
+   "text": "√4 = 2 (Rational)"
   },
   {
    "type": "text",
-   "text": "√5 = √5 (अपरिमेय)"
+   "text": "√5 = √5 (Irrational)"
   },
   {
    "type": "text",
-   "text": "√6 = √6 (अपरिमेय)"
+   "text": "√6 = √6 (Irrational)"
   },
   {
    "type": "text",
-   "text": "√7 = √7 (अपरिमेय)"
+   "text": "√7 = √7 (Irrational)"
   },
   {
    "type": "text",
-   "text": "√8 = √8 (अपरिमेय)"
+   "text": "√8 = √8 (Irrational)"
   },
   {
    "type": "text",
-   "text": "√9 = 3 (परिमेय) उपरोक्त उदाहरण में हम देखते हैं कि 1, 4 और 9 की वर्गमूल क्रमश: 1, 2, और 3 है जो परिमेय संख्या है |"
+   "text": "√9 = 3 (Rational). In the above examples, we see that the square roots of 1, 4 and 9 are 1, 2, and 3 respectively, which are rational numbers."
   },
   {
    "type": "text",
-   "text": "Q3. दिखाइए कि संख्या रेखा पर को किस प्रकार निरूपित किया जा सकता है।"
+   "text": "Q3. Show how √5 can be represented on the number line."
   },
   {
    "type": "heading",
@@ -231,7 +231,7 @@
   },
   {
    "type": "text",
-   "text": "OA = 1 इकाई, AB = 1 इकाई, समकोण ΔAOB में, पाइथोगोरस THY से,"
+   "text": "OA = 1 unit, AB = 1 unit, in right-angled ΔAOB, by Pythagoras theorem,"
   },
   {
    "type": "text",
@@ -247,7 +247,7 @@
   },
   {
    "type": "text",
-   "text": "OB = √2 अब समकोण ΔBOC में, पाइथोगोरस प्रमेय से,"
+   "text": "OB = √2. Now in right-angled ΔBOC, by Pythagoras theorem,"
   },
   {
    "type": "text",
@@ -263,7 +263,7 @@
   },
   {
    "type": "text",
-   "text": "OC = √3 अब समकोण ΔCOD में, पाइथोगोरस प्रमेय से,"
+   "text": "OC = √3. Now in right-angled ΔCOD, by Pythagoras theorem,"
   },
   {
    "type": "text",
@@ -279,7 +279,7 @@
   },
   {
    "type": "text",
-   "text": "OD = √4 = 2 अब समकोण ΔDOE में, पाइथोगोरस प्रमेय से,"
+   "text": "OD = √4 = 2. Now in right-angled ΔDOE, by Pythagoras theorem,"
   },
   {
    "type": "text",
@@ -299,20 +299,20 @@
   },
   {
    "type": "text",
-   "text": "अब O को केंद्र और OE को त्रिज्या मानकर एक चाप खींचेगे जो संख्या रेखा को OE' पर प्रतिच्छेद करता है जहाँ OE = OE'"
+   "text": "Now, taking O as centre and OE as radius, draw an arc which intersects the number line at OE' where OE = OE'"
   },
   {
    "type": "text",
-   "text": "= है |"
+   "text": "= √5."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.3",
+   "text": "Exercise 1.3",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित firs को दशमलव रूप में लिखिए और बताइए कि प्रत्येक का दशमलव प्रसार किस प्रकार का है:"
+   "text": "Q1. Write the following in decimal form and say what kind of decimal expansion each has:"
   },
   {
    "type": "heading",
@@ -321,7 +321,7 @@
   },
   {
    "type": "text",
-   "text": "Q2. आप जानते हैं कि 1/7 = 0.1̄4̄2̄8̄5̄7̄ है | वास्तव में, लंबा भाग दिए बिना क्या आप यह बता सकते हैं कि 2/7, 3/7, 4/7, 5/7, 6/7 के दशमलव प्रसार क्या है ? यदि हाँ, तो कैसे ?"
+   "text": "Q2. You know that 1/7 = 0.1̄4̄2̄8̄5̄7̄. Can you predict what the decimal expansions of 2/7, 3/7, 4/7, 5/7, 6/7 are, without actually doing the long division? If so, how?"
   },
   {
    "type": "text",
@@ -345,7 +345,7 @@
   },
   {
    "type": "text",
-   "text": "Q3. निम्नलिखित को p/q के रूप में व्यक्त कीजिए, जहाँ p और q पूर्णांक हैं तथा q ≠ 0 है:"
+   "text": "Q3. Express the following in the form p/q, where p and q are integers and q ≠ 0:"
   },
   {
    "type": "list",
@@ -356,29 +356,29 @@
   },
   {
    "type": "text",
-   "text": "हल : (i) माना x = 0.6̄ ............ (i)"
+   "text": "Solution: (i) Let x = 0.6̄ . (i)"
   },
   {
    "type": "heading",
-   "text": "दोनों तरफ 10 से गुना करने पर",
+   "text": "Multiplying both sides by 10",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "10x = 6.6̄ ............ (ii)"
+   "text": "10x = 6.6̄ . (ii)"
   },
   {
    "type": "heading",
-   "text": "अब समीकरण (ii) में से समी० (i) घटाने पर",
+   "text": "Now subtracting Eq. (i) from Eq. (ii)",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "10x = 6.6̄ ............ (ii)"
+   "text": "10x = 6.6̄ . (ii)"
   },
   {
    "type": "text",
-   "text": "− x = 0.6̄ ............ (i)"
+   "text": "− x = 0.6̄ . (i)"
   },
   {
    "type": "text",
@@ -390,12 +390,12 @@
   },
   {
    "type": "text",
-   "text": "अतः 0.6̄ = 6/9"
+   "text": "Hence, 0.6̄ = 6/9"
   },
   {
    "type": "def",
-   "term": "नोट",
-   "text": "जब 1 संख्या पर बार लगा हो तो 10 से गुना करेंगे, जब 2 संख्या पर बार लगा हो तो 100 से गुना होगा और जब 3 संख्या पर बार लगा हो तो 1000 से गुना करना होता है | जैसे - 0.6̄ हो तो 10 से, 0.6̄1̄ हो तो 100 से और 0.0̄0̄1̄ हो तो 1000 से",
+   "term": "Note",
+   "text": "When there is a bar over 1 digit, multiply by 10; when there is a bar over 2 digits, multiply by 100; and when there is a bar over 3 digits, multiply by 1000. For example, for 0.6̄ by 10, for 0.6̄1̄ by 100 and for 0.0̄0̄1̄ by 1000.",
    "color": "blue"
   },
   {
@@ -412,24 +412,24 @@
   },
   {
    "type": "text",
-   "text": "माना x = 0.47̄ ............... (1)"
+   "text": "Let x = 0.47̄ . (1)"
   },
   {
    "type": "heading",
-   "text": "समी० (1) में दोनों तरफ 10 से गुणा करने पर",
+   "text": "Multiplying both sides of Eq. (1) by 10",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "10x = 4.7̄ ............ (2) पुनः समी० (1) में दोनों तरफ 100 से गुणा करने पर"
+   "text": "10x = 4.7̄ . (2). Again multiplying both sides of Eq. (1) by 100"
   },
   {
    "type": "text",
-   "text": "100x = 47.7̄ ............ (3)"
+   "text": "100x = 47.7̄ . (3)"
   },
   {
    "type": "heading",
-   "text": "समीकरण (3) में से (2) घटाने पर",
+   "text": "Subtracting (2) from Eq. (3)",
    "color": "orange"
   },
   {
@@ -442,7 +442,7 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, 0.47̄ = 43/90"
+   "text": "Therefore, 0.47̄ = 43/90"
   },
   {
    "type": "list",
@@ -458,20 +458,20 @@
   },
   {
    "type": "text",
-   "text": "माना x = 0.0̄0̄1̄ ............... (1)"
+   "text": "Let x = 0.0̄0̄1̄ . (1)"
   },
   {
    "type": "heading",
-   "text": "समी० (1) में दोनों तरफ 1000 से गुणा करने पर",
+   "text": "Multiplying both sides of Eq. (1) by 1000",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "1000x = 1.0̄0̄1̄ ............ (2)"
+   "text": "1000x = 1.0̄0̄1̄ . (2)"
   },
   {
    "type": "heading",
-   "text": "समीकरण (2) में से (1) घटाने पर",
+   "text": "Subtracting (1) from Eq. (2)",
    "color": "green"
   },
   {
@@ -484,11 +484,11 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, 0.0̄0̄1̄ = 1/999"
+   "text": "Therefore, 0.0̄0̄1̄ = 1/999"
   },
   {
    "type": "text",
-   "text": "Q4. 0.99999..... को p/q रूप में व्यक्त कीजिए। क्या आप अपने उत्तर से आश्चर्यचकित हैं?"
+   "text": "Q4. Express 0.99999. in the form p/q. Are you surprised by your answer?"
   },
   {
    "type": "heading",
@@ -497,25 +497,25 @@
   },
   {
    "type": "text",
-   "text": "माना x = 0.99999..... ............... (1)"
+   "text": "Let x = 0.99999. . (1)"
   },
   {
    "type": "heading",
-   "text": "समी० (1) में दोनों तरफ 10 से गुणा करने पर",
+   "text": "Multiplying both sides of Eq. (1) by 10",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "10x = 9.99999..... ............ (2)"
+   "text": "10x = 9.99999. . (2)"
   },
   {
    "type": "heading",
-   "text": "समीकरण (2) में से (1) घटाने पर",
+   "text": "Subtracting (1) from Eq. (2)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "10x - x = 9.99999... - 0.99999..."
+   "text": "10x - x = 9.99999. - 0.99999."
   },
   {
    "type": "text",
@@ -523,48 +523,48 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, 0.99999... = 1"
+   "text": "Therefore, 0.99999. = 1"
   },
   {
    "type": "text",
-   "text": "Q5. 1/17 के दशमलव प्रसार में अंकों के पुनरावृत्ति खंड में अंकों की अधिकतम संख्या क्या हो सकती है ? अपने उत्तर की जाँच करने के लिए विभाजन क्रिया कीजिए |"
+   "text": "Q5. What can the maximum number of digits be in the repeating block of digits in the decimal expansion of 1/17? Perform the division to check your answer."
   },
   {
    "type": "text",
-   "text": "हल : 1/17 = 0.0588235294117647...... पुनरावृत्ति खंड में अंकों की अधिकतम संख्या 16 हो सकती है |"
+   "text": "Solution: 1/17 = 0.0588235294117647. The maximum number of digits in the repeating block can be 16."
   },
   {
    "type": "text",
-   "text": "औ िेिोईिीैऔ और q पूर्णांक हैं जिनका 1 के अतिरिक्त अन्य कोई उभयनिष्ट गुणनखंड नहीं है अर्थात ये सह- अभाज्य संख्याएं हैं और इनका सांत दशमलव प्रसार है |"
+   "text": "p and q are integers with no common factors other than 1, that is, they are co-prime numbers and they have a terminating decimal expansion."
   },
   {
    "type": "text",
-   "text": "सांत दशमलव प्रसार के लिए q का अभाज्य गुणनखंड 2n या 5n या 2m × 5n के रूप का होना चाहिए |"
+   "text": "For a terminating decimal expansion, the prime factorisation of q must be of the form 2n or 5n or 2m × 5n."
   },
   {
    "type": "text",
-   "text": "Q7. ऐसी तीन संख्याएँ लिखिए जिनके दशमलव प्रसार अनवसानी अनावर्ती हों |"
+   "text": "Q7. Write three numbers whose decimal expansions are non-terminating non-recurring."
   },
   {
    "type": "text",
-   "text": "हल: सभी अपरिमेय संख्याएँ अनवसानी अनावर्ती दशमलव प्रसार देती है | इसलिए तीन उदाहरण हैं – √2, √3, √5 आदि |"
+   "text": "Solution: All irrational numbers give non-terminating non-recurring decimal expansions. Therefore, three examples are – √2, √3, √5, etc."
   },
   {
    "type": "text",
-   "text": "अर्थात 0.714285 ……. और 0.81818181… के बीच तीन अपरिमेय संख्याएँ हैं |"
+   "text": "That is, there are three irrational numbers between 0.714285 ……. and 0.81818181…."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
     "(i) 0.72010010001……",
-    "(ii) 0.751121231234……..",
+    "(ii) 0.751121231234…….",
     "(iii) 0.80145672434890………"
    ]
   },
   {
    "type": "text",
-   "text": "Q9. बताइए कि निम्नलिखित संख्याओं में कौन-कौन संख्याएँ परिमेय और कौन-कौन संख्याएँ अपरिमेय हैं |"
+   "text": "Q9. Classify the following numbers as rational or irrational:"
   },
   {
    "type": "list",
@@ -575,11 +575,11 @@
   },
   {
    "type": "text",
-   "text": "े"
+   "text": "(i)"
   },
   {
    "type": "text",
-   "text": "हल: अपरिमेय संख्या हैं |"
+   "text": "Solution: It is an irrational number."
   },
   {
    "type": "list",
@@ -590,7 +590,7 @@
   },
   {
    "type": "text",
-   "text": "हल: परिमेय संख्या है |"
+   "text": "Solution: It is a rational number."
   },
   {
    "type": "list",
@@ -601,59 +601,59 @@
   },
   {
    "type": "text",
-   "text": "हल: परिमेय सख्या है |"
+   "text": "Solution: It is a rational number."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iv) 7.478778...."
+    "(iv) 7.478778."
    ]
   },
   {
    "type": "text",
-   "text": "हल: अपरिमेय संख्या हैं |"
+   "text": "Solution: It is an irrational number."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(v) 1.101001000100001….."
+    "(v) 1.101001000100001…."
    ]
   },
   {
    "type": "text",
-   "text": "हल: अपरिमेय संख्या हैं |"
+   "text": "Solution: It is an irrational number."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.4",
+   "text": "Exercise 1.4",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. उत्तरोत्तर आवर्धन करके संख्या रेखा पर 3.765 को देखिये |"
+   "text": "Q1. Visualise 3.765 on the number line, using successive magnification."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q2. 4 दशमलव स्थानों तक संख्या रेखा पर 4.2626.... को देखिए |"
+   "text": "Q2. Visualise 4.2626. on the number line, up to 4 decimal places."
   },
   {
    "type": "text",
-   "text": "हल: 4 दशमलव स्थान तक 4.2626.... है |"
+   "text": "Solution: Up to 4 decimal places, it is 4.2626."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 1.5",
+   "text": "Exercise 1.5",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित व्यंजकों में से प्रत्येक व्यंजक को सरल कीजिए :"
+   "text": "Q2. Simplify each of the following expressions:"
   },
   {
    "type": "list",
@@ -668,20 +668,20 @@
   {
    "type": "def",
    "term": "Note",
-   "text": "ध्यान दें कि यहाँ (3 + √3) और (2 + √2) के बीच गुणा कि क्रिया करना है इसलिए ऐसे प्रश्नों का हल दो प्रकार से किया जा सकता है |",
+   "text": "Note that here we have to perform multiplication between (3 + √3) and (2 + √2), so such questions can be solved in two ways.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) गुणा की वैकल्पिक विधि (alternate method) जिसे क्षैतिज विधि भी कहते हैं :",
-    "(ii) सर्वसमिका अर्थात सूत्र (formula) के प्रयोग से"
+    "(i) Alternate method of multiplication, which is also called the horizontal method:",
+    "(ii) By using an identity, i.e., a formula"
    ]
   },
   {
    "type": "text",
-   "text": "ऐसे प्रश्नों के लिए निम्नलिखित सर्वसमिका का प्रयोग करें |"
+   "text": "Use the following identity for such questions."
   },
   {
    "type": "list",
@@ -695,7 +695,7 @@
   },
   {
    "type": "heading",
-   "text": "हल : वैकल्पिक विधि",
+   "text": "Solution: Alternate method",
    "color": "blue"
   },
   {
@@ -719,12 +719,12 @@
   },
   {
    "type": "heading",
-   "text": "हल : (ii) (3 + √3)(3 - √3)",
+   "text": "Solution: (ii) (3 + √3)(3 - √3)",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सर्वसमिका द्वारा",
+   "text": "By using identity",
    "color": "purple"
   },
   {
@@ -742,20 +742,20 @@
   },
   {
    "type": "text",
-   "text": "हल : (iii) (√5 + √2)²"
+   "text": "Solution: (iii) (√5 + √2)²"
   },
   {
    "type": "heading",
-   "text": "पहली-विधि",
+   "text": "First method",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "[∵ (a + b)² = a² + 2ab + b²] सर्वसमिका द्वारा"
+   "text": "[∵ Using the identity (a + b)² = a² + 2ab + b²]"
   },
   {
    "type": "text",
-   "text": "अतः (√5 + √2)² = (√5)² + 2·√5·√2 + (√2)²"
+   "text": "Therefore, (√5 + √2)² = (√5)² + 2·√5·√2 + (√2)²"
   },
   {
    "type": "text",
@@ -767,7 +767,7 @@
   },
   {
    "type": "heading",
-   "text": "दूसरी-विधि (वैकल्पिक विधि)",
+   "text": "Second method (Alternative method)",
    "color": "blue"
   },
   {
@@ -792,7 +792,7 @@
   },
   {
    "type": "heading",
-   "text": "हल : (iv) (√5 - √2)(√5 + √2)",
+   "text": "Solution: (iv) (√5 - √2)(√5 + √2)",
    "color": "orange"
   },
   {
@@ -805,29 +805,29 @@
   },
   {
    "type": "text",
-   "text": "Q4. संख्या रेखा पर को निरुपित कीजिए |"
+   "text": "Q4. Represent √9.3 on the number line."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) एक 9.3 cm का रेखाखंड AB खींचिए और से 1 cm आगे बिंदु C तक बढाइये |",
-    "(ii) इसप्रकार बने रेखाखंड AC का लंब समद्धविभाजक खींचिए जो AC को बिंदु O पर काटती है |",
-    "(iii) AO या CO को वृत्त की त्रिज्या मानकर एक अर्धगोला खींचिए |",
-    "(iv) बिंदु B से AC पर लंब खींचिए जो अर्धवृत की परिधि को बिंदु D पर काटती है | BD या BE अभीष्ट √9.3 का संख्या"
+    "(i) Draw a line segment AB of length 9.3 cm and extend it by 1 cm further to point C.",
+    "(ii) Draw the perpendicular bisector of the line segment AC thus formed, which intersects AC at point O.",
+    "(iii) Taking AO or CO as the radius of the circle, draw a semicircle.",
+    "(iv) Draw a perpendicular to AC from point B, which intersects the circumference of the semicircle at point D. BD or BE is the required measure of √9.3 on the number"
    ]
   },
   {
    "type": "text",
-   "text": "रेखा पर माप है |"
+   "text": "line."
   },
   {
    "type": "heading",
-   "text": "Q5. निम्नलिखित के हरों का परिमेयकरण कीजिए",
+   "text": "Q5. Rationalise the denominators of the following:",
    "color": "purple"
   },
   {
@@ -839,12 +839,12 @@
   },
   {
    "type": "heading",
-   "text": "हल : (i) 1/√7",
+   "text": "Solution: (i) 1/√7",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "हर का परिमेयकरण करने पर",
+   "text": "On rationalising the denominator,",
    "color": "green"
   },
   {
@@ -853,12 +853,12 @@
   },
   {
    "type": "heading",
-   "text": "हल : (ii) 1/(√7 - √6)",
+   "text": "Solution: (ii) 1/(√7 - √6)",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "हर का परिमेयकरण करने पर",
+   "text": "On rationalising the denominator,",
    "color": "orange"
   },
   {
@@ -879,12 +879,12 @@
   },
   {
    "type": "heading",
-   "text": "हल : (iii) 1/(√5 + √2)",
+   "text": "Solution: (iii) 1/(√5 + √2)",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "हर का परिमेयकरण करने पर",
+   "text": "On rationalising the denominator,",
    "color": "red"
   },
   {
@@ -909,19 +909,19 @@
   },
   {
    "type": "text",
-   "text": "प्रश्नावली 1.6"
+   "text": "Exercise 1.6"
   },
   {
    "type": "text",
-   "text": "Q1. ज्ञात कीजिए:"
+   "text": "Q1. Find:"
   },
   {
    "type": "text",
-   "text": "Q2. ज्ञात कीजिए:"
+   "text": "Q2. Find:"
   },
   {
    "type": "text",
-   "text": "Q3. सरल कीजिए:"
+   "text": "Q3. Simplify:"
   },
   {
    "type": "list",
@@ -932,7 +932,7 @@
   },
   {
    "type": "heading",
-   "text": "हल : (i) 2^(2/3) · 2^(1/5)",
+   "text": "Solution: (i) 2^(2/3) · 2^(1/5)",
    "color": "green"
   },
   {
@@ -941,7 +941,7 @@
   },
   {
    "type": "text",
-   "text": "हल : (ii) (1/3³)^7"
+   "text": "Solution: (ii) (1/3³)^7"
   },
   {
    "type": "text",
@@ -949,7 +949,7 @@
   },
   {
    "type": "heading",
-   "text": "हल : (iii) 11^(1/2) / 11^(1/4)",
+   "text": "Solution: (iii) 11^(1/2) / 11^(1/4)",
    "color": "blue"
   },
   {
@@ -958,7 +958,7 @@
   },
   {
    "type": "heading",
-   "text": "हल : (iv) 7^(1/2) · 8^(1/2)",
+   "text": "Solution: (iv) 7^(1/2) · 8^(1/2)",
    "color": "orange"
   },
   {
@@ -971,7 +971,7 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 1.1"
+     "label": "Exercise 1.1"
     },
     {
      "icon": "ic_2",
@@ -979,11 +979,11 @@
     },
     {
      "icon": "ic_3",
-     "label": "प्रश्नावली 1.2"
+     "label": "Exercise 1.2"
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावली 1.3"
+     "label": "Exercise 1.3"
     }
    ]
   }

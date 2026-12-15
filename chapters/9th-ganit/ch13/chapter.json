@@ -1,30 +1,30 @@
 {
- "title": "पाठ 13. पृष्ठीय क्षेत्रफल एवं आयतन",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 13. Surface Areas and Volumes",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 13. 1",
+   "text": "Exercise 13.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. 1.5 m लंबा, 1.25 m चौड़ा और 65 cm गहरा प्लास्टिक का एक डिब्बा बनाया जाना है। इसे ऊपर से खुला रखना है। प्लास्टिक शीट की मोटाई को नगण्य मानते हुए, निर्धरित कीजिए:"
+   "text": "Q1. A plastic box 1.5 m long, 1.25 m wide and 65 cm deep is to be made. It is opened at the top. Ignoring the thickness of the plastic sheet, determine:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 13. पृष्ठीय क्षेत्रफल एवं आयतन",
+   "caption": "Chapter 13. Surface Areas and Volumes",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) डिब्बा बनाने के लिए आवश्यक प्लास्टिक शीट का क्षेत्रफल।",
-    "(ii) इस शीट का मूल्य, यदि 1 m² शीट का मूल्य 20 रुपए है।"
+    "(i) The area of the sheet required for making the box.",
+    "(ii) The cost of sheet for it, if a sheet measuring 1 m² costs Rs 20."
    ]
   },
   {
@@ -34,19 +34,19 @@
   },
   {
    "type": "text",
-   "text": "प्लास्टिक के डब्बे की लंबाई (l) = 1.5 m"
+   "text": "Length of the plastic box (l) = 1.5 m"
   },
   {
    "type": "text",
-   "text": "चौड़ाई (d) = 1.25 m"
+   "text": "Breadth (b) = 1.25 m"
   },
   {
    "type": "text",
-   "text": "ऊँचाई (h) = 65 cm = 0.65 m"
+   "text": "Height (h) = 65 cm = 0.65 m"
   },
   {
    "type": "text",
-   "text": "आवश्यक प्लास्टिक शीट का क्षेत्रफल = 2h(l + b) + lb"
+   "text": "Area of the required plastic sheet = 2h(l + b) + lb"
   },
   {
    "type": "text",
@@ -66,15 +66,15 @@
   },
   {
    "type": "text",
-   "text": "शीट का मूल्य = 20 × 5.45"
+   "text": "Cost of sheet = 20 × 5.45"
   },
   {
    "type": "text",
-   "text": "= 108.00 रुपये"
+   "text": "= Rs 108.00"
   },
   {
    "type": "text",
-   "text": "Q2. एक कमरे की लंबाई, चौड़ाई और ऊँचाई क्रमशः 5 m, 4 m और 3 m § 7.50 रुपए प्रति m² की दर से इस कमरे की दीवारों और छत पर सफेदी कराने का व्यय ज्ञात कीजिए।"
+   "text": "Q2. The length, breadth and height of a room are 5 m, 4 m and 3 m respectively. Find the cost of white washing the walls of the room and the ceiling at the rate of Rs 7.50 per m²."
   },
   {
    "type": "heading",
@@ -83,19 +83,19 @@
   },
   {
    "type": "text",
-   "text": "कमरे की लंबाई (l) = 5 m"
+   "text": "Length of the room (l) = 5 m"
   },
   {
    "type": "text",
-   "text": "चौड़ाई (b) = 4 m"
+   "text": "Breadth (b) = 4 m"
   },
   {
    "type": "text",
-   "text": "ऊँचाई (h) = 3 m"
+   "text": "Height (h) = 3 m"
   },
   {
    "type": "text",
-   "text": "कमरे की दीवारों और छत का क्षेत्रफल = 2h(l + b) + lb"
+   "text": "Area of the walls and ceiling of the room = 2h(l + b) + lb"
   },
   {
    "type": "text",
@@ -115,16 +115,16 @@
   },
   {
    "type": "text",
-   "text": "सफेदी कराने का व्यय = 74 × 7.50 = 555 रुपये |"
+   "text": "Cost of white washing = 74 × 7.50 = Rs 555."
   },
   {
    "type": "text",
-   "text": "Q3. किसी आयताकार हॉल के फर्श का परिमाप 250 m है। यदि 10 रुपए प्रति m² की दर से चारों दीवारों पर पेंट कराने की लागत 15000 रुपए है, तो इस हॉल की ऊँचाई ज्ञात कीजिए।"
+   "text": "Q3. The floor of a rectangular hall has a perimeter 250 m. If the cost of painting the four walls at the rate of Rs 10 per m² is Rs 15000, find the height of the hall."
   },
   {
    "type": "def",
-   "term": "[ संकेत",
-   "text": "चारों दीवारों का क्षेत्रफल = पार्श्व पृष्ठीय क्षेत्रफल ]",
+   "term": "[Hint:",
+   "text": "Area of four walls = Lateral surface area",
    "color": "blue"
   },
   {
@@ -134,41 +134,41 @@
   },
   {
    "type": "text",
-   "text": "आयताकार हॉल के फर्श का परमाप = 250 m"
+   "text": "Perimeter of the floor of the rectangular hall = 250 m"
   },
   {
    "type": "text",
-   "text": "पैंट करने की दर = 10 रुपए प्रति m²"
+   "text": "Rate of painting = Rs 10 per m²"
   },
   {
    "type": "text",
-   "text": "पेंट कराने की लागत = 15000 रुपये |"
+   "text": "Cost of painting = Rs 15000."
   },
   {
    "type": "text",
-   "text": "हम जानते है कि;"
+   "text": "We know that,"
   },
   {
    "type": "text",
-   "text": "क्षेत्रफल × दर = लागत"
+   "text": "Area × Rate = Cost"
   },
   {
    "type": "text",
-   "text": "क्षेत्रफल × 10 = 15000"
+   "text": "Area × 10 = 15000"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "धनाभ का पार्श्व पृष्ठीय क्षेत्रफल = 1500 m²",
+   "term": "Therefore,",
+   "text": "Lateral surface area of the cuboid = 1500 m²",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अब, 2(l + b) × h = धनाभ का पार्श्व पृष्ठीय क्षेत्रफल"
+   "text": "Now, 2(l + b) × h = Lateral surface area of the cuboid"
   },
   {
    "type": "text",
-   "text": "या, आधार का परिमाप × ऊचाई = धनाभ का पार्श्व पृष्ठीय क्षेत्रफल"
+   "text": "Or, Perimeter of base × height = Lateral surface area of the cuboid"
   },
   {
    "type": "text",
@@ -176,13 +176,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "हॉल की ऊँचाई = 6 m",
+   "term": "Therefore,",
+   "text": "Height of the hall = 6 m",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q4. किसी डिबबे में भरा हुआ पेंट 9.375 m² के क्षेत्रफल पर पेंट करने के लिए पर्याप्त है। इस डिब्बे के पेंट से 22.5 cm × 10 cm × 7.5 cm विमाओं वाली कितनी ईंट पेंट की जा सकती हैं?"
+   "text": "Q4. The paint in a certain container is sufficient to paint an area equal to 9.375 m². How many bricks of dimensions 22.5 cm × 10 cm × 7.5 cm can be painted out of this container?"
   },
   {
    "type": "heading",
@@ -191,19 +191,19 @@
   },
   {
    "type": "text",
-   "text": "ईंट की लम्बाई (l) = 22.5 cm"
+   "text": "Length of a brick (l) = 22.5 cm"
   },
   {
    "type": "text",
-   "text": "चौड़ाई (b) = 10 cm"
+   "text": "Breadth (b) = 10 cm"
   },
   {
    "type": "text",
-   "text": "ऊँचाई (h) = 7.5 cm"
+   "text": "Height (h) = 7.5 cm"
   },
   {
    "type": "text",
-   "text": "ईंट का कुल पृष्ठीय क्षेत्रफल = 2 (lb + bh + lh)"
+   "text": "Total surface area of a brick = 2 (lb + bh + lh)"
   },
   {
    "type": "text",
@@ -219,20 +219,20 @@
   },
   {
    "type": "text",
-   "text": "Q5. एक घनाकार डिब्बे का एक किनारा 10 cm लंबाई का है तथा एक अन्य घनाभाकार डिब्बे की लम्बाई, चौड़ाई और ऊँचाई"
+   "text": "Q5. A cubical box has each edge 10 cm and the length, breadth and height of another cuboidal box are"
   },
   {
    "type": "def",
    "term": "FAA",
-   "text": "12.5 cm, 10 cm और 8 cm हैं।",
+   "text": "12.5 cm, 10 cm and 8 cm.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) किस डिब्बे का ured पृष्ठीय क्षेत्रफल अधिक है और कितना अधिक है?",
-    "(ii) किस डिब्बे का कुल पृष्ठीय क्षेत्रफल कम है और कितना कम है?"
+    "(i) Which box has the greater lateral surface area and by how much?",
+    "(ii) Which box has the smaller total surface area and by how much?"
    ]
   },
   {
@@ -244,12 +244,12 @@
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) घनाकार डिब्बे के एक किनारे की लंबाई (l) = 10 cm"
+    "(i) Length of one edge of the cubical box (l) = 10 cm"
    ]
   },
   {
    "type": "text",
-   "text": "घनाकार डिब्बे का पार्श्व पृष्ठीय क्षेत्रफल = 4( किनारा)*?)²"
+   "text": "Lateral surface area of the cubical box = 4(edge)²"
   },
   {
    "type": "text",
@@ -257,11 +257,11 @@
   },
   {
    "type": "text",
-   "text": "= 4 × 100 = 400 cm² धनाभाकार डिब्बे में, l = 12.5 cm, b = 10 cm, h = 8 cm"
+   "text": "= 4 × 100 = 400 cm². In the cuboidal box, l = 12.5 cm, b = 10 cm, h = 8 cm"
   },
   {
    "type": "text",
-   "text": "घनाभाकार डिब्बे का पार्श्व पृष्ठीय क्षेत्रफल = 2h(l + b)"
+   "text": "Lateral surface area of the cuboidal box = 2h(l + b)"
   },
   {
    "type": "text",
@@ -273,11 +273,11 @@
   },
   {
    "type": "text",
-   "text": "= 360 cm² चूँकि धनाकार डिब्बे का पार्श्व पृष्ठीय क्षेत्रफल अधिक है |"
+   "text": "= 360 cm². Since the lateral surface area of the cubical box is greater,"
   },
   {
    "type": "text",
-   "text": "इसलिए,"
+   "text": "therefore,"
   },
   {
    "type": "def",
@@ -289,12 +289,12 @@
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) धनाकार डिब्बे का पार्श्व पृष्ठीय क्षेत्रफल 40 cm² अधिक है |"
+    "(ii) The lateral surface area of the cubical box is 40 cm² greater."
    ]
   },
   {
    "type": "text",
-   "text": "धनाकार डिब्बे का कुल पृष्ठीय क्षेत्रफल = 6a²"
+   "text": "Total surface area of the cubical box = 6a²"
   },
   {
    "type": "text",
@@ -306,7 +306,7 @@
   },
   {
    "type": "text",
-   "text": "घनाभाकार डिब्बे का कुल पृष्ठीय क्षेत्रफल = 2(lb + bh + lh)"
+   "text": "Total surface area of the cuboidal box = 2(lb + bh + lh)"
   },
   {
    "type": "text",
@@ -326,26 +326,26 @@
   },
   {
    "type": "def",
-   "term": "अब, 610 cm²",
+   "term": "Now, 610 cm²",
    "text": "600 cm² = 10 cm²",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "धनाकार डिब्बे का कुल पृष्ठीय क्षेत्रफल 10 cm² कम है |",
+   "term": "Therefore,",
+   "text": "The total surface area of the cubical box is smaller by 10 cm².",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q6. एक छोटा पौध घर (green house) सम्पूर्ण रूप से शीशे की पह्टियों से (आधर भी सम्मिलित है) घर के अंदर ही बनाया गया है और शीशे की पट्टेयों को टेप दूवारा चिपका कर रोका गया है। यह पौधा घर 30 cm लंबा, 25 cm चौड़ा और 25 cm ऊँचा है।"
+   "text": "Q6. A small greenhouse is made entirely of glass panes (including base) held together with tape. It is 30 cm long, 25 cm wide and 25 cm high."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) इसमें प्रयुक्त शीशे की पट्टियों का क्षेत्रफल क्या है?",
-    "(ii) सभी 12 किनारों के लिए कितने टेप की आवश्यकता है?"
+    "(i) What is the area of the glass?",
+    "(ii) How much of tape is needed for all the 12 edges?"
    ]
   },
   {
@@ -355,19 +355,19 @@
   },
   {
    "type": "text",
-   "text": "पौध घर की लंबाई (l) = 30 cm"
+   "text": "Length of the greenhouse (l) = 30 cm"
   },
   {
    "type": "text",
-   "text": "चौड़ाई (b) = 25 cm"
+   "text": "Breadth (b) = 25 cm"
   },
   {
    "type": "text",
-   "text": "ऊँचाई (h) = 25 cm"
+   "text": "Height (h) = 25 cm"
   },
   {
    "type": "text",
-   "text": "प्रयुक्त शीशे की पह्टियों का क्षेत्रफल = 2(lb + bh + lh)"
+   "text": "Area of the glass panes used = 2(lb + bh + lh)"
   },
   {
    "type": "text",
@@ -387,7 +387,7 @@
   },
   {
    "type": "text",
-   "text": "12 किनारों के लिए टेप की लंबाई = 4 (l + b + h)"
+   "text": "Length of tape for 12 edges = 4 (l + b + h)"
   },
   {
    "type": "text",
@@ -403,7 +403,7 @@
   },
   {
    "type": "text",
-   "text": "Q7. शांति Tie स्टाल अपनी मिठाइयों को पैक करने के लिए गत्ते के डिब्बे बनाने का ऑर्डर दे रहा था। दो मापों के डिब्बों की आवश्यकता थी। बड़े डिब्बों की माप 25 cm × 20 cm × 5 cm और छोटे डिब्बों की माप 15 cm × 12 cm × 5 cm थीं। सभी प्रकार की अतिव्यापिकता (overlaps) के लिए कुल पृष्ठीय क्षेत्रफल के 5% के बराबर अतिरिक्त गत्ता लगेगा। यदि गत्ते की लागत 4 रुपए प्रति 1000 cm² है, तो प्रत्येक प्रकार के 250 डिब्बे बनवाने की कितनी लागत आएगी?"
+   "text": "Q7. Shanti Sweets Stall was placing an order for making cardboard boxes for packing their sweets. Two sizes of boxes were required. The bigger of dimensions 25 cm × 20 cm × 5 cm and the smaller of dimensions 15 cm × 12 cm × 5 cm. For all the overlaps, 5% of the total surface area is required extra. If the cost of the cardboard is Rs 4 for 1000 cm², find the cost of cardboard required for supplying 250 boxes of each kind."
   },
   {
    "type": "heading",
@@ -412,11 +412,11 @@
   },
   {
    "type": "text",
-   "text": "बड़े डिब्बे में, l = 25 cm, b = 20 cm, h = 5 cm"
+   "text": "In the bigger box, l = 25 cm, b = 20 cm, h = 5 cm"
   },
   {
    "type": "text",
-   "text": "बड़े डिब्बे की कुल पृष्ठीय क्षेत्रफल = 2(lb + bh + lh)"
+   "text": "Total surface area of the bigger box = 2(lb + bh + lh)"
   },
   {
    "type": "text",
@@ -432,11 +432,11 @@
   },
   {
    "type": "text",
-   "text": "= 1450 cm² छोटे डिब्बे में, l = 15 cm, b = 12 cm, h = 5 cm"
+   "text": "= 1450 cm². In the smaller box, l = 15 cm, b = 12 cm, h = 5 cm"
   },
   {
    "type": "text",
-   "text": "डिब्बे डिब्बे की कुल पृष्ठीय क्षेत्रफल = 2(lb + bh + lh)"
+   "text": "Total surface area of the smaller box = 2(lb + bh + lh)"
   },
   {
    "type": "text",
@@ -456,7 +456,7 @@
   },
   {
    "type": "text",
-   "text": "दोनों डिब्बों का कुल पृष्ठीय क्षेत्रफल = 1450 cm² + 630 cm²"
+   "text": "Total surface area of both boxes = 1450 cm² + 630 cm²"
   },
   {
    "type": "text",
@@ -464,7 +464,7 @@
   },
   {
    "type": "text",
-   "text": "दोनों प्रकार के कुल 250 डिब्बों के कुल पृष्ठीय क्षेत्रफल = 250 × 2080 cm²"
+   "text": "Total surface area of 250 boxes of each kind = 250 × 2080 cm²"
   },
   {
    "type": "text",
@@ -472,7 +472,7 @@
   },
   {
    "type": "text",
-   "text": "कुल गत्तों में अतिव्यापिकता (overlaps) = 520000 का 5%"
+   "text": "Overlaps in total cardboard = 5% of 520000"
   },
   {
    "type": "text",
@@ -484,7 +484,7 @@
   },
   {
    "type": "text",
-   "text": "ख़रीदा गया कुल गत्तों का क्षेत्रफल = 520000 cm² + 26000 cm²"
+   "text": "Total area of cardboard purchased = 520000 cm² + 26000 cm²"
   },
   {
    "type": "text",
@@ -492,15 +492,15 @@
   },
   {
    "type": "text",
-   "text": "4 रुपए प्रति 1000 cm² की दर से लागत = 546000 × 4/1000"
+   "text": "Cost at the rate of Rs 4 per 1000 cm² = 546000 × 4/1000"
   },
   {
    "type": "text",
-   "text": "= 2184 रुपये |"
+   "text": "= Rs 2184."
   },
   {
    "type": "text",
-   "text": "Q8. परवीन अपनी कार खड़ी करने के लिए, एक संदूक के प्रकार के ढाँचे जैसा एक अस्थाई स्थान तिरपाल की सहायता से बनाना चाहती है, जो कार को चारों ओर से और ऊपर से ढक ले (सामने वाला फलक लटका हुआ होगा जिसे घुमाकर ऊपर किया जा सकता है)। यह मानते हुए कि सिलाई के समय लगा तिरपाल का अतिरिक्त कपड़ा नगण्य होगा, आधार विमाओं 4 मीटर × 3 मीटर और ऊँचाई 2.5 मीटर वाले इस ढाँचे को बनाने के लिए कितने तिरपाल की आवश्यकता होगी?"
+   "text": "Q8. Parveen wanted to make a temporary shelter for her car, by making a box-like structure with tarpaulin that covers all the four sides and the top of the car (with the front face as a flap which can be rolled up). Assuming that the stitching margins are very small, and therefore negligible, how much tarpaulin would be required to make the shelter of height 2.5 m, with base dimensions 4 m × 3 m?"
   },
   {
    "type": "heading",
@@ -509,19 +509,19 @@
   },
   {
    "type": "text",
-   "text": "ढाँचे की लंबाई (l) = 4 m"
+   "text": "Length of the structure (l) = 4 m"
   },
   {
    "type": "text",
-   "text": "चौड़ाई (b) = 3 m"
+   "text": "Breadth (b) = 3 m"
   },
   {
    "type": "text",
-   "text": "ऊँचाई (h) = 2.5 m"
+   "text": "Height (h) = 2.5 m"
   },
   {
    "type": "text",
-   "text": "तिरपाल के ढाँचे का क्षेत्रफल = 2h(l + b) + lb"
+   "text": "Area of the tarpaulin structure = 2h(l + b) + lb"
   },
   {
    "type": "text",
@@ -545,7 +545,7 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 13. 1"
+     "label": "Exercise 13.1"
     },
     {
      "icon": "ic_2",
@@ -553,11 +553,11 @@
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_4",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     }
    ]
   }

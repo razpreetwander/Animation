@@ -1,106 +1,106 @@
 {
- "title": "पाठ - 1 : विकास",
- "subtitle": "ARTHASHASTRA · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 1 : Development",
+ "subtitle": "ECONOMICS · GRADE 10 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "विकास",
+   "text": "Development",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "विभिन्न व्यक्ति, विभिन्न लक्ष्य लोगों के विकास के लक्ष्य भिन्न हो सकते है। एक के लिए जो विकास है जरुरी नहीं कि वह दूसरे के लिए भी विकास न हो। यहाँ तक कि वह दूसरे के लिए विनाशकारी भी हो सकता है।"
+   "text": "Different persons, different goals: People may have different developmental goals. What may be development for one may not be development for the other. It may even be destructive for the other."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 : विकास",
+   "caption": "Chapter - 1 : Development",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "आय और अन्य लक्ष्य",
-   "text": "ज्यादा आय, बराबरी का व्यवहार, स्वतंत्रता, काम की सुरक्षा, सम्मान व आदर, परिवार के लिए सुविधाएँ, वातावरण आदि, राष्ट्रीय विकास की धारणाएँ निम्नलिखित हैं:",
+   "term": "Income and Other Goals",
+   "text": "More income, equal treatment, freedom, job security, respect and dignity, facilities for the family, environment, etc. The notions of national development are as follows:",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "विश्व बैंक की विश्व विकास रिपोर्ट 2006 के अनुसार, ‘‘2004 में प्रतिव्यक्ति आय जिन देशो में 453000 रूपये प्रति वर्ष या उससे अधिक है वह समृद्ध या विकसित राष्ट्र कहलाते है। जिनकी आय 37000 रूपयें प्रति वर्ष या उससे कम है वह विकासशील / /निम्न आय वाले देश कहलाते हैं। यू. एन. डी. पी. द्वारा प्रकाशित मानव विकास रिपोर्ट के अनुसार, “राष्ट्रीय विकास का अनुमान लोगों के शैक्षिक स्तर, उनकी स्वास्थय स्थिति तथा प्रति व्यक्ति आय के आधार पर होता है।’’"
+   "text": "According to the World Development Report 2006 by the World Bank, \"Countries with a per capita income of Rs. 453000 per annum or more in 2004 are called rich or developed nations. Those with an income of Rs. 37000 per annum or less are called developing / low-income countries.\" According to the Human Development Report published by the UNDP, \"National development is assessed on the basis of people's educational levels, their health status, and per capita income.\""
   },
   {
    "type": "heading",
-   "text": "धारणीय विकास",
+   "text": "Sustainable Development",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "विकास हो पर इससे परिवेश/पर्यावरण/ परिवेश/पर्यावरण को हानि न पहुँचे।"
+   "text": "Development should take place without damaging the environment."
   },
   {
    "type": "def",
-   "term": "धारणीयता",
-   "text": "ऐसी निरंतर प्रक्रिया जो भविष्य की नस्ल की उत्पादकता को हानि पहुँचाए बिना ही वर्तमान नस्ल की आवश्यकताओं की संतुष्टि करती है।",
+   "term": "Sustainability",
+   "text": "A continuous process that satisfies the needs of the present generation without harming the productivity of future generations.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "औसत आय",
-   "text": "देश की कुल आय को देश कि कुल जनसंख्या से भाग ओसत अाय निकाली जाती है। यह प्रति व्यक्ति आय भी कहलाती है।",
+   "term": "Average Income",
+   "text": "Average income is calculated by dividing the total income of the country by the total population of the country. It is also called per capita income.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "शिशु मृत्यु दर",
-   "text": "किसी वर्ष में पैदा हुए 1000 जीवित बच्चों में से एक वर्ष की आयु से पहले मर जाने वाले बच्चों का अनुपात दिखाती है।",
+   "term": "Infant Mortality Rate",
+   "text": "It indicates the number of children that die before the age of one year as a proportion of 1000 live children born in that particular year.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "साक्षरता दर",
-   "text": "7 वर्ष और उससे अधिक आयु के लोगों में साक्षर जनसंख्या का अनुपात को साक्षरता दर कहते हैं। निवल उपस्थिति",
+   "term": "Literacy Rates",
+   "text": "Literacy rate measures the proportion of the literate population in the 7-and-above age group. Net Attendance",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अनुपात",
-   "text": "6-10 वर्ष की आयु के स्कूल जाने वाले कुछ बच्चों का उस आयु वर्ग के कुल बच्चों के साथ प्रतिशत उपस्थिति अनुपात कहलाता है।",
+   "term": "Ratio",
+   "text": "The total number of children of age group 6-10 attending school as a percentage of the total number of children in the same age group is called the attendance ratio.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "राष्ट्रीय आय",
-   "text": "देश के अंदर उत्पादित सभी वस्तुओं और सेवाओं के मूल्य तथा विदेशों से प्राप्त आय के जोड को राष्ट्रीय आय कहते है।",
+   "term": "National Income",
+   "text": "The sum of the value of all goods and services produced within a country and the income received from abroad is called national income.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. विश्व बैंक विभिन्न वर्गों का वर्गीकरण करने के लिये किस प्रमुख मापदण्ड का प्रयोग करता है? इस मापदण्ड की अगर कोई हैं तो सीमाएँ क्या है?",
-    "2. विकास मापने का यू.एन.डी.पी. का मापदण्ड किन पहलुओं में विश्व बैंक के मापदण्ड से अलग है?",
-    "3. धारणीयता का विषय विकास के लिए क्यों महत्वपूर्ण हैं?"
+    "1. What is the main criterion used by the World Bank in classifying different countries? What are the limitations of this criterion, if any?",
+    "2. In what respects is the criterion used by the UNDP for measuring development different from the one used by the World Bank?",
+    "3. Why is the issue of sustainability important for development?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर"
+   "text": "Ans."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. विश्व बैंक द्वारा साधान है विभिन्न देशों का वर्गीकरण करने के लिए प्रमुख रूप से आए के मापदंड का प्रयोग किया जाता है जिन देशों की आय अधिक होती है उन्हें कम आय वाले देशों से अधिक विकसित माना जाता है। परंतु विभिन्न देशों की तुलना करते समय उसकी कुल लायक को ध्यान में रखकर कोई निष्कर्ष निकालना उचित नहीं है क्योंकि विभिन्न देशों की जनसंख्या विभिन्न होती है इसलिए इससे यह पता नहीं चलता कि असित व्यक्ति क्या कमा रहा है। इसलिए दो देशों की तुलना करते समय बुलाई की बजाय और सत्ताईस तुलना करते हैं इसी औसत आय को प्रति व्यक्ति आय भी कहा जाता है विश्व बैंक ने अपनी 2006 की विश्व विकास रिपोर्ट में इसकी औसत आय के मापदंड से देशों का वर्गीकरण किया है वह देश जिसकी प्रति व्यक्ति आए 10,066 प्रति वर्ष या उससे अधिक थी उन्हें समृद्ध देश माना गया और जिन देशों में प्रति व्यक्ति आय और 825 डॉलर प्रति वर्ष या उससे कम थी उन्हें निम्न आय का देश कहा गया।",
-    "2. विश्व बैंक ने विभिन्न देशों के विकास की तुलना करते समय केवल आए के मापदंड को ही अधिक महत्व दिया है परन्तु यह मापदंड उचित नहीं है क्योंकि एक बेहतर जीवन व्यतीत करने के लिए आई के अतिरिक्त भी कुछ अन्य चीजों की आवश्यकता पड़ती है विश्व बैंक के वर्गीकरण से परे हटकर यू.एन.डी.पी ने जो वर्गीकरण का मापदंड अपनाया है वह कहीं बेहतर माना जाता है। इसके द्वारा देशों की तुलना करते समय प्रति व्यक्ति आय के साथ निम्नलिखित पहलुओं पर भी जोर दिया गया है:--",
-    "१. लोगों का शैक्षणिक स्तर",
-    "२. लोगों का स्वास्थ्य स्तर",
-    "३. वर्गीकरण का यह ढंग अधिक उचित लगता है",
-    "3. धारणियता का यह अर्थ है कि प्रकृति के विभिन्न साधनों का प्रयोग ऐसे किया जाए कि उनका अस्तित्व समाप्त न होने पाए। यदि हम प्रकृति के संसाधनों का बड़ी समझदारी और सूझबूझ से प्रयोग करेंगे तो हमें भी उनका लाभ रहेगा और हमारे आने वाली पीढियों को भी उनका लाभ मिलेगा। प्रकृति के पास हमारी सारी आवश्यक्ताओं की पूर्ति के लिए सब कुछ है परंतु यदि कोई व्यक्ति अपने लालच है उनका शोषण करेगा तो यह साधन जल्‍दी समाप्त हो जाएंगे या बर्बाद हो जाएंगे और हमारी आने वाली पीढी के लिए कुछ नहीं बचेगा। ऐसी स्थिति कभी भी लाने का प्रयत्न नहीं करना चाहिए लालच को तैयार कर हमें संसाधनों का उचित प्रयोग करना चाहिए ताकि हम भी भूखे न रहे और आगे आने वाली पुश्तें भी उनसे वंचित न रह जांए। हमें अपने वन और खुनी साधनों को मानव शोषण से बचना चाहिए नहीं तो धीरे पशुओं और पौधों की बहुत ही निचले नष्ट हो जाएंगी और आगे आने वाले लोगों को उनकी सुंदरता और लाभ से वंचित रहना पड़ेगा। यदि ऐसा होता है तो यह हमारे लिए बड़ा दुर्भाग्य फोन होगा और आगे आने वाली पीढ़ियों के लिए बड़ा हानि का रख इसलिए हमें अपने साधनों का प्रयोग एक उचित मात्रा में करना चाहिए।"
+    "1. Generally, the World Bank primarily uses the criterion of income to classify different countries. Countries with higher income are considered more developed than those with lower income. However, while comparing different countries, it is not appropriate to draw any conclusion solely on the basis of their total income, because different countries have different populations, so this does not tell us what an average person is earning. Therefore, while comparing two countries, we compare average income instead of total income. This average income is also called per capita income. The World Bank classified countries in its World Development Report 2006 using this criterion of average income. Countries with a per capita income of 10,066 dollars per annum or more were considered rich countries, and countries with a per capita income of 825 dollars per annum or less were called low-income countries.",
+    "2. While comparing the development of different countries, the World Bank has given greater importance only to the criterion of income. However, this criterion is not adequate because, in addition to income, several other things are needed to lead a better life. Moving beyond the World Bank's classification, the criterion adopted by the UNDP is considered much better. While comparing countries, it emphasises the following aspects along with per capita income:--",
+    "1. Educational level of the people",
+    "2. Health status of the people",
+    "3. This method of classification appears more appropriate.",
+    "3. Sustainability means that the various resources of nature should be used in such a way that their existence does not come to an end. If we use natural resources with great wisdom and prudence, we will benefit from them and our future generations will also benefit from them. Nature has everything to fulfil all our needs, but if a person exploits them out of greed, these resources will soon be exhausted or ruined, and nothing will be left for our future generations. We should never try to bring about such a situation. Giving up greed, we should make judicious use of resources so that we too do not go hungry and future generations are also not deprived of them. We must protect our forest and mineral resources from human exploitation; otherwise, many species of animals and plants will gradually be destroyed, and future people will be deprived of their beauty and benefits. If this happens, it will be very unfortunate for us and very harmful for future generations; therefore, we should use our resources in an appropriate quantity."
    ]
   },
   {
@@ -109,19 +109,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "विकास"
+     "label": "Development"
     },
     {
      "icon": "ic_2",
-     "label": "धारणीय विकास"
+     "label": "Sustainable Development"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

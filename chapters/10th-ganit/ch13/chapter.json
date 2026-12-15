@@ -1,43 +1,43 @@
 {
- "title": "पाठ 13. पृष्ठीय क्षेत्रफल एवं आयतन",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 13. Surface Areas and Volumes",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 13 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 13.1",
+   "text": "Exercise 13.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "जब तक अन्यथा न कहा जाए, π = 22/7 लीजिए |"
+   "text": "(Unless stated otherwise, take π = 22/7.)"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 13. पृष्ठीय क्षेत्रफल एवं आयतन",
+   "caption": "Chapter 13. Surface Areas and Volumes",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "0.दो घनों, जिनमे से प्रत्येक का आयतन 64 cm3 है, के सलंग्न फलकों को मिलाकर एक ठोस बनाया जाता है | इससे प्राप्त घनाभ का पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q1. 2 cubes each of volume 64 cm³ are joined end to end. Find the surface area of the resulting cuboid."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "एक घन का आयतन = 64 cm3"
+   "text": "Volume of one cube = 64 cm³"
   },
   {
    "type": "text",
-   "text": "एक किनारा = (64)1/3"
+   "text": "One edge = (64)^(1/3)"
   },
   {
    "type": "text",
-   "text": "= 4 cm दो घनों के फलकों को मिलाने पर"
+   "text": "= 4 cm. On joining the faces of the two cubes,"
   },
   {
    "type": "text",
@@ -53,7 +53,7 @@
   },
   {
    "type": "text",
-   "text": "इसप्रकार इस घनाभ का पृष्ठीय क्षेत्रफल = 2(lb + bh + lh)"
+   "text": "Therefore, surface area of this cuboid = 2(lb + bh + lh)"
   },
   {
    "type": "text",
@@ -73,85 +73,85 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "इस घनाभ का प्राप्त पृष्ठीय क्षेत्रफल 160 cm2 है |",
+   "term": "Therefore,",
+   "text": "The resulting surface area of this cuboid is 160 cm².",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q2. कोई बर्तन एक खोखले अर्धगोले के आकार का है जिसके ऊपर एक खोखला बेलन अध्यारोपित है | अर्धगोले का व्यास 14 cm है और इस बर्तन (पात्र) की कुल ऊँचाई 13 cm है | इस बर्तन का आंतरिक पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q2. A vessel is in the form of a hollow hemisphere mounted by a hollow cylinder. The diameter of the hemisphere is 14 cm and the total height of the vessel is 13 cm. Find the inner surface area of the vessel."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q3. एक खिलौना त्रिज्या 3.5 cm वाले एक शंकु के आकार का है, जो उसी त्रिज्या वाले एक अर्ध गोले पर अध्यारोपित है | इस खिलौने की संपूर्ण ऊँचाई 15.5 cm है | इस खिलोने का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q3. A toy is in the form of a cone of radius 3.5 cm mounted on a hemisphere of same radius. The total height of the toy is 15.5 cm. Find the total surface area of the toy."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "अर्धगोलाकार भाग की त्रिज्या r = 3.5 cm"
+   "text": "Radius of the hemispherical part, r = 3.5 cm"
   },
   {
    "type": "text",
-   "text": "शंक्वाकार भाग की त्रिज्या r = 3.5 cm"
+   "text": "Radius of the conical part, r = 3.5 cm"
   },
   {
    "type": "text",
-   "text": "शंक्वाकार भाग की ऊँचाई h = 15.5 – 3.5 = 12 cm"
+   "text": "Height of the conical part, h = 15.5 - 3.5 = 12 cm"
   },
   {
    "type": "text",
-   "text": "Q4. भुजा 7 cm वाले एक घनाकार ब्लाक के ऊपर एक अर्धगोल्रा रखा हुआ है | अर्धगोले का अधिकतम व्यास क्या हो सकता है? इस प्रकार बने ठोस का पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q4. A cubical block of side 7 cm is surmounted by a hemisphere. What is the greatest diameter the hemisphere can have? Find the surface area of the solid."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "घनाकार ब्लॉक का एक किनारा = 7 cm"
+   "text": "Edge of the cubical block = 7 cm"
   },
   {
    "type": "text",
-   "text": "अर्धगोले का अधिकतम व्यास d = 7 cm"
+   "text": "Greatest diameter of the hemisphere, d = 7 cm"
   },
   {
    "type": "text",
-   "text": "ठोस का पृष्ठीय क्षेत्रफल = घनाकार ब्लॉक का क्षेत्रफल + अर्धगोले का क्षेत्रफल – अर्धगोले से ढके एक वृत्त का क्षेत्रफल"
+   "text": "Surface area of the solid = Surface area of the cubical block + Surface area of the hemisphere - Area of the circle covered by the hemisphere"
   },
   {
    "type": "text",
-   "text": "⇒ ठोस का पृष्ठीय क्षेत्रफल = 6a2 + 2πr2 - πr2"
+   "text": "⇒ Surface area of the solid = 6a² + 2πr² - πr²"
   },
   {
    "type": "text",
-   "text": "= 6a2 + πr2 [ a = घन का एक किनारा ]"
+   "text": "= 6a² + πr² [a = edge of the cube]"
   },
   {
    "type": "text",
-   "text": "Q5 एक घनाकार ब्लाक के एक फलक को अन्दर की ओर से काट कर एक अर्धगोलाकार गड़ढा इस प्रकार बनाया गया है की अर्धगोले का व्यास घन के एक किनारे के बराबर है | शेष बचे ठोस का पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q5. A hemispherical depression is cut out from one face of a cubical wooden block such that the diameter of the hemisphere is equal to the edge of the cube. Determine the surface area of the remaining solid."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "( चूँकि घन का किनारा अर्धगोले के ब्यास के बराबर है )"
+   "text": "(Since the edge of the cube is equal to the diameter of the hemisphere)"
   },
   {
    "type": "text",
-   "text": "शेष बचे ठोस का पृष्ठीय क्षेत्रफल = घनाकार ब्लॉक का क्षेत्रफल + अर्धगोले का क्षेत्रफल – अर्धगोले से ढके एक वृत्त का क्षेत्रफल"
+   "text": "Surface area of the remaining solid = Surface area of the cubical block + Surface area of the hemisphere - Area of the circle covered by the hemisphere"
   },
   {
    "type": "text",
-   "text": "= 6a2 + 2πr2 - πr2 [ a = घन का एक किनारा ]"
+   "text": "= 6a² + 2πr² - πr² [a = edge of the cube]"
   },
   {
    "type": "text",
@@ -159,25 +159,25 @@
   },
   {
    "type": "text",
-   "text": "Q6. दवा का एक कैप्सूल (capsule) एक बेलन के आकार का है जिसके दोनों सिरों पर एक - एक अर्धगोत्रा लगा हुआ है (देखिए आकृति 13.10) | पुरे कैप्सूल की लंबाई 14 mm है और उसका व्यास 5 mm है इसका पृष्ठीय हुआ सैनफल है ज्ञात कीजिए |"
+   "text": "Q6. A medicine capsule is in the shape of a cylinder with two hemispheres stuck to each of its ends (see Fig. 13.10). The length of the entire capsule is 14 mm and the diameter of the capsule is 5 mm. Find its surface area."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "यहाँ बेलन का ब्यास, अर्धगोले के ब्यास के बराबर है |"
+   "text": "Here, the diameter of the cylinder is equal to the diameter of the hemisphere."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "अर्धगोले का ब्यास D = 5 mm",
+   "term": "Therefore,",
+   "text": "Diameter of the hemisphere, D = 5 mm",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "कैप्सूल का पृष्ठीय क्षेत्रफल = 2 (अर्धगोलों का वक्र पृष्ठीय क्षेत्रफल) + बेलन का वक्र पृष्ठीय क्षेत्रफल"
+   "text": "Surface area of the capsule = 2 × (Curved surface area of a hemisphere) + Curved surface area of the cylinder"
   },
   {
    "type": "text",
@@ -189,41 +189,41 @@
   },
   {
    "type": "text",
-   "text": "Q7. कोई तंबू एक बेलन के आकार का है जिस पर एक शंकु शंक॒आध्यारोपित है | यदि बेलनाकार भाग की ऊँचाई और क्रमशः 2.1 m और 4 m है तथा शंकु की तिर्यक ऊँचाई 2.8 m है तो इस तंबू को बनाने में प्रयुक्त कैनवस (canvas) का क्षेत्रफल ज्ञात कीजिए | साथ ही, 500 रू प्रति m2 की दर से इसमें प्रयुक्त कैनवस की लागत ज्ञात कीजिए | (ध्यान दीजिए कि तंबू के आधार को कैनवस से नहीं ढका जाता है |)"
+   "text": "Q7. A tent is in the shape of a cylinder surmounted by a conical top. If the height and diameter of the cylindrical part are 2.1 m and 4 m respectively, and the slant height of the top is 2.8 m, find the area of the canvas used for making the tent. Also, find the cost of the canvas of the tent at the rate of ₹ 500 per m². (Note that the base of the tent will not be covered with canvas.)"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "तम्बू के बेलनाकार भाग का ब्यास = 4 cm"
+   "text": "Diameter of the cylindrical part of the tent = 4 m"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "त्रिज्या r = 2 cm",
+   "term": "Therefore,",
+   "text": "Radius, r = 2 m",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "बेलनाकार भाग की ऊँचाई h = 2.1 cm"
+   "text": "Height of the cylindrical part, h = 2.1 m"
   },
   {
    "type": "text",
-   "text": "शंकु की तिर्यक ऊँचाई l = 2.8 cm"
+   "text": "Slant height of the cone, l = 2.8 m"
   },
   {
    "type": "text",
-   "text": "ब्यास = 4 cm"
+   "text": "Diameter = 4 m"
   },
   {
    "type": "text",
-   "text": "और त्रिज्या r = 2 cm इस तंबू को बनाने मैं प्रयुक्त कैनवस (canvas) का क्षेत्रफल"
+   "text": "and radius r = 2 m. Area of the canvas used for making this tent"
   },
   {
    "type": "text",
-   "text": "= बेलनाकार भाग का वक्र पृष्ठीय क्षेत्रफल + शंक्वाकार भाग का वक्र पृष्ठीय क्षेत्रफल"
+   "text": "= Curved surface area of the cylindrical part + Curved surface area of the conical part"
   },
   {
    "type": "text",
@@ -231,37 +231,37 @@
   },
   {
    "type": "text",
-   "text": "Q8. ऊँचाई 2.4 cm और व्यास 1.4 cm वाले एक ठोस बेलन में से ऊँचाई और इसी व्यास वाला एक शंक्वाकार खोल (cavity) काट लिया जाता है |शेष बचे ठोस का निकटतम वर्ग सेंटीमीटर तक पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q8. From a solid cylinder whose height is 2.4 cm and diameter 1.4 cm, a conical cavity of the same height and same diameter is hollowed out. Find the total surface area of the remaining solid to the nearest cm²."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "बेलन की ऊँचाई h = 2.4 cm"
+   "text": "Height of the cylinder, h = 2.4 cm"
   },
   {
    "type": "text",
-   "text": "बेलन का ब्यास = 1.4 cm"
+   "text": "Diameter of the cylinder = 1.4 cm"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बेलन की त्रिज्या r = 0.7 cm",
+   "term": "Therefore,",
+   "text": "Radius of the cylinder, r = 0.7 cm",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "काटे गए शंकु की ऊँचाई h = 2.4 cm"
+   "text": "Height of the cone cut out, h = 2.4 cm"
   },
   {
    "type": "text",
-   "text": "और त्रिज्या r = 0.7 cm"
+   "text": "and radius, r = 0.7 cm"
   },
   {
    "type": "text",
-   "text": "शेष बचे ठोस का पृष्ठीय क्षेत्रफल = बेलन का वक्र पृष्ठीय क्षेत्रफल + शंकु का वक्र पृष्ठीय क्षेत्रफल + बेलन के पेंदी का क्षेत्रफल"
+   "text": "Surface area of the remaining solid = Curved surface area of the cylinder + Curved surface area of the cone + Area of the base of the cylinder"
   },
   {
    "type": "text",
@@ -273,27 +273,27 @@
   },
   {
    "type": "text",
-   "text": "Q9. लकड़ी के ठोस बेलन के प्रत्येक सिरे पर एक अर्धगोला खोदकर निकालते हुए, एक वस्तु बनाई गई है, जैसाकि आकृति 13.11 में दर्शाया गया है | यदि बेलन की ऊँचाई 10 cm है और आधार की त्रिज्या 3.5 cm है तो इस वस्तु का संपूर्ण पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q9. A wooden article was made by scooping out a hemisphere from each end of a solid cylinder, as shown in Fig. 13.11. If the height of the cylinder is 10 cm, and its base is of radius 3.5 cm, find the total surface area of the article."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "बेलन की ऊँचाई = 10 cm"
+   "text": "Height of the cylinder = 10 cm"
   },
   {
    "type": "text",
-   "text": "आधार की त्रिज्या = 3.5 cm"
+   "text": "Radius of the base = 3.5 cm"
   },
   {
    "type": "text",
-   "text": "अर्धगोले की त्रिज्या = 3.5 cm वस्तु का संपूर्ण पृष्ठीय क्षेत्रफल"
+   "text": "Radius of the hemisphere = 3.5 cm. Total surface area of the article"
   },
   {
    "type": "text",
-   "text": "= बेलन का वक्र पृष्ठीय क्षेत्रफल + उपरी अर्धगोले का वक्र पृष्ठीय क्षेत्रफल + निचली अर्धगोले का वक्र पृष्ठीय क्षेत्रफल"
+   "text": "= Curved surface area of the cylinder + Curved surface area of the upper hemisphere + Curved surface area of the lower hemisphere"
   },
   {
    "type": "text",
@@ -309,42 +309,42 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "वस्तु का संपूर्ण पृष्ठीय क्षेत्रफल 374 cm2 है |",
+   "term": "Therefore,",
+   "text": "The total surface area of the article is 374 cm².",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 13.2",
+   "text": "Exercise 13.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "(जब तक अन्यथा न कहा जाए, π = 22/7 लीजिए |)"
+   "text": "(Unless stated otherwise, take π = 22/7.)"
   },
   {
    "type": "text",
-   "text": "Q1. एक ठोस एक अर्धगोले पर खड़े एक शंकु के आकार का है जिनकी त्रिज्याएँ 1 cm हैं तथा शंकु की ऊँचाई उसकी त्रिज्या के बराबर है | इस ठोस का आयतन π के पदों में ज्ञात कीजिए |"
+   "text": "Q1. A solid is in the shape of a cone standing on a hemisphere with both their radii being equal to 1 cm and the height of the cone is equal to its radius. Find the volume of the solid in terms of π."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q2. एक इंजीनियरिंग के विधार्थी रचेल से एक पतल्ली एल्‍्युमिनियम की शीट का प्रयोग करते हुए एक मॉडल बनाने को कहा गया जो एक ऐसे बेलन के आकार का हो जिसके दोनों सिरों पर दो शंकु जुड़े हुए हों | इसा मॉडल का व्यास 3 cm है और इसकी लंबाई 12 cm है | यदि प्रत्येक शंकु की ऊँचाई 2 cm हो तो रचेल द्वारा बनाए गए मॉडल में अंतर्विष्ट हवा का आयतन ज्ञात कीजिए।|"
+   "text": "Q2. Rachel, an engineering student, was asked to make a model shaped like a cylinder with two cones attached at its two ends by using a thin aluminium sheet. The diameter of the model is 3 cm and its length is 12 cm. If each cone has a height of 2 cm, find the volume of air contained in the model that Rachel made."
   },
   {
    "type": "text",
-   "text": "(यह मान लीजिए कि मॉडल की आंतरिक और बाहरी विमाएँ लगभग बराबर है |)"
+   "text": "(Assume the outer and inner dimensions of the model to be nearly the same.)"
   },
   {
    "type": "text",
-   "text": "Q3. एक गुलाबजामुन में उसके आयतन की लगभग 30% चीनी की चाशनी होती है | 45 गुलाबजामुन एक बेलन के आकार का है, जिसके दोनों सिरे अर्धगोलाकार हैं तथा इसकी लंबाई 5 cm और व्यास 2.8 cm है ( देखिए आकृति 13.15) |"
+   "text": "Q3. A gulab jamun contains sugar syrup up to about 30% of its volume. Each of the 45 gulab jamuns is shaped like a cylinder with two hemispherical ends with length 5 cm and diameter 2.8 cm (see Fig. 13.15)."
   },
   {
    "type": "text",
-   "text": "सभी 45 गुलाब जामुनों का आयतन = 45(अर्धगोले का आयतन + बेलन का आयतन + अर्धगोले का आयतन)"
+   "text": "Volume of all 45 gulab jamuns = 45(Volume of a hemisphere + Volume of the cylinder + Volume of a hemisphere)"
   },
   {
    "type": "heading",
@@ -361,260 +361,260 @@
   },
   {
    "type": "text",
-   "text": "Q4. एक कमलदान घनाभ के आकार की एक लकड़ी से बना हा जिसमें कलम रखने के लिए चार शंक्वाकार गड़ढे बने हुए हैं | घनाभ की विमाएँ 15 cm x 10 cm x 3.5 cm हैं | प्रत्येक गड़ढे की त्रिज्या 0.5 cm है और गहराई 1.4 cm है | पुरे कमलदान में लकड़ी का आयतन ज्ञात कीजिए (देखिए आकृति 13.16) |"
+   "text": "Q4. A pen stand made of wood is in the shape of a cuboid with four conical depressions to hold pens. The dimensions of the cuboid are 15 cm × 10 cm × 3.5 cm. The radius of each of the depressions is 0.5 cm and the depth is 1.4 cm. Find the volume of wood in the entire stand (see Fig. 13.16)."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "धनाभ की लंबाई l = 15 cm"
+   "text": "Length of the cuboid, l = 15 cm"
   },
   {
    "type": "text",
-   "text": "घनाभ की चौड़ाई b = 10 cm"
+   "text": "Breadth of the cuboid, b = 10 cm"
   },
   {
    "type": "text",
-   "text": "घनाभ की ऊँचाई h = 3.5 cm"
+   "text": "Height of the cuboid, h = 3.5 cm"
   },
   {
    "type": "text",
-   "text": "शंक्वाकार भाग की त्रिज्या (r) = 0.5 cm"
+   "text": "Radius of the conical part (r) = 0.5 cm"
   },
   {
    "type": "text",
-   "text": "ऊँचाई (h) = 1.4 cm"
+   "text": "Height (h) = 1.4 cm"
   },
   {
    "type": "text",
-   "text": "पूरे कमलदान की लकड़ी का आयतन = घनाभ का आयतन – चरों शंक्वाकार गढ़ढे का आयतन"
+   "text": "Volume of wood in the entire pen stand = Volume of the cuboid - Volume of the four conical depressions"
   },
   {
    "type": "text",
-   "text": "Q5. एक बर्तन एक उल्टे शंकु के आकार का है | इसकी ऊँचाई 8 cm है और इसके ऊपरी सिरे (जो खुला हुआ है ) की त्रिज्या 5 cm त्रिज्या है | यह ऊपर तक पानी से भरा हुआ है | जब इस बर्तन में सीसे की कुछ गोलियाँ जिनमे प्रत्येक 0.5 cm त्रिज्या वाला एक गोला है, डाली जाती हैं;, तो इसमें से भरे हुए पानी का एक चौथाई भाग बाहर निकल जाता है | बर्तन में डाली गई सीसे की गोलियों की संख्या ज्ञात कीजिए |"
+   "text": "Q5. A vessel is in the form of an inverted cone. Its height is 8 cm and the radius of its top, which is open, is 5 cm. It is filled with water up to the brim. When lead shots, each of which is a sphere of radius 0.5 cm are dropped into the vessel, one-fourth of the water flows out. Find the number of lead shots dropped in the vessel."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "शंकु की ऊँचाई (h) = 8 cm"
+   "text": "Height of the cone (h) = 8 cm"
   },
   {
    "type": "text",
-   "text": "शंकु की त्रिज्या (R) = 5 cm"
+   "text": "Radius of the cone (R) = 5 cm"
   },
   {
    "type": "text",
-   "text": "गोली की त्रिज्या (r) = 0.5 cm"
+   "text": "Radius of each lead shot (r) = 0.5 cm"
   },
   {
    "type": "text",
-   "text": "माना बर्तन में डाली गई गोलियों की संख्या = n"
+   "text": "Let the number of lead shots dropped into the vessel = n"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "गोलियों की संख्या 100 है |",
+   "term": "Therefore,",
+   "text": "The number of lead shots is 100.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q6. ऊँचाई 220 cm और आधार व्यास 24 cm वाले एक बेलन, जिस पर ऊँचाई 60 cm और त्रिज्या 8 cm वाला एक अन्य बेलन आरोपित है, से लोहे का स्तंभ बना है | इस स्तंभ का द्रव्यमान ज्ञात कीजिए, जबकि दिया है"
+   "text": "Q6. A solid iron pole consists of a cylinder of height 220 cm and base diameter 24 cm, which is surmounted by another cylinder of height 60 cm and radius 8 cm. Find the mass of the pole, given that"
   },
   {
    "type": "text",
-   "text": "1 cm3 लोहे का द्रव्यमान लगभग 8 g होता है | (π = 3.14 लीजिए |)"
+   "text": "1 cm³ of iron has approximately 8 g mass. (Use π = 3.14)"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "मोटे बेलन की ऊँचाई (H) = 220 cm"
+   "text": "Height of the thicker cylinder (H) = 220 cm"
   },
   {
    "type": "text",
-   "text": "व्यास (d) = 24 cm"
+   "text": "Diameter (d) = 24 cm"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "त्रिज्या (R) = 12 cm",
+   "term": "Therefore,",
+   "text": "Radius (R) = 12 cm",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "पतले बेलन की ऊँचाई (h) = 60 cm"
+   "text": "Height of the thinner cylinder (h) = 60 cm"
   },
   {
    "type": "text",
-   "text": "त्रिज्या (r) = 8 cm"
+   "text": "Radius (r) = 8 cm"
   },
   {
    "type": "text",
-   "text": "Q7. एक ठोस में, ऊँचाई 120 cm और त्रिज्या 60 cm वाला एक शंकु सम्मिलित है, जो 60 cm त्रिज्या वाले एक अर्धगोले पर आरोपित है | इस ठोस को पानी से भरे हुए एक लंब वृत्तीय बेलन में इस प्रकार सीधा डाल दिया जाता है कि यह बेलन की तली को स्पर्श करे | यदि बेलन की त्रिज्या 60 cm है और ऊँचाई 180 cm है तो बेलन में शेष बचे पानी का आयतन ज्ञात कीजिए |"
+   "text": "Q7. A solid consisting of a right circular cone of height 120 cm and radius 60 cm standing on a hemisphere of radius 60 cm is placed upright in a right circular cylinder full of water such that it touches the bottom. Find the volume of water left in the cylinder, if the radius of the cylinder is 60 cm and its height is 180 cm."
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "ठोस के शंकु की ऊँचाई (h) = 120 cm"
+   "text": "Height of the cone of the solid (h) = 120 cm"
   },
   {
    "type": "text",
-   "text": "ठोस के शंकु की त्रिज्या (r) = 60 cm"
+   "text": "Radius of the cone of the solid (r) = 60 cm"
   },
   {
    "type": "text",
-   "text": "ठोस के अर्धगोले की त्रिज्या (r) = 60 cm"
+   "text": "Radius of the hemisphere of the solid (r) = 60 cm"
   },
   {
    "type": "text",
-   "text": "बड़े बेलन की ऊँचाई (H) = 180 cm"
+   "text": "Height of the larger cylinder (H) = 180 cm"
   },
   {
    "type": "text",
-   "text": "बड़े बेलन की की त्रिज्या (r) = 60 cm"
+   "text": "Radius of the larger cylinder (r) = 60 cm"
   },
   {
    "type": "text",
-   "text": "शेष बचे पानी का आयतन = बड़े बेलन का आयतन – ठोस का आयतन"
+   "text": "Volume of water left = Volume of the larger cylinder - Volume of the solid"
   },
   {
    "type": "text",
-   "text": "Q8. एक गोलाकार काँच के बर्तन की एक बेलन के आकार की गर्दन है जिसकी लंबाई 8 cm है और व्यास 2 cm है जबकि गोलाकार भाग का व्यास 8.5 cm है | इसमें भरे जा सकने वाली पानी की मात्रा माप कर, एक बच्चे ने यह ज्ञात किया कि इस बर्तन का आयतन 345 cm3 है | जाँच कीजिए कि बच्चे का उत्तर सही"
+   "text": "Q8. A spherical glass vessel has a cylindrical neck 8 cm long, 2 cm in diameter; the diameter of the spherical part is 8.5 cm. By measuring the amount of water it holds, a child finds its volume to be 345 cm³. Check whether she is correct,"
   },
   {
    "type": "text",
-   "text": "है या नहीं, यह मानते हुए उपरोक्त मापन आंतरिक मापन है और π = 3.14 |"
+   "text": "taking the above as the inside measurements, and π = 3.14."
   },
   {
    "type": "heading",
-   "text": "हल",
+   "text": "Solution",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इसमें भरे जा सकने वाले पानी का आयतन = गोले का आयतन + बेलन का आयतन"
+   "text": "Volume of water it can hold = Volume of the sphere + Volume of the cylinder"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 13.3",
+   "text": "Exercise 13.3",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "(जब तक अन्यथा न कहा जाए,π = 22/7 लीजिए |)"
+   "text": "(Unless stated otherwise, take π = 22/7.)"
   },
   {
    "type": "text",
-   "text": "Q1. त्रिज्या 4.cm वाले धातु के एक गोले को पिघलाकर त्रिज्या 6 cm वाले एक बेलन के रूप में ढाला जाता है | बेलन की ऊँचाई ज्ञात कीजिए |"
+   "text": "Q1. A metallic sphere of radius 4.2 cm is melted and recast into the shape of a cylinder of radius 6 cm. Find the height of the cylinder."
   },
   {
    "type": "text",
-   "text": "Q2. क्रमशः 6 cm, 8 cm और 10 cm त्रिज्याओं वाले धातु के ठोस गोलों को पिघलाकर एक बड़ा ठोस गोला बनाया जाता है | इस गोले की त्रिज्या ज्ञात कीजिए |"
+   "text": "Q2. Metallic spheres of radii 6 cm, 8 cm and 10 cm, respectively, are melted to form a single solid sphere. Find the radius of the resulting sphere."
   },
   {
    "type": "text",
-   "text": "Q3. व्यास 7 m वाला 20 m गहरा एक कुआँ खोदा जाता है और खोदने से निकली हुई मिट्टी को समान रूप से फैलाकर 22 m x 14 m वाला एक चबूतरा बनाया गया है | इस चबूतरे की ऊँचाई ज्ञात कीजिए |"
+   "text": "Q3. A 20 m deep well with diameter 7 m is dug and the earth from digging is evenly spread out to form a platform 22 m × 14 m. Find the height of the platform."
   },
   {
    "type": "text",
-   "text": "Q4. व्यास 3 m वाला 14 m गहरा की गहराई तक खोदा जाता है | इससे निकली हुई मिट्टी को कुँए के चारों ओर 4 m चौड़ी एक वृत्ताकार वलय (ring) बनाते हुए, समान रूप से फैलाकर एक प्रकार का बाँध बनाया जाता है | इस बाँध की ऊँचाई ज्ञात कीजिए |"
+   "text": "Q4. A well of diameter 3 m is dug 14 m deep. The earth taken out of it has been spread evenly all around it in the shape of a circular ring of width 4 m to form an embankment. Find the height of the embankment."
   },
   {
    "type": "text",
-   "text": "Q5. व्यास 12 cm और ऊँचाई 15 cm वाले एक लंब वृत्तीय बेलन के आकार का बर्तन आइसक्रीम से पूरा भरा हुआ है | इस आइसक्रीम को ऊँचाई 12 cm और व्यास 6 cm वाले शकुओं में भरा जाना है, जिनका ऊपरी सिरा अर्धगोलाकार होगा | उन शंकुओं की संख्या ज्ञात कीजिए जो इस आइसक्रीम से भरे जा सकते हैं |"
+   "text": "Q5. A container shaped like a right circular cylinder having diameter 12 cm and height 15 cm is full of ice cream. The ice cream is to be filled into cones of height 12 cm and diameter 6 cm, having a hemispherical shape on the top. Find the number of such cones which can be filled with ice cream."
   },
   {
    "type": "text",
-   "text": "Q6. विमाओं 5.5 cm x 10 cm x 3.5 cm वाला एक घनाभ बनाने के लिए, 1.75 cm व्यास और 2 mm मोटाई वाले कितने चाँदी के सिक्कों को पिघलाना पड़ेगा?"
+   "text": "Q6. How many silver coins, 1.75 cm in diameter and of thickness 2 mm, must be melted to form a cuboid of dimensions 5.5 cm × 10 cm × 3.5 cm?"
   },
   {
    "type": "text",
-   "text": "Q7. 32 cm ऊँची और आधार त्रिज्या 18 cm वाली एक बेलनाकार बाल्टी रेत से भरी हुई है | इस बाल्टी को भूमि पर खाली किया जाता है और इस रेत्की एक शंक्वाकार ढेरी बनाई जाती है | यदि शंक्वाकार ढेरी की ऊँचाई 24 cm है, तो इस ढेरी की त्रिज्या और तिर्यक ऊँचाई ज्ञात कीजिए |"
+   "text": "Q7. A cylindrical bucket, 32 cm high and with radius of base 18 cm, is filled with sand. This bucket is emptied on the ground and a conical heap of sand is formed. If the height of the conical heap is 24 cm, find the radius and slant height of the heap."
   },
   {
    "type": "text",
-   "text": "Q8. 6 m चौड़ी और 1.5 m गहरी एक नहर में पानी 10 km /h की चाल से बह रहा है | 30 मिनट में, यह नहर कितने क्षेत्रफल की सिंचाई कर पाएगी, जबकि सिंचाई के ल;इए 8 cm गहरे पानी की आवश्यकता होती है |"
+   "text": "Q8. Water in a canal, 6 m wide and 1.5 m deep, is flowing with a speed of 10 km/h. How much area will it irrigate in 30 minutes, if 8 cm of standing water is needed?"
   },
   {
    "type": "text",
-   "text": "Q9. एक किसान अपने खेत में बनी 10 m व्यास वाली और 2 m गहरी एक बेलनाकार टंकी को आंतरिक व्यास 20 cm वाले एक पाइप दूवारा एक नहर से जोड़ता है | यदि पाइप में पानी 3 km/h की चाल से बह रहा है, तो कितने समय बाद टंकी पूरी भर जाएगी?"
+   "text": "Q9. A farmer connects a pipe of internal diameter 20 cm from a canal into a cylindrical tank in her field, which is 10 m in diameter and 2 m deep. If water flows through the pipe at the rate of 3 km/h, in how much time will the tank be filled?"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली13.4",
+   "text": "Exercise 13.4",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "(जब तक अन्यथा न कहा जाए,π = 22/7 लीजिए |)"
+   "text": "(Unless stated otherwise, take π = 22/7.)"
   },
   {
    "type": "text",
-   "text": "Q1. पानी पीने वाला एक गिलास 14 cm ऊँचाई वाले एक शंकु के छिन्नक के आकार का है | दोनों वृत्ताकार सिरों के व्यास 4 cm और 2 cm हैं | इस गिलास की धारिता ज्ञात कीजिए |"
+   "text": "Q1. A drinking glass is in the shape of a frustum of a cone of height 14 cm. The diameters of its two circular ends are 4 cm and 2 cm. Find the capacity of the glass."
   },
   {
    "type": "text",
-   "text": "Q2. एक शंकु के छिन्नक की तिर्यक ऊँचाई 4 cm है तथा इसके वृत्तीय सिरों के परिमाप (परिधियाँ) 18 cm और 6 cm हैं | इस छिन्नक का वक्र पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q2. The slant height of a frustum of a cone is 4 cm and the perimeters (circumferences) of its circular ends are 18 cm and 6 cm. Find the curved surface area of the frustum."
   },
   {
    "type": "text",
-   "text": "Q3. एक तुर्की टोपी शंकु के एक छिन्नक के आकर की है (देस्खिये आकृति 13.24) | यदि इसके खुले सिरे की ब्रिज्या 10 cm है, ऊपरी सिरे की त्रिज्या 4 cm है टोपी की तिर्यक ऊँचाई 15 cm है तो इसके बनाने में प्रयुक्त प्रदार्थ का क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q3. A fez, the cap used by the Turks, is shaped like the frustum of a cone (see Fig. 13.24). If its radius on the open side is 10 cm, radius at the upper base is 4 cm and its slant height is 15 cm, find the area of material used for making it."
   },
   {
    "type": "text",
-   "text": "Q4. धातु की चादर से बना और ऊपर से खुला एक बर्तन शंकु के छिन्नक के आकार का है, जिसकी ऊँचाई 16 cm है तथा निचले और ऊपरी सिरों की त्रिज्याएँ क्रमशः 8 cm और 20 cm हैं | 20 रू प्रति लीटर की दर से, इस बर्तन को पूरा भर सकने वाले दूध का मूल्य ज्ञात कीजिए | साथ ही, इस बर्तन को बनाने के लिए प्रयुक्त धातु की"
+   "text": "Q4. A container, opened from the top and made up of a metal sheet, is in the form of a frustum of a cone of height 16 cm with radii of its lower and upper ends as 8 cm and 20 cm, respectively. Find the cost of the milk which can completely fill the container, at the rate of ₹ 20 per litre. Also find the cost of metal sheet used to make the"
   },
   {
    "type": "text",
-   "text": "चादर का मूल्य 8 रू प्रति 100 cm2 की दर से ज्ञात कीजिए | ( π = 3.14 लीजिए |)"
+   "text": "container, if it costs ₹ 8 per 100 cm². (Take π = 3.14)"
   },
   {
    "type": "text",
-   "text": "Q5. 20 cm ऊँचाई और शीर्ष कोण (vertical angle ) 60o एक शंकु को उसकी ऊँचाई के बीचोंबीच से होकर जाते हुए एक ताल से दो भागों में काटा गया है, जबकि ताल शंकु के आधार के समांतर है | यदि इस प्राप्त शंकु के छिन्नक को व्यास 1/16 cm वाले एक तार के रूप में बदल दिया जाता है तो की लंबाई ज्ञात कीजिए |"
+   "text": "Q5. A metallic right circular cone 20 cm high and whose vertical angle is 60° is cut into two parts at the middle of its height by a plane parallel to its base. If the frustum so obtained be drawn into a wire of diameter 1/16 cm, find the length of the wire."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 13.5",
+   "text": "Exercise 13.5",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. व्यास 3 mm वाले ताँबे के तार को 12 cm लंबे और 10 cm व्यास वाले एक बेलन पर इस प्रकार लपेटा जाता है वह बेलन के वक्र पृष्ठ को पूर्णतया ढक लेता है | तार की लंबाई और द्रव्यमान ज्ञात कीजिए, यह मानते हुए कि ताँबे का घनत्व 8.88 g प्रति cm³ है |"
+   "text": "Q1. A copper wire, 3 mm in diameter, is wound about a cylinder whose length is 12 cm, and diameter 10 cm, so as to cover the curved surface of the cylinder. Find the length and mass of the wire, assuming the density of copper to be 8.88 g per cm³."
   },
   {
    "type": "text",
-   "text": "Q2. एक समकोण त्रिभुज, जिसकी भुजाएँ 3 cm और 4 cm हैं (कर्ण के अतिरिक्त ), को उसके कर्ण के परितः घुमाया जाता है | इस प्रकार प्राप्त द्वी -शंकु (double cone) के आयतन और पृष्ठीय क्षेत्रफल ज्ञात कीजिए |"
+   "text": "Q2. A right triangle, whose sides are 3 cm and 4 cm (other than hypotenuse) is made to revolve about its hypotenuse. Find the volume and surface area of the double cone so formed."
   },
   {
    "type": "text",
-   "text": "Q3. एक टंकी, जिसके आंतरिक मापन 150 cm x 120 cm x 110 cm हैं, में 129600 cm³ पानी में कुछ छिद्र वाली ईटे तब तक डाली जाती हैं, जब तक कि ताकि पूरी ऊपर तक भर न जाए | प्रत्येक ईंट अपने आयतन का 1/17 पानी सोख लेती है | यदि प्रत्येक ईट की माप 22.5 cm x 7.5 cm x 6.5 cm हैं, तो टंकी में कुल कितनी ईंटे डाली जा सकती हैं, ताकि उसमें से पानी बाहर न बहे?"
+   "text": "Q3. A cistern, internally measuring 150 cm × 120 cm × 110 cm, has 129600 cm³ of water in it. Porous bricks are placed in the water until the cistern is full to the brim. Each brick absorbs 1/17 of its own volume of water. How many bricks can be put in without overflowing the water, each brick being 22.5 cm × 7.5 cm × 6.5 cm?"
   },
   {
    "type": "text",
-   "text": "Q4. किसी महीने के 15 दिनों में, एक नदी की घाटी में 10 cm वर्षा हुई | यदि इस घाटी का क्षेत्रफल 97280 km² है, तो दर्शाइए कि कुल वर्षा लगभग तीन नदियों के सामान्य पानी के योग के समतुल्य थी, जबकि प्रत्येक नदी 1072 km लंबी, 75 m चौड़ी और 3 m गहरी है |"
+   "text": "Q4. In one fortnight of a given month, there was a rainfall of 10 cm in a river valley. If the area of the valley is 97280 km², show that the total rainfall was approximately equivalent to the addition to the normal water of three rivers each 1072 km long, 75 m wide and 3 m deep."
   },
   {
    "type": "text",
-   "text": "Q5. टीन की बनी हुई एक तेल की कुप्पी 10 cm लंबे एक बेलन में एक शंकु के छिन्नक को जोड़ने से बनी है | यदि इसकी कुल ऊँचाई 22 cm है, बेलनाकार भाग का व्यास 8 cm है और कुप्पी के ऊपरी सिरे का व्यास 18 cm है, तो इसके बनाने में लगी टीन की चादर का क्षेत्रफल ज्ञात कीजिए (देखिए आकृति 13.25) |"
+   "text": "Q5. An oil funnel made of tin sheet consists of a 10 cm long cylindrical portion attached to a frustum of a cone. If the total height is 22 cm, diameter of the cylindrical portion is 8 cm and the diameter of the top of the funnel is 18 cm, find the area of the tin sheet required to make the funnel (see Fig. 13.25)."
   },
   {
    "type": "text",
-   "text": "Q6. शंकु के एक छिन्नक के लिए, पूर्व स्पष्ट किए संकेतों का प्रयोग करते हुए, वक्र पृष्ठीय क्षेत्रफल और संपूर्ण पृष्ठीय क्षेत्रफल के उन सूत्रों को सिद्ध कीजिए, जो अनुच्छेद 13.5 में दिए गए हैं |"
+   "text": "Q6. Derive the formula for the curved surface area and total surface area of the frustum of a cone, given to you in Section 13.5, using the symbols as explained."
   },
   {
    "type": "text",
-   "text": "Q7. शंकु के एक छिन्नक के लिए, पूर्व स्पष्ट किए संकेतों का प्रयोग करते हुए, आयतन का वह सूत्र कीजिए, जो अनुच्छेद 13.5 में दिया गया है |"
+   "text": "Q7. Derive the formula for the volume of the frustum of a cone, given to you in Section 13.5, using the symbols as explained."
   },
   {
    "type": "icons",
@@ -622,11 +622,11 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 13.1"
+     "label": "Exercise 13.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली 13.2"
+     "label": "Exercise 13.2"
     },
     {
      "icon": "ic_3",
@@ -634,7 +634,7 @@
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावली 13.3"
+     "label": "Exercise 13.3"
     }
    ]
   }

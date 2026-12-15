@@ -1,126 +1,126 @@
 {
- "title": "पाठ - 6 महिलाएँ और खेल",
+ "title": "Chapter 6: Women and Sports",
  "subtitle": "PHYSICAL EDUCATION · GRADE 12 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिंदु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. भारत में महिलाओं की खेलों में भागीदारी",
-    "2. विशेष परिस्थितियाँ (प्रथम रजोदर्शन, मासिक धर्म का सामान्य न होना.)",
-    "3. महिला एथलीट त्रय (ऑस्टियोपोरोरिस ऋतुरोध या रजोंरोध, भोजन संबंधी विकार)",
-    "4. महिला एथलीट के मनोविज्ञानिक पहलू या पक्ष",
-    "5. खेलों में भागीदारी के सामाजिक पहलू",
-    "1. भारत में महिलाओं की खेलों में भागीदारी (Sports participation of women in India): “महिलाओं की भागीदारी का अर्थ है-खेलों के क्षेत्र में महिलाओं की भागीदारी” भारत में सन् 1952 में ओलम्पिक खेलों में पहली भारतीय महिला ने भाग लिया। सन् 2000 में ओलम्पिक में कर्णम्‌ मल्लेशवरी (भारोतोलन) में कांस्य पदक जीतने वाली पहली भारतीय महिला बनी।"
+    "1. Sports Participation of Women in India",
+    "2. Special Considerations (Menarche, Menstrual Dysfunction)",
+    "3. Female Athlete Triad (Osteoporosis, Amenorrhea, Eating Disorders)",
+    "4. Psychological Aspects of Female Athletes",
+    "5. Sociological Aspects of Sports Participation",
+    "1. Sports Participation of Women in India: \"Women's participation means the involvement of women in the field of sports.\" In 1952, Indian women participated in the Olympic Games for the first time. In the 2000 Olympic Games, Karnam Malleswari became the first Indian woman to win a bronze medal (in weightlifting)."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 6 महिलाएँ और खेल",
+   "caption": "Chapter 6: Women and Sports",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "खेलों में महिलाओं की कम भागीदारी होने केके कारण",
+   "text": "Reasons for Low Participation of Women in Sports",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. शारीरिक कारक",
-    "1. शारीरिक पुष्टि तथा क्षमता और सुयोग्यता में कमी",
-    "2. महिला एथलीट त्रय",
-    "2. मानसिक कारक",
-    "1. आत्मविश्वास में कमी",
-    "2. दर्शकों की रूचि कम होना तथा कम प्रसारण होना",
-    "3. महिला प्रशिक्षकों की कम संख्या",
-    "4. कानून की कमी-आत्म रक्षा",
-    "5. शिक्षा की कमी",
-    "3. सामाजिक कारक",
-    "1. कानून की कमी",
-    "2. समय का अभाव",
-    "3. खेलों की पुरूष प्रधान संस्कृति",
-    "4. अनुकरणीय व्यक्ति के रूप में महिला खिलाड़ियों की कमी",
-    "5. समाज की अभिवृत्तियाँ तथा धारणाएँ",
-    "2. विशेष परिस्थितिया विशेष ध्यान देने योग्य तथ्य"
+    "1. Physical Factors",
+    "1. Lack of physical fitness, capacity, and wellness",
+    "2. Female Athlete Triad",
+    "2. Psychological Factors",
+    "1. Lack of self-confidence",
+    "2. Low spectator interest and limited media coverage",
+    "3. Fewer female coaches",
+    "4. Lack of legislation and self-defence",
+    "5. Lack of education",
+    "3. Social Factors",
+    "1. Lack of legislation",
+    "2. Lack of time",
+    "3. Male-dominated culture of sports",
+    "4. Lack of female sportspersons as role models",
+    "5. Attitudes and perceptions of society",
+    "2. Special Considerations — Key Facts to Note"
    ]
   },
   {
    "type": "text",
-   "text": "(युवा लड़की का प्रथम मासिक धर्म) (प्रथम रजोधर्म) (महिलाओं में मासिक धर्म में अनियमितता या विकार) (मासिक धर्म में शिथिलता)"
+   "text": "(First menstrual period of a young girl — Menarche) (Irregularity or disorder in menstruation among women — Menstrual Dysfunction)"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "3. महिला खिलड़ी त्रय “महिला एथलीट त्रय एक लक्षण समूह है जिसमें रक्तहीनता, अस्थिसुषिरिता तथा ऋतुरोध उपस्थित होते है। वास्तव में यह आपस में संबंधित तीन दशाओं या तत्वों का एक लक्षण समूह होता है।”"
+    "3. Female Athlete Triad: \"The Female Athlete Triad is a syndrome in which anaemia, osteoporosis, and amenorrhea are present. In fact, it is a syndrome of three interrelated conditions or factors.\""
    ]
   },
   {
    "type": "text",
-   "text": "अस्थिसुषिरिता- अस्थि सम्बन्धी विकार, जिसमें अस्थि का घनत्व कम हो जाता है। ऋतुरोध- मासिक धर्म चक्र में अनिमियतता जिसमें 3 या अधिक महीनों तक मासिक धर्म की अनुपस्थिति हो होना। भोजन संबंधी विकार- जब व्यक्ति सामान्य से अधिक या बहुत कम मात्रा में भोजन करने लगे तो इसे भोजन संबंधी विकार कहते हैं ये एक प्रकार का मानसिक रोग है। इसके दो प्रकार होते है।"
+   "text": "Osteoporosis: A bone-related disorder in which bone density decreases. Amenorrhea: An irregularity in the menstrual cycle in which menstruation is absent for 3 or more months. Eating Disorders: When a person starts eating significantly more or much less than normal, it is called an eating disorder. It is a type of mental disorder. It is of two types:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. एनोरेक्सिया नर्वोसा// क्षुधाअभाव",
-    "2. बुलिमिया/अतिक्षुधा।/ बुलिमिया/अतिक्षुधा। अस्थिसुषिरिता केके कारण- कैल्शियम की कमी, ऋतुरोध, भोजन संबंधी विकार नशा करना। अस्थिसुषिरिता केके लक्षण- कमजोर अस्थियों के कारण बार-बार टूटना या चटकना। हड्डियों तथा जोडों में असहनीय दर्द। अस्थिसुषिरिता सेसे बचाव केके लिए सुझाव: स्वस्थ जीवन शैली अपनाकर, व्यायाम तथा शारीरिक क्रियाएँ करना, कैल्शियम तथा प्रोटीन युक्त आहार का सेवन, दवाईयाँ, प्रतियोगिता के बाद पर्याप्त आराम। ऋतुरोध का महिला खिलाड़ियों पर प्रभाव- अकसर तनावग्रस्त रहती है, खेल प्रदर्शन में गिरावट आती है। कई बार प्रतियोगिता में भाग नहीं ले पाती है। ऋतुरोध सेसे बचाव केके लिये सुझाव- नियमित व्यायाम, पौष्टिक भोजन समय-समय पर डॉक्टर से जाँच करवाते रहना चाहिये।"
+    "1. Anorexia Nervosa",
+    "2. Bulimia Nervosa. Causes of Osteoporosis: Calcium deficiency, amenorrhea, eating disorders, substance abuse. Symptoms of Osteoporosis: Frequent fractures or cracks due to weak bones; unbearable pain in bones and joints. Suggestions for Prevention of Osteoporosis: Adopting a healthy lifestyle, doing exercise and physical activities, consuming a diet rich in calcium and protein, medication, and adequate rest after competition. Effect of Amenorrhea on Female Athletes: They often remain stressed, their sports performance declines, and many times they are unable to participate in competitions. Suggestions for Prevention of Amenorrhea: Regular exercise, nutritious food, and periodic medical check-ups by a doctor."
    ]
   },
   {
    "type": "heading",
-   "text": "भोजन संबंधी विकार",
+   "text": "Eating Disorders",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. एनोरिक्सिया नर्वोसा क्षुधा अभाव",
-    "1. सीमितक्षुधा विकार",
-    "2. पारिष्करण क्षुधा विकार कारण- सामाजिक कारक जैविक कारक व्यक्तिगत कारक लक्षण शारीरिक छवि को प्रति अधिक चिंतित रहना अत्याधिक व्यायाम करना लगातार अल्पाहार करना"
+    "1. Anorexia Nervosa",
+    "1. Restricting Type of Anorexia",
+    "2. Purging Type of Anorexia. Causes: Social factors, biological factors, personal factors. Symptoms: Excessive concern about body image, excessive exercising, continuous undereating."
    ]
   },
   {
    "type": "text",
-   "text": "भोजन करने की विचित्रपरंपरा भार में अत्याधिक कमी दवाओं तथा रोचक औषधियो का प्रयोग रक्त चाप का धीमा होना रक्तहीनता प्रबंधन एव उपचार- मनोरजंक शारीरिक गतिविधियों का बढ़ावा व्यक्तिगत उपचार वास्तविकता को स्वीकारना"
+   "text": "Strange eating rituals, excessive weight loss, use of diet pills and laxatives, slow blood pressure, anaemia. Management and Treatment: Encouraging recreational physical activities, individual psychotherapy, and accepting reality."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. बुलिमिया। अतिक्षुधा",
-    "1. रेचक अतिक्षुधा",
-    "2. गैर-रेचक अतिक्षुधा कारण- खिलाड़ियों में प्रदर्शन का दबाव मीडिया को आकर्षित करना मनोवैज्ञानिक कारण पारिवारिक इतिहास सामाजिक कारण आनुवांशिक कारण लक्षण- पेप्टिक अल्सर बार-बार खाना और उल्टी करना शरीर में पानी की कमी होना (डीहाइडेशन) भोजन नली में सूजन व जलन दाँतों का खराब होना आत्मविश्वास का खोना अधिक व्यायाम कारना प्रबंधन एवं उपचार अपने प्रति सकारात्मक विचार धारा होना मनोवैज्ञानिक उपचार स्वस्थ भार से सम्बन्धित शिक्षा औषधियाँ व्यायाम करना",
-    "4. खेलों में महिलाओं सेसे संबंधित पहलू महिला एथलीट केके मनोवैज्ञानिक पहलू-",
-    "1. उद्देश्य कोन्द्रिक",
-    "2. मनोवैज्ञानिक ताकत/ शक्ति",
-    "3. क्रम आक्रामक्रता",
-    "4. समयोजन",
-    "5. छवि जाग्रता-आत्म तथा शरीर विश्वास",
-    "6. विश्वास",
-    "7. लिंग भूमिका को नई स्थिति के अनुसार बनाना",
-    "8. स्पर्धत्मकता",
-    "9. अवसाद",
-    "5. खेलों में भागीदारी का सामाजिक पहलू-",
-    "1. धार्मिक विश्वास",
-    "2. अशिक्षित-समाज",
-    "3. शारीरिक कमजोरी",
-    "4. पुरूष प्रधान समाज",
-    "5. कम उपकरण तथा सुविधाएँ",
-    "6. कम प्रतियोगिता कम दशर्कगण",
-    "7. पारिवारिक जिम्मेदारी",
-    "8. रीति एवं रिवाज"
+    "2. Bulimia Nervosa",
+    "1. Purging Bulimia",
+    "2. Non-purging Bulimia. Causes: Performance pressure on athletes, influence of media, psychological factors, family history, social factors, genetic factors. Symptoms: Peptic ulcers, binge eating followed by frequent vomiting, dehydration, inflammation and irritation of the food pipe, tooth decay, loss of self-confidence, excessive exercise. Management and Treatment: Developing a positive attitude towards oneself, psychological therapy, education regarding healthy weight, medication, and exercise.",
+    "4. Aspects Related to Women in Sports — Psychological Aspects of Female Athletes:",
+    "1. Goal-oriented",
+    "2. Psychological strength",
+    "3. Less aggression",
+    "4. Adjustment",
+    "5. Image consciousness — self and body confidence",
+    "6. Self-confidence",
+    "7. Gender role orientation",
+    "8. Competitiveness",
+    "9. Depression",
+    "5. Sociological Aspects of Participation in Sports:",
+    "1. Religious beliefs",
+    "2. Illiterate society",
+    "3. Physical weakness",
+    "4. Male-dominated society",
+    "5. Lack of equipment and facilities",
+    "6. Fewer competitions and fewer spectators",
+    "7. Family responsibilities",
+    "8. Customs and traditions"
    ]
   },
   {
@@ -129,19 +129,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "खेलों में महिलाओ"
+     "label": "Women in Sports"
     },
     {
      "icon": "ic_3",
-     "label": "भोजन संबंधी विका"
+     "label": "Eating Disorders (Overview)"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

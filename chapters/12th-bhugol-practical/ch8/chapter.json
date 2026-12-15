@@ -1,54 +1,54 @@
 {
- "title": "पाठ – 8 निर्माण उद्योग",
+ "title": "Chapter 8 – Manufacturing Industries",
  "subtitle": "PRACTICAL GEOGRAPHY II · GRADE 12 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र उद्योगों की स्थिति को प्रभावित करने वाले कारक"
+   "text": "Concept Map: Factors Affecting the Location of Industries"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 8 निर्माण उद्योग",
+   "caption": "Chapter 8 – Manufacturing Industries",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. उद्योगों के लिए कच्चा माल",
-    "2. शक्ति के साधन",
-    "3. बाजार एवं बैंकिंग व्यवस्था",
-    "4. परिवहन एवं संचार के साधन",
-    "5. सस्ता व कुशल श्रम",
-    "6. औद्योगिक नीति",
-    "7. ऐतिहासिक कारक पाठ एक नजर में महत्त्वपूर्ण बिंदु प्राथमिक क्रियाकलापों से प्राप्त उत्पाद को पुनः निर्माण कर मानव उपयोगी बनाने की क्रिया को द्वितीयक क्रियाकलाप कहा जाता है। इसमें मुख्यतः निर्माण उद्योग आते हैं। आधुनिक समय से निर्माण उद्योग अर्थव्यवस्था का एक महत्वपूर्ण हिस्सा बन चुके हैं। देश की प्रगति का आकलन निर्माण उद्योगों की दशा से किया जाता है | उद्योगों का वर्गीकरण कई प्रकार से किया जाता है। जैस आकार, पूँजी - निवेश तथा श्रमशक्ति के आधार पर इन्हें बृहत,"
+    "1. Raw material for industries",
+    "2. Sources of power",
+    "3. Market and banking facilities",
+    "4. Means of transport and communication",
+    "5. Cheap and skilled labour",
+    "6. Industrial policy",
+    "7. Historical factors. Chapter at a Glance — Key Points: The activity of converting products obtained from primary activities into goods useful for humans is called a secondary activity. This mainly includes manufacturing industries. In modern times, manufacturing industries have become an important part of the economy. A country's progress is assessed by the condition of its manufacturing industries. Industries are classified in several ways. For example, on the basis of size, capital investment, and labour force, they are classified into large-scale,"
    ]
   },
   {
    "type": "text",
-   "text": "मध्यम, लघु तथा कुटीर उद्योग में वर्गीकृत किया जाता है।"
+   "text": "medium-scale, small-scale, and cottage industries."
   },
   {
    "type": "text",
-   "text": "किसी उद्योग के स्थापना किसी स्थान पर करते समय इस बात का ध्यान रखा जाता है कि वहाँ उस उद्योग के लिये कच्चा माल, बिजली परिवहन की व्यवस्था, श्रम और बैंकिंग की सुविधा है या नहीं | लौह एवं इस्पात उद्योग पर अन्य उद्योग निर्भर है इसलिये इसे आधारभूत उद्योग कहा जाता है | भारत में प्राइवेट एवं पब्लिक दोनों सेक्टर्स में कई लौह इस्पात उद्योग केंद्र है | वस्त्र उद्योग भारत का प्राचीन उद्योग है और पुरे भारत में फैला है यह संगठित एवं गैर संगठित दोनों क्षेत्रों में है | पेट्रोकेमिकल उद्योग एक उभरता हुआ उद्योग है | पेट्रोल परिशिधन एवं अपरिष्कृत पेट्रो से प्राप्त वस्तुओं से पेट्रोल-रसायन उद्योग के लिए कच्चा माल प्राप्त होता है | पेट्रो रसायन उद्योग से प्लास्टिक, सिंथेटिक वस्त्र एवं विभिन्न रासायनिक उत्पाद बनते हैं | भारत में चीनी उद्योग एक प्रमुख कृषि आधारित उद्योग है | जिसमें महाराष्ट्र का प्रथम स्थान है | भारत में उद्योगों को बढ़ावा देने के लिये 1991 में नई औद्योगिक नीति की घोषणा की गयी जिसकी प्रमुख विशेषता औद्योगिक नीति में उदारता एवं विदेशी निवेश का देश में आकर्षित करना है | उद्योगों के समूहन एवं निवेशित पूँजी के आधार पर भारत में 8 औद्योगिक प्रदेश, 13 लघु औद्योगिक प्रदेश एवं 15 औद्योगिक जिले हैं |"
+   "text": "While setting up an industry at a place, care is taken to see whether raw material, electricity, transport facilities, labour, and banking facilities are available there for that industry. Other industries depend on the iron and steel industry, which is why it is called a basic industry. India has several iron and steel industrial centres in both the private and public sectors. The textile industry is an ancient industry of India and is spread across the entire country; it exists in both the organised and unorganised sectors. The petrochemical industry is an emerging industry. Raw materials for the petrochemical industry are obtained from petroleum refining and crude petroleum products. The petrochemical industry manufactures plastics, synthetic textiles, and various chemical products. The sugar industry is a major agro-based industry in India, in which Maharashtra holds the first position. To promote industries in India, the New Industrial Policy was announced in 1991, the main features of which are liberalisation in industrial policy and attracting foreign investment into the country. Based on industrial clustering and invested capital, India has 8 industrial regions, 13 minor industrial regions, and 15 industrial districts."
   },
   {
    "type": "text",
-   "text": "स्वामित्व के आधार पर (1) सार्वजनिक (2) व्यक्तिगत (3) मिश्रित सैक्टर में विभक्त किया जाता है। उत्पाद के उपयोग के आधार पर भी इनका वर्गीकरण किया जाता है जैसे"
+   "text": "On the basis of ownership, industries are divided into (1) public, (2) private, and (3) mixed sectors. They are also classified on the basis of the use of products, such as"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) मूल पदार्थ उद्योग (2) पूँजीगत पदार्थ उद्योग (3) मध्यवर्ती पदार्थ उद्योग (4) उपभोक्ता पदार्थ उद्योग। उद्योगों के वर्गीकरण के अन्य आधार जैसे कच्चे माल के आधार पर, निर्मित उत्पाद की प्रकृति इत्यादि के आधार पर। - उद्योगों की अवस्थिति में (1) कच्चे माल की उपलब्धता (2) शक्ति के साधन (3) बाजार (4) परिवहन (5) श्रम (6) औद्योगिक नीति (7) ऐतिहासिक कारक होते हैं।"
+    "(1) Basic goods industries, (2) Capital goods industries, (3) Intermediate goods industries, and (4) Consumer goods industries. Other bases for classifying industries include raw materials, the nature of manufactured products, etc. — Factors affecting the location of industries include (1) availability of raw materials, (2) sources of power, (3) market, (4) transport, (5) labour, (6) industrial policy, and (7) historical factors."
    ]
   },
   {
@@ -57,19 +57,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

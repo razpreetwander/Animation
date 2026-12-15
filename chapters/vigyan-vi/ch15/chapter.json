@@ -1,5 +1,5 @@
 {
- "title": "पाठ-15 हमारे चारों ओर वायु",
+ "title": "Chapter 15: Air Around Us",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,18 +8,18 @@
    "blocks": [
     {
      "type": "text",
-     "text": "**पृथ्वी पर जीवन के लिए वायुमंडल आवश्यक है।**"
+     "text": "**Atmosphere is essential for life on Earth.**"
     },
     {
      "type": "def",
-     "term": "वायु :-",
-     "text": "नाइट्रोजन 78% , ऑक्सीजन 21% , शेष 1% में कार्बनडाइऑक्साइड , कुछ अन्य गैस , जलवाष्प तथा धूल के कण होते हैं।",
+     "term": "Air:",
+     "text": "Nitrogen 78%, Oxygen 21%, and the remaining 1% contains carbon dioxide, a few other gases, water vapour, and dust particles.",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "वायुमंडल :-",
-     "text": "वायु की वह परत , जो पृथ्वी को घेरे हुए हैं , उसे वायुमंडल कहते है। इस परत का विस्तार पृथ्वी की सतह से कई किलोमीटर ऊपर तक है।",
+     "term": "Atmosphere :-",
+     "text": "The thin layer of air that surrounds the Earth is called the atmosphere. This layer extends up to many kilometres above the surface of the Earth.",
      "color": "green"
     }
    ]
@@ -33,11 +33,11 @@
      "items": [
       {
        "svg": "art/atmosphere_comp.svg",
-       "text": "1.क्षोभ मंडल (Troposphere) | 2.समताप मंडल(Stratosphere) | 3.मध्यमंडल (Mesosphere) | 4.आयन मंड(Thermosphere) | 5.बाह्य मंडल (Exosphere)"
+       "text": "1. Troposphere | 2. Stratosphere | 3. Mesosphere | 4. Thermosphere | 5. Exosphere"
       },
       {
        "svg": "art/air_uses.svg",
-       "text": "**वायुमंडल का संघटन ( Atmosphere Composition )** 1.नाइट्रोजन ( N2 ) – 78% | 2.ऑक्सीजन ( O2 ) – 21% | 3.आर्गन ( Ar ) – 0.93 % | 4.कार्बन डाइऑक्साइड – 0.03% | 5. अन्य सभी 0.04 (हीलियम और हाइड्रोजन )"
+       "text": "**Atmosphere Composition:** 1. Nitrogen (N2) – 78% | 2. Oxygen (O2) – 21% | 3. Argon (Ar) – 0.93% | 4. Carbon dioxide – 0.03% | 5. All other gases – 0.04% (Helium and Hydrogen)"
       }
      ]
     }
@@ -48,19 +48,19 @@
    "blocks": [
     {
      "type": "def",
-     "term": "वातसूचक :-",
-     "text": "जब वातसूचक घूमती है तो वह उस दिशा में रुक जाता है जिस दिशा में वायु चल रही हो।",
+     "term": "Weathercock:",
+     "text": "When the weathercock rotates, it stops pointing in the direction in which the air is moving.",
      "color": "orange"
     },
     {
      "type": "def",
-     "term": "पर्वतारोही :-",
-     "text": "पर्वतारोही ऊँचे पर्वतों पर चढ़ाई के समय सिलिंडर अपने साथ इसलिए ले जाते हैं क्योंकि अत्यधिक ऊंचाई पर वायु में ऑक्सीजन की कमी हो जाती है।",
+     "term": "Mountaineers:",
+     "text": "Mountaineers carry oxygen cylinders with them while climbing high mountains because at very high altitudes there is a shortage of oxygen in the air.",
      "color": "red"
     },
     {
      "type": "text",
-     "text": "जैसे-जैसे हम वायुमंडल में पृथ्वी के तल से ऊपर की ओर जाते हैं , वायु में ऑक्सीजन की कमी होती जाती है।"
+     "text": "As we move higher in the atmosphere above the Earth's surface, the amount of oxygen in the air decreases."
     }
    ]
   },
@@ -69,18 +69,18 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "वायु किससे बनी है :- वायु अनेक गैसों के मिश्रण से बनी होती है।",
+     "text": "What is air made up of: Air is a mixture of many gases.",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "purple",
      "items": [
-      "1.नाइट्रोजन ( N2 ) – 78%",
-      "2.ऑक्सीजन ( O2 ) – 21%",
-      "3.आर्गन ( Ar ) – 0.93 %",
-      "4.कार्बन डाइऑक्साइड – 0.03%",
-      "5. अन्य सभी गैस 0.04 जलवाष्प तथा धूल के कण"
+      "1. Nitrogen (N2) – 78%",
+      "2. Oxygen (O2) – 21%",
+      "3. Argon (Ar) – 0.93%",
+      "4. Carbon dioxide – 0.03%",
+      "5. All other gases 0.04%, water vapour, and dust particles"
      ]
     },
     {
@@ -99,9 +99,9 @@
      "type": "list",
      "color": "green",
      "items": [
-      "**ऑक्सीजन कैसे लेते है :-** जल तथा मिट्टी में वायु उवस्थित होती है ।",
-      "**मिट्टी के जीव :-** मिट्टी के जीव गहरी मिट्टी में बहुत-से माँड़ तथा छिद्र बना लेते हैं। इन छिद्रों के द्वारा वायु को अंदर व बाहर जाने के लिए जगह उपलब्ध हो जाती है।",
-      "वायु में जलवाष्प विघमान होती है। जब वायु ठंडे पृष्ठ के संपर्क में आती है तो इसमें उस्थित जलवाष्प ठंडी होकर संघनित हो जाती है तथा जल की बूँदे ठंडे पृष्ठ पर दिखाई देती हैं।"
+      "**How do organisms get oxygen:** Air is present in water and soil.",
+      "**Organisms in soil:** Organisms living in the soil make a lot of burrows and holes in deep soil. These burrows make spaces available for air to move in and out of the soil.",
+      "Air contains water vapour. When air comes in contact with a cool surface, the water vapour present in it cools and condenses, and drops of water appear on the cooled surface."
      ]
     }
    ]
@@ -113,11 +113,11 @@
      "type": "list",
      "color": "orange",
      "items": [
-      "वायु प्रत्येक स्थान पर मिलती है। हम वायु को देख नही सकते इसे अनुभव कर सकते है।",
-      "**पवन :–** गतिशील वायु को पवन कहते है।",
-      "वायु का द्रव्यमान होता है और वायु जगह घेरती है।",
-      "**पादप एवं जंतु :-** श्वसन प्रक्रिया में ऑक्सीजन का उपयोग करते हैं और कार्बनडाइऑक्साइड बनाते हैं।",
-      "**जलीय-प्राणी :-** श्वसन के लिए जल में घुली वायु का उपयोग करते हैं।"
+      "Air is found everywhere. We cannot see air, but we can feel it.",
+      "**Wind:** Air in motion is called wind.",
+      "Air has mass and occupies space.",
+      "**Plants and animals:** They use oxygen during respiration and produce carbon dioxide.",
+      "**Aquatic animals:** They use air dissolved in water for respiration."
      ]
     }
    ]
@@ -127,8 +127,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पवन चक्की :-",
-     "text": "पवन से चलने वाली युक्ति है जो डायनेमों की सहायता से विधुत उतपन्न करता है।",
+     "term": "Windmill:",
+     "text": "A device rotated by wind that generates electricity with the help of a dynamo.",
      "color": "blue"
     },
     {
@@ -142,11 +142,11 @@
      "type": "list",
      "color": "red",
      "items": [
-      "प्रकृति में जलचक्र के लिए वायु में जलवाष्प का उपस्थित होना अनिवार्य है।",
-      "जलने की क्रिया में केवल ऑक्सीजन की उवस्थिति में ही संभव है।",
-      "**कार्बनडाइऑक्साइड गैस** की उवस्थिति में घुटन महसूस होता है।",
-      "धुँए में कुछ गैसें एवं सूक्ष्म धूल के कण होते हैं जो प्रायः हानिकारक होते हैं।",
-      "हमारी नाक में छोटे-छोटे बाल तथा श्लेष्मा उवस्थित होते है जो धूल के कणों को **श्वसन-तंत्र** में जाने से रोकते हैं।"
+      "The presence of water vapour in air is important for the water cycle in nature.",
+      "Burning can occur only in the presence of oxygen.",
+      "Suffocation is felt in the presence of **carbon dioxide gas**.",
+      "Smoke contains a few gases and fine dust particles and is often harmful.",
+      "Fine hair and mucus are present inside our nose to prevent dust particles from getting into the **respiratory system**."
      ]
     }
    ]

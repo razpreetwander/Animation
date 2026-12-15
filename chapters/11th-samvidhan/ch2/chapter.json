@@ -1,149 +1,149 @@
 {
- "title": "पाठ - 2 भारतीय संविधान में अधिकार",
- "subtitle": "BHARAT KA SAMVIDHAN · GRADE 11 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2 - Rights in the Indian Constitution",
+ "subtitle": "INDIAN CONSTITUTION AT WORK · GRADE 11 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु भारतीय संविधान में अधिकार"
+   "text": "Points to Remember: Rights in the Indian Constitution"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 2 भारतीय संविधान में अधिकार",
+   "caption": "Chapter 2 - Rights in the Indian Constitution",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अधिकार",
-   "text": "अधिकार वे 'हक है। जो एक आम आदमी को जीवन जीने के लिए चाहिए, जिसकी वो मांग करता है।",
+   "term": "Rights",
+   "text": "Rights are those claims or entitlements that an ordinary person requires to live a dignified life and which he or she demands.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "अधिकारों का घोषणा पत्र",
+   "text": "Bill of Rights",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अधिकतर लोकतांत्रिक देशों में नागरिकों के अधिकारों को संविधान में सूचीबद्ध कर दिया जाता हैं ऐसी सूची को अधिकारों का घोषणा पत्र कहते है। जिसकी मांग 1928 में नेहरू जी ने उठाई थी।"
+   "text": "In most democratic countries, the rights of citizens are listed in the constitution itself. Such a list is called a Bill of Rights, a demand for which was raised by Motilal Nehru in 1928."
   },
   {
    "type": "def",
-   "term": "भारतीय संविधान में मौलिक अधिकार",
-   "text": "- भारत के स्वतंत्रता-आन्दोलन के दौरान क्रांतिकारियों/स्वतंत्रता/ क्रांतिकारियों/स्वतंत्रता नायको द्वारा नागरिक अधिकारों की मांग समय-समय पर उठाई जाती रही। 1928 में भी मोतीलाल नेहरू समिति ने अधिकारों के एक घोषणा पत्र की मांग उठाई थी। फिर स्वतंत्रता के बाद इन अधिकारों में से अधिकांश को संविधान में सूचीबद्ध कर दिया गया। 44 वें संविधान संशोधन द्वारा सम्पति के अधिकार को मौलिक अधिकारों की सूची से निकाला गया।",
+   "term": "Fundamental Rights in the Indian Constitution",
+   "text": "During India's freedom struggle, demands for civil rights were raised from time to time by revolutionaries and freedom fighters. In 1928, the Motilal Nehru Committee had also demanded a Bill of Rights. After independence, most of these rights were listed in the Constitution. Through the 44th Constitutional Amendment, the Right to Property was removed from the list of Fundamental Rights.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "सामान्य अधिकार",
+   "text": "Ordinary Rights",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "वे अधिकार जो साधारण कानूनों की सहायता से लागू किए जाते हैं तथा इन अधिकारों में ससंद कानून बना कर के परिवर्तन कर सकती है।"
+   "text": "Those rights that are protected and enforced with the help of ordinary laws, and which Parliament can alter by making a law."
   },
   {
    "type": "heading",
-   "text": "मौलिक अधिकार",
+   "text": "Fundamental Rights",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "वे अधिकार जो संविधान में सूचीबद्ध किए गए हैं तथा जिनको लागू करने के लिए विशेष प्रावधान किए गये है। इनकी गांरटी एवं सुरक्षा स्वंय संविधान करता है। इन अधिकारों में परिवर्तन करने के लिए संविधान में संशोधन करना पड़ता है। सरकार का कोई भी अंग मौलिक अधिकारों के विरूद्ध कोई कार्य नहीं कर सकता। भारतीय संविधान के भाग तीन में वर्णित छ: मौलिक अधिकार निम्न प्रकार है-"
+   "text": "Those rights that are listed in the Constitution and for whose enforcement special provisions have been made. The Constitution itself guarantees and protects them. Amending these rights requires an amendment to the Constitution itself. No organ of the government can act in a manner that violates Fundamental Rights. The six Fundamental Rights mentioned in Part III of the Indian Constitution are as follows:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. समानता का अधिकार (14–18 अनुच्छेद)",
-    "2. स्वतंत्रता का अधिकार (19-22 अनुच्छेद)",
-    "3. शोषण के विरूद्ध अधिकार (23-24 अनुच्छेद)",
-    "4. धार्मिक स्वतंत्रता का अधिकार (25-28 अनुच्छेद)",
-    "5. संस्कृति एवं शिक्षा संबधि (29-30 अनुच्छेद)",
-    "6. संवैधानिक उपचारों का अधिकर (अनुच्छेद 32) संविधान का राजनीतिक दर्शन संविधान के दर्शन से अभिप्राय संविधान की बुनियादी अवधारणाओं से है जैसे अधिकार, नागरिकता, लोकतंत्र आदि। संविधान में निहित आदर्श जैसे समानता, स्वतंत्रता हमें संविधान के दर्शन करवाते हैं। हमारा संविधान इस बात पर जोर देता है कि उसके दर्शन पर शांतिपूर्ण व लोकतांत्रिक तरीके से अमल किया जाए तथा उन मूल्यों को जिन पर नीतियां बनी हैं, इन नैतिक बुनियादी अवधारणाओं पर चल कर उद्देश्य प्राप्त करें। व्यक्ति के व्यक्तिगत विकास हेतअधिकारों की आवश्यकता होती है। ये भारतीय संविधान के भाग तीन में मौलिक अधिकारों के रूप में भारतीय नागरिकों को प्राप्त है। संविधान द्वारा प्रदत्त और संरक्षित अधिकारों की सूची को “अधिकारों का घोषणा पत्र' कहते हैं जिसकी मांग 1928 में नेहरू जी ने उठाई थी। हमारे छः मौलिक अधिकार",
-    "1. समानता का अधिकार (14-18 अनुच्छेद)",
-    "2. स्वतंत्रता का अधिकार (19-22 अनुच्छेद)",
-    "3. शोषण के विरूद्ध अधिकार (23-24 अनुच्छेद)",
-    "4. धार्मिक स्वतंत्रता का अधिकार (25-28 अनुच्छेद)",
-    "5. संस्कृति एवं शिक्षा सम्बन्धी (29-30 अनुच्छेद)",
-    "6. संवैधानिक उपचारों का अधिकार (32 अनुच्छेद) दक्षिण-अफ्रीका के संविधान में सूचीबद्ध प्रमुख अधिकार: -",
-    "1. गरिमा का अधिकार |",
-    "2. निजता का अधिकार |",
-    "3. श्रम-संबंधी समुचित व्यवहार का अधिकार।",
-    "4. स्वास्थ्य पर्यावरण और पर्यावरण सरंक्षण का अधिकार |",
-    "5. समुचित आवास का अधिकार।",
-    "6. स्वास्थ्य सुविधाएं, भोजन, पानी और सामाजिक सुरक्षा का अधिकार।",
-    "7. बाल अधिकार",
-    "8. बुनियादी और उच्च शिक्षा का अधिकार।",
-    "9. सूचना प्राप्त करने का अधिकार।",
-    "10. सांस्कृतिक, धार्मिक ओर भाषाई समुदायों का अधिकार।"
+    "1. Right to Equality (Articles 14–18)",
+    "2. Right to Freedom (Articles 19–22)",
+    "3. Right against Exploitation (Articles 23–24)",
+    "4. Right to Freedom of Religion (Articles 25–28)",
+    "5. Cultural and Educational Rights (Articles 29–30)",
+    "6. Right to Constitutional Remedies (Article 32). Political Philosophy of the Constitution: Philosophy of the Constitution refers to the core concepts of the Constitution, such as rights, citizenship, democracy, etc. The ideals enshrined in the Constitution, such as equality and liberty, reflect the philosophy of our Constitution. Our Constitution emphasises that its philosophy should be implemented in a peaceful and democratic manner and that the values on which policies are framed should achieve their objectives by following these moral foundational concepts. Rights are necessary for the personal development of an individual. These are available to Indian citizens as Fundamental Rights in Part III of the Indian Constitution. A list of rights provided and protected by the constitution is called a 'Bill of Rights', which was demanded by Nehruji in 1928. Our six Fundamental Rights:",
+    "1. Right to Equality (Articles 14–18)",
+    "2. Right to Freedom (Articles 19–22)",
+    "3. Right against Exploitation (Articles 23–24)",
+    "4. Right to Freedom of Religion (Articles 25–28)",
+    "5. Cultural and Educational Rights (Articles 29–30)",
+    "6. Right to Constitutional Remedies (Article 32). Major rights listed in the Constitution of South Africa:",
+    "1. Right to Dignity.",
+    "2. Right to Privacy.",
+    "3. Right to fair labour practices.",
+    "4. Right to a healthy environment and protection of the environment.",
+    "5. Right to adequate housing.",
+    "6. Right to health care, food, water, and social security.",
+    "7. Children's rights.",
+    "8. Right to basic and higher education.",
+    "9. Right of access to information.",
+    "10. Rights of cultural, religious, and linguistic communities."
    ]
   },
   {
    "type": "text",
-   "text": "राज्य के नीति-निर्देशक तत्व कया है?"
+   "text": "What are the Directive Principles of State Policy?"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. स्वतंत्र भारत में सभी नागरिकों में समानता लाने और सबका कल्याण करने के लिए मौलिक अधिकारों के अलावा बहुत से नियमों की जरूरत थी। राज्य की नीति निर्देशक तत्वों के तहत ऐसे ही नीतिगत निर्देश सरकारों को दिए गए है, जिनको न्यायलय में चुनौती नहीं दी जा सकती है परन्तु इन्हें लागू करने के लिए सरकार से आग्रह किया जा सकता है। सरकार का दायित्व है कि जिस सीमा तक इन्हें लागू कर सकती है, करें।",
-    "2. प्रमुख नीति निर्देशक तत्वों की सूची में तीन प्रमुख बातें हैं i. वे लक्ष्य और उद्देश्य जो एक समाज के रूप मे हमें स्वीकार करने चाहिए। ii. वे अधिकार जो नागरिकों को मौलिक अधिकारों के अलावा मिलने चाहिए। iii. वे नीतियाँ जिन्हें सरकार को स्वीकार करना चाहिए।"
+    "1. In independent India, besides Fundamental Rights, many rules and guidelines were needed to bring about equality among all citizens and promote the welfare of all. Under the Directive Principles of State Policy, such policy guidelines have been given to governments that cannot be challenged in a court of law, yet governments can be urged to implement them. It is the duty of the government to implement them to the extent possible.",
+    "2. The list of major Directive Principles contains three main things: i. The goals and objectives that we as a society should adopt. ii. Certain rights that individuals should enjoy apart from the Fundamental Rights. iii. Certain policies that the government should adopt."
    ]
   },
   {
    "type": "heading",
-   "text": "नागरि को मौलिक कर्तव्य",
+   "text": "Fundamental Duties of Citizens",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "1976 में, 42 वें संविधान संशोधन द्वारा नागरिकों के मौलिक कर्तव्यों की सूची (अनुच्छेद-5(क) का समावेश किया गया है। इसके अन्तर्गत नागरिकों के दस मौलिक कर्तव्य निम्न हैं:- i. संविधान का पालन करना, राष्ट्रध्वज और राष्ट्रगान का सम्मान करना | ii. राष्ट्रीय आन्दोलन को प्रेरित करने वाले उच्च आदशों को हृदय में संजोए रखना और उनका पालन करना | iii. भारत की सम्प्रभुता, एकता और अखंडता की रक्षा करना। iv. राष्ट्र रक्षा एवं सेवा के लिए तत्पर रहना। v. नागरिकों मे भाईचारे का निर्माण करना। vi."
+   "text": "In 1976, through the 42nd Constitutional Amendment, a list of Fundamental Duties of citizens (Article 51A) was incorporated into the Constitution. Under this, the ten Fundamental Duties of citizens are as follows: i. To abide by the Constitution and respect the National Flag and the National Anthem. ii. To cherish and follow the noble ideals which inspired our national struggle for freedom. iii. To uphold and protect the sovereignty, unity, and integrity of India. iv. To defend the country and render national service when called upon to do so. v. To promote harmony and the spirit of common brotherhood among all citizens. vi."
   },
   {
    "type": "text",
-   "text": "हमारी सामाजिक संस्कृति की गौरवशाली पंरपरा के महत्व को समझे और उसको बनाए रखें। vii. प्राकृतिक पर्यावरण का सरंक्षण करें। viii. वैज्ञानिक दृष्टिकोण, मानववाद ओर ज्ञानार्जन तथा सुधार की भावना का विकास करें। ix. सार्वजनिक सम्पत्ति को सुरक्षित रखें स्वच्छ भारत अभियान को सफल बनाएं और हिंसा से दूर रहें। x. व्यक्तिगत और सामूहिक गतिविधियों के सभी क्षेत्रों में उत्कर्ष की ओर बढ़ने का प्रयास करें।"
+   "text": "To value and preserve the rich heritage of our composite culture. vii. To protect and improve the natural environment. viii. To develop the scientific temper, humanism, and the spirit of inquiry and reform. ix. To safeguard public property, make the Swachh Bharat Abhiyan successful, and abjure violence. x. To strive towards excellence in all spheres of individual and collective activity."
   },
   {
    "type": "heading",
-   "text": "नीति-निर्देशक तत्वों और मौलिक अधिकारों में संबंध",
+   "text": "Relationship between Directive Principles and Fundamental Rights",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. दोनों एक दूसरें के पूरक हैं। जहां मौलिक अधिकार सरकार के कुछ कार्यों पर प्रतिबंध लगाते हैं, वहीं नीति निर्देशक तत्व उसे कुछ कार्यों को करने की प्रेरणा देते हैं।",
-    "2. मौलिक अधिकार खास तौर पर व्यक्ति के अधिकारों को सरंक्षित करते हैं, वहीं पर नीति निर्देशक तत्व पूरे समाज के हित की बात करते है।"
+    "1. Both are complementary to each other. While Fundamental Rights restrain the government from doing certain things, Directive Principles exhort the government to do certain things.",
+    "2. Fundamental Rights mainly protect the rights of individuals, whereas Directive Principles ensure the well-being of the entire society."
    ]
   },
   {
    "type": "text",
-   "text": "नीति-निर्देशक तत्वों एवं मौलिक अधिकारों में अन्तर:- मौलिक अधिकारों को कानूनी सहयोग प्राप्त है परन्तु नीति निर्देशक तत्वों को कानूनी सहयोग प्राप्त नहीं है। अर्थात्‌ मौलिक अधिकारों के उल्लंघन पर आप न्यायलय में जा सकते हैं परन्तु नीति निर्देशक तत्वों के उल्लंघन पर न्यायलय नहीं जा सकते।"
+   "text": "Difference between Directive Principles and Fundamental Rights: Fundamental Rights are legally enforceable, whereas Directive Principles are not legally enforceable. That is, on the violation of Fundamental Rights you can approach a court of law, whereas on the non-implementation of Directive Principles you cannot go to a court."
   },
   {
    "type": "heading",
-   "text": "संवैधानिक उपचारों का अधिकार",
+   "text": "Right to Constitutional Remedies",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "यदि मौलिक अधिकारों का हनन हो रहा हो तो नागरिक सर्वोच्च न्यायालय में जा सकता है। न्यायलय मौलिक अधिकारों को लागू करने का आदेश दे सकते हैं उन्हें रिट या प्रादेश कहते है। जैसे बंदी प्रत्यक्षीकरण, परमादेश, निषेध आदेश, अधिकार पृच्छा, उत्प्रषण आदि। वर्ष 2000 में सरकार ने राष्ट्रीय मानवाधिकार आयोग का गठन किया है। मानव अधिकारों के उल्लघंन की शिकायते मिलने पर राष्ट्रीय मानव अधिकार आयोग स्वयं अपनी पहल पर या किसी पीि़डत व्यक्ति की याचिका पर जाँच कर सकता है।"
+   "text": "If Fundamental Rights are being violated, a citizen can approach the Supreme Court. Courts can issue special orders to enforce Fundamental Rights, which are called writs—such as Habeas Corpus, Mandamus, Prohibition, Quo Warranto, and Certiorari. In the year 2000, the government established the National Human Rights Commission. Upon receiving complaints of human rights violations, the National Human Rights Commission can conduct an inquiry on its own initiative or on a petition presented by a victim."
   },
   {
    "type": "text",
-   "text": "संविधान के 42 वे संशोधन द्वारा 10 मौलिक कर्त्तव्य जोड़े गये तथा 86 वे संविधान अधिनियम 2002 द्वारा एक औ कर्त्तव्य जुड़ने से इनकी संख्या 11 हो गई है। 44 वे संविधान संशोधन द्वारा सम्पत्ति के अधिकार को मौलिक अधिकार की सूची से निकाला गया। 93 वें संशोधन (2002) द्वारा शिक्षा के अधिकार को 21-ए में जोड़ा गया। नीति-निर्देशक तत्व वे सिद्धान्त है जिन्हें राज्य का आदर्श रूप में रखने का निर्देश दिया गया है ये संविधान के भाग चार में वर्णित है परन्तइन्हें न्यायालय का संरक्षण प्राप्त नहीं है।"
+   "text": "By the 42nd Amendment of the Constitution, 10 Fundamental Duties were added, and with the addition of one more duty by the 86th Constitutional Amendment Act, 2002, their number became 11. By the 44th Constitutional Amendment, the Right to Property was removed from the list of Fundamental Rights. By the 86th Amendment (2002), the Right to Education was added in Article 21A. Directive Principles are those principles that the state is directed to keep as ideals; they are mentioned in Part IV of the Constitution, though they are not protected by the courts."
   },
   {
    "type": "text",
-   "text": "मौलिक अधिकार व नीति निर्देशक तत्वों में अन्तर:- मौलिक अधिकार नागरिकों को प्राप्त हैं, इन पर सीमाऐं लगाई जा सकती हैं, इन्हें कानूनी सरंक्षण प्राप्त है। नीति निर्देशक तत्व राज्यों को प्राप्त है, कोई सीमाऐं नही, न ही कानूनी संरक्षण प्राप्त हैं।"
+   "text": "Difference between Fundamental Rights and Directive Principles: Fundamental Rights are granted to citizens, restrictions can be imposed on them, and they enjoy legal protection. Directive Principles are addressed to the states, have no such limitations, and do not enjoy legal enforceability."
   },
   {
    "type": "icons",
@@ -151,19 +151,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "अधिकारों का घोषण"
+     "label": "Bill of Rights"
     },
     {
      "icon": "ic_3",
-     "label": "सामान्य अधिकार"
+     "label": "Ordinary Rights"
     },
     {
      "icon": "ic_4",
-     "label": "मौलिक अधिकार"
+     "label": "Fundamental Rights"
     }
    ]
   }

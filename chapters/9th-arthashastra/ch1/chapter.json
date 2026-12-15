@@ -1,305 +1,305 @@
 {
- "title": "पाठ 1. पालमपुर गाँव की कहानी",
- "subtitle": "ARTHASHASTRA · GRADE 9 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1. The Story of Village Palampur",
+ "subtitle": "ECONOMICS · GRADE 9 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ-1",
+   "text": "Chapter 1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न: पालमपुर में बिजली प्रसार ने किस प्रकार किसानो कि मदद की?"
+   "text": "Q. How did the spread of electricity help farmers in Palampur?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 1. पालमपुर गाँव की कहानी",
+   "caption": "Chapter 1. The Story of Village Palampur",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: पालमपुर में बिजली प्रसार ने किसानों की मदद निम्न प्रकार से की |"
+   "text": "Ans. The spread of electricity helped farmers in Palampur in the following ways:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) बिजली प्रसार ने कुएँ से पानी खीचने में मदद कि |",
-    "(2) सिचाई को और आसान बना दिया |",
-    "(3) अब वे अधिक से अधिक बिजली उपयोग कर अपने कृषि कार्य को बढा सकते है |"
+    "(1) The spread of electricity helped in drawing water from wells.",
+    "(2) It made irrigation easier.",
+    "(3) Now they can use more electricity to expand their agricultural work."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: पालमपुर में खेतिहर क्षमिकों कि मजदूरी न्यूनतम मजदूरी से कम क्यों है?"
+   "text": "Q. Why are the wages for farm labourers in Palampur less than minimum wages?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पालमपुर में खेतिहर क्षमिकों कि मजदूरी न्यूनतम मजदूरी से कम क्योंकि:"
+   "text": "Ans. The wages for farm labourers in Palampur are less than minimum wages because:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) भूमीहीन श्रमिकों कि संख्या आधिक है |",
-    "(ii) श्रमिकों में बहुत अधिक स्पर्धा है |",
-    "(iii) जो कम मजदूरी लेता है कम उसी को अधिक मिलता है |",
-    "(vi) श्रमिक भी कम मजदूरी पर काम करने को सहमत हो जाते है |"
+    "(i) The number of landless labourers is large.",
+    "(ii) There is heavy competition for work among the farm labourers.",
+    "(iii) The one who accepts lower wages gets more work.",
+    "(iv) Therefore, people agree to work for lower wages."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: एक ही भूमी पर उत्पादन बढ़ाने के कौन से तरीके है?"
+   "text": "Q. What are the different ways of increasing production on the same piece of land?"
   },
   {
    "type": "text",
-   "text": "उत्तर: एक ही भूमी पर उत्पादन बढ़ाने के निम्न तरीके हैं:"
+   "text": "Ans. The ways of increasing production on the same piece of land are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) बहुविध फसल प्रणाली अपनाकर |",
-    "(ii) आधुनिक कृषि विधियों का उपयोग कर |",
-    "(iii) उन्नत किस्म के बीजों का उपयोग कर |",
-    "(vi) उचित समय पर उर्वरक, सिंचाई, रासायनिक खाद एवं कीटनाशकों का उपयोग कर |"
+    "(i) By adopting multiple cropping.",
+    "(ii) By using modern farming methods.",
+    "(iii) By using high yielding varieties (HYV) of seeds.",
+    "(iv) By using fertilisers, irrigation, chemical manure, and pesticides at the appropriate time."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: मझोले और बड़े किसान कृषि से कैसे पूँजी प्राप्त करते हैं? वे छोटे किसानों से कैसे भिन्न हैं?"
+   "text": "Q. How do the medium and large farmers obtain capital for farming? How is it different from the small farmers?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मझोलो और बड़े किसान अपनी गत वर्षों की बचत से पूँजी कि व्यवस्था करते है | ये अपने उपभोग से अधिक अनाजों का उत्पादन करते है | यही उसकी बचत है | जबकि छोटे किसान बचत नहीं कर पाते जिसके कारण उन्हें साहुकारों से ऋण लेकर पूँजी कि व्यवस्था करनी पडती है |"
+   "text": "Ans. Medium and large farmers arrange for capital from their own savings from previous years. They produce more grain than their consumption; this surplus is their savings. On the other hand, small farmers are unable to save, so they have to borrow money from moneylenders to arrange for capital."
   },
   {
    "type": "text",
-   "text": "प्रश्न: वहु विधि फसल प्रणाली किसे कहते है?"
+   "text": "Q. What is multiple cropping?"
   },
   {
    "type": "text",
-   "text": "उत्तर: एक वर्ष में किसी भूमि पर एक से ज्यादा फसल पैदा करने कि विधि को बहुविध प्रणाली कहते है |"
+   "text": "Ans. To grow more than one crop on a piece of land during the year is known as multiple cropping."
   },
   {
    "type": "text",
-   "text": "प्रश्न वस्तुओं और सेवाओं के उत्पादन के लिए किन- किन चीजों कि आवश्यकता होती है?"
+   "text": "Q. What are the things required for the production of goods and services?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: वस्तुओं और सेवाओं के उत्पादन के लिए निम्न चीजों कि आवश्यकता होती है:"
+   "text": "Ans. The following things are required for the production of goods and services:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) भूमि",
-    "(ii) श्रम",
-    "(iii) भौतिक पूँजी",
-    "(vi) मानव पूँजी"
+    "(i) Land",
+    "(ii) Labour",
+    "(iii) Physical capital",
+    "(iv) Human capital"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भौतिक पूँजी से आप क्या समझते है?"
+   "text": "Q. What do you understand by physical capital?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भौतिक पूँजी उन सभी संसाधनों को कहते है जो हमारे रोज मर्रा के उपयोग में मदद करते है |"
+   "text": "Ans. Physical capital refers to the variety of inputs required at every stage during production that help in our everyday work."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पालमपुर गाँव कि मुख्य क्रियाएँ कोऊ कौन से है?"
+   "text": "Q. What are the main activities of village Palampur?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. खेती मुख्य क्रिया",
-    "2. लधुस्तरीय निमार्ण कार्य",
-    "3. डेरी",
-    "4. परिवहन आदि"
+    "1. Farming (main activity)",
+    "2. Small-scale manufacturing",
+    "3. Dairy",
+    "4. Transport, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: स्थायी पूँजी और कार्यशील पूँजी में दो अन्तर लिखिए?"
+   "text": "Q. Write two differences between fixed capital and working capital."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "स्थायी पूँजी कार्यशील पूँजी"
+   "text": "Fixed Capital | Working Capital"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. उपादनम इस पूँजी का कई वष तक उपयोग होता है",
-    "2. उदारण – औजार, मशीन, भवन आदि |",
-    "1. उपादनया के दौरान ये पूँजी समात हो जाती है",
-    "2. उदाहरण- कच्चा मॉल और नकद पैसा |"
+    "1. This capital can be used in production over many years.",
+    "2. Examples - Tools, machines, buildings, etc.",
+    "1. This capital is used up in production.",
+    "2. Examples - Raw materials and money in hand."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: पालमपुर गाँव में कितने परिवार रहते है?"
+   "text": "Q. How many families live in village Palampur?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 450 परिवार"
+   "text": "Ans. 450 families."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पालमपुर गाँव में शिक्षा कि कया व्यवस्ता है?"
+   "text": "Q. What is the educational facility in village Palampur?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पालमपुर गाँव में एक हाई स्कूल तथा दो प्राथमिक विधालय है |"
+   "text": "Ans. Palampur has two primary schools and one high school."
   },
   {
    "type": "text",
-   "text": "प्रश्न: स्थायी पूँजी से कया तात्पर्य है?"
+   "text": "Q. What is meant by fixed capital?"
   },
   {
    "type": "text",
-   "text": "उत्तर: औजार, मशीने और भवनों को स्थायी पूंजी कहा जाता है क्योकि उनका प्रयोग कई वर्षों तक होता है |"
+   "text": "Ans. Tools, machines, and buildings are called fixed capital because they can be used in production over many years."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कार्यशील पूँजी से आपका क्या तात्पर्य है?"
+   "text": "Q. What do you mean by working capital?"
   },
   {
    "type": "def",
-   "term": "उल्तरः",
-   "text": "कल्चे माल और नकद मुद्रा को कार्यशील पूँजी कहा जाता है क्योकि ये चीजे उत्पादन क्रिया के दौरान समाप्त हो जाता है |",
+   "term": "Ans.",
+   "text": "Raw materials and money in hand are called working capital because these are used up in production.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न: बहुविध फसल प्रणाली से क्या तात्पर्य है?"
+   "text": "Q. What is meant by multiple cropping?"
   },
   {
    "type": "text",
-   "text": "उत्तर: एक वर्ष मैं किसी भूमि पर एक से अधिक फसल पैदा करने के तरीके को बहुविध फसल प्रणाली कहते है |"
+   "text": "Ans. To grow more than one crop on a piece of land during the year is known as multiple cropping."
   },
   {
    "type": "text",
-   "text": "प्रश्न: एच* वाई*वी* का क्या तात्पर्य है?"
+   "text": "Q. What is meant by HYV?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इसका अर्थ है कि अधिक उपज पैदा वाले बीज |"
+   "text": "Ans. It means High Yielding Variety seeds."
   },
   {
    "type": "text",
-   "text": "प्रश्न: छोटे किसान किसे कहते है?"
+   "text": "Q. Who are small farmers?"
   },
   {
    "type": "text",
-   "text": "उत्तर: छोटे किसान वे होते है जो अप्पने परिवारों के साथ अपने खेतो में स्वंय काम करते है |"
+   "text": "Ans. Small farmers are those who cultivate their own fields themselves along with their families."
   },
   {
    "type": "text",
-   "text": "प्रश्न: मझोले और बड़े किसान किसे कहते है?"
+   "text": "Q. Who are medium and large farmers?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मझोले और बड़े किसान ऐसे किसानो को अहाते है जो अपने खेतो में काम करने के लिए दूसरी श्रमि को किराये पर लगाते है |"
+   "text": "Ans. Medium and large farmers are those who hire farm labourers to work on their fields."
   },
   {
    "type": "text",
-   "text": "प्रश्न: वस्तुओ आयर सेवायो के उत्पदान के लिए कौन सी चार चीजे अवयाश्क है?"
+   "text": "Q. What are the four requirements for the production of goods and services?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. भूमि",
-    "2. श्रम",
-    "3. भौतिक पूँजी जैसे औजार, मशीन, भवन, कच्चा माल और नकद मुद्रा आदि |",
-    "4. ज्ञान और उघम जो मानव पूँजी के महत्त्वपूर्ण अंग है |"
+    "1. Land",
+    "2. Labour",
+    "3. Physical capital, such as tools, machines, buildings, raw materials, and money in hand, etc.",
+    "4. Knowledge and enterprise, which are important components of human capital."
    ]
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न।:1: भारत में जनगणना के दौरान दस वर्ष में एक बार प्रत्येक गाँव का सर्वेक्षण किया जाता है | पालमपुर से"
+   "text": "Q1. Every village in India is surveyed once in ten years during the Census and some of details are presented in the following format. Fill up the following"
   },
   {
    "type": "heading",
-   "text": "संबंधित सूचनाओं के आधार पर निम्न तालिका को भरिये",
+   "text": "based on information on Palampur:",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "(क) अवस्विति क्षेत्र (ख) गाँव का कुल क्षेत्र (ग) भूमि का उपयोग (हेक्टेयर में ) (घ) सुविधाएँ"
+   "text": "(a) Location (b) Total area of the village (c) Land use (in hectares) (d) Facilities"
   },
   {
    "type": "text",
-   "text": "प्रश्न22: खेती की आधुनिक विधियों के लिए ऐसे अधिक आगतों की आवश्यकता होती है, जिन्हें उद्योगों में विनिर्मित किया जाता है, क्या आप सहमत है?"
+   "text": "Q2. Modern farming methods require more inputs which are manufactured in industry. Do you agree?"
   },
   {
    "type": "text",
-   "text": "प्रश्न33: पालमपुर में बिजली के प्रसार ने किसानों की किस तरह मदद की?"
+   "text": "Q3. How did the spread of electricity help farmers in Palampur?"
   },
   {
    "type": "text",
-   "text": "प्रश्न44: कया सिंचित क्षेत्र को बढ़ाना महत्त्वपूर्ण है? क्यों?"
+   "text": "Q4. Is it important to increase the area under irrigation? Why?"
   },
   {
    "type": "text",
-   "text": "प्रश्न55: पालमपुर के 450 परिवारों में भूमि के वितरण की एक सारणी बनाइए |"
+   "text": "Q5. Construct a table on the distribution of land among the 450 families of Palampur."
   },
   {
    "type": "text",
-   "text": "प्रश्न66: पालमपुर में खेतिहर श्रमिकों की मजदूरी न्यूनतम मज़दूरी से कम क्यों है?"
+   "text": "Q6. Why are the wages for farm labourers in Palampur less than minimum wages?"
   },
   {
    "type": "text",
-   "text": "प्रश्न77: अपने क्षेत्र में दो श्रमिकों से बात कीजिए | खेती में काम करने वाले या विनिर्माण कार्य में लगे मज़दूरों में से किसी को चुनें | उन्हें कितनी मज़दूरी मिलाती है? क्या उन्हें नकद पैसा मिलता है या वस्तु-रूप में? क्या उन्हें नियमित रूप से काम मिलता है? क्या वे कर्ज में है?"
+   "text": "Q7. Talk to two labourers in your region. Choose either farm labourers or labourers working at construction sites. What wages do they get? Are they paid in cash or kind? Do they get work regularly? Are they in debt?"
   },
   {
    "type": "text",
-   "text": "प्रश्न88: एक ही भूमि पर उत्पादन बढ़ाने के अलग-अलग कौन से तरीके हैं? समझाने के लिए उदाहरणों का प्रयोग कीजिए |"
+   "text": "Q8. What are the different ways of increasing production on the same piece of land? Use examples to explain."
   },
   {
    "type": "text",
-   "text": "प्रश्न99: एक हेक्टेयर भूमि के मालिक किसान के कार्य का ब्यौरा दीजिए |"
+   "text": "Q9. Describe the work of a farmer with 1 hectare of land."
   },
   {
    "type": "text",
-   "text": "प्रश्न010: मझोले और बड़े किसान कृषि से कैसे पूँजी प्राप्त करते हैं? वे छोटे किसानों से कैसे भिन्न है?"
+   "text": "Q10. How do the medium and large farmers obtain capital for farming? How is it different from the small farmers?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 11: सविता को किन शर्तों पर तेजपाल सिंह से ऋण मिला है? क्या ब्याज की कम दर पर बैंक से कर्ज मिलने पर सविता की स्थिति अलग होती?"
+   "text": "Q11. On what terms did Savita get a loan from Tejpal Singh? Would Savita's condition be different if she could get a loan from the bank at a low rate of interest?"
   },
   {
    "type": "text",
-   "text": "प्रश्न313: आपके क्षेत्र में कौन से गैर- कृषि उत्पादन कार्य हो रहे हैं? इनकी एक संक्षिप्त सूची बनाइए |"
+   "text": "Q13. What are the non-farm production activities taking place in your region? Make a short list."
   },
   {
    "type": "text",
-   "text": "प्रश्न 14: गांवों में और अधिक गैर कृषि कार्य प्रारंभ करने के लिए क्या किया जा सकता है?"
+   "text": "Q14. What can be done so that more non-farm production activities can be started in villages?"
   },
   {
    "type": "icons",
@@ -307,19 +307,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ-1"
+     "label": "Chapter 1"
     },
     {
      "icon": "ic_2",
-     "label": "उत्तर"
+     "label": "Ans."
     },
     {
      "icon": "ic_3",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_4",
-     "label": "संबंधित सूचनाओं"
+     "label": "Related information"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "title": "विद्युत",
+ "title": "Electricity",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,238 +7,238 @@
    "type": "list",
    "color": "green",
    "items": [
-    "आवेश - आवेश परमाणु का एक मूल कण होता है। यह धनात्मक भी हो सकता है और ऋणात्मक भी।",
-    "समान आवेश एक-दूसरे को प्रतिकर्षित करते हैं।",
-    "असमान आवेश एक-दूसरे को आकर्षित करते हैं। कूलॉम (c) आवेश का SI मात्रक है।"
+    "Charge—Charge is a fundamental property of matter. It may be positive or negative.",
+    "Like charges repel each other.",
+    "Unlike charges attract each other. Coulomb (C) is the SI unit of electric charge."
    ]
   },
   {
    "type": "text",
-   "text": "1 कूलॉम आवेश = 6 × 10¹⁸ इलेक्ट्रानों पर उपस्थित आवेश 1 इलेक्ट्रॉन पर आवेश = 1.6 × 10–19C (ऋणात्मक आवेश) Q = ne Q = कुल आवेश n = इलेक्ट्रॉनों की संख्या e = एक इलेक्ट्रॉन पर आवेश विद्युत धारा I . आवेश के प्रवाहित होने की दर को विद्युत धारा कहते हैं।"
+   "text": "1 coulomb charge = charge contained in 6 × 10¹⁸ electrons; Charge on 1 electron = 1.6 × 10⁻¹⁹ C (negative charge); Q = ne, where Q = total charge, n = number of electrons, e = charge on one electron. Electric Current (I): The rate of flow of electric charges is called electric current."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "विद्युत",
+   "caption": "Electricity",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विद्युत धारा = आवेश समय I = Q t धारा का SI मात्रक = ऐम्पियर (A) 1A = 1C 1S = कूलाम सके ंड 1m A = 1 मिलि ऐम्पियर - 10–3A 1µA = 1 माइक्रो ऐम्पियर = 10–6A विद्युत धारा को ऐमीटर द्वारा मापा जाता है।"
+   "text": "Electric current = Charge / Time; I = Q / t; SI unit of current = ampere (A); 1 A = 1 C / 1 s = coulomb per second; 1 mA = 1 milliampere = 10⁻³ A; 1 µA = 1 microampere = 10⁻⁶ A. Electric current is measured by an instrument called an ammeter."
   },
   {
    "type": "heading",
-   "text": "प्रतीक",
+   "text": "Symbol",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "ऐमीटर का प्रतिरोध कम होता है तथा हमेशा श्रेणी क्रम में जुड़ता है।",
-    "विद्युत धारा की दिशा इलेक्ट्रॉन के प्रवाहित होने की दिशा के विपरीत मानी जाती है। क्योंकि जिस समय विद्युत की परिघटना का सर्वप्रथम प्रेक्षण किया था इलेक्ट्रानों के बारे में कोई जानकारी नहीं थी अतः विद्युत धारा को धनावेशों का प्रवाह माना गया।",
-    "विभवांतर (V) : एकांक आवेश को एक बिंदु से दूसरे बिंदु तक लाने में किया गया कार्य। V = SI मात्रक = वोल्ट (V)",
-    "1 वोल्ट : जब 1 कूलॉम आवेश को लाने के लिए 1 जूल का कार्य होता है तो विभवांतर"
+    "An ammeter has low resistance and is always connected in series.",
+    "The direction of electric current is taken as opposite to the direction of the flow of electrons. Because when the phenomenon of electricity was first observed, electrons were not known, so electric current was considered to be the flow of positive charges.",
+    "Potential Difference (V): Work done to move a unit charge from one point to the other. V = W / Q; SI unit = volt (V).",
+    "1 volt: When 1 joule of work is done in moving a charge of 1 coulomb from one point to the other, the potential difference is called 1 volt."
    ]
   },
   {
    "type": "text",
-   "text": "1 वोल्ट कहलाता है। 1V = 1JC–1"
+   "text": "1 volt: 1 V = 1 J C⁻¹."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "वोल्ट मीटर : विभवांतर को मापने की युक्ति इसका प्रतिरोध ज्यादा होता है तथा हमेशा पार्श्वक्रम में जुड़ता है।"
+    "Voltmeter: A device used to measure potential difference. It has high resistance and is always connected in parallel."
    ]
   },
   {
    "type": "heading",
-   "text": "वोल्ट मीटर का प्रतीक",
+   "text": "Symbol of Voltmeter",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "सेल : यह एक सरल युक्ति है जो विभवांतर को बनाए रखती है।",
-    "विद्युत धारा हमेशा उच्च विभवांतर से निम्न विभवांतर की तरफ प्रवाहित होती है।",
-    "विद्युत परिपय में सामान्यतः उपयोग होने वाले कुछ अवयवों के प्रतीक :"
+    "Cell: It is a simple device that maintains a potential difference.",
+    "Electric current always flows from higher potential to lower potential.",
+    "Symbols of some commonly used components in circuit diagrams:"
    ]
   },
   {
    "type": "heading",
-   "text": "क्र- सं- अवयव",
+   "text": "S. No. Component",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रतीक"
+   "text": "Symbol"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. विद्युत सेल",
-    "2. बैटरी अथवा सेलों का संयोजन",
-    "3. (खुली) प्लग कुंजी अथवा स्विच",
-    "4. (बंद) प्लग कुंजी अथवा स्विच",
-    "5. तार संधि",
-    "6. (बिना संधि के) तार क्रॉसिंग",
-    "7. विद्युत बल्ब",
-    "8. प्रतिरोधक"
+    "1. An electric cell",
+    "2. A battery or a combination of cells",
+    "3. Plug key or switch (open)",
+    "4. Plug key or switch (closed)",
+    "5. A wire joint",
+    "6. Wires crossing without joining",
+    "7. Electric bulb",
+    "8. A resistor"
    ]
   },
   {
    "type": "def",
-   "term": "ओम का नियम",
-   "text": "किसी विद्युत परिपथ में धातु के तार के दो सिरों के बीच विभवांतर उसमें प्रवाहित होने वाली विद्युत धारा के समानुपाती होता है परन्तु तार का तापमान समान रहना चाहिए। V × R V = IR R एक नियतांक है जिसे तार का प्रतिरोध कहते हैं।",
+   "term": "Ohm's Law",
+   "text": "The potential difference across the ends of a given metallic wire in an electric circuit is directly proportional to the current flowing through it, provided its temperature remains the same. V ∝ I; V = IR, where R is a constant called the resistance of the wire.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "प्रतिरोध : यह चालक का वह गुण है जिसके कारण वह प्रवाहित होने वाली धारा का विरोध करता है। SI मात्रक - ओम (Ω) है।"
+    "Resistance: It is the property of a conductor to resist the flow of charges through it. Its SI unit is ohm (Ω)."
    ]
   },
   {
    "type": "text",
-   "text": "1 ओम = वाल्े ट एम्पियर"
+   "text": "1 ohm = 1 volt / 1 ampere"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "जब परिपथ में से 1 ऐम्पियर की धारा प्रवाहित हो रही हो तथा विभवांतर एक वोल्ट का हो तो प्रतिरोध 1 ओम कहलाता है।",
-    "धारा नियंत्रक : परिपथ में प्रतिरोध को परिवर्तित करने के लिए जिस युक्ति का उपयोग किया जाता है उसे धारा नियंत्रक कहते हैं।"
+    "If the potential difference across the two ends of a conductor is 1 V and the current through it is 1 A, then the resistance R of the conductor is 1 ohm.",
+    "Rheostat: A device often used to change the resistance in the circuit is called a rheostat."
    ]
   },
   {
    "type": "heading",
-   "text": "वे कारक जिन पर एक चालक का प्रतिरोध निर्भर करता है",
+   "text": "Factors on which the Resistance of a Conductor Depends",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) चालक की लम्बाई के समानुपाती होता है।",
-    "(ii) अनुप्रस्थ काट के क्षेत्रफल के व्युत्क्रमानुपाती होता है।",
-    "(iii) तापमान के समानुपाती होता है।",
-    "(iv) पदार्थ की पृक्रति पर भी निर्भर करता है।",
+    "(i) Directly proportional to the length of the conductor.",
+    "(ii) Inversely proportional to the area of cross-section.",
+    "(iii) Directly proportional to temperature.",
+    "(iv) Also depends on the nature of its material.",
     "9."
    ]
   },
   {
    "type": "heading",
-   "text": "परिवर्ती प्रतिरोधक अथवा धारा नियंत्रक",
+   "text": "Variable resistance or rheostat",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "10. ऐमीटर",
-    "11. वोल्टमीटर",
-    "विद्युत प्रतिरोधकता : 1 मीटर भुजा वाले घन के विपरीत फलकों में से धारा गुजरने पर जो प्रतिरोध उत्पन्न होता है वह प्रतिरोधता कहलाता है।"
+    "10. Ammeter",
+    "11. Voltmeter",
+    "Electrical Resistivity: The resistance offered by a cube of side 1 metre when current flows across its opposite faces is called its resistivity."
    ]
   },
   {
    "type": "heading",
-   "text": "SI मात्रक Wm (ओम मीटर)",
+   "text": "SI unit: Ω m (ohm-metre)",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "प्रतिरोधकता चालक की लम्बाई व अनुप्रस्थ काट के क्षेत्रफल के साथ नहीं बदलती परन्तु तापमान के साथ परिवर्तित होती है।",
-    "धातुओं व मिश्रधातुओं का प्रतिरोधकता परिसर - 10–8 – 10–6Ωm",
-    "मिश्र धातुओं की प्रतिरोधकता उनकी अवयवी धातुओं से अपेक्षाकृतः अधिक होती है।",
-    "मिश्र धातुओं का उच्च तापमान पर शीघ्र ही उपचयन (दहन) नहीं होता अतः इनका उपयोग तापन युक्तियों में होता है।",
-    "तांबा व ऐलूमिनियम का उपयोग विद्युत संरचरण के लिए किया जाता है क्योंकि उनकी प्रतिरोधकता कम होती है।"
+    "Resistivity does not change with the length or area of cross-section of the conductor, but it changes with temperature.",
+    "Resistivity range of metals and alloys: 10⁻⁸ – 10⁻⁶ Ω m",
+    "The resistivity of an alloy is generally higher than that of its constituent metals.",
+    "Alloys do not oxidise (burn) readily at high temperatures; for this reason, they are commonly used in electrical heating devices.",
+    "Copper and aluminium are generally used for electrical transmission lines because they have low resistivity."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रतिरोधकों का श्रेणी क्रम संयोजन",
+   "text": "Resistors in Series",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "जब दो या तीन प्रतिरोधकों को एक सिरे से दूसरा सिरा मिलाकर जोड़ा जाता है तो संयोजन श्रेणीक्रम संयोजन कहलाता है।"
+   "text": "When two or three resistors are joined end to end, the combination is called a series combination."
   },
   {
    "type": "heading",
-   "text": "श्रेणीक्रम में कुल प्रभावित प्रतिरोध",
+   "text": "Total effective resistance in series",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "RS = R₁ + R₂ + R₃ प्रत्येक प्रतिरोधक में से एक समान धारा प्रवाहित होती है। तथा कुल विभवांतर = व्यष्टिगत प्रतिरोधकों के विभवांतर का योग। V = V₁ + V₂ + V₃ V₁ = IR₁ V₂ = IR₂ V₃ = IR₃ V₁ + V₂ + V₃ = IR₁ + IR₂ + IR₃ V = I(R₁ + R₂ + R₃) (V₁ + V₂ + V₃ = V) IR = I(R₁ + R₂ + R₃) R = R₁ + R₂ + R₃ अतः एकल तुल्य प्रतिरोध सबसे बड़े व्यक्तिगत प्रतिरोध से बड़ा है।"
+   "text": "Rs = R₁ + R₂ + R₃. The same current flows through each resistor, and total potential difference = sum of potential differences across individual resistors. V = V₁ + V₂ + V₃; V₁ = IR₁, V₂ = IR₂, V₃ = IR₃; V₁ + V₂ + V₃ = IR₁ + IR₂ + IR₃; V = I(R₁ + R₂ + R₃) (since V₁ + V₂ + V₃ = V); IR = I(R₁ + R₂ + R₃); R = R₁ + R₂ + R₃. Thus, the single equivalent resistance is greater than the largest individual resistance."
   },
   {
    "type": "heading",
-   "text": "पार्श्वक्रम में संयोजित प्रतिरोधक",
+   "text": "Resistors in Parallel",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "पार्श्वक्रम में प्रत्येक प्रतिरोधक के सिरों पर विभवांतर उपयोग किए गए विभवांतर के बराबर होता है। तथा कुल धारा प्रत्येक व्यष्टिगत प्रतिरोधक में से गुजरने वाली धाराओं के योग के बराबर होती है। I = I₁ + I₂ + I₃ V R = 1 2 3 V V V + + R R R R = 1 2 3 1 1 1 + + R R R एकल तुल्य प्रतिरोध का व्युत्क्रम प्रथक। प्रतिरोधों के व्युत्क्रमों के योग के बराबर होता है।"
+   "text": "In a parallel combination, the potential difference across each resistor is equal to the applied potential difference, and the total current is equal to the sum of the separate currents through each branch of the combination. I = I₁ + I₂ + I₃; V/R = V/R₁ + V/R₂ + V/R₃; 1/R = 1/R₁ + 1/R₂ + 1/R₃. The reciprocal of the equivalent resistance is equal to the sum of the reciprocals of the individual resistances."
   },
   {
    "type": "heading",
-   "text": "श्रेणीक्रम संयोजन की तुलना में पार्श्वक्रम संयोजन के लाभ",
+   "text": "Advantages of Parallel Combination over Series Combination",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) श्रेणी क्रम संयोजन में जब एक अवयव खराब हो जात है तो परिपथ टूट जाता है तथा कोई भी अवयव काम नहीं करता।",
-    "(2) अलग-अलग अवयवों में अलग-अलग धारा की जरूरत होती है, यह गुण श्रेणी क्रम में उपयुक्त नहीं होता है क्योंकि श्रेणीक्रम में धारा एक जैसी रहती है।",
-    "(3) पार्श्वक्रम संयोजन में प्रतिरोध कम होता है।"
+    "(1) In a series circuit, when one component fails, the circuit is broken and none of the components works.",
+    "(2) Different appliances need currents of widely different values to operate properly; this is not suitable in a series circuit because the current is constant throughout a series circuit.",
+    "(3) The total resistance in a parallel circuit is decreased."
    ]
   },
   {
    "type": "heading",
-   "text": "विद्युत धारा का तापीय प्रभाव",
+   "text": "Heating Effect of Electric Current",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "यदि एक विद्युत् परिपथ विशुद्ध रूप से प्रतिरोधक है तो स्रोत की ऊर्जा पूर्ण रूप से ऊष्मा के रूप में क्षयित होती है, इसे विद्युत् धारा का तापीय प्रभाव कहते हैं। ऊर्जा = शक्ति × समय H = P×t H = VIt P = VI H = I²Rt V = IR H = ऊष्मा ऊर्जा अतः उत्पन्न ऊर्जा (ऊष्मा) = I²Rt"
+   "text": "If the electric circuit is purely resistive, the source energy continually gets dissipated entirely in the form of heat. This is known as the heating effect of electric current. Energy = Power × Time; H = P × t; H = VIt (since P = VI); H = I²Rt (since V = IR), where H = heat energy. Thus, heat produced = I²Rt."
   },
   {
    "type": "heading",
-   "text": "जूल का विद्युत् धारा का तापन नियम",
+   "text": "Joule's Law of Heating",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "इस नियम के अनुसार",
+   "text": "According to this law, heat produced in a resistor is:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) किसी प्रतिरोध में तत्पन्न उष्मा विद्युत् धारा के वर्ग के समानुपाती होती है।",
-    "(2) प्रतिरोध के समानुपाती होती है।",
-    "(3) विद्युत धारा के प्रवाहित होने वाले समय के समानुपाती होती है।",
-    "तापन प्रभाव हीटर, प्रेस आदि में वाँछनीय होता है परन्तु कम्प्यूटर, मोबाइल आदि में अवाँछनीय होता है।",
-    "विद्युत बल्ब में अधिकांश शक्ति ऊष्मा के रूप प्रकट होती है तथा कुछ भाग प्रकाश के रूप में उत्सर्जित होता है।",
-    "विद्युत बल्ब का तंतु टंगस्टन का बना होता है क्योंकि-",
-    "(1) यह उच्च तापमान पर उपचयित नहीं होता है।",
-    "(2) इसका गलनांक उच्च (3380º C) है।",
-    "(3) बल्बों में रासानिक दृष्टि से अक्रिय नाइट्रोजन तथा आर्गन गैस भरी जाती है जिससे तंतु की आयु में वृद्धि हो जाती है। विद्युत शक्ति : ऊर्जा के उपभुक्त होने की दर को शक्ति कहते हैं। प्रतीक = P P = VI P = I²R = V R शक्ति का SI मात्रक = वाट है।"
+    "(1) Directly proportional to the square of current for a given resistance.",
+    "(2) Directly proportional to resistance for a given current.",
+    "(3) Directly proportional to the time for which the current flows through the resistor.",
+    "The heating effect is desirable in devices like electric heater, electric iron, etc., but it is undesirable in devices like computers, mobile phones, etc.",
+    "In an electric bulb, most of the power consumed appears as heat, and a small part is radiated in the form of light.",
+    "The filament of an electric bulb is made of tungsten because:",
+    "(1) It does not oxidise at high temperatures.",
+    "(2) It has a very high melting point (3380°C).",
+    "(3) The bulbs are usually filled with chemically inactive nitrogen and argon gases to prolong the life of filament. Electric Power: The rate at which electric energy is dissipated or consumed in an electric circuit is termed as electric power. Symbol = P; P = VI; P = I²R = V²/R. SI unit of electric power = watt (W)."
    ]
   },
   {
    "type": "text",
-   "text": "1 वाट 1 वोल्ट × 1 ऐम्पियर ऊर्जा का व्यावहारिक मात्रक = किलोवाट घंटा = Kwh 1 kwh = 3.6 × 10⁶J 1 kwh = विद्युत ऊर्जा की एक यूनिट"
+   "text": "1 watt = 1 volt × 1 ampere. Commercial unit of electric energy = kilowatt hour (kWh). 1 kWh = 3.6 × 10⁶ J. 1 kWh = 1 unit of electrical energy."
   },
   {
    "type": "icons",
@@ -246,19 +246,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रतीक"
+     "label": "Symbol"
     },
     {
      "icon": "ic_2",
-     "label": "वोल्ट मीटर का प्"
+     "label": "Symbol of Voltmeter"
     },
     {
      "icon": "ic_3",
-     "label": "क्र- सं- अवयव"
+     "label": "S. No. Component"
     },
     {
      "icon": "ic_4",
-     "label": "वे कारक जिन पर ए"
+     "label": "Factors on which Resistance Depends"
     }
    ]
   }

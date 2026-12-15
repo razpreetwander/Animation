@@ -1,240 +1,240 @@
 {
- "title": "पाठ - 4 आय निर्धारण",
+ "title": "Chapter 4 - Income Determination",
  "subtitle": "MACROECONOMICS · GRADE 12 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- एक अर्थव्यवस्था के समस्त क्षेत्रों द्वारा एक दिए हुए आय स्तर पर एवं एक निश्चित समयावधि में समस्त अंतिम वस्तुओं एवं सेवाओं के नियोजित क्रय के कुल मूल्य को समग्र मांग कहते हैं। एक अर्थव्यवस्था में वस्तुओं व सेवाओं की कुल मांग को समग्र मांग (AD) कहते हैं इसे कुल व्यय के रूप में मापा जाता है।"
+   "text": "Points to Remember - The total value of planned purchases of all final goods and services by all sectors of an economy at a given level of income and during a given period of time is called Aggregate Demand. The total demand for goods and services in an economy is called Aggregate Demand (AD); it is measured in terms of total expenditure."
   },
   {
    "type": "text",
-   "text": "आय व रोजगार का परंपरावादी सिद्धांत (Classical Theory of Income and Employment) अर्थव्यवस्था सदा पूर्ण रोजगार की स्थिति में रहती हैं- यह से (Say) के बाज़ार नियम पर आधारित हैं। उपर्युक्त मत फ्रांसीसी अर्थशास्त्र जे०बी०से० द्वारा प्रतिपादित बाज़ार नियम यह हैं कि 'पूर्ति अपनी माँग स्वयं उत्पन्न करती हैं' अर्थात उत्पादन की प्रत्येक क्रिया से आय सृजित होती है और आय से माँग उत्पन्न होती हैं जिससे समस्त उत्पादन बिक जाते हैं। लोचशील कीमत, लोचशील ब्याज-दर, लोचशील मजदूरी के कारण अर्थव्यवस्था में पूर्ण रोजगार संतुलन की अवस्था स्वतः स्थापित हो जाती है।"
+   "text": "Classical Theory of Income and Employment: The economy always remains in a state of full employment — this is based on Say's Law of Markets. The above view, propounded by the French economist J.B. Say, states that 'supply creates its own demand', meaning every act of production generates income and income creates demand, so that all output gets sold. Due to flexible prices, flexible interest rates, and flexible wages, a state of full-employment equilibrium is automatically established in the economy."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 4 आय निर्धारण",
+   "caption": "Chapter 4 - Income Determination",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "समग्रपूर्ति पर परंपरावादी व केन्स का मत (Classical and Keynsian opinion on AS) केन्सीय विचारधारा के अनुसार 'समग्र पूर्ति कीमतों के प्रति पूर्ण लोचदार होती है। 'दूसरे शब्दों में सभी फर्मे चालू कीमतों पर वस्तु की कितनी ही मात्रा उत्पादन करने को तैयार रहती है। जब तक पूर्ण रोजगार की स्थिति प्राप्त नहीं हो जाती। फलस्वरूप केन्सीय समग्र पूर्ति वक्र रोजगार की स्थिति प्राप्त होने से पहले पूर्ण लोचदार होता है जिसका कारण ये दो मान्यताएँ हैं-"
+   "text": "Classical and Keynesian Views on Aggregate Supply (AS): According to Keynesian ideology, 'Aggregate supply is perfectly elastic with respect to prices.' In other words, all firms are ready to produce any quantity of output at the prevailing prices until the state of full employment is achieved. Consequently, the Keynesian aggregate supply curve is perfectly elastic before full employment is reached due to these two assumptions:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. मज़दूरी-कीमत कठोरता, 2. श्रम की स्थिर सीमांत उत्पादित मान्यताएँ"
+    "1. Wage-price rigidity, 2. Constant marginal productivity of labour assumptions."
    ]
   },
   {
    "type": "text",
-   "text": "समग्र माँग का अर्थ एवं घटक (Meaning Components of Aggregate Demand or AD) समग्र माँग का आशय उस मुद्रा राशि से है जिसे समस्त क्रेता अर्थव्यवस्था में उत्पादित वस्तुओं व सेवाओं के क्रय पर, किसी विशेष अवधि में, खर्च करने को तैयार है।"
+   "text": "Meaning and Components of Aggregate Demand (AD): Aggregate Demand refers to that amount of money which all buyers are willing to spend on purchasing goods and services produced in the economy during a particular period."
   },
   {
    "type": "text",
-   "text": "जहाँ C = निजी उपभोग माँग"
+   "text": "Where C = Private Consumption Demand"
   },
   {
    "type": "text",
-   "text": "I = निजी निवेश माँग, G = सरकारी व्यय, X - M = शुद्ध निर्यात"
+   "text": "I = Private Investment Demand, G = Government Expenditure, X - M = Net Exports"
   },
   {
    "type": "text",
-   "text": "AD = C + I + G + (X - M) दो क्षेत्र वाली अर्थव्यवस्था में (AD = C + I) समग्र पूर्ति (Aggregate Supply or AS) अर्थव्यवस्था में वस्तुओं और सेवाओं की कुल पूर्ति को मोटे रूप में समग्र पूर्ति कहते हैं।"
+   "text": "AD = C + I + G + (X - M). In a two-sector economy, AD = C + I. Aggregate Supply (AS): The total supply of goods and services in an economy is broadly called Aggregate Supply."
   },
   {
    "type": "text",
-   "text": "उपभोग फलन (Consumption Function) आय और उपभोग के बीच फलनात्मक संबंध को उपभोग प्रवृत्ति (या उपभोग फलन) कहते हैं अर्थात्‌ आय का कितना भाग, उपभोग वस्तुओं पर खर्च किया गया है।"
+   "text": "Consumption Function: The functional relationship between income and consumption is called propensity to consume (or consumption function), i.e., how much part of income is spent on consumption goods."
   },
   {
    "type": "text",
-   "text": "उपभोग फलन को हम निम्न समीकरण द्वारा प्रकट करते हैं। C = a + by बचत फलन (Saving Function) आय में से उपभोग पर खर्च करने के बाद शेष भाग बचत कहलाती हैं। सूत्र के रूप में"
+   "text": "We express the consumption function by the following equation: C = a + by. Saving Function: The remaining part of income after spending on consumption is called saving. In formula form:"
   },
   {
    "type": "text",
-   "text": "बचत = आय - उपभोग आय और बचत में फलनात्मक संबंध को बचत प्रवृत्ति या बचत फलन कहते हैं।"
+   "text": "Saving = Income - Consumption. The functional relationship between income and saving is called propensity to save or saving function."
   },
   {
    "type": "text",
-   "text": "सूत्र के रूप में- S = f(y) यहाँ S = बचत, Y = आय, f = फलनात्मक सम्बन्ध"
+   "text": "In formula form: S = f(Y), where S = Saving, Y = Income, f = Functional relationship"
   },
   {
    "type": "text",
-   "text": "बचत फलन का समीकरण - S = + MPS.Y औसत उपभोग प्रवृत्ति (Average Propensity to Consume or APC) समग्र उपभोग और समग्र आय के अनुपात की औसत उपभोग प्रवृत्ति कहते हैं। यह कुल आय का वह भाग है जो उपभोग पर खर्च किया जाता हैं।"
+   "text": "Equation of Saving Function: S = -a + MPS·Y. Average Propensity to Consume (APC): The ratio of aggregate consumption to aggregate income is called Average Propensity to Consume. It is that part of total income which is spent on consumption."
   },
   {
    "type": "heading",
-   "text": "समीकरण के रूप में",
+   "text": "In equation form:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "APC के सम्बन्ध में महत्वपूर्ण बिन्दु"
+   "text": "Important Points regarding APC"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. APC इकाई से अधिक रहता है जब तक उपभोग राष्ट्रीय आय से अधिक होता है। समविच्छेद बिन्दु से पहले, APC > 1.",
-    "2. APC = 1 समविच्छेद बिन्दु पर यह इकाई के बराबर होता है जब उपभोग और आय बराबर होता है। C = Y",
-    "3. आय बढ़ने के कारण APC लगातार घटती है।",
-    "4. APC कभी भी शून्य नहीं हो सकती, क्योंकि आय के शून्य स्तर पर भी स्वायत उपभोग होता है।"
+    "1. APC remains greater than one as long as consumption is greater than national income. Before the break-even point, APC > 1.",
+    "2. APC = 1 at the break-even point; it is equal to one when consumption and income are equal, C = Y.",
+    "3. APC declines continuously due to an increase in income.",
+    "4. APC can never be zero, because there is autonomous consumption even at zero level of income."
    ]
   },
   {
    "type": "text",
-   "text": "सीमांत उपभोग प्रवृत्ति (Marginal Propensity to Consume or MPC) आय परिवर्तन के कारण, उपभोग में परिवर्तन के अनुपात को, सीमांत उपभोग प्रवृत्ति (MPC) कहते हैं।"
+   "text": "Marginal Propensity to Consume (MPC): The ratio of change in consumption due to a change in income is called Marginal Propensity to Consume (MPC)."
   },
   {
    "type": "text",
-   "text": "MPC का मान शून्य तथा एक के बीच में रहता है। लेकिन यदि सम्पूर्ण अतिरिक्त आय उपभोग हो जाती है तब"
+   "text": "The value of MPC lies between zero and one. However, if the entire additional income is consumed, then"
   },
   {
    "type": "text",
-   "text": "Y अतः MPC = 1, इसी प्रकार यदि सम्पूर्ण अतिरिक्त आय की बचत कर ली जाती है तो,"
+   "text": "ΔC = ΔY, hence MPC = 1; similarly, if the entire additional income is saved, then"
   },
   {
    "type": "text",
-   "text": "अतः MPC = 0."
+   "text": "ΔC = 0, hence MPC = 0."
   },
   {
    "type": "text",
-   "text": "औसत बचत प्रवृत्ति (Average Propensity to Save on APS) कुल बचत और कुल आय का अनुपात, औसत बचत प्रवृत्ति (APS) कहलाती है। कुल बचत (S) को कुल आय (Y) से भाग करने पर APS ज्ञात किया जाता है। सूत्र के रूप में- औसत बचत प्रवृत्ति APS की विशेषताएँ"
+   "text": "Average Propensity to Save (APS): The ratio of total saving to total income is called Average Propensity to Save (APS). APS is obtained by dividing total saving (S) by total income (Y). In formula form: APS = S / Y. Features of Average Propensity to Save (APS):"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. APS कभी भी इकाई या इकाई से अधिक नहीं हो सकती क्योंकि कभी भी बचत आय के बराबर तथा आय से अधिक नहीं हो"
+    "1. APS can never be equal to or greater than one because saving can never be equal to or greater than"
    ]
   },
   {
    "type": "text",
-   "text": "सकती।"
+   "text": "income."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. APS शून्य हो सकती है: समविच्छेद बिन्दु पर जब C = Y है तब S = 0.",
-    "3. APS ऋणात्मक या इकाई से कम हो सकता है। समविच्छेद बिन्दु से नीचे स्तर पर APS ऋणात्मक होती है। क्योंकि"
+    "2. APS can be zero: at the break-even point when C = Y, then S = 0.",
+    "3. APS can be negative or less than one. Below the break-even point, APS is negative because"
    ]
   },
   {
    "type": "text",
-   "text": "अर्थव्यवस्था में अबचत (Dissavings) होती है तथा C > Y."
+   "text": "there is dissaving in the economy and C > Y."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "4. APS आय के बढ़ने के साथ बढ़ती हैं।"
+    "4. APS increases with an increase in income."
    ]
   },
   {
    "type": "text",
-   "text": "सीमांत बचत प्रवृत्ति (Marginal Propensity to Save on MPS) आय में परिवर्तन के फलस्वरूप बचत में परिवर्तन के अनुपात को सीमांत बचत प्रवृत्ति MPS कहते हैं। समीकरण के रूप में- MPS का मान शून्य तथा इकाई (एक) के बीच में रहता है। लेकिन यदि-"
+   "text": "Marginal Propensity to Save (MPS): The ratio of change in saving consequent upon a change in income is called Marginal Propensity to Save (MPS). In equation form: MPS = ΔS / ΔY. The value of MPS lies between zero and one. However, if:"
   },
   {
    "type": "text",
-   "text": "i. यदि सम्पूर्ण अतिरिक्त आय की बचत की ली जाती है, तब, अतः MPS = 1."
+   "text": "i. If the entire additional income is saved, then ΔS = ΔY, hence MPS = 1."
   },
   {
    "type": "text",
-   "text": "ii. यदि सम्पूर्ण अतिरिक्त आय, उपभोग कर ली जाती है, तब, अतः MPS = 0."
+   "text": "ii. If the entire additional income is consumed, then ΔS = 0, hence MPS = 0."
   },
   {
    "type": "text",
-   "text": "औसत उपभोग प्रवृत्ति (APC) तथा औसत प्रवृत्ति (APS) में सम्बन्ध"
+   "text": "Relationship between Average Propensity to Consume (APC) and Average Propensity to Save (APS)"
   },
   {
    "type": "text",
-   "text": "सदैव APC + APS = 1 यह सदैव ऐसा ही होता है, क्योंकि आय को या तो उपभोग किया जाता है या फिर आय की बचत की जाती है।"
+   "text": "Always APC + APS = 1. This is always so because income is either consumed or saved."
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "Y = C + S दोनों पक्षों का Y से भाग देने पर",
+   "term": "Proof",
+   "text": "Y = C + S. Dividing both sides by Y:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "1 = APC + APS अथवा APC = 1 - APS या APS = -800। इस प्रकार APC तथा APS का योग हमेशा इकाई के बराबर होता है।"
+   "text": "1 = APC + APS, or APC = 1 - APS, or APS = 1 - APC. Thus, the sum of APC and APS is always equal to unity."
   },
   {
    "type": "text",
-   "text": "MPC और MPS में संबंध (Relationship between MPC and MPS)"
+   "text": "Relationship between MPC and MPS"
   },
   {
    "type": "text",
-   "text": "सदैव MPC + MPS = 1; MPC हमेशा सकारात्मक होती है तथा 1 से कम होती है। इसलिए MPS भी सकारात्मक तथा 1 से कम होनी चाहिए। प्रमाण. दोनों पक्षों को AY से भाग करने पर"
+   "text": "Always MPC + MPS = 1; MPC is always positive and less than 1, therefore MPS must also be positive and less than 1. Proof: Dividing both sides by ΔY:"
   },
   {
    "type": "text",
-   "text": "1 = MPC + MPS अथवा MPC = 1 - MPS अथवा MPC = 1 - MPC एक अर्थव्यवस्था में एक वित्तीय वर्ष में पूँजीगत वस्तुओं के स्टॉक में वृद्धि को पूँजी निर्माण / निवेश कहते हैं।"
+   "text": "1 = MPC + MPS, or MPC = 1 - MPS, or MPS = 1 - MPC. An increase in the stock of capital goods in an economy during a financial year is called capital formation / investment."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रेरित निवेश",
-    "2. स्वतंत्र निवेश"
+    "1. Induced Investment",
+    "2. Autonomous Investment"
    ]
   },
   {
    "type": "text",
-   "text": "समता बिंदु (Break-even Point) समता बिंदु से तात्पर्य आय के स्तर में उस बिंदु से है जिस बिंदु पर उपभोग, आय के बराबर हो जाता है।"
+   "text": "Break-even Point: Break-even point refers to that point in the level of income at which consumption becomes equal to income."
   },
   {
    "type": "text",
-   "text": "निवेश फलन निवेश से अभिप्राय एक लेखावर्ष में अर्थव्यवस्था की वास्तविक पूँजी के स्टॉक (जैसे मशीनों इमारतों, माल आदि का स्टॉक) में शुद्ध वृद्धि से है। यह दो प्रकार का होता है-"
+   "text": "Investment Function: Investment refers to the net addition to the stock of real capital of an economy (such as stock of machines, buildings, goods, etc.) in an accounting year. It is of two types:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. प्रेरित निवेश",
-    "2. स्वायत्त निवेश"
+    "1. Induced Investment",
+    "2. Autonomous Investment"
    ]
   },
   {
    "type": "text",
-   "text": "आय तथा रोजगार के संतुलन स्तर का निर्धारण (Determination of Equilibrium Level of Income and Employment) आय तथा रोजगार निर्धारण के आधुनिक सिद्धांत के अनुसार, किसी अर्थव्यस्था में किसी निश्चित समय में, आय तथा रोजगार का निधर्नि उस स्तर पर होता है। जहाँ समग्र माँग तथ समग्र पूर्ति बराबर होते हैं। इस स्थिति में बचत तथा निवेश भी बराबर होते हैं।"
+   "text": "Determination of Equilibrium Level of Income and Employment: According to the modern theory of income and employment determination, in an economy at a given time, income and employment are determined at that level where Aggregate Demand and Aggregate Supply are equal. In this situation, saving and investment are also equal."
   },
   {
    "type": "text",
-   "text": "निवेश गुणक (Investment Multiplier) निवेश में वृद्धि के फलस्वरूप, आय में वृद्धि के अनुपात का निवेश गुणक कहते हैं।"
+   "text": "Investment Multiplier: The ratio of increase in income consequent upon an increase in investment is called the Investment Multiplier."
   },
   {
    "type": "text",
-   "text": "निवेश गुणांक (K) का MPC और MPS से संबंध (Relationship of Multiplier with MPC and MPS) गुणक (K) और MPC में सीधा संबंध है अर्थात्‌ MPC बढ़ने पर गुणक बढ़ता है और MPC घटने पर गुणक भी घटता है। गुणक (K) और MPS में विपरीत संबंध है अर्थात्‌ MPS बढ़ने से गुणक कम हो जाता है और MPS गिरने से गुणक बढ़ जाता है।"
+   "text": "Relationship of Investment Multiplier (K) with MPC and MPS: There is a direct relationship between the multiplier (K) and MPC, i.e., as MPC increases, the multiplier increases, and as MPC decreases, the multiplier also decreases. There is an inverse relationship between the multiplier (K) and MPS, i.e., as MPS increases, the multiplier decreases, and as MPS falls, the multiplier increases."
   },
   {
    "type": "text",
-   "text": "अवस्फीतिक अंतराल और इसका माप (Deflationary Gap and its Measurement) किसी अर्थव्यस्था में पूर्ण रोजगार की स्थिति को बनाए रखने के लिए जितनी समग्र माँग की आवश्यकता होती है, यदि समग्र माँग उससे कम हो तो इन दोनों के अंतर को अवस्फीतिक अंतराल कहा जाता है, ऐसी स्थिति में अर्थव्यवस्था में अनैच्छिक बेरोजगारी पाई जाती है।"
+   "text": "Deflationary Gap and its Measurement: In an economy, if aggregate demand is less than the aggregate demand required to maintain full employment, then the difference between the two is called a deflationary gap. In such a situation, involuntary unemployment is found in the economy."
   },
   {
    "type": "text",
-   "text": "अधिमाँग (Excess DEmand) अधिमाँग से अभिप्राय उस स्थिति से है जिसमें समग्र माँग अर्थव्यवस्था में पूर्ण रोजगार स्तर के अनुरूप समग्र पूर्ति से अधिक होती है।"
+   "text": "Excess Demand: Excess demand refers to that situation in which aggregate demand exceeds aggregate supply corresponding to the full employment level in the economy."
   },
   {
    "type": "text",
-   "text": "अधिमाँग को ठीक करने के उपाय (Measures to Correct Excess Demand) राजकोषीय नीति या बजट घाटे में कमी आय नीति व्यय नीति सार्वजनिक ऋण घाटे की वित्त व्यवस्था मौकि नीति मात्रात्माक्र उपाय बैंक दर खुले बाजार की क्रियाएँ नकद-रिजर्व अनुपात सांविधिक तरल अनुपात गुणात्मक उपाय सीमांत आवश्यकताएँ नैतिक दबाव न्यून (अभावी) माँग को ठीक करने के उपाय (Measures to Correct Deficient Demand) राजकोषीय नीति i. सार्वजनिक व्यय में वृद्धि ii. करों में कमी iii. सार्वजनिक ऋणों में कमी iv."
+   "text": "Measures to Correct Excess Demand: Fiscal Policy (or reduction in budget deficit) — Revenue policy, Expenditure policy, Public debt, Deficit financing; Monetary Policy — Quantitative Measures: Bank Rate, Open Market Operations, Cash Reserve Ratio, Statutory Liquidity Ratio; Qualitative Measures: Margin Requirements, Moral Suasion. Measures to Correct Deficient Demand: Fiscal Policy — i. Increase in public expenditure, ii. Reduction in taxes, iii. Reduction in public debt, iv."
   },
   {
    "type": "text",
-   "text": "घाटे की वित्त व्यवस्था मौद्धिक नीति i. बैंक दर ii. खुली बाज़ार प्रक्रिया iii. सदस्य बैंकों के रिजर्व अनुपात में परिवर्तन iv. सीमांत अनिवार्यताओं में परिवर्तन एक अर्थव्यवस्था की सभी उत्पादक इकाईयों द्वारा एक निश्चित समयावधि में सभी अंतिम वस्तुओं एवं सेवाओं के नियोजित उत्पादन के कुल मूल्य को समग्र पूर्ति कहते हैं। समग्र पूर्ति के मौद्रिक मूल्य को ही राष्ट्रीय आय कहते हैं। अर्थात्‌ राष्ट्रीय आय सदैव समग्र पूर्ति के समान होती है।"
+   "text": "Deficit financing; Monetary Policy — i. Bank Rate, ii. Open Market Operations, iii. Change in reserve ratios of member banks, iv. Change in margin requirements. Aggregate Supply refers to the total value of planned output of all final goods and services by all producing units of an economy during a given period of time. The money value of aggregate supply is itself called National Income; that is, National Income is always equal to Aggregate Supply."
   },
   {
    "type": "text",
-   "text": "AS = C + S समग्र पूर्ति देश के राष्ट्रीय आय को प्रदर्शित करती है।"
+   "text": "AS = C + S. Aggregate Supply represents the National Income of the country."
   },
   {
    "type": "text",
-   "text": "AS = Y (राष्ट्रीय आय) उपभोग फलन आय (Y) और उपभोग (C) को बीच फलनात्मक सम्बन्ध को दर्शाता है।"
+   "text": "AS = Y (National Income). Consumption Function shows the functional relationship between income (Y) and consumption (C)."
   },
   {
    "type": "text",
@@ -242,43 +242,43 @@
   },
   {
    "type": "text",
-   "text": "यहाँ C = उपभोग, Y = आय, f = फलनात्मक सम्बन्ध"
+   "text": "Where C = Consumption, Y = Income, f = Functional relationship"
   },
   {
    "type": "def",
-   "term": "उपभोग फलन की समीकरण",
+   "term": "Equation of Consumption Function",
    "text": "C = + MPC. Y",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "स्वायत्त उपभोग ( )",
-   "text": "आय के शून्य स्तर पर जो उपभोग होता है उसे स्वायत्त उपभोग कहते हैं। जो आय में परिवर्तन होने पर भी परिवर्तित नहीं होता है, अर्थात्‌ यह आय बेलोचदार होता है।",
+   "term": "Autonomous Consumption (C̄)",
+   "text": "The consumption that takes place at zero level of income is called autonomous consumption. It does not change even when there is a change in income, i.e., it is income inelastic.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रेरित निवेश- प्रेरित निवेश वह निवेश है जो लाभ कमाने कफी भावना से प्रेरित होकर किया जाता है। प्रेरित निवेश का आय से सीधा सम्बन्ध होता है। स्वतंत्र (स्वायत्त ) निवेश- स्वायत्त निवेश वह निवेश है जो आय के स्तर में परिवर्तन से प्रभावित नहीं होता अर्थात्‌ आय निरपेक्ष होता है। नियोजित बचत- एक अर्थव्यवस्था के सभी गृहस्थ (बचतकर्ता) एक निश्चित समय अवधि में आय के विभिन्न स्तरों पर जितनी बचत करने की योजना बनाते हैं, नियोजित बचत कहलाती है।"
+   "text": "Induced Investment - Induced investment is the investment made with the motive of earning profit. Induced investment has a direct relationship with income. Autonomous Investment - Autonomous investment is the investment that is not affected by changes in the level of income, i.e., it is independent of income. Planned Saving - The amount of saving that all households (savers) in an economy plan to save at different levels of income during a given time period is called planned saving."
   },
   {
    "type": "text",
-   "text": "नियोजित निवेश- एक अर्थव्यवस्था को सभी निवेशकर्ता आय को विभिन्न स्तरों पर जितना निवेश करने की योजना बनाते हैं, नियोजित निवेश कहलाती है। वास्तविक बचत- अर्थव्यवस्था में दी गई अवधि के अंत में आय में से उपभोग व्यय घटाने के बाद, जो कुछ वास्तव में शेष बचता है, उसे वास्तविक बचत कहते हैं। वास्तविक निवेश- किसी अर्थव्यवस्था में एक वित्तीय वर्ष में किए गए कुल निवेश को वास्तविक निवेश कहा जाता है। इसका आकलन अवधि के समाप्ति पर किया जाती है।"
+   "text": "Planned Investment - The amount of investment that all investors in an economy plan to make at different levels of income is called planned investment. Actual Saving - What actually remains in an economy at the end of a given period after deducting consumption expenditure from income is called actual saving. Actual Investment - The total investment made in an economy during a financial year is called actual investment. It is estimated at the end of the period."
   },
   {
    "type": "text",
-   "text": "आय का संतुलन स्तर- आय का वह स्तर है जहाँ समग्र माँग, उत्पादन के स्तर (समग्र पूर्ति) क बराबर होती है अत: AD ="
+   "text": "Equilibrium Level of Income - It is that level of income where aggregate demand is equal to the level of output (aggregate supply); hence AD ="
   },
   {
    "type": "text",
-   "text": "AS या S = I. पूर्ण रोजगार- इससे अभिप्राय अर्थव्यवस्था की ऐसी स्थिति से है जिसमें प्रत्येक व्यक्ति जो योग्य है तथा प्रचलित मौ द्रिक मजदूरी की दर पर काम करने को तैयार है, को रोजगार मिल जाता है। ऐच्छिक बेरोजगारी- ऐच्छिक बेरोजगारी से अभिप्रायः उस स्थिति से है, जिसमें बाजार में प्रचलित मजदूरी दर पर कार्य उपलब्ध होने के बावजूद योग्य व्यक्ति कार्य करने को तैयार नहीं है। अनैच्छिक बेरोजगारी- अर्थव्यवस्था की ऐसी स्थिति है जहाँ कार्य करने के इच्छुक व योग्य व्यक्ति प्रचलित मजदूरी दर पर कार्य करने के लिए इच्छुक है लेकिन उन्हें कार्य नहीं मिलता। निवेश गुणक- निवेश में परिवर्तन को फलस्वरूप आय में परिवर्तन को अनुपात को निवेश गुणक कहते हैं।"
+   "text": "AS or S = I. Full Employment - It refers to a situation in an economy in which every person who is able and willing to work at the prevailing money wage rate gets employment. Voluntary Unemployment - Voluntary unemployment refers to a situation in which able persons are not willing to work even though work is available at the prevailing market wage rate. Involuntary Unemployment - It is a situation in an economy where able persons who are willing to work at the prevailing wage rate do not get work. Investment Multiplier - The ratio of change in income consequent upon a change in investment is called the investment multiplier."
   },
   {
    "type": "text",
-   "text": "या अथवा. इसका अधिकतम मान अनंत तथा न्यूनतम मान एक होता है। जब समग्र मांग (AD), पूर्ण रोजगार स्तर पर समग्र पूर्ति (AS) से अधिक हो जाए तो उसे अत्यधिक मांग कहते हैं। जब समग्र मांग (AD), पूर्ण रोजगार स्तर पर समग्र पूर्ति (AS) से कम होती है, उसे अभावी माँग कहते हैं। स्फीति अंतराल, वास्तविक समग्र मांग और पूर्ण रोजगार संतुलन को बनाए रखने के लिए आवश्यक समग्र मांग के बीच का अंतर होता है। यह समग्र मांग के आधिक्य का माप है। यह अर्थव्यवस्था में स्फीतिकारी प्रभाव उत्पन्न करता है। अवस्फीति अंतराल, वास्तविक समग्र मांग और पूर्ण रोजगार संतुलन को बनाए रखने के आवश्यक समग्र मांग के बीच का अंतर होता है। यह समग्र मांग में कमी का माप है। यह अर्थव्यवस्था अवस्फीति (मंदी) उत्पन्न करता है।"
+   "text": "K = ΔY / ΔI or K = 1 / (1 - MPC) or K = 1 / MPS. Its maximum value is infinity and minimum value is one. When Aggregate Demand (AD) exceeds Aggregate Supply (AS) at the full employment level, it is called Excess Demand. When Aggregate Demand (AD) is less than Aggregate Supply (AS) at the full employment level, it is called Deficient Demand. Inflationary Gap is the difference between actual aggregate demand and the aggregate demand required to maintain full employment equilibrium. It is a measure of excess aggregate demand. It generates an inflationary effect in the economy. Deflationary Gap is the difference between actual aggregate demand and the aggregate demand required to maintain full employment equilibrium. It is a measure of deficiency in aggregate demand. It generates deflation (recession) in the economy."
   },
   {
    "type": "text",
-   "text": "अधिमांग (स्फीतिक अंतराल) तथा अभावी मांग (अवस्फीतिक अंतराल) के नियंत्रत काने की विधियाँ राजकोषीय उपाय या राजकोषीय नीति कर की दर में परिवर्तन सार्वजनिक व्यय में परिवर्तन सार्वजनिक ऋण में परिवर्तन घाटे की वित्त व्यवस्था (नये नोटों की छपाई) मौद्रिक उपाय या मौद्रिक नीति परिमाणात्मक उपाय बैंक दर रेपो दर रिवर्स रेपो दर खुले बाजार की क्रियाएँ वैधानिक तरलता अनुपात नगद आरक्षित अनुपात गुणात्मक / चयनात्मक उपाय सीमांत आवश्यकता का निधरिण साख की राशनिंग"
+   "text": "Methods to Control Excess Demand (Inflationary Gap) and Deficient Demand (Deflationary Gap): Fiscal Measures or Fiscal Policy — Change in tax rate, Change in public expenditure, Change in public debt, Deficit financing (printing of new notes); Monetary Measures or Monetary Policy — Quantitative Measures: Bank Rate, Repo Rate, Reverse Repo Rate, Open Market Operations, Statutory Liquidity Ratio, Cash Reserve Ratio; Qualitative / Selective Measures: Fixation of margin requirements, Rationing of credit."
   },
   {
    "type": "icons",
@@ -286,19 +286,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "समीकरण के रूप मे"
+     "label": "In equation form"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

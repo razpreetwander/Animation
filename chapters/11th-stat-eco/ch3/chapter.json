@@ -1,72 +1,72 @@
 {
- "title": "3. ऑआँकड़ों का व्यवस्थितिकरण",
+ "title": "3. Organization of Data",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "ऑआँकड़ों का व्यवस्थीकरण तभी संभव है जब उन्हें उनके विशेषताओं के आधार पर वर्गीकृत किया जाये |"
+   "text": "Organization of data is possible only when they are classified according to their characteristics."
   },
   {
    "type": "def",
-   "term": "आँकड़ों का वर्गीकरण",
-   "text": "वह प्रक्रिया जिसके द्वारा आँकड़ों को उनकी समानता और असमानता के आधार पर विभिन्‍न वर्गों में विभाजन किया जाता है, वर्गीकरण कहलाता है |",
+   "term": "Classification of Data",
+   "text": "The process by which data are divided into various classes on the basis of their similarities and dissimilarities is called classification.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "3. ऑआँकड़ों का व्यवस्थितिकरण",
+   "caption": "3. Organization of Data",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "वर्गीकरण के उदेश्य",
+   "text": "Objectives of classification",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) आँकड़ों को सरल एवं संक्षिप्त बनाना |",
-    "(ii) आँकड़ों की समरूपता को प्रकट करके उनकी उपयोगिता को बढ़ाना |",
-    "(iii) ऑँकड़ों को विभेदकारी बनाना ताकि उनके विशिष्ट अंतर को समझा जा सके |",
-    "(iv) आँकड़ों को तुलना योग्य या अनुमान योग्य बनाना |",
-    "(v) वैज्ञ ानिक आधार प्रदान करना ताकि उनकी विश्वसनीयता बढे |",
-    "(vi) आकर्षक और प्रभावशाली बनाना |"
+    "(i) To make data simple and concise.",
+    "(ii) To increase the utility of data by revealing their homogeneity.",
+    "(iii) To make data discriminatory so that their specific differences can be understood.",
+    "(iv) To make data comparable or estimable.",
+    "(v) To provide a scientific basis so that their reliability increases.",
+    "(vi) To make them attractive and effective."
    ]
   },
   {
    "type": "heading",
-   "text": "ऑआँकड़ों का वर्गीकरण का आधार",
+   "text": "Basis of classification of data",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) भौगोलिक आधार पर",
-    "(ii) समयानुसार वर्गीकरण",
-    "(iii) गुणात्मक वर्गीकरण",
-    "(a) साधारण वर्गीकरण",
-    "(b) बहुगुणी वर्गीकरण",
-    "(iv) मात्रात्मक या संख्यात्मक वर्गीकरण"
+    "(i) Geographical basis",
+    "(ii) Chronological classification",
+    "(iii) Qualitative classification",
+    "(a) Simple classification",
+    "(b) Manifold classification",
+    "(iv) Quantitative or numerical classification"
    ]
   },
   {
    "type": "text",
-   "text": "चर की अवधारणा किसी तथ्य की वह विशेषता या प्रक्रिया जिसे संख्याओं के रूप में मापा जा सकता है | चर कहलाती है |"
+   "text": "Concept of Variable: That characteristic or process of a fact that can be measured in terms of numbers is called a variable."
   },
   {
    "type": "text",
-   "text": "चर दो प्रकार के होते है |"
+   "text": "Variables are of two types:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) विविक्त या खंडित चर: इनके मान पूर्णांक में होते है, भिन्‍्नात्मक नहीं होते है"
+    "(i) Discrete variable: Their values are in integers, not fractional."
    ]
   },
   {
@@ -75,25 +75,25 @@
   },
   {
    "type": "text",
-   "text": "क्रिकेट देखने वालों की उम्र (वर्ष में ): 23, 24, 30, 32, 38, 40....... इत्यादि |"
+   "text": "Age of cricket viewers (in years): 23, 24, 30, 32, 38, 40. etc."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) अखंडित चर: इनका मान भिन्‍नात्मक होते है |"
+    "(ii) Continuous variable: Their values are fractional."
    ]
   },
   {
    "type": "def",
-   "term": "जैसे",
-   "text": "ग्यारहवी के 10 विद्याथियों की लम्बाई: 5'1\", 5'2\", 4'8\", 4'9\", 5'3\", 5'5\"...... इत्यादि |",
+   "term": "For example",
+   "text": "Height of 10 students of 11th grade: 5'1\", 5'2\", 4'8\", 4'9\", 5'3\", 5'5\". etc.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "शुद्ध ऑँकडे",
-   "text": "वे आँकडे जिन्हें एक अनुसंधान कर्ता अपने अनुसंधान के दौरान संकलित करता है, जो अव्यवस्थित रूप में होते है, शुद्ध आंकड़े कहलाते है |",
+   "term": "Raw data",
+   "text": "Data that an investigator collects during their investigation, which are in an unorganized form, are called raw data.",
    "color": "purple"
   },
   {
@@ -102,19 +102,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "वर्गीकरण के उदेश"
+     "label": "Objective of classification"
     },
     {
      "icon": "ic_2",
-     "label": "ऑआँकड़ों का वर्ग"
+     "label": "Data."
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

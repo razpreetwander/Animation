@@ -1,45 +1,45 @@
 {
- "title": "पाठ 12. ध्वनि",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 12. Sound",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "किसी माध्यम में ध्वनि संपीडनों तथा विरलनों के रूप में संचरित होती है।"
+   "text": "Sound propagates through a medium as a series of compressions and rarefactions."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 12. ध्वनि",
+   "caption": "Chapter 12. Sound",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "ध्वनि बूम",
-   "text": "जब ध्वनि उत्पादक स्रोत ध्वनि की चाल से अधिक तेजी से गति करती हैं। तो ये वायु मैं प्रघाती तरंगे उत्पन्न करती हैं इस प्रघाती तरंगों में बहुत अधिक ऊर्जा होती है। इस प्रकार की प्रघाती तरंगों से संबद्ध वायुदाब में परिवर्तन से एक बहुत तेज और प्रेबल ध्वनि उत्पन्न होती है जिसे ध्वनि बुम कहते है।",
+   "term": "Sonic boom",
+   "text": "When a sound-producing source moves faster than the speed of sound, it produces shock waves in air. These shock waves carry a large amount of energy. The air pressure variation associated with this type of shock waves produces a very sharp and loud sound called a sonic boom.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "पराध्वनिक चाल",
-   "text": "ध्वनि की चाल से भी अधिक चाल से कोई पिण्ड गति करता है तो उसे पराध्वनिक चाल कहते है।",
+   "term": "Supersonic speed",
+   "text": "When a body moves at a speed greater than the speed of sound, it is called supersonic speed.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "प्रतिध्वनि",
-   "text": "जब कोई ध्वनि किसी माध्यम से टकराकर परावर्तित होती है तो वह ध्वनि हमें पुनः सुनाई देती हैं जिसे प्रतिध्वनि कहते है। ध्वनि का दीवारों से बारंबार परावर्तन जिसके कारण ध्वनि निर्बंध होता हैं, अनुरणन कहलाता है। अनुरणन को कम करने के लिए भवनों में पर्दे लटकाये जाते हैं, ताकि ध्वनि का अवशोषण हो सके। इसके अतिरिक्त कमरें में श्रोताओं की उपस्थिति अधिक हो तो भी ध्वनि का अवशोषण हो सकता है। मनुष्यों में ध्वनि की श्रव्यता का परिसर 20 Hz से 20,000 Hz तक होता है। 20 Hz से कम आवृति की ध्वनियो को अवश्रव्य ध्वनि कहते है। इसका परास 20 Hz से कम हैं। 20000 Hz से अधिक आवृति की ध्वनियो को पराध्वनि कहते है। इसका परास 20000 Hz से अधिक होता हैं। पाराध्वनि की आवति ऊँच होती है | पराध्वनि तरंगों को हृदय के विभिन्‍न भागों से परावर्तित करा कर हृदय का प्रतिबिम्ब बनाया जाता है। इस तकनिक को इकोकार्डियोग्राफी कहते है। जब ध्वनि किसी माध्यम में संचरित होती है तो माध्यम का घनत्व किसी अधिकतम तथा न्यूनतम मान के बीच बदलता है। घनत्व के अधिकतम मान से न्यूनतम मान तक परिवर्तन में और पुनः अधिकतम मान तक आने पर एक दोलन पूरा होता है। एकांक समय में इन दोलनों की कुल संख्या ध्वनि तरंग की आवृत्ति कहलाती है। दो क्रमागत संपीडनों या दो क्रमागत विरलनों को किसी निश्चित बिंदु से गुजरने में लगे समय को तरंग का आवर्त काल कहते हैं। आवर्त काल को T अक्षर से निरुपित करते हैं | इसका मात्रक सेकेंड (s) है | किसी उत्सर्जित ध्वनि की आवृत्ति को मस्तिष्क किस प्रकार अनुभव करता है, उसे तारत्व कहते हैं। उत्पादक स्रोत से निकलने के पश्चात्‌ ध्वनि तरंग फ़ैल जाती है। स्रोत से दूर जाने पर इसका आयाम तथा प्रबलता दोनों ही कम होते जाते हैं। एकल आवृत्ति की ध्वनि को टोन कहते हैं। अनेक आवृत्तियों के मिश्रण से उत्पन्न ध्वनि को स्वर (note) कहते हैं और यह सुनने में सुखद होती है। शोर (noise) कर्णप्रिय नहीं होता जबकि संगीत सुनने मे सुखद होता है।",
+   "term": "Echo",
+   "text": "When a sound hits a medium and gets reflected, that sound is heard by us again, which is called an echo. Repeated reflection of sound from walls that results in persistence of sound is called reverberation. To reduce reverberation, curtains are hung in halls so that sound can be absorbed. In addition, if there is a large presence of audience in the room, sound can also be absorbed. The audible range of sound in humans extends from 20 Hz to 20,000 Hz. Sounds of frequency less than 20 Hz are called infrasonic sound. Its range is less than 20 Hz. Sounds of frequency more than 20,000 Hz are called ultrasonic sound. Its range is more than 20,000 Hz. The frequency of ultrasound is high. Ultrasonic waves are made to reflect from various parts of the heart and form the image of the heart. This technique is called echocardiography. When sound propagates through a medium, the density of the medium changes between a maximum value and a minimum value. One oscillation is completed when the density changes from the maximum value to the minimum value and back to the maximum value. The total number of these oscillations per unit time is called the frequency of the sound wave. The time taken by two consecutive compressions or two consecutive rarefactions to cross a fixed point is called the time period of the wave. Time period is represented by the letter T. Its unit is second (s). How the brain interprets the frequency of an emitted sound is called pitch. After emerging from the producing source, a sound wave spreads out. On moving away from the source, both its amplitude and loudness decrease. A sound of single frequency is called a tone. A sound produced due to a mixture of several frequencies is called a note and it is pleasant to listen to. Noise is unpleasant to the ear whereas music is pleasant to hear.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "पाठगत प्रश्न",
+   "text": "In-text Questions",
    "color": "orange"
   },
   {
@@ -48,23 +48,23 @@
   },
   {
    "type": "text",
-   "text": "Q1. किसी माध्यम में ध्वनि द्वारा उत्पन्न विक्षोभ आपके कानों तक कैसे पहुँचता है?"
+   "text": "Q1. How does the disturbance produced by sound in a medium reach your ears?"
   },
   {
    "type": "text",
-   "text": "उत्तर: तरंग एक विक्षोभ है जो किसी माध्यम से होकर गति करता है और माध्यम के कण निकटवर्ती कणों मैं गति उत्पन्न कर देते हैं। ये कण इसी प्रकार की गति अन्य कणों में उत्पन्न करते हैं। माध्यम के कण स्वयं आगे नहीं बढ़ते, लेकिन विक्षोभ् आगे बढ़ जाता है। यह प्रक्रिया तब तक चलता रहता है जब तक विक्षोभ हमारे कानों तक पहूँच नहीं जाता।"
+   "text": "Answer: A wave is a disturbance that moves through a medium and the particles of the medium set neighbouring particles into motion. These particles produce similar motion in other particles. The particles of the medium do not move forward themselves, but the disturbance moves forward. This process continues until the disturbance reaches our ears."
   },
   {
    "type": "text",
-   "text": "Q1. आपके विद्यालय की घंटी, ध्वनि कैसे उत्पन्न करती है?"
+   "text": "Q1. How does your school bell produce sound?"
   },
   {
    "type": "text",
-   "text": "Q2. ध्वनि तरंगों को यांत्रिक तरंगें क्यों कहते हैं?"
+   "text": "Q2. Why are sound waves called mechanical waves?"
   },
   {
    "type": "text",
-   "text": "Q3. मान लीजिए आप अपने मित्र के साथ चंद्रमा पर गए हुए हैं। क्या आप अपने मित्र दवारा उत्पन्न ध्वनि को सुन पाएँगे?"
+   "text": "Q3. Suppose you and your friend are on the moon. Will you be able to hear any sound produced by your friend?"
   },
   {
    "type": "heading",
@@ -73,11 +73,11 @@
   },
   {
    "type": "text",
-   "text": "Q1. वायु, जल या लोहे में से किस माध्यम में ध्वनि सबसे तेज चलती है?"
+   "text": "Q1. In which medium among air, water, or iron does sound travel the fastest?"
   },
   {
    "type": "text",
-   "text": "Q1. कोई प्रतिध्वनि 3 s पश्चात्‌ सुनाई देती है। यदि ध्वनि की चाल 342 ms⁻¹ हो तो स्रोत तथा परावर्तक सतह के बीच कितनी दूरी होगी?"
+   "text": "Q1. An echo is heard after 3 s. What is the distance of the reflecting surface from the source, given that the speed of sound is 342 m s⁻¹?"
   },
   {
    "type": "heading",
@@ -86,7 +86,7 @@
   },
   {
    "type": "text",
-   "text": "Q1. कंसर्ट हॉल की Bl वक्राकार FAT होती हैं?"
+   "text": "Q1. Why are the ceilings of concert halls curved?"
   },
   {
    "type": "heading",
@@ -95,450 +95,450 @@
   },
   {
    "type": "text",
-   "text": "Q1. सामान्य मनुष्य के कानों केलिए श्रव्यता परास क्या है?"
+   "text": "Q1. What is the audible range of the average human ear?"
   },
   {
    "type": "text",
-   "text": "Q2. निम्न से संबंधित आवृत्तियों का परास क्या है?"
+   "text": "Q2. What is the range of frequencies associated with:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) अवश्रव्य ध्वनि",
-    "(b) पराध्वनि Page no. 193"
+    "(a) Infrasound",
+    "(b) Ultrasound Page no. 193"
    ]
   },
   {
    "type": "text",
-   "text": "Q1. एक पनडुब्बी सोनार स्पंद उत्सर्जित करती है, जो पानी के अंदर एक खड़ी चट्टान से टकराकर 1.02 s के पश्चात्‌ वापस लौटता है। यदि खारे पानी में ध्वनि की चाल 1531 m/s हो, तो चट्टान की दूरी ज्ञात कीजिए।"
+   "text": "Q1. A submarine emits a sonar pulse, which returns from an underwater cliff in 1.02 s. If the speed of sound in salt water is 1531 m/s, find the distance of the cliff."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1. ध्वनि निम्न में से किस का रूप है?"
+   "text": "Q1. Sound is a form of which of the following?"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) उष्मा",
-    "(ii) गति",
-    "(iii) उर्जा",
-    "(iv) रेडियों"
+    "(i) Heat",
+    "(ii) Motion",
+    "(iii) Energy",
+    "(iv) Radio"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: उर्जा"
+   "text": "Answer: Energy"
   },
   {
    "type": "text",
-   "text": "प्रश्न 2. किन किन क्रिया कलापों द्वारा हम ध्वनि उत्पन्न कर सकते है?"
+   "text": "Q2. By which activities can we produce sound?"
   },
   {
    "type": "text",
-   "text": "उत्तर: किसी वस्तु पर आघात कर, घर्षण द्वारा, खुरच कर, रगड़ कर, वायु फूँक कर या उनको हिलाकर ध्वनि उत्पन्न कर सकते है।"
+   "text": "Answer: We can produce sound by striking, friction, scratching, rubbing, blowing air into, or shaking an object."
   },
   {
    "type": "text",
-   "text": "प्रश्न 3. ध्वनि का संचरण माध्यम बताइए।"
+   "text": "Q3. State the medium of propagation of sound."
   },
   {
    "type": "text",
-   "text": "उत्तर: ठोस, द्रव और गैस।"
+   "text": "Answer: Solid, liquid, and gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न 4 किसी माध्यम में ध्वनि द्वारा उत्पन्न विक्षोभ आपके कानो तक कैसे पहुँचता है?"
+   "text": "Q4. How does the disturbance produced by sound in a medium reach your ears?"
   },
   {
    "type": "text",
-   "text": "उत्तर: तरंग एक विक्षोभ है जो किसी माध्यम से होकर गति करता है और माध्यम के कण निकटवर्ती कणों में गति उत्पन्न कर देते हैं। ये कण इसी प्रकार की गति अन्य कणों में उत्पन्न करते हैं। माध्यम के कण स्वयं आगे नहीं बढ़ते, लेकिन विक्षोभ् आगे बढ़ जाता है। यह प्रक्रिया तब तक चलता रहता है जब तक विक्षोभ हमारे कानों तक पहूँच नहीं जाता।"
+   "text": "Answer: A wave is a disturbance that moves through a medium and the particles of the medium set neighbouring particles into motion. These particles produce similar motion in other particles. The particles of the medium do not move forward themselves, but the disturbance moves forward. This process continues until the disturbance reaches our ears."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 5. संपीडन किसे कहते है?",
+   "text": "Q5. What is compression?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब कोई कंपमान वस्तु आगे की ओर कंपन करती है तो इस प्रकार एक उच्च दाब का क्षेत्र उत्पन्न होता है। इस क्षेत्र को संपीडन (C) कहते हैं।"
+   "text": "Answer: When a vibrating object vibrates forward, a region of high pressure is created. This region is called compression (C)."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 6. विरलन किसे कहते है?",
+   "text": "Q6. What is rarefaction?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब कोई कंपमान वस्तु पीछे की ओर कंपन करती है तो इस प्रकार एक निम्न दाब का क्षेत्र उत्पन्न होता है। जिसे विरलन (R) कहते हैं।"
+   "text": "Answer: When a vibrating object vibrates backwards, a region of low pressure is created, which is called rarefaction (R)."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 7. ध्वनि तरंगे क्या है? यह कैसे बनती हैं?",
+   "text": "Q7. What are sound waves? How are they formed?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: ध्वनि को तरंग के रूप में जाना जाता है और तरंग एक विक्षोभ है जो कंपमान वस्तु द्वारा उत्पन्न होता है। यह तरंगे अनुदै्य तरंगे होती है। यह संपीडन और विरलन से बनती है।"
+   "text": "Answer: Sound is known as a wave, and a wave is a disturbance produced by a vibrating object. These waves are longitudinal waves. They are formed by compressions and rarefactions."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 8. ध्वनि तरंगों को यांत्रिक तरंगे क्यो कहते है?",
+   "text": "Q8. Why are sound waves called mechanical waves?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: ध्वनि तरंगों को यांत्रिक तरंगे इसलिए कहते है क्योकि उसके संचरण के लिए द्रव्यात्मक माध्यम की आवश्यकता होती है।"
+   "text": "Answer: Sound waves are called mechanical waves because a material medium is required for their propagation."
   },
   {
    "type": "text",
-   "text": "प्रश्न 9. किसी ध्वनि तरंग की तरंगदैरधर्य, आवृति, आर्वत काल, तथा आयाम से क्या HAUT है?"
+   "text": "Q9. What is meant by wavelength, frequency, time period, and amplitude of a sound wave?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) तरंगदैय - किन्हीं दो निकटतम श्रूगों अथवा गर्तों के बीच की दूरी को या एक दोलन पूरा करने में तरंग द्वारा चली गई दूरी को तरंगदैर्धर्य कहते है।",
-    "(ii) ()आवृति - एक सेंकेण्ड में दोलनों की संख्या को आवृति कहते है।",
-    "(iii) आवर्त काल - एक दोलन पूरा करने मैं लगा समय आवर्त काल कहलाता है।",
-    "(iv) आयाम - किसी तरंग के संचरण मैं माध्यम के कणों का संतुलन की स्थिति में अधिकतम विस्थापन आयाम कहलाता है।"
+    "(i) Wavelength - The distance between any two nearest crests or troughs, or the distance travelled by a wave in completing one oscillation, is called wavelength.",
+    "(ii) Frequency - The number of oscillations in one second is called frequency.",
+    "(iii) Time period - The time taken to complete one oscillation is called the time period.",
+    "(iv) Amplitude - The maximum displacement of the particles of the medium from their equilibrium position during the propagation of a wave is called amplitude."
    ]
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर 1",
+   "text": "Extra Q&A 1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1. ध्वनि की प्रबलता तथा तीव्रता में अंतर बताइए।"
+   "text": "Q1. Distinguish between loudness and intensity of sound."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "प्रश्न 2. पराध्वनिक चाल की परिभाषा दीजिए।"
+   "text": "Q2. Define supersonic speed."
   },
   {
    "type": "text",
-   "text": "उत्तर: ध्वनि की चाल से भी अधिक चाल से कोई पिण्ड गति करता है तो उसे पराध्वनिक चाल कहते है।"
+   "text": "Answer: When a body moves at a speed greater than the speed of sound, it is called supersonic speed."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 3. ध्वनि बूम किसे कहते है?",
+   "text": "Q3. What is a sonic boom?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब ध्वनि उत्पादक स्रोत ध्वनि की चाल से अधिक तेजी से गति करती हैं। तो ये वायु में प्रघाती तरंगे उत्पन्न करती हैं इस प्रघाती तरंगों में बहुत अधिक ऊर्जा होती है। इस प्रकार की प्रघाती तरंगों से संबद्ध वायुदाब मैं परिवर्तन से एक बहुत तेज और प्रबल ध्वनि उत्पन्न होती है जिसे ध्वनि बुम कहते है।"
+   "text": "Answer: When a sound-producing source moves faster than the speed of sound, it produces shock waves in air. These shock waves carry a large amount of energy. The air pressure variation associated with this type of shock waves produces a very sharp and loud sound called a sonic boom."
   },
   {
    "type": "text",
-   "text": "प्रश्न 4. ठोस, द्रव, व गैस में ध्वनि की चाल सबसे अधिक किसमें होती है?"
+   "text": "Q4. Among solid, liquid, and gas, in which is the speed of sound the greatest?"
   },
   {
    "type": "text",
-   "text": "उत्तर: ठोस में ध्वनि की चाल सबसे अधिक होती है।"
+   "text": "Answer: The speed of sound is the greatest in solids."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 5. प्रतिध्वनि किसे कहते है?",
+   "text": "Q5. What is an echo?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब कोई ध्वनि किसी माध्यम से टकराकर परावर्तित होती है तो वह ध्वनि हमें पुनः सुनाई देती हैं जिसे प्रतिध्वनि कहते है।"
+   "text": "Answer: When a sound hits a medium and gets reflected, that sound is heard by us again, which is called an echo."
   },
   {
    "type": "text",
-   "text": "प्रश्न 6. स्पष्ट प्रतिध्वनि सुनने के लिए अवरोधक की ध्वनि स्रोत से न्युनतम दूरी कितनी होनी चाहिए?"
+   "text": "Q6. What should be the minimum distance of the obstacle from the source of sound to hear a distinct echo?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 17.2 मीटर।"
+   "text": "Answer: 17.2 metres."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 8. अनुरणन किसे कहते है? इसे कैसे कम किया जाता है?",
+   "text": "Q8. What is reverberation? How is it reduced?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: ध्वनि का दीवारों से बारंबार परावर्तन जिसके कारण ध्वनि [Aa होता हैं, अनुरणन कहलाता है। इसे कम करने के लिए भवनों में पर्दे लटकाये जाते हैं, ताकि ध्वनि का अवशोषण हो सके। इसके अतिरिक्त कमेरें मैं श्रोताओं की उपस्थिति अधिक हो तो भी ध्वनि का अवशोषण हो सकता है।"
+   "text": "Answer: Repeated reflection of sound from walls that results in persistence of sound is called reverberation. To reduce it, curtains are hung in halls so that sound can be absorbed. In addition, if there is a large presence of audience in the room, sound can also be absorbed."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 9. मनुष्यों में ध्वनि की श्रव्यता का परिसर कितना है?",
+   "text": "Q9. What is the audible range of sound in humans?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: मनुष्यों मैं ध्वनि की श्रव्यता का परिसर 20 हर्टज़ से 20,000 FE तक होता है।"
+   "text": "Answer: The audible range of sound in humans is from 20 Hz to 20,000 Hz."
   },
   {
    "type": "text",
-   "text": "प्रश्न 10. अवश्रव्य ध्वनि किसे कहते है? अवश्रव्य ध्वनि की परास क्या है?"
+   "text": "Q10. What is infrasonic sound? What is the range of infrasonic sound?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 20 हर्टज़ से कम आवृति की ध्वनियो को अवश्रव्य ध्वनि कहते है। इसका परास 20 हर्टज़ से कम हैं।"
+   "text": "Answer: Sounds of frequency less than 20 Hz are called infrasonic sound. Its range is less than 20 Hz."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 11. पराध्वनि किसे कहते है? पराध्वनि की परास क्या है?",
+   "text": "Q11. What is ultrasonic sound? What is the range of ultrasonic sound?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर: 20000 हर्टज़ से अधिक आवृति की ध्वनियो को पराध्वनि कहते है। इसका परास 20000 हर्टज़ से अधिक होता हैं।"
+   "text": "Answer: Sounds of frequency more than 20,000 Hz are called ultrasonic sound. Its range is more than 20,000 Hz."
   },
   {
    "type": "text",
-   "text": "प्रश्न 12: पराध्वनि के तीन अनुप्रयोगों को लिखो।"
+   "text": "Q12: Write three applications of ultrasound."
   },
   {
    "type": "text",
-   "text": "उत्तर: पराध्वनि के अनुप्रयोग:-"
+   "text": "Answer: Applications of ultrasound:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. पराध्वनि प्रायः उन भागों को साफ करने में की जाती है जहाँ तक पहुँचना कठिन है। जैसे - सर्पिल्लाकार नली, इलेक्ट्रानिक पुर्जे इत्यादि।",
-    "2. पराध्वनि का उपयोग धातु के ब्लाकों में दरारों का पता लगाने के लिए किया जाता हैं।",
-    "3. चिकित्सा क्षेत्र में पराध्वनि (अल्ट्रासाऊण्ड) का प्रयोग बिमारियो का पता लगाने के लिए किया जाता है।"
+    "1. Ultrasound is generally used to clean parts that are hard to reach, for example, spiral tubes, electronic parts, etc.",
+    "2. Ultrasound is used to detect cracks in metal blocks.",
+    "3. In the medical field, ultrasound is used to detect diseases."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्न 13. पराध्वनि की आवृति निम्न या उच्च में से क्या होती है?",
+   "text": "Q13. Is the frequency of ultrasound low or high?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर: पराध्वनि की आवृति उच्च होती है।"
+   "text": "Answer: The frequency of ultrasound is high."
   },
   {
    "type": "heading",
-   "text": "प्रश्न 14. इकोकार्डियोग्राफी किसे कहते है?",
+   "text": "Q14. What is echocardiography?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: पराध्वनि तरंगों को हृदय के विभिन्‍न भागों से परावर्तित करा कर हृदय का प्रतिबिम्ब बनाया जाता है। इस तकनिक को इकोकार्डियोग्राफी कहते है।"
+   "text": "Answer: Ultrasonic waves are made to reflect from various parts of the heart and form the image of the heart. This technique is called echocardiography."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "प्रश्न - अल्ट्रासोनोग्राफी FIT है? इस तकनीक का उपयोग चिकित्त्सा क्षेत्र में किन किन बिमारियो के निदान के लिए किया जाता है?"
+   "text": "Question - What is ultrasonography? For the diagnosis of which diseases is this technique used in the medical field?"
   },
   {
    "type": "text",
-   "text": "उत्तर - अल्ट्रासोनोग्राफी एक तकनीक है जिसमें पराध्वनि तरंगे शरीर के उतकों में गमन करती हैं तथा उस स्थान से परावर्तित हो जाती हैं। इसके पश्चात्‌ इन तरंगों को विद्युत संकेतों मैं परिवर्तित किया जाता है।जिससे उस अंग का प्रतिबिम्ब बना लिया जाता है तथा इन प्रतिबिम्बों को माँनिटर पर या फिल्म पर मुद्रित कर लिया जाता हैं। यह तकनीक अल्ट्रासोनोग्राफी कहलाती है। इस तकनीक का उपयोग चिकित्त्सा क्षेत्र में निम्नलिखित बिमारियो के निदान के लिए किया जाता है।"
+   "text": "Answer - Ultrasonography is a technique in which ultrasonic waves travel through the tissues of the body and get reflected from that place. Thereafter, these waves are converted into electrical signals, by which an image of that organ is formed, and these images are displayed on a monitor or printed on a film. This technique is called ultrasonography. This technique is used in the medical field for the diagnosis of the following diseases:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) शरीर में उत्पन्न असमान्यताओं का पता लगाने के लिए। जैसे - ट्युमर, पित पथरी, गुर्दे का पथरी, इत्यादि।",
-    "(ii) गर्भाशय संबन्धी बिमारियों के लिए।",
-    "(iii) पेप्टिक अल्सर का पता लगाने के लिए।"
+    "(i) To detect abnormalities arising in the body, such as tumours, gallstones, kidney stones, etc.",
+    "(ii) For uterus-related diseases.",
+    "(iii) To detect peptic ulcers."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोनार (SONAR) शब्द का पूरा नाम लिखों।"
+   "text": "Question - Write the full form of the word SONAR."
   },
   {
    "type": "text",
-   "text": "उत्तर - सोनार (SONAR) शब्द का पूरा नाम Sound Navigation And Ranging है।"
+   "text": "Answer - The full form of the word SONAR is Sound Navigation And Ranging."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोनार क्या है? इसका उपयोग लिखों।"
+   "text": "Question - What is sonar? Write its uses."
   },
   {
    "type": "text",
-   "text": "उत्तर - सोनार एक Jie है। जिसमें जल में स्थित पिंडों की दूरी, दिशा, तथा चाल मापने के लिए पराध्वनि तरंगों का उपयोग किया जाता है। यह एक यंत्र है जिसमें एक प्रेषित्र तथा एक संसूचक होता है और इसे नाव या जहाज में लगाया जाता है। सोनार की तकनीक का उपयोग समुद्र की गहराई ज्ञात करने तथा जल के अंदर स्थित \"gh, घाटियों, पनडुब्बियों, हिमशैल, डुबे हुए जहाज आदि की जानकारी प्राप्त करने के लिए किया जाता है।"
+   "text": "Answer - Sonar is a device in which ultrasonic waves are used to measure the distance, direction, and speed of underwater objects. It is an apparatus that has a transmitter and a detector, and it is installed in a boat or a ship. The sonar technique is used to determine the depth of the sea and to obtain information about underwater hills, valleys, submarines, icebergs, sunken ships, etc."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - आवृति का S.I मात्रक FATE है?",
+   "text": "Question - What is the S.I. unit of frequency?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - आवृति का S.I मात्रक Htz हर्टज है।"
+   "text": "Answer - The S.I. unit of frequency is hertz (Hz)."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - तरंग दै्ध्य का S.I मात्रक कया है?",
+   "text": "Question - What is the S.I. unit of wavelength?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर - तरंग दै्ध्य का S.I मात्रक मीटर है।"
+   "text": "Answer - The S.I. unit of wavelength is metre."
   },
   {
    "type": "text",
-   "text": "प्रश्न - दो क्रमिक संपिडनो या शीर्षो के बीच की दूरी को क्या कहते है?"
+   "text": "Question - What is the distance between two consecutive compressions or crests called?"
   },
   {
    "type": "text",
-   "text": "उत्तर - तरंगदैय (wavelength )"
+   "text": "Answer - Wavelength."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अनुदैर्धर्य तथा अनुप्रस्थ तरंगों को परिभाषित कीजिए |। प्रत्येक का एक उदाहरण दीजिए।"
+   "text": "Question - Define longitudinal and transverse waves. Give one example of each."
   },
   {
    "type": "text",
-   "text": "उत्तर – (1) अनुदै्धर्य तरंग:- तरंग जिसमें माध्यम के कण उसी दिशा में आगे पिदे कंपन करते है जिसमें तरंग चल रही होती है। अनुदै्धर्य तरंग कहलाती है।"
+   "text": "Answer - (1) Longitudinal wave: A wave in which the particles of the medium vibrate back and forth in the same direction in which the wave is moving is called a longitudinal wave."
   },
   {
    "type": "text",
-   "text": "उदाहरण:- वायु में ध्वनि तरंगें अनुदैर्धर्य तरंगें है।"
+   "text": "Example: Sound waves in air are longitudinal waves."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(2) अनुप्रस्थ तरंग:- तरंग जिसमें माध्यम के कण उस दिशा मैं जिसमें गति कर रही है, समकोण पर ऊपर नीचे कंपन करते है, अनुप्रस्थ तरंग कहलाती है।"
+    "(2) Transverse wave: A wave in which the particles of the medium vibrate up and down at right angles to the direction in which the wave is moving is called a transverse wave."
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- तालाब के जल सतह पर बनी हुई जल तरंगें अनुप्रस्थ तरंगे है।"
+   "text": "Example: Water waves formed on the water surface of a pond are transverse waves."
   },
   {
    "type": "text",
-   "text": "प्रश्न - ध्वनि की प्रबलता तथा तीव्रता में अंतर बताइए्।"
+   "text": "Question - Distinguish between loudness and intensity of sound."
   },
   {
    "type": "text",
-   "text": "उतर- ध्वनि तंरंग के इकाई क्षेत्रफल मैं जितनी उर्जा होती है वह ध्वनि की तीव्रता होती है। ध्वनी की प्रबलता की माप ध्वनी स्रोत के कंपनो द्वारा कान पर पहुचने से होती है।"
+   "text": "Answer - The amount of energy in a unit area of a sound wave is the intensity of sound. Loudness of sound is measured by the vibrations of the sound source reaching the ear."
   },
   {
    "type": "heading",
-   "text": "प्रश्न- कनर्सट-हाल-हाल की छते वक्राकार क्यो होती है?",
+   "text": "Question - Why are the ceilings of concert halls curved?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उतर- कनर्सट-हाल-हाल की छते वक्रराकार इसलिए होती है जिससे ध्वनि परावर्तन के पश्चात हॉल के सभी कोनो तक पहुच जाये।"
+   "text": "Answer - The ceilings of concert halls are curved so that sound after reflection reaches all corners of the hall."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - ध्वनि तरंगों की प्रवृति अनुदैर्ध्य क्यों होती है?",
+   "text": "Question - Why is the nature of sound waves longitudinal?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर - जब ध्वनि तरंग वायु से होकर गुजरती है, वायु के कण ध्वनि तरंग की दिशा के समातर आगे पीछे कंपन करते हैं। इसी प्रकार ध्वनि तरंग क्षैतिज दिशा में चलती है, तो माध्यम के कण भी क्षैतिज दिशा में आगे पीछे कंपन करते है। अतः ध्वनि तरंगे, अनुदैर्धर्य तरंगें होती है |"
+   "text": "Answer - When a sound wave passes through air, the particles of air vibrate back and forth parallel to the direction of the sound wave. Similarly, if the sound wave travels in the horizontal direction, the particles of the medium also vibrate back and forth in the horizontal direction. Therefore, sound waves are longitudinal waves."
   },
   {
    "type": "text",
-   "text": "प्रश्न - तडित बिजली की चमक तथा गर्जन साथ उत्पन्न होते है। लेकिन चमक दिखाई देने के कुछ सेकेंण्ड पश्चात्‌ गर्जन सुनाई देती है। ऐसा क्यों?"
+   "text": "Question - Flash of lightning and thunder are produced simultaneously. However, thunder is heard a few seconds after the flash is seen. Why?"
   },
   {
    "type": "text",
-   "text": "उत्तर - तडित बिजली की चमक तथा गर्जन साथ उत्पन्न होते है। लेकिन चमक दिखाई देने के कुछ सेकेंण्ड पश्चात्‌ गर्जन सुनाई देती है क्योंकि प्रकाश की चाल, ध्वनि की चाल से तीव्र होती है। चूकि प्रकाश (चमक) हम तक जल्‍दी पहुँच जाता है और गर्जन (ध्वनि) हम तक निम्न चाल के कारण देर से सुनाई देती हैं।"
+   "text": "Answer - Flash of lightning and thunder are produced simultaneously. However, thunder is heard a few seconds after the flash is seen because the speed of light is faster than the speed of sound. Since light (flash) reaches us quickly, thunder (sound) is heard late due to its lower speed."
   },
   {
    "type": "text",
-   "text": "प्रश्न - ध्वनि तरंगों के परावर्तन के दो व्यवहारिक उपयोग लिखिए।"
+   "text": "Question - Write two practical uses of reflection of sound waves."
   },
   {
    "type": "heading",
-   "text": "उत्तर –",
+   "text": "Answer -",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) मेगाफोन या लाऊडस्पीकर, हार्न तथा शहनाई जैसी वाद्ययंत्र सभी इस युक्ति के अधार पर बनाये जाते हैं।",
-    "(ii) स्टेथोस्कोप में रोगी के हृदय की धडकन की ध्वनि बार परिवर्तन के कारण डॉक्टर के कानों तक पहुँचती है।"
+    "(i) Megaphones or loudspeakers, horns, and musical instruments like shehnai are all made on the basis of this device.",
+    "(ii) In a stethoscope, the sound of the patient's heartbeat reaches the doctor's ears due to multiple reflections."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - ध्वनि की प्रबलता से FIT तात्पर्य है? यह किन कारको पर निर्भर करता है?"
+   "text": "Question - What is meant by loudness of sound? On what factors does it depend?"
   },
   {
    "type": "text",
-   "text": "उत्तर - किसी एकांक क्षेत्रफल इसे एक सेकेंड में गुजरने वाल्ली ध्वनि ऊर्जा को ध्वनि की प्रबलता कहते है। प्रबलता ध्वनि के लिए कानों की संवेदनशीलता की माप है। ध्वनि की प्रबलता See के आयाम पर निर्भर करते है।"
+   "text": "Answer - The sound energy passing in one second through a unit area is called the loudness of sound. Loudness is a measure of the sensitivity of the ear to sound. The loudness of sound depends on the amplitude of the sound wave."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - तरंग गति क्या है?",
+   "text": "Question - What is wave motion?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - तरंग गति माध्यम से प्रगमन करता हुआ कंपन विक्षोभ है जिसमें दो बिन्दुओं के बीच सीधे संपर्क हुए बिना एक दुसरे बिन्दु को ऊर्जा स्थानांतरित कीं जाती हैं।"
+   "text": "Answer - Wave motion is a vibratory disturbance propagating through a medium in which energy is transferred from one point to another without direct contact between the two points."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अनुप्रस्थ तरंगे तथा अनुदैर्ध्य तरंगों में कोई दो अंतर लिखों।"
+   "text": "Question - Write any two differences between transverse waves and longitudinal waves."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अनुप्रस्थ तरंगे"
+   "text": "Transverse waves"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) इन तरंगों से माध्यम के कण गति की दिशा के लंबवत् गति करते है।",
-    "(ii) इन तरंगों के AY एवं गर्त बनते है।"
+    "(i) In these waves, the particles of the medium move perpendicular to the direction of motion.",
+    "(ii) Crests and troughs are formed in these waves."
    ]
   },
   {
    "type": "heading",
-   "text": "अनुदैर्धर्य तरंगे",
+   "text": "Longitudinal waves",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) इन तरंगों से माध्यम के कण गति की दिशा के अनुदिश गति करते है।",
-    "(ii) इन तरंगों में संपीडन व विरलन बनते है।"
+    "(i) In these waves, the particles of the medium move along the direction of propagation.",
+    "(ii) Compressions and rarefactions are formed in these waves."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - मनुष्य का कान किस प्रकार कार्य करता हैं? विवेचना कीजिए।"
+   "text": "Q. How does the human ear work? Explain."
   },
   {
    "type": "text",
-   "text": "उत्तर - बाहरी कान परिवेश से ध्वनि को एकत्रित करता हैं तथा एकत्रित ध्वनि श्रवण नलिका से गुजरती है। श्रवण नल्लिका के सिरे पर एक पतलझल होती है जिसे कर्ण पटह कहते है। जब माध्यम के संपीडन कर्ण पटह तक पहुचते है तो झिल्ली के बाहर लगने वाला दाब बढ जाता है और यह कर्ण पटह को अंदर की ओर दबाता हैं, इसी प्रकार विरलन के पहुचने पर कर्ण पटह बाहर की ओर गति करता हैं। इस प्रकार कर्ण पटह कंपन करता है।"
+   "text": "Ans. The outer ear collects sound from the surroundings, and the collected sound passes through the auditory canal. At the end of the auditory canal there is a thin membrane called the eardrum. When a compression of the medium reaches the eardrum, the pressure on the outside of the membrane increases and forces the eardrum inward. Similarly, the eardrum moves outward when a rarefaction reaches it. In this way, the eardrum vibrates."
   },
   {
    "type": "text",
-   "text": "कर्ण पटह के भीतर मध्य कर्ण में इलियम, मेलियस, और स्टेपीस नाम की तीन हड़डियाँ इन कंपनों को कई गुना बढा देती हैं। मध्य कर्ण इन ध्वनि तरंगों को आंतरिक कर्ण तक पहुँचा देता है। आंतरिक कर्ण में उपस्थित कर्णावत (कोक्लीया) इन दाब परिवर्तनों को विद्युत संकेतों में बदलकर श्रवण तंत्रिका दवारा मस्तिष्क तक भेज दिया जाता है।"
+   "text": "Inside the eardrum, three bones in the middle ear—the incus, malleus, and stapes—amplify these vibrations several times. The middle ear transmits these sound waves to the inner ear. In the inner ear, the cochlea turns these pressure variations into electrical signals, which are sent to the brain via the auditory nerve."
   },
   {
    "type": "icons",
@@ -546,11 +546,11 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "पाठगत प्रश्न"
+     "label": "In-text Questions"
     },
     {
      "icon": "ic_3",

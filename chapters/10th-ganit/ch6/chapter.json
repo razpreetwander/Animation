@@ -1,281 +1,281 @@
 {
- "title": "पाठ 6. त्रिभुज",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6. Triangles",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 6.1",
+   "text": "Exercise 6.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. कोष्ठकों में दिए शब्दों में से सही शब्दों का प्रयोग करते हुए, रिक्त स्थानों को भरिए:"
+   "text": "Q1. Fill in the blanks using the correct word given in brackets:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 6. त्रिभुज",
+   "caption": "Chapter 6. Triangles",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) सभी वृत्त........होते है | (सर्वागसम, समरूप)",
-    "(ii) सभी वर्ग......होते......होते हैं। (समरूप, सर्वांगसम)",
-    "(iv) सभी........ त्रिभुज समरूप होते है | (समदविबाहु, समबाहु)",
-    "(v ) भुजाओं की समान संख्या वाले दो बहुभुज समरूप होते हैं, यदि (i) उनके संगत कोण........हो तथा (ii) उनकी"
+    "(i) All circles are . (congruent, similar)",
+    "(ii) All squares are . (similar, congruent)",
+    "(iv) All . triangles are similar. (isosceles, equilateral)",
+    "(v) Two polygons of the same number of sides are similar, if (i) their corresponding angles are . and (ii) their"
    ]
   },
   {
    "type": "text",
-   "text": "संगत......भुजाएँ हों | (बराबर, समानुपाती |"
+   "text": "corresponding sides are . (equal, proportional)."
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित युग्मों के दो भिन्न -भिन्‍न उदाहरण दीजिए:"
+   "text": "Q2. Give two different examples of pair of:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) समरूप आकृतियाँ",
-    "(ii) ऐसी आकृतियाँ जो समरूप नहीं हैं |"
+    "(i) similar figures",
+    "(ii) non-similar figures."
    ]
   },
   {
    "type": "text",
-   "text": "Q3. बताइए की निम्नलिखित चतुर्भुज समरूप है या नहीं:"
+   "text": "Q3. State whether the following quadrilaterals are similar or not:"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली6.6.2",
+   "text": "Exercise 6.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. आकृति 6.17 (i) और (ii) में, DE || BC में AD ज्ञात कीजिए:"
+   "text": "Q1. In Fig. 6.17, (i) and (ii), DE || BC. Find AD:"
   },
   {
    "type": "text",
-   "text": "हल: (i) Δ ABC मैं DE || BC दिया है |"
+   "text": "Solution: (i) In ΔABC, DE || BC is given."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "आधारभूतिक समानुपातिक प्रमेय से",
+   "term": "Therefore,",
+   "text": "By Basic Proportionality Theorem",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q2. किसी त्रिभुज PQR की भुजाओं PQ और PR पर क्रमशः बिन्दु E और F स्थित हैं | निम्नलिखित में से प्रत्येक स्थिति के लिए, बताइए कि क्या EF|| QR है |"
+   "text": "Q2. E and F are points on the sides PQ and PR respectively of a ΔPQR. For each of the following cases, state whether EF || QR."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) PE = 3.9 cm, EQ= 3cm, PF = 3.6 और FR= 2.4 cm",
-    "(ii) PE = 4 cm, QE = 4.5 cm, PF = 8 cm और RF = 9 cm",
-    "(iii) PQ = 1.28 cm, PR = 2.56 cm, 0.18 cm और PF = 0.36 cm"
+    "(i) PE = 3.9 cm, EQ = 3 cm, PF = 3.6 cm and FR = 2.4 cm",
+    "(ii) PE = 4 cm, QE = 4.5 cm, PF = 8 cm and RF = 9 cm",
+    "(iii) PQ = 1.28 cm, PR = 2.56 cm, PE = 0.18 cm and PF = 0.36 cm"
    ]
   },
   {
    "type": "text",
-   "text": "इसलिए, EF|| QR नहीं है |"
+   "text": "Therefore, EF || QR is not true."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) PE = 4 cm, QE = 4.5 cm, PF = 8 cm और RF = 9 cm"
+    "(ii) PE = 4 cm, QE = 4.5 cm, PF = 8 cm and RF = 9 cm"
    ]
   },
   {
    "type": "text",
-   "text": "∵ PE/EQ = PF/FR ⇒ 4/4.5 = 8/9 ⇒ 40/45 = 8/9 ⇒ 8/9 = 8/9 | अतः आधारभूतिक समानुपातिक प्रमेय के विलोम से इसलिए, EF || QR है |"
+   "text": "∵ PE/EQ = PF/FR ⇒ 4/4.5 = 8/9 ⇒ 40/45 = 8/9 ⇒ 8/9 = 8/9. Therefore, by the converse of Basic Proportionality Theorem, EF || QR."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) PQ = 1.28 cm, PR = 2.56 cm, PE = 0.18 cm और PF = 0.36 cm"
+    "(iii) PQ = 1.28 cm, PR = 2.56 cm, PE = 0.18 cm and PF = 0.36 cm"
    ]
   },
   {
    "type": "text",
-   "text": "∵ PE/PQ = PF/PR ⇒ 0.18/1.28 = 0.36/2.56 ⇒ 18/128 = 36/256 ⇒ 9/64 = 9/64 | अतः आधारभूतिक समानुपातिक प्रमेय के विलोम से इसलिए, EF || QR है |"
+   "text": "∵ PE/PQ = PF/PR ⇒ 0.18/1.28 = 0.36/2.56 ⇒ 18/128 = 36/256 ⇒ 9/64 = 9/64. Therefore, by the converse of Basic Proportionality Theorem, EF || QR."
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.18 में यदि LM || CB और LN || CD हो तो सिद्ध कीजिए कि AM/AB = AN/AD है |"
+   "text": "Q3. In Fig. 6.18, if LM || CB and LN || CD, prove that AM/AB = AN/AD."
   },
   {
    "type": "text",
-   "text": "हल: Δ ABC में ML || BC दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ AM/BM = AL/CL .....(1)"
+   "text": "Solution: In ΔABC, ML || BC is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ AM/BM = AL/CL .(1)"
   },
   {
    "type": "text",
-   "text": "Δ ACD में NL || DC दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ AN/ND = AL/CL .....(2)"
+   "text": "In ΔACD, NL || DC is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ AN/ND = AL/CL .(2)"
   },
   {
    "type": "def",
-   "term": "समीकरण (1) तथा (2) से",
-   "text": "AM/BM = AN/ND | व्युत्क्रमानुपाती लेने पर: BM/AM = ND/AN",
+   "term": "From equations (1) and (2)",
+   "text": "AM/BM = AN/ND. Taking the reciprocal: BM/AM = ND/AN",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "दोनों तरफ 1 जोड़ने पर",
+   "term": "Adding 1 to both sides",
    "text": "BM/AM + 1 = ND/AN + 1 ⇒ (BM + AM)/AM = (ND + AN)/AN ⇒ AB/AM = AD/AN",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "पुनः व्युत्क्रमानुपाती लेने पर",
+   "term": "Again taking the reciprocal",
    "text": "AM/AB = AN/AD Proved",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q4. आकृति 6.19 में DE || AC और DF || AE है | सिद्ध कीजिए कि BF/FE = BE/EC है |"
+   "text": "Q4. In Fig. 6.19, DE || AC and DF || AE. Prove that BF/FE = BE/EC."
   },
   {
    "type": "text",
-   "text": "हल: Δ ABC में DE || AC दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ BD/AD = BE/EC .....(1)"
+   "text": "Solution: In ΔABC, DE || AC is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ BD/AD = BE/EC .(1)"
   },
   {
    "type": "text",
-   "text": "Δ ABE में DF || AE दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ BD/AD = BF/FE .....(2)"
+   "text": "In ΔABE, DF || AE is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ BD/AD = BF/FE .(2)"
   },
   {
    "type": "def",
-   "term": "समीकरण (1) तथा (2) से",
+   "term": "From equations (1) and (2)",
    "text": "BF/FE = BE/EC",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q5. आकृति 6.20 में DE || OQ और DF || OR है | दर्शाइए की EF || QR है |"
+   "text": "Q5. In Fig. 6.20, DE || OQ and DF || OR. Show that EF || QR."
   },
   {
    "type": "text",
-   "text": "हल: Δ POQ में DE || OQ दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ PE/EQ = PD/DO .....(1)"
+   "text": "Solution: In ΔPOQ, DE || OQ is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ PE/EQ = PD/DO .(1)"
   },
   {
    "type": "text",
-   "text": "Δ POR में DF || OR दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ PF/FR = PD/DO .....(2)"
+   "text": "In ΔPOR, DF || OR is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ PF/FR = PD/DO .(2)"
   },
   {
    "type": "def",
-   "term": "समीकरण (1) तथा (2) से",
-   "text": "PE/EQ = PF/FR | चूँकि भुजाएँ समानुपातिक है | इसलिए, आधारभूतिक समानुपातिक प्रमेय (BPT) के विलोम से EF || QR Proved",
+   "term": "From equations (1) and (2)",
+   "text": "PE/EQ = PF/FR. Since the sides are proportional, therefore, by the converse of Basic Proportionality Theorem (BPT), EF || QR. Proved",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q6. आकृति 6.21 में क्रमशः OP, OQ और OR पर स्थित बिन्दु A, B और C इस प्रकार है कि AB || PQ और AC || PR है | दर्शाइए कि BC || QR है |"
+   "text": "Q6. In Fig. 6.21, A, B and C are points on OP, OQ and OR respectively such that AB || PQ and AC || PR. Show that BC || QR."
   },
   {
    "type": "text",
-   "text": "हल: Δ POQ में AB || PQ दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ OA/AP = OB/BQ .....(1)"
+   "text": "Solution: In ΔPOQ, AB || PQ is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ OA/AP = OB/BQ .(1)"
   },
   {
    "type": "text",
-   "text": "Δ POR में AC || PR दिया है | अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ OA/AP = OC/CR .....(2)"
+   "text": "In ΔPOR, AC || PR is given. Therefore, by Basic Proportionality Theorem (BPT) ∴ OA/AP = OC/CR .(2)"
   },
   {
    "type": "def",
-   "term": "समीकरण (1) तथा (2) से",
-   "text": "OB/BQ = OC/CR | चूँकि भुजाएँ समानुपातिक है | इसलिए, आधारभूतिक समानुपातिक प्रमेय (BPT) के विलोम से BC || QR Proved",
+   "term": "From equations (1) and (2)",
+   "text": "OB/BQ = OC/CR. Since the sides are proportional, therefore, by the converse of Basic Proportionality Theorem (BPT), BC || QR. Proved",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q7. प्रमेय 6.1 का प्रयोग करते हुए सिद्ध कीजिए कि एक त्रिभुज एक भुजा के मध्य -बिन्दु से होकर दूसरी भुजा के समांतर खींची गई रेखा तीसरी भुजा को समद्धिभाजित करती है | (याद कीजिए की आप इसे कक्षा IX में सिद्ध कर चुके हैं|)"
+   "text": "Q7. Using Theorem 6.1, prove that a line drawn through the mid-point of one side of a triangle parallel to another side bisects the third side. (Recall that you have proved it in Class IX.)"
   },
   {
    "type": "text",
-   "text": "Q8. प्रमेय 6.2 का प्रयोग करते हुए सिद्ध कीजिए की एक त्रिभुज की किन्‍्ही दो भुजाओं के मध्य बिन्दुओं को मिलाने वाली रेखा तीसरी भुजा के समांतर होती है | (याद कीजिए की आप कक्षा IX में ऐसा कर चुके हैं ) |"
+   "text": "Q8. Using Theorem 6.2, prove that the line joining the mid-points of any two sides of a triangle is parallel to the third side. (Recall that you have done it in Class IX.)"
   },
   {
    "type": "text",
-   "text": "हल: दिया है : ABC एक त्रिभुज है जिसकी भुजा AB तथा AC का मध्य-बिंदु क्रमशः D तथा E है |"
+   "text": "Solution: Given: ABC is a triangle in which D and E are the mid-points of sides AB and AC respectively."
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है : DE || BC"
+   "text": "To prove: DE || BC"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "Δ ABC में AD = BD ......... (1) दिया है | AE = EC ......... (2) दिया है |",
+   "term": "Proof",
+   "text": "In ΔABC, AD = BD . (1) is given. AE = EC . (2) is given.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "∴ AD/BD = AE/CE अथवा AD/AD = AE/AE = 1/1 (समीकरण 1 तथा 2 से)"
+   "text": "∴ AD/BD = AE/CE or AD/AD = AE/AE = 1/1 (From equations 1 and 2)"
   },
   {
    "type": "text",
-   "text": "Q9. ABCD एक समलंब है जिसमें AB || DC है तथा इसके विकर्ण परस्पर बिन्दु O पर प्रतिच्छेद करते है | दर्शाइए की AO/BO = CO/DO है |"
+   "text": "Q9. ABCD is a trapezium in which AB || DC and its diagonals intersect each other at the point O. Show that AO/BO = CO/DO."
   },
   {
    "type": "text",
-   "text": "हल: दिया है : ABCD एक समलंब है जिसमें AB || CD है | और विकर्ण AC तथा BD एक दूसरे को बिंदु O पर प्रतिच्छेद करते हैं |"
+   "text": "Solution: Given: ABCD is a trapezium in which AB || CD, and diagonals AC and BD intersect each other at point O."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "AO/BO = CO/DO | रचना : बिंदु O से AB || EO खिंचा |",
+   "term": "To prove",
+   "text": "AO/BO = CO/DO. Construction: Drawn EO || AB from point O.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "AB || EO ......... (1) रचना से ; AB || CD ......... (2) दिया है | समीकरण (1) तथा (2) से: EO || CD ......... (3)",
+   "term": "Proof",
+   "text": "AB || EO . (1) by construction; AB || CD . (2) is given. From equations (1) and (2): EO || CD . (3)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Δ ABD में AB || EO ......... रचना से ; अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ AE/ED = BO/DO ......... (4) Proved"
+   "text": "In ΔABD, AB || EO . by construction; therefore, by Basic Proportionality Theorem (BPT) ∴ AE/ED = BO/DO . (4) Proved"
   },
   {
    "type": "text",
-   "text": "Q10. एक चतुर्भुज ABCD के विकर्ण परस्पर बिन्दु O पर इस प्रकार प्रतिच्छेद करते है कि AO/BO = CO/DO है | दर्शाइए कि ABCD एक समलंब है |"
+   "text": "Q10. The diagonals of a quadrilateral ABCD intersect each other at the point O such that AO/BO = CO/DO. Show that ABCD is a trapezium."
   },
   {
    "type": "text",
-   "text": "हल: दिया है : ABCD एक चतुर्भुज है जिसके विकर्ण AC तथा BD एक दूसरे को बिंदु O पर प्रतिच्छेद करते हैं | और AO/BO = CO/DO है |"
+   "text": "Solution: Given: ABCD is a quadrilateral whose diagonals AC and BD intersect each other at point O, and AO/BO = CO/DO."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "ABCD एक समलंब है | रचना : बिंदु O से AB || EO खिंचा |",
+   "term": "To prove",
+   "text": "ABCD is a trapezium. Construction: Drawn EO || AB from point O.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "Δ ABD में AB || EO ......... रचना से ; अतः आधारभूतिक समानुपातिक प्रमेय (BPT) से ∴ AE/ED = BO/DO ......... (1)",
+   "term": "Proof",
+   "text": "In ΔABD, AB || EO . by construction; therefore, by Basic Proportionality Theorem (BPT) ∴ AE/ED = BO/DO . (1)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जबकि, AO/BO = CO/DO अथवा AO/CO = BO/DO ......... (2) [ एकान्तरानुपात (alternendo) लगाने पर ]"
+   "text": "Whereas, AO/BO = CO/DO or AO/CO = BO/DO . (2) [Applying alternendo]"
   },
   {
    "type": "text",
-   "text": "प्रश्नावली 6.3"
+   "text": "Exercise 6.3"
   },
   {
    "type": "text",
-   "text": "Q1. बताइए कि आकृति 6.34 में दिए त्रिभुजों के युग्मों मैं से कौन - कौन से युग्म मरूप उस समरूपता कसौटी को लिखिए जिसका प्रैयोग आपने उत्तर देनें में किया है तथा साथ ही समरूप त्रिभुजों को सांकेतिक रूप में व्यक्त कीजिए |"
+   "text": "Q1. State which pairs of triangles in Fig. 6.34 are similar. Write the similarity criterion used by you for answering the question and also write the pairs of similar triangles in the symbolic form."
   },
   {
    "type": "text",
-   "text": "हल: (i) ΔABC तथा ΔPQR में"
+   "text": "Solution: (i) In ΔABC and ΔPQR"
   },
   {
    "type": "text",
@@ -287,35 +287,35 @@
   },
   {
    "type": "text",
-   "text": "∠ACB = ∠PRQ = 40° ∴ AAA समरूपता कसौटी से ΔABC ~ ΔPQR"
+   "text": "∠ACB = ∠PRQ = 40° ∴ By AAA similarity criterion, ΔABC ~ ΔPQR"
   },
   {
    "type": "text",
-   "text": "हल: (ii)"
+   "text": "Solution: (ii)"
   },
   {
    "type": "text",
-   "text": "हल: (iii) त्रिभुजों का यह युग्म समरूप नहीं है |"
+   "text": "Solution: (iii) This pair of triangles is not similar."
   },
   {
    "type": "text",
-   "text": "हल: (iv) त्रिभुजों का यह युग्म समरूप नहीं है |"
+   "text": "Solution: (iv) This pair of triangles is not similar."
   },
   {
    "type": "text",
-   "text": "हल: (v) त्रिभुजों का यह युग्म समरूप नहीं है |"
+   "text": "Solution: (v) This pair of triangles is not similar."
   },
   {
    "type": "text",
-   "text": "हल: (vi)"
+   "text": "Solution: (vi)"
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 6.35 मैं, ΔODC ~ ΔOBA, ∠BOC = 125o और ∠CDO = 70o है | ∠DOC, ∠DCO और ∠OAB ज्ञात कीजिए |"
+   "text": "Q2. In Fig. 6.35, ΔODC ~ ΔOBA, ∠BOC = 125° and ∠CDO = 70°. Find ∠DOC, ∠DCO and ∠OAB."
   },
   {
    "type": "text",
-   "text": "हल: ∠DOC + ∠BOC = 180° (रैखिक युग्म)"
+   "text": "Solution: ∠DOC + ∠BOC = 180° (Linear pair)"
   },
   {
    "type": "text",
@@ -327,11 +327,11 @@
   },
   {
    "type": "text",
-   "text": "⇒ ∠DOC = 55o अब ΔDOC मैं,"
+   "text": "⇒ ∠DOC = 55°. Now in ΔDOC,"
   },
   {
    "type": "text",
-   "text": "∠DOC + ∠CDO + ∠DCO = 180° (त्रिभुज के तीनों कोणों का योग)"
+   "text": "∠DOC + ∠CDO + ∠DCO = 180° (Sum of the three angles of a triangle)"
   },
   {
    "type": "text",
@@ -347,75 +347,75 @@
   },
   {
    "type": "text",
-   "text": "⇒ ∠DCO = 55o ΔODC ~ ΔOBA (दिया है)"
+   "text": "⇒ ∠DCO = 55°. ΔODC ~ ΔOBA (Given)"
   },
   {
    "type": "text",
-   "text": "∴ ∠OAB = ∠DCO = 55o समरूप त्रिभुज के संगत कोण बराबर होते हैं|)"
+   "text": "∴ ∠OAB = ∠DCO = 55° (Corresponding angles of similar triangles are equal.)"
   },
   {
    "type": "text",
-   "text": "Q3. समलंब ABCD, जिसमे AB || DC है, के विकर्ण AC और BD परस्पर O पर प्रतिच्छेद करते हैं | दो त्रिभुजों की समरूपता कसौटी का प्रयोग करते हुए,"
+   "text": "Q3. Diagonals AC and BD of a trapezium ABCD with AB || DC intersect each other at the point O. Using a similarity criterion for two triangles,"
   },
   {
    "type": "text",
-   "text": "Q5. DPQR की भुजाओं PR और QR पर क्रमश: बिंदु S और T इस प्रकार स्थित हैं कि"
+   "text": "Q5. S and T are points on sides PR and QR of ΔPQR such that"
   },
   {
    "type": "text",
-   "text": "∠P = ∠RTS है | दर्शाइए कि ΔRPQ ~ ΔRTS है |"
+   "text": "∠P = ∠RTS. Show that ΔRPQ ~ ΔRTS."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "DPQR की भुजाओं PR और QR पर",
+   "term": "Given",
+   "text": "On sides PR and QR of ΔPQR,",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "क्रमश",
-   "text": "बिंदु S और T इस प्रकार स्थित हैं",
+   "term": "respectively. Show that",
+   "text": "points S and T are located such",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "कि ∠P = ∠RTS है |"
+   "text": "that ∠P = ∠RTS."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "ΔRPQ ~ ΔRTS",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔRPQ तथा ΔRTS में,",
+   "term": "Proof",
+   "text": "In ΔRPQ and ΔRTS,",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∠P = ∠RTS (दिया है )"
+   "text": "∠P = ∠RTS (Given)"
   },
   {
    "type": "text",
-   "text": "∠R = ∠R (उभयनिष्ठ) A.A समरूपता कसौटी से ΔRPQ ~ ΔRTS"
+   "text": "∠R = ∠R (Common) By AA similarity criterion, ΔRPQ ~ ΔRTS"
   },
   {
    "type": "text",
-   "text": "Q6. आकृति 6.37 में, यदि ΔABE 5 ΔACD है, तो दर्शाइए कि ΔADE ~ ΔABC है |"
+   "text": "Q6. In Fig. 6.37, if ΔABE ≅ ΔACD, show that ΔADE ~ ΔABC."
   },
   {
    "type": "text",
-   "text": "Q7. आकृति 6.38 में, DABC के शीर्षलंब AD और CE परस्पर बिंदु P पर प्रतिच्छेद"
+   "text": "Q7. In Fig. 6.38, altitudes AD and CE of ΔABC intersect each other at the point P."
   },
   {
    "type": "heading",
-   "text": "करते हैं तो दर्शाइए कि",
+   "text": "Show that:",
    "color": "purple"
   },
   {
@@ -430,17 +430,17 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "DABC के शीर्षलंब AD और CE परस्पर बिंदु P पर प्रतिच्छेद करते हैं |",
+   "term": "Given",
+   "text": "Altitudes AD and CE of ΔABC intersect each other at point P.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
@@ -455,114 +455,114 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) Δ AEP तथा Δ CDP में,"
+    "(i) In ΔAEP and ΔCDP,"
    ]
   },
   {
    "type": "text",
-   "text": "∠AEP = ∠CDP (प्रत्येक 90°)"
+   "text": "∠AEP = ∠CDP (Each 90°)"
   },
   {
    "type": "text",
-   "text": "∠APE = ∠CPD (शीर्षाभिमुख कोण) A.A समरूपता कसौटी से Δ AEP ~ Δ CDP"
+   "text": "∠APE = ∠CPD (Vertically opposite angles) By AA similarity criterion, ΔAEP ~ ΔCDP"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) Δ ABD तथा CBE में"
+    "(ii) In ΔABD and ΔCBE,"
    ]
   },
   {
    "type": "text",
-   "text": "∠ADB = ∠CEB (प्रत्येक 90°)"
+   "text": "∠ADB = ∠CEB (Each 90°)"
   },
   {
    "type": "text",
-   "text": "∠B = ∠B (उभयनिष्ठ) A.A समरूपता कसौटी से Δ ABD ~ Δ CBE"
+   "text": "∠B = ∠B (Common) By AA similarity criterion, ΔABD ~ ΔCBE"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(iii) Δ AEP तथा Δ ADB में"
+    "(iii) In ΔAEP and ΔADB,"
    ]
   },
   {
    "type": "text",
-   "text": "∠AEP = ∠ADB (प्रत्येक 90°)"
+   "text": "∠AEP = ∠ADB (Each 90°)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠A (उभयनिष्ठ) A.A समरूपता कसौटी से Δ AEP ~ Δ ADB"
+   "text": "∠A = ∠A (Common) By AA similarity criterion, ΔAEP ~ ΔADB"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) Δ PDC तथा Δ BEC मैं"
+    "(iv) In ΔPDC and ΔBEC,"
    ]
   },
   {
    "type": "text",
-   "text": "∠PDC = ∠BEC (प्रत्येक 90°)"
+   "text": "∠PDC = ∠BEC (Each 90°)"
   },
   {
    "type": "text",
-   "text": "∠C = ∠C (उभयनिष्ठ) A.A समरूपता कसौटी से Δ PDC ~ Δ BEC"
+   "text": "∠C = ∠C (Common) By AA similarity criterion, ΔPDC ~ ΔBEC"
   },
   {
    "type": "text",
-   "text": "Q8. समान्तर चतुर्भुज ABCD की बढाई गई भुजा AD पर स्थित E एक बिंदु है तथा BE भुजा CD को F पर प्रतिच्छेद करती है | दर्शाइए कि Δ ABE ~ Δ CFB है |"
+   "text": "Q8. E is a point on the side AD produced of a parallelogram ABCD and BE intersects CD at F. Show that ΔABE ~ ΔCFB."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समान्तर चतर्भज है जिसकी बढाई गई भुजा AD पर स्थित E एक बिंदु है तथा BE भुजा CD को F पर प्रतिच्छेद करती है |",
+   "term": "Given",
+   "text": "ABCD is a parallelogram in which E is a point on the produced side AD and BE intersects side CD at F.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "Δ ABE ~ Δ CFB",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ABCD एक समान्तर चतुर्भुज है |",
+   "term": "Proof",
+   "text": "ABCD is a parallelogram.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "∠AEB = ∠CBE.... (1) एकान्तर कोण Δ ABE तथा Δ CFB में,"
+   "text": "∠AEB = ∠CBE. (1) Alternate angles. In ΔABE and ΔCFB,"
   },
   {
    "type": "text",
-   "text": "∠AEB = ∠CBE समी० (1) से"
+   "text": "∠AEB = ∠CBE From Eq. (1)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠C (समांतर चतुर्भुज के सम्मुख कोण) A.A समरूपता कसौटी से Δ ABE ~ Δ CFB"
+   "text": "∠A = ∠C (Opposite angles of a parallelogram) By AA similarity criterion, ΔABE ~ ΔCFB"
   },
   {
    "type": "text",
-   "text": "Q9. आकृति 6.39 में, ABC और AMP दो समकोण त्रिभज है, जिसके कोण B और M"
+   "text": "Q9. In Fig. 6.39, ABC and AMP are two right triangles, right angled at B and M"
   },
   {
    "type": "heading",
-   "text": "समकोण हैं | सिद्ध कीजिए कि",
+   "text": "respectively. Prove that:",
    "color": "blue"
   },
   {
@@ -574,17 +574,17 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC और AMP दो समकोण त्रिभुज है, जिसके कोण B और M समकोण हैं |",
+   "term": "Given",
+   "text": "ABC and AMP are two right triangles, right angled at B and M respectively.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "orange"
   },
   {
@@ -596,32 +596,32 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) Δ ABC तथा Δ AMP मैं"
+    "(i) In ΔABC and ΔAMP,"
    ]
   },
   {
    "type": "text",
-   "text": "∠ABC = ∠AMP (प्रत्येक 90°)"
+   "text": "∠ABC = ∠AMP (Each 90°)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠A (उभयनिष्ठ) A.A समरूपता कसौटी से Δ ABC ~ Δ AMP (चूँकि समरूप त्रिभुज के संगत भुजाएँ समानुपाती होतीं हैं |)"
+   "text": "∠A = ∠A (Common) By AA similarity criterion, ΔABC ~ ΔAMP (Since corresponding sides of similar triangles are proportional.)"
   },
   {
    "type": "text",
-   "text": "Q10. CD और GH क्रमश: ८ ACB और ८ EGF के ऐसे समदविभाजक कि बिंदु D"
+   "text": "Q10. CD and GH are respectively the bisectors of ∠ACB and ∠EGF such that D"
   },
   {
    "type": "def",
-   "term": "और H क्रमश",
-   "text": "Δ ABC और ΔFEG की भुजाओं AB और FE पर स्थित कि हैं | यर्दि बिंदु Δ ABC ~ ΔFEG है, तो दर्शाइए कि:",
+   "term": "and H respectively",
+   "text": "lie on sides AB and FE of ΔABC and ΔFEG respectively. If ΔABC ~ ΔFEG, show that:",
    "color": "blue"
   },
   {
@@ -634,72 +634,72 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "CD और GH क्रमश: ∠ ACB और ∠ EGF के ऐसे समदुविभाजक हैं कि बिंदु D",
+   "term": "Given",
+   "text": "CD and GH are respectively the bisectors of ∠ACB and ∠EGF such that D",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "और H टुगाशः",
-   "text": "Δ ABC और ΔFEG की भुजाओं AB और FE पर स्थित हैं और ΔABC ~ ΔFEG है |",
+   "term": "and H respectively",
+   "text": "lie on sides AB and FE of ΔABC and ΔFEG respectively, and ΔABC ~ ΔFEG.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "(समरूप त्रिभुज के संगत कोण बराबर होते हैं |)"
+   "text": "(Corresponding angles of similar triangles are equal.)"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) Δ ABC तथा Δ AMP में",
-    "(ii) Δ DCB तथा Δ HGE में,"
+    "(i) In ΔABC and ΔAMP",
+    "(ii) In ΔDCB and ΔHGE,"
    ]
   },
   {
    "type": "text",
-   "text": "∠B = ∠E समी० (2) से"
+   "text": "∠B = ∠E From Eq. (2)"
   },
   {
    "type": "text",
-   "text": "∠BCD = ∠EGH [चूँकि ½∠C = ½∠G समी० (3) से ] A.A समरूपता कसौटी से Δ DCB ~ Δ HGE"
+   "text": "∠BCD = ∠EGH [Since ½∠C = ½∠G from Eq. (3)] By AA similarity criterion, ΔDCB ~ ΔHGE"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(iii) Δ DCA तथा Δ HGF में"
+    "(iii) In ΔDCA and ΔHGF,"
    ]
   },
   {
    "type": "text",
-   "text": "∠A = ∠F समी० (1) से"
+   "text": "∠A = ∠F From Eq. (1)"
   },
   {
    "type": "text",
-   "text": "∠ACD = ∠FGH [चूँकि ½∠C = ½∠G समी० (3) से ] A.A समरूपता कसौटी से Δ DCA ~ Δ HGF Proved"
+   "text": "∠ACD = ∠FGH [Since ½∠C = ½∠G from Eq. (3)] By AA similarity criterion, ΔDCA ~ ΔHGF. Proved"
   },
   {
    "type": "text",
-   "text": "Q11. आकति 6.40 में, AB = AC वाले, एक समदविबाह त्रिभज ABC की बढाई गई भुजा CB पर स्थित E एक बिन्दु है | यदि AD। BC और EF। AC है तो सिद्ध कीजिए कि ΔABD ~ ΔECF है |"
+   "text": "Q11. In Fig. 6.40, E is a point on side CB produced of an isosceles triangle ABC with AB = AC. If AD ⊥ BC and EF ⊥ AC, prove that ΔABD ~ ΔECF."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "AB = AC वाले, एक समदविबाह त्रिभज ABC की बढाई गई भुजा CB पर स्थित E एक बिन्दु है जिसमें AD ⊥ BC और EF ⊥ AC है",
+   "term": "Given",
+   "text": "E is a point on side CB produced of an isosceles triangle ABC with AB = AC, in which AD ⊥ BC and EF ⊥ AC.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
@@ -708,210 +708,210 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ΔABC में,"
+   "text": "In ΔABC,"
   },
   {
    "type": "text",
-   "text": "AB = AC दिया है;"
+   "text": "AB = AC is given;"
   },
   {
    "type": "text",
-   "text": "∴ ∠B = ∠C......... (1) (बराबर भुजाओं के सम्मुख कोण....) अब, ΔABD तथा ΔECF में"
+   "text": "∴ ∠B = ∠C. (1) (Angles opposite to equal sides.) Now, in ΔABD and ΔECF"
   },
   {
    "type": "text",
-   "text": "∠ADB = ∠EFC (प्रत्येक 90°)"
+   "text": "∠ADB = ∠EFC (Each 90°)"
   },
   {
    "type": "text",
-   "text": "∠B = ∠C समी० (1) से A.A समरूपता कसौटी से ΔABD ~ ΔECF Proved"
+   "text": "∠B = ∠C From Eq. (1) By AA similarity criterion, ΔABD ~ ΔECF. Proved"
   },
   {
    "type": "text",
-   "text": "Q12. एक त्रिभज ABC कि भुजाएँ AB और BC तथा माध्यिका AD एक अन्य त्रिभज"
+   "text": "Q12. Sides AB and BC and median AD of a triangle ABC are respectively proportional to sides"
   },
   {
    "type": "def",
-   "term": "PQR की क्रमश",
-   "text": "भुजाओं PQ और QR तथा माध्यिका PM के समानुपाती हैं (देखिए आकृति 6.41)| दर्शाइए कि ΔABC ~ ΔPQR है |",
+   "term": "PQ and QR respectively",
+   "text": "PQ and QR and median PM of ΔPQR (see Fig. 6.41). Show that ΔABC ~ ΔPQR.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "त्रिभुज ABC कि भुजाएँ AB और BC तथा माध्यिका AD एक अन्य त्रिभुज PQR की क्रमशः भुजाओं PQ और QR तथा माध्यिका PM के समानुपाती हैं |",
+   "term": "Given",
+   "text": "Sides AB and BC and median AD of a triangle ABC are respectively proportional to sides PQ and QR and median PM of another triangle PQR.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ΔABC ~ ΔPQR (चूँकि माध्यिकाएँ AD तथा PM BC तथा QR को समद्विभाजित करती हैं |)"
+   "text": "ΔABC ~ ΔPQR (Since medians AD and PM bisect BC and QR.)"
   },
   {
    "type": "text",
-   "text": "Q13. एक त्रिभुज ABC की भुजा BC पर एक बिन्दु D इस प्रकार स्थित है कि ८ /# 00 ="
+   "text": "Q13. D is a point on the side BC of a triangle ABC such that ∠ADC ="
   },
   {
    "type": "text",
-   "text": "८8/0 है | दर्शाइए कि CA² = CB.CD है |"
+   "text": "∠BAC. Show that CA² = CB.CD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "त्रिभुज ABC की भुजा BC पर एक बिन्दु D इस प्रकार स्थित है कि ∠ADC = ∠BAC है |",
+   "term": "Given",
+   "text": "D is a point on the side BC of a triangle ABC such that ∠ADC = ∠BAC.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "CA² = CB.CD",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अब, ΔADC तथा ΔBAC मैं"
+   "text": "Now, in ΔADC and ΔBAC"
   },
   {
    "type": "text",
-   "text": "∠ADC = ∠BAC ( दिया है )"
+   "text": "∠ADC = ∠BAC (Given)"
   },
   {
    "type": "text",
-   "text": "∠C = ∠C (उभयनिष्ठ) A.A समरूपता कसौटी से ΔADC ~ ΔBAC (चूँकि समरूप त्रिभुज के संगत भुजाएँ समानुपाती होतीं हैं |)"
+   "text": "∠C = ∠C (Common) By AA similarity criterion, ΔADC ~ ΔBAC (Since corresponding sides of similar triangles are proportional.)"
   },
   {
    "type": "text",
-   "text": "या CA² = CB.CD (बाई-क्रॉस गुणा करने पर) Proved"
+   "text": "or CA² = CB.CD (by cross-multiplying) Proved"
   },
   {
    "type": "text",
-   "text": "Q14. एक त्रिभुज ABC की भुजाएँ AB और AC तथा माध्यिका AD एक अन्य त्रिभुज ऐ भुजाओं PQ और PR तथा माध्यिका PM के क्रमशः समानुपाती हैं | दर्शाइए कि ΔABC ~ ΔPQR है |"
+   "text": "Q14. Sides AB and AC and median AD of a triangle ABC are respectively proportional to sides PQ and PR and median PM of another triangle PQR. Show that ΔABC ~ ΔPQR."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "यहाँ माध्यिकाएँ समान अनुपात में हैं इसलिए समान अनुपात की माध्यिका्यें जिस भुजा को समदूविभाजित करती है वह भी समानुपाती होता है |"
+   "text": "Here the medians are in the same ratio, therefore the sides bisected by the medians of equal ratio are also proportional."
   },
   {
    "type": "text",
-   "text": "Q15. लंबाई 6m वाले एक उध्वार्धर स्तम्भ की भूमि पर छाया की लंबाई 4m है, जबकि उसी समय एक मीनार की छाया की लंबाई 28 m है | मीनार की ऊँचाई ज्ञात कीजिए |"
+   "text": "Q15. A vertical pole of length 6 m casts a shadow 4 m long on the ground and at the same time a tower casts a shadow 28 m long. Find the height of the tower."
   },
   {
    "type": "text",
-   "text": "हल: माना PQ मीनार है जबकि ST स्तम्भ है | TR स्तम्भ की छाया है और QR मीनार की छाया है | (ST = 6 m, TR = 4 m, QR = 28 m)"
+   "text": "Solution: Let PQ be the tower and ST be the pole. TR is the shadow of the pole and QR is the shadow of the tower. (ST = 6 m, TR = 4 m, QR = 28 m)"
   },
   {
    "type": "text",
-   "text": "Δ PQR तथा Δ STR में, ∠PQR = ∠STR (प्रत्येक 90°), ∠R = ∠R (उभयनिष्ठ) ; A.A समरूपता कसौटी से ΔPQR ~ ΔSTR"
+   "text": "In ΔPQR and ΔSTR, ∠PQR = ∠STR (Each 90°), ∠R = ∠R (Common); By AA similarity criterion, ΔPQR ~ ΔSTR"
   },
   {
    "type": "text",
-   "text": "∴ PQ/ST = QR/TR (समरूप त्रिभुज के संगत भुजाएँ समानुपाती होती हैं ) ⇒ PQ/6 = 28/4 ⇒ 4 PQ = 6 × 28 ⇒ PQ = (6 × 28)/4 = 42 m"
+   "text": "∴ PQ/ST = QR/TR (Corresponding sides of similar triangles are proportional) ⇒ PQ/6 = 28/4 ⇒ 4 PQ = 6 × 28 ⇒ PQ = (6 × 28)/4 = 42 m"
   },
   {
    "type": "text",
-   "text": "अतः मीनार की ऊँचाई = 42 m"
+   "text": "Therefore, height of the tower = 42 m"
   },
   {
    "type": "text",
-   "text": "Q16. AD और PM त्रिभुजों ABC और PQR की क्रमशः माध्यिकाएं हैं, जबकि ΔABC ~ ΔPQR है | सिद्ध कीजिए कि AB/PQ = AD/PM है |"
+   "text": "Q16. If AD and PM are medians of triangles ABC and PQR, respectively where ΔABC ~ ΔPQR, prove that AB/PQ = AD/PM."
   },
   {
    "type": "text",
-   "text": "हल: दिया है : AD और PM त्रिभुजों ABC और PQR की क्रमशः माध्यिकाएं हैं, जबकि ΔABC ~ ΔPQR दिया है | सिद्ध करना है : AB/PQ = AD/PM"
+   "text": "Solution: Given: AD and PM are medians of triangles ABC and PQR respectively, where ΔABC ~ ΔPQR is given. To prove: AB/PQ = AD/PM"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔABC ~ ΔPQR दिया है | ∴ AB/PQ = BC/QR (समरूप त्रिभुज के संगत भुजाएँ समानुपाती होती हैं ) ⇒ AB/PQ = (½ BC)/(½ QR) ⇒ AB/PQ = BD/QM ...... (1) और ∠B = ∠Q ...... (2) (समरूप त्रिभुज के संगत कोण)",
+   "term": "Proof",
+   "text": "ΔABC ~ ΔPQR is given. ∴ AB/PQ = BC/QR (Corresponding sides of similar triangles are proportional) ⇒ AB/PQ = (½ BC)/(½ QR) ⇒ AB/PQ = BD/QM . (1) and ∠B = ∠Q . (2) (Corresponding angles of similar triangles)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ΔABD तथा ΔPQM में, AB/PQ = BD/QM ...... (1) से, ∠B = ∠Q ...... (2) से ; SAS समरूपता कसौटी से ΔABD ~ ΔPQM ∴ AB/PQ = AD/PM Proved"
+   "text": "In ΔABD and ΔPQM, AB/PQ = BD/QM . from (1), ∠B = ∠Q . from (2); By SAS similarity criterion, ΔABD ~ ΔPQM ∴ AB/PQ = AD/PM. Proved"
   },
   {
    "type": "text",
-   "text": "प्रश्नावली 6.4"
+   "text": "Exercise 6.4"
   },
   {
    "type": "text",
-   "text": "Q1. मान लीजिए ΔABC ~ 20६7 और इनके क्षेत्रफल क्रमशः 64cm² और 121 cm² हैं | यदि EF = 15.4 cm² हो, तो BC ज्ञात कीजिए |"
+   "text": "Q1. Let ΔABC ~ ΔDEF and their areas be, respectively, 64 cm² and 121 cm². If EF = 15.4 cm, find BC."
   },
   {
    "type": "text",
-   "text": "Q2. एक समलंब ABCD जिसमें AB || DC हैं, के विकर्ण परस्पर बिन्दु O पर प्रतिच्छेद करते हैं | यदि AB = 2 CD हो तो ΔAOB और ΔCOD के क्षेत्रफलों का अनुपात ज्ञात कीजिए |"
+   "text": "Q2. Diagonals of a trapezium ABCD with AB || DC intersect each other at the point O. If AB = 2 CD, find the ratio of the areas of triangles AOB and COD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समलंब है जिसमें AB || DC हैं,",
+   "term": "Given",
+   "text": "ABCD is a trapezium in which AB || DC,",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "के विकर्ण परस्पर बिन्दु O पर प्रतिच्छेद करते हैं | और AB = 2 CD है |"
+   "text": "whose diagonals intersect each other at point O, and AB = 2 CD."
   },
   {
    "type": "text",
-   "text": "AB = 2 CD (दिया है )"
+   "text": "AB = 2 CD (Given)"
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.44 में एक ही आधार BC पर दो त्रिभुज ABC और DBC बने हुए हैं | यदि AD,BC कोप O पर प्रतिच्छेद करे, तो दर्शाइए की ar(ABC) /ar(DBC) AO/DO है |"
+   "text": "Q3. In Fig. 6.44, ABC and DBC are two triangles on the same base BC. If AD intersects BC at O, show that ar(ABC)/ar(DBC) = AO/DO."
   },
   {
    "type": "text",
-   "text": "04.यदि दो समरूप तत्रिभुजों के क्षेत्रफल बराबर हों तो सिद्ध कीजिए कि वे त्रिभुज सर्वान्गसम होते हैं|"
+   "text": "Q4. If the areas of two similar triangles are equal, prove that they are congruent."
   },
   {
    "type": "text",
-   "text": "Q5. एक त्रिभुज ABC की भुजाओं AB,BC और CA के मध्य - बिन्दु क्रमशः D, E और F हैं | त्रिभुज DEF और त्रिभुज ABC के क्षेत्रफलों का अनुपात ज्ञात कीजिए|"
+   "text": "Q5. D, E and F are respectively the mid-points of sides AB, BC and CA of ΔABC. Find the ratio of the areas of ΔDEF and ΔABC."
   },
   {
    "type": "text",
-   "text": "Q6. सिद्ध कीजिए कि दो समरूप त्रिभुजों के क्षेत्रफलों का अनुपात इनकी संगत माध्यिकाओं के अनुपात का वर्ग होता है |"
+   "text": "Q6. Prove that the ratio of the areas of two similar triangles is equal to the square of the ratio of their corresponding medians."
   },
   {
    "type": "text",
-   "text": "Q7. सिद्ध कीजिए कि दो एक वर्ग की किसी भुजा पर बनाए गए समबाहु त्रिभुज का क्षेत्रफल उसी वर्ग के एक विकर्ण पर बनाए गए समबाहु त्रिभुज के क्षेत्रफल का आधा होता है |"
+   "text": "Q7. Prove that the area of an equilateral triangle described on one side of a square is equal to half the area of the equilateral triangle described on one of its diagonals."
   },
   {
    "type": "text",
-   "text": "Q8. ABC और BDE दो समबाहु त्रिभुज इस प्रकार हैं कोई भुजद BC का मध्य - बिन्दु है | त्रिभुजों ABC"
+   "text": "Q8. ABC and BDE are two equilateral triangles such that D is the mid-point of BC. Ratio of the areas of triangles ABC"
   },
   {
    "type": "heading",
-   "text": "और BDE के क्षेत्रफलों का अनुपात है",
+   "text": "and BDE is",
    "color": "purple"
   },
   {
@@ -923,7 +923,7 @@
   },
   {
    "type": "text",
-   "text": "Q9. दो समरूप त्रिभुजों की भुजाएँ 4:9 के अनुपात में हैं | इन त्रिभुजों के क्षेत्रफलों का अनुपात है:"
+   "text": "Q9. Sides of two similar triangles are in the ratio 4 : 9. Areas of these triangles are in the ratio:"
   },
   {
    "type": "list",
@@ -934,11 +934,11 @@
   },
   {
    "type": "text",
-   "text": "प्रश्नावली 6.5"
+   "text": "Exercise 6.5"
   },
   {
    "type": "text",
-   "text": "Q1. कुछ त्रिभजों की भुजाएँ नीचे दी गई हैं। निर्धरित कीजिए कि इनमें से कौन-कौन से त्रिभज समकोण त्रिभज हैं। इस स्थिति में कर्ण की लंबाई भी लिखिए।"
+   "text": "Q1. Sides of triangles are given below. Determine which of them are right triangles. In case of a right triangle, write the length of its hypotenuse."
   },
   {
    "type": "list",
@@ -950,7 +950,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -961,7 +961,7 @@
   },
   {
    "type": "text",
-   "text": "कर्ण* = लंब² + आधार²"
+   "text": "Hypotenuse² = Perpendicular² + Base²"
   },
   {
    "type": "text",
@@ -973,16 +973,16 @@
   },
   {
    "type": "text",
-   "text": "625 = 625 चूँकि वायां पक्ष और दायां पक्ष बराबर है |"
+   "text": "625 = 625. Since LHS and RHS are equal,"
   },
   {
    "type": "text",
-   "text": "इसलिए ये भुजाएँ समकोण त्रिभुज की है |"
+   "text": "therefore these sides are of a right triangle."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "कर्ण = 25 cm (सबसे बड़ी भुजा कर्ण होती है )",
+   "term": "Therefore,",
+   "text": "Hypotenuse = 25 cm (The longest side is the hypotenuse)",
    "color": "red"
   },
   {
@@ -994,11 +994,11 @@
   },
   {
    "type": "text",
-   "text": "हल: निम्न मानों को पाइथागोरस प्रमेय में रखने पर"
+   "text": "Solution: Substituting the following values in Pythagoras Theorem"
   },
   {
    "type": "text",
-   "text": "कर्ण* = लंब² + आधार²"
+   "text": "Hypotenuse² = Perpendicular² + Base²"
   },
   {
    "type": "text",
@@ -1010,11 +1010,11 @@
   },
   {
    "type": "text",
-   "text": "64 = 45 चूँकि वायां पक्ष और दायां पक्ष बराबर नहीं है |"
+   "text": "64 = 45. Since LHS and RHS are not equal,"
   },
   {
    "type": "text",
-   "text": "इसलिए ये भुजाएँ समकोण त्रिभुज की नहीं है |"
+   "text": "therefore these sides are not of a right triangle."
   },
   {
    "type": "list",
@@ -1025,11 +1025,11 @@
   },
   {
    "type": "text",
-   "text": "हल: निम्न मानों को पाइथागोरस प्रमेय में रखने पर"
+   "text": "Solution: Substituting the following values in Pythagoras Theorem"
   },
   {
    "type": "text",
-   "text": "कर्ण? = लंब² + आधार²"
+   "text": "Hypotenuse² = Perpendicular² + Base²"
   },
   {
    "type": "text",
@@ -1041,11 +1041,11 @@
   },
   {
    "type": "text",
-   "text": "10000 = 8900 चूँकि वायां पक्ष और दायां पक्ष बराबर नहीं है |"
+   "text": "10000 = 8900. Since LHS and RHS are not equal,"
   },
   {
    "type": "text",
-   "text": "इसलिए ये भुजाएँ समकोण त्रिभुज की नहीं है |"
+   "text": "therefore these sides are not of a right triangle."
   },
   {
    "type": "list",
@@ -1056,11 +1056,11 @@
   },
   {
    "type": "text",
-   "text": "हल: निम्न मानों को पाइथागोरस प्रमेय में रखने पर"
+   "text": "Solution: Substituting the following values in Pythagoras Theorem"
   },
   {
    "type": "text",
-   "text": "कर्ण? = लंब² + आधार²"
+   "text": "Hypotenuse² = Perpendicular² + Base²"
   },
   {
    "type": "text",
@@ -1072,55 +1072,55 @@
   },
   {
    "type": "text",
-   "text": "169 = 169 चूँकि वायां पक्ष और दायां पक्ष बराबर है |"
+   "text": "169 = 169. Since LHS and RHS are equal,"
   },
   {
    "type": "text",
-   "text": "इसलिए ये भुजाएँ समकोण त्रिभुज की है |"
+   "text": "therefore these sides are of a right triangle."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "कर्ण = 13 cm (सबसे बड़ी भुजा कर्ण होती है )",
+   "term": "Therefore,",
+   "text": "Hypotenuse = 13 cm (The longest side is the hypotenuse)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. PQR एक समकोण त्रिभुज है जिसका कोण P समकोण है तथा QR पर बिंदु M इस प्रकार स्थित है कि PM। QR"
+   "text": "Q2. PQR is a triangle right angled at P and M is a point on QR such that PM ⊥ QR."
   },
   {
    "type": "text",
-   "text": "है | दर्शाइए कि PM² = QM. MR है |"
+   "text": "Show that PM² = QM.MR."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "PQR एक समकोण त्रिभुज है जिसका कोण P समकोण है तथा QR पर बिंदु M इस प्रकार स्थित है कि PM ⊥ QR है |",
+   "term": "Given",
+   "text": "PQR is a right triangle right angled at P and M is a point on QR such that PM ⊥ QR.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "PM² = QM. MR",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "PM ⊥ QR दिया है |",
+   "term": "Proof",
+   "text": "PM ⊥ QR is given.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इसलिए प्रमेय 6.7 से ΔPMQ ~ ΔPRQ...... (1) इसीप्रकार, ΔPMR ~ ΔPRQ...... (1) समीकरण (1) तथा (2) से ΔPMQ ~ ΔPMR"
+   "text": "Therefore, by Theorem 6.7, ΔPMQ ~ ΔPRQ. (1) Similarly, ΔPMR ~ ΔPRQ. (1) From equations (1) and (2), ΔPMQ ~ ΔPMR"
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.53 में ABD एक समकोण त्रिभुज है | जिसका कोण A समकोण है तथा AC। BD है | दर्शाइए कि"
+   "text": "Q3. In Fig. 6.53, ABD is a triangle right angled at A and AC ⊥ BD. Show that"
   },
   {
    "type": "list",
@@ -1133,17 +1133,17 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABD एक समकोण त्रिभुज है | जिसका कोण A समकोण है तथा AC ⊥ BD है |",
+   "term": "Given",
+   "text": "ABD is a right triangle right angled at A and AC ⊥ BD.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
@@ -1157,47 +1157,47 @@
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "(i) ABD एक समकोण त्रिभुज है और AC ⊥ BD दिया है |",
+   "term": "Proof",
+   "text": "(i) ABD is a right triangle and AC ⊥ BD is given.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "ΔABC ~ ΔABD...... प्रमेय 6.7"
+   "text": "ΔABC ~ ΔABD. Theorem 6.7"
   },
   {
    "type": "text",
-   "text": "Q4. ABC एक समदविबाहु त्रिभुज है जिसका कोण C समकोण है | सिद्ध कीजिए कि AB² = 2AC² है |"
+   "text": "Q4. ABC is an isosceles triangle right angled at C. Prove that AB² = 2AC²."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक समदविबाहु त्रिभुज है जिसका कोण C समकोण है |",
+   "term": "Given",
+   "text": "ABC is an isosceles triangle right angled at C.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "AB² = 2AC²",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ABC एक समदविबाहु त्रिभुज है |",
+   "term": "Proof",
+   "text": "ABC is an isosceles triangle.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "AC = BC.......... (i) और ABC एक समकोण त्रिभुज है |"
+   "text": "AC = BC. (i) and ABC is a right triangle."
   },
   {
    "type": "text",
-   "text": "पाइथागोरस प्रमेय से"
+   "text": "By Pythagoras Theorem"
   },
   {
    "type": "text",
@@ -1205,67 +1205,67 @@
   },
   {
    "type": "text",
-   "text": "अथवा AB² = AC² + AC² (समी० 1 से)"
+   "text": "or AB² = AC² + AC² (From Eq. 1)"
   },
   {
    "type": "text",
-   "text": "अथवा AB² = 2AC² Proved"
+   "text": "or AB² = 2AC². Proved"
   },
   {
    "type": "text",
-   "text": "Q5. ABC एक समदविबाह |... त्रिभज है जिसमें AC = BC है | यदि AB² = 2AC² है, तो सिद्ध कीजिए कि ABC एक समकोण त्रिभुज है |"
+   "text": "Q5. ABC is an isosceles triangle with AC = BC. If AB² = 2AC², prove that ABC is a right triangle."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक समदविबाहु त्रिभुज है",
+   "term": "Given",
+   "text": "ABC is an isosceles triangle",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जिसमें AC = BC है और AB² = 2AC² है"
+   "text": "in which AC = BC and AB² = 2AC²"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "ABC एक समकोण त्रिभुज है |",
+   "term": "To prove",
+   "text": "ABC is a right triangle.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "AC = BC....(1) दिया है",
+   "term": "Proof",
+   "text": "AC = BC.(1) is given",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "और AB² = 2AC²......... (दिया है)"
+   "text": "and AB² = 2AC². (Given)"
   },
   {
    "type": "text",
-   "text": "अथवा AB² = AC² + AC²"
+   "text": "or AB² = AC² + AC²"
   },
   {
    "type": "text",
-   "text": "अथवा AB² = BC² + AC² ( समी० 1 से )"
+   "text": "or AB² = BC² + AC² (From Eq. 1)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "पाइथागोरस प्रमेय के विलोम (प्रमेय 6.9) से ABC एक समकोण त्रिभुज है | Proved",
+   "term": "Therefore,",
+   "text": "By the converse of Pythagoras Theorem (Theorem 6.9), ABC is a right triangle. Proved",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q6. एक समबाहु त्रिभुज ABC की भुजा 2a है। उसके प्रत्येक शीर्षलंब की लंबाई ज्ञात कीजिए।"
+   "text": "Q6. ABC is an equilateral triangle of side 2a. Find each of its altitudes."
   },
   {
    "type": "text",
-   "text": "हल: समबाहु त्रिभुज ABC की भुजा 2a है |"
+   "text": "Solution: Side of the equilateral triangle ABC is 2a."
   },
   {
    "type": "text",
@@ -1273,14 +1273,14 @@
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "AD ⊥ BC डाला |",
+   "term": "Construction",
+   "text": "Drawn AD ⊥ BC.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "समकोण त्रिभुज ACD में पाइथागोरस प्रमेय से,",
+   "term": "Therefore,",
+   "text": "In right triangle ACD, by Pythagoras Theorem,",
    "color": "blue"
   },
   {
@@ -1305,33 +1305,33 @@
   },
   {
    "type": "text",
-   "text": "Q7. सिद्ध कीजिए कि एक समचतुर्भुज की भुजाओं के वर्गों का योग उसके विकर्णों के वर्गों के योग के बराबर होता है।"
+   "text": "Q7. Prove that the sum of the squares of the sides of a rhombus is equal to the sum of the squares of its diagonals."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक समचतुर्भुज है जिसकी भुजाएँ AB, BC, CD तथा AD है | और विकर्ण AC तथा BD एक दुसरे को O पर प्रतिच्छेद करते हैं |",
+   "term": "Given",
+   "text": "ABCD is a rhombus whose sides are AB, BC, CD and AD, and diagonals AC and BD intersect each other at O.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "AB² + BC² + CD² + AD² = AC² + BD²",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "समचतुर्भुज के विकर्ण एक दुसरे को समकोण पर समद्‌विभाजित करते हैं | इसलिए, समकोण ΔAOB में पाइथागोरस प्रमेय से,",
+   "term": "Proof",
+   "text": "The diagonals of a rhombus bisect each other at right angles. Therefore, in right ΔAOB, by Pythagoras Theorem,",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "AB² = AO² + BO² …………… (1) इसीप्रकार ΔBOC, ΔCOD और ΔAOD में,"
+   "text": "AB² = AO² + BO² …………… (1) Similarly, in ΔBOC, ΔCOD and ΔAOD,"
   },
   {
    "type": "text",
@@ -1343,7 +1343,7 @@
   },
   {
    "type": "text",
-   "text": "AD² = AO² + DO² …………… (4) समी० (1) (2) (3) और (4) जोड़ने पर"
+   "text": "AD² = AO² + DO² …………… (4) Adding Eqs. (1), (2), (3) and (4)"
   },
   {
    "type": "text",
@@ -1359,11 +1359,11 @@
   },
   {
    "type": "text",
-   "text": "Q8. आकृति में ΔABC के अभ्यंतर में स्थित कोई बिंदु O है तथा 00 BC, 0६/0 और 0#. AB है |"
+   "text": "Q8. In Fig., O is a point in the interior of a triangle ABC, OD ⊥ BC, OE ⊥ AC and OF ⊥ AB."
   },
   {
    "type": "heading",
-   "text": "दर्शाइए कि",
+   "text": "Show that",
    "color": "green"
   },
   {
@@ -1376,17 +1376,17 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ΔABC के अभ्यंतर मैं स्थित कोई बिंदु O है तथा OD⊥ BC, OE⊥AC और OF⊥ AB है |",
+   "term": "Given",
+   "text": "O is a point in the interior of ΔABC and OD ⊥ BC, OE ⊥ AC and OF ⊥ AB.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "blue"
   },
   {
@@ -1399,24 +1399,24 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "समकोण Δ AOF में, पाइथागोरस प्रमेय से"
+   "text": "In right ΔAOF, by Pythagoras Theorem"
   },
   {
    "type": "text",
-   "text": "OA² = AF² + OF²......................... (I) समकोण Δ BOD में, पाइथागोरस प्रमेय से"
+   "text": "OA² = AF² + OF². (I) In right ΔBOD, by Pythagoras Theorem"
   },
   {
    "type": "text",
-   "text": "OB² = BD² + OD²......................... (II) समकोण Δ COE मैं, पाइथागोरस प्रमेय से"
+   "text": "OB² = BD² + OD². (II) In right ΔCOE, by Pythagoras Theorem"
   },
   {
    "type": "text",
-   "text": "OC² = CE² + OE²......................... (III) समीकरण (I), (II) तथा (III) को जोड़ने पर"
+   "text": "OC² = CE² + OE². (III) Adding equations (I), (II) and (III)"
   },
   {
    "type": "text",
@@ -1425,7 +1425,7 @@
   {
    "type": "def",
    "term": "OA² + OB² + OC²",
-   "text": "OD² – OE² – OF² = AF² + BD² + CE² Proved I अब, पुन:",
+   "text": "OD² – OE² – OF² = AF² + BD² + CE² Proved I Now, again:",
    "color": "orange"
   },
   {
@@ -1436,19 +1436,19 @@
   },
   {
    "type": "def",
-   "term": "या AF² + BD² + CE² = OA² + OB² + OC²",
+   "term": "or AF² + BD² + CE² = OA² + OB² + OC²",
    "text": "OD² – OE² – OF²",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "या AF² + BD² + CE² = (OA²",
+   "term": "or AF² + BD² + CE² = (OA²",
    "text": "OE² ) + (OB² – OF² ) + (OC² – OD²)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "या AF² + BD² + CE² = AE² + CD² + BF² पाइथागोरस प्रमेय से"
+   "text": "or AF² + BD² + CE² = AE² + CD² + BF² by Pythagoras Theorem"
   },
   {
    "type": "text",
@@ -1468,56 +1468,56 @@
   },
   {
    "type": "text",
-   "text": "Q13. किसी त्रिभुज ABC जिसका कोण C समकोण है, की भुजाओं CA और CB पर क्रमश: बिंदु D औए E स्थित है |"
+   "text": "Q13. D and E are points on the sides CA and CB respectively of a triangle ABC right angled at C."
   },
   {
    "type": "text",
-   "text": "सिद्ध कीजिए कि AE² + BD² = AB² + DE² है |"
+   "text": "Prove that AE² + BD² = AB² + DE²."
   },
   {
    "type": "text",
-   "text": "Q14. ही त्रिभुज ABC के शीर्ष A से BC पर डाला गया लंब BC को बिंदु D पर इस प्रकार प्रतिच्छेद करता है कि DB = 3CD है |"
+   "text": "Q14. The perpendicular from A on side BC of a ΔABC intersects BC at D such that DB = 3CD."
   },
   {
    "type": "def",
-   "term": "सिद्ध कीजिए कि",
-   "text": "2AB² = 2AC² + BC² है |",
+   "term": "Prove that",
+   "text": "2AB² = 2AC² + BC².",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल: दिया है : ABC एक त्रिभुज है | जिसमें AD ⊥ BC है तथा DB = 3CD है | सिद्ध करना है : 2AB² = 2AC² + BC²"
+   "text": "Solution: Given: ABC is a triangle in which AD ⊥ BC and DB = 3CD. To prove: 2AB² = 2AC² + BC²"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "CD = BC - BD = BC - 3CD ⇒ 4CD = BC ⇒ CD = BC/4 ...... (I) ; DB = 3CD ⇒ DB = 3BC/4 ...... (II)",
+   "term": "Proof",
+   "text": "CD = BC - BD = BC - 3CD ⇒ 4CD = BC ⇒ CD = BC/4 . (I) ; DB = 3CD ⇒ DB = 3BC/4 . (II)",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "समकोण Δ ACD में, पाइथागोरस प्रमेय से",
-   "text": "AC² = AD² + CD² या AD² = AC² - CD² ...... (III)",
+   "term": "In right ΔACD, by Pythagoras Theorem",
+   "text": "AC² = AD² + CD² or AD² = AC² - CD² . (III)",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "समकोण Δ ABD में, पाइथागोरस प्रमेय से",
+   "term": "In right ΔABD, by Pythagoras Theorem",
    "text": "AB² = AD² + BD² = AC² - CD² + BD² = AC² - (BC/4)² + (3BC/4)² = AC² - BC²/16 + 9BC²/16 = AC² + 8BC²/16 = AC² + BC²/2 ⇒ 2AB² = 2AC² + BC² Proved",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q15. किसी समबाहु त्रिभुज ABC की भुजा BC पर एक बिंदु D तक इस प्रकार स्थित है कि BD = ⅓ BC है | सिद्ध कीजिए कि 9AD² = 7AB² है |"
+   "text": "Q15. In an equilateral triangle ABC, D is a point on side BC such that BD = ⅓ BC. Prove that 9AD² = 7AB²."
   },
   {
    "type": "text",
-   "text": "हल: दिया है : ABC एक समबाहु त्रिभुज है | जिसमें BD = ⅓ BC है | सिद्ध करना है : 9AD² = 7AB² | रचना : AN ⊥ BC खिंचा |"
+   "text": "Solution: Given: ABC is an equilateral triangle in which BD = ⅓ BC. To prove: 9AD² = 7AB². Construction: Drawn AN ⊥ BC."
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "BD = ⅓ BC दिया है | ...... (I) ; BN = ½ BC [ ∵ AN ⊥ BC है ..... रचना से ] ...... (II)",
+   "term": "Proof",
+   "text": "BD = ⅓ BC is given. . (I); BN = ½ BC [∵ AN ⊥ BC . by construction] . (II)",
    "color": "blue"
   },
   {
@@ -1526,32 +1526,32 @@
   },
   {
    "type": "def",
-   "term": "समकोण Δ ADN में, पाइथागोरस प्रमेय से",
-   "text": "AD² = AN² + DN² या AN² = AD² - DN² ...... (III)",
+   "term": "In right ΔADN, by Pythagoras Theorem",
+   "text": "AD² = AN² + DN² or AN² = AD² - DN² . (III)",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "समकोण Δ ABN में, पाइथागोरस प्रमेय से",
-   "text": "AB² = AN² + BN² = (AD² - DN²) + BN² समीकरण (I) से",
+   "term": "In right ΔABN, by Pythagoras Theorem",
+   "text": "AB² = AN² + BN² = (AD² - DN²) + BN² from equation (I)",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q16. किसी समबाहु त्रिभुज में, सिद्ध कीजिए कि उसकी एक भुजा के वर्ग का तिगुना उसके एक शीर्षलंब के वर्ग के चार गुने के बराबर होता है |"
+   "text": "Q16. In an equilateral triangle, prove that three times the square of one side is equal to four times the square of one of its altitudes."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 6.6",
+   "text": "Exercise 6.6",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. आकृति 6.56 में PS कोण QPR का समदविभाजक है | सिद्ध कीजिए कि QS/SR PQ/PR है|"
+   "text": "Q1. In Fig. 6.56, PS is the bisector of ∠QPR of ΔPQR. Prove that QS/SR = PQ/PR."
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 6.57 में D त्रिभुज ABC के कर्ण AC पर स्थित एक बिन्दु है तथा DM |BC और DN | AB है | सिद्ध कीजिए कि"
+   "text": "Q2. In Fig. 6.57, D is a point on hypotenuse AC of ΔABC, such that DM ⊥ BC and DN ⊥ AB. Prove that"
   },
   {
    "type": "list",
@@ -1563,23 +1563,23 @@
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 6.58 में ABC एक त्रिभुज है जिसमें angle ABC >90o हा तथा AD| CB है | सिद्ध कीजिए की"
+   "text": "Q3. In Fig. 6.58, ABC is a triangle in which ∠ABC > 90° and AD ⊥ CB produced. Prove that"
   },
   {
    "type": "text",
-   "text": "AC² = AB² + BC² + 2BC.BD है |"
+   "text": "AC² = AB² + BC² + 2BC.BD."
   },
   {
    "type": "text",
-   "text": "Q4. आकृति 6.59 में ABC एक त्रिभुज है जिसमें angle ABC <90o है तथा AD| BC है | सिद्ध कीजिए कि"
+   "text": "Q4. In Fig. 6.59, ABC is a triangle in which ∠ABC < 90° and AD ⊥ BC. Prove that"
   },
   {
    "type": "text",
-   "text": "AC² = AB² + BC² - 2 BC.BD है |"
+   "text": "AC² = AB² + BC² - 2 BC.BD."
   },
   {
    "type": "text",
-   "text": "Q5. आकृति 6.60 में AD त्रिभुज ABC की एक माध्यिका है तथा AM|BC है | सिद्ध कीजिए की"
+   "text": "Q5. In Fig. 6.60, AD is a median of a triangle ABC and AM ⊥ BC. Prove that"
   },
   {
    "type": "list",
@@ -1592,39 +1592,39 @@
   },
   {
    "type": "text",
-   "text": "06.सिद्ध कीजिए कि एक समांतर चतुर्भुज के विकार्णों के वर्गों का योग उसकी भुजाओं के वर्गों के योग के बराबर होता है |"
+   "text": "Q6. Prove that the sum of the squares of the diagonals of parallelogram is equal to the sum of the squares of its sides."
   },
   {
    "type": "text",
-   "text": "Q7. आकृति 6.61 में एक वृत्त की दो जिवाएँ AB और CD परस्पर बिन्दु प पर प्रतिच्छेद करती हैं| सिद्ध कीजिए कि"
+   "text": "Q7. In Fig. 6.61, two chords AB and CD of a circle intersect each other at the point P. Prove that"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) त्रिभुज APC ~ त्रिभुज DPB",
+    "(i) ΔAPC ~ ΔDPB",
     "(ii) AP.PB = CP.DP"
    ]
   },
   {
    "type": "text",
-   "text": "Q8. आकृति 6.62 में एक वृत्त की दो जिवाएँ AB और CD बढ़ाने पर स्पर बिन्दु P पर प्रतिच्छेद करती हैं | सिद्ध कीजिए कि"
+   "text": "Q8. In Fig. 6.62, two chords AB and CD of a circle intersect each other at the point P (when produced) outside the circle. Prove that"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) त्रिभुज PAC ~ त्रिभुज PDB",
+    "(i) ΔPAC ~ ΔPDB",
     "(ii) PA. PB = PC.PD"
    ]
   },
   {
    "type": "text",
-   "text": "Q9. आकृति 6.63 में त्रिभुज ABC की भुजा BC पर एक बिन्दु D इस प्रकार स्थित है कि BD/CD AB/AC है | सिद्ध कीजिए कि AD, कोण BAC का समद्विभाजक है |"
+   "text": "Q9. In Fig. 6.63, D is a point on side BC of ΔABC such that BD/CD = AB/AC. Prove that AD is the bisector of ∠BAC."
   },
   {
    "type": "text",
-   "text": "Q10. नाजिमा एक नदी की धारा में मछलियाँ पकड़ रही है | उसकी मछली पकड़ने वाली छड़ का सिरा पानी की सतह से 1.8 m ऊपर है तथा डोरी के निचले सिरे से लगा काँटा पानी के सतह पर इस प्रकार स्थित है कि उसकी नाजिमा से दुरी 3.6 m है और छड़ के सिरे के ठीक नीचे पानी के सतह पर स्थित बिन्दु से उसकी दुरी 2.4m है | यह मानते हुए कि उसकी डोरी (उसकी छड़ के सिरे से काँटे तक ) तनी हुई है, उसने कितनी डोरी बाहर निकाली हुई है (देखिए आकृति 6.64)? यदि वह डोरी को 5 cm /s की दर से अन्दर खींचे, तो 12 सेकंड के बाद नाजिमा की काँटे से क्षैतिज दुरी कितनी होगी?"
+   "text": "Q10. Nazima is fly fishing in a stream. The tip of her fishing rod is 1.8 m above the surface of the water and the fly at the end of the string rests on the water 3.6 m away and 2.4 m from a point directly under the tip of the rod. Assuming that her string (from the tip of her rod to the fly) is taut, how much string does she have out (see Fig. 6.64)? If she pulls in the string at the rate of 5 cm/s, what will be the horizontal distance of the fly from her after 12 seconds?"
   },
   {
    "type": "icons",
@@ -1632,19 +1632,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 6.1"
+     "label": "Exercise 6.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली6.6.2"
+     "label": "Exercise 6.2"
     },
     {
      "icon": "ic_3",
-     "label": "करते हैं तो दर्श"
+     "label": "intersect, then show"
     },
     {
      "icon": "ic_4",
-     "label": "सिद्ध करना है"
+     "label": "To prove"
     }
    ]
   }

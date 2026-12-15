@@ -1,22 +1,22 @@
 {
- "title": "पाठ 2. बहपद",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2. Polynomials",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 2.1",
+   "text": "Exercise 2.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित व्यंजकों में कौन-कौन एक चर में बहुपद हैं और कौन-कौन नहीं हैं? कारण के साथ उत्तर दीजिए:"
+   "text": "Q1. Which of the following expressions are polynomials in one variable and which are not? State reasons for your answer:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 2. बहपद",
+   "caption": "Chapter 2. Polynomials",
    "color": "green"
   },
   {
@@ -41,7 +41,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -52,7 +52,7 @@
   },
   {
    "type": "text",
-   "text": "यह एक चर में बहुपद है क्योंकि चर घात एक प्राकृत संख्या है |"
+   "text": "This is a polynomial in one variable because the exponent of the variable is a natural number."
   },
   {
    "type": "list",
@@ -63,11 +63,11 @@
   },
   {
    "type": "text",
-   "text": "यह एक चर में बहुपद है क्योंकि चर घात एक प्राकृत संख्या है |"
+   "text": "This is a polynomial in one variable because the exponent of the variable is a natural number."
   },
   {
    "type": "text",
-   "text": "(iii)3√t + t√2 यह एक चर में बहुपद नहीं है क्योंकि चर का घात एक भिन्नात्मक संख्या है कोई प्राकृत संख्या नहीं है |"
+   "text": "(iii) 3√t + t√2 This is not a polynomial in one variable because the exponent of the variable is a fractional number, not a natural number."
   },
   {
    "type": "list",
@@ -78,7 +78,7 @@
   },
   {
    "type": "text",
-   "text": "यह एक चर में बहुपद नहीं है |"
+   "text": "This is not a polynomial in one variable."
   },
   {
    "type": "list",
@@ -89,11 +89,11 @@
   },
   {
    "type": "text",
-   "text": "यह एक चर में बहुपद नहीं है | बल्कि यह तीन चर में बहुपद है |"
+   "text": "This is not a polynomial in one variable; rather, it is a polynomial in three variables."
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित में से प्रत्येक में x² का गुणांक लिखिए |"
+   "text": "Q2. Write the coefficients of x² in each of the following:"
   },
   {
    "type": "list",
@@ -107,7 +107,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -118,7 +118,7 @@
   },
   {
    "type": "text",
-   "text": "x² का गुणांक = 1"
+   "text": "Coefficient of x² = 1"
   },
   {
    "type": "list",
@@ -129,7 +129,7 @@
   },
   {
    "type": "text",
-   "text": "x2 का गुणांक = –1"
+   "text": "Coefficient of x² = –1"
   },
   {
    "type": "list",
@@ -140,7 +140,7 @@
   },
   {
    "type": "text",
-   "text": "x2 का गुणांक = π/2"
+   "text": "Coefficient of x² = π/2"
   },
   {
    "type": "list",
@@ -151,19 +151,19 @@
   },
   {
    "type": "text",
-   "text": "x2 का गुणांक = 0 [ [क्योंकि यहाँ x2 नहीं है इसलिए इसका गुणांक शून्य होगा |]"
+   "text": "Coefficient of x² = 0 [Since there is no x² term here, its coefficient is zero.]"
   },
   {
    "type": "text",
-   "text": "Q3. 35 घात के द्विपद का और 100 घात के एकपदी का एक-एक उदाहरण दीजिए |"
+   "text": "Q3. Give one example each of a binomial of degree 35, and of a monomial of degree 100."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "35 घात का एक द्विपदी"
+   "text": "A binomial of degree 35"
   },
   {
    "type": "text",
@@ -172,12 +172,12 @@
   {
    "type": "def",
    "term": "Note",
-   "text": "gud! का अर्थ दो पदों वाला व्यंजक जैसे - x + 5, 3a - 2b, 3t + 7 आदि.",
+   "text": "A binomial means an expression having two terms, such as x + 5, 3a - 2b, 3t + 7, etc.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "100 घात का एक एकपदी"
+   "text": "A monomial of degree 100"
   },
   {
    "type": "text",
@@ -186,12 +186,12 @@
   {
    "type": "def",
    "term": "Note",
-   "text": "एकपदी का अर्थ एक पद वाला व्यंजक जैसे- 3x, 5t, y, 3xy आदि.",
+   "text": "A monomial means an expression having one term, such as 3x, 5t, y, 3xy, etc.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q4. निम्नलिखित बहुपदों में से प्रत्येक के घात लिखिए:"
+   "text": "Q4. Write the degree of each of the following polynomials:"
   },
   {
    "type": "list",
@@ -205,7 +205,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -216,12 +216,12 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: बहुपद का घात = 3"
+   "text": "Answer: Degree of the polynomial = 3"
   },
   {
    "type": "def",
-   "term": "[नोट",
-   "text": "बहुत का घात ज्ञात करने के लिए सभी घातों में से सबसे बड़ी घात को चुना जाता है |]",
+   "term": "[Note",
+   "text": "To find the degree of a polynomial, the highest power among all exponents is chosen.]",
    "color": "red"
   },
   {
@@ -233,7 +233,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: बहुपद का घात = 2"
+   "text": "Answer: Degree of the polynomial = 2"
   },
   {
    "type": "list",
@@ -244,7 +244,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: बहुपद का घात = 1"
+   "text": "Answer: Degree of the polynomial = 1"
   },
   {
    "type": "list",
@@ -255,17 +255,17 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: बहुपद का घात = 0 ो ईै"
+   "text": "Answer: Degree of the polynomial = 0"
   },
   {
    "type": "def",
-   "term": "[नोट",
-   "text": "चूँकि यहाँ कोई चर नहीं है इसलिए बहुपद का घात शून्य (0) है |]",
+   "term": "[Note",
+   "text": "Since there is no variable here, the degree of the polynomial is zero (0).]",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q5. निम्नलिखित को रैखिक, द्विघात और त्रिघात बहुपद में वर्गीकृत कीजिए:"
+   "text": "Q5. Classify the following as linear, quadratic and cubic polynomials:"
   },
   {
    "type": "list",
@@ -282,7 +282,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -293,7 +293,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: द्विघात बहुपद"
+   "text": "Answer: Quadratic polynomial"
   },
   {
    "type": "list",
@@ -304,7 +304,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: त्रिघात बहुपद"
+   "text": "Answer: Cubic polynomial"
   },
   {
    "type": "list",
@@ -315,7 +315,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: द्विघात बहुपद"
+   "text": "Answer: Quadratic polynomial"
   },
   {
    "type": "list",
@@ -326,7 +326,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: रैखिक बहुपद"
+   "text": "Answer: Linear polynomial"
   },
   {
    "type": "list",
@@ -337,7 +337,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: रैखिक बहुपद"
+   "text": "Answer: Linear polynomial"
   },
   {
    "type": "list",
@@ -348,7 +348,7 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: द्विघात बहुपद"
+   "text": "Answer: Quadratic polynomial"
   },
   {
    "type": "list",
@@ -359,16 +359,16 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: त्रिघात बहुपद"
+   "text": "Answer: Cubic polynomial"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 2.2",
+   "text": "Exercise 2.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्र.1. निम्नलिखित पर बहुपद 5x – 4x² + 3 के मान ज्ञात कीजिए:"
+   "text": "Q1. Find the value of the polynomial 5x – 4x² + 3 at:"
   },
   {
    "type": "list",
@@ -379,7 +379,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -390,7 +390,7 @@
   },
   {
    "type": "text",
-   "text": "बहुपद p(x) में x = 0 रखने पर"
+   "text": "Substituting x = 0 in the polynomial p(x),"
   },
   {
    "type": "text",
@@ -406,8 +406,8 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बहुपद का मान 3 है |",
+   "term": "Therefore,",
+   "text": "The value of the polynomial is 3.",
    "color": "purple"
   },
   {
@@ -419,7 +419,7 @@
   },
   {
    "type": "text",
-   "text": "बहुपद p(x) में x = -1 रखने पर"
+   "text": "Substituting x = -1 in the polynomial p(x),"
   },
   {
    "type": "text",
@@ -439,8 +439,8 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बहुपद का मान - 6 है |",
+   "term": "Therefore,",
+   "text": "The value of the polynomial is -6.",
    "color": "green"
   },
   {
@@ -452,7 +452,7 @@
   },
   {
    "type": "text",
-   "text": "बहुपद p(x) में x = 2 रखने पर"
+   "text": "Substituting x = 2 in the polynomial p(x),"
   },
   {
    "type": "text",
@@ -468,13 +468,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बहुपद का मान - 3 है |",
+   "term": "Therefore,",
+   "text": "The value of the polynomial is -3.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित बहुपदों में से प्रत्येक के लिए p(0), p(1) और p(2) ज्ञात कीजिए |"
+   "text": "Q2. Find p(0), p(1) and p(2) for each of the following polynomials:"
   },
   {
    "type": "list",
@@ -488,7 +488,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -499,7 +499,7 @@
   },
   {
    "type": "text",
-   "text": "P(0) के लिए"
+   "text": "For P(0):"
   },
   {
    "type": "text",
@@ -507,7 +507,7 @@
   },
   {
    "type": "text",
-   "text": "=1 P(1) के P(l) लिए"
+   "text": "= 1 For P(1):"
   },
   {
    "type": "text",
@@ -519,7 +519,7 @@
   },
   {
    "type": "text",
-   "text": "= 1 P(2) के P(2) लिए"
+   "text": "= 1 For P(2):"
   },
   {
    "type": "text",
@@ -542,7 +542,7 @@
   },
   {
    "type": "text",
-   "text": "P(0) के P(0) लिए"
+   "text": "For P(0):"
   },
   {
    "type": "text",
@@ -550,7 +550,7 @@
   },
   {
    "type": "text",
-   "text": "= 2 P(1) के P(l) लिए"
+   "text": "= 2 For P(1):"
   },
   {
    "type": "text",
@@ -558,7 +558,7 @@
   },
   {
    "type": "text",
-   "text": "= 4 P(2) के P(2) लिए"
+   "text": "= 4 For P(2):"
   },
   {
    "type": "text",
@@ -581,15 +581,15 @@
   },
   {
    "type": "text",
-   "text": "P(0) के P(0) लिए"
+   "text": "For P(0):"
   },
   {
    "type": "text",
-   "text": "P(0)=(0)³ =0 P(1) के P(l) लिए"
+   "text": "P(0) = (0)³ = 0 For P(1):"
   },
   {
    "type": "text",
-   "text": "P(1)=(1)³ =1 P(2) के P(2) लिए"
+   "text": "P(1) = (1)³ = 1 For P(2):"
   },
   {
    "type": "text",
@@ -604,15 +604,15 @@
   },
   {
    "type": "text",
-   "text": "P(0) के लिए"
+   "text": "For P(0):"
   },
   {
    "type": "text",
-   "text": "P(0)= (0-1) (0+1)=(-1) (1) =-1 P(1) के लिए"
+   "text": "P(0) = (0 - 1)(0 + 1) = (-1)(1) = -1 For P(1):"
   },
   {
    "type": "text",
-   "text": "P(1)= (1-1) (1+1) =0(1) =0 P(2) के लिए"
+   "text": "P(1) = (1 - 1)(1 + 1) = 0(1) = 0 For P(2):"
   },
   {
    "type": "text",
@@ -620,11 +620,11 @@
   },
   {
    "type": "text",
-   "text": "Q3. सत्यापित कीजिए कि दिखाए गए मान निम्नलिखित स्थितियों में संगत बहुपद के शुन्यक हैं:"
+   "text": "Q3. Verify whether the following are zeroes of the polynomial, indicated against them:"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -635,8 +635,8 @@
   },
   {
    "type": "def",
-   "term": "p(x) = 0, अत",
-   "text": "दिया गया x का मान बहुपद का LIF है |",
+   "term": "p(x) = 0, therefore,",
+   "text": "The given value of x is a zero of the polynomial.",
    "color": "orange"
   },
   {
@@ -657,7 +657,7 @@
   },
   {
    "type": "text",
-   "text": "∴ x के लिए दिया गया मान P(x) का शुन्यक नहीं है |"
+   "text": "∴ The given value of x is not a zero of P(x)."
   },
   {
    "type": "list",
@@ -668,7 +668,7 @@
   },
   {
    "type": "text",
-   "text": "Q4. निम्नलिखित स्थितियों में से प्रत्येक स्थिति मेंबहुपद का शुन्यक ज्ञात कीजिए: (ii) P(x) = x – 5"
+   "text": "Q4. Find the zero of the polynomial in each of the following cases: (ii) P(x) = x – 5"
   },
   {
    "type": "list",
@@ -682,7 +682,7 @@
   },
   {
    "type": "text",
-   "text": "हल (i):"
+   "text": "Solution (i):"
   },
   {
    "type": "list",
@@ -697,11 +697,11 @@
   },
   {
    "type": "text",
-   "text": "⇒ x = - 5 बहुपद का शुन्यक - 5 हैं |"
+   "text": "⇒ x = -5 The zero of the polynomial is -5."
   },
   {
    "type": "text",
-   "text": "हल (ii):"
+   "text": "Solution (ii):"
   },
   {
    "type": "list",
@@ -716,11 +716,11 @@
   },
   {
    "type": "text",
-   "text": "⇒ x = 5 बहुपद का शुन्यक 5 है |"
+   "text": "⇒ x = 5 The zero of the polynomial is 5."
   },
   {
    "type": "text",
-   "text": "बहुपद का शुन्यक - 5/2 है |"
+   "text": "The zero of the polynomial is -5/2."
   },
   {
    "type": "list",
@@ -731,16 +731,16 @@
   },
   {
    "type": "text",
-   "text": "3x - 2 = 0 ≠ बहुपद का शुन्यक 2/3 है |"
+   "text": "3x - 2 = 0 ⇒ The zero of the polynomial is 2/3."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 2.3",
+   "text": "Exercise 2.3",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. x³ + 3x² + 3x + 1 को निम्नलिखित से भाग देने पर शेषफल ज्ञात कीजिए:"
+   "text": "Q1. Find the remainder when x³ + 3x² + 3x + 1 is divided by:"
   },
   {
    "type": "list",
@@ -755,65 +755,65 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) x³ + 3x² + 3x + 1 को x + 1 से भाग देने पर"
+   "text": "Solution: (i) On dividing x³ + 3x² + 3x + 1 by x + 1,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "भाग देने पर शेषफल 0 है | Ans.",
+   "term": "Therefore,",
+   "text": "The remainder on division is 0. Ans.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हल: (iii) x³ + 3x² + 3x + 1 को x से भाग देने पर"
+   "text": "Solution: (iii) On dividing x³ + 3x² + 3x + 1 by x,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "भाग देने पर शेषफल 1 है | Ans.",
+   "term": "Therefore,",
+   "text": "The remainder on division is 1. Ans.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "हल: (iv) x³ + 3x² + 3x + 1 को x + π से भाग देने पर",
+   "text": "Solution: (iv) On dividing x³ + 3x² + 3x + 1 by x + π,",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "अत: भाग देने पर शेषफल - π³ + 3π² - 3π + 1 है | Ans.",
+   "text": "Therefore, the remainder on division is -π³ + 3π² - 3π + 1. Ans.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हल: (v) x³ + 3x² + 3x + 1 को 5 + 2x से भाग देने पर"
+   "text": "Solution: (v) On dividing x³ + 3x² + 3x + 1 by 5 + 2x,"
   },
   {
    "type": "text",
-   "text": "Q2. x³ - ax² + 6x - a को x - a से भाग देने पर शेषफल ज्ञात कीजिए |"
+   "text": "Q2. Find the remainder when x³ - ax² + 6x - a is divided by x - a."
   },
   {
    "type": "text",
-   "text": "हल: p(x) = x³ - ax² + 6x - a और g(x) = x - a है |"
+   "text": "Solution: p(x) = x³ - ax² + 6x - a and g(x) = x - a."
   },
   {
    "type": "text",
-   "text": "g(x) = x - a का शुन्यक"
+   "text": "Zero of g(x) = x - a"
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "x - a = 0 x = a",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "शेषफल प्रमेय से p(x) को x - a से भाग देने पर शेषफल प्रमेय द्वारा शेषफल p(a) प्राप्त होगा |",
+   "term": "Therefore,",
+   "text": "By the Remainder Theorem, on dividing p(x) by x - a, the remainder obtained is p(a).",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इसलिए, p(a) = (a)³ - a(a)² + 6(a) - a"
+   "text": "Therefore, p(a) = (a)³ - a(a)² + 6(a) - a"
   },
   {
    "type": "text",
@@ -825,18 +825,18 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "शेषफल 5a है |",
+   "term": "Therefore,",
+   "text": "The remainder is 5a.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 2.4",
+   "text": "Exercise 2.4",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. बताइए कि निम्नलिखित बहुपदों में से किस बहुपद का एक गुणनखंड x + 1 है |"
+   "text": "Q1. Determine which of the following polynomials has (x + 1) a factor:"
   },
   {
    "type": "list",
@@ -850,20 +850,20 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) p(x) = x³ + x² + x + 1"
+   "text": "Solution: (i) p(x) = x³ + x² + x + 1"
   },
   {
    "type": "text",
-   "text": "माना g(x) = x + 1 = 0"
+   "text": "Let g(x) = x + 1 = 0"
   },
   {
    "type": "text",
-   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+   "text": "=> x = -1 Now, using the Factor Theorem, p(x) = 0 if x = -1 is a zero of p(x)."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) म x = -1 रखने पर p(x) = x³ + x² + x + 1 p(-1) = (-1)³ + (-1)² + (-1) + 1",
+   "term": "Therefore,",
+   "text": "Substituting x = -1 in p(x), p(x) = x³ + x² + x + 1, p(-1) = (-1)³ + (-1)² + (-1) + 1",
    "color": "blue"
   },
   {
@@ -876,24 +876,24 @@
   },
   {
    "type": "text",
-   "text": "चूँकि p(-1) = 0 इसलिए -1 p(x) का शुन्यक है और x + 1 p(x) का एक गुणनखंड है |"
+   "text": "Since p(-1) = 0, therefore -1 is a zero of p(x) and x + 1 is a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "हल: (ii) p(x) = x⁴ + x³ + x² + x + 1"
+   "text": "Solution: (ii) p(x) = x⁴ + x³ + x² + x + 1"
   },
   {
    "type": "text",
-   "text": "माना g(x) = x + 1 = 0"
+   "text": "Let g(x) = x + 1 = 0"
   },
   {
    "type": "text",
-   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+   "text": "=> x = -1 Now, using the Factor Theorem, p(x) = 0 if x = -1 is a zero of p(x)."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) म x = -1 रखने पर p(x) = x⁴ + x³ + x² + x + 1 p(-1) = (-1)⁴ + (-1)³ + (-1)² + (-1) + 1",
+   "term": "Therefore,",
+   "text": "Substituting x = -1 in p(x), p(x) = x⁴ + x³ + x² + x + 1, p(-1) = (-1)⁴ + (-1)³ + (-1)² + (-1) + 1",
    "color": "purple"
   },
   {
@@ -906,24 +906,24 @@
   },
   {
    "type": "text",
-   "text": "चूँकि p(-1) = 1 इसलिए -1 p(x) का शुन्यक नहीं है इसलिए गुणनखंड प्रमेय से x + 1 p(x) का एक गुणनखंड नहीं है |"
+   "text": "Since p(-1) = 1, therefore -1 is not a zero of p(x); hence, by the Factor Theorem, x + 1 is not a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "हल: (iii) p(x) = x⁴ + 3x³ + 3x² + x + 1"
+   "text": "Solution: (iii) p(x) = x⁴ + 3x³ + 3x² + x + 1"
   },
   {
    "type": "text",
-   "text": "माना g(x) = x + 1 = 0"
+   "text": "Let g(x) = x + 1 = 0"
   },
   {
    "type": "text",
-   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+   "text": "=> x = -1 Now, using the Factor Theorem, p(x) = 0 if x = -1 is a zero of p(x)."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) म x = -1 रखने पर p(x) = x⁴ + 3x³ + 3x² + x + 1 p(-1) = (-1)⁴ + 3(-1)³ + 3(-1)² + (-1) + 1",
+   "term": "Therefore,",
+   "text": "Substituting x = -1 in p(x), p(x) = x⁴ + 3x³ + 3x² + x + 1, p(-1) = (-1)⁴ + 3(-1)³ + 3(-1)² + (-1) + 1",
    "color": "green"
   },
   {
@@ -936,29 +936,29 @@
   },
   {
    "type": "text",
-   "text": "चूँकि p(-1) = 1 इसलिए -1 p(x) का शुन्यक नहीं है अत: गुणनखंड THT से x + 1 p(x) का एक गुणनखंड नहीं है |"
+   "text": "Since p(-1) = 1, therefore -1 is not a zero of p(x); hence, by the Factor Theorem, x + 1 is not a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "माना g(x) = x + 1 = 0"
+   "text": "Let g(x) = x + 1 = 0"
   },
   {
    "type": "text",
-   "text": "=> x = - 1 अब गुणनखण्ड प्रमेय के प्रयोग से p(x) = 0 यदि x = -1 p(x) का शुन्यक है |"
+   "text": "=> x = -1 Now, using the Factor Theorem, p(x) = 0 if x = -1 is a zero of p(x)."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) म x = -1 रखने पर इसलिए -1 p(x) का शुन्यक नहीं है अत: गुणनखंड प्रमेय से x + 1 p(x) का एक गुणनखंड नहीं है |",
+   "term": "Therefore,",
+   "text": "Substituting x = -1 in p(x), therefore -1 is not a zero of p(x); hence, by the Factor Theorem, x + 1 is not a factor of p(x).",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q2. गुणनखंड प्रमेय लागु करके बताइए कि निम्नलिखित स्थितियों में से प्रत्येक स्थिति में g(x), p(x) का एक"
+   "text": "Q2. Use the Factor Theorem to determine whether in each of the following cases g(x) is a"
   },
   {
    "type": "heading",
-   "text": "गुणनखंड है या नहीं",
+   "text": "factor of p(x) or not:",
    "color": "purple"
   },
   {
@@ -972,25 +972,25 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) p(x) = 2x³ + x² – 2x – 1, g(x) = x + 1 g(x) का शुन्यक => x + 1 = 0"
+   "text": "Solution: (i) p(x) = 2x³ + x² – 2x – 1, g(x) = x + 1 Zero of g(x) => x + 1 = 0"
   },
   {
    "type": "text",
-   "text": "अत: x = - 1"
+   "text": "Therefore, x = -1"
   },
   {
    "type": "text",
-   "text": "गुणनखंड प्रमेय लागु करने पर यदि p(-1) = 0, तो गुणनखंड है अथवा नहीं |"
+   "text": "On applying the Factor Theorem, if p(-1) = 0, then it is a factor, otherwise not."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) = 2x³ + x² – 2x – 1 fear है |",
+   "term": "Therefore,",
+   "text": "Given, p(x) = 2x³ + x² – 2x – 1.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अब, p(-1) = 2(-1)³ + (-1)² – 2(-1) – 1"
+   "text": "Now, p(-1) = 2(-1)³ + (-1)² – 2(-1) – 1"
   },
   {
    "type": "text",
@@ -1006,29 +1006,29 @@
   },
   {
    "type": "text",
-   "text": "चूँकि p(-1) = 0 है इसलिए -1 p(x) का एक शुन्यक है अत: गुणनखंड प्रमेय से x + 1 p(x) का एक गुणनखंड है |"
+   "text": "Since p(-1) = 0, therefore -1 is a zero of p(x); hence, by the Factor Theorem, x + 1 is a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "हल: (ii) p(x) = x³ + 3x² + 3x + 1, g(x) = x + 2 g(x) का शुन्यक => x + 2 = 0"
+   "text": "Solution: (ii) p(x) = x³ + 3x² + 3x + 1, g(x) = x + 2 Zero of g(x) => x + 2 = 0"
   },
   {
    "type": "text",
-   "text": "अत: x = - 2"
+   "text": "Therefore, x = -2"
   },
   {
    "type": "text",
-   "text": "गुणनखंड प्रमेय लागु करने पर यदि p(-2) = 0, तो गुणनखंड है अथवा नहीं |"
+   "text": "On applying the Factor Theorem, if p(-2) = 0, then it is a factor, otherwise not."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) = x³ + 3x² + 3x + 1 दिया है |",
+   "term": "Therefore,",
+   "text": "Given, p(x) = x³ + 3x² + 3x + 1.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अब, p(-2) = (-2)³ + 3(-2)² + 3(-2) + 1"
+   "text": "Now, p(-2) = (-2)³ + 3(-2)² + 3(-2) + 1"
   },
   {
    "type": "text",
@@ -1044,29 +1044,29 @@
   },
   {
    "type": "text",
-   "text": "चूँकि p(-2) = - 1 है इसलिए -2 p(x) का एक शुन्यक नहीं है अत: गुणनखंड प्रमेय से x + 2 p(x) का एक गुणनखंड भी नहीं है |"
+   "text": "Since p(-2) = -1, therefore -2 is not a zero of p(x); hence, by the Factor Theorem, x + 2 is also not a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "हल: (iii) p(x) = x³ – 4x² + x + 6, g(x) = x – 3 g(x) का शुन्यक => x - 3 = 0"
+   "text": "Solution: (iii) p(x) = x³ – 4x² + x + 6, g(x) = x – 3 Zero of g(x) => x - 3 = 0"
   },
   {
    "type": "text",
-   "text": "अत: x = 3"
+   "text": "Therefore, x = 3"
   },
   {
    "type": "text",
-   "text": "गुणनखंड प्रमेय लागु करने पर यदि p(3) = 0, तो गुणनखंड है अथवा नहीं |"
+   "text": "On applying the Factor Theorem, if p(3) = 0, then it is a factor, otherwise not."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(x) = x³ – 4x² + x + 6 दिया है |",
+   "term": "Therefore,",
+   "text": "Given, p(x) = x³ – 4x² + x + 6.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अब, p(3) = (3)³ - 4(3)² + 3 + 6"
+   "text": "Now, p(3) = (3)³ - 4(3)² + 3 + 6"
   },
   {
    "type": "text",
@@ -1082,15 +1082,15 @@
   },
   {
    "type": "text",
-   "text": "चूँकि p(3) = 0 है इसलिए 3 p(x) का एक शुन्यक है अत: गुणनखंड प्रमेय से x - 3 p(x) का एक गुणनखंड है |"
+   "text": "Since p(3) = 0, therefore 3 is a zero of p(x); hence, by the Factor Theorem, x - 3 is a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "Q3. k का मान ज्ञात कीजिए जबकि निम्नलिखित स्थितियों में से प्रत्येक स्थिति में (x - 1), p(x) का एक गुणनखंड"
+   "text": "Q3. Find the value of k, if (x - 1) is a factor of p(x) in each of the following"
   },
   {
    "type": "heading",
-   "text": "हो",
+   "text": "cases:",
    "color": "red"
   },
   {
@@ -1105,25 +1105,25 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) p(x) = x² + x + k x - 1 p(x) का एक गुणनखंड है |"
+   "text": "Solution: (i) p(x) = x² + x + k, x - 1 is a factor of p(x)."
   },
   {
    "type": "text",
-   "text": "इसलिए x - 1 = 0 => x = 1"
+   "text": "Therefore, x - 1 = 0 => x = 1"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "1 p(x) का शुन्यक है |",
+   "term": "Therefore,",
+   "text": "1 is a zero of p(x).",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इसलिए p(1) = 0"
+   "text": "Therefore, p(1) = 0"
   },
   {
    "type": "text",
-   "text": "अब p(x) = x² + x + k = 0 p(1) = (1)² + (1) + k = 0"
+   "text": "Now, p(x) = x² + x + k = 0, p(1) = (1)² + (1) + k = 0"
   },
   {
    "type": "text",
@@ -1135,25 +1135,25 @@
   },
   {
    "type": "text",
-   "text": "हल: (ii) p(x) = 2x² + kx + √2 चूँकि x - 1 p(x) का एक गुणनखंड है |"
+   "text": "Solution: (ii) p(x) = 2x² + kx + √2 Since x - 1 is a factor of p(x),"
   },
   {
    "type": "text",
-   "text": "इसलिए x - 1 = 0 => x = 1"
+   "text": "Therefore, x - 1 = 0 => x = 1"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "1 p(x) का शुन्यक है |",
+   "term": "Therefore,",
+   "text": "1 is a zero of p(x).",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इसलिए p(1) = 0"
+   "text": "Therefore, p(1) = 0"
   },
   {
    "type": "text",
-   "text": "अब p(x) = 2x² + kx + √2 = 0 p(1) = 2(1)² + k(1) + √2 = 0"
+   "text": "Now, p(x) = 2x² + kx + √2 = 0, p(1) = 2(1)² + k(1) + √2 = 0"
   },
   {
    "type": "text",
@@ -1161,49 +1161,49 @@
   },
   {
    "type": "text",
-   "text": "हल: (iii) p(x) = kx² – √2x + 1 चूँकि x - 1 p(x) का एक गुणनखंड है |"
+   "text": "Solution: (iii) p(x) = kx² – √2x + 1 Since x - 1 is a factor of p(x),"
   },
   {
    "type": "text",
-   "text": "इसलिए x - 1 = 0 => x = 1"
+   "text": "Therefore, x - 1 = 0 => x = 1"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "1 p(x) का शुन्यक है |",
+   "term": "Therefore,",
+   "text": "1 is a zero of p(x).",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इसलिए p(1) = 0"
+   "text": "Therefore, p(1) = 0"
   },
   {
    "type": "def",
-   "term": "अब p(x) = kx²",
+   "term": "Now, p(x) = kx²",
    "text": "√2x + 1 = 0 p(1) = k(1)² - √2(1) + 1 = 0 k - √2 + 1 = 0 k = √2 - 1",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हल: (iv) p(x) = kx² – 3x + k चूँकि x - 1 p(x) का एक गुणनखंड है |"
+   "text": "Solution: (iv) p(x) = kx² – 3x + k Since x - 1 is a factor of p(x),"
   },
   {
    "type": "text",
-   "text": "इसलिए x - 1 = 0 => x = 1"
+   "text": "Therefore, x - 1 = 0 => x = 1"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "1 p(x) का शुन्यक है |",
+   "term": "Therefore,",
+   "text": "1 is a zero of p(x).",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इसलिए p(1) = 0"
+   "text": "Therefore, p(1) = 0"
   },
   {
    "type": "def",
-   "term": "अब p(x) = kx²",
+   "term": "Now, p(x) = kx²",
    "text": "3x + k = 0 p(1) = k(1)² - 3(1) + k = 0 k - 3 + k = 0",
    "color": "orange"
   },
@@ -1217,7 +1217,7 @@
   },
   {
    "type": "text",
-   "text": "Q4. गुणनखंड ज्ञात कीजिए:"
+   "text": "Q4. Factorise:"
   },
   {
    "type": "list",
@@ -1231,7 +1231,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) 12x² – 7x + 1"
+   "text": "Solution: (i) 12x² – 7x + 1"
   },
   {
    "type": "text",
@@ -1247,7 +1247,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (ii) 2x² + 7x + 3"
+   "text": "Solution: (ii) 2x² + 7x + 3"
   },
   {
    "type": "text",
@@ -1263,7 +1263,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (iii) 6x² + 5x – 6"
+   "text": "Solution: (iii) 6x² + 5x – 6"
   },
   {
    "type": "text",
@@ -1279,7 +1279,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (iv) 3x² – x – 4"
+   "text": "Solution: (iv) 3x² – x – 4"
   },
   {
    "type": "text",
@@ -1295,7 +1295,7 @@
   },
   {
    "type": "text",
-   "text": "Q5. गुणनखंड ज्ञात कीजिए:"
+   "text": "Q5. Factorise:"
   },
   {
    "type": "list",
@@ -1309,12 +1309,12 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) x³ – 2x² – x + 2 बहुपद का संभावित शुन्यक हैं - ±1 और ±2"
+   "text": "Solution: (i) x³ – 2x² – x + 2 Possible zeroes of the polynomial are ±1 and ±2."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "बहुपद x³ – 2x² – x + 2 में x = 1 रखने पर p(x) = (1)³ - 2(1)² - (1) + 2",
+   "term": "Therefore,",
+   "text": "Substituting x = 1 in the polynomial x³ – 2x² – x + 2, p(x) = (1)³ - 2(1)² - (1) + 2",
    "color": "blue"
   },
   {
@@ -1327,20 +1327,20 @@
   },
   {
    "type": "def",
-   "term": "चूँकि p(x) = 0 है, अत",
-   "text": "1 p(x) का शुन्यक है इसलिए x - 1 p(x) का एक गुणनखंड है |",
+   "term": "Since p(x) = 0, therefore,",
+   "text": "1 is a zero of p(x); therefore, x - 1 is a factor of p(x).",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "पहली विधि",
-   "text": "x - 1 से x³ – 2x² – x + 2 में भाग देने पर",
+   "term": "First method",
+   "text": "On dividing x³ – 2x² – x + 2 by x - 1,",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "x³ – 2x² – x + 2 = (x - 1) (x² - x - 2) [चूँकि p(x) = g(x) × q(x) ]",
+   "term": "Therefore,",
+   "text": "x³ – 2x² – x + 2 = (x - 1)(x² - x - 2) [Since p(x) = g(x) × q(x)]",
    "color": "blue"
   },
   {
@@ -1357,14 +1357,14 @@
   },
   {
    "type": "def",
-   "term": "नोट",
-   "text": "चूँकि यह त्रिघात बहुपद है इसलिए इसके तीन शुन्यक होंगे और तीन गुणनखंड होंगे |",
+   "term": "Note",
+   "text": "Since this is a cubic polynomial, it will have three zeroes and three factors.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "दूसरी विधि",
-   "text": "हम यहाँ पर x - 1 से भाग की लंबी प्रक्रिया न अपनाकर गुणनखंड विधि से अन्य गुणनखंड प्राप्त कर सकते हैं | चूँकि एक गुणनखंड x - 1 प्राप्त है |",
+   "term": "Second method",
+   "text": "Here, without using the long division method by x - 1, we can obtain the other factors by factorisation, since one factor x - 1 is already obtained.",
    "color": "blue"
   },
   {
@@ -1399,16 +1399,16 @@
   },
   {
    "type": "heading",
-   "text": "तीसरी विधि: हमें बहुपद का संभावित शुन्यक ±1 और ±2 ज्ञात है",
+   "text": "Third method: We know the possible zeroes of the polynomial are ±1 and ±2.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "औ p(x) में x = 1, - 1, 2 और - 2 रखने पर p(1) = 0 है | अत: x - 1 एक गुणनखंड है |"
+   "text": "On substituting x = 1, -1, 2 and -2 in p(x), p(1) = 0. Therefore, x - 1 is a factor."
   },
   {
    "type": "def",
-   "term": "अब p(-1) = x³",
+   "term": "Now p(-1) = x³",
    "text": "2x² – x + 2",
    "color": "blue"
   },
@@ -1426,13 +1426,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "p(-1) = 0 है अत: x + 1 एक गुणनखंड है |",
+   "term": "Therefore,",
+   "text": "p(-1) = 0, therefore x + 1 is a factor.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अब p(2) = x³",
+   "term": "Now p(2) = x³",
    "text": "2x² – x + 2",
    "color": "blue"
   },
@@ -1446,13 +1446,13 @@
   },
   {
    "type": "def",
-   "term": "= 0 p(2) = 0 है अत",
-   "text": "x - 2 p(x) का एक गुणनखंड है |",
+   "term": "= 0, p(2) = 0, therefore,",
+   "text": "x - 2 is a factor of p(x).",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अब p(-2) = x³",
+   "term": "Now p(-2) = x³",
    "text": "2x² – x + 2",
    "color": "green"
   },
@@ -1466,23 +1466,23 @@
   },
   {
    "type": "def",
-   "term": "= -16 + 4 = -12 p(-2) ≠ 0 अत",
-   "text": "- 2 p(x) का शुन्यक नहीं है |",
+   "term": "= -16 + 4 = -12, p(-2) ≠ 0, therefore,",
+   "text": "-2 is not a zero of p(x).",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "x³ – 2x² – x + 2 के गुणनखंड है (x - 1) (x + 1) (x - 2) उत्तर",
+   "term": "Therefore,",
+   "text": "The factors of x³ – 2x² – x + 2 are (x - 1)(x + 1)(x - 2). Answer",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल: (ii) x³ – 3x² – 9x – 5 बहुपद का संभावित शुन्यक ± 1 और ±5 है |"
+   "text": "Solution: (ii) x³ – 3x² – 9x – 5 Possible zeroes of the polynomial are ±1 and ±5."
   },
   {
    "type": "def",
-   "term": "बहुपद में x = -1 रखने पर p(-1) = x³",
+   "term": "Substituting x = -1 in the polynomial, p(-1) = x³",
    "text": "3x² – 9x – 5",
    "color": "blue"
   },
@@ -1506,8 +1506,8 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "x = -1 p(x) का शुन्यक है इसलिए x + 1 एक गुणनखंड है |",
+   "term": "Therefore,",
+   "text": "x = -1 is a zero of p(x); therefore, x + 1 is a factor.",
    "color": "blue"
   },
   {
@@ -1542,17 +1542,17 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "त्रिघात बहुपद के गुणनखंड (x + 1), (x - 5) और (x + 1) है |",
+   "term": "Therefore,",
+   "text": "The factors of the cubic polynomial are (x + 1), (x - 5) and (x + 1).",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल: (iii) x³ + 13x² + 32x + 20 बहुपद का संभावित शुन्यक ±1, ±2, ±4, ±5, ±10 और ±20 हैं |"
+   "text": "Solution: (iii) x³ + 13x² + 32x + 20 Possible zeroes of the polynomial are ±1, ±2, ±4, ±5, ±10 and ±20."
   },
   {
    "type": "text",
-   "text": "बहुपद में x = - 1 रखने पर p(x) = x³ + 13x² + 32x + 20"
+   "text": "Substituting x = -1 in the polynomial, p(x) = x³ + 13x² + 32x + 20"
   },
   {
    "type": "text",
@@ -1572,8 +1572,8 @@
   },
   {
    "type": "def",
-   "term": "चूँकि p(-1) = 0 है अत",
-   "text": "x + 1 बहुपद का एक गुणनखंड है |",
+   "term": "Since p(-1) = 0, therefore,",
+   "text": "x + 1 is a factor of the polynomial.",
    "color": "blue"
   },
   {
@@ -1606,13 +1606,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "त्रिघात बहुपद के गुणनखंड (x + 1), (x + 10) और (x + 2) है |",
+   "term": "Therefore,",
+   "text": "The factors of the cubic polynomial are (x + 1), (x + 10) and (x + 2).",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हल: (iv) 2y³ + y² – 2y – 1"
+   "text": "Solution: (iv) 2y³ + y² – 2y – 1"
   },
   {
    "type": "text",
@@ -1624,16 +1624,16 @@
   },
   {
    "type": "text",
-   "text": "= (y + 1) ( y - 1) (2y + 1) औ बहुपद के गुणनखंड (y + 1), ( y - 1) और (2y + 1)T |"
+   "text": "= (y + 1)(y - 1)(2y + 1). The factors of the polynomial are (y + 1), (y - 1) and (2y + 1)."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 2.5",
+   "text": "Exercise 2.5",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "उपयोगी बीजगणितीय सर्वसमिकाएँ",
+   "text": "Useful Algebraic Identities",
    "color": "orange"
   },
   {
@@ -1654,12 +1654,12 @@
   },
   {
    "type": "heading",
-   "text": "अभ्यास 2.5",
+   "text": "Exercise 2.5",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. उपयुक्त सर्वसमिकाओं को प्रयोग करके निम्नलिखित गुणनफल ज्ञात कीजिए:"
+   "text": "Q1. Use suitable identities to find the following products:"
   },
   {
    "type": "list",
@@ -1673,7 +1673,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -1684,7 +1684,7 @@
   },
   {
    "type": "text",
-   "text": "सर्वसमिका (x + a) (x + b) = x² + (a + b)x + ab का प्रयोग करने पर"
+   "text": "Using the identity (x + a)(x + b) = x² + (a + b)x + ab,"
   },
   {
    "type": "text",
@@ -1703,7 +1703,7 @@
   },
   {
    "type": "heading",
-   "text": "सर्वसमिका (x + a) (x + b) = x² + (a + b)x + ab का प्रयोग करने पर",
+   "text": "Using the identity (x + a)(x + b) = x² + (a + b)x + ab,",
    "color": "red"
   },
   {
@@ -1725,7 +1725,7 @@
   },
   {
    "type": "heading",
-   "text": "सर्वसमिका (x + a) (x + b) = x² + (a + b)x + ab का प्रयोग करने पर",
+   "text": "Using the identity (x + a)(x + b) = x² + (a + b)x + ab,",
    "color": "green"
   },
   {
@@ -1740,7 +1740,7 @@
   },
   {
    "type": "text",
-   "text": "सर्वसमिका (x + y) (x - y) = x2 - y2 का प्रयोग करने पर"
+   "text": "Using the identity (x + y)(x - y) = x² - y²,"
   },
   {
    "type": "list",
@@ -1751,7 +1751,7 @@
   },
   {
    "type": "text",
-   "text": "सर्वसमिका (x + y) (x - y) = x2 - y2 का प्रयोग करने पर"
+   "text": "Using the identity (x + y)(x - y) = x² - y²,"
   },
   {
    "type": "def",
@@ -1765,7 +1765,7 @@
   },
   {
    "type": "text",
-   "text": "Q2. सीधे गुना किये बिना निम्नलिखित गुणनफलों के मान ज्ञात कीजिए:"
+   "text": "Q2. Evaluate the following products without multiplying directly:"
   },
   {
    "type": "list",
@@ -1778,7 +1778,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -1789,7 +1789,7 @@
   },
   {
    "type": "text",
-   "text": "सर्वसमिका (x + a) (x + b) = x2 + (a + b)x + ab का प्रयोग करने पर"
+   "text": "Using the identity (x + a)(x + b) = x² + (a + b)x + ab,"
   },
   {
    "type": "text",
@@ -1812,7 +1812,7 @@
   },
   {
    "type": "text",
-   "text": "सर्वसमिका (x + a) (x + b) = x2 + (a + b)x + ab का प्रयोग करने पर"
+   "text": "Using the identity (x + a)(x + b) = x² + (a + b)x + ab,"
   },
   {
    "type": "text",
@@ -1835,7 +1835,7 @@
   },
   {
    "type": "text",
-   "text": "सर्वसमिका (x + y) (x - y) = x2 - y2 का प्रयोग करने पर (100)² - (4)²"
+   "text": "Using the identity (x + y)(x - y) = x² - y², (100)² - (4)²"
   },
   {
    "type": "text",
@@ -1849,14 +1849,14 @@
    "type": "list",
    "color": "green",
    "items": [
-    "3. उपयुक्त सर्वसमिकाओं को प्रयोग करके निम्नलिखित का गुणनखंड कीजिए:",
+    "3. Factorise the following using appropriate identities:",
     "(i) 9x² + 6xy + y²",
     "(ii) 4y² – 4y + 1"
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -1902,7 +1902,7 @@
   },
   {
    "type": "text",
-   "text": "Q4. उपयुक्त सर्वसमिकाओं को प्रयोग करके निम्नलिखित में से प्रत्येक का प्रसार कीजिए:"
+   "text": "Q4. Expand each of the following, using suitable identities:"
   },
   {
    "type": "list",
@@ -1917,7 +1917,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -1928,11 +1928,11 @@
   },
   {
    "type": "text",
-   "text": "यहाँ माना कि a = x, b = 2y, c = 4z और a, b तथा c का मान सर्वसमिका"
+   "text": "Here, let a = x, b = 2y, c = 4z, and substituting the values of a, b and c in the identity"
   },
   {
    "type": "text",
-   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर"
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca,"
   },
   {
    "type": "text",
@@ -1951,11 +1951,11 @@
   },
   {
    "type": "text",
-   "text": "यहाँ माना कि a = 2x, b = - y, c = z और a, b तथा c का मान सर्वसमिका"
+   "text": "Here, let a = 2x, b = -y, c = z, and substituting the values of a, b and c in the identity"
   },
   {
    "type": "text",
-   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर"
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca,"
   },
   {
    "type": "def",
@@ -1976,11 +1976,11 @@
   },
   {
    "type": "text",
-   "text": "यहाँ माना कि a = - 2x, b = 3y, c = 2z और a, b तथा c का मान सर्वसमिका"
+   "text": "Here, let a = -2x, b = 3y, c = 2z, and substituting the values of a, b and c in the identity"
   },
   {
    "type": "text",
-   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर ∴ (–2x + 3y + 2z)²"
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca, ∴ (–2x + 3y + 2z)²"
   },
   {
    "type": "def",
@@ -2003,13 +2003,13 @@
   },
   {
    "type": "def",
-   "term": "यहाँ माना कि x = 3a, y =",
-   "text": "7b, z = – cऔर x, y तथा z का मान सर्वसमिका",
+   "term": "Here, let x = 3a, y =",
+   "text": "7b, z = –c, and substituting the values of x, y and z in the identity",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "(x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx 22अपें रखने पर",
+   "text": "(x + y + z)² = x² + y² + z² + 2xy + 2yz + 2zx,",
    "color": "blue"
   },
   {
@@ -2037,11 +2037,11 @@
   },
   {
    "type": "text",
-   "text": "यहाँ माना कि a = - 2x, b = 5y, c = –3z और a, b तथा c का मान सर्वसमिका"
+   "text": "Here, let a = -2x, b = 5y, c = –3z, and substituting the values of a, b and c in the identity"
   },
   {
    "type": "text",
-   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca में रखने पर"
+   "text": "(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca,"
   },
   {
    "type": "text",
@@ -2061,7 +2061,7 @@
   },
   {
    "type": "text",
-   "text": "Q5. गुणनखंड कीजिए:"
+   "text": "Q5. Factorise:"
   },
   {
    "type": "list",
@@ -2072,7 +2072,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -2099,7 +2099,7 @@
   },
   {
    "type": "text",
-   "text": "Q6. निम्नलिखित घनों को विस्तारित रूप में लिखिए:"
+   "text": "Q6. Write the following cubes in expanded form:"
   },
   {
    "type": "list",
@@ -2111,7 +2111,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -2122,7 +2122,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (a + b)³ = a³ + 3a²b + 3ab² + b³]"
+   "text": "[Using the identity (a + b)³ = a³ + 3a²b + 3ab² + b³]"
   },
   {
    "type": "text",
@@ -2141,7 +2141,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (x - y)3 = x3 - 3x2y + 3xy2 - y3]"
+   "text": "[Using the identity (x - y)³ = x³ - 3x²y + 3xy² - y³]"
   },
   {
    "type": "text",
@@ -2153,15 +2153,15 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (a + b)3 = a3 + 3a2b + 3ab2 + b3]"
+   "text": "[Using the identity (a + b)³ = a³ + 3a²b + 3ab² + b³]"
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (a - b)3 = a3 - 3a2b + 3ab2 - b3]"
+   "text": "[Using the identity (a - b)³ = a³ - 3a²b + 3ab² - b³]"
   },
   {
    "type": "text",
-   "text": "Q7. उपयुक्त सर्वसमि का प्रयोग कर निम्नलिखित का मान ज्ञात कीजिए:"
+   "text": "Q7. Evaluate the following using suitable identities:"
   },
   {
    "type": "list",
@@ -2174,7 +2174,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -2189,7 +2189,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (a - b)3 = a3 - 3a2b + 3ab2 - b3]"
+   "text": "[Using the identity (a - b)³ = a³ - 3a²b + 3ab² - b³]"
   },
   {
    "type": "text",
@@ -2220,7 +2220,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (a + b)3 = a3 + 3a2b + 3ab2 + b3]"
+   "text": "[Using the identity (a + b)³ = a³ + 3a²b + 3ab² + b³]"
   },
   {
    "type": "text",
@@ -2247,7 +2247,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से (a - b)3 = a3 - 3a2b + 3ab2 - b3]"
+   "text": "[Using the identity (a - b)³ = a³ - 3a²b + 3ab² - b³]"
   },
   {
    "type": "text",
@@ -2267,7 +2267,7 @@
   },
   {
    "type": "text",
-   "text": "Q8. निम्नलिखित का गुणनखंड कीजिए:"
+   "text": "Q8. Factorise each of the following:"
   },
   {
    "type": "list",
@@ -2281,7 +2281,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -2296,7 +2296,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से x3 + y3 + 3x2y + 3xy2 = (x + y)3 ]"
+   "text": "[Using the identity x³ + y³ + 3x²y + 3xy² = (x + y)³]"
   },
   {
    "type": "text",
@@ -2319,7 +2319,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+   "text": "[Using the identity x³ - y³ - 3x²y + 3xy² = (x - y)³]"
   },
   {
    "type": "text",
@@ -2342,7 +2342,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+   "text": "[Using the identity x³ - y³ - 3x²y + 3xy² = (x - y)³]"
   },
   {
    "type": "text",
@@ -2365,7 +2365,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+   "text": "[Using the identity x³ - y³ - 3x²y + 3xy² = (x - y)³]"
   },
   {
    "type": "text",
@@ -2377,11 +2377,11 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से x3 - y3 - 3x2y + 3xy2 = (x - y)3 ]"
+   "text": "[Using the identity x³ - y³ - 3x²y + 3xy² = (x - y)³]"
   },
   {
    "type": "text",
-   "text": "Q9. सत्यापित कीजिए:"
+   "text": "Q9. Verify:"
   },
   {
    "type": "list",
@@ -2392,7 +2392,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -2416,7 +2416,7 @@
   },
   {
    "type": "text",
-   "text": "∵ LHS = RHS सत्यापित"
+   "text": "∵ LHS = RHS Verified"
   },
   {
    "type": "list",
@@ -2427,7 +2427,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -2445,11 +2445,11 @@
   },
   {
    "type": "text",
-   "text": "∵ LHS = RHS सत्यापित |"
+   "text": "∵ LHS = RHS Verified."
   },
   {
    "type": "text",
-   "text": "Q10. निम्नलिखित में से प्रत्येक का गुणनखंड ज्ञात कीजिए:"
+   "text": "Q10. Factorise each of the following:"
   },
   {
    "type": "list",
@@ -2461,7 +2461,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -2476,7 +2476,7 @@
   },
   {
    "type": "text",
-   "text": "[ [सर्वसमिका के प्रयोग से x3 + y3 = (x + y) (x2 – xy + y2) ]"
+   "text": "[Using the identity x³ + y³ = (x + y)(x² – xy + y²)]"
   },
   {
    "type": "text",
@@ -2495,7 +2495,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "list",
@@ -2510,7 +2510,7 @@
   },
   {
    "type": "def",
-   "term": "[ [सर्वसमिका के प्रयोग से x3",
+   "term": "[Using the identity x³",
    "text": "y3 = (x – y) (x2 + xy + y2) ]",
    "color": "green"
   },
@@ -2528,11 +2528,11 @@
   },
   {
    "type": "text",
-   "text": "Q11. गुणनखण्ड ज्ञात कीजिए: 27x³ + y³ + z³ – 9xyz"
+   "text": "Q11. Factorise: 27x³ + y³ + z³ – 9xyz"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -2544,7 +2544,7 @@
   },
   {
    "type": "heading",
-   "text": "सर्वसमिका के प्रयोग से",
+   "text": "Using the identity,",
    "color": "orange"
   },
   {
@@ -2557,7 +2557,7 @@
   },
   {
    "type": "text",
-   "text": "Q12. सत्यापित कीजिए:"
+   "text": "Q12. Verify:"
   },
   {
    "type": "text",
@@ -2565,7 +2565,7 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -2585,7 +2585,7 @@
   },
   {
    "type": "text",
-   "text": "= x3 + y3 + z3 - 3xyz [ [सर्वसमिका के प्रयोग से ]"
+   "text": "= x³ + y³ + z³ - 3xyz [Using the identity]"
   },
   {
    "type": "text",
@@ -2593,11 +2593,11 @@
   },
   {
    "type": "text",
-   "text": "Q13. यदि x + y + z = 0 हो, तो दिखाइए कि x³ + y³ + z³ = 3xyz है |"
+   "text": "Q13. If x + y + z = 0, show that x³ + y³ + z³ = 3xyz."
   },
   {
    "type": "text",
-   "text": "हल: x + y + z = 0 दिया है |"
+   "text": "Solution: Given x + y + z = 0."
   },
   {
    "type": "heading",
@@ -2614,17 +2614,17 @@
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "x³ + y³ + z³ - 3xyz = 0",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "या x³ + y³ + z³ = 3xyz सत्यापित"
+   "text": "or x³ + y³ + z³ = 3xyz Verified."
   },
   {
    "type": "text",
-   "text": "Q14. वास्तव में घनों का परिकलन किए बिना निम्नलिखित में से प्रत्येक का मान ज्ञात कीजिए:"
+   "text": "Q14. Without actually calculating the cubes, find the value of each of the following:"
   },
   {
    "type": "list",
@@ -2636,31 +2636,31 @@
   },
   {
    "type": "text",
-   "text": "हल: (i) (–12)³ + (7)³ + (5)³"
+   "text": "Solution: (i) (–12)³ + (7)³ + (5)³"
   },
   {
    "type": "text",
-   "text": "प्रश्न 13. में हमने एक सर्वसमीका प्राप्त किया था कि यदि x + y + z = 0 हो तो x³ + y³ + z³ = 3xyz है |"
+   "text": "In Question 13, we obtained an identity that if x + y + z = 0, then x³ + y³ + z³ = 3xyz."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "इस सर्वसमिका Hx x = -12, y = 7 और z = 5 रखने पर",
+   "term": "Therefore,",
+   "text": "Substituting x = -12, y = 7 and z = 5 in this identity,",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "चूँकि - 12 + 7 + 5 => -12 + 12 = 0"
+   "text": "Since -12 + 7 + 5 => -12 + 12 = 0"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "x + y + z = 0 है |",
+   "term": "Therefore,",
+   "text": "x + y + z = 0.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "अब, x³ + y³ + z³ = 3xyz [x, y, और z का मान रखने पर ]"
+   "text": "Now, x³ + y³ + z³ = 3xyz [Substituting the values of x, y, and z]"
   },
   {
    "type": "text",
@@ -2672,7 +2672,7 @@
   },
   {
    "type": "text",
-   "text": "हल: (ii) (28)3 + (–15)3 + (–13)3"
+   "text": "Solution: (ii) (28)³ + (–15)³ + (–13)³"
   },
   {
    "type": "text",
@@ -2680,15 +2680,15 @@
   },
   {
    "type": "text",
-   "text": "चूँकि x + y + z = 0 है |"
+   "text": "Since x + y + z = 0,"
   },
   {
    "type": "text",
-   "text": "इसलिए x³ + y³ + z³ = 3xyz"
+   "text": "therefore, x³ + y³ + z³ = 3xyz"
   },
   {
    "type": "text",
-   "text": "अब, (28)3 + (–15)3 + (–13)3 = 3 × 28 × (-15) × (-13)"
+   "text": "Now, (28)³ + (–15)³ + (–13)³ = 3 × 28 × (-15) × (-13)"
   },
   {
    "type": "text",
@@ -2696,33 +2696,33 @@
   },
   {
    "type": "text",
-   "text": "Q15. नीचे दिए गए आयातों, जिनमें उनके क्षेत्रफल दिए गए है, में से प्रत्येक की लंबाई और चौड़ाई के लिए संभव व्यंजक दीजिये |"
+   "text": "Q15. Give possible expressions for the length and breadth of each of the following rectangles, in which their areas are given:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) क्षेत्रफल: 25a² - 35a + 12",
-    "(ii) क्षेत्रफल: 35y² + 13y - 12"
+    "(i) Area: 25a² - 35a + 12",
+    "(ii) Area: 35y² + 13y - 12"
    ]
   },
   {
    "type": "text",
-   "text": "हल: (i) क्षेत्रफल: 25a² - 35a + 12"
+   "text": "Solution: (i) Area: 25a² - 35a + 12"
   },
   {
    "type": "text",
-   "text": "क्षेत्रफल = लंबाई × चौड़ाई"
+   "text": "Area = length × breadth"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "25a2 - 35a + 12 के दो गुणनखंड होंगे जिसमें एक लंबाई होगा और दूसरा चौड़ाई होगा |",
+   "term": "Therefore,",
+   "text": "25a² - 35a + 12 will have two factors, of which one will be length and the other will be breadth.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "गुणनखंड करने पर",
+   "text": "On factorising,",
    "color": "red"
   },
   {
@@ -2735,17 +2735,17 @@
   },
   {
    "type": "text",
-   "text": "= (5a + 3) (5a + 4) चूँकि (5a + 3) < (5a + 4) है |"
+   "text": "= (5a + 3)(5a + 4) Since (5a + 3) < (5a + 4),"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "लंबाई = 5a + 4 और चौड़ाई = 5a + 3 उत्तर",
+   "term": "Therefore,",
+   "text": "Length = 5a + 4 and breadth = 5a + 3. Answer",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हल: (ii) क्षेत्रफल: 35y² + 13y - 12 गुणनखंड करने पर"
+   "text": "Solution: (ii) Area: 35y² + 13y - 12 On factorising,"
   },
   {
    "type": "text",
@@ -2761,29 +2761,29 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "लंबाई = 5y + 4 और चौड़ाई = 7y - 3",
+   "term": "Therefore,",
+   "text": "Length = 5y + 4 and breadth = 7y - 3",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q16. घनाभों (cuboids), जिनके आयतन नीचे दिए गए हैं कि, विमाओं के लिए संभव व्यंजक क्या हैं?"
+   "text": "Q16. What are the possible expressions for the dimensions of the cuboids whose volumes are given below?"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) आयतन: 3x³ - 12x",
-    "(ii) आयतन: 12ky² + 8ky - 20k"
+    "(i) Volume: 3x³ - 12x",
+    "(ii) Volume: 12ky² + 8ky - 20k"
    ]
   },
   {
    "type": "text",
-   "text": "हल: (i) आयतन: 3x³ - 12x गुणनखंड करने पर"
+   "text": "Solution: (i) Volume: 3x³ - 12x On factorising,"
   },
   {
    "type": "text",
-   "text": "आयतन = 3x³ - 12x"
+   "text": "Volume = 3x³ - 12x"
   },
   {
    "type": "text",
@@ -2791,21 +2791,21 @@
   },
   {
    "type": "text",
-   "text": "चूँकि आयतन = L × B × H"
+   "text": "Since Volume = L × B × H"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "L = 3, B = x और H = x - 4 L=3,B=x3RH=x-43W",
+   "term": "Therefore,",
+   "text": "L = 3, B = x and H = x - 4",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "हल: (ii) आयतन: 12ky² + 8ky - 20k"
+   "text": "Solution: (ii) Volume: 12ky² + 8ky - 20k"
   },
   {
    "type": "text",
-   "text": "आयतन = 12ky² + 8ky - 20k"
+   "text": "Volume = 12ky² + 8ky - 20k"
   },
   {
    "type": "text",
@@ -2825,12 +2825,12 @@
   },
   {
    "type": "text",
-   "text": "चूँकि आयतन = L × B × H"
+   "text": "Since Volume = L × B × H"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "L = 4k, B = (3y + 5) और H = (y - 1) उत्तर",
+   "term": "Therefore,",
+   "text": "L = 4k, B = (3y + 5) and H = (y - 1). Answer",
    "color": "blue"
   },
   {
@@ -2839,11 +2839,11 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 2.1"
+     "label": "Exercise 2.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली 2.2"
+     "label": "Exercise 2.2"
     },
     {
      "icon": "ic_3",
@@ -2851,7 +2851,7 @@
     },
     {
      "icon": "ic_4",
-     "label": "प्रश्नावली 2.3"
+     "label": "Exercise 2.3"
     }
    ]
   }

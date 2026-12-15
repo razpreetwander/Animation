@@ -1,665 +1,665 @@
 {
- "title": "पाठ-2 व्यवसायिक संगठन के प्रारूप",
+ "title": "Chapter-2 Forms of Business Organisation",
  "subtitle": "BUSINESS STUDIES · GRADE 11 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अथ",
+   "text": "Meaning",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "एक व्यावसायिक उपक्रम एक संगठन है जो किसी व्यवसाय या वाणिज्यिक क्रिया में संलग्र होता है। स्वामित्व के आधार पर"
+   "text": "A business enterprise is an organisation that is engaged in any business or commercial activity. On the basis of ownership,"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-2 व्यवसायिक संगठन के प्रारूप",
+   "caption": "Chapter-2 Forms of Business Organisation",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "व्यावसायिक संगठनों को तीन वणों में विभाजित किया जा सकता है",
+   "text": "business organisations can be divided into three categories",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "निजी क्षेत्र को प्रारूप"
+   "text": "Forms of Private Sector"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. एकल स्वामित्व",
-    "2. संयुक्त हिन्दू परिवार",
-    "3. साझेदारी",
-    "4. सहकारी समिति",
-    "5. कम्पनी सार्वजनिक क्षेत्र को प्रारूप",
-    "1. विभागीय उपक्रम",
-    "2. सार्वजनिक निगम",
-    "3. सरकारी कम्पनी अर्थ एकल स्वामित्व अकेला स्वामी एकल स्वामित्व (Sole-Proprietorship)"
+    "1. Sole Proprietorship",
+    "2. Joint Hindu Family",
+    "3. Partnership",
+    "4. Cooperative Society",
+    "5. Company | Forms of Public Sector",
+    "1. Departmental Undertaking",
+    "2. Public Corporation",
+    "3. Government Company | Meaning of Sole Proprietorship: Sole - Single, Proprietor - Owner. Sole Proprietorship"
    ]
   },
   {
    "type": "text",
-   "text": "अर्थ- एकल - अकेला स्वामित्व- स्वामी. अर्थात्‌ 'एकल स्वामित्व का अभिप्राय व्यावसायिक संगठनों के उस प्रारूप से है जिसका स्वामी एक अकेला व्यक्ति होता है। वह ही इसका प्रबंध करता है तथा सम्पूर्ण लाभ-हानि प्राप्त करता है।"
+   "text": "Meaning- Sole - single, Proprietor - owner. That is, 'Sole Proprietorship' refers to that form of business organisation whose owner is a single person. He alone manages it and receives the entire profit and bears the loss."
   },
   {
    "type": "heading",
-   "text": "एकल स्वामित्व के लक्षण या विशेषताएँ",
+   "text": "Features or Characteristics of Sole Proprietorship",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. एकाकी स्वामित्व - व्यवसाय की सारी सम्पत्ति व साधनों का अकेला स्वामी होता है।",
-    "2. पृथक वैधानिक अस्तित्व नहीं - इस प्रारुप में व्यवसाय तथा व्यवसायी में कोई अंतर नहीं माना जाता। अर्थात्‌ जो भी सम्पति व दायित्व व्यवसाय के हैं, वे सभी व्यवसयायी के ही होते हैं।",
-    "3. निर्माण - इस प्रारूप के निर्माण के लिए किन्हीं वैधानिक औपचारिकताओं को पूरा करने की आवश्यकता नहीं होती।",
-    "4. प्रबन्ध व नियन्त्रण - व्यवसाय का प्रबन्ध व संचालन कवल एक ही व्यापारी द्वारा किया जाता है।",
-    "5. असीमित दायित्व - एकल स्वामी का दायित्व असीमित होता है। यदि व्यावसायिक संपत्तियाँ ऋणों के भुगतान के लिए पर्याप्त नहीं हैं तो उसकी निजी संपत्ति का प्रयोग भी देनदारों को भुगतान करने के लिए किया जा सकता है।",
-    "6. अविभाजित जोखिम - अर्थात्‌ लाभ भी उसका तथा जोखिम (हानि) भी उसका।",
-    "7. व्यवसायों के लिए उपयुक्त - ग्राहकों को निजी सेवाएँ प्रदान करने के लिए व छोटे पैमाने के व्यवसाय जैसे कृषि, सिलाई का कार्य, बेकरी, ब्यूटी पार्लर आदि के लिए इस प्रकार का प्रारूप अत्यधिक उपयुक्त है।",
-    "8. गोपनीयता - सभी महत्वपूर्ण बातों की जानकारी केवल स्वामी को ही होती है इसलिए कोई भी बाहरी पक्षकार इनसे अनुचित लाभ नहीं उठा सकता |"
+    "1. Sole Ownership - There is a single owner of all the assets and resources of the business.",
+    "2. No Separate Legal Entity - In this form, no distinction is considered between the business and the businessman. That is, whatever assets and liabilities belong to the business, all belong to the businessman.",
+    "3. Formation - There is no need to fulfill any legal formalities for the formation of this form.",
+    "4. Management and Control - Management and operation of the business is done by a single trader only.",
+    "5. Unlimited Liability - The liability of a sole proprietor is unlimited. If business assets are not sufficient to pay off debts, his personal property can also be used to pay creditors.",
+    "6. Undivided Risk - That is, both the profit is his and the risk (loss) is also his.",
+    "7. Suitable for Businesses - This type of form is highly suitable for providing personal services to customers and for small-scale businesses like agriculture, tailoring work, bakery, beauty parlour, etc.",
+    "8. Secrecy - Only the owner has knowledge of all important matters, so no external party can take undue advantage of them."
    ]
   },
   {
    "type": "text",
-   "text": "एकल व्यापार क गुण -"
+   "text": "Merits of Sole Proprietorship -"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. स्थापना में सुगमता - इसकी स्थापना करना तथा बंद करना बहुत आसान है क्योंकि इसके लिए किसी प्रकार की वैद्यानिक औपचारिकताओं को पूरा नहीं करना पड़ता।",
-    "2. शीघ्र-निर्णय - एकल व्यापारी निर्णय शीघ्रता से ले सकता है क्योंकि उसे निर्णय लेने के लिए किसी से सलाह या अनुमति लेने की आवश्यकता नहीं होती।",
-    "3. गोपनीयता का लाभ - व्यवसाय के महत्वपूर्ण रहस्य सुरक्षित रहते हैं क्योंकि उनका ज्ञान केवल एक ही व्यक्ति स्वामी को होता है।",
-    "4. प्रत्यक्ष प्रेरणा - परिश्रम व प्रतिफल में सीधा सम्बन्ध होने के कारण स्वामी को कठिन परिश्रम करने की प्रेरणा मिलती है।",
-    "5. व्यक्तिगत नियंत्रण - एकल व्यापारी अपने ग्राहकों व कर्मचारियों से व्यक्तिगत संपर्क बनाए रखता है जिससे कम समय व लागत पर अधिक व अचछा कार्य संभव होता है।"
+    "1. Ease of Establishment - Establishing and closing it is very easy because no kind of legal formalities have to be fulfilled for it.",
+    "2. Quick Decision - A sole trader can take decisions quickly because he does not need to take advice or permission from anyone to take a decision.",
+    "3. Advantage of Secrecy - Important secrets of the business remain safe because only one person, the owner, has knowledge of them.",
+    "4. Direct Motivation - Due to the direct relationship between hard work and reward, the owner gets motivation to work hard.",
+    "5. Personal Control - A sole trader maintains personal contact with his customers and employees, due to which more and better work becomes possible in less time and cost."
    ]
   },
   {
    "type": "text",
-   "text": "एकल व्यापार की सीमाएं-"
+   "text": "Limitations of Sole Proprietorship-"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. सीमीत वित्तीय साधन - एकाकी व्यापार में वित्तीय साधन व्यवसायी की अपनी स्वयं की पूंजी तथा उसकी रुपया उधार लेने की क्षमता तक सीमति होते हैं।",
-    "2. सीमित प्रबंधकीय कुशलता - इसमें सभी कार्य एकाकी व्यापारी द्वारा किए जाते हैं जो सभी क्षेत्रों में कुशल नहीं हो सकता। वह कुशल कर्मचारी की नियुक्ति करने में भी सक्षम नहीं होता।",
-    "3. असीमित दायित्व - एकाकी स्वामी निजी रूप से सभी ऋणों के लिए उत्तरदायी होता है, इस कारण वह जोखिम लेने से कतराता है।",
-    "4. अस्थायी अस्तित्व - व्यवसाय का जीवन, पूर्ण रूप में स्वामी से जुड़ा हुआ होता है। स्वामी की मृत्यु पागलपन, दिवालिया होने की दशा में व्यवसाय बंद करना पड़ता है।",
-    "5. विस्तार के लिए सीमित अवसर - सीमित पूंजी तथा प्रबन्धकीय कुशलता के कारण व्यवसाय का विस्तार बहुत अधिक नहीं किया जा सकता |"
+    "1. Limited Financial Resources - In sole proprietorship, financial resources are limited to the businessman's own capital and his capacity to borrow money.",
+    "2. Limited Managerial Efficiency - In this, all tasks are performed by the sole trader, who cannot be skilled in all areas. He is also not capable of appointing skilled employees.",
+    "3. Unlimited Liability - A sole proprietor is personally liable for all debts; for this reason, he hesitates to take risks.",
+    "4. Temporary Existence - The life of the business is completely linked with the owner. In case of death, insanity, or insolvency of the owner, the business has to be closed.",
+    "5. Limited Opportunities for Expansion - Due to limited capital and managerial efficiency, the business cannot be expanded very much."
    ]
   },
   {
    "type": "text",
-   "text": "एकल स्वामित्त्व की उपयुक्तता संगठन का यह स्वरूप निम्नलिखित दशाओं में उपयुक्त हैं उन व्यवसायों में जहाँ कम पूंजी व सीमित प्रबन्धकीय योग्यता की आवश्यकता पड़ती हो। जैसे फुटकर व्यापार। उन व्यवसायों में जहाँ ग्राहकों को व्यक्तिगत सेवाएं प्रदान की जाती हैं कपड़े सिलने में, बाल काटने में, दवा तथा कानून संबंधी सलाह देने अप्रमाणित वस्तुओं जैसे ऑर्डर पर जेवर बनाने के उत्पादन में।"
+   "text": "Suitability of Sole Proprietorship: This form of organisation is suitable in the following conditions: In businesses where less capital and limited managerial ability are required, such as retail trade. In businesses where personal services are provided to customers, such as stitching clothes, cutting hair, giving medical and legal advice, and in the production of non-standardised goods such as making jewellery on order."
   },
   {
    "type": "text",
-   "text": "संयुक्त हिंदू परिवार व्यवसाय संयुक्त हिन्दू परिवार व्यवसाय का स्वामित्व एवं संचालन एक संयुक्त हिन्दू परिवार के सदस्य करते हैं। व्यवसाय का प्रबंध तथा नियंत्रण परिवार के वरिष्ठ पुरूष सदस्य (मुखिया), जिसे 'कर्ता कहा जाता है, के द्वारा किया जाता है। इसका प्रशासन हिंदू कानून के द्वारा किया जाता है। इसमें सदस्यता का आधार-परिवार में जन्म होता है। इसका का निर्माण दो बातों पर निर्भर करता है-"
+   "text": "Joint Hindu Family Business: A Joint Hindu Family business is owned and operated by members of a Joint Hindu Family. The management and control of the business is done by the senior male member (head) of the family, who is called 'Karta'. Its administration is governed by Hindu Law. The basis of membership in it is birth in the family. Its formation depends on two things-"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. परिवार में कम से कम दो सदस्यों का होना।",
-    "2. पूर्वजों की सम्पत्ति का होना। इसमें सदस्यता को नियंत्रित करने की दो प्रणालियाँ है।"
+    "1. Presence of at least two members in the family.",
+    "2. Existence of ancestral property. There are two systems to regulate membership in it."
    ]
   },
   {
    "type": "heading",
-   "text": "दयाभाग प्रणाली मिताक्षरा प्रणाली",
+   "text": "Dayabhaga System | Mitakshara System",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "1 यह प्रणाली पश्चिम बंगाल में प्रचलित है | 1 यह प्रणाली पश्चिम बंगाल को छोड़कर सारे भारत में प्रचलित है।"
+   "text": "1. This system is prevalent in West Bengal. | 1. This system is prevalent in all of India except West Bengal."
   },
   {
    "type": "text",
-   "text": "2 2 इसके अंतर्गत परिवार के पुरूष व महिला दोनों ही इसमें केवल परिवार के पुरूष सदस्य ही सहभागी होते सहभागी होते हैं हैं।"
+   "text": "2. Under this, both male and female members of the family are co-parceners. | 2. Under this, only male members of the family are co-parceners."
   },
   {
    "type": "text",
-   "text": "संयुक्त हिन्दू परिवार व्यवसाय को लक्षण-"
+   "text": "Features of Joint Hindu Family Business-"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. निर्माण - इसमें परिवार में कम से कम दो सदस्य एवं पैतृक संपति जो उन्हें विरासत में मिली हो, का होना आवश्यक है।",
-    "2. सदस्यता- इसकी सदस्यता परिवार में जन्म लेते ही आरम्भ हो जाती है।",
-    "3. नियन्त्रण- व्यवसाय के संचालन का पूरा अधिकार केवल कर्ता के पास होता है। परिवार के अन्य सदस्य केवल उसे सलाह दे सकते हैं।",
-    "4. दायित्व- कर्त्ता के अलावा अन्य सभी सदस्यों का दायित्व संयुक्त संपत्ति में उनके व्यक्तिगत हित के मूल्य तक सीमित होता है।",
-    "5. स्थायी अस्तित्व- व्यवसाय का अस्तित्व स्थाई होता है। सदस्यों की मृत्यु दिवालियापन या पागलपन का कोई प्रभाव व्यवसाय"
+    "1. Formation - In this, it is necessary to have at least two members in the family and ancestral property which they have received in inheritance.",
+    "2. Membership - Its membership begins immediately upon birth in the family.",
+    "3. Control - The full right to run the business lies only with the Karta. Other members of the family can only advise him.",
+    "4. Liability - Except for the Karta, the liability of all other members is limited to the value of their personal interest in the joint property.",
+    "5. Permanent Existence - The existence of the business is permanent. Death, insolvency, or insanity of members has no effect on the"
    ]
   },
   {
    "type": "text",
-   "text": "पर नहीं होता।"
+   "text": "business."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "6. नाबालिंग सदस्य - इसमें सदस्यता परिवार में जन्म लेने के कारण होती है, इसलिए नाबालिंग भी व्यवसाय के सदस्य होते हैं।",
-    "7. पंजीकरण - इसके लिए किसी भी प्रकार के पंजीकरण की आवश्यकता नहीं होती।"
+    "6. Minor Member - Since membership in this is due to being born in the family, minors are also members of the business.",
+    "7. Registration - No registration of any kind is required for this."
    ]
   },
   {
    "type": "heading",
-   "text": "संयुक्त हिन्दू परिवार व्यवसाय क गुण",
+   "text": "Merits of Joint Hindu Family Business",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. सीमित पूंजी-कर्ता के पास व्यवसाय के प्रबन्ध तथा नियंत्रण का पूर्ण अधिकार होने के कारण वह निर्णय शीघ्रता से लेता है। इसमें किसी भी अन्य सदस्य को हस्ताक्षेप करने का अधिकार नहीं होता है।",
-    "2. कर्त्ता का असीमित दायित्व- इसमें कर्त्ता का दायित्व असीमित होता है जिसके कारण वह नये तथा जोखिम भरे निर्णय लेने से हिचकिचाता है।",
-    "3. कर्त्ता का प्रभुत्व-कर्त्ता अकेले ही व्यवसाय का प्रबंध करता है जो कभी-कभी अन्य सदस्यों को मान्य नहीं होता है। इससे उनमें टकराव हो सकता है व पारिवारिक इकाई भी भंग हो सकती है।",
-    "4. सीमित प्रबंधकीय क्षमता - व्यवसाय के प्रबन्ध की पूरी जिम्मेदारी कर्ता पर होती है, परन्तु वह व्यवसाय के हर क्षेत्र में कुशल नहीं हो सकता तथा उसके द्वारा लिया गया कोई निर्णय व्यवसाय को बर्बाद कर सकता है।",
-    "5. असंतुलित निर्णय - कर्त्ता को निर्णय लेते समय किसी से सलाह लेने की आवश्यकता नहीं होती है। इस कारण उसके द्वारा लिया गया निर्णय कई बार असंतुलित होता है।"
+    "1. Limited Capital - Due to having full right of management and control of the business, the Karta takes decisions quickly. No other member has the right to interfere in it.",
+    "2. Unlimited Liability of Karta - In this, the liability of the Karta is unlimited, due to which he hesitates to take new and risky decisions.",
+    "3. Dominance of Karta - The Karta alone manages the business, which is sometimes not acceptable to other members. This can lead to conflict among them and the family unit can also break up.",
+    "4. Limited Managerial Ability - The entire responsibility of managing the business lies on the Karta, but he cannot be skilled in every field of business and any decision taken by him can ruin the business.",
+    "5. Unbalanced Decisions - The Karta does not need to consult anyone while taking decisions. Due to this, the decision taken by him is often unbalanced."
    ]
   },
   {
    "type": "heading",
-   "text": "संयुक्त हिन्दू परिवार के व्यवसाय की सीमाएँ",
+   "text": "Limitations of Joint Hindu Family Business",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. सीमित साधन- संयुक्त हिन्दू परिवार के साधन सीमित होते हैं जिसके कारण बड़े पैमाने के व्यवसाय की स्थापना नहीं की जा सकती है।",
-    "2. सीमित प्रबंधकीय क्षमता- इसमें सभी निर्णय कर्त्ता को लेने होते है परंतु वह व्यवसाय के हर क्षेत्र में कुशल नहीं हो सकता तथा उसके द्वारा लिया गया कोई निर्णय व्यवसाय को बर्बाद कर सकता है।",
-    "3. असीमित उत्तरदायित्व- इसमें कर्त्ता का दायित्व असीमित होता है जिसके कारण वह नये तथा जोखि भरे निर्णय लेने से हिचकिचाता है।",
-    "4. असंतुलित निर्णय- कर्त्ता को निर्णय लेते समय किसी से सलाह लेने की आवश्यकता नहीं होती है। इस कारण उसके द्वारा लिया गया निर्णय कई बार असंतुलित होता है।"
+    "1. Limited Resources - The resources of a Joint Hindu Family are limited, due to which a large-scale business cannot be established.",
+    "2. Limited Managerial Ability - In this, all decisions have to be taken by the Karta, but he cannot be skilled in every field of business and any decision taken by him can ruin the business.",
+    "3. Unlimited Liability - In this, the liability of the Karta is unlimited, due to which he hesitates to take new and risky decisions.",
+    "4. Unbalanced Decisions - The Karta does not need to consult anyone while taking decisions. Due to this, the decision taken by him is often unbalanced."
    ]
   },
   {
    "type": "text",
-   "text": "नोट - देश में संयुक्त हिन्दू परिवारों की संख्या कम होती जा रही है, इसी कारण व्यवसाय के इस प्रारूप का चलन भी कम होता जा रहा है।"
+   "text": "Note - The number of Joint Hindu Families is decreasing in the country, for this reason the trend of this form of business is also decreasing."
   },
   {
    "type": "text",
-   "text": "परिभाषा- भारतीय साझेदारी अधिनियम 1932 के अनुसार ‘साझेदारी उन व्यक्तियों के मध्य एक संबंध है जिन्होंने ऐसे व्यवसाय के लाभ को परस्पर बांटने का समझौता किया है जिसे वे सब चला रहे हैं या उन सबकी ओर से कोई एक चला रहा है। लक्षण-"
+   "text": "Definition - According to the Indian Partnership Act, 1932, 'Partnership is the relation between persons who have agreed to share the profits of a business carried on by all or any of them acting for all.' Features-"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. एक से अधिक व्यक्तियों का होना - साझेदारी के निर्माण के लिए न्यूनतम दो सदस्यों तथा अधिकतम 20 सदस्यों का होना अनिवार्य है।",
-    "2. समझौता - साझेदारी, साझेदारों के बीच लिखित या मौखिक समझौते का परिणाम होता है।",
-    "3. उद्देश्य लाभ कमाना तथा आपस में बांटना - साझेदारी का मुख्य लक्षण व्यवसाय में लाभ कमाना तथा उसे साझेदारों में परस्पर बांटना है।",
-    "4. प्रबंध व नियंत्रण - प्रत्येक साझेदार को प्रबंध में हिस्सा लेने का पूरा अधिकार होता है।",
-    "5. असीमित दायित्व - प्रत्येक साझेदार का दायित्व असीमित होता है।",
-    "6. स्थायित्व का अभाव - किसी भी साझेदार की मृत्यु, अवकाश ग्रहण करने, दिवालिया होने या फिर पागल होने पर, साझेदारी समाप्त हो। सकती है।",
-    "7. स्वामी एवं एजेंट का संबंध - प्रत्येक साझेदार स्वामी तथा एजेंट दोनों के रूप में होता है।"
+    "1. Presence of more than one person - For the formation of partnership, having a minimum of two members and a maximum of 20 members is mandatory.",
+    "2. Agreement - Partnership is the result of a written or oral agreement between the partners.",
+    "3. Objective of earning profit and sharing it mutually - The main feature of partnership is to earn profit in business and share it mutually among partners.",
+    "4. Management and Control - Every partner has the full right to participate in management.",
+    "5. Unlimited Liability - The liability of every partner is unlimited.",
+    "6. Lack of Stability - Partnership can end on the death, retirement, insolvency, or insanity of any partner.",
+    "7. Relation of Principal and Agent - Every partner is in the form of both owner and agent."
    ]
   },
   {
    "type": "heading",
-   "text": "साझेदारी क गुण",
+   "text": "Merits of Partnership",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निर्माण की सुविधा - इसका निर्माण आसानी से बिना किसी कानूनी औपचारिकताओं को पूरा किए बिना किया जा सकता है।",
-    "2. विशाल वित्तीय साधन - सभी साझेदारों की पूंजी लगने से वित्तीय साधन अधिक हो जाते हैं तथा लाभ भी बढ़ जाता है।",
-    "3. बेहतर निर्णय - सभी महत्वपूर्ण निर्णय सभी साझेदारों की सहमति से लिए जाते हैं, परिणामस्वरूव बेहतर तथा संतुलित निर्णय होते हैं।",
-    "4. जोखित का बँटावारा - सारा जोखिम सभी साझेदारों में बंट जाता है। जिससे वह चिन्ता मुक्त होकर कार्य करता है।",
-    "5. गोपनीयता - साझेदारी फर्म को अपने खाते प्रकाशित करने की आश्यक नहीं होती। इसलए साझेदरी के माहवर्णभेद गुप्त रचे जा"
+    "1. Ease of Formation - Its formation can be done easily without completing any legal formalities.",
+    "2. Large Financial Resources - By investing capital of all partners, financial resources increase and profit also increases.",
+    "3. Better Decisions - All important decisions are taken with the consent of all partners, resulting in better and balanced decisions.",
+    "4. Sharing of Risk - The entire risk is divided among all partners, due to which they work free from worry.",
+    "5. Secrecy - A partnership firm does not need to publish its accounts. Therefore, important secrets of partnership can be kept confidential."
    ]
   },
   {
    "type": "heading",
-   "text": "सीमाएँ",
+   "text": "Limitations",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सीमित साधन - एक साझेदारी फर्म में साझेदारों की संख्या सीमित होने के कारण उनके द्वारा लगाई गई पूंजी भी सीमित होती है।",
-    "2. असीमित दायित्व - साझेदारों का दायित्व असीमित होता है।",
-    "3. निरतंरता का अभाव - किसी भी साझेदार की मृत्यु पागलपन या दिवालिया हो जाने पर व्यवसाय समाप्त हो जाता है।",
-    "4. जन-विश्वास की कमी - जनता का विश्वास साझेदारी फर्म में कम होता है क्योंकि फर्म के द्वारा वार्षिक रिपोर्ट तथा खाते प्रकाशित नहीं किए जाते |",
-    "5. समन्वय का अभाव - अधिक व्यक्ति होने से उनके विचारों में भिन्नता हो सकती है। जिसके कारण उनमें झगड़े होने लगते हैं और समन्वय का अभाव हो जाता है।"
+    "1. Limited Resources - Due to the limited number of partners in a partnership firm, the capital invested by them is also limited.",
+    "2. Unlimited Liability - The liability of partners is unlimited.",
+    "3. Lack of Continuity - On the death, insanity or insolvency of any partner, the business comes to an end.",
+    "4. Lack of Public Confidence - Public confidence in a partnership firm is low because annual reports and accounts are not published by the firm.",
+    "5. Lack of Coordination - Due to there being more people, there can be differences in their opinions, due to which quarrels start occurring among them and there is a lack of coordination."
    ]
   },
   {
    "type": "text",
-   "text": "नोट - जब व्यवसाय का आकार मध्य स्तर का हो तथा साझेदारों में आपसी समझ-बूझ व सद्ावना हो तो यह प्रारूप अर्थात्‌ साझेदारी सर्वोत्तम है। उदाहरण - C.A. फर्म, Law फर्म, होटलों तथा मध्य-स्तर के कारखानों में, etc. साझेदारी के प्रकार - साझेदारी काल और दायित्व के आधार पर बांटी जाती हैं | A. काल के आधार पर - ऐच्छिक सामग्री विशेष साझेदारी यह साझेदारों की इच्छा पर निर्भर करती है तथा यह साझेदारी किसी विशेष उद्देश्य के लिए प्रारम्भ की जाती है तथा अनिश्चित काल तक चलती है।"
+   "text": "Note - When the size of business is of medium level and there is mutual understanding and goodwill among partners, this form, i.e., partnership, is the best. Examples - C.A. firms, Law firms, hotels and medium-level factories, etc. Types of Partnership - Partnerships are divided on the basis of duration and liability. A. On the basis of duration - Partnership at will: It depends on the will of the partners and continues for an indefinite period. Particular partnership: This partnership is started for a particular objective"
   },
   {
    "type": "text",
-   "text": "उद्देश्य पूरा होने पर समाप्त की जाती है। A. काल के आधार पर - सामान्य साझेदारी सीमित साझेदारी 1 1 इसमें साझेदारों का दायित्व असीमित तथा इसमें कम से कम एक साझेदार असीमित दायित्व वाला होना जरुरी है इकट्ठा होता है | तथा बाकी साझेदारों का दायित्व सिमित होता है |"
+   "text": "and is dissolved upon completion of the objective. B. On the basis of liability - General Partnership | Limited Partnership: 1. In this, the liability of partners is unlimited and joint. | 1. In this, at least one partner must have unlimited liability and the liability of the remaining partners is limited."
   },
   {
    "type": "text",
-   "text": "2 2 सीमित साझेदारों को प्रबंध में भाग लेने का अधिकार अनिवार्य है | इसमें प्रत्येक साझेदार को फर्म के प्रबंध में भाग लेने का अधिकार है | 3 पंजीकरण अनिवार्य नहीं है 3 पंजीकरण अनिवार्य है |"
+   "text": "2. Every partner has the right to participate in the management of the firm. | 2. Limited partners do not have the right to participate in management. 3. Registration is not compulsory. | 3. Registration is compulsory."
   },
   {
    "type": "text",
-   "text": "4 4 किसी भी साझेदार की मृत्यु, पागलपन, केवल सिमित साझेदार की मृत्यु पागलपन या दिवालियापन होने से दिवालियापन से फर्म पर प्रभाव पड़ता है | फर्म पर प्रभाव नहीं पड़ता है |"
+   "text": "4. The firm is affected by the death, insanity or insolvency of any partner. | 4. The firm is not affected by the death, insanity or insolvency of only a limited partner."
   },
   {
    "type": "text",
-   "text": "साझेदारी संलेख - साझेदारों के बीच हुआ अनुबंध या समझौता जो मुद्रित कागज पर लिखा होता है तथा जिसमें साझेदारी के नियम तथा शतों का वर्णन होता है, साझेदारी संलेख कहलाता है। सामान्यत: इसमें निम्न जानकारियाँ दी जाती है:-"
+   "text": "Partnership Deed - The contract or agreement made between partners which is written on stamped paper and in which the rules and conditions of partnership are described is called a partnership deed. Generally, the following information is given in it:-"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. फर्म का नाम व पता",
-    "2. साझेदारों के नाम व पते",
-    "3. साझेदारी की अवधि",
-    "4. व्यापार का क्षेत्र",
-    "5. साझेदारी द्वारा दी जाने वाली पूंजी",
-    "6. लाभ-हानि का अनुपात",
-    "7. साझेदारों के वेतन, आहरण, पूंजी पर ब्याज तथा आहरण पर ब्याज सम्बन्धित नियम",
-    "8. साझेदारों के अधिकार तथा दायित्व",
-    "9. साझेदारों के आगमन, नियवृत्ति व फर्म में समापन से सम्बन्धित प्रावधन/नियम/नियम",
-    "10. विवादों को हल करने की विधियाँ",
-    "11. ख्याति का मूल्यांकन आदि।"
+    "1. Name and address of the firm",
+    "2. Names and addresses of the partners",
+    "3. Duration of partnership",
+    "4. Scope of business",
+    "5. Capital contributed by each partner",
+    "6. Profit and loss sharing ratio",
+    "7. Rules regarding partners' salary, drawings, interest on capital, and interest on drawings",
+    "8. Rights and duties of partners",
+    "9. Provisions and rules relating to admission, retirement, and dissolution of the firm",
+    "10. Methods of resolving disputes",
+    "11. Valuation of goodwill, etc."
    ]
   },
   {
    "type": "text",
-   "text": "साझेदारी फर्म का पंजीकरण - कानूनी रूप से साझेदारी फर्म का पंजीकरण कराना अनिवार्य नहीं है। परंतु पंजीकरण फर्म तथा साझेदारों के हित में होता है एक अपंजीकृत फर्म को निम्नलिखित समस्याओं का सामना करना पड़ता है।"
+   "text": "Registration of a Partnership Firm - Legally, it is not compulsory to get a partnership firm registered. However, registration is in the interest of the firm and its partners. An unregistered firm has to face the following problems:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. अपंजीकृत फर्म का साझेदार अन्य साझेदार के विरूद्ध कोई मुकदमा दायर नहीं कर सकता |",
-    "2. अपंजीकृत फर्म किसी बाहरी पक्ष के विरूद्ध मुकदमा दायर नहीं कर सकती |",
-    "3. अपंजीकृत फर्म किसी साझेदार के विरूद्ध भी मुकदमा दायर नहीं कर सकती |"
+    "1. A partner of an unregistered firm cannot file a suit against another partner.",
+    "2. An unregistered firm cannot file a suit against any third party.",
+    "3. An unregistered firm cannot file a suit against any of its partners either."
    ]
   },
   {
    "type": "text",
-   "text": "सहकारिता का अर्थ है किसी समान उद्देश्य के लिए मिलकर कार्य करना। सहकारिता संगठन या समिति से अभिप्राय ऐसे ऐच्छिक संगछन से है जिसकी स्थापना कुछ व्यक्तियों द्वारा सहकारिता एवं समानता के आधार पर पारस्परिक आर्थिक हितों की सुरक्षा के लिए की जाती है। उद्देश्य - अपने सदस्यों को पूंजीपति वर्ग व मध्यस्थों के द्वारा किए जाने वाले शोषण से बचाना न कि लाभ कमाना |"
+   "text": "Cooperation means working together for a common purpose. A cooperative organisation or society refers to a voluntary association of persons who join together on the basis of cooperation and equality for the protection of their mutual economic interests. Objective - To protect its members from exploitation by capitalists and middlemen, rather than earning profit."
   },
   {
    "type": "heading",
-   "text": "विशेषताएँ या लक्षण",
+   "text": "Features or Characteristics",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. स्वैच्छिक सदस्यता - समान हित रखने वाला कोई भी व्यक्ति समिति का सदस्य बन सकता है।",
-    "2. वैधानिक स्थिति - सहकारी समिति का पंजीकरण अनिवार्य है। इसके बाद समिति का अस्तित्व अपने सदस्यों से अलग हो जाता हैं",
-    "3. सीमित दायित्व - सदस्यों का दायित्व उनके द्वारा लगाई गई पूँजी तक सीमित होता है।",
-    "4. नियंत्रण - इनका नियंत्रण स्वयं सदस्यों द्वारा प्रजातंत्रात्मक आधार पर किया जाता है।",
-    "5. मुख्य उद्देश्य - इसका मुख्य उद्देश्य अपने सदस्यों की अधिकतम संभव सहायता प्रदान करना है।",
-    "6. नकद व्यापार - सहकारी समितियाँ नकद व्यापार को प्राथमिकता देती है।",
-    "7. सरकारी नियन्त्रण - सरकारी समितियों को अपनी वार्षिक रिपोर्ट एवं लेखे रजिस्ट्राट के पास में जने होते हैं ताकि सरकार समय-समय पर इन लेखों का निरिक्षण करके इन पर नियन्त्रण रख सकें।",
-    "8. वित्त की व्यवस्था - सरकारी समितियाँ सदस्यों को बेचे गए अंशों से, सरकार से प्राप्त ऋण से वित्त को एकत्रित करती हैं।"
+    "1. Voluntary Membership - Any person having a common interest can become a member of the society.",
+    "2. Legal Status - Registration of a cooperative society is compulsory. Thereafter, the society acquires a separate legal identity distinct from its members.",
+    "3. Limited Liability - The liability of the members is limited to the extent of the capital contributed by them.",
+    "4. Control - It is controlled by the members themselves on a democratic basis.",
+    "5. Main Objective - Its main objective is to provide maximum possible assistance to its members.",
+    "6. Cash Trading - Cooperative societies give preference to cash trading.",
+    "7. Government Control - Cooperative societies have to submit their annual reports and accounts to the Registrar so that the government can inspect these accounts from time to time and exercise control over them.",
+    "8. Arrangement of Finance - Cooperative societies raise finance from shares sold to members and from loans received from the government."
    ]
   },
   {
    "type": "heading",
-   "text": "सहकारी समिति को लाभ",
+   "text": "Merits of a Cooperative Society",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निर्माण में सुविधा - समान हित वाले कोई भी दस व्यस्क व्यक्ति मिलकर इसका निर्माण कर सकते हैं। पंजीकरण की प्रक्रिया भी साधारण होती है।",
-    "2. वैधानिक स्थिति (स्थायित्व) पृथक वैधानिक अस्तित्व होने के कारण सदस्यों की मृत्यु, दिवालियापन एवं अक्षमता का समिति पर कोई प्रभाव नहीं पड़ता।",
-    "3. सीमित दायित्व - इसके सदस्यों का दायित्व उनके द्वारा लगाई गई पूंजी तक सीमित होता है।",
-    "4. सस्ती दर पर वस्तुएँ उपलब्ध कराना - ये समितियाँ, वस्तुएँ सीधे थोक व्यापारियों से खरीदकर, अपने सदस्यों को बाजार से कम दर पर वस्तुएँ विक्रय करके उनके लाभ पहुँचाती हैं।",
-    "5. सरकारी सहायता - सरकार सहकारी समितियों को बहुत से वित्तीय अनुदान जस कम टकस, नीची ब्याज दर पर ऋण देकर सहायता प्रदान करती है।"
+    "1. Ease in Formation - Any ten adult persons having a common interest can come together to form it. The procedure of registration is also simple.",
+    "2. Legal Status (Stability) - Due to its separate legal existence, the death, insolvency, or incapacity of members has no effect on the society.",
+    "3. Limited Liability - The liability of its members is limited to the capital contributed by them.",
+    "4. Availability of Goods at Cheaper Rates - These societies buy goods directly from wholesalers and sell them to their members at prices lower than the market rate, thereby benefiting them.",
+    "5. Support from Government - The government provides assistance to cooperative societies through various financial concessions such as lower taxes and loans at low interest rates."
    ]
   },
   {
    "type": "heading",
-   "text": "सीमाएँ",
+   "text": "Limitations",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. पूँजी की कमी - सरकारी संगठन प्रायः सीमित साधनों वाले व्यक्तियों द्वारा बनाऐ जाते हैं इसलिए इनें सीमित पूंजी की समस्या का सामना करना पड़ता है।",
-    "2. अकुशल प्रबन्ध - इनका प्रबंध स्वयं ही उनके सदस्यों द्वारा किया जाता है जो कि पेशेवर कुशल और अनुभवी नहीं होते तथा समिति का संचालन प्रभावपूर्ण ढंग से नहीं कर सकते।",
-    "3. गोपनीयता का अभाव - इनको अपनी वार्षिक रिपोर्ट और खाते रजिस्ट्राट के पास भेजने होते हैं जिससे व्यवसाय की गोपनीय बातें भी सबके सामने आ जाती है।",
-    "4. अत्यधिक सरकारी नियंत्रण - सरकारी समितियाँ, राज्य सरकार के सहकारी विभाग के कानूनों और नियमों के अधीन होती हैं।",
-    "5. सदस्यों के बीच मतभेद - इनमें बहुत सी दशाओं में प्रबन्धकीय समिति तथा सदसयों के बीच मतभेद-विवाद उत्पन्न हो जाते हैं तथरा प्रबन्धकीय समिति सेवा के उद्देश्य को भूलकर, अपने स्वार्थ के लिए शासन करना आरम्भ कर देती है।"
+    "1. Limited Resources - Cooperative organisations are generally formed by persons of limited means, so they face the problem of shortage of capital.",
+    "2. Inefficiency in Management - They are managed by their own members who are not professionally qualified or experienced, and therefore cannot run the society effectively.",
+    "3. Lack of Secrecy - They have to submit their annual reports and accounts to the Registrar, which exposes confidential matters of the business to everyone.",
+    "4. Excessive Government Control - Cooperative societies are subject to the laws and rules of the Cooperative Department of the State Government.",
+    "5. Differences of Opinion Among Members - In many cases, differences and disputes arise between the managing committee and the members, and the managing committee forgets the motto of service and begins to rule for its own self-interest."
    ]
   },
   {
    "type": "text",
-   "text": "सहकारी संगठन को प्रकार"
+   "text": "Types of Cooperative Organisations"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उपभोक्ता सहकारी समिति- इनका मुख्य उद्देश्य मध्यस्थों के द्वारा किए जाने वाले ग्राहकों को शोषण को खत्म करना है। यह आम जरूरत की सभी वस्तुएँ सीधे उत्पादकों तथा थोक व्यापारियों से खरीदकर सदस्यों को उचित कीमतों पर उपलब्ध कराती हैं।",
-    "2. उत्पादक सहकारी समिति - इनका मुख्य उद्देश्य छोटे उत्पाद को मदद प्रदान करना है जिन्हें व्यक्तिगत रूप में उत्पादन के लिए जरूरी कच्चा माल, मशीनरी और आधुनिक तकनीक को जुटाने में कठिनाई होती है। ये समितियाँ दो प्रकार की होती है: i. (अ) एक दो जो अपने सदसयों को आवश्यक कच्चा माल, आगते, मशीनरी इत्यादि उचित मूल्य पर उपलब्ध कराती है। ii. दूसरी जो इन उत्पादकों द्वारा उत्पादित वस्तुओं को बेचती हैं।",
-    "3. सहकारी विपणन समितियाँ - यह छोटे उत्पादकों तथा कृषकों को जिन्हें अपने माल को लाभकारी मूल्यों में बेचने में कठिनाई होती है, की मदद करती है। यह अपने सदस्यों के लिए विभिन्न प्रकार की विपणन सम्बन्धी सुविधाएँ जैसे परिवहन, भण्डारण, पैकेजिंग, ग्रेडिंग व बाजार सर्वेक्षण का इंतजाम करती है। तथा यह अपने सदस्यों को उनके द्वारा तैयार किए गए माल के लिए उचित मूल्य दिलाने में मदद करती है।",
-    "4. सहकारी कृषि समिति - इनके सदस्य ये छोटे किसान होते है जो मिलकर सुविधाओं का प्रबन्ध करती है।",
-    "5. सहकारी साख समिति - इनका मुख्य उद्देश्य अपने सदस्यों को साहूकारों के चुंगल से बचाना होता है। यह अपने जरूरतमंद सदस्यों को आसान शर्ते तथा कम ब्याज पर ऋण उपलब्ध कराती हे |",
-    "6. सहकारी आवास समिति - इनका मुख्य उद्देश्य अपने सदस्यों को आसान शरतों व उचित मूल्यों पर फ्लैट अथवा प्लॉट उपलब्ध करना है।"
+    "1. Consumer Cooperative Society - Its main objective is to eliminate the exploitation of consumers by middlemen. It purchases goods of daily necessity directly from producers and wholesalers and makes them available to members at reasonable prices.",
+    "2. Producer Cooperative Society - Its main objective is to help small producers who find it difficult individually to arrange necessary raw materials, machinery, and modern technology for production. These societies are of two types: i. One that supplies necessary raw materials, inputs, machinery, etc., to its members at reasonable prices. ii. Another that sells the goods produced by these producers.",
+    "3. Cooperative Marketing Societies - They help small producers and farmers who face difficulty in selling their goods at remunerative prices. They arrange various marketing facilities for their members such as transportation, warehousing, packaging, grading, and market survey, and help their members get fair prices for the goods produced by them.",
+    "4. Cooperative Farming Society - Its members are small farmers who come together to jointly arrange farming facilities.",
+    "5. Cooperative Credit Society - Its main objective is to protect its members from the clutches of moneylenders. It provides loans to its needy members on easy terms and at low rates of interest.",
+    "6. Cooperative Housing Society - Its main objective is to provide flats or plots to its members on easy terms and at reasonable prices."
    ]
   },
   {
    "type": "heading",
-   "text": "संयुक्त पूँजी कम्पनी",
+   "text": "Joint Stock Company",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "संयुक्त पूंजी कम्पनी अर्थ- संयुक्त पूंजी कम्पनी व्यक्तियों के द्वारा बनाया गया ऐच्छिक संघ है। जिसका अपना एक अलग वैधानिक अस्तित्व, शाश्वत जीवन तथा सार्वमुद्रा होती है तथा इसकी पूंजी हस्तांतरणीय शेयरों में बंटी हुई होती है। लक्षण-"
+   "text": "Meaning of Joint Stock Company - A joint stock company is a voluntary association of persons having a separate legal entity, perpetual succession, and a common seal, and its capital is divided into transferable shares. Features -"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. गठन - भारतीय कपनी अधिनियम 1956 के अनुसार कपनी का पंजीकरण अनिवार्य है। कपंनी के गठन के लिए कई दस्तावेजों को तैयार करने और उन्हें रजिस्ट्रार के पास जमा करवाने तथा अन्य कई वैधानिक औपचारिकताएँ पूरी करनी पड़ती हैं।",
-    "2. पृथक वैधानिक अस्तित्व - इसकी रचना कानून के द्वारा होती है तथा समामेलन के कारण इसकी अपनी पृथक पहचान होती है। कानून की निगाह में कम्पनी तथा उसके सदस्य एक नहीं होते हैं।",
-    "3. शाश्वत अस्तित्व - संयुक्त पूंजी कम्पनी की रचना तथा इसका अंत केवल काननू के द्वारा ही किया जा सकता है। कम्पनी के अस्तित्व पर इसके शेयरधारियों के आने जाने, मृत्यु, पागलपन, दिवालियापन का कोई प्रभाव नहीं पड़ता।",
-    "4. सीमित दायित्व - कम्पनी के प्रत्येक सदस्य का दायित्व उसके द्वारा क्रय किए गए अंशों के अंकित मूल्य तक अथवा उसके द्वारा दी गई गारंटी की राशि तक सीमित होता है।",
-    "5. अंशों की हस्तांतरणीयता - कम्पनी की पूंजी हस्तांतरणीय शेयरों में बंटी हुई होती है | केवल निजी कंपनी के शेयरों के हस्तांतरण पर कुछ प्रतिबंध होते हैं |",
-    "6. सार्वमुद्र - एक कृत्रिम व्यक्ति होने के कारण कम्पनी हस्ताक्षर नहीं कर सकती। जिसके कारण हर कम्पनी की एक सार्वमुद्रा होती"
+    "1. Formation - According to the Indian Companies Act, 1956, registration of a company is compulsory. For the formation of a company, several documents have to be prepared and submitted to the Registrar, and many other legal formalities have to be completed.",
+    "2. Separate Legal Existence - It is created by law and acquires a distinct identity of its own upon incorporation. In the eyes of the law, a company and its members are not the same.",
+    "3. Perpetual Succession - A joint stock company can be created and brought to an end only by law. The existence of the company is not affected by the entry or exit, death, insanity, or insolvency of its shareholders.",
+    "4. Limited Liability - The liability of each member of a company is limited to the face value of the shares purchased by them or to the amount of guarantee given by them.",
+    "5. Transferability of Shares - The capital of a company is divided into transferable shares. Only a private company has certain restrictions on the transfer of shares.",
+    "6. Common Seal - Being an artificial person, a company cannot sign. Therefore, every company has a common seal"
    ]
   },
   {
    "type": "text",
-   "text": "है जो कम्पनी के अधिकारयुक्त हस्ताक्षर का र्य करती है। कम्पनी के हर महत्वपूर्ण दस्तावेज पर इसकी सार्वमुद्रा अंकित की जाती है।"
+   "text": "which acts as the official signature of the company. Its common seal is affixed on every important document of the company."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "7. नियंत्रण व प्रबंधन - कम्पनी का प्रबन्ध व नियन्त्रण निदेशक मंडल के द्वारा किया जाता है जिसका चयन सभी अंशधारियों के द्वारा वोट देकर किया जाता है। स्वामित्व एवं प्रबंध का अलग-अलग होना कम्पनी की एक महत्वपूण विशेषता है।"
+    "7. Control and Management - The management and control of a company is carried out by the Board of Directors, which is elected by all the shareholders through voting. Separation of ownership and management is an important feature of a company."
    ]
   },
   {
    "type": "text",
-   "text": "संयुक्त पूंजी कम्पनी के गुण"
+   "text": "Merits of a Joint Stock Company"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. सीमित दायित्व - अंशधारियों का दायित्व उनके द्वारा खरीदे गए शेयरों के अंकित मूल्य अथवा उनके द्वारा दी गई गारंटी की राशि तक सीमित होता है।",
-    "2. विशाल वित्तीय साधन - कम्पनी के पास वित्तीय साधन बहुत अधिक होते हैं। वह विभिन्न प्रकार की प्रतिभूतियां जारी करके, जनमा से जमा स्वीकार करके, विभिन्न वित्तीय संस्थाओं से ऋण लेकर – बहुत अधिक मात्रा में वित इकट्ठा कर सकती है।",
-    "3. अंशों के हस्तांतरण में सुविधा - कम्पनी के अंश बाजार में आसानी से खरीदे और बेचे जा सकते हैं। इस कारण आम जनता को कम्पनी में पैसा निवेश करने लिए प्रोत्साहन मिलता है।",
-    "4. स्थायी अस्तित्व - कम्पनी का अपने सदस्यों से पृथक अस्तित्व होने के कारण, उनकी मृत्यु दिवालियापन तथा अक्षमता का कम्पनी के अस्तित्व पर कोई प्रभाव नहीं पड़ता है।",
-    "5. वृद्धि और विस्तार - कम्पनी के पास विशाल वित्तीय साधन होते हैं, जिसकी वजह से इसका विस्तार तथा वृद्धि करना आसानी से संभव हो पाता है।",
-    "6. पेशेवर प्रबन्ध - विशाल वितीय साधन होने के कारण कम्पनी कुशल तथा पेशेवर व्यक्तियों की सेवाएं लेने में समर्थ होती है।"
+    "1. Limited Liability - The liability of shareholders is limited to the face value of the shares purchased by them or the amount guaranteed by them.",
+    "2. Huge Financial Resources - A company has vast financial resources. It can raise a huge amount of funds by issuing various types of securities, accepting deposits from the public, and taking loans from various financial institutions.",
+    "3. Ease in Transfer of Shares - Shares of a company can be easily bought and sold in the market. This encourages the general public to invest money in the company.",
+    "4. Perpetual Existence - Due to a company's separate existence from its members, their death, insolvency, or incapacity has no effect on the existence of the company.",
+    "5. Growth and Expansion - A company has vast financial resources, which makes its growth and expansion easily possible.",
+    "6. Professional Management - Having huge financial resources, a company is able to hire the services of skilled and professional personnel."
    ]
   },
   {
    "type": "text",
-   "text": "संयुक्त पूंजी कम्पनी की सीमाएँ"
+   "text": "Limitations of a Joint Stock Company"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. निर्माण की जटिल प्रक्रिया - कम्पनी के निर्माण की प्रक्रिया बहुत लम्बी, कठिन, जटिल होती है। इसमें लम्बी समयावधि लगती है तथा कोई कानूनी औपचारिकताओं को पूरा करना पड़ता है।",
-    "2. गोपनीयता का अभाव - कम्पनी को कम्पनी अधिनियम के प्रावधानों के अनुसार समय-समय पर कम्पनियों के रजिस्टोर को बहुत-सी सूचनाएँ देनी पड़ती हैं। ये समस्त सूचनाएँ जन साधारण को उपलब्ध होती हैं। इस कारणवश कम्पनी के लिए गोपनीयता बनाए रखना बहुत कठिन हैं।",
-    "3. निर्णय लेने में देरी - कम्पनी का वास्तविक प्रबंध संचालक मंडल द्वारा किया जाता हैं। इनकी मदद के लिए संस्था में उच्च, मध्य व निम्न स्तरीय प्रबंधक भी होते हैं। इस व्यवस्था में विभिन्न प्रस्तावों के सम्प्रेषण व अनुमोदन काफी समय लग जाता है। परिणामस्वरूप निर्णय लेने में देरी होती है।",
-    "4. प्रेरणा का अभाव - कम्पनी का प्रबन्ध स्वामियों के द्वारा नहीं बल्कि पेशेवर प्रबन्धकों के द्वारा किया जाता है। इन्हें संस्था से अपनी सेवाओं के बदले निश्चित वेतन प्राप्त होता है। इसीलिए कम्पनी में अधिक मेहनत व कुशलता से काम करने की प्रेरणा का अभाव होता है।",
-    "5. अल्पतंत्रीय प्रबन्ध - सिद्धातंत: कम्पनी एक लोकतात्रिक संस्था है परन्तु है, जो वास्तव में कुछ अंशधारियों के प्रतिनिधि होते हो कई बार यह निर्णय लेते समय अपने व्यक्तिगत हित और लाभ को ध्यान में रखते हैं तथा कम्पनी और अंशधारियों के हितों"
+    "1. Complexity in Formation - The process of forming a company is very long, difficult, and complex. It takes a long time and requires completing many legal formalities.",
+    "2. Lack of Secrecy - According to the provisions of the Companies Act, a company has to submit a lot of information to the Registrar of Companies from time to time. All this information is available to the general public. For this reason, it is very difficult for a company to maintain secrecy.",
+    "3. Delay in Decision Making - The actual management of a company is carried out by the Board of Directors. To assist them, there are also top, middle, and lower-level managers in the organisation. In this system, communicating and approving various proposals takes considerable time. Consequently, there is a delay in decision making.",
+    "4. Lack of Motivation - A company is managed not by its owners but by professional managers. They receive a fixed salary from the organisation in return for their services. Therefore, there is a lack of motivation to work with greater effort and efficiency in a company.",
+    "5. Oligarchic Management - In theory, a company is a democratic institution, but in reality, its management is controlled by a few individuals who are representatives of a few shareholders; many times while making decisions they keep their personal interest and profit in mind and"
    ]
   },
   {
    "type": "text",
-   "text": "की अवहेलना कर देते हैं।"
+   "text": "disregard the interests of the company and the shareholders."
   },
   {
    "type": "heading",
-   "text": "कम्पनियों के प्रकार",
+   "text": "Types of Companies",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "स्वामित्व के आधार पर कम्पनियाँ दो प्रकार की होती है:- 1. निजी कम्पनी 2. सार्वजनिक कम्पनी निजी कम्पनी कम्पनी अधिनियम, 2013 की धरा 2(68) के अनुसार निजी कम्पनी का आश्य एक ऐसी कम्पनी से है जो:-"
+   "text": "On the basis of ownership, companies are of two types: 1. Private Company 2. Public Company. Private Company - According to Section 2(68) of the Companies Act, 2013, a private company means a company which:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. अपने सदस्यों के अंश हस्तांतरण के अधिकार पर प्रतिबंध लगाती है।",
-    "2. अपने सदस्यों की संख्या 2 से 200 तक सीमित रखती है जिसमें कम्पनी के वर्तमान व भूतपूर्व कर्मचारी (जो कि कम्पनी के सदस्य भी है) की गणना नहीं होती |",
-    "3. अपने अंशों के विनियोग के लिए जनता को आमंत्रित करने पर प्रतिबंध लगाती है।",
-    "4. अपने जन विक्षेपों में विनियोग के लिए जनता को आमंत्रित करने पर प्रतिबंध लगाती है।",
-    "5. चुकता अंश पूंजी की न्यूनतम राशि 1 लाख रूपये रखती है।"
+    "1. Restricts the right of its members to transfer its shares.",
+    "2. Limits the number of its members from 2 to 200, excluding present and past employees of the company (who are also members of the company).",
+    "3. Prohibits any invitation to the public to subscribe for its shares.",
+    "4. Prohibits any invitation to the public to invest in its public deposits.",
+    "5. Has a minimum paid-up share capital of Rs. 1 lakh."
    ]
   },
   {
    "type": "text",
-   "text": "सार्वजनिक कम्पनी कम्पनी अधिनियम, 2013 की धरा 2(71) के अनुसार \"सार्वजनिक कम्पनी का आश्य ऐसी कम्पनी से है जो कि निजी नहीं है।”"
+   "text": "Public Company - According to Section 2(71) of the Companies Act, 2013, \"a public company means a company which is not a private company.\""
   },
   {
    "type": "heading",
-   "text": "एक सार्वजनिक कम्पनी वह है",
+   "text": "A public company is one",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. जिसके अंशो के हस्तांतरण पर कोई प्रतिबन्ध नहीं होता।",
-    "2. जिसकी अधिकतम सदस्य संख्या पर कोई प्रतिबन्ध नहीं होता।",
-    "3. जो अंशो व ऋणपत्रों में विनियोग के लिए जनता को अमंत्रित कर सकती है।",
-    "4. जो जन निक्षेपों में विनियोग के लिए जनता को आमंत्रित कर सकती है।",
-    "5. जो चुकता अंश पूंजी की राशि न्यूनतम 5 लाख रूपये रखती है।"
+    "1. Which has no restriction on the transfer of its shares.",
+    "2. Which has no limit on the maximum number of members.",
+    "3. Which can invite the public to subscribe for its shares and debentures.",
+    "4. Which can invite the public to invest in its public deposits.",
+    "5. Which has a minimum paid-up share capital of Rs. 5 lakh."
    ]
   },
   {
    "type": "text",
-   "text": "निजी और सार्वजनिक कम्पनी में अन्तर आधार निजी कंपनी सार्वजनिक"
+   "text": "Difference between Private and Public Company | Basis | Private Company | Public Company"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. नाम अंत में 'प्राइवेटलिमिटेड' शब्द का होना अनिवार्य है अंत में केवल ' लिमिडेट' शब्द का होना अनिवार्य | है।",
-    "2. सदस्यों की न्यूनतम-2 न्यूनतम-7 संख्या अधिकतम-50 अधिकतम- कोई सीमा नहीं",
-    "3. संचालको की संख्या कम से कम 2 संचालक कम से कम 3 संचालक",
-    "4. न्यूनतम चुकता"
+    "1. Name: It is compulsory to have the words 'Private Limited' at the end | It is compulsory to have only the word 'Limited' at the end.",
+    "2. Number of members: Minimum - 2, Maximum - 50 | Minimum - 7, Maximum - No limit",
+    "3. Number of directors: At least 2 directors | At least 3 directors",
+    "4. Minimum paid-up"
    ]
   },
   {
    "type": "text",
-   "text": "1 लाख 5 लाख अंश पूंजी"
+   "text": "share capital: Rs. 1 lakh | Rs. 5 lakh"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "5. जनता को ऋणपत्रों को निर्गमित करने के लिए जनता को ऋणपत्रों को निर्गमित करने के लिए जनता को आमंत्रण अमंत्रित नहीं कर सकती | आमंत्रित कर सकती है |",
-    "6. अंश का हस्तांतरण अंशों का हस्तांतरण की स्वतंत्रता नहीं है | अंशों को हस्तांतरित कर सकती है |",
-    "7. सदस्यों की सूचि सदस्यों की सूचि बनाना आवश्यक नहीं है |"
+    "5. Invitation to public: Cannot invite the public to subscribe for debentures | Can invite the public to subscribe for debentures.",
+    "6. Transfer of shares: There is no freedom to transfer shares | Shares can be transferred.",
+    "7. Index of members: It is not necessary to maintain an index of members |"
    ]
   },
   {
    "type": "text",
-   "text": "50 यदि सदस्यों की संख्या से अधिक है, तो सूचि बनाना अनिवार्य है |"
+   "text": "If the number of members exceeds 50, it is compulsory to maintain an index."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "8. ारभ समामेलन का माण-प मिलने के baad यापारारभ करने का माणप के baad"
+    "8. Commencement of business: After receiving the Certificate of Incorporation | After receiving the Certificate of Commencement of Business"
    ]
   },
   {
    "type": "text",
-   "text": "एक व्यक्ति कम्पनी (OPC) इसका अभिप्राय एक ऐसी कम्पनी से है जिसमें केवल एक ही व्यक्ति सदस्य होता है तथा जो सामान्य कम्पनी के सिद्धांत पर काम करती है। OPC की स्थापना के कारण"
+   "text": "One Person Company (OPC) - It refers to a company in which there is only one person as a member and which works on the principles of a normal company. Reasons for establishing OPC:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. असंगठित क्षेत्र को संगठित बनाना- OPC के अस्तिव में आने से एकाकी व्यापारियों को असंगठित क्षेत्र से संगठित क्षेत्र में प्रवेश करने का अच्छा अवसर प्राप्त हुआ है। अब एक ाकी व्यापारी दूसरे लोगों को साथ मिलाए बिना भी एक कम्पनी की स्थापना कर सकता है जिससे उसे संगठित क्षेत्र के सभी लाभ प्राप्त होंगे।",
-    "2. गलत ढंग से होने वाली निजी कम्पनी की स्थापना को रोकना: अब कम्पनी की स्थापना के लिए केवल औपचारिक्ता पूरी करने हेतु किसी दूसरे व्यक्ति को नाममात्र के लिए साथ मिलाने की जरूरत नहीं होगी।"
+    "1. Making the unorganised sector organised - With the coming of OPC into existence, sole proprietors have got a good opportunity to enter the organised sector from the unorganised sector. Now a sole trader can establish a company even without joining other people, thereby getting all the benefits of the organised sector.",
+    "2. Preventing improper formation of private companies: Now, to establish a company, there will be no need to nominally include another person merely to complete legal formalities."
    ]
   },
   {
    "type": "text",
-   "text": "OPC की विशेषताएँ"
+   "text": "Features of OPC"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. केवल एक व्यक्ति का होना जरूरी",
-    "2. निजी कम्पनी जैसी स्थिति",
-    "3. सीमित दायित्व",
-    "4. संचालकों की संख्या 15 तक हो सकती है।",
-    "5. OPC को वार्षिक साधरण सभा बुलाने की छूट है।",
-    "6. पृथक वैधनिक अस्तित्व",
-    "7. स्थायी अस्तित्व कम्पनी का निर्माण कम्पनी के निर्माण का अर्थ एक नई कम्पनी को अस्तित्व में लाना तथा उसका व्यवसाय प्रारम्भ कराने से होता है। एक नई कम्पनी"
+    "1. Requirement of only one person",
+    "2. Status similar to a private company",
+    "3. Limited liability",
+    "4. The number of directors can be up to 15.",
+    "5. OPC is exempted from calling an Annual General Meeting.",
+    "6. Separate legal entity",
+    "7. Perpetual existence. Formation of a Company - Formation of a company means bringing a new company into existence and starting its business. A new company"
    ]
   },
   {
    "type": "heading",
-   "text": "के निर्माण की निम्नलिखित अवस्थाएं है",
+   "text": "has the following stages of formation:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) प्रवर्तन (2) निगमन (3) पूजी अभिदान (4) व्यवसाय का आरम्भ करना"
+    "(1) Promotion (2) Incorporation (3) Capital Subscription (4) Commencement of Business"
    ]
   },
   {
    "type": "text",
-   "text": "एक प्राईवेट कम्पनी को प्रथम दो अवस्थाओं से गुजरना होता है लेकिन एक सार्वजनिक कम्पनी को चारों अवस्थाओं से गुजरना होता है।"
+   "text": "A private company has to go through the first two stages, whereas a public company has to go through all four stages."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. प्रवर्तन - प्रवर्तन के अन्तर्गत व्यवसायिक अवसरों की खोज की जाती है तथा कम्पनी का निर्माण किया जाता है। प्रवर्तन में उठाये जाने वाले कदम i. व्यावसायिक अवसरों की पहचान करना - प्रवर्तक का प्रथम कार्य है व्यावसायिक अवसरों की पहचान करना कि किस वस्तु या सेवा का निर्माण किया जाये। ii. सम्भावना अध्ययन - अवसरों की पहचान करने के बाद प्रवर्तक तकनीकी सम्भावना, वित्तीय और आर्थिक सम्भावना का अध्ययन करता है। iii. नाम की स्वीकृति प्राप्त करना - कम्पनी के नाम को छांटने के बाद प्रवर्तक उसे कम्पनी के रजिस्ट्रार के पास स्वीकृति के लिए प्रार्थना-पत्र देता है। iv. पार्षद सीमा नियम के हस्ताक्षर कर्त्ताओं को निर्धारित करना - प्रवर्तक को कंपनी के संचालकों को नियुक्त करना पड़ता है ताकि पार्षद सीमा नियम पर हस्ताक्षर कर सके। v. पेशेवरों की नियुक्ति - प्रवर्तकों को कम्पनी के मर्चेट बैंकर्स तथा अंकेक्षकों की नियुक्ति करनी पड़ती है। vi. आवश्यक प्रपत्र तैयार करना - प्रवर्तकों को पार्षद सीमा नियम, पार्षद अन्तर्नियम आदि वैधानिक दस्तावेजों को रजिस्ट्रार के पास भेजने के लिए तैयार कराना पड़ता है।",
-    "2. निगमन - निगमन का अर्थ कम्पनी अधिनियम 1956 के अधीन कम्पनी का रजिस्ट्रेशन कराने एवं निगमन प्रमाण-पत्र प्राप्त करने से होता है। निगमन अवस्था में उठाये जाने वाले कदम: i. निगमन हेतु आवदेन देना - कम्पनी के प्रवर्तक को कम्पनी का रजिस्ट्रेश कराने के लिए राज्य के रजिस्ट्रार के पास आवदेन-पत्र भेजना होता है। ii. आवश्यक प्रपत्र जमा कराना - प्रवर्तकों को निम्नलिखित प्रपत्र जमा कराने होते हैं:",
-    "1. पार्षद सीमा नियम",
-    "2. पार्षद अंतर्नियम",
-    "3. पंजीकृत पूजी का विवरण",
-    "4. संचालकों की स्वीकृति",
-    "5. प्रस्तावित प्रबन्ध संचालकों के साथ ठहराव",
-    "6. वैधानिक घोषणा iii. शुल्क का भुगतान - उपरोक्त प्रपत्रों के साथ रजिस्ट्रेशन की फीस जमा करानी पड़ती है। यह फीस अधिकृत पूंजी पर निर्भर करती है। iv. रजिस्ट्रेशन - रजिस्ट्रार सभी दस्तावेजों की जांच करता है। जांच ठीक पाये जाने के बाद वह कम्पनी का नाम रजिस्टर कर लेता है। v. निगमन का प्रामण-पत्रा प्राप्त करना – कम्पनी का नाम रजिस्ट्रार हो जाने के बाद रजिस्ट्रार निगमन प्रमाण-पत्र जारी करता है। जिसे कम्पनी का जन्म प्रमाण-पत्र कहा जाता है।",
-    "3. पूंजी अभिदान - एक सार्वजनिक कम्पनी अंशों व ऋण-पत्रों को जारी करके, जनता से कोष प्राप्त कर सकती है। इसके लिए इसे"
+    "1. Promotion - Under promotion, business opportunities are discovered and a company is formed. Steps taken in promotion: i. Identification of business opportunity - The first function of a promoter is to identify business opportunities, i.e., which good or service should be produced. ii. Feasibility studies - After identifying opportunities, the promoter conducts studies on technical feasibility, financial feasibility, and economic feasibility. iii. Name approval - After selecting the name of the company, the promoter submits an application to the Registrar of Companies for its approval. iv. Fixing up signatories to the Memorandum of Association - The promoter has to appoint directors of the company so that they can sign the Memorandum of Association. v. Appointment of professionals - The promoters have to appoint merchant bankers and auditors for the company. vi. Preparation of necessary documents - The promoters have to get legal documents such as Memorandum of Association, Articles of Association, etc., prepared for submission to the Registrar.",
+    "2. Incorporation - Incorporation means getting the company registered under the Companies Act, 1956 and obtaining the Certificate of Incorporation. Steps taken in the incorporation stage: i. Filing of application for incorporation - The promoter of the company has to send an application to the Registrar of the State for registering the company. ii. Filing of necessary documents - The promoters have to submit the following documents:",
+    "1. Memorandum of Association",
+    "2. Articles of Association",
+    "3. Statement of registered capital",
+    "4. Consent of directors",
+    "5. Agreement with proposed Managing Director",
+    "6. Statutory declaration. iii. Payment of fees - Along with the above documents, registration fees have to be deposited. This fee depends on the authorised capital. iv. Registration - The Registrar scrutinises all documents. On finding them in order, the Registrar registers the name of the company. v. Obtaining the Certificate of Incorporation - After registering the company's name, the Registrar issues the Certificate of Incorporation, which is called the birth certificate of the company.",
+    "3. Capital Subscription - A public company can raise funds from the public by issuing shares and debentures. For this, it has to"
    ]
   },
   {
    "type": "text",
-   "text": "प्रविवरण जारी करना होता है तथा निम्न कदम उठाने होते हैं। i. सेबी से स्वीकृति प्राप्त करना - सेबी भारतीय पूंजी बाजार को नियन्त्रित करती है एक सार्वजनिक कम्पनी को जनता से पूंजी जुटाने के लिए सेबी से मंजूरी लेनी पड़ती है। ii. प्रविवरण फाईल करना - प्रविवरण का अर्थ ऐसे प्रपत्र से जो जनता से निक्षेप आमंत्रित करता है। कम्पनी के अंशों या ऋणपत्रों को क्रय करने के लिए जनता के आमंत्रित करता है। iii."
+   "text": "issue a prospectus and take the following steps: i. SEBI Approval - SEBI regulates the Indian capital market. A public company has to obtain approval from SEBI to raise capital from the public. ii. Filing of Prospectus - Prospectus means a document that invites deposits from the public or invites the public to purchase shares or debentures of the company. iii."
   },
   {
    "type": "text",
-   "text": "बैंकर्स दलालों एवं अभिगोपकों की नियुक्ति - कम्पनी द्वारा नियुक्त बैंक आवेदन राशि प्राप्त करते हैं दलाल जनता को शेयर आवेदन करने के लिए प्रोत्साहित करते हैं यदि जनता सभी शेयर के लिए आवेदन नहीं करती तो अभिगोपक कमीशन लेकर सभी शेयर खरीद लेते हैं। iv. न्यूनतम अभिदान - सेबी के अनुसार न्यूनतम अभिदान की राशि कुल निर्गमन का 90 प्रतिशत होना चाहिए नहीं तो शेयरों का आबंटन नहीं किया जाएगा तथा कम्पनी को आगामी 10 दिनों में आववेद राशि को वापस करना होगा | v."
+   "text": "Appointment of Bankers, Brokers, and Underwriters - Banks appointed by the company receive application money, brokers encourage the public to apply for shares, and if the public does not apply for all shares, underwriters purchase the remaining shares for a commission. iv. Minimum Subscription - According to SEBI, the amount of minimum subscription must be 90 percent of the total issue; otherwise, allotment of shares cannot be made and the company must refund the application money within the next 10 days. v."
   },
   {
    "type": "text",
-   "text": "स्टाक एक्सचेज को आवेदन करना - एक सार्वजनिक कम्पनी को अपने शेयर किसी शेयर बाजार में लिस्ट कराना आवश्यक है। इसलिए प्रवर्तक किसी शेयर बाजार में आववेद करते हैं। vi. अंशों का आबंटन - अंशों के आबंटन से अभिप्राय प्राप्त किये गये आवेदन-पत्रों को स्वीकार करना है। शेयर होल्डर को आबंट पत्र भेजा जाता है तथा रजिस्ट्रार के पास शेयर होल्डर का नाम, पता व अन्य जानकारी भेजी जाती है।"
+   "text": "Application to Stock Exchange - It is necessary for a public company to get its shares listed on a stock exchange. Therefore, promoters apply to a stock exchange. vi. Allotment of Shares - Allotment of shares means accepting the applications received. Allotment letters are sent to shareholders, and the names, addresses, and other details of shareholders are sent to the Registrar."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. व्यवसाय आरम्भ करना - एक सार्वजनिक कम्पनी को व्यवसाय आरम्भ करने के प्रमाण-पत्र की आवश्यकता होती है। इसे प्राप्त करने के लिए रजिस्ट्रर के पास निम्नलिखित प्रमाण-पत्र भेजने आवश्यक है। i. इस बात की घोषणा की न्यूनतम अभिदान 90 प्रतिशत प्राप्त कर लिया गया है। ii. इस बात की घोषणा की सभी संचालकों ने जितने शेयर प्राप्त किये हैं उनकी राशि जमा करा दी है। iii. इस बात की घोषणा की उपरोक्त आवश्यकताएं पूर्ण कर ली गई हैं। इन घोषणाओं पर सभी संचालकों के हस्ताक्षर होने चाहिए।"
+    "4. Commencement of Business - A public company requires a Certificate of Commencement of Business. To obtain it, the following declarations must be submitted to the Registrar: i. A declaration that minimum subscription of 90 percent has been received. ii. A declaration that all directors have paid the money for the shares taken by them. iii. A declaration that the above requirements have been fulfilled. These declarations must be signed by all the directors."
    ]
   },
   {
    "type": "text",
-   "text": "कम्पनी के निर्माण के प्रयोग किये जाने वाले महत्वपूर्ण प्रपत्र"
+   "text": "Important Documents Used in the Formation of a Company"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. पार्षद सीमा नियम - पार्षद सीमा नियम कम्पनी का महत्वपूर्ण दस्तावेज है। बिना पार्षद नियम के कोई भी कम्पनी रजिसटर्ड नहीं कराई जा सकती। इसे कम्पनी का जीवन दायी दस्तावेज भी कहा जाता है। i. स्थान वाक्य - इस वाक्य में उस राज्य का नाम लिखा जाता है जिसमें कम्पनी का प्रजीकृत कार्यालय स्थापित किया जाता है। ii. उद्देश्य वाक्य - इस वाक्य में कम्पनी के मुख्य उद्देश्य तथा मुख्य उद्देश्य के सहायक उद्देश्य दिये रहते हैं iii. दायित्व वाक्य - इस वाक्य के अन्तर्गत यह बताया जाता है कि कम्पनी के सदस्यों का दायित्व उसके द्वारा लियें गए अंशों पर अदत्त राशि तक सीमित है। iv. पूंजी वाक्य - इस वाक्य के अन्तर्गत उस पूंजी की मात्रा को निर्धारित किया जाता है। जिसमें कम्पनी का पंजीयन किया गया है।",
-    "2. पार्षद अन्तर्नियम - पार्षद अंतर्नियम में कम्पनी के आन्तरिक प्रबन्ध के नियम दिये जाते हैं। यह कम्पनी के संचालकों एवं अधिकारियों के अधिकार एवं कर्तव्यों का वर्णन करता है।"
+    "1. Memorandum of Association - Memorandum of Association is an important document of a company. No company can be registered without a Memorandum of Association. It is also called the life-giving document of the company. i. Registered Office Clause - This clause specifies the name of the state in which the registered office of the company is established. ii. Objects Clause - This clause states the main objects of the company and objects incidental to the main objects. iii. Liability Clause - This clause specifies that the liability of the members of the company is limited to the amount unpaid on the shares held by them. iv. Capital Clause - This clause specifies the amount of capital with which the company is registered.",
+    "2. Articles of Association - Articles of Association contain the rules regarding the internal management of the company. It describes the powers and duties of the directors and officers of the company."
    ]
   },
   {
    "type": "text",
-   "text": "पार्षद - अन्तर्नियम की विषय सामग्री i. अंश पूंजी की राशि एवं अंशों के वर्ग ii. प्रत्येक वर्ग के शेयर धारक के अधिकार iii. शेयर के आबंटन की प्रक्रिया iv. शेयर जारी करने की प्रक्रिया v. शेयरों के हरण करने एवं पुनः जारी करने की प्रक्रिया vi. सभाओं में वोट देने एवं प्राक्सी सम्बन्धी नियम vii. संचालकों के नियुक्त करने व हटाने की प्रक्रिया viii. लाभांश की घोषणा एवं भुगतान सम्बन्धी नियम ix. पूंजी के परिवर्तन की प्रक्रिया x. कम्पनी के समापन की प्रक्रिया"
+   "text": "Contents of Articles of Association: i. Amount of share capital and classes of shares ii. Rights of shareholders of each class iii. Procedure for allotment of shares iv. Procedure for issue of shares v. Procedure for forfeiture and re-issue of shares vi. Rules regarding voting and proxy at meetings vii. Procedure for appointment and removal of directors viii. Rules regarding declaration and payment of dividend ix. Procedure for alteration of capital x. Procedure for winding up of the company"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. प्रविवरण - प्रविवरण एक ऐसा प्रपत्र है जो जनता को शेयर या ऋण खरीदने के लिए आमन्त्रित करता है। इसमें कम्पनी का पूरा इतिहास होता है। कमानी क वर्तमान एवं भावी समावनाएं नियोजकों को बताई प्रविवरण की विषय सामग्री - i. इस कमानीका नाम पता एवं जिप्ट ऑफसक पता दिया जाता ii. कम्पनी के मुख्य उद्देश्य। iii. कम्पनी की पंजीकृत पूंजी एवं अंशों के प्रकार। iv. संचालकों के नाम एवं पते। v. बैंक का नाम, ब्रेकर का नाम एवं अभिगोपकों के नाम। vi. मचेन्ट बैंकर्स के नाम।",
-    "4. स्थानापन्न प्रविवरण - एक सार्वजनिक कम्पनी जो कम्पनी में धन विनियोग करने के लिए साधारण जनता को आमंत्रित नहीं करना चाहती वह प्रविवरण को निर्गमित नहीं करती। इस स्थिति में उसे कम्पनियों के रजिस्ट्रार के पास एक 'स्थानापन्न प्रविवरण दाखिल करना होगा। यह सभी संचालकों द्वारा हस्ताक्षरित किया जाना चाहिए और इसका एक प्रति रजिस्ट्रार के पास जमा की जानी चाहिए। प्रविवरण आबंटन से कम-से-कम तीन दिन पहले दाखिल कर देना चाहिए।"
+    "3. Prospectus - A prospectus is a document that invites the public to purchase shares or debentures. It contains the complete history of the company and informs investors about the present and future prospects of the company. Contents of Prospectus - i. Name, address, and registered office address of the company are given. ii. Main objects of the company. iii. Registered capital of the company and types of shares. iv. Names and addresses of the directors. v. Names of the bank, brokers, and underwriters. vi. Names of merchant bankers.",
+    "4. Statement in Lieu of Prospectus - A public company which does not want to invite the general public to invest money in the company does not issue a prospectus. In this situation, it has to file a 'Statement in Lieu of Prospectus' with the Registrar of Companies. It must be signed by all the directors and a copy must be deposited with the Registrar. The statement must be filed at least three days before allotment."
    ]
   },
   {
    "type": "text",
-   "text": "पार्षद सीमा नियम तथा पार्ष अन्तर्नियम में अंतर (Memorandum of Association) (Article of Association) अंतर का अधार पार्षद सीमानियम पार्षद अन्तर्नियम"
+   "text": "Difference between Memorandum of Association and Articles of Association | Basis of Difference | Memorandum of Association | Articles of Association"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उेयकपनी के उेय का वणन करना है। पाषद सीमानियम मवणितउेय को पूरा करने के लिए नियम बनाना है।",
-    "2. स्थिति... | कम्पनी का अत्यन्त महत्वपूर्ण प्रलेख है। कम्पनी का सहायक प्रलेख है।",
-    "3. वैधता द्वारा किए गए कार्य नहीं माने जाते तथा इनकी पुष्टि समस्त... | कार्य भी अवैध होगें परंतु इनकी पुष्टि बाद में सीमानियम मे प्रदत्त शक्तियों से बाहर किए गए कार्य कम्पनी. | अंतर्नियमों में प्रदत्त शक्तियों से बाहर किए गए"
+    "1. Objective: Defines the objects of the company | Lays down rules to achieve the objects stated in the Memorandum of Association.",
+    "2. Position: It is the most important document of the company | It is a subsidiary document of the company.",
+    "3. Validity: Acts done beyond the powers given in the Memorandum are not considered acts of the company and cannot be ratified even by all | Acts done beyond the powers given in the Articles are also invalid, but their ratification later"
    ]
   },
   {
    "type": "text",
-   "text": "सदस्य भी नहीं कर सकते। सदस्यों द्वारा संभव है।"
+   "text": "the members. | is possible by the members."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. संबंध यह कपनी तथा बाहरी लोग के मयसंबंधकयाया यह सदय और कपनी के मयसंबंधक करता है। व्याख्या करता है।",
-    "5. आवश्यकता परंतु सार्वजानिक कंपनी के लिए यह आवश्यक कम्पनी का रजिस्ट्रेशन कराते समय इसको जमा करना पड़ता है। निजी कम्पनी के लिए इसका होना अनिवार्य है"
+    "4. Relationship: It defines the relationship between the company and outsiders | It defines the relationship between the members and the company.",
+    "5. Necessity: It has to be submitted at the time of registration of the company | It is compulsory for a private company, whereas for a public company it is"
    ]
   },
   {
    "type": "text",
-   "text": "नहीं है |"
+   "text": "not compulsory."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "6. परवतन इसको आसानी से परवतितनह किया जा सकता। कई इसम विशेष तावारा आसानी से परवतन मामलों में न्यायालय की स्वीकृति आवश्यक होती है। किया जा सकता है |"
+    "6. Alteration: It cannot be altered easily; in many cases approval of the court is required | It can be altered easily by passing a special resolution."
    ]
   },
   {
    "type": "heading",
-   "text": "व्यवसाय के उपक्रम के चयन में विचारणीय कारक",
+   "text": "Factors to be Considered in Selecting a Form of Business Organisation",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "व्यावसायिक संगठन के प्रारूप का चुनाव करते समय निम्न कारकों का ध्यान रखना चाहिए:-"
+   "text": "While selecting a form of business organisation, the following factors should be kept in mind:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रारंभिक लागत - एकल स्वामित्व संगठन की स्थापना के लिए कोई कानूनी औपचारिकताएँ नहीं करनी पड़ती तथा कम खर्च में हो जाती है। जबकि कम्पनी के निर्माण की कानूनी प्रक्रिया खर्चीली तथा लम्बी है। इसलिए एकल स्वामित्व अधिक उचित है।",
-    "2. दायित्व - एकल स्वामित्व और साझेदारी स्वामी का दायित्व असीमित होता है। परंतु सहकारी समितियों तथा कम्पनियों में दायित्व सीमित होता है। इसलिए, कम्पनी संगठन अधिक उचित है।",
-    "3. निरंतरता- एकल स्वामित्व तथा साझेदारी फर्मा में मृत्यु दिवालियापन या पागलपन होने पर संगठन को बंद करना पड़ता है परंतु सयुक्त हिन्दू व्यवसायों, सहकारी समितियों एक कम्पनी की निरतंरता पर इन घटकों का उपयुक्त रहती हैं।",
-    "4. प्रबंध की योग्यता - एकल स्वामित्व तथा संयुक्त हिन्दू परिवार संगठनों में प्रचालन के सभी क्षेत्रों में विशेषज्ञों की सेवाएँ प्रदान करना कठिन होता है जबकि कम्पनियों एवं साझेदारी संगठनों में इसकी सम्भावनाएँ अधिक होती है।",
-    "5. पूँजी की आवश्यकता - बड़ी मात्रा में पूँजी जुटाने के लिए कपनी अधिक श्रेष्ठ होती है जबकि मध्य एवं छोटे आकार के व्यवसायों के लिए साझेदारी या एकल सवामित्व अधिक उपयुक्त रहेंगे।",
-    "6. नियंत्रण - सीधे नियंत्रण एवं निर्णय लेने के लिए एकल स्वामित्व को पंसद किया जाता है जबकि स्वातिमयों के नियंत्रण तथा निर्णय में भागीदारी के लिए साझेदारी या कम्पनी को अपनाया जाता है।",
-    "7. व्यवसाय की प्रकृति - ग्राहकों से सीधे संपर्क के लिए एकल स्वामित्व वहाँ साझेदारी अधिक उपयुक्त रहती है।"
+    "1. Initial Cost - No legal formalities are required for setting up a sole proprietorship and it is established at low cost, whereas the legal procedure for forming a company is expensive and lengthy. Therefore, sole proprietorship is more suitable.",
+    "2. Liability - In sole proprietorship and partnership, the liability of the owner is unlimited. However, in cooperative societies and companies, liability is limited. Therefore, the company organisation is more suitable.",
+    "3. Continuity - In sole proprietorship and partnership firms, the organisation has to be closed down on the death, insolvency, or insanity of the owner or partner, whereas these factors do not affect the continuity of Joint Hindu Family businesses, cooperative societies, and companies, making them more suitable.",
+    "4. Management Ability - In sole proprietorship and Joint Hindu Family organisations, it is difficult to provide the services of experts in all areas of operations, whereas in companies and partnership organisations, the possibilities for this are greater.",
+    "5. Capital Requirement - For raising a large amount of capital, a company is superior, whereas for medium and small-sized businesses, partnership or sole proprietorship would be more suitable.",
+    "6. Control - For direct control and quick decision-making, sole proprietorship is preferred, whereas for shared control and participation in decision-making, partnership or company is adopted.",
+    "7. Nature of Business - For direct contact with customers, sole proprietorship and partnership are more suitable."
    ]
   },
   {
@@ -668,19 +668,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "व्यावसायिक संगठन"
+     "label": "Business Organisation"
     },
     {
      "icon": "ic_2",
-     "label": "एकल स्वामित्व के"
+     "label": "Of Sole Proprietorship"
     },
     {
      "icon": "ic_3",
-     "label": "दयाभाग प्रणाली म"
+     "label": "In the Dayabhaga System"
     },
     {
      "icon": "ic_4",
-     "label": "संयुक्त हिन्दू प"
+     "label": "Joint Hindu Family"
     }
    ]
   }

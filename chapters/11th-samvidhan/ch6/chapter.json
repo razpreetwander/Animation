@@ -1,122 +1,122 @@
 {
- "title": "पाठ - 6 न्यायपालिका",
- "subtitle": "BHARAT KA SAMVIDHAN · GRADE 11 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6 - Judiciary",
+ "subtitle": "INDIAN CONSTITUTION AT WORK · GRADE 11 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- न्यायपालिका सरकार का महत्वपूर्ण तीसरा अंग है जिसे विभिन्न व्यक्तियों या निजी संस्थाओं ने आपसी विवादों को हल करने वाले पंच के रूप में देखा जाता है कि कानून के शासन की रक्षा और कानून की सर्वोच्चता को सुनिश्चित दबाव से मुक्त होकर स्वतंत्र निर्णय ले सकें | न्यायपालिका देश के संविधान लोकतान्त्रिक परम्परा और जनता के प्रति जवाबदेह है | न्यायपालिका देश की लोकतांत्रिक राजनीतिक संरचना का एक हिस्सा है।"
+   "text": "Points to Remember: The judiciary is the important third organ of government, which is viewed as an arbitrator in resolving disputes between individuals or private institutions, ensuring the protection of the rule of law and supremacy of law by taking independent decisions free from pressure. The judiciary is accountable to the Constitution, democratic traditions, and the people of the country. The judiciary is a part of the democratic political structure of the country."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 6 न्यायपालिका",
+   "caption": "Chapter 6 - Judiciary",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "न्यायपालिका देश के संविधान, लोकतांत्रिक परंपरा और जनता को प्रति जवाब देह है। कानून के शासन’ का भाव कानून के समक्ष सभी समान है। न्यायपालिका भी स्वतंत्रता न्यायपालिका किसी भी राजनीतिक दबाव से मुक्त हो। विधायिका और कार्यपालिका न्यायपालिका के कार्यों में किसी प्रकार की बाधा न पहुचाएं ताकि कार्यों में वह ठीक ढ़ग से न्याय कर सके। न्यायाधीश बिना भय या भेदभाव के अपना कार्य कर सके। न्यायाधीश के रूप में नियुक्त होने के लिए किसी व्यक्ति को वकालत का अनुभव या कानून का विशेषज्ञ होना चाहिए।"
+   "text": "The judiciary is accountable to the Constitution, to democratic traditions, and to the people of the country. 'Rule of Law' implies that all are equal before the law. Independence of the judiciary means that the judiciary must be free from any political pressure. The legislature and the executive must not interfere in the functioning of the judiciary so that it can dispense justice properly, and judges must be able to perform their duties without fear or favour. To be appointed as a judge, a person must have experience as a lawyer or be well versed in law."
   },
   {
    "type": "text",
-   "text": "इनका निश्चित कार्यकाल होता है। वे सेवा निवृत्त होने तक पद पर बने रहते है। विशेष स्थितियों में न्यायधीशों को हटाया जा सकता है। न्यायपालिका, विधायिका या कार्यपालिका पर वित्तीय रूप से निर्भर नहीं है।"
+   "text": "Judges have a fixed tenure; they hold office till reaching the age of retirement. Only in exceptional cases may judges be removed. The judiciary is not financially dependent on either the executive or the legislature."
   },
   {
    "type": "def",
-   "term": "न्यायधीशों की नियुक्ति",
-   "text": "- मंत्रिमंडल, राज्यपाल, मुख्यमंत्री और भारत के मुख्य न्यायधीश- ये सभी न्यायिक नियुक्ति की प्रक्रिया को प्रभावित करते है। मुख्य न्यायधीश की न्युक्ति के सन्दर्भ में यह परम्परा भी है कि सर्वोच्च न्यायलय के सबसे वरिष्ठ न्यायधीश को मुख्य्न्ययधीश चुना जाता है किंतु भारत में इस परम्परा को दो बार तोड़ा भी गया है | सर्वच्च न्यायालय और उच्च न्यायालय के अन्य न्यायाधीशों की नियुक्ति राष्ट्रपति भारत के मुख्य न्यायाधीशों की नियुक्ति राष्ट्रपति भारत के मुख्य न्यायाधीश की सलाह से करता है। ताकि न्यायलय की स्वतंत्रता व शक्ति संतुलन दोनों बने रहे |",
+   "term": "Appointment of Judges",
+   "text": "The Cabinet, Governor, Chief Minister, and the Chief Justice of India all influence the process of judicial appointment. Over the years, a convention had developed whereby the senior-most judge of the Supreme Court was appointed as the Chief Justice of India; however, this convention was twice broken in India. Other judges of the Supreme Court and the High Courts are appointed by the President after consulting the Chief Justice of India, so that both the independence of the judiciary and the balance of power are maintained.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "भारतीय न्यायपालिका की संरचना सर्वोच्च न्यायालय उच्च न्यायालय जिला न्यायालय अधीनस्थ न्यायालय,"
+   "text": "Structure of the Indian Judiciary: Supreme Court, High Courts, District Courts, Subordinate Courts."
   },
   {
    "type": "heading",
-   "text": "सर्वोच्च न्यायालय का क्षेत्रघिकार",
+   "text": "Jurisdiction of the Supreme Court",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "मौलिक क्षेत्रधिकार",
-   "text": "केंद्र व राज्यों के बीच विवादों का निपटारा",
+   "term": "Original Jurisdiction",
+   "text": "Settles disputes between Union and States and amongst States",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "रिट संबंधी क्षेत्रधिकार",
-   "text": "मौलिक अधिकारों का संरक्षण",
+   "term": "Writ Jurisdiction",
+   "text": "Protection of Fundamental Rights",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अपीलीय क्षेत्रधिकार",
-   "text": "दीवानी फौजदारी व संवैधानिक सवालों से जुड़े अधीनस्थ न्यायलयों के मुकदमों पर अपील सुनना |",
+   "term": "Appellate Jurisdiction",
+   "text": "Tries appeals from lower courts in civil, criminal, and constitutional cases",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "सलाह संबंधी क्षेत्रधिकार",
-   "text": "जनहित के मामलों तथा कानून के मसलों पर राष्ट्रपति को सलाह देना |",
+   "term": "Advisory Jurisdiction",
+   "text": "Advises the President on matters of public importance and law",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "न्यायिक सक्रियता",
-   "text": "भारत में न्यायिक सक्रियता का मुख्य साधन जनहित याचिका या सामाजिक व्यवहार याचिका रही है।",
+   "term": "Judicial Activism",
+   "text": "The chief instrument through which judicial activism has flourished in India is Public Interest Litigation (PIL) or Social Action Litigation (SAL).",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "विशेषाधिकार किसी भारतीय अदालत के दिये गये फैसले पर स्पेशल लाइव पिटीशन के तहत अपील पर सुनवाई | भारत में न्यायिक का मुख्य साधन जन हित याचिका या सामाजिक व्यवहार याचिका या सामाजिक व्यवहार याचिका रही है | 1979-80 के बाद जनहित याचिकाओं और न्यायिक सक्रियता के द्वारा न्यायपालिका ने उन मामले में रूचि दिखाई जहाँ समाज के कुछ वर्गों के लोग आसानी से अदालत की कुछ वर्गों के लोग आसानी से अदालत की शरण नही ले सके।"
+   "text": "Special Powers: Hearing appeals through Special Leave Petition against an order passed by any court or tribunal in India. The chief instrument of judicial activism in India has been Public Interest Litigation (PIL) or Social Action Litigation (SAL). After 1979–80, through PILs and judicial activism, the judiciary showed interest in those cases where people from some sections of society could not easily approach the courts."
   },
   {
    "type": "text",
-   "text": "इस उद्देश्य की पूर्ति हेतु न्यायालय ने जन सेवा की भावना से भरे नागरिक, सामाजिक संगठन और वकीलों को समाज के जरूरतमंद और गरीब लोगों की ओर से याचिकाएं दायर करने की इजाजत दी। न्यायिक सक्रियता ने न्याय व्यवस्था को लोकतांत्रिक बनाया और कार्यपालिका उत्तरदायी बनने पर बाध्य हुई। चुनाव प्रणाली को भी ज्यादा मुक्त और निष्पक्ष बनाने का प्रयास किया।"
+   "text": "To achieve this objective, the courts allowed public-spirited citizens, social organisations, and lawyers to file petitions on behalf of the needy and the deprived sections of society. Judicial activism has democratised the judicial system and forced the executive to become accountable. Attempts were also made to make the electoral system much more free and fair."
   },
   {
    "type": "text",
-   "text": "चुनाव लड़ने वाले प्रत्याशियों को अपनी संपत्ति आय और शैक्षणिक योग्यताओं के संबंध में शपथ पत्र देने का निर्देश दिया, ताकि लोग सही जानकारी के आधार पर प्रतिनिधियों का चुनाव कर सके।"
+   "text": "The court directed candidates who contest elections to file affidavits indicating their assets and income along with educational qualifications, so that the people could elect their representatives based on accurate knowledge."
   },
   {
    "type": "heading",
-   "text": "सक्रिय न्यायपालि का नकारात्मक पहलू",
+   "text": "Negative Side of Judicial Activism",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "न्यायपालिका में काम का बोझ बढ़ा। न्यायपालिका सक्रियता से विधायिका, कार्यपालिका और न्यायपालिका के कार्यों के बीच अन्तर करना मुश्किल हो गया है जैसे - वायु और ध्वनि प्रदूषण दूर करना, भ्रष्टाचार की जांच व चुनाव सुधार करना इत्यादि विधायिका की देखरेख में प्रशासन और करने चाहिए। सरकार का प्रत्येक अंश एक-दूसरे की शक्तियों और क्षेत्रधिकार का सम्मान करें।"
+   "text": "It has overburdened the courts. Judicial activism has blurred the line of distinction between the executive and legislature on the one hand and the judiciary on the other; matters such as reducing air and sound pollution, investigating cases of corruption, or bringing about electoral reform are ideally tasks that the administration should carry out under the supervision of the legislature. Each organ of government must respect the powers and jurisdiction of the others."
   },
   {
    "type": "text",
-   "text": "न्यायपालिका और अधिकार न्यायिक पुनरावलोकन का अर्थ है कि सर्वाच्च न्यायालय किसी भी कानून की संवैधानिकता जांच सकता है यदि व संविधान के प्रावधानों के विपरीत हो तो उसे गैर-संवैधानिक घोषित कर सकता है। संघीय संबंधो (केन्द्र-राज्य संबंध) के मामले में भी सर्वोच्च न्यायिक पुनरावलोकन की शक्ति का प्रयोग कर सकता है। न्यायपालिका विधायिका द्वारा पारित कानूनों की और संविधान की व्याख्या करती है। प्रभावशाली ढंग संविधान की रक्षा करती है। नागरिकों के अधिकारों की रक्षा करती है। जनहित याचिकाओं द्वारा नागरिकों के अधिकारों की रक्षा ने न्यायपालिका की शक्ति में बढ़ोत्तरी की है।"
+   "text": "Judiciary and Rights: Judicial review means the power of the Supreme Court (or High Courts) to examine the constitutionality of any law; if the Court arrives at the conclusion that the law is inconsistent with the provisions of the Constitution, such a law is declared unconstitutional and inapplicable. The Supreme Court can use review powers even in the case of federal relations (Centre–State relations). The judiciary interprets the laws passed by the legislature and the Constitution, effectively protects the Constitution, and safeguards the rights of citizens. Protection of citizens' rights through PILs has enhanced the power of the judiciary."
   },
   {
    "type": "heading",
-   "text": "न्यायपालिका और संसद",
+   "text": "Judiciary and Parliament",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "भारतीय संविधान में सरकार के प्रत्येक अंग का एक स्पष्ट कार्य क्षेत्र है। इस कार्य विभाजन के बावजूद संसद और न्यायपालिका तथा कार्यपालिका और न्याय पालिका के बीच टकराव भारतीय राजनीति की विशेषता रही है। संपत्ति के अधिकार संसद की संविधान को संशोधित करने की शक्ति के संबंध में। इनके द्वारा मौलिक अधिकारों को सीमित नहीं किया जा सकता।"
+   "text": "In the Indian Constitution, each organ of government has a clear area of functioning. Despite this division of powers, conflict between Parliament and the judiciary, and between the executive and the judiciary, has remained a recurrent theme in Indian politics—particularly regarding the Right to Property and Parliament's power to amend the Constitution, as Fundamental Rights cannot be abridged by it."
   },
   {
    "type": "text",
-   "text": "निवारक नजरबन्दी कानून नौकरियों में आरक्षण संबंधी कानून 1973 में सर्वोच्च न्यायालय के निर्णय संविधान का एक मूल ढ़ाँचा और संसद सहित कोई भी उस मूल ढ़ांचे से छेड़-छाड़ नहीं कर सकती। संविधान संशोधन द्वारा भी इस मूल ढांचे को नही बदला जा सकता। संपत्ति के अधिकार के विषय में न्यायालय ने कहा कि वह मूल ढांचे का हिस्सा नही है उस पर समुचित प्रतिबंध लगाया जा सकता है।"
+   "text": "Laws relating to preventive detention and laws relating to reservation in jobs. In the 1973 Supreme Court decision (Kesavananda Bharati case), the Court ruled that there is a basic structure of the Constitution and nobody—not even Parliament—can violate this basic structure, nor can it be altered through a constitutional amendment. Regarding the Right to Property, the Court stated that it is not part of the basic structure and therefore could be suitably abridged."
   },
   {
    "type": "text",
-   "text": "न्यायालय ने यह निर्णय अपने पास रखा कि कोई मुद्दा मूल ढांचे का हिस्सा है या नहीं यह निर्णय संविधान की व्याख्या करने की शक्ति का सर्वोत्तम उदाहरण है। लोकतंत्र में सरकार के एक अंग का दूसरे अंग की सत्ता के प्रति सम्मान करना बहुत जरूरी है।"
+   "text": "The Court reserved to itself the right to decide whether various matters are part of the basic structure of the Constitution. This case is perhaps the best example of how the judiciary uses its power to interpret the Constitution. In a democracy, it is very important that one organ of government respects the authority of the other organs."
   },
   {
    "type": "text",
-   "text": "संसद व न्यायपालिका के बीच विवाद के विषय बने रहते है | संविधान यह व्यवस्था करना है कि न्यायधीशों के आचरण पर संसद में चर्चा नहीं की जा सकती लेकिन कर्र अवसरों पर न्यायपालिका के आचरण पर उंगली उठाई गई है | इसी प्रकार न्यायपालिका ने भी कई अवसरों पर विधायिका की आलोचना की है |"
+   "text": "Issues of dispute remain between Parliament and the judiciary. The Constitution provides that the conduct of judges cannot be discussed in Parliament, yet there have been several instances where the conduct of the judiciary has been questioned. Similarly, the judiciary too has criticised the legislatures on several occasions."
   },
   {
    "type": "icons",
@@ -124,19 +124,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "सर्वोच्च न्यायाल"
+     "label": "Supreme Court"
     },
     {
      "icon": "ic_3",
-     "label": "सक्रिय न्यायपालि"
+     "label": "Judicial Activism"
     },
     {
      "icon": "ic_4",
-     "label": "न्यायपालिका और स"
+     "label": "Judiciary and Parliament"
     }
    ]
   }

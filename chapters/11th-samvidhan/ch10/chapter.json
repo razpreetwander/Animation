@@ -1,134 +1,134 @@
 {
- "title": "पाठ - 10 संविधान का राजनीतिक दर्शन",
- "subtitle": "BHARAT KA SAMVIDHAN · GRADE 11 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 10: The Philosophy of the Constitution",
+ "subtitle": "INDIAN CONSTITUTION AT WORK · GRADE 11 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 10 संविधान का राजनीतिक दर्शन",
+   "caption": "Chapter 10: The Philosophy of the Constitution",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "संविधान के दर्शन से आशय संविधान में उल्लेखनीय देश के मूल्य व आदर्शों से है जैसे भारतीय संविधान स्वतंत्रता, समानता, लोकतंत्र, समाजिक न्याय आदि के लिए प्रतिबद्ध है। इस सबके साथ उसके दर्शन को शांतिपूर्ण तथा लोकतांत्रिक तरीके से अमल किया जाये। भारतीय संविधान में धर्मनिरपेक्षता, अल्प संख्यकों के अधिकारों का सम्मान, धार्मिक समूहों के अधिकार सार्वभौम मताधिकार, संघवाद आदि का भी समावेश हुआ है संविधान के दर्शन का सर्वोत्तम सार-संक्षेप संविधान की प्रस्तावना में वर्णित है।"
+   "text": "The philosophy of the Constitution refers to the values and ideals of the country mentioned in the Constitution, such as the Indian Constitution's commitment to liberty, equality, democracy, social justice, etc. Along with all this, its philosophy is to be implemented in a peaceful and democratic manner. The Indian Constitution also includes secularism, respect for minority rights, rights of religious groups, universal adult suffrage, federalism, etc. The best summary of the philosophy of the Constitution is described in the Preamble of the Constitution."
   },
   {
    "type": "text",
-   "text": "संविधान का राजनीतिक दर्शन संविधान के दर्शन से अभिप्राय संविधान की बुनियादी अवधारणाओं से है जैसे अधिकार, नागरिकता, लोकतंत्र आदि। संविधान में निहित आदर्श जैसे समानता, स्वतंत्रता हमें संविधान के दर्शन करवाते हैं। हमारा संविधान इस बात पर जोर देता है कि उसके दर्शन पर शांतिपूर्ण व लोकतांत्रिक तरीके से अमल किया जाए तथा उन मूल्यों को जिन पर नीतियां बनी हैं, इन नैतिक बुनियादी अवधारणाओं पर चल कर उद्देश्य प्राप्त करें।"
+   "text": "Political Philosophy of the Constitution: The philosophy of the Constitution refers to the fundamental concepts of the Constitution, such as rights, citizenship, democracy, etc. Ideals enshrined in the Constitution, such as equality and liberty, give us a glimpse of the philosophy of the Constitution. Our Constitution emphasizes that its philosophy should be implemented in a peaceful and democratic manner, and that the objectives should be achieved by following these moral foundational concepts and the values upon which policies are formulated."
   },
   {
    "type": "text",
-   "text": "संविधान का मुख्य सार- संविधान की प्रस्तावना प्रस्तावना हमारे संविधान की आत्मा है भारतीय संविधान की विशेषताएं अर्थात्‌ उप्लाधियाँ"
+   "text": "The Main Essence of the Constitution: The Preamble of the Constitution. The Preamble is the soul of our Constitution. Salient features and achievements of the Indian Constitution:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. लिखित विस्तृत",
-    "2. कठोर व लचीलेपन का मिश्रण",
-    "3. संघात्मक सरकार",
-    "4. मौलिक आधिकार",
-    "5. मौलिक कर्त्तव्य",
-    "6. राज्य के नीति निर्देशक सिद्धांत",
-    "7. स्वतंत्र तथा निष्पक्ष न्यायपालिका",
-    "8. इकहरी नागरिकता",
-    "9. संसदीय शासन प्रणाली",
-    "10. सामजिक न्याय",
-    "11. राष्ट्रीय एकता धर्म एकता",
-    "12. धर्म निष्पक्षता",
-    "13. अल्पसंख्यकों के अधिकारों का सम्मान",
-    "14. मुलभुत ढांचा संशोधनों के बाद भी बरकरार",
-    "15. सार्वभौमिक मताधिकार",
-    "16. राष्ट्रीय पहचान जवाहर लाल नेहरू के अनुसार-'भारतीय संविधान का निर्माण परंपरागत सामाजिक ऊँच नीच के बंधनों को तोड़ने और स्वतंत्रता, समानता तथा न्याय के नए युग में प्रवेश के लिए हुआ। यह कमजोर लोगों को उनका वाजिब हक सामुदायिक रूप में हासिल करने की ताकत देता है।”"
+    "1. Detailed and written document",
+    "2. Blend of rigidity and flexibility",
+    "3. Federal government",
+    "4. Fundamental Rights",
+    "5. Fundamental Duties",
+    "6. Directive Principles of State Policy",
+    "7. Independent and impartial judiciary",
+    "8. Single citizenship",
+    "9. Parliamentary form of government",
+    "10. Social justice",
+    "11. National unity",
+    "12. Secularism",
+    "13. Respect for minority rights",
+    "14. Basic structure preserved despite amendments",
+    "15. Universal adult suffrage",
+    "16. National identity. According to Jawaharlal Nehru: 'The framing of the Indian Constitution was undertaken to break the bonds of traditional social inequalities and to enter a new era of freedom, equality, and justice. It empowers vulnerable people to claim their rightful dues collectively.'"
    ]
   },
   {
    "type": "heading",
-   "text": "संविधान की कुछ विशेषताओं का वर्णन",
+   "text": "Description of some features of the Constitution",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "स्वतंत्रता- संविधान के अनुच्छेद 19 से 22 में स्वतंत्रता से संबधित प्रावधान इसके अंतर्गत भारत के सभी नागरिकों को विचार -विमर्श अभिव्यक्ति, सभा व सम्मेलन करने की स्वतंत्रता है। सामाजिक न्याय- भारत के सभी नागरिकों को सामाजिक, आर्थिक और राजनीतिक न्याय प्राप्त हो। उदाहरण- अनुसूचित जाति और अनुसूचित जनजाति के लिए आरक्षण का प्रावधान। अल्पसंख्यकों के अधिकारों का सम्मान- अल्पसंख्यक समुदायों को इच्छानुसार शैक्षिक संस्थाओं को स्थापित करने का भी अधिकार है।"
+   "text": "Liberty: Provisions related to liberty are contained in Articles 19 to 22 of the Constitution, under which all citizens of India have the freedom of speech and expression, and to assemble and form associations. Social Justice: Ensuring social, economic, and political justice for all citizens of India. Example: Provision of reservation for Scheduled Castes and Scheduled Tribes. Respect for Minority Rights: Minority communities also have the right to establish educational institutions of their choice."
   },
   {
    "type": "text",
-   "text": "धर्म-निरपेक्षता- धर्मनिरपेक्षता का अर्थ है “सर्वधर्म समभाव’ धर्म से दूरी बनाए रखना है। हमारा संविधान धर्म के आधार पर भेद नही करता। राज्य धर्म में और धर्म राज्य में हस्तक्षेप नहीं करता परंतु धर्म के नाम पर किसी व्यक्ति के आत्म सम्मान को ठेस पहुँचाने पर राज्य हस्तक्षेप करता है। राज्य किसी धार्मिक शिक्षा संस्था को आर्थिक सहायता भी दे सकता है। सार्वभौमिक व्यस्क मताधिकार - देश के सभी वयस्क नागरिकों (18 वर्ष) को अपने प्रतिनिधियों की चयन प्रक्रिया में भाग लेने का अधिकार है।"
+   "text": "Secularism: Secularism means equal respect for all religions and maintaining a principled distance from religion. Our Constitution does not discriminate on the basis of religion. The state does not interfere in religion, and religion does not interfere in the state, but the state intervenes if someone's self-respect is undermined in the name of religion. The state may also provide financial assistance to religious educational institutions. Universal Adult Franchise: All adult citizens of the country (aged 18 years) have the right to participate in the selection process of their representatives. This right is available to all citizens without discrimination based on caste, religion, or gender. Federalism: The Indian Constitution provides for decentralization of powers. It provides for two governments: a) A central government for the entire nation, and b) State governments for individual states. Despite having two governments, greater powers are vested in the central government, while states have greater responsibilities."
   },
   {
    "type": "text",
-   "text": "यह अधिकार बिना जाति लिंग भेदभाव के सभी नागरिकों को प्राप्त है। संघवाद- भारतीय संविधान में शक्तियों का विकेन्द्रीकरण है। इसमें दो सरकारों की बात की गई है a) एक केन्द्रीय सरकार- संपूर्ण राष्ट्र के लिए b) दूसरी राज्य सरकार- प्रत्येक राज्य के लिए अपनी सरकार दो सरकारो के बाद भी अधिक शक्तियाँ केन्द्र सरकार के पास हैं। राज्यों की जिम्मेदारियाँ अधिक है।"
+   "text": "All citizens enjoy this right without any discrimination based on caste or gender. Federalism: There is decentralization of powers in the Indian Constitution. It provides for two levels of government: (a) a Central Government for the entire nation, and (b) a State Government for each state. Even with two levels of government, greater powers reside with the Central Government, while the states carry more responsibilities."
   },
   {
    "type": "heading",
-   "text": "प्रक्रियागत उपलिब्ध",
+   "text": "Procedural achievement",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "संविधान का विश्वास राजनीतिक विचार विमर्श से है। संविधान सभा असहमति को भी सकारात्मक रूप से देखती है। संविधान सभा किसी भी महत्वपूर्ण मुद्दे पर फैसला बहुमत से नहीं, सबकी अनुमति से लेना चाहते थी। वे समझौतों को महत्व देते थे। (शिक्षक कक्षा में बहुमत व सर्वे अनुमति को स्पष्ट करेंगे) संविधान सभा जिन बातों पर अडिग रही वही हमारे संविधान को विशेष बनाती है।"
+   "text": "The Constitution believes in political deliberation. The Constituent Assembly viewed dissent positively. The Constituent Assembly wanted to take decisions on any important issue not by majority vote, but by consensus. They valued compromises. (Teachers will clarify majority and consensus in the classroom.) The principles on which the Constituent Assembly remained firm make our Constitution special."
   },
   {
    "type": "heading",
-   "text": "संविधान की आलोचना के बिन्दु",
+   "text": "Points of criticism of the Constitution",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. बहुत लंबा तथा विस्तृत-395 अनुच्छेद, 12 अनुसूचियाँ।",
-    "2. पश्चिमी देशों के संविधानों से इसके प्रावधान लिए गए हैं।",
-    "3. संविधान के निर्माण में सभी समूहों के प्रतिनिधि उपस्थित नहीं थे।",
-    "4. संविधान कसा हुआ दस्तावेज़ न होकर अस्त व्यस्त है।",
-    "5. संविधान में सबकी नुमाइंदगी नही हो सकी है।",
-    "6. भारतीय परिस्थितियां के अनुकुल नही है।",
-    "7. संविधान में विश्व के अन्य संविधानों से उधार लिये गये प्रावधान है। i. यदि हम इन अलोचनाओं पर विचार करे तो इनमें बहुत अधिक सत्यता नहीं पाते हैं। इस बात की बहुत संभावना हर संविधान में रह सकती है कि कुछ व्यतव्य व ब्यौरे संविधान से बाहर रह जाये। ii. भारतीय संविधान सभा में अधिकतर अगड़ी जाति से सम्बंधित सदस्य थे किंतु फिर भी भीमराव अम्बेडकर की जन्मतिथि को त्यौहार समान बनाने वाले तबके भी समाज में है। इससे स्पष्ट होता हैं कि संविधान में उनकी अनेक आकांक्षाओं की अभिव्यक्ति हुई है। iii. संविधान निर्माताओं के मन में परम्परागत भारतीय व पश्चिमी मूल्यों के स्वरूप मेल का भाव था। यह संविधान सचेत चयन का परिणाम है न कि नकल का।"
+    "1. Too long and detailed: 395 Articles, 12 Schedules.",
+    "2. Its provisions are borrowed from Western constitutions.",
+    "3. Representatives of all sections of society were not present in the making of the Constitution.",
+    "4. The Constitution is messy rather than a cohesive document.",
+    "5. Representation of everyone could not be achieved in the Constitution.",
+    "6. It is unsuited to Indian conditions.",
+    "7. The Constitution contains provisions borrowed from other constitutions of the world. i. If we consider these criticisms, we do not find much truth in them. There is always a possibility in every constitution that some statements and details might remain outside it. ii. Most members of the Indian Constituent Assembly belonged to upper castes, yet sections of society celebrate Dr. B.R. Ambedkar's birth anniversary like a festival. This clearly shows that the Constitution expresses their numerous aspirations. iii. The framers of the Constitution had a vision of blending traditional Indian and Western values. This Constitution is the result of conscious selection rather than mere imitation."
    ]
   },
   {
    "type": "heading",
-   "text": "सीमाएँ",
+   "text": "Limitations",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "भारत का संविधान हर तरह से पूर्ण व त्रुटिहीन दस्तावेज़ है। ऐसा भी नहीं है। संविधान की कुछ निम्न सीमाएं है।"
+   "text": "The Indian Constitution is neither entirely perfect nor flawless. The Constitution has certain limitations:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. भारतीय संविधान में राष्ट्रीय एकता की धारणा बहुत केन्द्रीकृत है।",
-    "2. इसमें लिंग गत न्याय के कुछ महत्वपूर्ण मसलों खासकर परिवार से जुड़े मुद्दो पर ठीक से ध्यान नहीं दिया गया है।",
-    "3. एक गरीब व विकासशील देश में कुछ बुनियादी सामाजिक आर्थिक अधिकारों को मौलिक अधिकारों के बजाय राज्य के नीति निर्देशक सिद्धान्तों में डाला गया है जो न्याय परक नही है।",
-    "4. संविधान की यह सीमाएं उसके दर्शन पर प्रभावी नही होती है। आम नागरिक से राजनेता तक संविधान के अन्तनिर्हित आदर्शों व दर्शन में विश्वास रखता है।"
+    "1. The concept of national unity in the Indian Constitution is very centralized.",
+    "2. Important issues of gender justice, especially those relating to the family, have not been adequately addressed.",
+    "3. In a poor and developing country, some basic socio-economic rights have been placed in the Directive Principles of State Policy rather than as Fundamental Rights, which is not equitable.",
+    "4. These limitations of the Constitution do not diminish its philosophy. From ordinary citizens to politicians, everyone believes in the ideals and philosophy embedded in the Constitution."
    ]
   },
   {
    "type": "heading",
-   "text": "महत्वपूर्ण बिन्दु.",
+   "text": "Important Points",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. संविधान का आदर्श संक्षिप्त रूप में प्रस्तावना में वर्णित है।",
-    "2. संविधान लोकतांत्रिक बदलाव का सशक्त साधन है।",
-    "3. भारतीय संविधान में समानता स्वतंत्रता, सामाजिक न्याय मौलिक अधिकार के साथ नीति निर्देशक सिद्धान्त व मौलिक कर्तव्यों का भी उल्लेख मिलता है।"
+    "1. The ideals of the Constitution are briefly described in the Preamble.",
+    "2. The Constitution is a powerful instrument of democratic change.",
+    "3. The Indian Constitution mentions equality, liberty, social justice, Fundamental Rights, as well as Directive Principles of State Policy and Fundamental Duties."
    ]
   },
   {
@@ -137,19 +137,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "संविधान की कुछ व"
+     "label": "Some features of the Constitution"
     },
     {
      "icon": "ic_4",
-     "label": "प्रक्रियागत उपलि"
+     "label": "Procedural achievement"
     }
    ]
   }

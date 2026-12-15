@@ -1,581 +1,581 @@
 {
- "title": "(भाग-1) पाठ-5 संगठन",
+ "title": "(Part-1) Chapter-5 Organising",
  "subtitle": "BUSINESS STUDIES I · GRADE 12 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "संगठन का अर्थ",
+   "text": "Meaning of Organising",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रबन्धक के कार्य संगठन से तात्पर्य उस प्रक्रिया से है जिसमें मानवीय प्रयासों में सामंजस्य स्थापित करके तथा संसाधनों को जोड़कर दोनों को एकत्रित करने में लागू होता है ताकि निर्धारित लक्ष्यों को प्राप्त करने में उनका उपयोग हो सके। संगठन वह प्रक्रिया है जो योजनाओं को, कार्य के स्पष्टीकरण, कार्यशैली संबंध तथा संसाधनों को प्रभावपूर्ण ढंग से काम पर लगाकर लागू करता है तथा उसे चिह्नित तथा इच्छित लक्ष्यों को प्राप्त करने रूप में परिभाषित किया जा सकता है।"
+   "text": "As a function of management, organising refers to the process that involves coordinating human efforts and bringing together resources, integrating both so that they can be utilised to achieve predetermined goals. Organising is the process that implements plans by clarifying jobs, working relationships, and effectively deploying resources, and can be defined as a process for achieving identified and desired goals."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-1) पाठ-5 संगठन",
+   "caption": "(Part-1) Chapter-5 Organising",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "संगठन प्रबन्धक केके कार्य केके रूप में",
+   "text": "Organising as a Function of Management",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. एक संगठनात्मक ढाँचा तैयार करता है।",
-    "2. उपक्रम के कार्यों को परिभाषित करता है।",
-    "3. विभिन्न मनुष्यों के बीच सामंजस्य स्थापित करता है।",
-    "4. अधिकार तथा कर्तव्यों का ज्ञात कराता है।"
+    "1. Prepares an organisational structure.",
+    "2. Defines the functions of the enterprise.",
+    "3. Establishes coordination among different individuals.",
+    "4. Clarifies authority and duties."
    ]
   },
   {
    "type": "heading",
-   "text": "संगठन प्रक्रिया",
+   "text": "Process of Organising",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "संगठन प्रक्रिया के विभिन्न चरण"
+   "text": "Various Steps in the Organising Process"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. कार्य की पहचान तथा विभाजन",
-    "2. विभागीकरण",
-    "3. कर्त्तव्य का निर्धारण",
-    "4. रिपोर्टिंग संबंध स्थापना",
-    "1. संगठन प्रक्रिया का पहला कदम पूर्व निर्धारित योजनाओं की पहचान करना तथा कार्य का विभाजन इस प्रकार करना है कि कार्य करने में पुनरावृति न हो तथा काम का बोझ सभी कर्मचारियों में विभाजित हो जाए।",
-    "2. प्रक्रिया का दूसरा चरण संगठन के विभिन्न विभागों में विभक्त करना है। जब कार्य को छोटी-छोटी तथा प्रबंधकीय क्रियाओं में विभक्त कर दिया जाता है तो उसमें से जो क्रियाएँ समान किया जाता है। इस प्रकार का निर्धारण विशिष्टिकरण को सरल बनाता है।",
-    "3. विभागों का निर्धारण होने के बाद यह अति आवश्यक है की प्रत्येक विभाग के कर्मचारी को उसकी योग्यता के अनुसार कार्य भर सौंपा जाए। अन्य शब्दों में प्रत्येक व्यक्ति को वही कार्य सौंपा जाना चाहिए जिसके लिए वह उचित हो।",
-    "4. रिपोर्टिंग संबंध स्थापित करना:- जब दो या दो से अधिक एक सामान उद्देश्य को प्राप्त करने के लिए कार्य करते हैं तो उनके मध्य संबंधों की स्पष्ट व्याख्या की जानी जरूरी है। प्रत्येक व्यक्ति को यह पता होना चाहिए की कौन उसका अधिकारी तथा कौन अधीनस्थ है।"
+    "1. Identification and Division of Work",
+    "2. Departmentalisation",
+    "3. Assignment of Duties",
+    "4. Establishing Reporting Relationships",
+    "1. The first step in the organising process is to identify predetermined plans and divide the work in such a way that there is no duplication in performing work and the workload is shared among all employees.",
+    "2. The second step of the process is dividing the organisation into various departments. When work is divided into small and manageable activities, those activities that are similar in nature are grouped together. Such grouping facilitates specialisation.",
+    "3. After departments are determined, it is essential that each employee in every department be assigned duties according to their qualifications. In other words, each person should be assigned the task for which they are best suited.",
+    "4. Establishing Reporting Relationships: When two or more people work to achieve a common objective, it is necessary to clearly define the relationships among them. Every person should know who their superior is and who their subordinate is."
    ]
   },
   {
    "type": "text",
-   "text": "संगठन का महत्त्व: -"
+   "text": "Importance of Organising:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. विशिष्टकरण का लाभ:- संगठन के अंतर्गत सम्पूर्ण कार्यों को अनेक उपकार्यों में बाँट दिया जाता है। सभी उपकार्यों पर योग्य व्यक्तियों की नियुक्ति की जाती है जो एक ही कार्य को बार उसके विशेषज्ञ बन जाता हैं। जिससे कार्य ठीक और तेजी से होता है।",
-    "2. कार्य संबंधों में स्पष्टता:- संगठन कर्मचारियों के मध्य संबंधों को स्पष्ट करता है। इससे स्पष्ट होता है कौन किसको रिपोर्ट करेगा। इसमें उच्चाधिकारियों तथा अधीनस्थों के संबंधों को स्पष्ट किया जाता है।",
-    "3. संसाधनों का अनुकुलतम उपयोग:- संगठन प्रक्रिया में कुल काम को अनेक छोटी-छोटी क्रियाओं में विभाजित कर दिया जाता है। प्रत्येक क्रिया को करने वाला एक अलग कर्मचारी होता है।",
-    "4. प्रभावी प्रशासन:- प्रायः देखा जाता है की प्रबंधकों में अधिकारों को लेकर भ्रम की स्थति बनी रहती है। संगठन प्रक्रिया प्रत्येक प्रबन्धक द्वारा की जाने वाली विभिन्न क्रियाओं व प्राप्त अधिकारों का स्पष्ट उल्लेख करती है।",
-    "5. परिवर्तन को अपनाना:- उचित रूप से बने गयी संगठन संरचना लोचदार होती है जो बाह्य वातावरण में परिवर्तनों तकनीकी, उत्पादों,बाजारों, साधनों से उत्पन्न कार्यभार के समायोजन की सुविधा देता है।",
-    "6. कर्मचारियों का विकास:- स्वतंत्र एवं प्रभावी संगठन कर्मचारियों में पहला शक्ति तथा सृजनशील सोच को प्ररित करता है। जब प्रबन्धक भी संगठन की वृद्धि और विकास के अवसरों का लाभ उठा सकते हैं।",
-    "7. विस्तार तथा विकास:- संगठन कार्य व्यावसायिक उपक्रमों को अपना आकार बढ़ाने, भौगोलिक क्षेत्र को बढ़ाने, ग्राहकों व बिक्री तथा लाभ बढ़ने में सहायता करता है। यह उपक्रम की वृद्धि तथा विविधीकरण में सहायता करता है।"
+    "1. Benefits of Specialisation: Under organising, the entire work is divided into many sub-tasks. Qualified persons are appointed to all sub-tasks who, by performing the same job repeatedly, become specialists in it. As a result, work is done accurately and speedily.",
+    "2. Clarity in Working Relationships: Organising clarifies relationships among employees. It makes clear who will report to whom. In it, relationships between superiors and subordinates are clarified.",
+    "3. Optimum Utilisation of Resources: In the organising process, the total work is divided into many small activities, with a separate employee performing each activity.",
+    "4. Effective Administration: It is often observed that confusion prevails among managers regarding authority. The organising process clearly specifies the various activities to be performed by each manager and the authority granted to them.",
+    "5. Adaptation to Change: A properly designed organisational structure is flexible, facilitating adjustment to workload arising from changes in the external environment such as technology, products, markets, and resources.",
+    "6. Development of Personnel: An independent and effective organisation inspires initiative and creative thinking among employees, allowing managers as well to take advantage of opportunities for organisational growth and development.",
+    "7. Expansion and Growth: The organising function helps business enterprises increase their size, expand their geographical area, and increase customers, sales, and profits. It assists in the growth and diversification of the enterprise."
    ]
   },
   {
    "type": "heading",
-   "text": "संगठन ढाँचा",
+   "text": "Organisational Structure",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "संगठन प्रक्रिया जिस संरचना का सृजन करती है, उसे संगठनात्मक संरचना कहते है। इसके अंतर्गत संगठन के अनेक पद स्थापित किये जाते है और सभी पदों पर कार्य करने वाले लोगो के संबंधों का स्पष्ट कर दिया जाता है। संरचना द्वारा प्रबंधकों व व अन्य कर्मचारियों को कार्य के संबंध में एक आधार व रूपरेखा उपलब्ध करायी जाती है। संगठन एक ढ़ाँचागत फ्रेमवर्क है जिसके अन्तर्गत विभिन्न क्रियाओं को समन्वित तथा एक-दूसरे से संबंधित किया जाता है।"
+   "text": "The structure created by the organising process is called the organisational structure. Under this, several positions are established in the organisation and the relationships among people working at all positions are clarified. The structure provides a basis and framework to managers and other employees regarding their work. It is a structural framework within which various activities are coordinated and interrelated."
   },
   {
    "type": "heading",
-   "text": "प्रबंध विस्तृति तथा संगठनात्मक ढाँचे केके बीच संबंध",
+   "text": "Relationship between Span of Management and Organisational Structure",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रबंध प्रस्तुति से तात्पर्य अधीनस्थों की उस संख्या से है, जिनका अधिकारी कुशलता के साथ प्रबंध कर लेता है। प्रबंध की विस्तृति काफी हद तक संगठनात्मक ढ़ाँचे को आकार देती है। यह ढ़ाँचे में प्रबन्ध के स्तरों को निश्चित करती है। यदि प्रबंध का विस्तार क्षेत्र सीमित है, तो संगठनात्मक ढाँचा लम्बा होगा और यदि प्रबंध का विस्तार क्षेत्र सीमित हैं, तो संगठनात्मक ढाँचा लंबा होगा और यदि प्रबंध का विस्तार क्षेत्र विस्तृत है, तो संगठनात्मक ढाँचा चौरस होगा।"
+   "text": "Span of management refers to the number of subordinates that a superior can manage efficiently. The span of management largely shapes the organisational structure. It determines the levels of management in the structure. If the span of management is narrow, the organisational structure will be tall, and if the span of management is wide, the organisational structure will be flat."
   },
   {
    "type": "heading",
-   "text": "संगठनात्मक संरचना केके प्रकार",
+   "text": "Types of Organisational Structure",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. क्रियात्मक संरचना",
-    "2. प्रखण्डीय संरचना",
-    "1. क्रियात्मक संगठन ढाँचा:- पूरी संस्था को उसके द्वारा की जाने वाली मुख्य क्रियाओं / कार्यों (जैसे उत्पादन, विपणन, खोज एवं विकास, वित्त आदि) के आधार पर विभक्त करने को कार्यात्मक संगठन ढाँचा कहते हैं।"
+    "1. Functional Structure",
+    "2. Divisional Structure",
+    "1. Functional Organisational Structure: Dividing the entire organisation on the basis of the major activities/functions it performs (such as production, marketing, research and development, finance, etc.) is called a functional organisational structure."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रबंध संचालक",
+   "text": "Managing Director",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "मानव संसाधन विपणन खोज एवं विकास क्रय उपयोगिता"
+   "text": "Human Resources | Marketing | Research and Development | Purchasing | Utilities"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. जहाँ व्यवसाय इकाई का आकार बड़ा हो।",
-    "2. जहाँ विशिष्टिकरण आवश्यक है।",
-    "3. जहाँ मुख्य रूप से एक ही उत्पाद बेचा जाता हो।"
+    "1. Where the size of the business unit is large.",
+    "2. Where specialisation is necessary.",
+    "3. Where primarily a single product is sold."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. विशिष्टीकरण:- जब कार्यों को कार्य के प्रकार के आधार पर समूहों में रखा जाता है तो सभी कार्य केवल एक प्रकार के होते हैं। इस प्रकार कम समय में अधिक व अच्छा काम किया जाता है। इससे विशिष्टीकरण के लाभ प्राप्त होते है।",
-    "2. समन्वय की स्थापना:- एक विभाग में काम करने वाले सभी व्यक्ति अपनी-अपनी जॉब के विशेषज्ञ होते हैं। इससे विभागीय स्तर पर समन्वय स्थापित करने में आसानी रहती है।",
-    "3. प्रबंधकीय कुशलता में वृद्धि:- एक ही काम को बार-बार किया जाता है, इसीलिए प्रबंधकीय कुशलता में वृद्धि होती है।",
-    "4. प्रयत्नों की न्यूनतम दोहराई:- संगठन के इस प्रारूप में प्रयत्नों की अनावश्यक दोहराई समाप्त हो जाती है।"
+    "1. Specialisation: When jobs are grouped on the basis of the type of work, all activities are of one type only. Thus, more and better work is done in less time, giving the benefits of specialisation.",
+    "2. Establishing Coordination: All people working in a department are specialists in their respective jobs. This makes it easy to establish coordination at the departmental level.",
+    "3. Increase in Managerial Efficiency: Because the same job is performed repeatedly, managerial efficiency increases.",
+    "4. Minimal Duplication of Effort: In this form of organisation, unnecessary duplication of effort is eliminated."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. संगठनात्मक उद्देश्यों की अवहेलना:- प्रत्येक विभागीय अध्यक्ष अपनी इच्छानुसार काम करता है। वे हमेशा अपने विभागीय उद्देश्यों कको ही महत्त्व देते हैं। अतः संगठनात्मक उद्देश्यों की हनी होती है।",
-    "2. अर्न्तविभागीय समन्वय में अवहेलना:- सभी विभागीय अध्यक्ष अपनी-अपनी मर्ज़ी से काम करता हैं। इससे विभाग के अन्दर समन्वय स्थापित होते है, परन्तु अंतर्विभागीय समन्वय कठिन हो जाता है।",
-    "3. सम्पूर्ण विकास में बाधा:- यह कर्मचारियों के पूर्ण विकास में रूकावट है। इसके अन्तर्गत प्रत्येक कर्मचारी कुल जॉब के एक छोटे से भाग का विशेषज्ञ बन पाता है।",
-    "2. प्रभागीय संगठन ढाँचा:- पूरी संस्था को उसके द्वारा उत्पादित किया जाने वाले उत्पादों (जैसे: मेटल उत्पाद, प्लास्टिक उत्पाद आदि) के आधार पर विभक्त करने को प्रभागीय संगठन ढाँचा कहते हैं।"
+    "1. Neglect of Organisational Objectives: Each departmental head works as they wish. They always give importance only to their departmental objectives. Therefore, organisational objectives suffer.",
+    "2. Difficulty in Inter-departmental Coordination: All departmental heads work according to their own wishes. This establishes coordination within a department, but inter-departmental coordination becomes difficult.",
+    "3. Hindrance to All-round Development: It is an obstacle to the complete development of employees. Under it, each employee becomes a specialist in only a small part of the total job.",
+    "2. Divisional Organisational Structure: Dividing the entire organisation on the basis of the products manufactured by it (such as metal products, plastic products, etc.) is called a divisional organisational structure."
    ]
   },
   {
    "type": "heading",
-   "text": "संचालन बोर्ड",
+   "text": "Board of Directors",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रबन्ध संचालक सौन्दर्य प्रसाधन वस्त्र दवाइयाँ साबुन फ्र्य ०. क्रम ०. क्रम ०. क्रम उत्पादन ०. उत्पादन ०. उत्पादन ०. उत्पादन विपणन ०वक्ति वित्त | ) ०वि्तति ० वित्त | ) ०वि्ति ० वित्त |. ) ०वित ० वित्त उपयुक्तता"
+   "text": "Managing Director — Divisions: Cosmetics, Garments, Medicines, Soaps (each having Purchasing, Production, Marketing, and Finance departments) — Suitability"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. यह ढाँचा उन संगठनो के लिए उपयुक्त है जहाँ पर विविध प्रकार के उत्पादों का उत्पादन बड़ी मात्रा में किया जाता हैं।",
-    "2. उन संगठनों के लिए उपयुक्त है जो तेजी से विकास कर रहे हैं तथा अपने में अधिक कर्मचारी व विभागों की स्थापना कर रहे हैं।"
+    "1. This structure is suitable for those organisations where a wide variety of products are produced in large quantities.",
+    "2. It is suitable for organisations that are growing rapidly and establishing more employees and departments."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. डिविजन अध्यक्षों का विकास:- प्रत्येक डिविजनल अध्यक्ष अपने उत्पादन से संबंधित सभी कार्य देखता है। इससे एक डिविजनल अध्यक्ष में विभिन्न कौशल विकसित होता है।",
-    "2. डिविजनल परिणामों को आंका जा सकता हैहै:- इसी आधार पर अलाभदायक डिविजन को बंद करने का निर्णय लिया जा सकता है।",
-    "3. शीघ्र निर्णयः- एक डिविजन का प्रबन्धक अपने डिविजन के बारे में स्वतंत्रतारूप से निर्णय ले सकता है।"
+    "1. Development of Divisional Heads: Each divisional head looks after all functions related to their product. This develops various skills in a divisional head.",
+    "2. Divisional Results Can Be Assessed: On this basis, a decision can be taken to shut down an unprofitable division.",
+    "3. Quick Decision Making: The manager of a division can take decisions independently regarding their division."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "डिविजनल अध्यक्षों केके मध्य संघर्ष उत्पन्न करती हैहै क्योंकि वे अपना प्रभुत्व स्थापित करना चाहता है।"
+   "text": "Conflicts arise among divisional heads because they want to establish their dominance."
   },
   {
    "type": "def",
-   "term": "कार्यों की दोहराई",
-   "text": "प्रत्येक डिविजन के लिए सभी क्रियाएँ प्रदान की जाती है, इससे कार्यों की अनावश्यक दोहराई होती है तथा लगत बढ़ती है।",
+   "term": "Duplication of functions",
+   "text": "All functions are provided for each division, which leads to unnecessary duplication of activities and increases costs.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "स्वार्थी प्रवत्ति",
-   "text": "प्रत्येक डिविजन का यह प्रयत्न रहता है की वह बढ़िया प्रदर्शन करें। इससे पूरी संस्था के हितों को ठेस पहुँचती हैं। क्योंकि अन्य डिविजनो के हितों को अनदेखा कर दिया जाता है।",
+   "term": "Selfish attitude",
+   "text": "Every division tries to perform better, which can harm the interests of the entire enterprise because the interests of other divisions are ignored.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "3. औपचारिक संगठन:- औपचारिक संगठन का आशय ऐसी संरचना से है जिसे संगठनात्मक लक्ष्यों की प्राप्ति हेतु प्रबन्ध द्वारा तैयार किया जाता है। इसमें कार्यरत व्यक्तियों के उत्तरदायित्वों / अधिकारों एवं पारस्परिक संबंधों को स्पष्टतः परिभाषित कर दिया जाता है। औपचारिक संगठन में संरचना क्रियात्मक या प्रखण्डीय हो सकती है।"
+    "3. Formal Organisation: Formal organisation refers to the structure created by management to achieve organisational goals. In it, the responsibilities, authority, and mutual relationships of working individuals are clearly defined. In a formal organisation, the structure can be functional or divisional."
    ]
   },
   {
    "type": "heading",
-   "text": "लक्षण",
+   "text": "Character",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. इसमें परिभाषित आपसी संबंध होता है। इसे उच्च प्रबन्ध द्वारा वैचारिक रूप से बनाया जाता है।",
-    "2. यह नियमों एवं कार्यविधियों पर आधारित होता है।",
-    "3. यह कार्य विभाजन पर आधारित होता है।",
-    "4. यह जानबूझ कर स्थापित किया जाता है।",
-    "5. यह अव्यक्तिगत होता है अर्थात्‌. इसमें व्यक्ति का नही, काम का महत्त्व होता है।",
-    "6. यह अधिक स्थिर होता है।"
+    "1. It has clearly defined mutual relationships. It is deliberately designed by top management.",
+    "2. It is based on rules and procedures.",
+    "3. It is based on division of work.",
+    "4. It is deliberately established.",
+    "5. It is impersonal, meaning importance is given to work rather than the individual.",
+    "6. It is more stable."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. उत्तरदेयता निर्धारण में आसानी क्योकि सभी कर्मचारियों के अधिकार एवं उत्तरदायित्व निश्चित होती हैं।",
-    "2. कार्यों का दोहराव नहीं होता।",
-    "3. आदेश की एकता का पालन करना संभव है।",
-    "4. लक्ष्यों को प्राप्त करने में आसानी होती है।",
-    "5. संगठन में स्थिरता रहती है क्योकि सभी व्यक्ति अपने-अपने अधिकार क्षेत्र में रहते हुए तथा नियमों का पालन करते हुए कार्य करते हैं।"
+    "1. Easy fixation of accountability because the authority and responsibility of all employees are fixed.",
+    "2. There is no duplication of work.",
+    "3. It is possible to follow unity of command.",
+    "4. It becomes easier to achieve goals.",
+    "5. Stability remains in the organisation because all individuals work within their jurisdiction and follow rules."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. प्रत्येक कार्य के नियमबद्ध होने के कारण अनावश्यक देरी होती है।",
-    "2. पहल क्षमता की कमी आ जाती है क्योंकि कर्मचारियों को वैसा ही करना पड़ता है जैसा उनको निर्देश दिया जाता है।",
-    "3. सीमित क्षेत्र:- क्योंकि मानव संबंधो, प्रतिभा अदि की उपेक्षा होती है।",
-    "4. अनौपचारिक संगठन:- ऐसा संगठन जिसकी स्थापना जानबूझकर नहीं की जाती बल्कि अनायास ही पारस्परिक समान हितो, रूचियों, धर्म एवं संबंधो के कारण हो जाती है। इस ढ़ाँचे का प्रयोजन मनौवैज्ञानिक संतुष्टि प्राप्त करना है। उदाहरण के लिए-एक संस्था के कर्मचारी एवं अधिकारी मध्य अवकाश में एक साथ बैठा कर खाना खाते हैं एवं गपशप करते हैं, चाहे वह किसी भी स्तर पर, किसी भी विभाग के हो।"
+    "1. Unnecessary delay occurs because every task is bound by rules.",
+    "2. Lack of initiative arises because employees have to work exactly as instructed.",
+    "3. Limited scope, because human relations, talent, etc. are ignored.",
+    "4. Informal Organisation: An organisation that is not established deliberately, but emerges spontaneously due to common interests, hobbies, religion, and relationships. The purpose of this structure is to achieve psychological satisfaction. For example, employees and officers of an enterprise sit together during lunch break, eat, and chat regardless of their level or department."
    ]
   },
   {
    "type": "heading",
-   "text": "लक्षण",
+   "text": "Character",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. औपचारिक संगठन पर आधारित होता है क्योंकि औपचारिक संगठन में काम कर रहे व्यक्तियों के मध्य ही अनौपचारिक संबंध होते है।",
-    "2. इसके लिखित नियम एवं प्रक्रियाएँ नहीं होती हैं।",
-    "3. स्वतंत्र सन्देशवाहन श्रृंखला,क्योंकि, श्रृंखला,क्योंकि संदेशवाहन के प्रवाह को स्पष्ट नहीं किया जा सकता।",
-    "4. यह जान्भुइकर स्थापित नहीं कियां जाता।",
-    "5. यह व्यक्तिगत होता है क्योंकि इसमें व्यक्तियों की भावनाओं कको ध्यान में रखा जाता है।"
+    "1. It is based on formal organisation because informal relationships exist among people working within the formal organisation.",
+    "2. It does not have written rules and procedures.",
+    "3. Independent chain of communication, because the flow of communication cannot be clearly specified.",
+    "4. It is not deliberately established.",
+    "5. It is personal because the feelings of individuals are kept in mind."
    ]
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रभावपूर्ण संदेशवाहन:- इसके माध्यम से संदेश, अतिशीघ्र एक स्थान से दूसरे स्थान तक पहुंचाए जा सकते हैं।",
-    "2. सामाजिक आवश्यकताओं की पूर्ति होती हैं क्योंकि समूह के सभी सदस्य संगठनात्मक व व्यक्तिगत मुद्दों पर एक- दूसरे का साथ देता हैं।",
-    "3. संगठनात्मक उद्देश्यों की पूर्ति:- इसमें अधीनस्थ बिना किसी डर के अपनी बात अपने अधिकारियों को कह देते है जिससे अधिकारियो को उनकी कठिनाइयों को जानने में सहायता मिलती है।"
+    "1. Effective communication: Through this, messages can be transmitted very quickly from one place to another.",
+    "2. Social needs are fulfilled because all members of the group support each other on organisational and personal issues.",
+    "3. Fulfilment of organisational objectives: In this, subordinates share their views with officers without any fear, helping managers understand their difficulties."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. यह अफवाहें फैलाता है क्योंकि सभी व्यक्ति लापरवाही से बातचीत करते हैं। कई बार गलत बात एक व्यक्ति से दूसरे व्यक्ति तक फ़ैल जाती है।",
-    "2. यह परिवर्तन का विरोध करता है और पुरानी पद्धतियों को ही लागू रखने पर जोर देता हैं।",
-    "3. सामूहिक हितों की पहल:- यह सदस्यों पर दबाव बनता है की समूह की उम्मीदों को सुनिश्चित करें।"
+    "1. It spreads rumours because everyone talks carelessly. Many times false information spreads from one person to another.",
+    "2. It resists change and insists on continuing old practices.",
+    "3. Priority to group interests: It puts pressure on members to conform to group expectations."
    ]
   },
   {
    "type": "heading",
-   "text": "औपचारिक एवं अनौपचारिक संगठन में अंतर",
+   "text": "Difference between Formal and Informal Organisation",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "क्र.सं.संसं. आधार औपचारिक संगठन अनौपचारिक संगठन यह अधिकार तथा उत्तरदायित्व ढ़ाँचे यह सामाजिक संबंधो का जालतंत्र है जो की स्वयं"
+   "text": "S. No. | Basis | Formal Organisation | Informal Organisation | It displays the structure of authority and responsibility | It is a network of social relationships that"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. अर्थ को प्रदर्शित करता है। उत्पन्न होता है।",
-    "2. प्रकृति कठोर लोचदार",
-    "3. अधिकार रे अधिकार व्यक्तिगत गुणों गुणों से उत्पन्न होता है।"
+    "1. Meaning | displays the structure. | emerges spontaneously.",
+    "2. Nature | Rigid | Flexible",
+    "3. Authority | Authority arises from personal qualities."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रबंध के पद के अनुसार अधिकार",
+   "text": "Authority arises by virtue of managerial position.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्पन्न होता है।"
+   "text": "arises."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "4. कोई दंड नही दिया जाता।"
+    "4. No punishment is given."
    ]
   },
   {
    "type": "heading",
-   "text": "नियमो का नियमों का उल्लंघन करने पर दंड दिया",
+   "text": "Punishment is given for violating rules.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "पालन जाता है।"
+   "text": "Adherence to rules"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "5. सम्प्रेषण का बहाव नियोजित मार्ग से।सेनहीं नहीं होता।"
+    "5. Flow of communication | Not through a planned route."
    ]
   },
   {
    "type": "heading",
-   "text": "संप्रेषण का संप्रेषण संपर्क श्रृंखला ् के द्वारा पूरा होता",
+   "text": "Communication takes place through the scalar chain.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रवाह है।"
+   "text": "Flow"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "6. योजनसंगठनामकलय को ा करना। लक्तक सहमररूा करना।",
-    "7. निर्माण या प्रबंध द्वारा इसका निर्माण यह सोच- कर्मचारियों में समाजिक अंतक्रिया के उद्धव विचार कर किया जाता है। परिणामस्वरूप उत्पन्न होता है।",
-    "8. संरचना इसमें कार्यों एवं संबंधो की सुपरिभाषित यह संबंधो के, जटिल जाल से बनता है, इसीलिए संरचना होती है। कोई स्पष्ट संरचना नहीं होती।",
-    "9. प्राधिकार का प्राधिकार ऊपर से नीचे की और आते प्राधिकार ऊर्ध्वाधिर तथा समतल रेखा के रूप में प्रवाह हैं। कोई स्पष्ट संरचना नही होती।",
-    "10. यह ढाँचा स्वतंत्र होता है। यह ढाँचा औपचारिक संगठन पर निर्भर दि करता है।"
+    "6. Purpose | To achieve organisational goals. | To achieve social satisfaction.",
+    "7. Formation or Origin | It is deliberately created by management. | It emerges as a result of social interaction among employees.",
+    "8. Structure | It has a well-defined structure of tasks and relationships. | It is formed by a complex network of relationships, so there is no clear structure.",
+    "9. Flow of Authority | Authority flows from top to bottom. | Authority flows vertically as well as horizontally. There is no clear structure.",
+    "10. This structure is independent. | This structure depends on the formal organisation."
    ]
   },
   {
    "type": "heading",
-   "text": "एक-दूसरे पर",
+   "text": "Interdependence",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "निर्भरता अधिकार अंतरण / अधिकारों का प्रत्यायोजन / भारार्पण अधिकार अंतरण का अभिप्राय अभीनस्थों को निश्चित सीमाओं के अन्तर्गत कार्य करने का अधिकार प्रदान करना है। प्रबन्धक जो प्राधिकार प्रत्यायोजना करता है, वह सौंपे गए कार्यों के उचित निष्पादन हेतु उत्तरदायी होता है तथा इसके कारण अधीनस्थ कार्य को प्रभावशाली रूप से करते हैं।"
+   "text": "Delegation of Authority: Delegation of authority refers to the downward transfer of authority from a superior to a subordinate to work within defined limits. A manager who delegates authority remains responsible for the proper performance of assigned tasks, and through this subordinates perform tasks effectively."
   },
   {
    "type": "heading",
-   "text": "अधिकार अंतरण केके तत्त्व / प्रक्रिया",
+   "text": "Elements / Process of Delegation of Authority",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. अधिकार:- इसका अभिप्राय निर्णय लेने की शक्ति से है। जब तक अधीनस्थों को अधिकार प्रदान न कर दिए जाएं तब तक कार्यभार सौंपना अर्थहीन होता है।",
-    "2. उत्तरदायित्व:- इसका अर्थ सौंपे गए काम को ठीक ढंग से पूरा करने की अभीनस्थ की जिम्मेदारी से है। उत्तरदायित्व काम सौपने पर ही उत्पन्न होता है। अतः काम सौपने को ही उत्तरदायित्व कहा जाता है।",
-    "3. जवाबदेही / उत्तरदेयता:- इसका अभिप्राय अधीनस्थ द्वारा कार्य निष्पादन के लिए अधिकारी को जवाब देने से है।"
+    "1. Authority: It refers to the power to take decisions. Assigning work is meaningless unless authority is granted to subordinates.",
+    "2. Responsibility: It means the obligation of a subordinate to properly perform the assigned duty. Responsibility arises when work is assigned.",
+    "3. Accountability: It means being answerable by the subordinate to the superior for the final outcome of work performance."
    ]
   },
   {
    "type": "heading",
-   "text": "जवाबदेही की निरपेक्षता का सिद्धांत",
+   "text": "Principle of Absoluteness of Accountability",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अधिकारों का भारार्पण किया जा रहा है, किंतु प्रबन्ध के द्वारा उत्तरदायित्व / जवाबदेही का भारार्पण नहीं किया जा सकता।"
+   "text": "Authority can be delegated, but responsibility and accountability cannot be delegated by management."
   },
   {
    "type": "text",
-   "text": "इसके अनुसार किसी अधीनस्थ को सौंपे गए अधिकार वापस लेकर किसी अन्य को भारापित किए जा सकते है। अधीनस्थ द्वारा की गई किसी गलती के लिए प्रबन्धक अपनी जिम्मेदारियों से बच नही सकता।"
+   "text": "According to this, authority granted to a subordinate can be withdrawn and delegated to someone else. A manager cannot escape responsibility for any mistake committed by a subordinate."
   },
   {
    "type": "text",
-   "text": "उदाहरण केके लिए:- एक मुख्य प्रबन्धक के विपणन प्रबन्धक को 100 इकाइयाँ प्रतिदिन का लक्ष्य सौंपा, जिसे विपणन प्रबन्धक ने विक्रय प्रबन्धक को सौंपा। विक्रय प्रबन्धक उस लक्ष्य को पूरा न कर सका। ऐसी परिस्थिति में उत्तदेयता विपणन प्रबन्धक की रहती है, चाहे उसने अपने अधीनस्थों को यह लक्ष्य सौंप दिया हो। उत्तरदायित्व को सौपने से जवाबदेही से बच नही सकता।"
+   "text": "For example: A general manager assigned a target of 100 units per day to the marketing manager, who delegated it to the sales manager. The sales manager could not achieve that target. In such a situation, accountability remains with the marketing manager even though he delegated the task to his subordinate. Assigning responsibility does not absolve one from accountability."
   },
   {
    "type": "heading",
-   "text": "अधिकार अंतरण प्रक्रिया",
+   "text": "Delegation Process",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उरदायिव सौपना अधकारदान करना उरदेयतानिचत करना अधिकार, उत्तरदायित्व एवं जवाबदेयता में अंतर:- क्रसं,.संसं. आधार अधिकार उत्तरदायित्व जवाबदेयता"
+   "text": "Entrusting Responsibility | Granting Authority | Creating Accountability | Difference among Authority, Responsibility and Accountability: S. No. | Basis | Authority | Responsibility | Accountability"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. आशय संबंध में जवाबदेयता होती इसम आदेश देने का अधकारसुपुद किये गए काय को करने का होता है। दायित्व होता है।"
+    "1. Meaning | It gives the right to command. | It is the obligation to perform an assigned task. | It involves answerability"
    ]
   },
   {
    "type": "heading",
-   "text": "सपे गये काय के परणाम",
+   "text": "for the outcome of the assigned task.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "है।"
+   "text": "and cuts it."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. उव यह औपचारकथति से यह अधकारी-अधीनथ संबंध से यह उरदायिव से उप उत्पन्न होता है। उत्पन्न होता है होता है।",
-    "3. वाह यह उचअधकारी से यह अधीनथ से उचअधकारी यह अधीनथ से उच अधीनस्थ की तरफ होता है। की ओर - ऊपर की तरफ जाता है। अधिकारी की ओर होती है।",
-    "4. लिया. समय वापस लिया जा सकता इसे वापस नहीं लिया जा सकता है।"
+    "2. Origin | It arises from formal position. | It arises from superior-subordinate relationship. | It arises from responsibility.",
+    "3. Flow | It flows from superior to subordinate. | It flows upward from subordinate to superior. | It flows upward from subordinate to superior.",
+    "4. Delegation/Withdrawal | It can be withdrawn with due notice. | It cannot be entirely delegated/withdrawn."
    ]
   },
   {
    "type": "heading",
-   "text": "वापस इसे सूचना देकर भी किसी",
+   "text": "Withdrawn",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जाना है।"
+   "text": "is taken."
   },
   {
    "type": "heading",
-   "text": "इसे भी वापस नही लिया जा",
+   "text": "It also cannot be delegated or",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सकता है।"
+   "text": "withdrawn."
   },
   {
    "type": "text",
-   "text": "अधिकार अंतरण का महत्त्व: -"
+   "text": "Importance of Delegation of Authority:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. प्रभावपूर्ण प्रबंध:- प्रभावपूर्णता का अर्थ है उद्देश्य को सफलतापूर्वक प्राप्त कर लेना। अधिकार अंतरण से प्रबंधको के कार्यभार में कमी आती है और वे अधिक महत्त्वपूर्ण कार्यों जैसे नियोजन / निणयन / नियंत्रण आदि पर अपना ध्यान केन्द्रित करते है।",
-    "2. कर्मचारियों को प्रेरणा:- अधिकार अंतरण के परिणामस्वरूप कर्मचारियों को अपनी प्रतिभा का प्रयोग करने के ज्यादा अवसर मिलते है तथा वे अपनी पर्याप्त अधिकार दिए जाते हैं। उन्हें निर्णय के संबंध में बार-बार अधिकारियों के पास जाने की आवश्यकता नहीं होती। यह निर्णय को गति प्रदान करता है।",
-    "3. कर्मचारियों का विकास:- अधिकार अंतरण के कारण कर्मचारियों को अपने प्रतिभा का प्रयोग करने के अधिक अवसर मिलते है तथा निर्णय भी जल्द लिए जा सकते है।",
-    "4. उत्तम समन्वय:- अधिकार अंतरण के तत्व-प्राधिकार, उत्तरदायित्व व जवाबदेयता संगठन में विभिन्न उपकार्यों के बारे में अधिकारों, कर्तव्यों तथा जवाबदेयता को परिभाषित करने में सहायक होते है। सब कुछ स्पष्ट होने पर उत्तम"
+    "1. Effective Management: Effectiveness means achieving objectives successfully. Delegation of authority reduces the workload of managers, allowing them to focus on more important tasks such as planning, decision-making, and control.",
+    "2. Employee Motivation: As a result of delegation of authority, employees get more opportunities to use their talent and are given sufficient authority. They do not need to approach superiors repeatedly for decisions, which speeds up decision-making.",
+    "3. Employee Development: Due to delegation of authority, employees get more opportunities to use their talents and decisions can also be made quickly.",
+    "4. Better Coordination: The elements of delegation—authority, responsibility, and accountability—help define powers, duties, and answerability regarding various activities in an organisation. When everything is clear, better"
    ]
   },
   {
    "type": "text",
-   "text": "समन्वय स्वतः ही स्थापित हो जाता है।"
+   "text": "coordination is automatically established."
   },
   {
    "type": "heading",
-   "text": "विकेन्द्रीयकरण",
+   "text": "Decentralisation",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विकेन्द्रीयकरण को प्रबंध के प्रत्येक स्तर पर अधिकारों के समान और व्यवस्थित वितरण के रूप में परिभाषित किया जा सकता है। इसके अन्तर्गत अधिकारों को उस स्तर पर हस्तांतरित कर दिया जाता है, जहाँ इसका प्रयोग किया जाता है। परिणामस्वरूप इसके अंतर्गत निर्णय लेने के न्द्रों में वृद्धि हो जाती है। विकेन्द्रीयकरण अधिकारों के प्रत्यायोजना का विस्तृत रूप है।"
+   "text": "Decentralisation can be defined as the even and systematic distribution of authority at every level of management. Under this, authority is transferred to the level where it is exercised. Consequently, decision-making centres increase. Decentralisation is an extension of delegation of authority."
   },
   {
    "type": "heading",
-   "text": "केन्द्रीयकरण एवं विकेन्द्रीयकरण",
+   "text": "Centralisation and Decentralisation",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "केन्द्रीयकरण एवं विकेन्द्रीयकरण विभिन्न स्तरों पर प्रबंधको के बीच प्राधिकार के वितरण के प्रारूप का प्रतिनिधित्व करता है।केन्द्रीयकरण एक बिन्दु पर या कुछ हाथो में निर्णय लेने की शक्ति के न्द्रित होने से है। ऐसे संगठन में मध्य एवं निम्न स्तरीय प्रबंध को बहुत कम अधिकार दिए जाते है। कोई भी संगठन पूरी तरह से केन्द्रीयकृत नहीं हो सकता। ये एक साथ विद्यमान रहते हैं। इसमें संतुलन लाने की आवश्यकता होती है। जैसे-जैसे संगठन का आकार बढ़ता जाता है। उसमें निर्णयन लेने का विकेन्द्रीयकरण होता जाता है। इस प्रकार इन दोनों की आवश्यकता होती है।"
+   "text": "Centralisation and decentralisation represent the pattern of distribution of authority among managers at various levels. Centralisation refers to concentration of decision-making power at one point or in a few hands. In such an organisation, middle and lower-level management are given very little authority. No organisation can be completely centralised; both coexist together and a balance needs to be maintained. As the size of an organisation grows, decision-making becomes decentralised. Thus, both are required."
   },
   {
    "type": "heading",
-   "text": "विकेन्द्रीयकरण का महत्त्व",
+   "text": "Importance of Decentralisation",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सहायकों में पहल शक्ति का विकास:- इससे सहायकों में आत्मविश्वाश बढ़ता है क्योंकि कर्मचारियों को अधिक स्वतंत्रता एवं प्राधिकार दिए जाते है जिससे उनमें पहल शक्ति की भावना बढ़ती है।",
-    "2. शीघ्र निर्णयन:- सभी प्रबन्धकीय निर्णयों का बोझ कुछ ही व्यक्तियों पर न होकर अनेक व्यक्तियों में बात जाने के कारण निर्णय शीघ्र लिए जाते हैं।",
-    "3. उच्च प्रबन्ध केके कार्यभार में कमी:- इसके अन्तर्गत दैनिक समस्याओं से संबंधित निर्णय लेने के अभी अधिकार अधीनस्थों को सौंप दिए जाते हैं। इसमें वे छोटी-छोटी समस्याओं में नहीं उलझे रहते और कार्यभार में काफी कमी हो जाती है।",
-    "4. विकास में सहायक:- इसके अंतर्गत अधीनस्थों को निर्णय लेने की पूरी स्वतंत्रता प्रदान की जाती है। यह स्थिति अधीनस्थों में उत्तरदायित्व की भावना पैदा करती है तथा वे अच्छे परिणाम प्राप्त करने का प्रयास करते है जिससे संगठन का विकास संभव होता है।",
-    "5. बेहतर नियंत्रण:- यह प्रत्येक स्तर पर कार्य निष्पादन के मूल्यांकन को संभव बनाता है। विभागों को उनके परिणामों के प्रति व्यक्तिगत रूप से जिम्मेदार ठहराया जाता है। प्रबन्धक इसका सामना करने के लिए बेहतर नियंत्रण पद्धति को अपनाते हैं।"
+    "1. Develops initiative among subordinates: It builds self-confidence among subordinates because employees are given greater freedom and authority, fostering a spirit of initiative.",
+    "2. Quick decision-making: Because the burden of managerial decisions is shared among many people rather than concentrated in a few hands, decisions are taken quickly.",
+    "3. Relief to top management: Under this, all authority to make decisions related to daily problems is delegated to subordinates. As a result, top managers do not get entangled in minor problems and their workload is significantly reduced.",
+    "4. Facilitates growth: Under this, complete freedom is granted to subordinates to take decisions. This situation creates a sense of responsibility among subordinates and they strive to achieve good results, making organisational growth possible.",
+    "5. Better control: It makes evaluation of performance possible at each level. Departments are held individually accountable for their results. Managers adopt better control systems to deal with this."
    ]
   },
   {
    "type": "heading",
-   "text": "अधिकार अंतरण एवं विकेन्द्रीयकरण में अंतर",
+   "text": "Difference between Delegation of Authority and Decentralisation",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "क्र.सं.संसं. आधार अधिकार अंतरण विकेंद्रीकरण"
+   "text": "S. No. | Basis | Delegation of Authority | Decentralisation"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. कृति यह सभी संथाओंमजरी होता है अथात् इसके इसका पाया जाना जरीनह है अथात् अभाव में काम नहीं चल सकता। इसके आभाव में काम चल सकता है।",
-    "2. सौपने वाले का अधीनस्थ पर पूरा नियंत्रण रहता है।"
+    "1. Nature | It is compulsory in all organisations, meaning work cannot go on without it. | It is optional, meaning work can go on even without it.",
+    "2. The delegator has complete control over the subordinate."
    ]
   },
   {
    "type": "heading",
-   "text": "कार्यवाही",
+   "text": "Action / Control",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "की सौपने वाले का अधीनस्थ पर पूरा नियंत्रण रहता है। | नियंत्रण नही रहता।"
+   "text": "Even after delegating, the superior retains full control over the subordinate. | Less control over executives."
   },
   {
    "type": "heading",
-   "text": "इसके अंतर्गत अधिकार सौपने के बाद भी अधिकार",
+   "text": "Freedom of action after delegating authority",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "स्वतंत्रता"
+   "text": "Freedom"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "3. थति यह कार्य विभाजन के फलस्वरूप की जाने वाली यह उच्च प्रबंध द्वारा बनाई गई नीति का प्रक्रिया है। परिणाम होता है।",
-    "4. क्षेत्र प्रदर्शित दर्शाता है, इसलिए इसका क्षेत्र व्यापक अधिकार अंतरण अधिकारों अधिकारों के सीमित वितरण को प्रदर्शित शत करता है इसका क्षेत्र सीमित होता है।"
+    "3. Status | It is a process followed as a result of division of work. | It is the result of policy framed by top management.",
+    "4. Scope | It has a narrow scope as it is limited to superior and immediate subordinate, whereas decentralisation reflects wider distribution of authority."
    ]
   },
   {
    "type": "heading",
-   "text": "यह अधिकारों के व्यापक वितरण को",
+   "text": "It shows wide distribution of authority.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "होता है।"
+   "text": "to a specific task."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "5. उेय इसका उद्देश्य एक अधिकारी के कार्यभार को कम इसका उद्देश्य संगठन में सत्ता का फैलाव करना है। करना।"
+    "5. Purpose | Its purpose is to lessen the burden of a manager. | Its purpose is to increase the role of subordinates in the organisation by dispersing authority."
    ]
   },
   {
@@ -584,19 +584,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "संगठन का अर्थ"
+     "label": "Meaning of Organising"
     },
     {
      "icon": "ic_2",
-     "label": "संगठन प्रबन्धक क"
+     "label": "Organisational Management"
     },
     {
      "icon": "ic_3",
-     "label": "संगठन प्रक्रिया"
+     "label": "Process of Organising"
     },
     {
      "icon": "ic_4",
-     "label": "संगठन ढाँचा"
+     "label": "Organisational Structure"
     }
    ]
   }

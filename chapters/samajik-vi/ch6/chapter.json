@@ -1,5 +1,5 @@
 {
- "title": "पाठ-6 गांव का प्रशासन",
+ "title": "Chapter-6 Rural Administration",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,30 +8,30 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पुलिस –",
-     "text": "कानून और व्यवस्था बनाए रखने के लिए शासकीय संगठन होता है। हर पुलिस थाने का एक कार्यक्षेत्र होता है जो उसके नियंत्रण में रहता है और पुलिस थाने का एक थानेदार होता है। यह सरकार का अंग कानून व्यवस्था को बनाए रखने का कार्य करता है तथा शांति बनाए रखने का कार्य करता है।",
+     "term": "Police –",
+     "text": "There is a government organisation to maintain law and order. Every police station has an area that comes under its control, and a police station has a Station House Officer (Thanedar). This organ of government works to maintain law and order and keep peace.",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "पटवारी –",
-     "text": "यह राजस्व विभाग का अधिकारी होता है इसका कार्य जमीन को नापना और उसका रिकॉर्ड रखना होता है इसे अलग-अलग नामों से भी जाना जाता है जैसे लेखपाल, कर्मचारी, ग्रामीण अधिकारी इत्यादि इसके अधिकार में कुछ गांव आते हैं",
+     "term": "Patwari –",
+     "text": "He is an officer of the revenue department. Measuring land and keeping land records is the main work of the Patwari. The Patwari is known by different names in different states – in some villages such officers are called Lekhpal, in others Kanungo or Karamchari or Village Officer etc. Each Patwari is responsible for a group of villages.",
      "color": "green"
     },
     {
      "type": "heading",
-     "text": "खसरा रजिस्टर का विवरण",
+     "text": "Details of Khasra Register",
      "color": "green"
     },
     {
      "type": "def",
-     "term": "जरीब –",
-     "text": "यह पटवारी द्वारा खेत नापने के लिए इस्तेमाल की गई लोहे की जंजीर है",
+     "term": "Measuring Chain –",
+     "text": "This is an iron chain used by the Patwari to measure fields.",
      "color": "green"
     },
     {
      "type": "text",
-     "text": "पटवारी किसानों से भूमि कर भी लेता है और अपने क्षेत्र में उगाने वाली फसल का रिकॉर्ड सरकार को देता है।"
+     "text": "The Patwari is also responsible for organising the collection of land revenue from the farmers and providing information to the government about the crops grown in this area."
     }
    ]
   },
@@ -40,26 +40,35 @@
    "blocks": [
     {
      "type": "def",
-     "term": "तहसीलदार –",
-     "text": "पटवारी के काम का निरीक्षण करते हैं और यह सुनिश्चित करते हैं कि रिकॉर्ड सही ढंग से रखे जाएं और राजस्व इकट्ठा होता रहे तहसीलदार जाति प्रमाण पत्र जारी करता है तहसीलदार के दफ्तर में जमीन से जुड़े विवादों के मामले सुनाए जाते हैं , यह भी सुनिश्चित करता है कि किसानों को अपने रिकॉर्ड की नकल मिले।",
+     "term": "Tehsildar –",
+     "text": "Tehsildars supervise the work of the Patwaris and ensure that records are properly kept and land revenue is collected. The Tehsildar issues caste certificates. Land disputes are also heard at the Tehsildar's office. They also make sure that the farmers can easily obtain a copy of their record.",
      "color": "orange"
     },
     {
      "type": "heading",
-     "text": "हिंदू अधिनियम धारा 2005.",
+     "text": "Hindu Succession Amendment Act, 2005.",
      "color": "purple"
     },
     {
      "type": "text",
-     "text": "कई राज्यों में हिंदू औरतों को परिवार की जमीन में कोई हिस्सा नहीं दिया जाता था तथा उस ज़मीन को बेटो मैं बांट दी जाती थी हाल ही में इस कानून में बदलाव किया गया है, नए कानून के मुताबिक हिंदू परिवारों में बेटो, बेटियों और उनकी मां को जमीन में बराबर हिस्सा मिलता है।"
+     "text": "In many states Hindu women did not get a share in the family's agricultural land and the land was divided only among the sons. Recently, the law was changed. In the new law sons, daughters and their mothers in Hindu families can get an equal share in the land."
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "police_badge", "label": "पुलिस थाना" },
-      { "icon": "patwari_chain", "label": "पटवारी व जरीब" },
-      { "icon": "hindu_act_2005", "label": "बराबर हिस्सा 2005" }
+      {
+       "icon": "police_badge",
+       "label": "Police Station"
+      },
+      {
+       "icon": "patwari_chain",
+       "label": "Patwari & Measuring Chain"
+      },
+      {
+       "icon": "hindu_act_2005",
+       "label": "Equal Share 2005"
+      }
      ]
     }
    ]

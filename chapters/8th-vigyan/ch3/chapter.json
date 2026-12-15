@@ -1,5 +1,5 @@
 {
- "title": "3. संल्षेषित तन्तु एवं प्लास्टिक",
+ "title": "3. Synthetic Fibres and Plastics",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,382 +7,382 @@
    "type": "list",
    "color": "green",
    "items": [
-    "कपड़े प्राकृतिक अथवा कृत्रिम स्रोतों से प्रास रेशों से बनाये जाते हैं |",
-    "रेशे दो प्रकार के होते हैं | (i) प्राकृतिक रेशा (ii) कृत्रिम रेशा |",
-    "प्राकृतिक रेशे, जैसे कपास, पटसन, ऊन एवं रेशम आदि पौधों अथवा जंतुओं से प्राप्त होते हैं |",
-    "जिन रेशों को मनुष्य स्वयं बनाता है उसे संल्ैषित या कृत्रिम अथवा मानव निर्मित रेशे कहते है | | जैसे- नायलॉन, पोलिएस्टर, टेरीकॉट आदि |",
-    "रासायनिक पदार्थों की अनेक छोटी-छोटी इकाइयाँ मिलकर एक बड़ी एकल ईकाई बनाते हैं जो बहुलक कहलाती है | इसे पॉलीमर भी कहते हैं |",
-    "कपास भी एक प्राकृतिक बहुलक है जो सेलुलोज से बना है | सेलुलोज बड़ी संख्या में ग्लूकोज ईकाइयों द्वारा निर्मित होता है |",
-    "सेलुलोज एक विशेष प्रकार का र्बहाइड्रेट्स है जो प्राकृतिक रूप से पेड-पौधों में पाया जाता है |",
-    "रेयान एक प्रकार का कृत्रिम रेशम है जिसे काष्ठ लुगदी के रासायनिक उपचार से प्रास किया जाता है |",
-    "रेयान को कपास के साथ मिलाकर बिस्तर की चादरें बनाते हैं अथवा ऊन के साथ मिलकर कालीन या गलीचा बनाते हैं |",
-    "नायलॉन भी एक कृत्रिम रेशा है जो इतना मजबूत होता है कि इससे नायलॉन पैराशूट और चट्टानों पर चढने हेतु रस्से बना सकते है |",
-    "नायलॉन का निर्माण कोयला, जल और वायु से किया जाता है |",
-    "पोलिएस्टर एक अन्य प्रकार का संब्रेषित रेशा है | इसका उपयोग वस्त्र निर्माण में किया जाता है |",
-    "ऐकफ़िलिक एक अन्य प्रकार का संब्लेषित रेशा है जो ऊन से जैसा दिखाई देता है | लेकिन यह कृत्रिम ऊन है |",
-    "संलैषित रेशों के गुणधर्म: ये शीघ्र सूखते हैं, अधिक चलाऊ होते हैं, कम महंगें होते हैं, असानी उपलब्ध और रख-रखाव में सुविधा जनक होते हैं |",
-    "संलेषित रेशों की तरह प्लास्टिक भी एक बहुलक (?0फ़ाएटा) है | जिसे कोई भी आकार दिया जा सकता है | इसका पुन: चक्रण भी हो सकता है |",
-    "ऐसा प्लास्टिक जो गर्म करने पर असानी से विकृत हो जाता है और सरलतापूर्वक मुड॒ जाता है, थर्मोप्लास्टिक कहलाता है | उदाहरण- पोलिथीन और पीवीसी (PVC) आदि |",
-    "थर्मोप्लास्टिक प्लास्टिक का उपयोग खिलौने, कंघियाँ और विभिन्‍न प्रकार के पात्रों के बड़े पैमाने पर निर्माण हेतु किया जाता है |",
-    "जिन प्लास्टिकों को ऊष्मा देकर नर्म नहीं किया जा सकता हो उसे थर्मेसिटिंग प्लास्टिक कहते है | उदाहरण- बैकेलाइट और मेलामाइन आदि |",
-    "बैकेलाइट ऊष्मा एवं वियुत का कुचालक है।लिए इसका उपयोग कुकर के हत्थों और बिजली के स्विच आदि बनाने में किया जाता है |",
-    "मेलामाइन एक बहुउपयोगी पदार्थ है जो आग का प्रतिरोधक है तथा अन्य प्लास्टिक की अपेक्षा इसमें ऊूष्मा को सहने की अधिक क्षमता होता है | इसका उपयोग फर्श की टाइल्स, रसोई के बर्तन और आग रोधी कपड़े बनाने में किया जाता है |",
-    "आग बुझाने वाले कर्मचारियों के परिधानों पर मेलामाइन की परत चटढ़ी होती है जो उसे अग्निरोधक बनाती है |",
-    "प्लास्टिक वायु और जल से अभिक्रिया नहीं करते हैं |",
-    "प्लास्टिक ऊष्मा एवं वियुत का कुचालक है, इसलिए बिजली के तार प्लास्टिक से ढके होते हैं|",
-    "टेफ्लॉन एक विशिष्ट प्रकार का प्लास्टिक है जिस पर तेल और जल चिपकता नहीं है | इसलिए इसका उपयोग भोजन पकाने के पात्रों पर न चिपकने वाली परत के रूप में किया जाता है |",
-    "माइक्रोवेव ओवन में भोजन पकाने के लिए विशिष्ट प्लास्टिक पात्र उपयोग में लिए जाते हैं | जिन पर ऊष्मा का कोई प्रभाव नहीं पड़ता है | ऊष्मा भोजन को तो पका देती है, परन्तु प्लास्टिक पर प्रभाव नहीं डाल पाती है |",
-    "वह पदार्थ जो प्राकृतिक प्रक्रिया, जैसे जीवाणुओं की क्रिया द्वारा अपघटित हो जाता है, जैव निम्नीकरणीय कहलाता है |",
-    "वह पदार्थ जो प्राकृतिक प्रक्रियाओं द्वारा सरलता से विघटित नहीं होता, जैव अनिम्नीकरणीय कहलाता है |",
-    "पर्यावरण में प्लास्टिक विघटित नहीं होता यह कई वर्षों तक बना रहता है जो पर्यावरण प्रदुषण का कारण बनता है |",
-    "4 R जो पर्यावरण हितैषी है: उपयोग कम करिए (२८०८८), पुन: उपयोग करिए (Reuse), पुन:चक्रण (Recycle) और पुन: प्राप्ति (Recover) |"
+    "Clothes are made of fibres obtained from natural or artificial sources.",
+    "Fibres are of two types: (i) Natural fibre (ii) Artificial fibre.",
+    "Natural fibres such as cotton, jute, wool, and silk are obtained from plants or animals.",
+    "Fibres made by human beings themselves are called synthetic, artificial, or man-made fibres, such as nylon, polyester, terrycot, etc.",
+    "Many small units of chemical substances combine to form a large single unit called a polymer.",
+    "Cotton is also a natural polymer made of cellulose. Cellulose is made up of a large number of glucose units.",
+    "Cellulose is a special type of carbohydrate that is naturally found in trees and plants.",
+    "Rayon is a type of artificial silk obtained by chemical treatment of wood pulp.",
+    "Rayon is mixed with cotton to make bed sheets or mixed with wool to make carpets.",
+    "Nylon is also a synthetic fibre that is so strong that nylon parachutes and ropes for rock climbing can be made from it.",
+    "Nylon is prepared from coal, water, and air.",
+    "Polyester is another synthetic fibre. It is used in making clothes.",
+    "Acrylic is another synthetic fibre that resembles wool, though it is artificial wool.",
+    "Properties of synthetic fibres: They dry up quickly, are more durable, less expensive, readily available, and easy to maintain.",
+    "Like synthetic fibres, plastic is also a polymer. It can be given any shape and can also be recycled.",
+    "Plastic which gets deformed easily on heating and can be bent easily is known as thermoplastic. Examples: polythene and PVC, etc.",
+    "Thermoplastics are used for manufacturing toys, combs, and various types of containers on a large scale.",
+    "Plastics which cannot be softened by heating are called thermosetting plastics. Examples: bakelite and melamine, etc.",
+    "Bakelite is a poor conductor of heat and electricity, so it is used for making handles of cookers and electrical switches, etc.",
+    "Melamine is a versatile material that resists fire and can tolerate heat better than other plastics. It is used for making floor tiles, kitchenware, and fabrics which resist fire.",
+    "The uniforms of firemen have a coating of melamine plastic to make them flame resistant.",
+    "Plastics do not react with air and water.",
+    "Plastic is a poor conductor of heat and electricity; therefore, electrical wires have plastic covering.",
+    "Teflon is a special plastic on which oil and water do not stick. Therefore, it is used for non-stick coating on cookware.",
+    "Special plastic cookware is used in microwave ovens for cooking food, on which heat has no effect. The heat cooks the food but does not affect the plastic vessel.",
+    "A material which gets decomposed through natural processes, such as action by bacteria, is called biodegradable.",
+    "A material which is not easily decomposed by natural processes is termed non-biodegradable.",
+    "Plastic does not decompose in the environment and lasts for many years, causing environmental pollution.",
+    "The 4 R's that are environment-friendly: Reduce, Reuse, Recycle, and Recover."
    ]
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "3. संल्षेषित तन्तु एवं प्लास्टिक",
+   "caption": "3. Synthetic Fibres and Plastics",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न - कपडे कितने प्रकार से प्राप्त रेशों से बनता है?"
+   "text": "Q - How many types of sources provide fibres for making clothes?"
   },
   {
    "type": "text",
-   "text": "उत्तर - 1. प्राकृतिक रेशे 2. कृत्रिम रेशे।"
+   "text": "Answer - 1. Natural fibres 2. Artificial fibres."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कुछ प्राकृतिक रेशों एवं उनके स्रोतों के नाम लिखिए।"
+   "text": "Q - Write the names of some natural fibres and their sources."
   },
   {
    "type": "text",
-   "text": "उत्तर -"
+   "text": "Answer -"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. कपास - पौधों से",
-    "2. ऊन - जंतुओं से",
-    "3. रेशम - जंतुओं से"
+    "1. Cotton - from plants",
+    "2. Wool - from animals",
+    "3. Silk - from animals"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - संष्लेषित रेशे किसे कहते है?"
+   "text": "Q - What are synthetic fibres?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ऐसे रेशे जो मनुष्य स्वयं तैयार करता है संष्लेषित रेशे कहलाते है।"
+   "text": "Answer - Fibres prepared by human beings themselves are called synthetic fibres."
   },
   {
    "type": "text",
-   "text": "प्रश्न - रेयॉन क्या है? इसे कृत्रिम रेशम क्यों कहते है?"
+   "text": "Q - What is rayon? Why is it called artificial silk?"
   },
   {
    "type": "text",
-   "text": "उत्तर - रेयॉन रेशम के समान गुणों वाला रेषा है जिसे वैज्ञानिकों के द्वारा काष्ठ लुगदी के रासायनिक उपचार से प्रास किया गया रेषा हैं। चूंकि रेयॉन रेशम के समान बुना जा सकता है और गुण भी समान होते है इसलिए रेयॉन को कृत्रिम रेशम कहते है।"
+   "text": "Answer - Rayon is a fibre having properties similar to that of silk, obtained by scientists through chemical treatment of wood pulp. Since rayon can be woven like silk fibres and also has similar properties, rayon is called artificial silk."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस संष्लेशित रेशे का नाम बताइए जिसका तार इस्पात के तार से भी मजबुत होता है।"
+   "text": "Q - Name the synthetic fibre whose thread is even stronger than a steel wire."
   },
   {
    "type": "text",
-   "text": "उत्तर - नाइलाॅन।"
+   "text": "Answer - Nylon."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट (PET) क्या है?"
+   "text": "Q - What is PET?"
   },
   {
    "type": "text",
-   "text": "उत्तर - एक बहुत सुपरिचित प्रकार का पॉलिएस्टर है। जिसका उपयोग बोतले, बर्तन, फिल्म, तार और अन्य उपयोगी उत्पपादों के निर्माण के लिए किया जाता है।"
+   "text": "Answer - It is a very familiar form of polyester, which is used for making bottles, utensils, films, wires, and many other useful products."
   },
   {
    "type": "text",
-   "text": "प्रश्न - संल्लेषित रेशों के एक हानिकारक गुण लिखिए।"
+   "text": "Q - Write one harmful property of synthetic fibres."
   },
   {
    "type": "text",
-   "text": "उत्तर - संत्रैषित रेशों से बने वस्त्र में यदि आग लग जाए तो कपडा और पहनने वाले व्यक्ति के शरीर से चिपक जाता है।"
+   "text": "Answer - If clothes made of synthetic fibres catch fire, the fabric melts and sticks to the body of the person wearing it."
   },
   {
    "type": "text",
-   "text": "प्रश्न - ऐक्रिलिक क्या है?"
+   "text": "Q - What is acrylic?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ऐसे ऊन जो प्राकृतिक स्रोतो से न प्रास कर संलैषित किए जाते है उन्हें ऐक्रिलिक कहते है। इनसे ऊनी वस्त्र बनाए जाते है।"
+   "text": "Answer - Wool-like fibres that are not obtained from natural sources but are synthesised are called acrylic. Woollen clothes are made from them."
   },
   {
    "type": "text",
-   "text": "प्रश्न - संलेषित रेशों के गुण लिखिए।"
+   "text": "Q - Write the characteristics of synthetic fibres."
   },
   {
    "type": "text",
-   "text": "उत्तर - संल्लेषित रेशों के गुण निम्नलिखित है।"
+   "text": "Answer - The characteristics of synthetic fibres are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) ये शीघ्र सुखते है।",
-    "(ii) अधिक चलाऊ, कम महेंगे और असानी से उपलब्ध होते है।",
-    "(iii) ये रख रखाव में सुविधाजनक होते है।"
+    "(i) They dry up quickly.",
+    "(ii) They are more durable, less expensive, and readily available.",
+    "(iii) They are easy to maintain."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्लास्टिक कितने प्रकार के होते है?"
+   "text": "Q - How many types of plastics are there?"
   },
   {
    "type": "text",
-   "text": "उत्तर - 1. थर्मोप्लास्टिक 2. थर्मेसेंटिंग प्लास्टिक"
+   "text": "Answer - 1. Thermoplastic 2. Thermosetting plastic"
   },
   {
    "type": "text",
-   "text": "प्रश्न - बैकेलाइट क्या है? इसके दो उपयोग लिखिए।"
+   "text": "Q - What is bakelite? Write two uses of it."
   },
   {
    "type": "text",
-   "text": "उत्तर - बैकेलाइट थर्मेसिंटिंग प्लास्टिक है जो उष्मा और वियुत का कुचालक होता है। इसलिए इसका उपयोग बिजली के स्विच और बर्तनों के हत्थे बनाने में किया जाता है।"
+   "text": "Answer - Bakelite is a thermosetting plastic that is a poor conductor of heat and electricity. Therefore, it is used for making electrical switches and handles of various utensils."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सबसे अधिक उष्मा सहने की क्षमता वाले प्लास्टिक का नाम लिखिए।"
+   "text": "Q - Name the plastic with the highest capacity to tolerate heat."
   },
   {
    "type": "text",
-   "text": "उत्तर - मेलामाइन।"
+   "text": "Answer - Melamine."
   },
   {
    "type": "text",
-   "text": "प्रश्न - खाद्य पदार्थों के संचयन हेतु प्लास्टिक पात्रों के उपयोग के तीन प्रमुख लाभ बताइए।"
+   "text": "Q - Explain three major advantages of using plastic containers for storing food items."
   },
   {
    "type": "text",
-   "text": "उत्तर - प्लास्टिक पात्र सबसे सुविधाजनक होते है क्योंक उनका भार हल्का होता है। कम किमत, अच्छा सामश्य और उपयोग आसानी होती है।"
+   "text": "Answer - Plastic containers seem most convenient because of their light weight, lower price, good strength, and easy handling."
   },
   {
    "type": "text",
-   "text": "प्रश्न: थर्मोप्लास्टिक और थर्मों सेटिंगप्लास्टिक में अन्तर स्पष्ट कीजिए |"
+   "text": "Q: Distinguish between thermoplastic and thermosetting plastic."
   },
   {
    "type": "text",
-   "text": "उत्तर: शर्मॉप्लस्टिक सेटिंगप्लास्टिक"
+   "text": "Answer: Thermoplastic | Thermosetting plastic"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. ये गर्म करने पर विकृत हो जाते हैं | 1. ये गर्म करने पर विकृत नहीं होते है |",
-    "2. ये सरलतापूर्वक मुड़ जाते हैं | 2. ये मुडते नहीं है|",
-    "3. इनका उपयोग खिलौने और बर्तनों के।3. इनसे बर्तनों के हत्थे जैसा गर्मी सहने में किया जाता है | वाला समान बनाए जाते है"
+    "1. These get deformed on heating. | 1. These do not get deformed on heating.",
+    "2. These bend easily. | 2. These do not bend.",
+    "3. These are used in making toys and containers. | 3. Heat-resistant items like handles of utensils are made from these."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - समझाइए कि डेंगची के हत्थे थर्मोसेंटिंग प्लास्टिक से क्यों बनाए जाते है?"
+   "text": "Q - Explain why saucepan handles are made of thermosetting plastic."
   },
   {
    "type": "text",
-   "text": "उत्तर - इनमें उष्मा सहने की क्षमता अधिक होती है और गर्म होने पर ये नर्म नहीं होते है।"
+   "text": "Answer - They have a high capacity to tolerate heat and do not soften on heating."
   },
   {
    "type": "text",
-   "text": "प्रश्न - आग बुझाने वाले कर्मचारियों के परिधानों पर किस पदार्थ की परत चढी होती है और क्यो?"
+   "text": "Q - Which material is coated on the uniforms of firemen and why?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मेलामाइन की, क्योंकि ये आग का प्रतिरोधक है।"
+   "text": "Answer - Melamine, because it is fire-resistant."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जैव निम्नीकरणीय और जैव अनिम्नीकरणीय में क्या अंतर है।"
+   "text": "Q - What is the difference between biodegradable and non-biodegradable?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जो पदार्थ प्राकृतिक प्रक्रिया, जैसे जीवाणु की क्रिया द्वारा अपधटित हो जाता है जैव निम्नीकरणीय कहलाता है जैसे - फलों और सब्जियों के छिलके, कागज और खाय पदार्थ आदि। जो पदार्थ प्राकृतिक प्रक्रिया, द्वारा असानी से अपधटित नहीं होते है जैव अनिम्नीकरणीय कहलाते है जैसे - प्लास्टिक, पोलीथीन आदि।"
+   "text": "Answer - Materials that get decomposed through natural processes, such as the action of bacteria, are called biodegradable, e.g., peels of vegetables and fruits, paper, and leftover food, etc. Materials that are not easily decomposed by natural processes are called non-biodegradable, e.g., plastic, polythene, etc."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न - कपडे कितने प्रकार से प्रास रेशों से बनता है?"
+   "text": "Q - How many types of sources provide fibres for making clothes?"
   },
   {
    "type": "text",
-   "text": "उत्तर - 1. प्राकृतिक रेशे 2. कृत्रिम रेशे।"
+   "text": "Answer - 1. Natural fibres 2. Artificial fibres."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कुछ प्राकृतिक रेशों एवं उनके स्रोतों के नाम लिखिए।"
+   "text": "Q - Write the names of some natural fibres and their sources."
   },
   {
    "type": "text",
-   "text": "उत्तर -"
+   "text": "Answer -"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कपास - पौधों से",
-    "2. ऊन - जंतुओं से",
-    "3. रेशम - जंतुओं से"
+    "1. Cotton - from plants",
+    "2. Wool - from animals",
+    "3. Silk - from animals"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - संष्लेषित रेशे किसे कहते है?"
+   "text": "Q - What are synthetic fibres?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ऐसे रेशे जो मनुष्य स्वयं तैयार करता है संष्लेषित रेशे कहलाते है।"
+   "text": "Answer - Fibres prepared by human beings themselves are called synthetic fibres."
   },
   {
    "type": "text",
-   "text": "प्रश्न - रेयॉन क्या है? इसे कृत्रिम रेशम क्यों कहते है?"
+   "text": "Q - What is rayon? Why is it called artificial silk?"
   },
   {
    "type": "text",
-   "text": "उत्तर - रेयॉन रेशम के समान गुणों वाला रेषा है जिसे वैज्ञानिकों के द्वारा काष्ठ लुगदी के रासायनिक उपचार से प्रास किया गया रेषा हैं। चूंकि रेयॉन रेशम के समान बुना जा सकता है और गुण भी समान होते है इसलिए रेयॉन को कृत्रिम रेशम कहते है।"
+   "text": "Answer - Rayon is a fibre having properties similar to that of silk, obtained by scientists through chemical treatment of wood pulp. Since rayon can be woven like silk fibres and also has similar properties, rayon is called artificial silk."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस संष्लेशित रेशे का नाम बताइए जिसका तार इस्पात के तार से भी मजबुत होता है।"
+   "text": "Q - Name the synthetic fibre whose thread is even stronger than a steel wire."
   },
   {
    "type": "text",
-   "text": "उत्तर - नाइलाॅन।"
+   "text": "Answer - Nylon."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट (PET) क्या है?"
+   "text": "Q - What is PET?"
   },
   {
    "type": "text",
-   "text": "उत्तर - एक बहुत सुपरिचित प्रकार का पॉलिएस्टर है। जिसका उपयोग बोतले, बर्तन, फिल्‍म, तार और अन्य उपयोगी उत्पादों के निर्माण के लिए किया जाता है।"
+   "text": "Answer - It is a very familiar form of polyester, which is used for making bottles, utensils, films, wires, and many other useful products."
   },
   {
    "type": "text",
-   "text": "प्रश्न - संल्लेषित रेशों के एक हानिकारक गुण लिखिए।"
+   "text": "Q - Write one harmful property of synthetic fibres."
   },
   {
    "type": "text",
-   "text": "उत्तर - संलैषित रेशों से बने वस्त्र में यदि आग लग जाए तो कपडा और पहनने वाले व्यक्ति के शरीर से चिपक जाता है।"
+   "text": "Answer - If clothes made of synthetic fibres catch fire, the fabric melts and sticks to the body of the person wearing it."
   },
   {
    "type": "text",
-   "text": "प्रश्न - ऐक्रिलिक क्या है?"
+   "text": "Q - What is acrylic?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ऐसे ऊन जो प्राकृतिक स्रोतो से न प्रास कर संलैषित किए जाते है उन्हें ऐक्रिलिक कहते है। इनसे ऊनी वस्त्र बनाए जाते है।"
+   "text": "Answer - Wool-like fibres that are not obtained from natural sources but are synthesised are called acrylic. Woollen clothes are made from them."
   },
   {
    "type": "text",
-   "text": "प्रश्न - संलेषित रेशों के गुण लिखिए।"
+   "text": "Q - Write the characteristics of synthetic fibres."
   },
   {
    "type": "text",
-   "text": "उत्तर - संल्लेषित रेशों के गुण निम्नलिखित है।"
+   "text": "Answer - The characteristics of synthetic fibres are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) ये शीघ्र सुखते है।",
-    "(ii) अधिक चलाऊ, कम महेंगे और असानी से उपलब्ध होते है।",
-    "(iii) ये रख रखाव में सुविधाजनक होते है।"
+    "(i) They dry up quickly.",
+    "(ii) They are more durable, less expensive, and readily available.",
+    "(iii) They are easy to maintain."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्लास्टिक कितने प्रकार के होते है?"
+   "text": "Q - How many types of plastics are there?"
   },
   {
    "type": "text",
-   "text": "उत्तर - 1. थर्मोप्लास्टिक 2. थर्मेसिंटिंग प्लास्टिक"
+   "text": "Answer - 1. Thermoplastic 2. Thermosetting plastic"
   },
   {
    "type": "text",
-   "text": "प्रश्न - बैकेलाइट क्या है? इसके दो उपयोग लिखिए।"
+   "text": "Q - What is bakelite? Write two uses of it."
   },
   {
    "type": "text",
-   "text": "उत्तर - बैकेलाइट थर्मेसिंटिंग प्लास्टिक है जो उष्मा और वियुत का कुचालक होता है। इसलिए इसका उपयोग बिजली के स्विच और बर्तनों के हत्थे बनाने में किया जाता है।"
+   "text": "Answer - Bakelite is a thermosetting plastic that is a poor conductor of heat and electricity. Therefore, it is used for making electrical switches and handles of various utensils."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सबसे अधिक उष्मा सहने की क्षमता वाले प्लास्टिक का नाम लिखिए।"
+   "text": "Q - Name the plastic with the highest capacity to tolerate heat."
   },
   {
    "type": "text",
-   "text": "उत्तर - मेलामाइन।"
+   "text": "Answer - Melamine."
   },
   {
    "type": "text",
-   "text": "प्रश्न - खाद्य पदार्थों के संचयन हेतु प्लास्टिक पात्रों के उपयोग के तीन प्रमुख लाभ बताइए।"
+   "text": "Q - Explain three major advantages of using plastic containers for storing food items."
   },
   {
    "type": "text",
-   "text": "उत्तर - प्लास्टिक पात्र सबसे सुविधाजनक होते है क्योंक उनका भार हल्का होता है। कम किमत, अच्छा सामश्य और उपयोग आसानी होती है।"
+   "text": "Answer - Plastic containers seem most convenient because of their light weight, lower price, good strength, and easy handling."
   },
   {
    "type": "text",
-   "text": "प्रश्न: थर्मोप्लास्टिक और थर्मों सेटिंगप्लास्टिक में अन्तर स्पष्ट कीजिए |"
+   "text": "Q: Distinguish between thermoplastic and thermosetting plastic."
   },
   {
    "type": "text",
-   "text": "उत्तर: थमलाटकसटगलाटक"
+   "text": "Answer: Thermoplastic | Thermosetting plastic"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. ये गर्म करने पर विकृत हो जातें॥. ह |",
-    "2. ये सरलतापूर्वक मुड़ जाते हैं |",
-    "3. इनका उपयोग खिलौने और | के बनाने में किया जाता है |",
-    "1. ये गर्म करने पर विकृत नहीं होते ह |",
-    "2. ये मुडते नहीं है|",
-    "3. इनसे बर्तनों के हत्थे जैसा गर्मी सहन वाला समान बनाए जाते है"
+    "1. These get deformed on heating.",
+    "2. These bend easily.",
+    "3. These are used in making toys and containers.",
+    "1. These do not get deformed on heating.",
+    "2. These do not bend.",
+    "3. Heat-resistant items like handles of utensils are made from these."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - समझाइए कि डेंगची के हत्थे टिंग प्लास्टिक से क्यों बनाए जाते है?"
+   "text": "Q - Explain why saucepan handles are made of thermosetting plastic."
   },
   {
    "type": "text",
-   "text": "उत्तर - इनमें ऊष्मा सहने की क्षमता अधिक होती है और गर्म होने पर ये नर्म नहीं होते है।"
+   "text": "Answer - They have a high capacity to tolerate heat and do not soften on heating."
   },
   {
    "type": "text",
-   "text": "प्रश्न - आग बुझाने वाले कर्मचारियों के परिधानों पर किस पदार्थ की परत चढी होती है और क्यो?"
+   "text": "Q - Which material is coated on the uniforms of firemen and why?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मेलामाइन की, क्योंकि ये आग का प्रतिरोधक है।"
+   "text": "Answer - Melamine, because it is fire-resistant."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जैव निम्नीकरणीय और जैव अनिम्नीकरणीय में क्या अंतर है।"
+   "text": "Q - What is the difference between biodegradable and non-biodegradable?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जो पदार्थ प्राकृतिक प्रक्रिया, जैसे जीवाणु की क्रिया द्वारा अपधटित हो जाता है जैव निम्नीकरणीय कहलाता है जैसे - फलों और सब्जियों के छिलके, कागज और खाय पदार्थ आदि। जो पदार्थ प्राकृतिक प्रक्रिया, द्वारा असानी से अपधटित नहीं होते है जैव अनिम्नीकरणीय कहलाते है जैसे - प्लास्टिक, पोलीथीन आदि।"
+   "text": "Answer - Materials that get decomposed through natural processes, such as the action of bacteria, are called biodegradable, e.g., peels of vegetables and fruits, paper, and leftover food, etc. Materials that are not easily decomposed by natural processes are called non-biodegradable, e.g., plastic, polythene, etc."
   },
   {
    "type": "icons",
@@ -390,19 +390,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अतिरिक्त प्रश्नो"
+     "label": "Additional Questions"
     },
     {
      "icon": "ic_2",
-     "label": "अतिरिक्त प्रश्नो"
+     "label": "Additional Questions"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

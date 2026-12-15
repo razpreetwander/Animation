@@ -1,264 +1,264 @@
 {
- "title": "पाठ - 7 : मुद्रण संस्कृति और आधुनिक दुनिया",
- "subtitle": "BHARAT AUR SAMKALIN VISHVA II · GRADE 10 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 7 : Print Culture and the Modern World",
+ "subtitle": "INDIA AND THE CONTEMPORARY WORLD II (HISTORY) · GRADE 10 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "पहली प्रिंटेड किताब",
-   "text": "प्रिंट टेक्नॉलोजी सबसे पहले चीन, जापान और कोरिया में विकसित हुई थी। 594 इसवी के बाद से ही चीन में लकड़ी के ब्लॉक पर स्याही लगाकर और फिर उसपर कागज को लगाकर प्रिंटिंग की जाती थी। पारंपरिक कागज पतले और छेददार होते थे इसलिए उनके दोनों तरफ छपाई करना संभव नहीं था। ऐसे कागज के दोनों सिरों को टाँके लगाकर फिर बाकी कागज को मोड़कर एकॉर्डियन बुक बनाई जाती थी।",
+   "term": "The First Printed Books",
+   "text": "The earliest kind of print technology was developed in China, Japan, and Korea. From AD 594 onwards, books in China were printed by rubbing paper against the inked surface of woodblocks. As both sides of the thin, porous sheet could not be printed, the traditional Chinese 'accordion book' was folded and stitched at the side.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "एक लंबे समय तक चीन का राजतंत्र ही छपे हुए सामान का सबसे बड़ा उत्पादक था। चीन के प्राशासनिक तंत्र में सिविल सर्विस परीक्षा द्वारा लोगों की बहाली होती थी। चीन का राजतंत्र इस परीक्षा के लिए पाठ्यपुस्तकों को बड़े पैमाने पर छपवाता था। सोलहवीं सदी में इस परीक्षा में शामिल होने वाले उम्मीदवारों की संख्या बहुत बढ़ गई और इसलिए किताबें छपने की रफ्तार भी बढ़ गई।"
+   "text": "The imperial state in China was, for a very long time, the major producer of printed material. China possessed a huge bureaucratic system which recruited its personnel through civil service examinations. Textbooks for this examination were printed in vast numbers under the sponsorship of the imperial state. From the sixteenth century, the number of examination candidates went up and that increased the volume of print."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 7 : मुद्रण संस्कृति और आधुनिक दुनिया",
+   "caption": "Chapter - 7 : Print Culture and the Modern World",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सत्रहवीं सदी तक चीन में शहरी परिवेश बढ़ने के कारण छपाई का इस्तेमाल कई कामों में होने लगा। अब छपाई केवल बुद्धिजीवियों या अधिकारियों तक ही सीमित नहीं थी। अब व्यापारी भी रोजमर्रा के जीवन में छपाई का इस्तेमाल करने लगे ताकि व्यापार से जुड़े हुए आँकड़े रखना आसान हो जाये। कहानी, कविताएँ, जीवनी, आत्मकथा, नाटक आदि छपकर आने लगे ताकि पढ़ने के शौकीन लोगों के शौक पूरे हो सकें। खाली समय में पढ़ना एक फैशन जैसा बन गया था। रईस महिलाओं में भी पढ़ने का शौक बढ़ने लगा और उनमें से कईयों ने तो अपनी कविताएँ और कहानियाँ भी छपवाईं।"
+   "text": "By the seventeenth century, as urban culture bloomed in China, the uses of print diversified. Print was no longer used just by scholar-officials. Merchants used print in their everyday life, as they collected trade information. Reading increasingly became a leisure activity. The new readership preferred fictional narratives, poetry, autobiographies, anthologies of literary masterpieces, and romantic plays. Rich women began to read, and many women began publishing their poetry and plays."
   },
   {
    "type": "def",
-   "term": "जापान में प्रिंट",
-   "text": "768 से 770 इसवी के आस पास बौद्ध धर्म के प्रचारकों ने प्रिंट टेक्नॉलोजी को चीन से जापान लाया। सन 868 में छपने वाली बौद्ध धर्म की किताब डायमंड सूत्र को जापानी भाषा की सबसे पुरानी किताब माना जाता है। उस समय पुस्तकालयों और किताब की दुकानों में हाथ से छपे हुए किताबे और अन्य सामग्रियाँ भरी हुई थीं। किताबें नाना प्रकार के विषयों पर थीं; जैसे महिलाएँ, वाद्य यंत्र, गणना, चाय समारोह, फूल सज्जा, शिष्टाचार, पाककला, प्रसिद्ध स्थल, आदि।",
+   "term": "Print in Japan",
+   "text": "Buddhist missionaries from China introduced hand-printing technology into Japan around AD 768–770. The oldest Japanese book, printed in AD 868, is the Buddhist Diamond Sutra. At that time, libraries and bookstores were packed with hand-printed material of various types – books on women, musical instruments, calculations, tea ceremony, flower arrangements, proper etiquette, cooking, and famous places.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "यूरोप में प्रिंट का आना:इटली के महान खोजी मार्को पोलो का नाम आपने सुना ही होगा। मार्को पोलो 1295 में चीन से लौटा और अपने साथ ब्लॉक प्रिंटिंग की जानकारी लेकर आया। इस तरह से इटली में प्रिंटिंग की शुरुआत हुई। उसके बाद यह यूरोप के अन्य भागों में भी फैल गई। उस समय कागज पर छपी हुई किताबों को सस्ती चीज समझा जाता था और हेय दृष्टि से देखा जाता था। इसलिए कुलीन और रईस लोगों के लिए किताब छापने के लिए वेलम का इस्तेमाल होता था। वेलम चमड़े से बनाया जाता है और पतली शीट की तरह होता है। वेलम पर छपी किताब को रईसी की निशानी माना जाता था।"
+   "text": "Print Comes to Europe: You must have heard of the great Italian explorer Marco Polo. In 1295, Marco Polo returned to Italy after many years of exploration in China and brought back the knowledge of woodblock printing with him. Now Italians began producing books with woodblocks, and soon the technology spread to other parts of Europe. Luxury editions were still handwritten on very expensive vellum, meant for aristocratic circles and rich monastic libraries which scoffed at printed books as cheap vulgarities. Vellum is a parchment made from the skin of animals, in thin sheets."
   },
   {
    "type": "text",
-   "text": "पंद्रह सदी के शुरुआत तक यूरोप में तरह के सामानों पर छपाई करने के लिए लकड़ी के ब्लॉक का जमकर इस्तेमाल होने लगा। इससे हाथ से लिखी हुई किताबें लगभग गायब ही हो गईं।"
+   "text": "By the early fifteenth century, woodblocks were being widely used in Europe to print textiles, playing cards, and religious pictures with simple, brief texts. Consequently, handwritten books nearly disappeared."
   },
   {
    "type": "def",
-   "term": "गुटेनबर्ग का प्रिंटिंग प्रेस",
-   "text": "गुटेनबर्ग किसी व्यापारी के बेटे थे। अपने बचपन से ही उन्होंने जैतून और शराब की प्रेस देखी थी। उसने पत्थरों पर पॉलिस करने की कला भी सीखी थी। उसे सोने के जेवर बनाने में भी महारत हासिल थी और वह लेड के साँचे भी बनाता था जिनका इस्तेमाल सस्ते जेवरों को ढ़ालने के लिए किया जाता था।",
+   "term": "Gutenberg and the Printing Press",
+   "text": "Gutenberg was the son of a merchant and grew up on a large agricultural estate. From his childhood he had seen wine and olive presses. Subsequently, he learnt the art of polishing stones, became a master goldsmith, and also acquired the expertise to create lead moulds used for making trinkets.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इस तरह से गुटेनबर्ग के पास हर वह जरूरी ज्ञान था जिसका इस्तेमाल करके उसने प्रिंटिंग टेक्नॉलोजी को और बेहतर बनाया। उसने जैतून के प्रेस को अपने प्रिंटिंग प्रेस का मॉडल बनाया और अपने साँचों का इस्तेमाल करके छापने के लिए अक्षर बनाये। 1448 इसवी तक गुटेनबर्ग ने अपने प्रिंटिंग प्रेस को दुरुस्त बना लिया था। उसने अपने प्रेस में सबसे पहले बाइबिल को छापा।"
+   "text": "Drawing on this knowledge, Gutenberg adapted existing technology to design his innovation. The olive press provided the model for the printing press, and moulds were used for casting the metal types for the letters of the alphabet. By 1448, Gutenberg perfected the system. The first book he printed was the Bible."
   },
   {
    "type": "text",
-   "text": "शुरु शुरु में छपने वाली किताबें डिजाइन के मामले में पांडलिपी जैसी ही लगती थीं। उसके बाद 1450 से 1550 के बीच के एक सौ सालों में यूरोप के अधिकाँश हिस्सों में प्रेस लगाये गये। प्रिंट उद्योग में इतनी अच्छी वृद्धि हुई कि पंद्रहवीं सदी के उत्तरा्ध्र में यूरोप के बाजारों में लगभग 2 करोड़ किताबें छापी गईं। सत्रहवीं सदी में यह संख्या बढ़कर 20 करोड़ हो गई।"
+   "text": "At first, printed books closely resembled the written manuscripts in appearance and layout. Between 1450 and 1550, printing presses were set up in most countries of Europe. As the number of printing presses grew, book production boomed. The second half of the fifteenth century saw 20 million copies of printed books flooding the markets in Europe. The number went up in the sixteenth century to about 200 million copies."
   },
   {
    "type": "text",
-   "text": "प्रिंट क्रांति और उसके प्रभाव"
+   "text": "The Print Revolution and Its Impact"
   },
   {
    "type": "def",
-   "term": "पाठकों का एक नया वर्ग",
-   "text": "प्रिंट टेक्नॉलोजी के आने से पाठकों का एक नया वर्ग उदित हुआ। प्रिंट के कारण किताबें सस्ती हो गईं। अब आसानी से किसी भी किताब की अनेक कॉपी बनाई जा सकती थी। इससे पाठकों की बढ़ती संख्या को संतुष्ट करने में काफी मदद मिली।",
+   "term": "A New Reading Public",
+   "text": "With the printing press, a new reading public emerged. Printing reduced the cost of books. Multiple copies could be produced with greater ease. Books flooded the market, reaching out to an ever-growing readership.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अब किताबें सामान्य लोगों की पहुँच में आ गईं। इससे पढ़ने की एक नई संस्कृति का विकास हुआ। बारहवीं सदी के यूरोप में साक्षरता का स्तर काफी नीचे था। प्रकाशक इस बात का ध्यान रखते हुए ही किताबें छापते थे ताकि ज्यादातर लोगों तक पहुँचा जा सके। लोकप्रिय गीत, लोक कथाएँ और अन्य कहानियों को इसलिए छापा जाता था ताकि अनपढ़ लोग भी उन्हें सुनकर ही समझ लें। पढ़े लिखे लोग इन कहानियों को उन लोगों को पढ़कर सुनाते थे जिन्हें पढ़ना लिखना नहीं आता था।"
+   "text": "Access to books created a new culture of reading. Earlier, reading was restricted to the elites. Common people lived in a world of oral culture. Literacy rates in twelfth-century Europe were very low. Keeping this in mind, printers began publishing popular ballads and folk tales, and such books would be profusely illustrated with pictures. These were then sung and recited at gatherings in villages and in taverns in towns."
   },
   {
    "type": "def",
-   "term": "धार्मिक विवाद और प्रिंट का डर",
-   "text": "प्रिंट के आने से नये तरह के बहस और विवाद को अवसर मिलने लगे। लोग धर्म के कुछ स्थापित मान्यताओं पर सवाल उठाने लगे। पुरातनपंथी लोगों को लगता था कि यह पुरानी व्यवस्था के लिए चुनौती खड़ी कर रहा था। ईसाई धर्म की प्रोटेस्टैंट क्रांति भी प्रिंट संस्कृति के कारण ही संभव हो पाई थी। धार्मिक मान्यताओं पर सवाल उठाने वाले नये विचारों से रोम के चर्च को परेशानी होने लगी। 1558 के बाद तो चर्च ने प्रतिबंधित किताबों की लिस्ट भी रखनी शुरु कर दी।",
+   "term": "Religious Debates and the Fear of Print",
+   "text": "Print created the possibility of wide circulation of ideas, and introduced a new world of debate and discussion. People began questioning established religious beliefs. Conservatives feared that it challenged the old order. The Protestant Reformation in Christianity was also made possible by print culture. Troubled by effects of popular readings and questionings of faith, the Roman Church imposed severe controls over publishers and booksellers and began to maintain an Index of Prohibited Books from 1558.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "पढ़ने का जुनून",
-   "text": "सत्रहवीं और अठारहवीं सदी में यूरोप में साक्षरता के स्तर में काफी सुधार हुआ। अठारहवीं सदी के अंत तक यूरोप के कुछ भागों में साक्षरता का स्तर तो 60 से 80 प्रतिशत तक पहुँच चुका था। साक्षरता बढ़ने के कारण लोगों में पढ़ने का जुनून पैदा हो गया। किताब की दुकान वाले अकसर फेरीवालों को बहाल करते थे जो गाँवों में घूम कर किताबें बेचा करते थे। पत्रिकाएँ, उपन्यास, पंचांग, आदि सबसे ज्यादा बिकने वाली किताबें थीं।",
+   "term": "The Reading Mania",
+   "text": "Through the seventeenth and eighteenth centuries, literacy rates went up in most parts of Europe. By the end of the eighteenth century, in some parts of Europe literacy rates were as high as 60 to 80 per cent. As literacy and schools spread in European countries, there was a virtual reading mania. Booksellers employed pedlars who roamed around villages, carrying little books for sale. There were almanacs or ritual calendars, along with ballads and folktales.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अब वैज्ञानिकों और तर्कशास्त्रियों के नये विचार और नई खोज सामान्य लोगों तक आसानी से पहुँच पाते थे। किसी भी नये आइडिया को अब अधिक से अधिक लोगों के साथ बाँटा जा सकता था और उसपर बेहतर बहस भी हो सकती थी।"
+   "text": "The ideas of scientists and philosophers now became more accessible to the common people. Ancient and medieval scientific texts were compiled and published, and any new idea could now be shared with a wider public and debated more thoroughly."
   },
   {
    "type": "text",
-   "text": "प्रिंट संस्कृति और फ्रांसीसी क्रांति कई इतिहासकारों का मानना है कि प्रिंट संस्कृति ने ऐसा माहौल बनाया जिसके कारण फ्रांसीसी क्राँति की शुरुआत हुई। इनमें से"
+   "text": "Print Culture and the French Revolution: Many historians have argued that print culture created the conditions within which the French Revolution occurred. Among these,"
   },
   {
    "type": "heading",
-   "text": "कुछ कारण निम्नलिखित हैं",
+   "text": "some reasons are as follows:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रिंट के कारण ज्ञानोदय के विचारकों के विचार लोकप्रिय हुए। इन विचारकों ने परंपरा, अंधविश्वास और निरंकुशवाद की कड़ी आलोचना की। वॉल्तेअर और रूसो को ज्ञानोदय के अग्रणी विचारक माना जाता है। प्रिंट के कारण संवाद और वाद-विवाद की नई संस्कृति का जन्म हुआ। अब आम आदमी भी मूल्यों, संस्थाओं और प्रचलनों पर विवाद करने लगा और स्थापित मान्यताओं पर सवाल करने लगा। 1780 के दशक आने तक ऐसे साहित्य की बाढ़ आ गई जिसमें राजशाही का मखौल उड़ाया जाने लगा और उनकी नैतिकता की आलोचना होने लगी। प्रिंट के कारण राजशाही की ऐसी छवि बनी जिसमें यह दिखाया गया कि आम जनता की कीमत पर राजशाही के लोग विलासिता करते थे।"
+   "text": "Print popularised the ideas of the Enlightenment thinkers. Collectively, their writings provided a critical commentary on tradition, superstition, and despotism. Voltaire and Rousseau are regarded as leading thinkers of the Enlightenment. Print created a new culture of dialogue and debate. All values, norms, and institutions were re-evaluated and discussed by a public that had become aware of the power of reason, and recognised the need to question existing ideas and beliefs. By the 1780s, there was an outpouring of literature that mocked the royalty and criticised their morality. Cartoons and caricatures typically suggested that the monarchy remained absorbed only in sensual pleasures while the common people suffered immense hardships."
   },
   {
    "type": "text",
-   "text": "उन्नीसवीं सदी में यूरोप में साक्षरता में जबरदस्त उछाल आया। इससे पाठकों का एक ऐसा नया वर्ग उभरा जिसमें बच्चे, महिलाएँ और मजदूर शामिल थे। बच्चों की कच्ची उम्र और अपरिपक्व दिमाग को ध्यान में रखते हुए उनके लिये अलग से किताबें लिखी जाने लगीं। कई लोककथाओं को बदल कर लिखा गया ताकि बच्चे उन्हें आसानी से समझ सकें। कई महिलाएँ पाठिका के साथ साथ लेखिका भी बन गईं और इससे उनका महत्व और बढ़ गया। किराये पर किताब देने वाले पुस्तकालय सत्रहवीं सदी में ही प्रचलन में आ गये थे। अब उस तरह के पुस्तकालयों में व्हाइट कॉलर मजदूर, दस्तकार और निम्न वर्ग के लोग भी अड्डा जमाने लगे।"
+   "text": "The nineteenth century saw vast leaps in mass literacy in Europe, bringing in large numbers of new readers among children, women, and workers. Keeping in mind the young age and immature minds of children, separate books were written for them. Traditional folk tales were edited and rewritten so that children could easily understand them. Women became important as readers as well as writers. Lending libraries had been in existence from the seventeenth century onwards. In the nineteenth century, lending libraries in England became instruments for educating white-collar workers, artisans, and lower-middle-class people."
   },
   {
    "type": "def",
-   "term": "प्रिंट तकनीक में अन्य सुधार",
-   "text": "न्यू यॉर्क के रिचर्ड एम. हो ने उन्नीसवीं सदी के मध्य तक शक्ति से चलने वाला सिलिंडरिकल प्रेस बना लिया था। इस प्रेस से एक घंटे में 8,000 पेज छापे जा सकते थे। उन्नीसवीं सदी के अंत में ऑफसेट प्रिंटिंग विकसित हो चुका था। ऑफसेट प्रिंटिंग से एक ही बार में छ: रंगों में छपाई की जा सकती थी। बीसवीं सदी के आते ही बिजली से चलने वाले प्रेस भी इस्तेमाल में आने लगे। इससे छपाई के काम में तेजी आ गई। इसके अलावा प्रिंट की टेक्नॉलोजी में कई अन्य सुधार भी हुए। सभी सुधारों का सामूहिक सार हुआ जिससे छपी हुई सामग्री का रूप ही बदल गया।",
+   "term": "Further Innovations in Print Technology",
+   "text": "By the mid-nineteenth century, Richard M. Hoe of New York had perfected the power-driven cylindrical press. This was capable of printing 8,000 sheets per hour. In the late nineteenth century, the offset press was developed which could print up to six colours at a time. From the turn of the twentieth century, electrically operated presses accelerated printing operations. A series of other developments followed. All these mechanical improvements combined to transform the appearance of printed texts.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "किताबें बेचने के नये गुर उन्नीसवीं सदी में कई पत्रिकाओं में उपन्यासों को धारावाहिक की शक्ल में छापा जाता था। 1920 के दशक में इंग्लैंड में लोकप्रिय साहित्य को शिलिंग सीरीज के नाम से सस्ते दर पर बेचा जाता था। किताब के ऊपर लगने वाली जिल्द का प्रचलन बीसवीं सदी में शुरु हुआ। 1930 के दशक की महा मंदी के प्रभाव से पार पाने के लिए पेपरबैक संस्करण निकाला गया जो कि सस्ता हुआ करता था।"
+   "text": "New Strategies to Sell Books: Nineteenth-century periodicals serialised important novels, which gave birth to a particular way of writing novels. In the 1920s in England, popular works were sold in cheap series, called the Shilling Series. The dust cover or the book jacket is also a twentieth-century innovation. With the onset of the Great Depression in the 1930s, publishers feared a decline in book purchases. To sustain buying, they brought out cheap paperback editions."
   },
   {
    "type": "text",
-   "text": "प्रिंट कल्चर और आधुनिक दुनिया"
+   "text": "Print Culture and the Modern World"
   },
   {
    "type": "def",
-   "term": "भारत में प्रिंटिंग की दुनिया",
-   "text": "भारत प्रिंटिंग प्रेस को सबसे पहले सोलहवीं सदी के मध्य में पुर्तगाली धर्मप्रचारकों द्वारा लाया गया था। भारत में छपने वाली पहली किताबें कोंकणी भाषा में थी। 1674 तक कोंकणी और कन्नड़ भाषाओं में लगभग 50 किताबें छप चुकी थीं। तमिल भाषा की पहली पुस्तक को कैथोलिक पादरियों ने कोचीन में 1759 में छापा था। उन्होंने मलयालय भाषा की पहली पुस्तक को 1713 में छापा था।",
+   "term": "The World of Print in India",
+   "text": "The printing press first came to Goa with Portuguese missionaries in the mid-sixteenth century. The first books printed in India were in Konkani. By 1674, about 50 books had been printed in the Konkani and Kanara languages. Catholic priests printed the first Tamil book in 1759 at Cochin, and in 1713 the first Malayalam book was printed by them.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "1780 से बंगाल गैजेट को जेम्स ऑगस्टस हिकी ने संपादित करना शुरु किया। यह एक साप्ताहिक पत्रिका थी। हिकी ने कम्पनी के बड़े अधिकारियों के बारे में गॉशिप भी छापे। गवर्नर जनरल वारेन हेस्टिंग्स ने हिकी को इसके लिये सजा भी दी। उसके बाद अंग्रेजी हुकूमत की छवि को अच्छा बनाने के लिए वारेन हेस्टिंग्स ने सरकार द्वारा मान्यता प्राप्त अखबारों को प्रोत्साहन दिया।"
+   "text": "From 1780, James Augustus Hickey began to edit the Bengal Gazette, a weekly magazine. Hickey also published a lot of gossip about the Company's senior officials in India. Enraged by this, Governor-General Warren Hastings persecuted Hickey, and encouraged the publication of officially sanctioned newspapers that could counter the flow of information that damaged the image of the colonial government."
   },
   {
    "type": "text",
-   "text": "बंगाल गैजेट ही पहला भारतीय अखबार था; जिसे गंगाधर भट्टाचार्य ने प्रकाशित करना शुरु किया था।"
+   "text": "The Bengal Gazette was also the first Indian newspaper, brought out by Gangadhar Bhattacharya."
   },
   {
    "type": "text",
-   "text": "प्रिंट संस्कृति ने भारत में धार्मिक, सामाजिक और राजनैतिक मुद्दों पर बहस शुरु करने में मदद की। कई धार्मिक रिवाजों के प्रचलन की आलोचना होने लगी। 1821 से राममोहन राय ने संबाद कौमुदी प्रकाशित करना शुरु किया जिसमें हिंदू धर्म के रूढ़िवादी विचारों की आलोचना होती थी। ऐसी आलोचना को काटने के लिए हिंदू रूढ़ीवादियों ने समाचार चंद्रिका नामक पत्रिका निकालना शुरु किया। 1822 में फारसी में दो अखबार शुरु हुए जिनके नाम थे जाम-ए-जहाँ-नामा और शम्सुल अखबार। उसी साल एक गुजराती अखबार भी शुरु हुआ जिसका नाम था बम्बई समाचार।"
+   "text": "Print culture helped initiate debates on religious, social, and political issues in India. Various religious practices began to be criticised. From 1821, Rammohun Roy published the Sambad Kaumudi, which criticised orthodox Hindu beliefs. To oppose his views, the Hindu orthodoxy commissioned the Samachar Chandrika. In 1822, two Persian newspapers were published, Jam-i-Jahan Nama and Shamsul Akhbar. In the same year, a Gujarati newspaper, the Bombay Samachar, made its appearance."
   },
   {
    "type": "text",
-   "text": "उत्तरी भारत के उलेमाओं ने सस्ते लिथोग्राफी प्रेस का इस्तेमाल करते हुए धर्मग्रंथों के उर्दू और फारसी अनुवाद छापने शुरु किये। उन्होंने धार्मिक अखबार और गुटके भी निकाले। देवबंद सेमिनरी की स्थापना 1867 में हुई। इस सेमिनरी ने एक मुसलमान के जीवन में सही आचार विचार को लेकर हजारों हजार फतवे छापने शुरु किये।"
+   "text": "In north India, the ulama were deeply anxious about the collapse of Muslim dynasties. They used cheap lithographic presses, published Persian and Urdu translations of holy scriptures, and printed religious newspapers and tracts. The Deoband Seminary, founded in 1867, published thousands upon thousands of fatwas telling Muslim readers how to conduct themselves in their everyday lives."
   },
   {
    "type": "text",
-   "text": "1810 में कलकत्ता में तुलसीदास द्वारा लिखित रामचरितमानस को छापा गया। 1880 के दशक से लखनऊ के नवल किशोर प्रेस और बम्बई के श्री वेंकटेश्वर प्रेस ने आम बोलचाल की भाषाओं में धार्मिक ग्रंथों को छापना शुरु किया।"
+   "text": "The first printed edition of the Ramcharitmanas of Tulsidas, a sixteenth-century text, came out from Calcutta in 1810. From the 1880s, the Naval Kishore Press at Lucknow and the Shri Venkateshwar Press in Bombay published numerous religious texts in vernaculars."
   },
   {
    "type": "text",
-   "text": "इस तरह से प्रिंट के कारण धार्मिक ग्रंथ आम लोगों की पहुँच में आ गये। इससे नई राजनैतिक बहस की रूपरेखा निर्धारित होने लगी। प्रिंट के कारण भारत के एक हिस्से का समाचार दूसरे हिस्से के लोगों तक भी पहुँचने लगा। इससे लोग एक दूसरे के करीब भी आने लगे।"
+   "text": "In their printed and portable form, these could be read easily by the faithful at any place and time. Religious texts, therefore, reached a very wide circle of people, encouraging discussions, debates, and controversies within and among different religions. Print did not only stimulate the publication of conflicting opinions amongst communities, but it also connected communities and people in different parts of India. Newspapers conveyed news from one place to another, creating pan-Indian identities."
   },
   {
    "type": "def",
-   "term": "प्रकाशन के नये रूप",
-   "text": "शुरु शुरु में लोगों को यूरोप के लेखकों के उपन्यास ही पढ़ने को मिलते थे। वे उपन्यास यूरोप के परिवेश में लिखे होते थे। इसलिए लोग उन उपन्यासों से तारतम्य नहीं बिठा पाते थे। बाद में भारतीय परिवेश पर लिखने वाले लेखक भी उदित हुए। ऐसे उपन्यासों के चरित्र और भाव से पाठक बेहतर ढ़ंग से अपने आप को जोड़ सकते थे। लेखन की नई विधाएँ भी सामने आने लगीं; जैसे कि गीत, लघु कहानियाँ, राजनैतिक और सामाजिक मुद्दों पर निबंध, आदि।",
+   "term": "New Forms of Publication",
+   "text": "Initially, people only had access to novels written by European authors, which were set in European contexts. Therefore, readers could not easily relate to those novels. Later, Indian writers emerged who wrote on Indian themes. Readers could connect much better with the characters and emotions of such novels. Other new literary forms also entered the world of reading – lyrics, short stories, essays about social and political matters.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उन्नीसवीं सदी के अंत तक एक नई तरह की दृश्य संस्कृति भी रूप ले रही थी। कई प्रिंटिंग प्रेस चित्रों की नकलें भी भारी संख्या में छापने लगे। राजा रवि वर्मा जैसे चित्रकारों की कलाकृतियों को अब जन समुदाय के लिये प्रिंट किया जाने लगा।"
+   "text": "By the end of the nineteenth century, a new visual culture was taking shape. With the setting up of an increasing number of printing presses, visual images could be easily reproduced in multiple copies. Painters like Raja Ravi Varma produced images for mass circulation."
   },
   {
    "type": "text",
-   "text": "1870 आते पत्रिकाओं और अखबारों में कार्टून भी छपने लगे। ऐसे कार्टून तत्कालीन सामाजिक और राजनैतिक मुद्दों पर कटाक्ष करते थे।"
+   "text": "By the 1870s, caricatures and cartoons were being published in journals and newspapers, commenting on social and political issues."
   },
   {
    "type": "def",
-   "term": "प्रिंट और महिलाएँ",
-   "text": "महिलाओं के जीवन और संवेदनाओं पर कई लेखकों ने लिखना शुरु किया। इसके कारण मध्यम वर्ग की महिलाओं में पढ़ने की प्रवृत्ति तेजी से बढ़ी। कई ऐसे पिता या पति आगे आये जो स्त्री शिक्षा पर जोर देते थे। कुछ महिलाओं ने घर पर रहकर ही शिक्षा प्राप्त की, जबकि कुछ अन्य महिलाओं ने स्कूल जाना भी शुरु किया।",
+   "term": "Women and Print",
+   "text": "Lives and feelings of women began to be written in particularly vivid and intense ways. Women's reading, therefore, increased enormously in middle-class homes. Liberal husbands and fathers began educating their womenfolk at home, and sent them to schools when women's schools were set up in the cities and towns after the mid-nineteenth century.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "लेकिन पुरातनपंथी हिंदू और मुसलमान अभी भी स्त्री शिक्षा के खिलाफ थे। उनका मानना था कि शिक्षा से लड़कियों के दिमाग पर बुरे प्रभाव पड़ेंगे। लोग चाहते थे कि उनकी बेटियाँ धार्मिक ग्रंथ पढ़ें लेकिन उसके अलावा और कुछ न पढ़ें।"
+   "text": "Yet not all families were liberal. Conservative Hindus and Muslims were still opposed to women's education. They believed that education would corrupt the minds of young girls. People wanted their daughters to read religious texts, and nothing else."
   },
   {
    "type": "text",
-   "text": "उर्दू, तमिल, बंगाली और मराठी में प्रिंट संस्कृति का विकास पहले ही हो चुका था, लेकिन हिंदी में ठीक तरीके से प्रिंटिंग की शुरुआत 1870 के दशक में ही हो पाई थी।"
+   "text": "While Urdu, Tamil, Bengali, and Marathi print culture had developed early, Hindi printing began seriously only from the 1870s."
   },
   {
    "type": "def",
-   "term": "प्रिंट और गरीब लोग",
-   "text": "मद्रास के शहरों में उन्नीसवीं सदी में सस्ती और छोटी किताबें आ चुकी थीं। इन किताबों को चौराहों पर बेचा जाता था ताकि गरीब लोग भी उन्हें खरीद सकें। बीसवीं सदी के शुरुआत से सार्वजनिक पुस्तकालयों की स्थापना शुरु हुई जिसके कारण लोगों तक किताबों की पहुँच बढ़ने लगी। कई अमीर लोग अपने क्षेत्र में अपनी प्रतिष्ठा बढ़ाने के उद्देश्य से पुस्तकालय बनाने लगे।",
+   "term": "Print and the Poor People",
+   "text": "Very cheap small books were brought to markets in nineteenth-century Madras towns and sold at crossroads, allowing poor people travelling to markets to buy them. Public libraries were set up from the early twentieth century, expanding the access to books. For rich local patrons, setting up a library was a way of acquiring prestige.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "प्रिंट और सेंसर",
-   "text": "1798 के पहले तक उपनिवेशी शासक सेंसर को लेकर बहुत गंभीर नहीं थे। शुरु में जो भी थोड़े बहुत नियंत्रण लगाये जाते थे वे भारत में रहने वाले ऐसे अंग्रेजों पर लगाये जाते थे जो कम्पनी के कुशासन की आलोचना करते थे।",
+   "term": "Print and Censorship",
+   "text": "Before 1798, the colonial state under the East India Company was not too concerned with censorship. Strangely, its early measures to control printed matter were directed against Englishmen in India who were critical of Company misrule.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "1857 के विद्रोह के बाद प्रेस की स्वतंत्रत के प्रति रवैया बदलने लगा। वर्नाकुलर प्रेस एक्ट को 1878 में पारित किया गया। इस कानून ने सरकार को वर्नाकुलर प्रेस में समाचार और संपादकीय पर सेंसर लगाने के लिए अकूत शक्ति प्रदान की। राजद्रोही रिपोर्ट छपने पर अखबार को चेतावनी दी जाती थी। यदि उस चेतावनी का कोई प्रभाव नहीं पड़ता हा तो फिर ऐसी भी संभावना होती थी कि प्रेस को बंद कर दिया जाये और प्रिंटिंग मशीनों को जब्त कर लिया जाये।"
+   "text": "After the revolt of 1857, the attitude towards the freedom of the press began to change. The Vernacular Press Act was passed in 1878. This law provided the government with enormous powers to censor reports and editorials in the vernacular press. Newspapers were warned if seditious reports were published. If that warning had no effect, there was even a possibility of the press being shut down and the printing machinery being confiscated."
   },
   {
    "type": "text",
-   "text": "मुद्रण क्रांति और उसका असर"
+   "text": "Print Culture and Its Impact"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. छापेखाने के आने से एक नया पाठक वर्ग पैदा हुआ, कीमत गिरी, पाठक वर्ग बेहतर होता गया।",
-    "2. पढ़ने की एक नयी संस्कृति विकसित हुई। पढ़कर सुनाए जाते थे। ज्ञान का मौखिक लेन देन, छपाई क्रांति से पहले किताबें महंगी, छापना भी असंभव।",
-    "3. किताबें सिर्फ साक्षर ही पढ़ सकते थे - साक्षरता की दर सीमित थी। लोगों में दिलचस्पी बढ़ी, मौखिक संस्कृति मुद्रित संस्कृति में दाखिल हुई, श्रोता और पाठक वर्ग का मेल मिलाप।"
+    "1. The arrival of the printing press created a new readership, prices fell, and access to reading improved.",
+    "2. A new culture of reading developed. Books were read out aloud. Oral exchange of knowledge; before the printing revolution books were expensive, and printing was also impossible.",
+    "3. Books could only be read by the literate — literacy rates were limited. People's interest increased, oral culture entered printed culture, bringing together listeners and readers."
    ]
   },
   {
    "type": "text",
-   "text": "धार्मिक विवाद और प्रिंट का डर"
+   "text": "Religious Debates and the Fear of Print"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. छापेखाने से विचारों का प्रसार",
-    "2. लोगों का अलग-अलग ढंग से सोचना, नए तरीको ने लोगों की जिंदगी बदली, सूचना और ज्ञान से, संस्था और सत्ता से उनका रिश्ता ही बदल दिया।",
-    "3. लोगों की छपी किताब के व्यापक प्रसार और छपे शब्दों की सुगमता को लेकर आशंका, भय, लोगों में बागी और आधार्मिक विचार पनपने लगे।",
-    "4. 'मूल्यवान” साहित्य की सत्ता ही नष्ट हो जायेगी। धर्मगुरूओं और सम्राटों, लेखकों, कलाकारों को चिंता धर्म के क्षेत्रा में मार्टिन लूथर का योगदान।",
-    "5. नया बौद्धिक माहौल बनाया, धर्म सुधार आंदोलन के नए विचारों के प्रसार में मदद मिली।"
+    "1. Spread of Ideas Through the Printing Press",
+    "2. People began to think differently; new methods changed people's lives, altering their relationship with information and knowledge, institutions, and authority.",
+    "3. Apprehension and fear regarding the wide circulation of printed books and the ease of printed words; rebellious and unreligious thoughts began to germinate among people.",
+    "4. The authority of 'valuable' literature would be destroyed. Religious gurus, emperors, writers, and artists were concerned. Martin Luther's contribution in the religious sphere.",
+    "5. Created a new intellectual environment, helping in the spread of new ideas of the Reformation movement."
    ]
   },
   {
    "type": "text",
-   "text": "मुद्रण संस्कृति और फ्रांसीसी क्रांति: -"
+   "text": "Print Culture and the French Revolution:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. किताबों के जरिए प्रगति और ज्ञानोदय होता है। किताबें दुनिया बदल सकती है। निरकुंशवाद और आंतकी राजसत्ता का समाज को मुक्ति दिला सकती है।",
-    "2. विवेक और बुद्धि का राज, छापाखाना प्रगति का सबसे ताकतवार औज़ार। क्रांति के लिए अनुकूल परिस्थितियां",
-    "1. छपाई के चलते ज्ञानोदय के चिंतकों के विचारों का प्रसार।",
-    "2. परंपरा अंधविश्वास और निरकुंशवाद की आलोचना विवेक का शासन, लेखन का व्यापक स्तर, एक नए आलोचनात्मक, सवालिया और तार्किक नजरिरं से दुनियां देखना।",
-    "3. छपाई ने वाद-विवाद संवाद की नयी संस्कृति को जन्म दिया।",
-    "4. 1780 के दशक तक राजशाही और उसकी नैतिकता का मजाक उड़ाने वाले साहित्य का ढेर लग चुका था।",
-    "5. छपाई ने विचारों को फैलाने में मदद की, विचारों को स्वीकारते थे तो कुछ को मुद्रण संस्कृति और आधुनिक दुनिया नकारते भी थे। इससे मानव को अलग ढंग से सोचने की संभावनाएँ बढ़ी।"
+    "1. Progress and enlightenment happen through books. Books can change the world. They can liberate society from despotism and a reign of terror.",
+    "2. The reign of reason and intellect; the printing press as the most powerful tool of progress. Favorable conditions for revolution.",
+    "1. Spread of Enlightenment thinkers' ideas due to printing.",
+    "2. Criticism of tradition, superstition, and despotism; the rule of reason, widespread writing, viewing the world from a new critical, questioning, and logical perspective.",
+    "3. Printing gave birth to a new culture of debate and dialogue.",
+    "4. By the 1780s, there was a pile of literature mocking monarchy and its morality.",
+    "5. Printing helped spread ideas; while some accepted ideas, print culture and the modern world rejected others. This increased the possibilities for humans to think differently."
    ]
   },
   {
    "type": "heading",
-   "text": "उन्नीसवीं सदी में महिलाएँ",
+   "text": "Women in the Nineteenth Century",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. यूरोप में औरतों की शिक्षा में बहुत ज्यादा वृद्धि हुई। महिलाएँ पाठकों के रूप में। लेखकों के रूप में प्रसिद्ध हुई। पेनी पत्रिकाएँ औरतों के लिए ही छपती थी औरतों को शिक्षा देती थी जैसे उचित व्यवहार और घर में रख-रखाव का र्य इत्यादि।",
-    "2. बडी संख्या में उपन्यास लिखे जाने लगे तो गरीब महिलाएँ, मध्यमवर्गीय महिलाएँ अच्छी उपन्यास लेखिका बनी जैसे जेन- आस्टिन, ब्राप्ट बहन, जार्ज एलियट नारी की नयी परिभाषा दी।"
+    "1. There was a huge increase in women's education in Europe. Women as readers and writers became famous. Penny magazines were printed specifically for women and educated them on topics such as proper behavior and home management, etc.",
+    "2. As novels were written in large numbers, poor and middle-class women became good novelists, such as Jane Austen, the Brontë sisters, and George Eliot, giving a new definition to womanhood."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. मुद्रण क्रांति क्या थी?",
-    "2. अठारहवीं सदी के यूरोप में \"मुद्रण संस्कृति से निरकुंशवाद का अंत और ज्ञानोदय होगा। ऐसा लगता था क्यों?",
-    "3. कुछ लोग किताबों की छपाई से चिंतित क्यों थे? विवेचना कीजिए। यूरोप से कोई एक उदाहरण भी दीजिए।",
-    "4. मार्टिन लूथर मुद्रण के पक्ष में थे और उसने इसकी खुलेआम प्रशंसा की। कारण बताएं।",
-    "5. क्या कारण था कि रोमन कैथोलिक चर्च ने सोलहवी सदी के मध्य से प्रतिबैधित किताबों की सूची रखनी शुरू कर दी।",
-    "6. 19 9वीं शताब्दी के यूरोप में औरतों के साहित्य की बडी भारी वृद्धि हुई? यदि ऐसा हुआ तो संक्षेप में चर्चा कीजिए।"
+    "1. What was the print revolution?",
+    "2. Why did it seem in eighteenth-century Europe that \"print culture would bring an end to despotism and lead to enlightenment\"?",
+    "3. Why were some people worried about the printing of books? Discuss and give one example from Europe.",
+    "4. Martin Luther was in favor of print and openly praised it. Give reasons.",
+    "5. What was the reason that the Roman Catholic Church began keeping a list of prohibited books from the mid-sixteenth century?",
+    "6. Was there a huge increase in women's literature in 19th-century Europe? If so, discuss briefly."
    ]
   },
   {
@@ -267,19 +267,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "कुछ कारण निम्नलि"
+     "label": "Some reasons are as follows:"
     },
     {
      "icon": "ic_2",
-     "label": "उन्नीसवीं सदी मे"
+     "label": "In the nineteenth century"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

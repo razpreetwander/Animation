@@ -1,100 +1,100 @@
 {
- "title": "पाठ-8 मानव-पर्यावरण अन्योन्यक्रिया: उष्णकटिबंधीय एवं उपोष्ण प्रदेश",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 8: Human Environment Interactions – The Tropical and the Subtropical Region",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "भूमध्यरेखीय प्रदेश:-भूमध्य रेखा के 10′ उत्तर से 10′ दक्षिण के मध्य के भाग को कहा जाता है"
+   "text": "Equatorial Region: The region lying between 10° N and 10° S of the equator is referred to as the equatorial region."
   },
   {
    "type": "def",
-   "term": "अमेजन बेसिन में जीवन",
-   "text": "उष्णकटिबंधीय प्रदेश कर्क रेखा और मकर रेखा के मध्य स्थित हैं। अमेज़न नदी इसी प्रदेश से होकर बहती है। अमेज़न नदी में बहुत सारी सहायक नदियाँ मिलकर अमेज़न बेसिन का निर्माण करती है।",
+   "term": "Life in the Amazon Basin",
+   "text": "The tropical region lies between the Tropic of Cancer and the Tropic of Capricorn. The river Amazon flows through this region. Numerous tributaries join the Amazon River to form the Amazon basin.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-8 मानव-पर्यावरण अन्योन्यक्रिया: उष्णकटि...",
+   "caption": "Chapter 8: Human Environment Interactions – The Tropical.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "यह नदी पेरू, बोलीविया, इक्वाडोर, कोलंबिया तथा वेनेजुएला, के भाग से अपवाहित होती है।"
+   "text": "This river basin drains portions of Peru, Bolivia, Ecuador, Colombia, and Venezuela."
   },
   {
    "type": "def",
-   "term": "जलवायु",
-   "text": "अमेज़न बेसिन भूमध्य रेखा के आस-पास फैला है। यहाँ पुरे वर्ष गर्म एवं नम जलवायु रहती है। यहाँ मौसम दिन एवं रात में एक समान रूप से गर्म एवं आर्द्र होता है तथा शरीर में चिपचिपाहट महसूस होती है। इस प्रदेश में लगभग प्रतिदिन वर्षा होती है।",
+   "term": "Climate",
+   "text": "The Amazon Basin stretches directly on the equator and is characterized by hot and wet climate throughout the year. Both day and night are almost equally hot and humid, and the skin feels sticky. It rains almost every day in this region.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "वर्षा वन",
-   "text": "इन प्रदेशों में अत्यधिक वर्षा के कारण यहाँ की भूमि पर सघन वन उग जाते हैं। वन इतने सघन होते हैं की पत्तियों तथा शाखाओं से ‘ छत ‘ सी बन जाती है जिसके कारण सूर्य का प्रकाश धरातल तक नहीं पहुँच पाता हैं।",
+   "term": "Rainforests",
+   "text": "As it rains heavily in this region, thick forests grow on the land. The forests are so thick that the dense 'roof' created by leaves and branches does not allow sunlight to reach the ground.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "वर्षावन में प्राणिजात की प्रचुरता होती है। टूकन, गुंजन पक्षी और प्राणियों में बंदर, स्लॉथ, चीटीं खाने वाले टैपीर भी यहाँ पाए जाते हैं।"
+   "text": "The rainforest is rich in fauna. Birds such as toucans and hummingbirds, and animals like monkeys, sloths, and ant-eating tapirs are found here."
   },
   {
    "type": "text",
-   "text": "इसके आलावा साँप,अजगर तथा एनाकोंडा एवं बोआ आदि पाए जाते है। जीवों की विविधता की दृष्टि से यह बेसिन समृद्ध है।"
+   "text": "In addition, various species of snakes, pythons, anacondas, and boas are found here. The basin is home to thousands of species of insects and rich wildlife diversity."
   },
   {
    "type": "def",
-   "term": "वर्षावन के निवासी",
-   "text": "यहाँ के लोग छोटे-से क्षेत्र में वन के कुछ वृक्षों को काटकर अपने भोजन के लिए फसल उगाते हैं। यहाँ के पुरुष शिकार करते हैं तथा नदी में मछली पकड़ते हैं जबकि महिलाएँ फसलों का ध्यान रखती हैं।",
+   "term": "People of the Rainforests",
+   "text": "People grow most of their food in small areas after clearing some trees in the forest. While men hunt and fish along the rivers, women take care of the crops.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "ये मुख्यत",
-   "text": "टैपियोका, अनाननास एवं शकरकंद उगाते हैं। यहाँ ” कर्तन एवं दहन कृषि प्रद्धति ” का प्रयोग करते हैं। इनका मुख्य आहार मेनियोक है, जिसे कसावा भी कहते हैं।",
+   "term": "These are mainly",
+   "text": "They mainly grow tapioca, pineapple, and sweet potato. They practice 'slash and burn agriculture'. Their staple food is manioc, also known as cassava.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "वर्षावन अत्यधिक मात्रा में घरों के लिए लकड़ी प्रदान करते हैं। यहाँ के लोग पौराणिक तरीके से खेती करते रहे हैं।"
+   "text": "The rainforest provides a lot of wood for the houses. The people here have been practicing traditional ways of farming."
   },
   {
    "type": "text",
-   "text": "1970 में ट्रांस अमेज़न महामार्ग बनने से वर्षावन के सभी भागों तक पहुँचना संभव हो गया।"
+   "text": "In 1970, the Trans-Amazon highway made all parts of the rainforest accessible."
   },
   {
    "type": "def",
-   "term": "गंगा-ब्रह्मपुत्र बेसिन में जीवन",
-   "text": "गंगा तथा ब्रहापुत्र की सहायक नदियाँ मिलकर भारतीय उपमहाद्वीप में गंगा-ब्रह्मपुत्र बेसिन का निर्माण करती है यह बेसिन उपोष्ण में 10 उत्तर से 30 उत्तर अक्षांश के मध्य स्थित है।",
+   "term": "Life in the Ganga-Brahmaputra Basin",
+   "text": "The tributaries of rivers Ganga and Brahmaputra together form the Ganga-Brahmaputra basin in the Indian subcontinent. The basin lies in the sub-tropical region situated between 10° N to 30° N latitudes.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "घाघरा, सोन, चंबल, गंडक, कोसी सहायक नदियाँ इसमें अपवाहित होती हैं।"
+   "text": "The tributaries of the River Ganga like the Ghaghra, the Son, the Chambal, the Gandak, and the Kosi drain into it."
   },
   {
    "type": "text",
-   "text": "इनकें मैदान, पर्वत, गिरिपाद, डेल्टा इस बेसिन की मुख्य विशेषताएँ है।"
+   "text": "The plains, mountains, foothills, and delta are the main features of this basin."
   },
   {
    "type": "def",
-   "term": "यहाँ की जलवायु मुख्यत",
-   "text": "मानसूनी है।",
+   "term": "The climate here",
+   "text": "is mainly monsoon.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बेसिन क्षेत्र में विभिन्‍न प्रकार की स्थलाकृति हैं। जनसंख्या के वितरण में पर्यावरण की प्रमुख भूमिका होती है। मैदानीं क्षेत्रों में जनसंख्या घनत्व अधिक है। यहाँ के लोगों का मुख्य व्यवसाय कृषि है। विभनन भू- आकृतियों के अनुसार वनस्पति में भी विभननता पायी जाती है। गंगा नदी के संरक्षण के लिए ‘ नमामी गंगे ‘ कार्यक्रम को शुरू किया गया है।"
+   "text": "The basin area has varied topography. The environment plays a dominant role in the distribution of population. The plain area has a high density of population. Agriculture is the main occupation of the people here. Vegetation cover varies according to the type of landforms. To conserve the river Ganga, the 'Namami Gange' programme has been initiated."
   },
   {
    "type": "text",
-   "text": "2 अक्टूबर 2014 को ‘ स्वच्छ भारत मिशन ‘ का शुभारंभ किया जून 2014 नमामि गंगे कार्यक्रम सुसु एक प्रकार की डॉल्फिन, अंधी मछली होती है जो गंगा नदी में रहती है।"
+   "text": "The 'Swachh Bharat Mission' was launched on 2 October 2014. The 'Namami Gange' programme was started in June 2014. Susu is a variety of blind dolphin found in the waters of the river Ganga."
   },
   {
    "type": "text",
-   "text": "बेसिन:– मुख्य नदी अपनी सहायक नदियो के साथ जिस क्षेत्र के पानी को बहकर ले जाती है वह उसका बेसिन / जलसंग्रह कहलाता है।"
+   "text": "Basin: The area drained by a main river and its tributaries is called its basin / catchment area."
   },
   {
    "type": "icons",
@@ -102,19 +102,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

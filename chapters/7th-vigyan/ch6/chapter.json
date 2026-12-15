@@ -1,68 +1,68 @@
 {
- "title": "पाठ-6 भौतिक एवं रासायनिक परिवर्तन",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-6 Physical and Chemical Changes",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "दैनिक जीवन में हमें अपने आस-पास बहुत से परिवर्तन दिखाई देते हैं। इन परिवर्तन में एक या अधिक पदार्थ सम्मिलित हो सकते हैं।",
-    "व्यापक रूप से,परिवर्तन दो प्रकार के होते हैं।",
-    "भौतिक परिवर्तन:- वह परिवर्तन, जिसमें किसी पदार्थ के भौतिक गुणों में परिवर्तन हो जाता है, भौतिक परिवर्तन कहलाता है।"
+    "Every day we see many changes around us. These changes may involve one or more substances.",
+    "Broadly, changes are of two kinds.",
+    "Physical Change: A change in which a substance undergoes a change in its physical properties is called a physical change."
    ]
   },
   {
    "type": "text",
-   "text": "पदार्थ के आकार, आमाप (साइज़), रंग और अवस्था जैसे गुण भौतिक गुण कहलाते हैं।"
+   "text": "Properties such as shape, size, colour and state of a substance are called its physical properties."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-6 भौतिक एवं रासायनिक परिवर्तन",
+   "caption": "Chapter-6 Physical and Chemical Changes",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "रासायनिक परिवर्तन:- वह परिवर्तन, जिसमें एक अथवा एक-से अधिक नए पदार्थ बनते हैं, रासायनिक परिवर्तन कहलाता है।"
+    "Chemical Change: A change in which one or more new substances are formed is called a chemical change."
    ]
   },
   {
    "type": "text",
-   "text": "सभी नए पदार्थ रासायनिक परिवर्तनों के परिणामस्वरूप ही बनते हैं।"
+   "text": "All new substances are formed as a result of chemical changes."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "उदाहरण:- भोजन का पाचन, फलों का पकना, अंगूरों का किण्यन आदि।",
-    "जब लोहा पानी तथा ऑक्सीजन के संपर्क में आता है तो जंग लग जाता है। हवा या ऑक्सीजन की अनुपस्थिति में लोहे में जंग नहीं लगता।",
-    "लोहे के चाकू, हथोड़े, पेंचकस या किसी अन्य औज़ार को किसी नमी वाले स्थान में कुछ दिन रख दिया जाये तो इन चीज़ों पर कत्थई (Brown) रंग कि एक परत सी जम जाती है। इसी को जंग कहते हैं। जंग वास्तव में लोहे का ऑक्साइड है। इसका रासायनिक सूत्र Fe2O3."
+    "Examples: Digestion of food, ripening of fruits, fermentation of grapes, etc.",
+    "When iron comes in contact with water and oxygen, rust is formed. In the absence of air or oxygen, iron does not rust.",
+    "If an iron knife, hammer, screwdriver or any other tool is kept in a moist place for some days, a brownish layer gets deposited on these objects. This is called rust. Rust is actually iron oxide. Its chemical formula is Fe2O3."
    ]
   },
   {
    "type": "text",
-   "text": "पेंट करने से लोहे के पदार्थ का ऊपरी भाग छुप जाता है। वह वायु के साथ सीधे संपर्क में नहीं आता जिसके कारण उसमें जंग नहीं लगता। इसलिए पेंट करने से हम लोहे के उस पदार्थ को जंग लगने से बचा सकते हैं"
+   "text": "Painting covers the upper surface of the iron object. It does not come in direct contact with air, due to which it does not rust. Therefore, by painting we can prevent that iron object from rusting."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "रासायनिक परिवर्तन:- निम्न घटनाएं भी हो सकती हैं।",
-    "रंग में परिवर्तन।",
-    "किसी गैस का बनना।",
-    "ध्वनि का उत्पन्न होना।",
-    "किसी नए गंध का बनना।",
-    "उष्मा, प्रकाश अथवा किसी अन्य प्रकार के विकिरण।",
-    "क्रिस्टलीकरण:- किसी पदार्थ के शुद्ध क्रिस्टल उनके विलयन से प्राप्त किए जा सकते हैं। यह प्रक्रिया क्रिस्टलीकरण कहलाती हैं।"
+    "Chemical Change: The following events may also occur:",
+    "A change in colour.",
+    "A gas may be formed.",
+    "Sound may be produced.",
+    "A new smell may be given off.",
+    "Heat, light or any other radiation.",
+    "Crystallisation: Pure crystals of a substance can be obtained from their solution. This process is called crystallisation."
    ]
   },
   {
    "type": "text",
-   "text": "यह भौतिक परिवर्तन का एक उदाहरण है।"
+   "text": "It is an example of a physical change."
   },
   {
    "type": "icons",
@@ -70,19 +70,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

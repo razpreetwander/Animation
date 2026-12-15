@@ -1,181 +1,181 @@
 {
- "title": "पाठ - 6 भक्ति सूफी परंपराएँ धार्मिक विश्वासों में बदलाव और श्रद्धा ग्रंथ",
- "subtitle": "BHARATIYA ITIHAS PART II · GRADE 12 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6 – Bhakti-Sufi Traditions: Changes in Religious Beliefs and Devotional Texts",
+ "subtitle": "THEMES IN INDIAN HISTORY PART II · GRADE 12 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "(लगभग आठवीं से अठारहवीं सदी तक)",
+   "text": "(c. eighth to eighteenth century)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु-–"
+   "text": "Points to Remember –"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 6 भक्ति सूफी परंपराएँ धार्मिक विश्वास...",
+   "caption": "Chapter 6 – Bhakti-Sufi Traditions: Changes in Religious.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. इस काल में दो प्रक्रियाएँ कार्यरत थीं-ब्राह्मणीय विचारधारा के प्रचार की, अन्य प्रक्रिया स्त्री शूद्रों व अन्य सामाजिक वर्गों की आस्थाओं और आचरणों को ब्राह्मणों द्वारा स्वीकृत किया जाना और उसे एक नया रूप प्रदान करना।"
+    "1. Two processes were at work during this period: one was the dissemination of Brahmanical ideas, and the other was the Brahmanas accepting and reworking the beliefs and practices of women, Shudras, and other social categories."
    ]
   },
   {
    "type": "def",
-   "term": "संभवत",
-   "text": "इस काल में साहित्य और मूर्तिकला दोनों में ही देवी-देवता अधिकाधिक दृष्टिगत होते हैं। समाजशास्त्रियों का यह मानना है कि समूचे उपमहाद्वीप में अनेक धार्मिक विचारधाराएँ और पद्धतियाँ ‘महान’ संस्कृत-पौराणिक परिपाटी तथा ‘लघु’ परंपरा के बीच हुए अविरल संवाद का परिणाम हैं। धर्म के इतिहासकार भक्ति परंपरा को दो मुख्य वर्गों में बाँटते हैं। i. सगुण- इसमें शिव, विष्णु तथा उसके अवतार व देवियों की आराधना आती है। ii. निर्गुण- भक्ति परंपरा में अमूर्त, निराकार ईश्वर की उपासना की जाती थी।",
+   "term": "Probably",
+   "text": "During this period, gods and goddesses became increasingly visible in both literature and sculpture. Sociologists have argued that across the subcontinent, several religious beliefs and practices were the result of a continuous dialogue between 'great' Sanskritic Puranic traditions and 'little' traditions. Historians of religion classify bhakti traditions into two broad categories: i. Saguna – this includes the worship of Shiva, Vishnu and his incarnations, and goddesses. ii. Nirguna – in this bhakti tradition, worship of an abstract, formless god was practised.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. इस काल के नूतन साहित्यिक स्रोतों में संत कवियों की रचनाएँ हैं।",
-    "3. इतिहासकार इन संत कवियों के अनुयायियों (जो उनके संप्रदाय से थे) द्वारा लिखी गई उनकी जीवनियों का भी इस्तेमाल करते हैं।",
-    "4. भक्ति आंदोलन का प्रमुख उद्देश्य असमानता, ऊंच-नीच, अमीर-गरीब और छोटे-बड़े की भावना को समाप्त करना।",
-    "5. पूरी, उड़ीसा में जहाँ मुख्य देवता को बाहरवीं शताब्दी तक आते-आते जगन्नाथ (शाब्दिक अर्थ में संपूर्ण विश्व का स्वामी) विष्णु के स्वरूप के रूप में प्रस्तुत किया गया।",
-    "6. देवी की उपासना अधिकतर सिंदूर से पोते गए पत्थर के रूप में ही की जाती थी।",
-    "7. छठी शताब्दी में- भक्ति आंदोलन अलवारों (जो विष्णु के भक्त थे) और नयनारों (शिव भक्त) के नेतृत्व में हुआ। यह अधिकतर तमिलनाडु में फैला।",
-    "8. अलवार संतों का एक मुख्य काव्य- संकलन नलयिरादिव्यप्रबंधम्‌ था।",
-    "9. दक्षिण भारत की अलवार स्त्री भक्त अंडाल थी जिन्हें दक्षिण भारत की मीरा कहा जाता है। नयनार स्त्री भक्त करइक्काल अम्मइयार थी।",
-    "10. अलवार एवं नयनार संतो ने जाति प्रथा व ब्राहमणों की प्रभुता के विरोध ने आवाज उठाई।",
-    "11. चोल सम्राटों की मदद से - चिदम्बरम, तंजावुर और गगैकोड़चोलपुरम के विशाल शिव मंदिरों का निर्माण हुआ।",
-    "12. चोल सम्राट परांतक प्रथम ने कवि अप्पार संबदर और सुंदरार की धातु प्रतिमाएँ एक शिव मंदिर में स्थापित करवाई।",
-    "13. कर्नाटक में बासवन्ना (1106-68) ने वीरशैव या लिगांयत परंपरा की शुरूआत की। लिंगायतों ने जाति की अवधारणा का विरोध किया। लिंगायतों ने वयस्क विवाह, विधवा पुनर्विवाह को मान्यता दी।",
-    "14. तुर्क और अफगानों ने लगभग तेरहवीं शताब्दी ईसवी में दिल्ली सल्तनत की नींव रखी।",
-    "15. ज़िम्मी- (व्युत्पत्ति अरबी शब्द जिम्मा से है)। जिसका अर्थ है संरक्षित श्रेणी। इस काल में शासक शासितों के प्रति काफी लचीली नीति अपनाते थे।",
-    "16. जिन्होंने इस्लाम धर्म कबूल किया उन्होंने सैद्धांतिक रूप से इसकी पाँच मुख्य बातें मानी। i. 'अल्लाह' एकमात्र ईश्वर हैं। ii. पैगम्बर मोहम्मद उनके दूत (शाहद) हैं। iii. खैरात (ज़कात) बाँटनी चाहिए। iv. रमज़ान के महीने में रोज़ा रखना चाहिए। v. हज के लिए मक्का जाना चाहिए।",
-    "17. चिश्ती संतों की दरगाहों में सबसे अधिक पूजनीय दरगाह-ख्वाजा मुईनुद्दीन की है- जिन्हें गरीब नवाज’ कहा जाता है। उनकी दरगाह अजमेर में है। इन्होने भारत में चिश्ती संप्रदाय (सिलसिला) की शुरुआत की। यह पीर (गुरु) मुरीद (शिष्य) परम्परा पर आधारित था। इसमें खानकाह (पीर के रहने के स्थान) का फी महत्त्व था।",
-    "18. कबीर की बानी तीन विशिष्ट परिपाटियों में संकलित है-",
-    "1. कबीर बीजक",
-    "2. कबीर ग्रंथावली",
-    "3. आदि ग्रंथ साहिब",
-    "19. मीरा बाई भक्ति परंपरा की सबसे सुप्रसिद्ध कवियत्री हैं। इनके गुरु संत रविदास नीची जाति से थे। गुजरात और राजस्थान के गरीब परिवार में मीरा प्रेरणा की स्रोत हैं।",
-    "20. नाथ, जोगी सिद्ध जैसे धार्मिक नेता रुढ़िवादी ब्राह्मणीय सांचे के वहार थे इन्होने वेदों की सत्ता को चुनौती थी तथा अपने विचार आम लोगों की भाषा में लिखे।",
-    "21. सैद्धांतिक रूप से मुसलमान शासकों को उलमा के मार्गदर्शन पर चलना होता था, तथा उनसे आशा की जाती थी वे शासन में शरियत के नियमों का पालन करवाएँगे।",
-    "22. मलेच्छ- प्रवासी समुदाय के लिये था। यः वर्ण नियमों का पालन नहीं करते थे। संस्कृत से भिन्न भाषाएँ बोलते थे।",
-    "23. बाशरा- शरियत को पसंद करने वाले सूफी थे। बेशरा-शरियत अवहेलना करने वाले सूफी थे।",
-    "24. सिलसिला- इसका शाब्दिक अर्थ है- जंजीर जो शेख और मुरीद के बीच एक निरंतर रिश्ते की प्रतीक है।",
-    "25. दरगाह- यह फारसी शब्द है जिसका अर्थ है दरबार।",
-    "26. उर्स- विवाह जिसका अभिप्राय है- पीर की आत्मा का ईश्वर से मिलन।",
-    "27. बे-शरिया- वे लोग जो शरि या इस्लामी नियमों की अवहेलना करते हैं।",
-    "28. बा-शरिया- वे लोग जो शरि या इस्लामी नियमों को मानने वाले थे।",
-    "29. खानकाह- सामाजिक जीवन का केन्द्र बिंदु था।",
-    "30. वली (बहुवचन औलिया)- इसका अर्थ है ईश्वर का मित्र वह सूफ़ी जो अल्लाह के नजदीक होने का दावा करता था और उनसे हासिल बरकत से करामात करने की शक्ति रखता था।",
-    "31. अमीर खुसरो (1253-1323)- शेख निज़ामुद्दीन औलिया के अनुयायी थे। वे एक महान कवि तथा संगीतज्ञ थे। उन्होंने कौल"
+    "2. Among the new textual sources for this period are compositions attributed to poet-saints.",
+    "3. Historians also use the biographies of these poet-saints written by their followers who belonged to their sect.",
+    "4. The main objective of the Bhakti movement was to eliminate inequality, social hierarchy, and the divide between rich and poor, high and low.",
+    "5. At Puri, Odisha, by the twelfth century, the principal deity was identified as Jagannatha (literally, the lord of the world), a form of Vishnu.",
+    "6. Worship of the goddess was often conducted simply in the form of a stone smeared with vermilion.",
+    "7. In the sixth century, the Bhakti movement was led by the Alvars (who were devotees of Vishnu) and the Nayanars (devotees of Shiva). It spread mainly in Tamil Nadu.",
+    "8. One of the major anthologies of compositions by the Alvars was the Nalayira Divyaprabandham.",
+    "9. Andal was a woman Alvar devotee of South India, who is called the Meera of South India. Karaikkal Ammaiyar was a woman Nayanar devotee.",
+    "10. The Alvar and Nayanar saints raised their voices in protest against the caste system and the dominance of Brahmanas.",
+    "11. With the patronage of Chola rulers, huge Shiva temples were constructed at Chidambaram, Thanjavur, and Gangaikondacholapuram.",
+    "12. The Chola ruler Parantaka I had metal images of the poet-saints Appar, Sambandar, and Sundarar consecrated in a Shiva temple.",
+    "13. In Karnataka, Basavanna (1106-68) led the Virashaiva or Lingayat tradition. The Lingayats challenged the idea of caste. They encouraged post-puberty marriage and the remarriage of widows.",
+    "14. The Turks and Afghans established the Delhi Sultanate around the thirteenth century CE.",
+    "15. Zimmi – derived from the Arabic word zimma, meaning 'protection', referring to a protected category. During this period, rulers adopted a fairly flexible policy towards their subjects.",
+    "16. Those who adopted Islam accepted, in principle, its five main tenets: i. Allah is the one God; ii. Prophet Muhammad is his messenger (shahada); iii. giving alms (zakat); iv. fasting during the month of Ramzan; and v. going to Mecca for Hajj.",
+    "17. Among the dargahs of Chishti saints, the most revered is that of Khwaja Muinuddin, who is called 'Gharib Nawaz'. His dargah is in Ajmer. He founded the Chishti order (silsila) in India. It was based on the pir-murid (master-disciple) tradition. In this, the khanqah (hospice where the pir resided) held great importance.",
+    "18. Verses ascribed to Kabir have been compiled in three distinct traditions –",
+    "1. Kabir Bijak",
+    "2. Kabir Granthavali",
+    "3. Adi Granth Sahib",
+    "19. Mirabai is the best-known woman poet within the bhakti tradition. Her preceptor was Saint Ravidas, who belonged to a lower caste. Mirabai remains a source of inspiration among poor households in Gujarat and Rajasthan.",
+    "20. Religious leaders such as the Naths, Jogis, and Siddhas came from outside the orthodox Brahmanical framework; they questioned the authority of the Vedas and expressed themselves in languages spoken by ordinary people.",
+    "21. Theoretically, Muslim rulers were to be guided by the ulama, who were expected to ensure that they ruled according to the sharia.",
+    "22. Mlechchha – This term was used for migrant communities. They did not observe the norms of caste society and spoke languages other than Sanskrit.",
+    "23. Ba-sharia – Sufis who complied with the sharia. Be-sharia – Sufis who defied the sharia.",
+    "24. Silsila – It literally means a chain, signifying a continuous link between master (shaikh) and disciple (murid).",
+    "25. Dargah – This is a Persian word meaning 'court'.",
+    "26. Urs – Meaning 'marriage', signifying the union of the pir's soul with God.",
+    "27. Be-sharia – Those who ignore the sharia or Islamic laws.",
+    "28. Ba-sharia – Those who followed the sharia or Islamic laws.",
+    "29. Khanqah – It was the centre of social life.",
+    "30. Wali (plural: auliya) – It means 'friend of God'; a Sufi who claimed proximity to Allah, acquiring from Him the grace (barakat) to perform miracles (karamat).",
+    "31. Amir Khusrau (1253-1323) – He was a disciple of Shaikh Nizamuddin Auliya. He was a great poet and musician. He popularised the qaul"
    ]
   },
   {
    "type": "text",
-   "text": "(अरबी शब्द जिसका अर्थ है कहावत) का प्रचलन किया।"
+   "text": "(an Arabic word meaning 'saying')."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "32. चिश्ती उपासना में जियारत (पवित्र दरगाह की तीर्थ यात्रा) और कव्वाली का विशेष महत्व था। इस मौके पर सूफी संत के आध्यात्मिक आशीर्वाद अर्थात्‌ बरकत की कामना की जाती थी।",
-    "33. बाबा गुरू नानक (1469-1539)- उन्होंने निर्गुण भक्ति का प्रचार किया तथा धर्म के सभी आडम्बरों को अस्वीकार किया। उन्होंने अपने विचार पंजाबी भाषा में शबद के जरिए रखे। बाबा गुरु नानक कभी भी एक अलग नवीन धर्म की संस्थापना नहीं करना चाहते थे।",
-    "34. खालसा पंथ- पवित्रों की सेना, सिक्खों के दसवें गुरु गोबिन्द सिंह ने इसकी स्थापना की। इसके पाँच प्रतीक- बिना कटे कश, कृपाण, कच्छ, कंघा और लोहे का कड़ा।",
-    "35. पंद्रहवीं-सोलहवीं शताब्दी में भक्ति परंपरा की सुप्रसिद्ध कवयित्री मीराबाई थी।"
+    "32. In Chishti devotion, ziyarat (pilgrimage to sacred tombs) and qawwali held special importance. On this occasion, the spiritual blessing of the Sufi saint, known as barakat, was sought.",
+    "33. Baba Guru Nanak (1469-1539) – He advocated nirguna bhakti and rejected all external rituals of religion. He expressed his ideas in Punjabi through hymns called shabad. Baba Guru Nanak never wished to establish a separate new religion.",
+    "34. Khalsa Panth – 'Army of the Pure', founded by the tenth Sikh Guru, Guru Gobind Singh. Its five symbols were uncut hair, a dagger, a pair of shorts, a comb, and a steel bangle.",
+    "35. Mirabai was the best-known woman poet within the bhakti tradition in the fifteenth-sixteenth centuries."
    ]
   },
   {
    "type": "text",
-   "text": "महत्त्वपूर्ण बिंदु-"
+   "text": "Important Points:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. धार्मिक विश्वासों और आचरणां की गंगा-जमुनी बनावट साहित्य और मूर्तिकला में देवी देवता का दृष्टिकांत होना आराधना की परिपाटी का विस्तृत होना"
+    "1. A Mosaic of Religious Beliefs and Practices: visibility of gods and goddesses in literature and sculpture; widening of the range of worship traditions."
    ]
   },
   {
    "type": "text",
-   "text": "1.1 पूजा प्रणालियों का समन्वय दो प्रक्रियाओं का र्यरत होना एक ब्राह्मणीय विचारधारा दूसरा ब्राह्मणों द्वारा, स्त्री, शूद्रों, सामाजिक वर्गों की भाषाओं को स्वीकार करना मुख्य देवता को जगन्नाथ के एक स्वरूप में प्रस्तुत करना उदा. उड़ीसा में पुरी स्थानीय देवियों को मुख्य देवताओं की पत्नी के रूप में मान्यता 1.2 भेद और संघर्ष देवी आराधना पद्धति को तांत्रिक नाम देना वर्ग और वर्ण भेद की अवहेलना वैदिक देव गांज होना पर प्रामाणिकता बने रहना भक्ति रचनाएँ भक्ति उपासना के अंश होना"
+   "text": "1.1 The integration of cults: two processes at work—one was Brahmanical ideology, and the other was the Brahmanas accepting the beliefs of women, Shudras, and other social categories; projecting the principal deity as a form of Jagannatha, e.g., at Puri in Odisha; recognising local goddesses as wives of the principal male deities. 1.2 Difference and conflict: naming forms of goddess worship as Tantric; ignoring differences of class and varna; Vedic deities becoming marginal, though their authority continued; devotional compositions becoming part of bhakti worship."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "2. उपासना की कविताएँ प्रारंभिक भक्ति परंपरा भक्ति परंपरा में विविधता भक्ति परंपरा के 2 वर्ग-सगुण और निर्गुण"
+    "2. Poems of Prayer: Early Traditions of Bhakti; diversity within the bhakti tradition; two categories of bhakti traditions – saguna and nirguna."
    ]
   },
   {
    "type": "text",
-   "text": "2.1 तमिलनाडु के अलवार और नयनार संत तमिल में विष्णु और शिवजी स्तुति इष्ट का निवासस्थल घोषित करना 2.2 जाति के प्रति दृष्टिकोण अस्पृश्य जातियों का द्वेष अलवार और नयनार की रचनाओं के वेदों समान महत्व 2.3 स्त्रीभक्ति स्त्रियों द्वारा पितृसत्तात्मक आदर्शों को चुनौती 2.4 राज्य के साथ संबंध तमिल भक्ति रचनाओं बौद्ध और जैन धर्म के प्रति विरोध विरोध का राजकीय अनुदान की प्रतिस्पर्द्धा कांस्य माओं का ढालना सुंदर रां का निर्माण चोल सम्राटों की संत कवियों पर विशेष कृपा"
+   "text": "2.1 The Alvars and Nayanars of Tamil Nadu: hymns in Tamil in praise of Vishnu and Shiva; declaring shrines as abodes of their chosen deities. 2.2 Attitudes towards caste: hostility towards untouchable castes; compositions of the Alvars and Nayanars accorded equal importance to the Vedas. 2.3 Women devotees: challenge to patriarchal ideals by women. 2.4 Relations with the state: opposition to Buddhism and Jainism in Tamil bhakti compositions; competition for royal patronage as a reason for opposition; casting of bronze images; construction of magnificent temples; special patronage of poet-saints by the Chola rulers."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. कर्नाटक की वीर शैव परंपरा नवीन आंदोलन का उदय अनुयायी वीर शैव का लिंगायत कहलाए लिंगायतों द्वारा पुनर्जन्म पर प्र-चिन्ह",
-    "4. उत्तरी भारत में धार्मिक उफान"
+    "3. The Virashaiva Tradition in Karnataka: emergence of a new movement; followers were called Virashaivas or Lingayats; Lingayats questioned the theory of rebirth.",
+    "4. Religious Ferment in North India"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर भारत में शिव और विष्णु की उपासना"
+   "text": "Worship of Shiva and Vishnu in North India"
   },
   {
    "type": "text",
-   "text": "उत्तर भारत के राजपूत राज्यों का उत्थान धार्मिक नेताआं का रूढ़िवादी साँचे से बाहर होने के कारण दस्तकारी उत्पादन का विस्तार तुर्कों का आगमन"
+   "text": "Rise of Rajput states in North India; religious leaders operating outside the orthodox Brahmanical framework; expansion of craft production; arrival of the Turks."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "5. दुशालं के नए ताने-बाने: इस्लामी परंपराएँ"
+    "5. New Strands in the Fabric: Islamic Traditions"
    ]
   },
   {
    "type": "text",
-   "text": "711 ई. में मुहम्मद बिन कासिम अरब सेनापति द्वारा सिंध विजय सल्तनत की सीमा का प्रसार 16 6वीं शताब्दी में मुगल सल्तनत की स्थापना मुसलमान शासकों द्वारा उलझा के मार्गदर्शन पर चलना 5.2 लोक प्रचलन में इस्लाम इस्लाम के जाने के बाद परिवर्तनां का पूरे उपमहाद्वीप में प्रभाव इस्लाम का सैद्धांतिक बातों पर बल देना मालाबार तट पर बसने वाले मुसलमान व्यापारियों द्वारा स्थानीय आचारां का मानना 5.3 समुदायों के नाम लोगों का वर्गीकरण जन्मस्थान के आधार पर वर्ष नियमां का पालन न होना"
+   "text": "Conquest of Sind by the Arab general Muhammad bin Qasim in 711 CE; expansion of the boundaries of the Sultanate; establishment of the Mughal Empire in the 16th century; Muslim rulers guided by the ulama. 5.2 The popular practice of Islam: impact of changes across the subcontinent after the arrival of Islam; emphasis on the tenets of Islam; Muslim traders settling along the Malabar coast adopting local customs. 5.3 Names for communities: classification of people on the basis of place of birth; non-observance of varna rules."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "6. सूफी मत का विकास ईश्वर की भक्ति और उसके आदर्शों के पालन पर बल सूफियों द्वारा कुरान की व्याख्या निजी अनुभवों पर"
+    "6. The Growth of Sufism: emphasis on devotion to God and following His ideals; Sufis interpreting the Quran on the basis of their personal experience."
    ]
   },
   {
    "type": "text",
-   "text": "6.1 खानगाह और सिलसिला 12 2वीं शताब्दी में सूफी सिलसिलों का गठन पीर की मृत्यु के पश्चात्‌ दरगाह भक्तिस्थल के रूप में 6.2 खानगाह के बाहर रहस्यवादी फकीर का जीवन शरियां की अवहेलना करने पर बे शरिया कहलाना"
+   "text": "6.1 Khanqahs and silsilas: formation of Sufi silsilas in the 12th century; after the death of the pir, his dargah became a centre of devotion. 6.2 Outside the khanqah: life of mystical mendicants; those who ignored the sharia were called be-sharia."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "7. उपमहाद्वीप में चिश्ती सिलसिला"
+    "7. The Chishtis in the Subcontinent"
    ]
   },
   {
    "type": "text",
-   "text": "7.1 चिश्ती खानगाह में जीवन स्थानीय परंपराओं को आत्मसात करना 7.2 चिश्ती उपासना: जियारत और कव्वाली मुईनुद्दीन दरगाह में 14 बार आना कव्वालों द्वारा रहस्यवादी गुणगान चिश्ती उपासना पद्धति 7.3 भाषा और संपर्क चिश्तियों द्वारा स्थानीय भाषा अपनाना सूफी कविता का आरंभ 7.4 सूफी और राज्य चिश्ती संप्रदाय द्वारा सादगी का जीवन सूफ संतों की धर्मनिष्ठा विद्वरता उनकी लोकप्रियता का कारण ऑलिया का मध्यस्थ होना"
+   "text": "7.1 Life in the Chishti khanqah: assimilation of local traditions. 7.2 Chishti devotionalism: ziyarat and qawwali; visiting Muinuddin's dargah 14 times; mystical chants performed by qawwals; Chishti mode of worship. 7.3 Languages and communication: adoption of local languages by the Chishtis; beginning of Sufi poetry. 7.4 Sufis and the state: austere lifestyle of the Chishti order; piety and scholarship of Sufi saints as the reason for their popularity; the auliya serving as mediators."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "8. नवीन भक्ति पंथ"
+    "8. New Devotional Paths"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तरी भारत में संवाद और असहमति 8.1 दैवीयवस्त्र की बुनाई: कबीर कबीर बानी में तीन विशिष्ट परिपाटियों का संकलन कबीर द्वारा परम सत्य का वर्णन इस्लामी दर्शन के ईश्वरवाद को समर्थन हिंदुओं के बह देववाद का खंडन कबीर को भक्ति मार्ग दिखाने वाले गुरू रामानन्द 8.2 बाबा गुरूनानक और पवित्र शब्द गुरूनानक द्वारा निर्णुण भक्ति का प्रचार भगवान उपासना के लिए निरंतर स्मरण व नाम का जाप आदि ग्रंथ साहिब का संकलन 8.3 मीराबाई भक्तिमय राजकुमारा भक्ति परंपरा का सुप्रसिद्ध कवियत्रा मारा द्वारा जातिवादी सामाजिक रूद़ियां का उल्लंघन"
+   "text": "Dialogue and Dissent in Northern India. 8.1 Weaving a divine fabric: Kabir; compilation of Kabir's verses in three distinct traditions; Kabir's description of the Ultimate Reality; support for the monotheism of Islamic philosophy; rejection of Hindu polytheism; Guru Ramananda who guided Kabir onto the path of bhakti. 8.2 Baba Guru Nanak and the Sacred Word: propagation of nirguna bhakti by Guru Nanak; constant remembrance and repeating the Divine Name for worshipping God; compilation of the Adi Granth Sahib. 8.3 Mirabai, the devotee princess: the best-known woman poet of the bhakti tradition; Mirabai's defiance of casteist social norms."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "9. धार्मिक परंपराओं के इतिहासां का पुनर्निर्माण विचारों, आस्थाओं और आचारां को समझना धार्मिक परंपराओं का अन्य परंपराओं के अनुसार परिवर्तित होना"
+    "9. Reconstructing Histories of Religious Traditions: understanding ideas, beliefs, and practices; transformation of religious traditions in response to other traditions."
    ]
   },
   {
@@ -184,19 +184,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "(लगभग आठवीं से अ"
+     "label": "(c. eighth to e."
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

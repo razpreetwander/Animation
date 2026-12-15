@@ -1,172 +1,172 @@
 {
- "title": "पाठ - 3 समानता",
- "subtitle": "RAJNITI SIDDHANT · GRADE 11 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 3 Equality",
+ "subtitle": "POLITICAL THEORY · GRADE 11 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिंदु- 18 वीं शताब्दी में फ्रांस में जनता ने भू-सामन्तों, विशेष वर्ग (अभिजात्य वर्ग) और राजशाही से विद्रोह करके स्वतंत्रता, समानता व भाईचारे का नारा दिया।"
+   "text": "Key Points: In the 18th century, the people in France revolted against the feudal landlords, the privileged class (nobility), and the monarchy, raising the slogan of Liberty, Equality, and Fraternity."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 3 समानता",
+   "caption": "Chapter - 3 Equality",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "समानता - विशेषाधिकारों का अभाव + सबको विकास के समान अवसर व्यक्तियों को जाति, धर्म, रंग, वंश, लिंग तथा जन्मस्थान आदि के आधार पर भेदभाव के बिना विकास के समान अवसरों की प्राप्ति। समानता मौलिक अधिकारों में अत्यंत महत्वपूर्ण अधिकार है। समानता का दावा है कि समान मानवता के कारण सभी मनुष्य समान महत्व और सम्मान के अधिकारी है। यही धारणा सार्वभौमिक मानवाधिकार की जनक है।"
+   "text": "Equality: Absence of special privileges + equal opportunities for all for development. Obtaining equal opportunities for development for individuals without discrimination on the basis of caste, religion, colour, lineage, gender, place of birth, etc. Equality is an extremely important right among fundamental rights. Equality claims that all human beings are entitled to equal worth and respect by virtue of their common humanity. This very concept is the basis of universal human rights."
   },
   {
    "type": "text",
-   "text": "अनेक देशों में कानूनों में समानता को शामिल किए जाने के बावजूद भी समाज में धन, सम्पदा, अवसर, कार्य, स्थिति व शक्ति की भारी असमानता नजर आती हैं समानता के अनुसार व्यक्ति को प्राप्त अवसर या व्यवहार जन्म या सामाजिक परिस्थितियों से निर्धारित नहीं होने चाहिए। प्राकृतिक असमानताएं लोगों में उनकी विभिन्न क्षमताओं और प्रतिभाओं के कारण तथा समाज जनित असमानताएं अवसरों की असमानता व शोषण से पैदा होती है।"
+   "text": "Despite equality being included in the laws of many countries, glaring inequalities of wealth, property, opportunity, work, status, and power are visible in society. According to equality, the opportunities or treatment a person receives should not be determined by birth or social circumstances. Natural inequalities arise from people's different capabilities and talents, whereas socially produced inequalities arise from unequal opportunities and exploitation."
   },
   {
    "type": "heading",
-   "text": "समानता के तीन आयाम",
+   "text": "Three Dimensions of Equality",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "राजनीतिक समानता- सभी नागरिकों को समान नागरिकता प्रदान करना राजनीतिक समानता में शामिल है। समान नागरिकता अपने साथ मतदान का अधिकार संगठन बनाने और अभिव्यक्ति की स्वतंत्रता आदि का अधिकार भी लाती है। आर्थिक समानता- आर्थिक समानता का लक्ष्य धनी व निर्धन समूहों के बीच की खाई को कम करना है यह सही है कि किसी भी समाज में धन या राज्य समान अवसर की उपलब्धि कराकर व्यक्ति को अपनी हालत सुधारने की मौका देती हैं।"
+   "text": "Political Equality: Granting equal citizenship to all citizens is included in political equality. Equal citizenship brings with it the right to vote, freedom to form associations, freedom of expression, etc. Economic Equality: The goal of economic equality is to reduce the gap between rich and poor groups. It is true that in any society, wealth or the state provides equal opportunities giving a person the chance to improve their condition."
   },
   {
    "type": "text",
-   "text": "समाजिक समानता- राजनीतिक समानता व समान अधिकार देना इस लक्ष्य को प्राप्त करने की दिशा में पहला कदम था साथ ही समाज में सभी लोगों के जीवनयापन के लिये अनिवार्य-चीजों के साथ पर्याप्त स्वास्थ्य सुविधा, शिक्षा, पोषक आहार व न्यूनतम वेतन की गारण्टी को भी जरूरी माना गया है। समाज के वंचित वर्गों और महिलाओं को समान अधिकार दिलाना भी राज्य की जिम्मेदारी होगी। असमानता और विशेषाधिकारों की समाप्ति करके समानता की स्थापना का प्रयास किया गया है।"
+   "text": "Social Equality: Providing political equality and equal rights was the first step toward achieving this goal. Along with this, ensuring essential goods for living for all people in society, along with adequate healthcare facilities, education, nutritious food, and a minimum wage, has also been considered necessary. Ensuring equal rights for deprived sections of society and women will also be the responsibility of the state. Efforts have been made to establish equality by ending inequality and special privileges."
   },
   {
    "type": "text",
-   "text": "विभेदक बर्ताव अर्थात्‌ लोगों के बीच अंतर को ध्यान रखकर कुछ विभेदक बर्ताव (आरक्षण) की नीति बनाई गई है जिससे समाज के सभी वर्गों को अवसरों तक समान पहुंच हो सके। कुछ देशों में इसे सकारात्मक कार्यवाही की नीति का नाम दिया गया है। समाजवाद व मार्क्सवाद के अनुसार आर्थिक असमानताएं सामाजिक रूत्बे या विशेषाधिकार जैसी असमानाताओं को बढ़ावा देती है इसीलिए समान अवसर से आगे जाकर आर्थिक संसाधनों पर निजी स्वामित्व ने होकर जनता का नियंत्रण सुनिश्चित करने की जरूरत है।"
+   "text": "Differential Treatment: Keeping in mind the differences among people, certain policies of differential treatment (reservation) have been formulated so that all sections of society can have equal access to opportunities. In some countries, this has been termed the policy of affirmative action. According to Socialism and Marxism, economic inequalities reinforce inequalities of social status or privileges; therefore, going beyond equal opportunity, it is necessary to ensure public control over economic resources rather than private ownership."
   },
   {
    "type": "text",
-   "text": "उदारवादी समाज में संसाधनों के वितरण के मामले में प्रतिद्रंद्विता के सिद्धांत का समर्थन करते है और राज्य के हस्तक्षेप को अनिवार्य समझते है। स्त्रियों द्वारा समान अधिकारों के लिए संघर्ष मुख्यतः नारीवादी आंदोलन से जुड़ा है। मातृत्व अवकाश जैसे विशेषाधिकार नारी समाज के लिये अत्यंत आवश्यक हैं विभेदक बर्ताव या विशेषाधिकार का उद्देश्य न्यायपरक व समानता मूलक समाज को बढ़ावा देना है समाज में विशेषाधिकार प्राप्त वर्ग को फिर से खड़ा करना नहीं है।"
+   "text": "Liberals support the principle of competition in the distribution of resources in society and consider state intervention necessary. The struggle by women for equal rights is mainly linked with the feminist movement. Special provisions like maternity leave are very necessary for women in society. The objective of differential treatment or special provisions is to promote a just and egalitarian society, not to recreate a privileged class in society."
   },
   {
    "type": "heading",
-   "text": "समानता के तत्व (विशेषतायें)",
+   "text": "Elements (Features) of Equality",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. विशेषाधिकारों की अनुपस्थिति",
-    "2. सभी को विकास के समान अवसर",
-    "3. न्यूनतम आवश्यक पूर्ति के अवसर",
-    "4. तर्क-संगत भेदभाव",
-    "5. समानों में समानता",
-    "6. असमानों में असमानता।"
+    "1. Absence of special privileges",
+    "2. Equal opportunities for all to develop",
+    "3. Opportunities to fulfil minimum basic needs",
+    "4. Rational discrimination (reasonable differentiation)",
+    "5. Equality among equals",
+    "6. Inequality among unequals."
    ]
   },
   {
    "type": "text",
-   "text": "समानता के प्रकार (विविध रूप)-"
+   "text": "Types (Various Forms) of Equality-"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. प्राकृतिक समानता",
-    "2. सामाजिक समानता",
-    "3. नागरिक (वैधानिक) समानता",
-    "4. राजनीतिक समानता",
-    "5. आर्थिक समानता।"
+    "1. Natural equality",
+    "2. Social equality",
+    "3. Civil (legal) equality",
+    "4. Political equality",
+    "5. Economic equality."
    ]
   },
   {
    "type": "def",
-   "term": "नारीवाद",
-   "text": "यह स्त्री और पुरूष के समान अधिकारों का सिद्धान्त है। नारीवादी स्त्री व पुरूष में शारीरिक भेद प्राकृतिक मानते है परन्तसामाजिक भेद को समाप्त कर समतापूर्ण जीवन जीने की बात कहते है।",
+   "term": "Feminism",
+   "text": "It is the principle of equal rights for women and men. Feminists consider the biological differences between women and men to be natural, but advocate eliminating social discrimination to live an egalitarian life.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "समाजवाद- समाज में फैली असमानता + संसाधनों का न्यायपूर्ण बंटवारा करना।"
+   "text": "Socialism: Minimising existing social inequality + just distribution of resources."
   },
   {
    "type": "text",
-   "text": "भारतीय समाजवादी राममनोहर लोहिया के अनुसार असमानता के प्रकार:- स्त्री पुरूष असमानता रंग से असमानता जातिगत असमानता आर्थिक असमानता औपनिवेशिक असमानता। इन असमानताओं की जड़े अलग-अलग है। इनको दूर करने के लिए अलग-अलग प्रयास करने होगे।"
+   "text": "Types of inequality according to Indian socialist Rammanohar Lohia: Gender inequality, inequality based on skin colour, caste-based inequality, economic inequality, and colonial inequality. The roots of these inequalities are different, so different efforts will have to be made to remove them."
   },
   {
    "type": "heading",
-   "text": "उदारवादी समानता",
+   "text": "Liberal Equality",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. व्यक्तियों को उनकी योग्यतानुसार पुरस्कार देना",
-    "2. प्रतियोगिता का सिद्धान्त अपनाना",
-    "3. प्रत्येक व्यक्ति के लिए न्यूनतम जीवन स्तर की गांरटी।"
+    "1. Rewarding individuals according to their merit",
+    "2. Adopting the principle of competition",
+    "3. Guaranteeing a minimum standard of living for every individual."
    ]
   },
   {
    "type": "heading",
-   "text": "मार्क्सवादी समानता",
+   "text": "Marxist Equality",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. उत्पादन व वितरण के साधनों पर सरकार का नियंत्रण",
-    "2. सबको विकास के समान अवसर।"
+    "1. State control over the means of production and distribution",
+    "2. Equal opportunities for all to develop."
    ]
   },
   {
    "type": "heading",
-   "text": "राजनीतिक समानता स्थापित करने के उपाय",
+   "text": "Measures to Establish Political Equality",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. आर्थिक समानता",
-    "2. राजनीतिक शिक्षा का प्रसार",
-    "3. कानून का शासन",
-    "4. प्रेस की स्वतंत्रता",
-    "5. लोकतांत्रिक शासन।"
+    "1. Economic equality",
+    "2. Spread of political education",
+    "3. Rule of law",
+    "4. Freedom of the press",
+    "5. Democratic governance."
    ]
   },
   {
    "type": "heading",
-   "text": "आर्थिक समानता स्थापित करने के उपाय",
+   "text": "Measures to Establish Economic Equality",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. धन का न्यायोचित वितरण",
-    "2. उत्पादन के साधनों पर नियंत्रण",
-    "3. सीमित सम्पत्ति का अधिकार",
-    "4. आर्थिक सुरक्षा",
-    "5. समान काम समान वेतन।"
+    "1. Just distribution of wealth",
+    "2. Control over means of production",
+    "3. Limited right to property",
+    "4. Economic security",
+    "5. Equal pay for equal work."
    ]
   },
   {
    "type": "heading",
-   "text": "भारत सरकार द्वारा सामाजिक समानता के उपाय",
+   "text": "Measures for Social Equality by the Government of India",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. कानून के समक्ष समानता (अनु०-14)",
-    "2. अस्पृश्यता (अनु०-17)",
-    "3. संसद तथा विधान सभाओं में एसी, एसटी के का अंत स्थान आरक्षित",
-    "4. सरकारी सेवाओं में एसी, एसटी, ओबीसी का आरक्षण",
-    "5. स्थानीय स्वशासन संस्थाओं में महिलाओं का एक तिहाई (33 प्रतिशत) आरक्षण (अनु० 73-74)"
+    "1. Equality before law (Article 14)",
+    "2. Abolition of untouchability (Article 17)",
+    "3. Reservation of seats for SC and ST in Parliament and State Legislative Assemblies",
+    "4. Reservation for SC, ST, and OBC in government services",
+    "5. One-third (33 percent) reservation for women in local self-government institutions (73rd and 74th Constitutional Amendments)"
    ]
   },
   {
@@ -175,19 +175,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "समानता के तीन आय"
+     "label": "Three Dimensions of Equality"
     },
     {
      "icon": "ic_3",
-     "label": "समानता के तत्व ("
+     "label": "Elements of Equality"
     },
     {
      "icon": "ic_4",
-     "label": "उदारवादी समानता"
+     "label": "Liberal Equality"
     }
    ]
   }

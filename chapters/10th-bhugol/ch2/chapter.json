@@ -1,79 +1,79 @@
 {
- "title": "पाठ -2 : वन एवं वन्य जीव संसाधन",
- "subtitle": "SAMKALIN BHARAT II · GRADE 10 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 2 : Forest and Wildlife Resources",
+ "subtitle": "CONTEMPORARY INDIA II (GEOGRAPHY) · GRADE 10 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "भारत में वनों का वितरण बड़ा सामान है।इसमें कई राज्यों में इनका वितरण बड़ा घना और कई में बड़ा विरल है।हरियाणा में कुल क्षेत्र केवल 3.8% भूभाग पर ही वन है। वहीं अंडमान और निकोबार जैसे ऐसे प्रदेश हैं जिनका लगभग 86.9% भूभाग वनों से ढंका पड़ा है। एक अनुमान के अनुसार जब कि अरुणाचल प्रदेश मणिपुर मिजोरम करानेवाला निकोबार दीप समूहों में 60% से अधिक भू भाग पर बन है परन्तु हरियाणा पंजाब राजस्थान गुजरात जम्मू कश्मीर और दिल्ली आदि राज्यों के 10% से भी कम भू भाग पर वन है। वैसे देश के अधिकतर भागों में वनों के अधीन क्षेत्र कम ही हैं राष्ट्रीय वन नीति के अधीन 33% भू भाग पर बन होने चाहिए।"
+   "text": "The distribution of forests in India is very uneven. In several states their distribution is very dense, while in many others it is very sparse. In Haryana, forests cover only 3.8% of the total geographical area. On the other hand, there are territories like Andaman and Nicobar where nearly 86.9% of the area is covered with forests. According to an estimate, while Arunachal Pradesh, Manipur, Mizoram, and the Andaman and Nicobar Islands have more than 60% of their area under forests, states such as Haryana, Punjab, Rajasthan, Gujarat, Jammu and Kashmir, and Delhi have less than 10% of their area under forests. Overall, the area under forests in most parts of the country is quite low. According to the National Forest Policy, 33% of the geographical area should be under forest cover."
   },
   {
    "type": "text",
-   "text": "राष्ट्रीय उद्यान:-- राष्ट्रीय उद्यान ऐसे लक्षित क्षेत्रों को कहते हैं जहां बने प्राणियों से प्राकृतिक वनस्पति और प्राकृतिक सुंदरता को एक साथ सुरक्षित रखा जाता है। ऐसे स्थानों की सुरक्षा और प्रबंध की ओर सबसे अधिक ध्यान दिया जाता है इनमें बहुत कम मानव हस्तक्षेप होता है।सिवाय इसके कि अधिकारी वर्ग आ जा सकते हैं और अपने काम की देखभाल कर सकें। सैलानियों को भी एक नियमित बोलकर नियंत्रित संख्या में जाने दिया जाता है।भारत का राष्ट्रीय पक्षी मोर है और चीता भारत का राष्ट्रीय पशु है।"
+   "text": "National Park: A national park is a reserved area where natural vegetation, wildlife, and natural beauty are preserved together. Maximum attention is paid to the protection and management of such places, and there is very little human interference, except that officials may visit to look after their work. Tourists are also allowed to visit in regulated numbers. The peacock is the national bird of India, and the tiger is the national animal of India."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ -2 : वन एवं वन्य जीव संसाधन",
+   "caption": "Chapter - 2 : Forest and Wildlife Resources",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जैव विविधता:--वन और वन्य जीवन और कृषि फसलों में जो इतनी विविधता पाई जाती है उसे जेैव विविधता कहते हैं।"
+   "text": "Biodiversity: The immense variety found in forests, wildlife, and cultivated crops is called biodiversity."
   },
   {
    "type": "text",
-   "text": "भारत में जैव विविधता को कम करने वाले कई कारक हैं उनमें से मुख्य इस प्रकार हैं:--"
+   "text": "There are several factors that have depleted biodiversity in India, the main ones being:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "१. जंगली जानवर को मानना और अाखेट",
-    "२. वन्य जीवों के आवास का विनाश",
-    "३. पर्यावरणीय प्रदूषण [. विशाक्तिकरण",
-    "५. जंगलों के दावानल का प्रकोप भारतीय जीव जंतुओं का संरक्षण:-- अपनी प्राकृतिक संपदा पर हर देश को गर्व है और यही अवस्था भारत की भी है। इस संपदा का संरक्षण करना बड़ा आवश्यक है।",
-    "१. सर्वप्रथम, हमारी प्राकृतिक संपदा विशेषकर विभिन्न जोजन तो प्रकृति के सौंदर्य को चार चांद लगा देते हैं और धरती को स्वर्ग का रूप दे देते हैं।",
-    "२. विभिन्न प्रकार के पशु पक्षी इतनी मधुर वाने निकालते हैं कि बहुत से कभी और चित्रकार मुक्त हो कर रह जाते हैं और कमाल की रचनाओं का सृजन कर डालते हैं।",
-    "३. भारत की प्राकृतिक संपदा और वन्य प्राणियों को देखने के लिए हर वर्ष एक दर्शक गण भारत आते रहते हैं इस प्रकार न जाने में भारत को बहुत से विदेशी मुद्रा प्राप्त हो जाती है।"
+    "1. Killing and hunting of wild animals",
+    "2. Destruction of wildlife habitats",
+    "3. Environmental pollution 4. Poisoning",
+    "5. Outbreak of forest fires. Conservation of Indian Wildlife: Every country takes pride in its natural wealth, and the same is true of India. Conserving this wealth is extremely necessary.",
+    "1. First of all, our natural wealth, especially the various living beings, enhances the beauty of nature and turns the earth into a paradise.",
+    "2. Various kinds of animals and birds produce such melodious sounds that many poets and painters are captivated and create wonderful works of art.",
+    "3. Every year, a large number of visitors come to India to see its natural wealth and wildlife; in this way, India earns a good amount of foreign exchange."
    ]
   },
   {
    "type": "text",
-   "text": ". विभिन्न प्रकार के जीव जंतु पारिस्थितिक संतुलन को बनाए रखने में बड़े सहायक सिद्ध होते हैं।"
+   "text": "4. Various kinds of living organisms prove very helpful in maintaining ecological balance."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "५. यदि प्राकृतिक संपदा विशेषकर विभिन्न जीव जंतुओं के संरक्षण की अवहेलना कर दी गई तो हमारे आने वाली पीढ़ियों के लिए बहुत से पशु और पक्षियों की प्रजातियां भी लुप्त हो जाएगी और वे बेचारे उनके दर्शन से वंचित रह जाएंगे।",
-    "६. यदि विभिन्न जीव जंतुओं के संरक्षण का ध्यान रखा जाएगा तो गैंडा, बाघ, कस्तूरी हिरण तथा सोहन चिड़िया जैसे अमूल्य जीव शिकारियों की बंदूक का निशाना बन कर रह जाएंगे।"
+    "5. If the conservation of natural wealth, especially various wild animals, is neglected, many species of animals and birds will become extinct for our future generations, and they will be deprived of seeing them.",
+    "6. If proper care is not taken for the conservation of various wild creatures, priceless animals like the rhinoceros, tiger, musk deer, and Great Indian Bustard will become targets of hunters' guns."
    ]
   },
   {
    "type": "text",
-   "text": "इन विवरणों से स्पष्ट हो जाता है कि वन्य प्राणियों का कंडक्शन आती है आवश्यक हो जाता है।"
+   "text": "From these accounts, it becomes clear that the conservation of wildlife is extremely necessary."
   },
   {
    "type": "heading",
-   "text": "याद रखने योग्य बाते",
+   "text": "Points to Remember",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. मानव और दूसरे जीवधरी एक जटिल परिस्थितिकी तंत्रा का निर्माण करते है।",
-    "2. वन परिस्थितिकी तंत्रा में महत्वपूर्णर्प भूमिका निभाते है।",
-    "3. भारत में विश्व की सारी जैव उपजातियों की 8 प्रतिशत संख्या (लगभग 18 लाख) पाई जाती है।",
-    "4. भारत में 10 प्रतिशत वन्य वनस्पति जात और 20 प्रतिशत स्तनधरियों को लुप्त होने का खतरा है।",
-    "5. भारत में 1951 और 1980 के बीच लगभग 26,200 वर्ग किमी. वन क्षेत्रा कृषि भूमि में परिवर्तित किया गया।",
-    "6. 1952 से नदी घाटी परियोजनाओं के कारण 5000 वर्ग कि.मी. से अध्कि वन क्षेत्रों को साफ करना पड़ा तथा यह प्रक्रिया अभी भी जारी है।",
-    "7. पश्चिमी बंगाल में बक्सा टाईगर रिजर्व डोलोमाइट के खनन के कारण गंभीर खतरे में है।",
-    "8. हिमालयन यव एक प्रकार का औषधीय पौध है जो कैंसर रोग के उपचार के लिए उपयोगी है।",
-    "9. भारतीय वन्यजीवन (रक्षण) अधिनियम 1972 में लागू किया गया।",
-    "10. प्रोजेक्ट टाइगर परियोजना 1973 में शुरू की गयी थी।"
+    "1. Humans along with all living organisms form a complex web of ecological system.",
+    "2. Forests play a key role in the ecological system.",
+    "3. India has 8 percent of the total number of biological species in the world (nearly 18 lakh).",
+    "4. In India, 10 percent of recorded wild flora and 20 percent of mammals are on the threatened list.",
+    "5. Between 1951 and 1980, about 26,200 sq. km of forest area in India was converted into agricultural land.",
+    "6. Since 1952, over 5,000 sq. km of forest had to be cleared for river valley projects, and this process is still continuing.",
+    "7. The Buxa Tiger Reserve in West Bengal is seriously threatened by the ongoing dolomite mining.",
+    "8. The Himalayan Yew is a medicinal plant useful for the treatment of cancer.",
+    "9. The Indian Wildlife (Protection) Act was implemented in 1972.",
+    "10. Project Tiger was launched in 1973."
    ]
   },
   {
@@ -82,19 +82,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "याद रखने योग्य ब"
+     "label": "Points to Remember"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

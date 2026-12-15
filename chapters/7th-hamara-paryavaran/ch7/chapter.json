@@ -1,136 +1,136 @@
 {
- "title": "पाठ-7 मानवीय पर्यावरण: बस्तिंयों, परिवहन एवं संचार",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 7: Human Environment – Settlement, Transport and Communication",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "‘ प्रारंभिंक मानव ‘ भोजन, वस्त्र एवं आवास के लिए पूर्ण रूप से प्रकृति पर निर्भर था; लेकिन समय के साथ नए कौशल विकसित करके खाद्य पदार्थों, घर बनाने, यातायात एवं संचार के बेहतर साधनों का विकास किया।"
+   "text": "Early human beings depended entirely on nature for food, clothing, and shelter; however, with time they learnt new skills to grow food, build homes, and develop better means of transport and communication."
   },
   {
    "type": "text",
-   "text": "प्रारंभिंक मनुष्य वृक्षों एवं गुफाओं में निवास करते थे। जब उन्होंने फ़्सले उगाना आंरभ किया तो उनके लिए एक जगह स्थायी घर बनाना आवश्यक हो गया। बस्तियों का विकास नदी घाटियों के निकट हुआ, क्योंकि वहाँ पर्याप्त मात्रा में जल उपलब्ध तह एवं भूमि उपजाऊ।"
+   "text": "Early humans lived on trees and in caves. When they started to grow crops, it became necessary to have a permanent home. Settlements grew near river valleys as water was available and the land was fertile."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-7 मानवीय पर्यावरण: बस्तिंयों, परिवहन एव...",
+   "caption": "Chapter 7: Human Environment – Settlement, Transport and.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "व्यापार, वाणिज्य एवं विनिर्माण के विकास के साथ ही मानव बस्तियाँ बड़ी होती गई। नदी घाटी के निकट बस्ती पनपने लगीं एवं सभ्यता का विकास हुआ। सिंधु घाटी ( सिंधु नदी ), मेसोपोटामिया ( टिगरिस ), मिस्र सम्यता ( नील नदी ), नदियों के किनारे विकसित हुई।"
+   "text": "With the development of trade, commerce, and manufacturing, human settlements became larger. Settlements flourished and civilisations developed near river valleys: Indus Valley (Indus River), Mesopotamia (Tigris), and Egyptian civilisation (Nile River) developed along river banks."
   },
   {
    "type": "text",
-   "text": "बस्तियाँ, वे स्थान है जहाँ लोग अपने लिए घर बनाते हैं।"
+   "text": "Settlements are places where people build their homes."
   },
   {
    "type": "def",
-   "term": "स्थायी बस्तियाँ",
-   "text": "लोग रहने के लिए स्थायी घर बनाते हैं।",
+   "term": "Permanent Settlements",
+   "text": "People build permanent homes to live in.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अस्थायी बस्तियाँ:– जो बस्तियाँ कुछ समय के लिए बनाई जाती हैं।"
+   "text": "Temporary Settlements: Settlements which are occupied for a short time are called temporary settlements."
   },
   {
    "type": "text",
-   "text": "घने जंगलों, गर्म एवं ठंडे रेगिस्तानों तथा पर्वतों निवासी अकसर अस्थायी बस्तियाँ में रहते हैं।"
+   "text": "People living in deep forests, hot and cold deserts, and mountains often dwell in temporary settlements."
   },
   {
    "type": "def",
-   "term": "ऋतु -प्रवास",
-   "text": "आखेट, संग्रहण, स्थानांतरी कृषि के लिए मौसमी आवागमन को ऋतु प्रवास कहते हैं।",
+   "term": "Transhumance",
+   "text": "Seasonal movement of people for hunting, gathering, and shifting cultivation is called transhumance.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "गाँव",
-   "text": "ग्रामीण बस्ती होती है; जहाँ लोग कृषि, मत्स्य पालन, वानिकी, दस्तकारी एवं पशुपालन संबंधी कार्य करते हैं।",
+   "term": "Villages",
+   "text": "A rural settlement is one where people are engaged in activities like agriculture, fishing, forestry, crafts work, and trading.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सघन बस्ती",
-   "text": "घर पास-पास बने होते हैं।",
+   "term": "Compact Settlement",
+   "text": "Houses are built closely together.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रकीर्ण बस्ती",
-   "text": "घर दूर-दूर बने होते हैं। पहाड़ी क्षेत्रों, घने जंगल, अतिविषम जलवायु वाले क्षेत्र।",
+   "term": "Scattered Settlement",
+   "text": "Dwellings are spaced over an extensive area; found in hilly tracts, thick forests, and regions of extreme climate.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "मनुष्य ने अपने आवास वातावरण के अनुकूल बनाया।"
+   "text": "Humans modified their housing environment to suit their needs."
   },
   {
    "type": "text",
-   "text": "ग्रमीण क्षेत्रों लोग अपने पर्यावरण क अनुकूल घर बनाते हैं।"
+   "text": "People in rural areas build houses to suit their environment."
   },
   {
    "type": "text",
-   "text": "अत्यधिंक वर्षा वाले क्षेत्रों में ढाल वाली छत बनाते हैं। जिन स्थानों में वर्षा के समय जल का जमाव होता है, वहाँ ऊँचे प्लेटफॉर्म अथवा स्टिल्ट पर घर बनाए जाते हैं। गर्म जलवायु वाले क्षेत्रों में मिट्टी को मोटी दीवार वाले घर पाए जाते हैं, जिनकी छतें फूस की बनी होती हैं।"
+   "text": "In regions of heavy rainfall, people build slanting roofs. Places where water accumulates in the rainy season have houses constructed on a raised platform or stilts. Thick mud-walled houses with thatched roofs are very common in areas of hot climate."
   },
   {
    "type": "def",
-   "term": "परिवहन",
-   "text": "परिवहन लोगों एवं सामान के आवागमन के साधन होते हैं। पुराने समय में अधिक दूरी की यात्रा करने में अत्यधिक समय लगता था। उस समय लोग पैदल चलते थे एवं अपने सामान को ढोने के लिए पशुओं का उपयोग करते थे। पहिए की खोज से परिवहन आसान हो गया। समय के साथ परिवहन के विभिन्‍न साधनों का विकास होता गया।",
+   "term": "Transport",
+   "text": "Transport is the means by which people and goods move. In early days, it took a great deal of time to travel long distances. People had to walk and used animals to carry their goods. Invention of the wheel made transport easier, and with the passage of time different means of transport developed.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "परिवहन के साधन",
+   "text": "Means of Transport",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "सड़कमार्ग",
-   "text": "कम दूरी यातायात के सबसे अधिक उपयोग किए जाने वाले मार्ग सड़क हैं। हिमालय पर्वत पर मनाली -लेह राजमार्ग विश्व के सबसे ऊँचे सड़क मार्गों में से है। भूमिगत सड़ को भूमिगत मार्ग ( सब वे )कहते हैं। मैदानी क्षेत्रों में सड़को का घना जाल बिछा हैं।",
+   "term": "Roadways",
+   "text": "The most commonly used means of transport especially for short distances are roads. The Manali-Leh highway in the Himalayan Mountains is one of the highest roadways in the world. Roads built underground are called subways (underpaths). Plains have a dense network of roads.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "रेलमार्ग",
-   "text": "रेलमार्ग के द्वारा तीव्रता से एवं कम खर्च में लोगों का आवागमन एवं भारी सामान को ढोने का कार्य होता है। वाष्प के इंजन की खोज एवं औधोगिक क्रांति ने रेल परिवहन के तीव्र विकास में सहायता प्रदान की।",
+   "term": "Railways",
+   "text": "Railways carry heavy goods and people over long distances quickly and cheaply. The invention of the steam engine and the Industrial Revolution helped in the speedy development of rail transport.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "डीजल एवं विधुत इंजनों ने व्यापक रूप से वाष्प के इंजनों का स्थान ले लिया है।"
+   "text": "Diesel and electric engines have largely replaced the steam engines."
   },
   {
    "type": "def",
-   "term": "जलमार्ग",
-   "text": "प्रारंमिक समय में परिवहन समय के लिए जलमार्ग का उपयोग किया जाता था। अधिक दूरी में भारी एवं बड़े आकार वाले सामानों को ढोने के लिए जलमार्ग सबसे सस्ता साधन होता है।",
+   "term": "Waterways",
+   "text": "Waterways were used for transportation since early times. Waterways are the cheapest means for carrying heavy and bulky goods over long distances.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "ये मुख्यत",
-   "text": "दो प्रकार के होते हैं – अंतर्देशीय जलमार्ग एवं समुद्रीमार्ग।",
+   "term": "These are mainly",
+   "text": "They are mainly of two types: inland waterways and sea routes.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "वायुमार्ग",
-   "text": "बीसवीं सदी के आरंभ में विकसित यह परिवहन का सबसे तीब्र मार्ग है। ईंधन की लागत अधिक होने के कारण यह सर्वाधिक मँहगा साधन है।यह यातायात का अकेला साधन है, जो सर्वाधिक दुर्गम एवं दुरूह स्थानों तक पहुँच सकता है, विशेष रूप से जहाँ सड़क एवं रेलमार्ग नहीं हैं।",
+   "term": "Airways",
+   "text": "Developed in the early twentieth century, this is the fastest way of transport. It is the most expensive due to the high cost of fuels. It is the only mode of transport to reach the most remote and distant areas, especially where there are no roads and railways.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "संचार",
-   "text": "संचार दूसरों के पास तक सुचना पहुँचाने की प्रक्रिया है। तकनीकी विकास के साथ मानव ने संचार के नए एवं तीव्र साधनों को विकसित कर लिया है। संचार के क्षेत्र में विकास से विश्व में सूचना क्रांति आई है।",
+   "term": "Communication",
+   "text": "Communication is the process of conveying messages to others. With the development of technology, humans have devised new and fast modes of communication. Advancement in the field of communication has brought about an information revolution in the world.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "संचार के साधन है",
-   "text": "समाचारपत्रों, रेडियो,टेलीविजन, फोन, ई-मेल, इंटरनेट, आदि।",
+   "term": "Are means of communication",
+   "text": "Newspapers, radio, television, telephone, e-mail, internet, etc.",
    "color": "purple"
   },
   {
@@ -139,19 +139,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "परिवहन के साधन"
+     "label": "Means of Transport"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

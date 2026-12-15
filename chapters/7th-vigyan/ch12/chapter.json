@@ -1,56 +1,56 @@
 {
- "title": "पाठ-12 पादप में जनन",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-12 Reproduction in Plants",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "पादप कैसे जनन करते हैं और पादप में जनन विभिन्‍न विधियों द्वारा होता है, जिनके बारे में हम इस अध्याय में पढ़ेंगे।"
+   "text": "How plants reproduce and the different methods by which reproduction takes place in plants are what we will study in this chapter."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जनन की विधियाँ:- अधिकांश पादपों में मूल, तना, और पत्तियां होती हैं।",
-    "जनन दो प्रकार से होता है।"
+    "Modes of Reproduction: Most plants have roots, stems, and leaves.",
+    "Reproduction takes place in two ways:"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-12 पादप में जनन",
+   "caption": "Chapter-12 Reproduction in Plants",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "1..अलैंगिक जनन:- पादप बिना बीजों के ही नए पादप को उत्पन्न कर सकते हैं। अलैंगिक जनन है, जिसमें पादप के मूल, तने,पत्ती कली के कायिक अंग द्वारा नया पादप प्राप्त किया है।"
+   "text": "1. Asexual Reproduction: Plants can give rise to new plants without seeds. Asexual reproduction is that in which new plants are produced from vegetative parts of a plant such as roots, stems, leaves, and buds."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. लैंगिंक जनन:- नए पादप बीजों से प्राप्त होते हैं।",
-    "गुलाब – तने की कलम से जनन",
-    "आलू – आँख से अंकुरित होता पादप",
-    "ब्रायोफिलम:- पत्ति जिसके किनारे पर कलिकाएँ होती है।",
-    "कैक्ट्स – मुख्य पादप से अलग हो जाते हैं, नए पादप को जन्म देते हैं।",
-    "मुकुलन:- यीस्ट कोशिका से बाहर निकलने वाला छोटे बल्ब मुकुल या कली कहलाता है।",
-    "यीस्ट एक कोशिका जीव है। जनन कोशिका से विलग होकर नई यीस्ट कोशिका बनाता है। यदि पर्याप्त पोषण उपलब्ध हो, तो यीस्ट कुछ ही घण्टों में वृद्धि करके जनन करने लगते है।",
-    "एकलिंगी पुष्प:- नर अथवा मादा जनन अंग होते हैं।",
-    "द्विलिंगी पुष्प:- नर और मादा जनन अंग दोनों ही होते हैं।",
-    "शैवाल:- जल और पोषक तत्व उपलब्ध होते हैं, तो शैवाल वृद्धि करते हैं और तेजी से खंडन द्वारा गुणन करते हैं। शैवाल दो या अधिक खंडों में विखंडित हो जाते हैं। ये खंड अथवा टुकड़े नए जीवों में वृद्धि कर जाते हैं।",
-    "बीजाणु:- वायु में उपस्थित बीजाणुओं से कवक उग जाते हैं। बीजाणु अलैंगिक जनन ही करते हैं।",
-    "लैंगिंक जनन:- नए पादप बीजों से प्राप्त होते है।",
-    "पुंकेसर – नर जनन अंग है।",
-    "स्त्रीकेसर – मादा जनन अंग है।",
-    "एकलिंगी पुष्प:- नर अथवा मादा जनन अंग होते हैं।",
-    "द्विलिंगी पुष्प:- नर और मादा जनन अंग दोनों ही होते हैं।",
-    "परागण:- परागकणों का परागकोश से पुष्प के वर्तिकाग्र पर स्थानांतरण परागण कहलाता है।",
-    "युग्मनज:- नर तथा मादा युग्मकों (संयोग) द्वारा बनी कोशिका युग्मनज कहलाती है।",
-    "निषेचन:- नर तथा मादा युग्मकों के युग्मन का प्रक्रम निषेचन कहलाता है।",
-    "फल और बीज का विकास:- निषेचन के पश्चात अंडाशय, फल से विकसित हो जाता है। बीजांड से बीज विकसित होते हैं।",
-    "बीज प्रकीर्णन:- बीज विभिन्‍न स्थानों पर उगे हुए होते है, ये बीज प्रकीर्णन के कारण होता है।"
+    "2. Sexual Reproduction: New plants are obtained from seeds.",
+    "Rose – Reproduction by stem cutting",
+    "Potato – Plant sprouting from an eye",
+    "Bryophyllum: Leaf which has buds on its margins.",
+    "Cactus – Parts get detached from the main plant and give rise to new plants.",
+    "Budding: The small bulb-like projection coming out from the yeast cell is called a bud.",
+    "Yeast is a single-celled organism. The bud detaches from the parent cell and forms a new yeast cell. If sufficient nutrition is available, yeast grows and reproduces within a few hours.",
+    "Unisexual Flowers: Have either male or female reproductive organs.",
+    "Bisexual Flowers: Have both male and female reproductive organs.",
+    "Algae: When water and nutrients are available, algae grow and multiply rapidly by fragmentation. Algae break up into two or more fragments. These fragments or pieces grow into new organisms.",
+    "Spores: Fungi grow from spores present in the air. Spores perform only asexual reproduction.",
+    "Sexual Reproduction: New plants are obtained from seeds.",
+    "Stamen – Male reproductive organ.",
+    "Pistil – Female reproductive organ.",
+    "Unisexual Flowers: Have either male or female reproductive organs.",
+    "Bisexual Flowers: Have both male and female reproductive organs.",
+    "Pollination: The transfer of pollen grains from the anther to the stigma of a flower is called pollination.",
+    "Zygote: The cell formed by the fusion of male and female gametes is called a zygote.",
+    "Fertilisation: The process of fusion of male and female gametes is called fertilisation.",
+    "Fruit and Seed Development: After fertilisation, the ovary develops into a fruit. Seeds develop from ovules.",
+    "Seed Dispersal: Seeds grow at different places due to seed dispersal."
    ]
   },
   {
@@ -59,19 +59,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

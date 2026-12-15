@@ -1,380 +1,380 @@
 {
- "title": "(भाग-2) पाठ-9 वित्तीय प्रबन्ध",
+ "title": "(Part-2) Chapter-9 Financial Management",
  "subtitle": "BUSINESS STUDIES II · GRADE 12 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "परिचय",
+   "text": "Introduction",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "व्यावसायिक गतिविधियों को संचालित करने हेतु जिस धन की आवश्यकता होती है, उसे व्यावसायिक वित्त कहते हैं वित्त की आवश्यकता, व्यवसाय के स्थापन, संचालन, आधुनिकीकरण, विस्तार तथा विविधीकरण के लिए होती है।"
+   "text": "The funds required to conduct business activities are called business finance. Finance is required for the establishment, operation, modernization, expansion, and diversification of a business."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-2) पाठ-9 वित्तीय प्रबन्ध",
+   "caption": "(Part-2) Chapter-9 Financial Management",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "वित्तीय प्रबंध का अर्थ",
+   "text": "Meaning of Financial Management",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वित्तीय प्रबन्ध को व्यवसाय में प्रयोग किये जाने वाले कोषों का नियोजन करने, प्राप्त करने, नियन्त्रण करने एंव प्रशासन करने से सम्बन्धित गतिविधि कहा जा सकता है। इसका उद्देश्य आवश्यकता के समय पर्याप्त कोषों को उपलब्ध कराने का विश्वास दिलाना भी होता है तथा अनावश्यक वित्त से बचाकर रखना होता है। यह धन की लागत का भी काम करता है।"
+   "text": "Financial management can be defined as the activity relating to planning, procuring, controlling, and administering funds used in business. Its objective is also to ensure the availability of adequate funds at the time of need and to avoid unnecessary finance. It also deals with the cost of funds."
   },
   {
    "type": "heading",
-   "text": "व्यावसायिक वित्त केके उद्देश्य",
+   "text": "Objectives of Business Finance",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "प्राथमिक उद्देश्य",
+   "text": "Primary Objective",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "धन संपदा को अधिकतम करना",
-   "text": "वित्तीय प्रबन्ध का मुख्य उद्देश्य अंशधारियों की धन संपदा को अधिकतम करना है जिसके लिए अनुकूलतम पूँजी संरचना तथा कोषों का उचित प्रयोग आवश्यक है।",
+   "term": "Wealth Maximization",
+   "text": "The primary objective of financial management is to maximize shareholders' wealth, for which optimum capital structure and proper utilization of funds are essential.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उदाहरण:- यदि श्री X, ए बी सी लि० के 100 अंश प्रति अंश 100 रु० की दर से खरीदते हैं, तो उनकी धन संपदा होगी"
+   "text": "Example: If Mr. X buys 100 shares of ABC Ltd at Rs 100 per share, his wealth will be"
   },
   {
    "type": "text",
-   "text": "(100 × 100) = 10,000 रु०। कुछ समय बाद अंशो का बाजार मूल्य बढ़ जाता है और 130 रु० प्रति अंश हो जाती है। अब उनकी धन सम्पदा 13,000 रु० (130 × 100) हो जाती है। यदि बाजार मूल्य घटकर 90 रु० प्रति अंश हो जाता है तो उन्हें 1000 रु० का नुकसान होता है। अंश का बाजार मूल्य, तीन वित्त निर्णयों पर निर्भर होता है। अंशधारियो की धन-"
+   "text": "(100 × 100) = Rs 10,000. After some time, the market price of shares increases to Rs 130 per share. Now his wealth becomes Rs 13,000 (130 × 100). If the market price falls to Rs 90 per share, he incurs a loss of Rs 1,000. The market price of shares depends on three financial decisions. Shareholders' wealth"
   },
   {
    "type": "heading",
-   "text": "सम्पदा को इस प्रकार अधिकतम किया जा सकता है",
+   "text": "can be maximized in this manner:",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "उन्य उद्देश्य",
+   "text": "Other Objectives",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. तरलता बनाए रखना:- कोषों की उचित एवं नियमित आपूर्ति को उचित लागत पर बनाए रखना है।",
-    "2. कोषों का उचित उपयोग ताकि उनके उपव्यय से बचा जा सके।",
-    "3. जोखिम को न्यूनतम करना:- कोषों को व्यवसाय में इस प्रकार लगाया जाना चाहिए जिससे निवेश में जोखिम की संभावना यथासंभव कम से कम होनी चाहिए।"
+    "1. Maintaining Liquidity: Maintaining a proper and regular supply of funds at a reasonable cost.",
+    "2. Proper utilization of funds so as to avoid wastage.",
+    "3. Minimizing Risk: Funds should be invested in business in such a way that the possibility of investment risk is minimized as far as possible."
    ]
   },
   {
    "type": "heading",
-   "text": "वित्तीय निर्णय",
+   "text": "Financial Decisions",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वित्त सम्बन्धी निर्णय निवेश निर्णय लाभांश निर्णय वित्तीय नियोजन स्थायी पूँजी निर्णय (पूँजी बजटिंग) लाभांश का बंटवारा पूँजी ढाँचा कार्यशील पूँजी निर्णय संचित आय"
+   "text": "Finance-related decisions: Investment decision, Dividend decision, Financial planning, Fixed capital decision (Capital budgeting), Dividend distribution, Capital structure, Working capital decision, Retained earnings."
   },
   {
    "type": "def",
-   "term": "वित्त सम्बन्धी निर्णय",
-   "text": "यह निर्णय दो पदों / भागों में लिया जाता है।",
+   "term": "Financial Decisions",
+   "text": "This decision is taken in two parts.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रथम पद द्वितीय पद",
+   "text": "First Part Second Part",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "वित्तीय नियोजन पूँजी ढाँचा कुल आवयककोष का अनुमान लगाना वि के विभिोतक पहचान करना यह निर्णय लेना कि वित्त के किस स्रोत से कितना वित्त लेना है।"
+   "text": "Financial Planning Capital Structure Estimating total fund requirements Identifying various sources of finance Deciding from which source of finance how much to raise."
   },
   {
    "type": "heading",
-   "text": "वि के ोत",
+   "text": "Sources of Finance",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "समता समता अंशपूँजी पूर्वाधिकार अंश पूँजी संचित आय ऋण स्‍क ऋण"
+   "text": "Equity Equity Share Capital Preference Share Capital Retained Earnings Debt Stock Debt"
   },
   {
    "type": "heading",
-   "text": "प्रथम पद वित्तीय नियोजन",
+   "text": "First Part: Financial Planning",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "व्यवसाय के लिए कोषों की आवश्यकता का अनुमान लगाने तथा कोषों के स्त्रोतों को निर्धारित करने की प्रकिया को वित्तीय नियोजन कहते हैं। इसके द्वारा यह सुनिश्चत किया जाता है की अपने वायदों को पूरा करने तथा योजनाओ के अनुसार कार्य के लिए फर्म के लिए फर्म क पास पर्याप्त कोष उपलब्ध हैं। वित्तीय नियोजन वित्त के विभिन्न स्रोतों की जानकारी, सही स्रोत का चयन एवं वित्तीय योजनाओं व नीतियों के क्रियान्वयन से सम्बन्धित होता है। वित्तीय नियोजन पहले से ही यह तय करता है कि कितना व्यय किया जाना है व किस पर व्यय किया जाना है।"
+   "text": "The process of estimating fund requirements for a business and determining the sources of funds is called financial planning. Through this, it is ensured that sufficient funds are available with the firm to meet its commitments and work according to plans. Financial planning relates to knowledge of various sources of finance, selection of the right source, and implementation of financial plans and policies. Financial planning decides in advance how much expenditure is to be incurred and on what."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. वित्तीय उद्देश्यों का निर्धारण करना,",
-    "2. वित्तीय नीतियों व नियमों का निर्माण लगाना,",
-    "3. वित्त के वैकल्पिक स्रोतों का विकास करना,",
-    "4. वित्तीय आवश्यकता का पूवार्नुमान लगाना,",
-    "5. सर्वोत्तम विकल्प का चयन करना,",
-    "6. वित्तीय योजनाओ एंव नीतियों का क्रियान्वयन करना। वित्तीय नियोजन में अल्पकालीन एवं दीर्घकालीन दोनों ही योजनाए शामिल होती है। प्रायः अल्पकालीन वित्तीय नियोजन वाषिर्क बजट के रूप में तथा दीर्घकालीन नियोजन पूँजीगत बजट के रूप में होता है। वित्तीय नियोजन का महत्व: -",
-    "1. सही समय पर कोषों की आवश्यकता अनुसार उपलब्धता को सुनिश्चित करना।",
-    "2. यह देखना की फर्म अनावश्यक रूप से संसाधनो (कोषों) में वृद्धि न करे।",
-    "3. वित्तीय नियोजन वित्त कार्य को सही तरीके से करने के लिए नीतियाँ एवं कार्यविधियाँ प्रदान करता है।",
-    "4. वित्त व्यवस्था की लागत न्यूनतम संभव स्तर पर रखी जाती है और दुर्लभ वित्तीय संसाधनो का विवेकसम्मत उपयोग किया जाता है।",
-    "5. वित्तीय नियोजन नियन्त्रण का आधार है। प्रबन्ध यह सुनिश्चित करने का प्रयास करता है कि कोषों का उपयोग वित्तीय योजनाओ के अनुरूप हो।",
-    "6. वित्तीय नियोजन कोषों में अतः प्रवाह और बर्हिंगमन के बीच एक संतुलन स्थापित करने का प्रयास करता है तथा"
+    "1. Determining financial objectives,",
+    "2. Formulating financial policies and rules,",
+    "3. Developing alternative sources of finance,",
+    "4. Forecasting financial requirements,",
+    "5. Selecting the best alternative,",
+    "6. Implementing financial plans and policies. Financial planning includes both short-term and long-term plans. Generally, short-term financial planning is in the form of an annual budget, and long-term planning is in the form of a capital budget. Importance of Financial Planning:",
+    "1. Ensuring availability of funds according to requirements at the right time.",
+    "2. Ensuring that the firm does not unnecessarily increase resources (funds).",
+    "3. Financial planning provides policies and procedures for conducting finance work correctly.",
+    "4. The cost of financing is kept at the lowest possible level, and scarce financial resources are used prudently.",
+    "5. Financial planning is the basis of control. Management tries to ensure that the use of funds is in accordance with financial plans.",
+    "6. Financial planning tries to establish a balance between inflows and outflows of funds, and"
    ]
   },
   {
    "type": "text",
-   "text": "वर्षभर पर्याप्त नकदी की उपलब्धता सुनिश्चित की जाती है।"
+   "text": "availability of adequate cash is ensured throughout the year."
   },
   {
    "type": "heading",
-   "text": "द्वितीय पद पूँजी ढाँचा",
+   "text": "Second Part: Capital Structure",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "यह निर्णय दीर्घकालीन स्त्रोतों से धन प्राप्त करने से सम्बन्धित होते है। दीर्घकालीन कोषों के मुख्य स्त्रोत अंशधारी कोष तथा उधारी निधियाँ है। उधारी निधियों पर कंपनी को पूर्व निश्चित दर से ब्याज निश्चित रूप से देना ही होता है, चाहे कम्पनी को लाभ हुआ हो या न हुआ हो। इनका पुनर्भुगतान भी एक निश्चित समय के उपरांत करना ही पड़ता है। भुगतान क करने की चूक को वित्तीय जोखिम कहा जाता है।"
+   "text": "These decisions relate to raising funds from long-term sources. The main sources of long-term funds are shareholder funds and borrowed funds. On borrowed funds, the company has to pay interest at a pre-determined fixed rate, regardless of whether the company makes a profit or incurs a loss. Their repayment also has to be made after a specified period. Default in making payments is called financial risk."
   },
   {
    "type": "text",
-   "text": "जबकि अंशधारिओं के प्रति लाभ या पूँजी के पुनर्भुगतान की कोई वचनबद्धता नहीं होती है एक फर्म वित्त के लिए अंशधारी कोष तथा उधारी निधियों दोनों का मिश्रण प्रयोग करती है। पूँजी संरचना से अभिप्राय स्वामिगत तथा ग्रहीत निधि / उधार कोषों के अनुकूल मिश्रण से है। एक अनुकूल पूँजी संरचना वह होती है जिसमें ऋण एवं समता का अनुपात ऐसा होता है जिससे कि समता अंशो के मूल्य तथा अंश धारको की धनराशि बढ़ती है। एक फर्म की सम्मत पूँजी में ऋण के अनुपात को वित्तीय उत्तेलक अथवा पूँजी मिलान कहा जाता है।"
+   "text": "Whereas there is no commitment regarding profit or repayment of capital to shareholders. A firm uses a mix of both shareholder funds and borrowed funds for finance. Capital structure refers to the optimum mix of owner's funds and borrowed funds/debt. An optimum capital structure is one in which the debt-equity ratio is such that it increases the value of equity shares and shareholder wealth. The proportion of debt in a firm's total capital is called financial leverage or trading on equity."
   },
   {
    "type": "text",
-   "text": "जब कुल पूँजी में समता अंशपूँजी की भाग कम तथा ऋणों का भाग अधिक होता है तो इसे उच्च मिलान कहा जाता है। जबकि कूल पूँजी में ऋणों का भाग कम होने पर निम्न मिलान कहा जाता है। वित्तीय उत्तोलक = ऋण / समता वित्त सम्बन्धी निर्णय / पूँजी संरचना को प्रभावित करने वाले कारक:-"
+   "text": "When the share of equity capital in total capital is less and the share of debt is higher, it is called high trading. Whereas when the share of debt in total capital is less, it is called low trading. Financial Leverage = Debt / Equity / Factors Affecting Financial Decisions / Capital Structure:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. समता पर व्यापार अवधारणा:- समता पर व्यापर से आशय समता अंशधारियो द्वारा अर्जित लाभ में वृद्धि का होना है। जिसका कारण स्थाई वित्त व्यय जैसे ब्याज की मात्रा को परिरक्षित रखना है। समता पर व्यापार तब होता है जब आयों की दर उस लागत से अधिक होती है जिस पर कोषों को उधार लिया जाता है, जिसके परिणामस्वरूप अंशधारियो को प्रतिअंश उच्च दर से लाभांश प्राप्त होता है। समता अंशो के साथ दीर्घकालीन ऋणपत्रों के विविकसम्मत मिश्रण से समता अंशो पर प्रतिफल अधिकतम किया जा सकता है जो एक उदहारण द्वारा समझा जा सकता है। कम्पनी X रु. कम्पनी Y रु. कम्पनी Z रु. समता पूँजी (10 रु के मूल्य के अंश) 10,00,000 5,00,000 2,00,000"
+    "1. Trading on Equity Concept: Trading on equity refers to the increase in earnings per share earned by equity shareholders due to the retention of fixed financial charges like interest. Trading on equity occurs when the rate of return on investment is higher than the cost at which funds are borrowed, resulting in a higher rate of dividend for shareholders. The return on equity shares can be maximized through a prudent mix of equity shares and long-term debentures, which can be understood through an example. Company X Rs. Company Y Rs. Company Z Rs. Equity Capital (shares of Rs 10 each) 10,00,000 5,00,000 2,00,000"
    ]
   },
   {
    "type": "text",
-   "text": "12% पूर्वाधिकार अंश पूँजी (10 रु के मूल्य के अंश) -- 3,00,000 (10% वाले) ऋणपत्र 5,00,000 कुल निवेश 10,00,000 ब्याज और करो से पर्व आय (EBIT) @25% 2,50,000 ऋण पर याज -- 50,000 ब्याज के ब्याज पश्चात और करो से पूर्व आय 2,50,000 2,00,000 (-) कर @40% 1,00,000 80,000 समता व पूर्वाधिकार अंशधारियों के लिए उपलब्ध 1,50,000 1,20,000 (-) पूर्वाधिकार अंशो पर लाभांश -- 36,000 समता अंशधारियो के लिए उपलब्ध 1,50,000 1,24,000 84,000 समता अंशो कसंया 1,00,000 50,000 20,000 ति अंश आय.1.50.2.40.4.20 समता पर व्यापार करने के कारण कम्पनी Z की प्रति अंश आय अधिक है, जबकि कुल पूँजी और कुल आय दोनों कम्पनियों की एक जैसी है।"
+   "text": "12% Preference Share Capital (shares of Rs 10 each) -- 3,00,000 10% Debentures 5,00,000 Total Investment 10,00,000 Earnings Before Interest and Tax (EBIT) @25% 2,50,000 Interest on Debt -- 50,000 Earnings Before Tax (EBT) 2,50,000 2,00,000 (-) Tax @40% 1,00,000 80,000 Available for Equity and Preference Shareholders 1,50,000 1,20,000 (-) Dividend on Preference Shares -- 36,000 Available for Equity Shareholders 1,50,000 1,24,000 84,000 Number of Equity Shares 1,00,000 50,000 20,000 Earnings Per Share 1.50 2.48 4.20 Due to trading on equity, Company Z has higher earnings per share, whereas total capital and total earnings of all companies are the same."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. रोकड़ प्रवाह स्थिति:- यदि कम्पनी की रोकड़ प्रवाह अच्छी होती है तो वह आसानी से ऋण में माध्यम से कोष प्राप्त कर सकती है। वह ऋणों पर ब्याज का भुगतान एवं मूल वापसी आसानी से कर सकती है।",
-    "3. ब्याज आवरण अनुपात:- इसके द्वारा यह दर्शाया जाता है कि ब्याज तथा कर काटने से पूर्व लाभ की मात्रा ब्याज से कितने गुना अधिक है। इसके अधिक होने पर कंपनी ऋणों के माध्यम से वित्त प्राप्त कर सकती है।",
-    "4. निवेश पर आय:- यदि ब्याज की दर से निवेश पर प्राप्त आय की दर अधिक होती है तो ऋणों के माध्यम से कोष प्राप्ति अधिक लाभदायक होगी।",
-    "5. प्रवर्तन लागतें:- यह वे लागतें होती हैं जो अंशो या ऋणों या ऋणपत्रों को निर्गमित किये जाने पर आती हैं जैसे विज्ञापन व्यय, प्रविवरण की छपाई, अभिगोपन आदि। कोषा के लिए प्रयोग की जाने वाली प्रतिभूतियो का चुनाव करते समय प्रवर्तन लागतों का ध्यान रखना चाहिए।",
-    "6. नियंत्रण:- यदि वर्तमान अंशधारी कम्पनी पर अपना नियंत्रण रखना चाहते हैं तो ऋणों के माध्यम से कोष प्राप्त किये जा सकते हैं। परन्तु समता अंशो के निर्गमन से व्यवसाय पर प्रबंध का नियंत्रण ढीली हो जाता है।",
-    "7. कर दर:- त्रण पर ब्याज कर को कम करने वाला व्यय है। कर की ऊँची दरें ऋणों को अपेक्षाक्रत सस्ता करती है।",
-    "8. लागत:- विभीन्न स्त्रोतों से कोष प्राप्त करने की लागत भिन्न होती है। मितव्ययी स्त्रोत से हे कोष प्राप्त करने चाहिए।",
-    "9. जोखिम:- विभिन्न स्त्रोतों में संबधित भिन्न होते है। उधार लिए गये कोष में स्वामित्व कोष की अपेक्षा अधिक जोखिम होता है क्योंकी ऋण पर ब्याज देना पड़ता है तथा इसे लौटाना भी पड़ता है।",
-    "10. वित्त व्यवस्था की अवधि:- स्थायी सम्पत्ति के लिए समता अंशो को जारी करना चाहिए क्योंकि कम्पनी के जीवन काल में इन्हें वापिस नहीं किया जाता तथा दीर्घकालीन व मध्यकालिक आवश्यकताओ के लिए ऋणपत्रों तथा पूर्वाधिकार अंशो को जाना चाहिए।"
+    "2. Cash Flow Position: If a company's cash flow is good, it can easily raise funds through debt. It can easily pay interest on debt and repay the principal.",
+    "3. Interest Coverage Ratio: This indicates how many times EBIT (Earnings Before Interest and Tax) is over interest. If this is high, the company can raise finance through debt.",
+    "4. Return on Investment: If the rate of return on investment is higher than the interest rate, raising funds through debt will be more profitable.",
+    "5. Flotation Costs: These are costs incurred when shares, debt, or debentures are issued, such as advertising expenses, prospectus printing, underwriting, etc. Flotation costs should be kept in mind while choosing securities for funds.",
+    "6. Control: If existing shareholders want to retain control over the company, funds can be raised through debt. But the issue of equity shares dilutes management control over the business.",
+    "7. Tax Rate: Interest on debt is a tax-deductible expense. Higher tax rates make debt relatively cheaper.",
+    "8. Cost: The cost of raising funds from different sources varies. Funds should be raised from the most economical source.",
+    "9. Risk: Risks associated with different sources vary. Borrowed funds carry more risk than owned funds because interest must be paid on debt and it must be returned.",
+    "10. Period of Financing: Equity shares should be issued for permanent assets because they are not returned during the lifetime of the company, and debentures and preference shares should be issued for long-term and medium-term requirements."
    ]
   },
   {
    "type": "heading",
-   "text": "2. विनियोग / निवेश निर्णय",
+   "text": "2. Investment / Financing Decision",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. निवेश निर्णय:- इसका संबंध इस बात से होता है की फर्म के कोषों को विभिन्न प्रकार की सम्पत्तियों में कैसे विनियोजित किया जाए। निवेश निर्णयदीर्घकालीन अथवा अल्पकालीन हो सकता है। दीर्घकालीन निवेश निर्णयों को पूँजी बजटिंग निर्णय भी कहा जाता है। इनमे कोषों की बड़ी मात्रा लगती है तथा इन्हें बार-बार परिवर्तित नहीं किया जा सकता है क्योंकि इनका खर्च बहुत अधिक होता है। यह निर्णय फर्म जोखिम पर प्रभाव डालते है। जबकि अल्पकालीन निवेश निर्णयों को"
+    "1. Investment Decision: It relates to how the firm's funds are invested in various types of assets. Investment decisions can be long-term or short-term. Long-term investment decisions are also called capital budgeting decisions. They involve large amounts of funds and cannot be altered frequently because their cost is very high. These decisions affect the firm's risk. Whereas short-term investment decisions are called"
    ]
   },
   {
    "type": "text",
-   "text": "कार्यशील पूँजी निर्णय भी कहा जाता है। जो व्यवसाय की दैनिक कार्यवाही को प्रभावित करते हैं। यह निर्णय व्यवसाय की देयता तथा लाभदायकता को भी प्रभावित करते है।"
+   "text": "working capital decisions, which affect the day-to-day operations of the business. These decisions also affect the liquidity and profitability of the business."
   },
   {
    "type": "heading",
-   "text": "पूँजी बजटिंग निर्णयों को प्रभावित करने वाले कारक",
+   "text": "Factors Affecting Capital Budgeting Decisions",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. परियोजना का रोकड़ प्रवाह:- विभिन्न परियोजनाओं के जीवन काल के दौरान उनसे क्रमानुसार प्राप्त होने वाली रोकड़ तथा उन पर किये जाने वाले रोकड़ व्ययों के आधार पर उत्तम परियोजना का चुनाव किया जाना चाहिए है।"
+    "1. Cash Flows of the Project: The best project should be selected based on the cash inflows generated sequentially during the lifetime of various projects and cash outflows incurred on them."
    ]
   },
   {
    "type": "def",
-   "term": "उदहारण",
-   "text": "निवेश प्रस्ताव संख्या प्रस्ताव संख्या 1 प्रस्ताव संख्या 2 प्रस्ताव संख्या 3 निवेश के जीवन मशु रोकड़ आगमन 50,00,000 7,00,000 2,00,000 निवेश क आयु 10 वष 10 वष 10 वष प्रस्ताव संख्या 2 में निवेश करना चाहिए। क्योंकि शुद्ध रोकड़ आगमन सबसे अधिक है।",
+   "term": "Example",
+   "text": "Investment Proposal Number Proposal 1 Proposal 2 Proposal 3 Cash inflows during life of investment 50,00,000 7,00,000 2,00,000 Life of investment 10 years 10 years 10 years Investment should be made in Proposal 2 because net cash inflow is highest.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. आय की दर:- किसी परियोजना की सबसे महत्वपूर्ण कसौटी उससे होने वाली आय तथा उसमे निहित जोखिम होता है। अतः परियोजना का चुनाव करते समय इनका ध्यान आवश्यक होता है।"
+    "2. Rate of Return: The most important criteria for a project are the income generated from it and the risk involved. Therefore, these must be kept in mind while selecting a project."
    ]
   },
   {
    "type": "heading",
-   "text": "निवेश प्रस्ताव संख्या",
+   "text": "Investment Proposal Number",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "प्रस्ताव _ प्रस्ताव संख्या _ | प्रस्ताव संख्या _ 2 3 तिफलक दर निवेश के जीवन काल म 13% 24% 15% प्रस्ताव संख्या 2 का चयन करना चाहिए, क्योंकि इसमें प्रतिफल दर सबसे ज्यादा है।"
+   "text": "Proposal Proposal 1 Proposal 2 Rate of Return 13% 24% 15% Proposal 2 should be selected because the rate of return is highest here."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. शामिल निवेश कसौटी:- विभिन्न प्रस्तावों का मूल्यांकन बजटिंग तकनीकों के आधार पर किया जाता है। निवेश की राशि, ब्याज की दर, जोखिम, रोकड़ प्रवाह तथा आय की दर आदि की गणना करनी पड़ती है। यदि मुख्य कसौटी *जोखिम' में तो वह निवेश चुनाव चाहिए, जिससे जोखिम की मात्रा न्यूनतम है।"
+    "3. Investment Criteria Involved: Various proposals are evaluated based on budgeting techniques. Amount of investment, interest rate, risk, cash flow, and rate of return must be calculated. If the main criterion is 'risk', that investment should be chosen which has the minimum amount of risk."
    ]
   },
   {
    "type": "heading",
-   "text": "स्थायी पूँजी",
+   "text": "Fixed Capital",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "स्थायी पूँजी तथा उसे प्रभावित करने वाले कारक:- दीर्घकालीन सम्पत्तियों में किये गये निवेश को स्थायी पूँजी कहा जाता है, जो एक लम्बे समय तक प्रयोग की जाती है। अतः स्थाई सम्पत्तियों को दीर्घकालीन वित्तीय स्रोतों से ही प्राप्त करना चाहिए। स्थायी पूँजी में बड़ी मात्रा में कोष लगाए जाते हैं तथा ऐसे निर्णयों को भारी क्षति उठाये बिना नहीं बदला जा सकता है। स्थिर पूँजी को प्रभावित करने वाले कारक निम्निलिखित है:-"
+   "text": "Fixed Capital and Factors Affecting It: Investment made in long-term assets is called fixed capital, which is used for a long period of time. Therefore, fixed assets should be financed from long-term financial sources. Large amounts of funds are invested in fixed capital, and such decisions cannot be altered without incurring heavy losses. Factors affecting fixed capital are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. व्यवसाय की प्रकृति:- एक निर्माणी उपक्रम को स्थाई सम्पत्तियों, संयंत्र, मशीनों आदि की अधिक आवश्यकता होती है। जबकि व्यापारिक उपक्रम को स्थाई सम्पत्तियों, संयंत्र, मशीनों आदि की आवश्यकता नहीं होती है। अतः निर्माणी उपक्रम में स्थाई पूँजी की आवश्यकता अधिक होता है।",
-    "2. संक्रिया का मापदंड:- बड़े स्तर पर कार्य वाले संगठनों को छोटे स्तर पर कार्य करने वाले संगठनों के मुकाबले अधिक"
+    "1. Nature of Business: A manufacturing concern requires more fixed assets, plant, machinery, etc., whereas a trading concern does not require fixed assets, plant, machinery, etc., to that extent. Therefore, fixed capital requirement is higher in manufacturing concerns.",
+    "2. Scale of Operations: Organizations operating on a large scale require more"
    ]
   },
   {
    "type": "text",
-   "text": "स्थाई पूँजी की आवश्यकता होती है। क्योंकि उन्हें बड़ी-बड़ी मशीनों की आवश्यकता होती है। उदाहरण के लिए जन उपयोग प्रतिष्ठानों जैसे रेलवे को स्थायी संपत्तियों में अधिक निवेश की आवश्यकता होती है।"
+   "text": "fixed capital compared to organizations operating on a small scale, because they require large machines. For example, public utility undertakings like railways require high investment in fixed assets."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. तकनीक की विकल्प: - पूँजी प्रधान तकनीक का प्रयोग करने वाले संगठनों को श्रम प्रधान तकनीक का प्रयोग करने वाले संगठनों से अधिक स्थाई पूँजी की आवश्यकता पड़ती है, क्योंकि उन्हें बड़ी-बड़ी मशीनें लेनी पड़ती है।",
-    "4. तकनीकी उत्थान:- जिन उद्योगों में सम्पत्तियाँ शीघ्र ही अप्रचलित हो जाती है उन्हें अन्य संगठनो / उद्योगों के मुकाबले अधिक स्थाई पूँजी की आवश्यकता पड़ती है।",
-    "5. विकास प्रत्याशा:- ऐसी संस्थाएँ जिनके पास उच्च विकास योजना होती है को अधिक स्थायी पूँजी की आवश्यकता होगी क्योंकि उत्पादन क्षमता को बढ़ाने के लिए नये संयंत्र आदि क्रय करने होते है।",
-    "6. विविधीकरण:- यदि कोई कम्पनी विविधीकरण प्रकिया को अपनाती हैं तो संयंत्र व मशीनों के लिए उसे अधिक स्थाई पूँजी की आवश्यकता होती है।",
-    "7. वित्त व्यवस्था विकल्प:- जब एक फर्म, स्थायी संपत्तियों को पट्टे (Lease) पर लेती है तो वह उन्हें पट्टे का किराया देकर इस्तेमाल कर सकती है, ऐसी स्थिति में स्थायी पूँजी की आवश्यकता में कमी आती है।",
-    "8. सहयोग का स्तर:- यदि कुछ व्यवसाय संगठन आपस में मिलकर एक दूसरे की सुविधाओ की साझेदारी करने में सहमत हो तो स्थायी पूँजी की कम मात्रा में आवश्यकता में कमी आती है।"
+    "3. Choice of Technique: Organizations using capital-intensive techniques require more fixed capital than organizations using labor-intensive techniques, because they have to acquire heavy machinery.",
+    "4. Technology Upgradation: Industries in which assets become obsolete quickly require more fixed capital compared to other organizations/industries.",
+    "5. Growth Prospects: Institutions having high growth plans require more fixed capital because new plants, etc., must be acquired to increase production capacity.",
+    "6. Diversification: If a company adopts a diversification process, it requires more fixed capital for plant and machinery.",
+    "7. Financing Alternatives: When a firm takes fixed assets on lease, it can use them by paying lease rent, in which case the requirement for fixed capital decreases.",
+    "8. Level of Collaboration: If some business organizations agree to share each other's facilities, the requirement for fixed capital decreases."
    ]
   },
   {
    "type": "heading",
-   "text": "कार्यशील पूँजी तथा उसे प्रभावित करने वाले कारक",
+   "text": "Working Capital and Factors Affecting It",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "कार्यशील पूँजी वह होती है जिससे माध्यम से दैनिक संचालन क्रियाओं को सुगम रूप में संचालित रखने में व्यवसाय को सहायता प्राप्त होती है। स्थाई संपत्तियों में निवेश के आलावा प्रत्येक व्यावसायिक संगठन को चालू सम्पत्तियों में भी निवेश की आवश्यकता होती है जिन्हें एक वर्ष में रोकड़ या रोकड़ के समतुल्यों में परिवर्तित किया जा सकता हैं ये सम्पत्तियाँ व्यवसाय को तरलता प्रदान करती है।"
+   "text": "Working capital is that through which the business is assisted in conducting daily operational activities smoothly. Apart from investment in fixed assets, every business organization requires investment in current assets, which can be converted into cash or cash equivalents within a year; these assets provide liquidity to the business."
   },
   {
    "type": "text",
-   "text": "कार्यशील पूँजी दो प्रकार की होती है:- सकल कार्यशील पूँजी तथा शुद्ध कार्यशील पूँजी- सभी चालू सम्पत्तियों में किये गये निवेश को सकल कार्यशील पूँजी कहते है। जबकि चालू दायित्व पर चालू- सम्पत्तियों के अधिक्य को शुद्ध कार्यशील पूँजी कहते है। एक संगठन की कार्यशील आवश्यकताओ को निम्निलिखित कारको द्वारा प्रभावित किया जाता है।"
+   "text": "Working capital is of two types: Gross Working Capital and Net Working Capital. Investment in all current assets is called gross working capital, whereas the excess of current assets over current liabilities is called net working capital. The working capital requirements of an organization are affected by the following factors."
   },
   {
    "type": "heading",
-   "text": "शुद्ध कार्यशील पूँजी = चालू सम्पत्तियाँ – चालू दायित्व",
+   "text": "Net Working Capital = Current Assets – Current Liabilities",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "स्थायी पूँजी व कार्यशील पूँजी में अंतर आधार स्थायी पूँजी कार्यशील पूँजी"
+   "text": "Difference Between Fixed Capital and Working Capital Basis Fixed Capital Working Capital"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. थायी पूँजी क राशि यवसायम फंसी प्रकृति रहती है। कायशील पूँजी क राशि यवसायम घूमती रहती है।",
-    "2. स्थायी पूँजी का उपयोग स्थायी कार्यशील पूँजी का उद्देश्य कार्यशील सम्पत्तियों का उपयोग चालू उद्देश्य | सम्पत्तियों को क्रय करने में होता है। सम्पत्तियों का क्रय करने में किया जाता है।",
-    "3. मुख्य अंश, ऋण एवं संचित आय स्थिर पूँजी के वाणिज्यिक बैंक, सार्वजनिक जमाएँ कार्यशील पूँजी के मुख्य स्रोत स्रोत. | मुख्य स्रोत है।",
-    "4. स्थायी पूँजी की आवश्यकता दीर्घकाल अवधि के लिए होती है।"
+    "1. The amount of fixed capital remains fixed in the business. The amount of working capital keeps circulating in the business.",
+    "2. Fixed capital is used to purchase fixed assets. Working capital is used to purchase current assets.",
+    "3. Equity, debt, and retained earnings are main sources of fixed capital. Commercial banks, public deposits are main sources of working capital.",
+    "4. Requirement of fixed capital is for a long-term duration."
    ]
   },
   {
    "type": "heading",
-   "text": "कार्यशील पूँजी की आवश्यकता अल्पकाल के लिए होती है",
+   "text": "Requirement of working capital is for a short term.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "कार्यशील पूँजी की आवश्यकता को प्रभावित करने वाले तत्व: - प्रभावित करने वाले तत्व ज्यादा कार्यशील पूँजी की आवश्यकता कम कार्यशील पूँजी की आवश्यकता निर्माणी उद्योग, प्रक्रिया होने के कारण।"
+   "text": "Factors Affecting Working Capital Requirements: Higher Working Capital Requirement Lower Working Capital Requirement Manufacturing industry due to processing."
   },
   {
    "type": "heading",
-   "text": "संस्थाएँ क्योंकि उत्पादन नहीं",
+   "text": "Institutions where no production takes place.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "होता।"
+   "text": "Takes place."
   },
   {
    "type": "heading",
-   "text": "प्रचालन स्तर",
+   "text": "Scale of Operations",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उच्च प्रचालन स्तर पर क्योंकि स्कन्ध की मात्रा लघु प्रचालन स्तर क्योंकि स्कन्ध की मात्रा ज्यादा होती है। कम होती है।"
+   "text": "At high operational levels because inventory quantity is large. At low operational levels because inventory quantity is small."
   },
   {
    "type": "text",
-   "text": "यवसायिकच तेजी के दौर में, क्योंकि उत्पादन ज्यादा होता है। मदी के दौर में, क्योंकि उत्पादन कम होता है।"
+   "text": "Business Cycle: During boom periods because production is high. During recession periods because production is low."
   },
   {
    "type": "heading",
-   "text": "कार्यशील पूँजी की आवयश्कता को प्रभावित करने वाले तत्त्व –",
+   "text": "Factors Affecting Working Capital Requirements:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मौसमी कारक मौसमी के चरम स्तर पर मौसमी मौसम समाप्त होने पर क्योंकि व्यवसाय में लि ज्यादा उत्पादन होता है। माँग कम हो जाती है। उधार विक्रय की सुविधा ग्राहकों को उधार सुविधा दी जाने पर नकद सामान बेचने पर उधार यक सुविधा नकद य करने पर उधार य करने पर मुद्रास्फीति व विस्फीति दर पर है।. चौंकि कीमत स्तर गिर मुद्रास्फीति के दौरान क्योंकि कच्चे माल की कीमत व मजदूरी पर बढ़ जाती है। मुद्रा विस्फीति के दौरान, जाता है।"
+   "text": "Seasonal Factors: At peak of season due to higher production. When season ends because demand decreases. Credit Facility to Customers: When credit facility is given to customers versus selling goods for cash. Inflation and Deflation Rates: During inflation because raw material prices and wages increase. During deflation when price level falls."
   },
   {
    "type": "heading",
-   "text": "प्रचालन चक्र / कच्चा माल खरीदने से लेकर",
+   "text": "Operating Cycle: Short operating cycle from purchasing raw material to collecting cash from customers.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ग्राहकों से पैसा वसूलने तक का बीच का छोटा प्रचालन प्रचालन चक्र चक्र समय लम्बा प्रचालन चक्र कच्चे माल की उपलब्धता लीड टाइम कम होने पर यदि कच्चा माल आर्डर देने व प्राप्त करने में 4 ज्यादा ज्यादा समय लगता है। (लीड टाइम) वृद्धि के अवसर ज्यादा वृद्धि के अवसर कम वृद्धि के अवसर प्रतियोगिता का स्तर ज्यादा स्कन्ध रखना पड़ता है। स्कन्ध रखना पड़ता है।"
+   "text": "Long operating cycle. Availability of Raw Material: When lead time is short versus when it takes longer to place and receive raw material (lead time). Growth Opportunities: Greater growth opportunities require more inventory. Lesser growth opportunities require less inventory. Level of Competition: High competition requires more inventory."
   },
   {
    "type": "heading",
-   "text": "उपादनचलबाउपादनच छोटा उपादनच",
+   "text": "Production Cycle",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "3. लाभांश निर्णय",
+   "text": "3. Dividend Decision",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "लाभ का वह भाग जो अंशधारियों में बांटा जाता है। उसे लाभांश कहते हैं। प्रत्येक कम्पनी को यह निर्णय लेना होता है की लाभ का कितना हिस्सा, लाभांश के रूप में बांटे और कितना संचित आय के रूप में रखे। लाभांश निर्णय लेते समय अंशधारियों की सम्पदा (लाभांश/संचित आय) को अधिकतम करना ध्यान में रखना चाहिए।"
+   "text": "That part of profit which is distributed among shareholders is called dividend. Every company has to decide what portion of profit should be distributed as dividend and what portion should be retained as retained earnings. While taking dividend decision, maximizing shareholders' wealth (dividend/retained earnings) should be kept in view."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. उपार्जन (आय):- जिन कम्पनियों की आय स्थाई तथा अधिक होती है, वे अधिक लाभांश दे सकती है, क्योंकि लाभांश वर्तमान तथा भूतकालीन उर्पाजनों में से दिया जाता है।",
-    "2. लाभांश की स्थिरता: - प्रायः कम्पनियां स्थायी लाभांश नीति अपनाती है। यदि कोई कम्पनी लगातार लाभांश देती आ रही है तो वह भविष्य में भी लाभांश देगी।",
-    "3. विकास की संभावना:- यदि निकट भविष्य में कम्पनी के विकास की सम्भावना होती है तो उपार्जन के अधिकांश भाग को वह अपने पास प्रतिधारित राशि के रूप में रख लेती है। अतः कम लाभांश दिया जायेगा।",
-    "4. रोकड़ प्रवाह स्थिति:- लाभांश के कारण रोकड़ का बहिर्गमन होता है, अतः पर्याप्त रोकड़ की उपलब्ध होने पर ही लाभांश दिया जा सकता है।",
-    "5. अंशधारियो की प्राथमिकता:- कुछ अंशधारी ऐसे अवश्य होते है जो अपने निवेश से एक नियमित आय की आशा करते है। यदि अंशधारी लाभांश की अपेक्षा रखते है तो कम्पनी लाभांश दे सकती है।",
-    "6. करारोपण नीति:- कम्पनी द्वारा दिये जाने वाले लाभांश पर उसे कर देना पड़ता है, अतः कर की दर अधिक होने पर कम्पनी लाभांश देती है, जबकि कर की दर कम होने पर कम्पनी अधिक लाभांश दे सकती है।",
-    "7. स्टॉक मार्किट / पूँजी बाजार प्रतिक्रिया:- लाभांश बढ़ना अंशधारियों के लिए एक अच्छी खबर है। ज्यादा लाभांश होने से अंशो का बाजार मूल्य बढ़ता है और कम लाभांश होने से बाजार मूल्य घटता है।",
-    "8. कानूनी बाधाएँ:- कम्पनी अधिनियम के प्रावधानों के अंतर्गत लाभ की सम्पूर्ण मात्रा को लाभांश के रूप में बांटा नहीं जा सकता और कई वैधानिक संचयो के लिए प्रावधान करना अनिवार्य हैं इससे लाभांश घोषित करने में कम्पनी की क्षमता सीमित हो जाती है।"
+    "1. Earnings: Companies having stable and higher earnings can pay higher dividends, because dividends are paid out of current and past earnings.",
+    "2. Stability of Dividends: Generally, companies adopt a stable dividend policy. If a company has been paying dividends continuously, it will pay dividends in the future as well.",
+    "3. Growth Prospects: If there are prospects of company growth in the near future, it retains a major portion of earnings as retained reserves. Hence, lower dividends will be paid.",
+    "4. Cash Flow Position: Dividends lead to cash outflow; therefore, dividends can be paid only when adequate cash is available.",
+    "5. Shareholders' Preference: Some shareholders certainly expect a regular income from their investment. If shareholders expect dividends, the company can pay dividends.",
+    "6. Taxation Policy: The company has to pay tax on dividends declared; hence, when the tax rate is high, the company pays lower dividends, whereas when the tax rate is low, the company can pay higher dividends.",
+    "7. Stock Market Reaction: An increase in dividend is good news for shareholders. Higher dividends increase the market price of shares, and lower dividends decrease the market price.",
+    "8. Legal Constraints: Under the provisions of the Companies Act, the entire amount of profit cannot be distributed as dividend, and making provisions for several statutory reserves is mandatory, which limits the company's ability to declare dividends."
    ]
   },
   {
@@ -383,19 +383,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "परिचय"
+     "label": "Introduction"
     },
     {
      "icon": "ic_2",
-     "label": "वित्तीय प्रबंध क"
+     "label": "Financial Management"
     },
     {
      "icon": "ic_3",
-     "label": "व्यावसायिक वित्त"
+     "label": "Business Finance"
     },
     {
      "icon": "ic_4",
-     "label": "प्राथमिक उद्देश्"
+     "label": "Primary Objective"
     }
    ]
   }

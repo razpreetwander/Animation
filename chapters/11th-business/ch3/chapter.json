@@ -1,353 +1,353 @@
 {
- "title": "पाठ-3 निजी, सार्वजनिक एवं भूमंडलीय उपक्रम",
+ "title": "Chapter-3 Private, Public and Global Enterprises",
  "subtitle": "BUSINESS STUDIES · GRADE 11 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "भारतीय अर्थव्यस्था में निजी स्वामित्व एवं सरकारी स्वामित्व वाले दोनों ही प्रक्रम के व्यावसायिक उद्यम होते हैं इसीलिए इसे मिश्रित अर्थव्यवस्था कहा जाता है।"
+   "text": "In the Indian economy, there are business enterprises under both private ownership and government ownership; therefore, it is called a mixed economy."
   },
   {
    "type": "text",
-   "text": "निजी क्षेत्र के उद्यम इसमें व्यवसाय का स्वामी एक व्यक्ति अथवा व्यक्तियों का समूह होता है जिनका मुख्य उद्देश्य लाभ कमाना एवं व्यवसाय का विकास करना होता है। उदाहरण के लिए रिलाईन्स लिमिटेड, ITC लिमिटेड, HDFC बैंक लिमिटेड आदि।"
+   "text": "Private Sector Enterprises - In these, the business is owned by an individual or a group of individuals whose main objective is to earn profit and grow the business. For example, Reliance Limited, ITC Limited, HDFC Bank Limited, etc."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-3 निजी, सार्वजनिक एवं भूमंडलीय उपक्रम",
+   "caption": "Chapter-3 Private, Public and Global Enterprises",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सार्वजनिक क्षेत्र के उद्यम इनमें व्यवसाय का स्वामित्व, प्रबंध एवं नियंत्रण केन्द्रीय या राज्य सरकार द्वारा अलग-अलग अथवा संयुक्त रूप से किया जाता है।"
+   "text": "Public Sector Enterprises - In these, the ownership, management, and control of the business are carried out by the Central or State Government, either separately or jointly."
   },
   {
    "type": "text",
-   "text": "उदाहरण के लिए भारतीय रेलवे भारतीय डाक, दूरदर्शन, भारत हैवी इलेक्ट्रिकाल लिमिटेड (BHEL) आदि। इनका मुख्य उद्देश्य जन-कल्याण अथवा सेवा होता है।"
+   "text": "For example, Indian Railways, India Post, Doordarshan, Bharat Heavy Electricals Limited (BHEL), etc. Their main objective is public welfare or service."
   },
   {
    "type": "text",
-   "text": "सार्वजनिक क्षेत्र को उपक्रमो को प्रारुप विभागीय उपक्रम इसमें उपक्रम को किसी मंत्रालय के एक विभाग के रूप में स्थापित किया जाता है। इसका वित्त प्रबंध, प्रशासन तथा नियंत्रण केन्द्रीय सरकार अथवा राज्य सरकार अथवा दोनों के द्वारा संयुक्त रूप से किया जाता है। भारतीय रेलवे, डाक तथा तार दूरदर्शन प्रसार भारती इसके उदाहरण हैं।"
+   "text": "Forms of Public Sector Enterprises. Departmental Undertaking - In this, the enterprise is established as a department of a ministry. Its finance, management, administration, and control are carried out by the Central Government or State Government or both jointly. Indian Railways, Post and Telegraph, Doordarshan, and Prasar Bharati are its examples."
   },
   {
    "type": "text",
-   "text": "लक्षण"
+   "text": "Character"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. यह केन्द्रीय अथवा राज्य सरकार के मंत्रालक के विभाग के रूप में गठित किया जाता |",
-    "2. इसका कोई पृथक अस्तित्व नहीं होता है।",
-    "3. इसकी वित्त व्यवस्था सरकार के वार्षिक बजट से की जाती है व इसकी आय सरकारी खजाने में जमा होती है।",
-    "4. इन पर अंकेक्षण एवं लेखांकन संबंधित सरकारी नियम लागू होते हैं।",
-    "5. इसके कर्मचारी, सरकारी कर्मचारी होते हैं जिनकी भर्ती तथा नियुक्ति नियम लागू होते हैं।",
-    "6. यह अपने कार्य के लिए संबंधित मंत्रालय को जवाबदेह होते हैं।"
+    "1. It is formed as a department of a ministry of the Central or State Government.",
+    "2. It has no separate existence.",
+    "3. Its financing is done through the government's annual budget and its revenue is deposited into the government treasury.",
+    "4. Government rules regarding auditing and accounting apply to them.",
+    "5. Its employees are government employees to whom government recruitment and appointment rules apply.",
+    "6. They are accountable to the concerned ministry for their work."
    ]
   },
   {
    "type": "text",
-   "text": "विभागीय उपक्रय के गुण-लाभ"
+   "text": "Merits of Departmental Undertakings"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. सरकार के प्रत्यक्ष नियंत्रण में होने के कारण, यह सरकार द्वारा निर्धारित उद्देश्यों की पूर्ति करने में अधिक सक्षम हैं।",
-    "2. इनकी आय सरकारी खजाने में जाती है। इसलिए यह सरकार की आय का एक स्रोत हैं।",
-    "3. ये अपने सभी कार्यों के लिए संसद के प्रति उत्तरदायी होते हैं जिससे कोषों का सही उपयोग सुनिश्चित हो पाता है।",
-    "4. बजट, लेखा तथा अंकेक्षण-नियंत्रणों के कारण इसमें सार्वजनिक धन के दुरूपयों का जोखिम कम होता है।",
-    "5. यह उन उपक्रमों के लिए महत्वपूर्ण हैं जिनमें अत्याधिक एवं सख्त नियंत्रण गोपनीयता की आवश्यकता होती हैं। जैसे- रक्षा उत्पादन।"
+    "1. Being under the direct control of the government, they are more capable of fulfilling the objectives set by the government.",
+    "2. Their revenue goes into the government treasury; therefore, they are a source of income for the government.",
+    "3. They are answerable to Parliament for all their actions, which ensures proper utilisation of funds.",
+    "4. Due to budget, accounting, and audit controls, the risk of misuse of public money is reduced.",
+    "5. They are important for those undertakings where strict control and secrecy are required, such as defence production."
    ]
   },
   {
    "type": "text",
-   "text": "विभागीय उपक्रम की सीमाएं"
+   "text": "Limitations of Departmental Undertakings"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. इस उपक्रम में लचीलेपन की कमी होती है जो कि एक व्यवसाय को सुगमतापूर्वक चलाने के लिए अति आवश्यक है।",
-    "2. उपक्रम के दिन प्रतिदिन के कार्य में राजनीतिक हस्तक्षेप होता है।",
-    "3. दिन प्रतिदिन के काम में अत्यधिक लाल-फीताशाही का बोल-बाला होता है तथा उचित प्रक्रिया के पूरे होने पर कोई कार्यवाही की जा सकती है।",
-    "4. प्रतियोगिता के अभाव तथा एकाधिकार होने के कारण यह प्रायः ग्राहकों की आवश्यकताओं के प्रति उदासीन होते हैं।",
-    "5. इनका प्रबन्ध सरकारी अधिकारियों के द्वारा किया जाता है जो कि प्रबन्ध के क्षेत्र में निपुण तथा अनुभवी नहीं होते।"
+    "1. There is a lack of flexibility in this undertaking, which is essential for running a business smoothly.",
+    "2. There is political interference in the day-to-day working of the undertaking.",
+    "3. There is excessive red tape in day-to-day operations, and any action can be taken only after completing proper procedures.",
+    "4. Due to lack of competition and monopoly status, they are often indifferent to the needs of customers.",
+    "5. They are managed by government officials who are not skilled or experienced in the field of management."
    ]
   },
   {
    "type": "text",
-   "text": "उपयुक्तता विभागीय उपक्रमत निम्न स्थितियों में उपयुक्त हैं।"
+   "text": "Suitability - Departmental undertakings are suitable in the following situations:"
   },
   {
    "type": "text",
-   "text": "i. जहाँ पूर्ण सरकारी नियंत्रण आवश्यक है। ii. जहाँ गोपनीयता अति आवश्यक हो | जैसे - रक्षा उद्योग वैधानिक निगम इसकी स्थापना संसद या राज्य विधानमंडल द्वारा पारित किए गए विशेष अधिनियम के अंतर्गत की जाती है। अधिनियम में ही इसके उद्देश्यों, कार्यों को स्पष्ट रूप से परिभाषित किया जाता है।"
+   "text": "i. Where complete government control is necessary. ii. Where secrecy is essential, such as defence industry. Statutory Corporation - It is established under a Special Act passed by Parliament or a State Legislature. Its objectives and functions are clearly defined in the Act itself."
   },
   {
    "type": "text",
-   "text": "उदाहरण - भारतीय जीवन बीमा निगम (एल. आई. सी.) भारतीय यूनिट ट्रस्ट (यूटी आई) बास गेल (Gail) SCI, FCI"
+   "text": "Examples - Life Insurance Corporation of India (LIC), Unit Trust of India (UTI), GAIL, SCI, FCI."
   },
   {
    "type": "heading",
-   "text": "लक्षण",
+   "text": "Character",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. इसका निर्माण विशेष अधिनियम के अंतर्गत किया जाता है, जिसमें उपक्रमों के उद्देश्यों, कार्यों व अधिकारों का वर्णन भी होता है।",
-    "2. इसका एक पृथक वैधानिक अस्तित्व होता है।",
-    "3. निगम का प्रबंध सरकार द्वारा नियुक्त मंडल के हाथों में होता है। दिन-प्रतिदिन के कार्य में सरकार का कोई हस्तक्षेप नहीं होता।",
-    "4. इनके कर्मचारियों की भर्ती व चुनाव अधिनियम में दिए गए प्रावधानों के अनुसार होता है।",
-    "5. इसकी प्रारंभिक पूंजी सरकार के द्वारा प्रदान की जाती है। इसके अलावा यह अपनी वित्त की व्यवस्था स्वयं पूरा करते हैं। यह सरकार से ऋण लेकर अथवा अपनी वस्तुओं और सेवाओं को जनता को बेचकर धन जुटाते हैं।",
-    "6. इन पर सरकारी विभागों के लेखांकन एवं अंकेक्षण की प्रक्रिया लागू नहीं होती |"
+    "1. It is formed under a Special Act, which also describes the objectives, functions, and powers of the undertaking.",
+    "2. It has a separate legal existence.",
+    "3. The management of the corporation is in the hands of a Board appointed by the government. There is no government interference in day-to-day functioning.",
+    "4. Recruitment and selection of its employees take place according to the provisions laid down in the Act.",
+    "5. Its initial capital is provided by the government. Apart from this, they arrange their own finances by borrowing from the government or by selling their goods and services to the public.",
+    "6. The accounting and auditing procedures of government departments do not apply to them."
    ]
   },
   {
    "type": "text",
-   "text": "लाभ"
+   "text": "Advantages"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. आतरिक स्वतंत्रता - इन्हें दिन-प्रतिदिन के कार्यों में आंतरिक स्वतंत्रता होती है तथा ये राजनीतिक हस्तक्षेप से भी स्वतंत्र होते हैं।",
-    "2. शीघ्र निर्णय - ये निर्णय एवं कार्य शीघ्रता से कर सकते हैं क्योंकि ये निगम लाल फीता शाही से स्वतंत्र होते हैं।",
-    "3. संसदीय नियंत्रण - इनकी कार्यक्षमता की ससंद में चर्चा की जा सकती है। इससे सार्वजनिक पैसे का सही उपयोग सुनिश्चित हो पाता है।",
-    "4. यह अपने कर्मचारियों की भर्ती व नियुक्ति में स्वायत होते हैं तथा यह महत्वपूर्ण पदों पर पेशेवर, अनुभवी तथा विशेषज्ञों की"
+    "1. Internal Autonomy - They enjoy internal autonomy in day-to-day operations and are free from political interference.",
+    "2. Quick Decisions - They can take decisions and act promptly because these corporations are free from red tape.",
+    "3. Parliamentary Control - Their performance can be discussed in Parliament, which ensures proper utilisation of public money.",
+    "4. They are autonomous in the recruitment and appointment of their employees and appoint professionals, experienced persons, and experts to important"
    ]
   },
   {
    "type": "text",
-   "text": "नियुक्ति करते हैं।"
+   "text": "positions."
   },
   {
    "type": "text",
-   "text": "सीमाएं"
+   "text": "Limitations"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. निगम की स्वायत्तता और लोचशीलता प्रायः नाममात्र की ही होती है | वास्तव में मंत्री, सरकारी अधिकारी और राजनीति दल इनकी कार्यप्रणाली में प्राय: हस्ताक्षेप करते हैं।",
-    "2. सार्वजनिक निगमों को किसी प्रकार की प्रतियोगिता का सामना नहीं करना पड़ता और उनका उद्देश्य लाभ कमाना भी नहीं होता। इसीलिए यह अपनी कार्य-कुशलता को बढ़ाने का प्रयत्न भी नहीं करते।",
-    "3. इनमें जहां कहीं भी जनता से लेन-देन की आवश्यकता होती है वहीं अनियंत्रित भ्रष्टाचार व्याप्त है।"
+    "1. The autonomy and flexibility of the corporation are often only nominal. In reality, ministers, government officials, and political parties frequently interfere in their functioning.",
+    "2. Public corporations do not face any competition and their objective is not to earn profit; therefore, they do not try to improve their efficiency.",
+    "3. Wherever dealings with the public are required, unchecked corruption prevails."
    ]
   },
   {
    "type": "text",
-   "text": "उपयुक्तता"
+   "text": "Suitability"
   },
   {
    "type": "heading",
-   "text": "वैद्यानिक निगम वहाँ उपयुक्त है जहाँ",
+   "text": "A statutory corporation is suitable where",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. उपक्रम को अधिनियम द्वारा परिभाषित विशिष्ट शक्तियों की जरूरत है।",
-    "2. उपक्रम को अधिक मात्रा में पूंजी की जरूरत है।"
+    "1. The undertaking requires special powers defined by an Act.",
+    "2. The undertaking requires a large amount of capital."
    ]
   },
   {
    "type": "text",
-   "text": "सरकारी कम्पनी सरकारी कम्पनी का तात्पर्य उस कम्पनी से है जिसमें कम से कम 51 प्रतिशत चुकता अंश पूजी केन्द्र सरकार के पास या फिर राज्य सरकार के पास या संयुक्त रूप से दोनों के पास होती है। इसका पंजीकरण भी कम्पनी अधिनियम 1956 के प्रावधानों के अनुसार होता है। उदाहरण भारतीय राज्य व्यापारिक निगम, हिन्दुस्तान मशीन टूल्स।"
+   "text": "Government Company - A government company means a company in which at least 51 percent of the paid-up share capital is held by the Central Government, or by the State Government, or jointly by both. It is also registered according to the provisions of the Companies Act, 1956. Examples: State Trading Corporation of India, Hindustan Machine Tools."
   },
   {
    "type": "text",
-   "text": "लक्षण"
+   "text": "Character"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. सरकारी कम्पनी का समामेलन कम्पनी अधिनियम, 1956 के अन्तर्गत ही होता है।",
-    "2. इसका अपना पृथक वैधानि अस्तित्व होता है।",
-    "3. कम्पनी की कम-से-कमा 51 प्रतिशतचुकता अंश पूँजी सरकार के पास होता है |",
-    "4. इसका प्रबन्ध सरकार तथा अन्य अंशधारियों के द्वारा चुने गए संचालक मंडल के द्वारा किया जाता है।",
-    "5. इसके कर्मचारियों की भर्ती तथा नियुक्ति कम्पनी के सीमानियम तथा अन्तर्नियमों के अनुसार होती है।",
-    "6. सरकारी कम्पनी को कोष सरकार एवं अन्य निजी अंशधारकों से प्राप्त होते हैं। यह पूंजी बाजार से भी कोष प्राप्त कर सकती है।"
+    "1. A government company is incorporated under the Companies Act, 1956.",
+    "2. It has its own separate legal existence.",
+    "3. At least 51 percent of the paid-up share capital of the company is held by the government.",
+    "4. It is managed by a Board of Directors elected by the government and other shareholders.",
+    "5. Recruitment and appointment of its employees are done according to the Memorandum and Articles of Association of the company.",
+    "6. A government company obtains its funds from the government and other private shareholders. It can also raise funds from the capital market."
    ]
   },
   {
    "type": "text",
-   "text": "गुण-लाभ"
+   "text": "Merits"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. सरकारी कम्पनी की स्थापना आसानी से कम्पनी अधिनियम की औपचारिकताओं को पूरा करके की जा सकती है। इसके लिए विशेष अधिनियम पारित करने की आवश्यकता नहीं होती।",
-    "2. प्रबन्धन संबंधी निर्णय लेने एवं दिन-प्रतिदिन के क्रियाकलाप में इनको पूर्ण स्वतंत्रता मिली होती है।",
-    "3. ये पेशेवर प्रबंधकों को उच्च वेतन पर नियुक्त कर सकते हैं।"
+    "1. A government company can be easily established by fulfilling the formalities of the Companies Act. There is no need to pass a special Act for it.",
+    "2. They enjoy complete autonomy in taking management decisions and in day-to-day activities.",
+    "3. They can appoint professional managers at high salaries."
    ]
   },
   {
    "type": "text",
-   "text": "सीमाएं"
+   "text": "Limitations"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. सरकारी कम्पनियों में सरकारी अधिकारियों, मंत्रियों तथा राजनेताओं का बहुत अधिक हस्तक्षेप होता है।",
-    "2. संसद के प्रति प्रत्यक्ष रूप से जवाबदेह नहीं होने के कारण, ये अपने संवैधानिक उत्तरदायित्व से बचती है जबकि सरकारी वित्त वाली कम्पनी होने के कारण इन्हें ऐसा नहीं करना चाहिए।",
-    "3. इनके निदेशक मंडल में मुख्यतः राजनैतिज्ञ एवं सरकारी अधिकारी होते है। जिनका मुख्य ध्येय कम्पनी की कार्यकुशलता न होकर, अपने राजनैतिक सवामियों को खुश करना होता है।"
+    "1. There is excessive interference by government officials, ministers, and politicians in government companies.",
+    "2. Since they are not directly accountable to Parliament, they evade their constitutional responsibility, whereas being government-financed companies they should not do so.",
+    "3. Their Board of Directors mainly consists of politicians and government officials, whose main aim is not the efficiency of the company, but to please their political bosses."
    ]
   },
   {
    "type": "text",
-   "text": "उपयुक्तता सरकारी कम्पनी निम्न परिस्थितियों में उपयुक्तता होती है।"
+   "text": "Suitability - A government company is suitable in the following situations:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. जहाँ सरकार निजी क्षेत्र के साथ मिलकर काम करना चाहती है।",
-    "2. जहाँ परियोजनाओं को सरकारी योजना और कोषों की आवश्यकता होती है।"
+    "1. Where the government wants to work together with the private sector.",
+    "2. Where projects require government planning and funds."
    ]
   },
   {
    "type": "text",
-   "text": "सार्वजनिक क्षेत्र की बदलती हुई भूमिका भारत में सार्वजनिक क्षेत्र के उपक्रमों की स्थापना दो उद्देश्यों की प्राप्ति के लिए की जाती थी - i. देश की आर्थिक विकास की दर को बढ़ाने के लिए तथा ii. समाज के विभिन्न वर्गों के बीच आय तथा सम्पत्ति का समान वितरण करने के लिए।"
+   "text": "Changing Role of Public Sector - Public sector undertakings in India were established to achieve two objectives: i. To accelerate the rate of economic growth of the country, and ii. To ensure equal distribution of income and wealth among different sections of society."
   },
   {
    "type": "text",
-   "text": "समाज में सार्वजनिक क्षेत्र की भूमिका व महत्व समय के साथ बदलती रही है। देश के विकास में सार्वजनिक क्षेत्र की भूमिका का वर्णन हम निम्न प्रकार से कर सकते हैं।"
+   "text": "The role and importance of the public sector in society have changed over time. We can describe the role of the public sector in the development of the country as follows:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. मूलभूत ढ़ांचे का विकास - आजादी के समय देश में मूलभूत उद्योगों जैसे इंजीनियरिंग, परिवहन, तेल रिफाइंरिसरिफाईत्रीस, संचार बिजली निर्माण लोह व स्टील तथा हैवी इन्नीयरिंग आदि की बहुत कमी थी। भारी पूंजी निवेश एवं फल प्राप्ति की लंबी अवधि होने के कारण, निजी क्षेत्र इनमें आने को तैयार नहीं थे। अत: आधारभूत ढांचे के विकास की जिम्मेदारी सार्वजनिक क्षेत्र को सौंपी गई जो उसने सफलता से निभाई",
-    "2. क्षेत्रीय संतुलन - निजी क्षेत्र उपक्रम पिछड़े या दूरदराज क्षेत्रों आधारभूत सेवाओं की कमी के कारण उद्योग स्थापित करने से हिचकिचाते हैं। सरकार ने पिछड़े क्षेत्रों नए उपक्रम स्थापित किए जिससे वहां के लोगों को रोजगार मिला तथा क्षेत्र का आर्थिक विकास हुआ।",
-    "3. पैमाने की बचत - कुछ क्षेत्र जैसे विद्युत शक्ति संयन्त्र प्राकृतिक गैस, पैट्रोलियम इत्यादि ऐसे हैं जिनमें बड़े पैमाने पर उत्पादन किया जाता है। ताकि बड़े पैमाने की बचतों का लाभ उठाया जा सके। इनमें विशाल पूंजी निवेश की आवश्यकता होती है। इन उद्योगों के निर्माण व संचालन का र्य सार्वजनिक उपक्रमों ने उठाया।",
-    "4. आर्थिक शक्ति के संकेन्द्रण पर रोक - निजी क्षेत्र में केवल कुछ औद्योगिक घरानों ने ही बड़े पैमाने के उद्योगों में निवेश किया जिससे पूंजी कुछ हाथों में ही केन्द्रित को गई। परिणामस्वरूप एकाधिकार को बढ़ावा मिला तथा आय की असमानताएं बढ़ी। ऐसी परिस्थितियों पर रोक लगाने के लिए सार्वजनिक क्षेत्र में उद्योग लगाए गए जिससे बड़ी संख्या में आय और धन का"
+    "1. Development of Infrastructure - At the time of independence, there was an acute shortage of basic industries in the country such as engineering, transport, oil refineries, communication, power generation, iron and steel, and heavy engineering, etc. Due to heavy capital investment and a long gestation period, the private sector was not ready to enter these areas. Therefore, the responsibility of developing infrastructure was entrusted to the public sector, which it fulfilled successfully.",
+    "2. Regional Balance - Private sector enterprises hesitate to set up industries in backward or remote areas due to lack of basic services. The government set up new enterprises in backward regions, which provided employment to the people there and led to the economic development of the region.",
+    "3. Economies of Scale - Some sectors such as electric power plants, natural gas, petroleum, etc., require large-scale production so that benefits of economies of scale can be availed. They require huge capital investment. Public undertakings took up the task of establishing and operating these industries.",
+    "4. Check over Concentration of Economic Power - In the private sector, only a few industrial houses invested in large-scale industries, resulting in concentration of capital in a few hands. Consequently, monopolies were encouraged and inequalities of income increased. To check such situations, industries were set up in the public sector so that income and wealth could be"
    ]
   },
   {
    "type": "text",
-   "text": "विभाजन कर्मचारियों और श्रमिकों में हुआ।"
+   "text": "distributed among employees and workers in large numbers."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "5. आयात प्रतिस्थापना - भारत सरकार ने पहले आयात की जाने वाली पूजीगत वस्तुओं के उत्पादन के लिए अब कई सार्वजनिक उपक्रम स्थापित किए तथा निर्यात की जाने वाली वस्तुओं के उत्पादन के लिए भी कई उपक्रमों की स्थापना की गई। इससे देश के पास उपलब्ध विदेशी मुद्रा के भण्डार पर भी बहुत फर्क पड़ा। सार्वजनिक क्षेत्र को देश के आर्थिक विकास में बहुत महत्त्वपूर्ण भूमिका दी गई।"
+    "5. Import Substitution - The Government of India established many public sector undertakings to produce capital goods that were previously imported, and also set up several undertakings to produce goods for export. This made a significant difference to the foreign exchange reserves available with the country. The public sector was given a very important role in the economic development of the country."
    ]
   },
   {
    "type": "text",
-   "text": "सार्वजनिक क्षेत्र में सुधर सरकार ने 1991 में अपनाई गई नई औद्योगिक नीति में सार्वजानिक क्षेत्र में चार प्रमुख सुधार किए गए।"
+   "text": "Reforms in the Public Sector - In the New Industrial Policy adopted in 1991, the government introduced four major reforms in the public sector:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. सार्वजनकि क्षेत्रों के लिए आरक्षित उद्योगों की संख्या घटाकर पहले 17 से 8 तथा फिर 2001 में 3 कर दी गई यह तीन क्षेत्र हैं"
+    "1. The number of industries reserved for the public sector was reduced first from 17 to 8, and then in 2001 to 3. These three areas are:"
    ]
   },
   {
    "type": "text",
-   "text": "1) अणु शक्ति 2) हथियार 3) रेलवे परिवहन"
+   "text": "1) Atomic energy 2) Arms and ammunition 3) Rail transport"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. समझौता विवरणिका - (Mou) के अन्तर्गत सार्वजनिक क्षेत्र को अधिक स्वायतता दी गई है। प्रबंध के लिए लक्ष्य निश्चित कर दिए गए है तथा इन लक्ष्यों अब प्रबंध उन परिणामों को समय पर प्राप्त करने के लिए जवाबदेह होते है।",
-    "3. सार्वजनिक क्षेत्र की चुनिंदा इकाईयों के अंशों का विनिवेश - इसके अंतर्गत सार्वजनिक क्षेत्र की कुछ इकाईयों के समता अंशों को निजी क्षेत्र की इकाईयों व जनता को बेचा गया। सरकार को आशा थी कि इससे सार्वजनिक क्षेत्र इकाईयों की प्रबंधकीय कुशलता में सुधार आएगा तथा वित्तीय अनुशासन बढ़ेगा।",
-    "4. बीमार इकाईयों से संबंधित नीति, निजी क्षेत्र की नीति के समान बनाई गई हानि पर चलने वाले सभी सार्वजनिक क्षेत्र उपक्रमों को औद्योगिक और वित्तीय पुनः निर्माण बोर्ड को सौंपा गया। बी.आई.एफ.आर. ने कुछ अधिक बीमार इकाईयों को इकाइयों में परिवर्तित किए जाने की उम्मीद थी, का पुनः उद्धार और पुनः प्रतिष्टापन करने का फैसला किया।"
+    "2. Memorandum of Understanding (MoU) - Under the MoU, greater autonomy has been given to the public sector. Targets have been fixed for the management, and now the management is held accountable for achieving those results on time.",
+    "3. Disinvestment of Shares of Selected Public Sector Units - Under this, equity shares of some public sector units were sold to private sector units and the public. The government hoped that this would improve the managerial efficiency of public sector units and increase financial discipline.",
+    "4. Policy regarding sick units was brought at par with the policy of the private sector. All loss-making public sector undertakings were referred to the Board for Industrial and Financial Reconstruction (BIFR). BIFR decided to revive and rehabilitate some sick units that were expected to be turned around into viable units."
    ]
   },
   {
    "type": "text",
-   "text": "बहुराष्ट्रीय कम्पनियों भूमंडलीय उपक्रम बहुराष्ट्रीय कम्पनी से अभिप्राय ऐसी कम्पनी से है जो कई देशों से व्यवसाय करती हैं। इसके लिए इसकी शाखाएँ, कारखाने और कार्यालय कई देशों में होते हैं। परन्तु इसका मुख्यालय उस देश में होता है जिसमें समामेलन किया जाता है। उदाहरण - कोका कोला, सोनी, रीबोक बहुराष्ट्रीय कम्पनियो को लक्षण"
+   "text": "Multinational Companies / Global Enterprises - A multinational company refers to a company that conducts business in several countries. For this, it has branches, factories, and offices in several countries, while its headquarters is located in the country in which it is incorporated. Examples - Coca-Cola, Sony, Reebok. Features of Multinational Companies:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. विशाल पूंजीगत साधन - इनके पास भारी मात्रा में पूंजी होती है तथा ये विभिन्न स्रोतों से वित्त जुटा सकती है।",
-    "2. अन्तरा्रष्ट्रीय व्यवसाय - यह कई देशों में व्यवसाय करती है, जिसके लिए इनकी शाखाएं, कारखाने तथा कार्यालय कई देशों में होते हैं।",
-    "3. केन्द्रीय नियन्त्रण - इनकी विभिन्न देशों में फैली हुई शाखाओं का नियन्त्रण और प्रबन्ध मौलिक देश में स्थित मुख्यालय द्वारा किया जाता है मुख्यालय द्वारा बनाई गई नीति कपनी के व्यापक नीतिगत ढाँचे तक सीमित होती है और वे शाखाओं एवं सहायक इकाइयों के दिन प्रतिदिन के कार्यों में हस्तक्षेप नहीं करती |",
-    "4. आधुनिक तकनीक - प्रायः यह पूंजीवर्धक तकनीक तथा उत्पादन की नवीनतम तकनीक का प्रयोग करती है जिससे ये विश्वस्तरीय उत्पाद एवं सेवाएं प्रदान कर पाती है।",
-    "5. उत्पाद नवप्रवतन - इनके पास अत्याधुनिक सुविधाओं एवं उपकरणों से युक्त शोध एवं विकास विभाग होते हैं जो नये उत्पादों के विकास तथा विद्यमान उत्पादों के डिजाईनों में सुधार का र्य करते हैं।",
-    "6. विपणन रणनीतियाँ - ये आक्रामक विपणन रणनीतियों का प्रयोग करती है। इनके ब्राण्ड सुप्रसिद्ध होते हैं तथा ये विज्ञापन व विक्रय संवर्द्धन पर अत्याधिक व्यय करते हैं।"
+    "1. Huge Capital Resources - They possess vast amounts of capital and can raise finance from various sources.",
+    "2. International Business - They operate in many countries, for which they have branches, factories, and offices in several countries.",
+    "3. Centralised Control - Their branches spread across different countries are controlled and managed by the headquarters situated in the home country. The policy framed by the headquarters is limited to the broad policy framework of the company, and they do not interfere in the day-to-day work of branches and subsidiary units.",
+    "4. Modern Technology - Generally, they use capital-intensive technology and the latest production techniques, enabling them to provide world-class products and services.",
+    "5. Product Innovation - They have research and development departments equipped with state-of-the-art facilities and equipment, which work on developing new products and improving the designs of existing products.",
+    "6. Marketing Strategies - They use aggressive marketing strategies. Their brands are well-known and they spend heavily on advertising and sales promotion."
    ]
   },
   {
    "type": "text",
-   "text": "संयुक्त उपक्रम जब दो या दो से अधिक स्वतंत्र फर्म अपनी पूंजी, तकनीक एवं विशेषज्ञों को मिलाकर एक ही उद्देश्य एवं परस्पर लाभ के लिए संयुक्त रूप से ऐ नए उपक्रम को स्थापित करती है तो उसे संयुक्त उपक्रम के नाम से जाना जाता है।"
+   "text": "Joint Venture - When two or more independent firms pool their capital, technology, and expertise to jointly establish a new enterprise for a common objective and mutual benefit, it is known as a joint venture."
   },
   {
    "type": "text",
-   "text": "उदाहरण:- भारत की मारूति कम्पनी व जापान की सुजुकी ने मिलकर मारुति सुजुकी तथा भारत की हीरो साइकिल तथा जापान की होण्डा मोटर्स कम्पनी ने मिलकर हीरो होण्डा का निर्माण किया | विशेषताएं"
+   "text": "Examples: Maruti of India and Suzuki of Japan together formed Maruti Suzuki, and Hero Cycles of India and Honda Motors of Japan together formed Hero Honda. Features:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. पूंजी सरकार व निजी क्षेत्र के उद्यमियों द्वारा दी जाती है।",
-    "2. इसका प्रबंध निजी उद्यमियों को सौंपा जा सकता है।",
-    "3. जनकल्याण व लाभ कमाना दोनों इसके उद्देश्य हैं।",
-    "4. यह सरकार व निजी उद्यमियों के प्रति उत्तरदायी होता है।"
+    "1. Capital is contributed by the government and private sector entrepreneurs.",
+    "2. Its management may be entrusted to private entrepreneurs.",
+    "3. Both public welfare and earning profit are its objectives.",
+    "4. It is accountable to both the government and private entrepreneurs."
    ]
   },
   {
    "type": "text",
-   "text": "लाभ"
+   "text": "Advantages"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. संसाधनों व क्षमता में वृद्धि होना - दो या अधिक व्यवसायों के संसाधन एवं क्षमता का जोड़ दिए जाने से ये अधिक तेजी व कार्यक्षमता के साथ बढ़ते एवं विस्तृत होते हैं।",
-    "2. उन्नत प्रौद्योगिकी का लाभ - ये उत्पादन की उन्नत तकनीकों की पहुँच को संभव कराती है जिससे इनकी कार्यकुशलता में वृद्धि होती है, लागत में कमी आती है एवं उत्पाद की गुणवत्ता में सुधार होता है।",
-    "3. नए बाजारों एवं वितरण तंत्रों तक पहुँच - एक विदेशी कम्पनी को किसी अन्य भारतीय कम्पनी के साथ संयुक्त उपक्रम लगाने पर विस्तृत भारतीय बाजार में पहुँच बनाने का मौका मिलता है। साथ ही वह स्थानीय फर्म को उन्नत तकनीक एवं बड़े पैमाने की बचते व लाभ भी उपलब्ध कराता है।",
-    "4. नवीनता - विदेशी साझेदारों के पाए नए उत्पाद तथा सेवाओं को विकसित करने के विचार एवं तकनीक उपलब्ध होती है। इनके कारण बाजार में नई-नई वस्तुएं एवं उनके नए उपयोग आ पाते हैं",
-    "5. उत्पादन लागत में कमी - कचचा माल एवं श्रम विकासशील देशों में अपेक्षाकृत सस्ती दरों पर उपलब्ध होते हैं। इसलिए यदि एक साझेदार विकासशील देश से ही तो उत्पादन लागत में कमी संभव हो जाती है।",
-    "6. ब्रांड छवि - इसके निर्माण से एक पक्ष को दूसरे पक्ष की पहले से स्थापित ब्रांड छवि का फायदा मिलता है जिससे बड़ी मात्रा में निवेश की बचत होती है। ऐसी ब्रांड के नए उत्पादों को आसानी से बाजार में उतारा जा सकता है।",
-    "7. जोखिमों का बंटवारा - नई परियोजना में निहित जोखिम, संयुक्त उपक्रम के साझेदारों के बीच बँट जाता है तथा इससे छोटी फर्म की प्रतियोगिता शक्ति भी बढ़ जाती है।"
+    "1. Increase in Resources and Capacity - By combining the resources and capabilities of two or more businesses, they grow and expand more rapidly and efficiently.",
+    "2. Advantage of Advanced Technology - It enables access to advanced production techniques, which increases their efficiency, reduces costs, and improves product quality.",
+    "3. Access to New Markets and Distribution Networks - When a foreign company forms a joint venture with an Indian company, it gets an opportunity to access the vast Indian market. At the same time, it also provides the local firm with advanced technology and the benefits of economies of scale.",
+    "4. Innovation - Foreign partners possess ideas and technology to develop new products and services. Because of them, new products and new uses for them are introduced into the market.",
+    "5. Reduction in Cost of Production - Raw materials and labour are available at relatively cheaper rates in developing countries. Therefore, if one partner is from a developing country, reduction in production cost becomes possible.",
+    "6. Brand Image - Through its formation, one party benefits from the already established brand image of the other party, saving a large amount of investment. New products of such a brand can easily be launched in the market.",
+    "7. Sharing of Risks - The risk involved in a new project is shared among the partners of the joint venture, and this also increases the competitive strength of the smaller firm."
    ]
   },
   {
    "type": "text",
-   "text": "सार्वजनिक निजी साझेदारी (पीपीपी) सार्वजनिक निजी साझेदारी से अभिप्राय उन परियोजना अथवा सेवा से है जिसका वित्तीय पोषण एवं संचालन सार्वजनिक एवं निजी उपक्रमों की साझेदारी द्वारा हो रहा है। पीपीपी सार्वजनिक एवं निजी क्षेत्र के मध्य एक दीर्घकालीन साझेदारी है। निम्नलिखित क्षेत्रों में"
+   "text": "Public-Private Partnership (PPP) - Public-Private Partnership refers to a project or service that is funded and operated through a partnership of public and private enterprises. PPP is a long-term partnership between the public and private sectors. In the following areas,"
   },
   {
    "type": "heading",
-   "text": "पीपीपी का प्रयोग हो रहा है",
+   "text": "PPP is being used:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. यातायात (सड़क, रेलवे एवं टोल पुल)",
-    "2. स्वास्थ्य (अस्पताल)",
-    "3. जल (एकत्रण, सफाई व वितरण)",
-    "4. शिक्षा (स्कूल, महाविद्यालय व विश्वविद्यालय) पीपीपी की विशेषताएँ",
-    "1. सार्वजनिक एवं निजी क्षेत्र के मध्य साझेदारी सम्भव बनाती है।",
-    "2. पीपीपी का संबंध उच्च प्राथमिकता वाली परियोजनाओं से है।",
-    "3. पीपीपी सरकार को उसकी बजटीय व उधर लेने की सीमाओं से मुक्त करते हैं।",
-    "4. इनका प्रयोग सार्वजनिक लाभ वाली परियोजनाओं में होता है।"
+    "1. Transport (roads, railways, and toll bridges)",
+    "2. Health (hospitals)",
+    "3. Water (collection, treatment, and distribution)",
+    "4. Education (schools, colleges, and universities). Features of PPP:",
+    "1. Facilitates partnership between the public and private sectors.",
+    "2. PPP pertains to high-priority projects.",
+    "3. PPPs free the government from its budgetary and borrowing constraints.",
+    "4. They are used in projects of public benefit,"
    ]
   },
   {
    "type": "text",
-   "text": "जैसे- दिल्ली मेट्रो रेलवे निगम।"
+   "text": "such as the Delhi Metro Rail Corporation."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "5. पूंजी सघन एवं भारी उद्योग जैसी बड़ी परियोजनाओं के लिए उपयुक्त।",
-    "6. आगम बंटवारा - सार्वजनिक एवं निजी उपक्रमों के मध्य तयशुदा अनुपात में आगम को बीटा जाता है।"
+    "5. Suitable for large projects such as capital-intensive and heavy industries.",
+    "6. Revenue Sharing - Revenue is shared between the public and private enterprises in a pre-determined ratio."
    ]
   },
   {
@@ -356,19 +356,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "लक्षण"
+     "label": "Character"
     },
     {
      "icon": "ic_2",
-     "label": "वैद्यानिक निगम व"
+     "label": "Statutory Corporation and"
     },
     {
      "icon": "ic_3",
-     "label": "पीपीपी का प्रयोग"
+     "label": "Use of PPP"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

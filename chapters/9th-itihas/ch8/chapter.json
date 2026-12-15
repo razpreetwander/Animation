@@ -1,47 +1,47 @@
 {
- "title": "पाठ 8. पहनावे का समाजिक इतिहास",
- "subtitle": "BHARAT AUR SAMKALIN VISHVA I · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 8. Clothing: A Social History",
+ "subtitle": "INDIA AND THE CONTEMPORARY WORLD I (HISTORY) · GRADE 9 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. अठारहवीं शताब्दी में पोशाक शैलियों और सामग्री में आए बदलावों के क्या कारण थे?"
+   "text": "Q1. Explain the reasons for the changes in clothing patterns and materials in the eighteenth century."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 8. पहनावे का समाजिक इतिहास",
+   "caption": "Chapter 8. Clothing: A Social History",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q2. फ्रांस के सम्प्चुअरी कानून क्या थे?"
+   "text": "Q2. What were the sumptuary laws in France?"
   },
   {
    "type": "text",
-   "text": "Q3. यूरोपीय पोशाक संहिता और भारतीय पोशाक संहिता के बीच कोई दो फर्क बताइए।"
+   "text": "Q3. Suggest any two differences between European dress codes and Indian dress codes."
   },
   {
    "type": "text",
-   "text": "Q4. 1805 में अंग्रेज अफसर बेंजमिन हाइन ने बंगलोर मैं बनने वाली चीजों की एक सूची बनाई थी, जिसमें निम्नलिखित उत्पाद भी शामिल थेः अलग-अलग किस्म और नाम वाले शनाना कपड़े। मोटी छींट मखमल रेशमी कपड़े बताइए कि बीसवीं सदी के प्रारंक्षिक दशकों में इनमें से कौन-कौन से किस्म के कपड़े प्रयोग से बाहर चले गए होंगे, और क्यों?"
+   "text": "Q4. In 1805, a British official, Benjamin Heyne, listed the manufactures of Bangalore which included the following: Women's cloth of different musters and names, Coarse chintz, Muslin, Silk cloths. Of this list, which kind of cloth would have definitely fallen out of use in the early 1900s and why?"
   },
   {
    "type": "text",
-   "text": "Q5. उननीसवीं सदी के भारत में औरतें परंपरागत कपड़े क्यों पहनती रहीं जबकि पुरुष पश्चिमी कपड़े पहनने लगे थे? इससे समाज में औरतों की स्थिति के बारे में क्या पता चलता है?"
+   "text": "Q5. Suggest reasons why women in nineteenth-century India were obliged to continue wearing traditional Indian dress even when men switched over to the more convenient Western clothing. What does this show about the position of women in society?"
   },
   {
    "type": "text",
-   "text": "Q6. विंस्टन चर्चिल ने कहा था कि महात्मा गाँधी राजद्रोही मिडिल टेम्पल वकील”’ से ज्यादा कुछ नहीं हैं और ' 'अर्धनंगे फकीर का दिखावा”’ कर रहे हैं। चर्चिल ने यह वक्तव्य क्यों दिया और इससे महात्मा गाँधी की पोशाक की प्रतीकात्मक शक्ति के बारे में क्या पता चलता है?"
+   "text": "Q6. Winston Churchill described Mahatma Gandhi as a 'seditious Middle Temple lawyer' now 'posing as a half-naked fakir'. What provoked such a comment and what does it tell you about the symbolic strength of Mahatma Gandhi's dress?"
   },
   {
    "type": "text",
-   "text": "Q7. समूचे राष्ट्र को खादी पहनाने का गांधीजी सपना भारतीय जनता के केवल कुछ हिस्सों तक ही सीमित क्यों रहा?"
+   "text": "Q7. Why did Mahatma Gandhi's dream of clothing the nation in khadi appeal only to some sections of Indians?"
   },
   {
    "type": "icons",
@@ -49,19 +49,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     }
    ]
   }

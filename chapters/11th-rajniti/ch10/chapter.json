@@ -1,84 +1,84 @@
 {
- "title": "पाठ - 10 विकास",
- "subtitle": "RAJNITI SIDDHANT · GRADE 11 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 10 Development",
+ "subtitle": "POLITICAL THEORY · GRADE 11 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 10 विकास",
+   "caption": "Chapter - 10 Development",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उन्नति, प्रगति, कल्याण और बेहतर जीवन की अभिलाषा - विकास है। विकास की दृष्टि से विश्व को तीन श्रेणियों में विभाजित किया गया है। विकसित देश, विकाशसील देश अल्पविकसित देश। वर्तमान भौतिकवादी युग में व्यक्ति था समाज के विकास का अर्थ आर्थिक विकास से लिया जाता है। विश्व के सभी देश विकास के लिए प्रयासरत है। न्यूनतम आवश्यकताओं की पूर्ति, गरीबी व बेरोजगारी को दूर करना, लोकतन्त्रीय पद्धति का विकास तथा आत्तमनिर्भरता आदि विकसित एवं विकासशील देशों के मुख्य उद्देश्य है।"
+   "text": "Advancement, progress, well-being, and the aspiration for a better life constitute development. From the perspective of development, the world has been divided into three categories: developed countries, developing countries, and underdeveloped countries. In the present materialistic era, the development of an individual or society is taken to mean economic development. All countries of the world are striving for development. Fulfilling minimum needs, removing poverty and unemployment, developing a democratic system, and achieving self-reliance are the main objectives of developed and developing countries."
   },
   {
    "type": "text",
-   "text": "विकास के जिस मॉडल का अनुकरण आज विश्व कर रहा है वह ऊर्जा के अधिक अधिक उपयोग पर निर्भर है। इस मॉडल के कारण समाज और पर्यावरण को उसकी भारी कीमत चुकानी पड़ रही है। आगामी पीढियों को एक संसाधन रहित पृथ्वी और ढेर सारी समस्याओं का सामना करना पड़ सकता है। विकास केवल आर्थिक उन्नति हेतु ही नहीं माना जा सकता। अब विकास को मापने के वैकल्पिक तरीके खोजे जा सकता। अब विकास को मापने के वैकल्पिक तरीके खोजे जा रहे हैं।"
+   "text": "The model of development that the world is following today depends on the excessive use of energy. Due to this model, society and the environment are paying a heavy price. Future generations may have to face a resource-depleted Earth and numerous problems. Development cannot be measured solely in terms of economic progress. Now, alternative ways of measuring development are being explored."
   },
   {
    "type": "text",
-   "text": "इसी तरह का एक प्रयास ‘मानव विकास प्रतिवेदन” है जिसे संयुक्त राष्ट्र विकास कार्यक्रम म वार्षिक तौर पर प्रकाशित करता है। प्राकृतिक संसाधनों को संरक्षित करने के प्रयास किए जाने चाहिए। हमें अपने जीवन शैली को बदलकर उन साधनों का कम से कम प्रयोग करना चाहिए जिनका नवीनीकरण नहीं हो सकता। विकास का लक्ष्य बेहतर व सुखद जीवन की कामना है। अतः हमें वर्तमान जरूरतों का नही, दीर्घकालीन हितों का भी ध्यान रखना चाहिए।"
+   "text": "One such effort is the 'Human Development Report', which the United Nations Development Programme publishes annually. Efforts should be made to conserve natural resources. We should change our lifestyle and make minimal use of resources that cannot be renewed. The goal of development is the desire for a better and happier life; therefore, we must take care not only of present needs but also of long-term interests."
   },
   {
    "type": "heading",
-   "text": "विकास से अभिप्राय",
+   "text": "Meaning of Development",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "संकुचित रूप में इसका प्रयोग आर्थिक विकास की दर में वृद्धि और समाज का आधुनिकीरण के संदर्भ में किया जाता है। व्यापकतम अर्थ में उन्नति, प्रगति, कल्याण और बेहतर जीवन की अभिलाषा के विचारों का वाहक है। इसमे आर्थिक उन्नति के साथ-साथ जीवन की गुणवत्ता में वृद्धि को भी शामिल किया जाता है सतत विकास की अवधारण के तहत आगामी पीढ़ियों की आवश्यकताओं व को पूरा करने से है। विकास की दृष्टि से विश्व को तीन श्रेणियों-विकसित देश, विकासशील देश व अल्प विकसित देश |"
+   "text": "In a narrow sense, it is used in the context of increasing the rate of economic growth and modernising society. In a broader sense, it conveys the ideas of improvement, progress, well-being, and an aspiration for a better life. Along with economic progress, it also includes an improvement in the quality of life. Under the concept of sustainable development, it refers to meeting the needs of the present without compromising the ability of future generations to meet their needs. From the perspective of development, the world is divided into three categories: developed countries, developing countries, and underdeveloped countries."
   },
   {
    "type": "heading",
-   "text": "विकास का प्रचलित मॉडल",
+   "text": "The Prevailing Model of Development",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अविकसित या विकासशील देशों ने पश्चिमी यूरोप के अमीर देशों और अमेरिका से तुलना करने के लिए औद्योगीकरण, कृषि और शिक्षा के आधुनीकीकरण एवं विस्तार के जरिए तेज आर्थिक उन्नति का लक्ष्य निर्धारित किया और यह सिर्फ राज्य सत्ता के माध्यम से ही संभव है।"
+   "text": "In order to catch up with the rich countries of Western Europe and the United States, underdeveloped or developing countries set the goal of rapid economic progress through industrialisation and the modernisation and expansion of agriculture and education, believing that this was possible only through state authority."
   },
   {
    "type": "text",
-   "text": "अनेक विकासशील देशों ने विकसित देशों की मदद से अनेक महत्वकांक्षी योजनाओं का सूत्रपात किया। विभिन्न हिस्सों में इस्पात संयंत्रों की स्थापना, खनन, उर्वरक उत्पादन और कृषि तकनीकों में सुधार जैसी अनेक वृहत परियोजनाओं के माध्यम से देश की संपदा में बढ़ोतरी करना व आर्थिक विकास की प्रक्रिया को तेज करना | इस मॉडल से विकास के लिए ऊर्जा का अधिकाधिक उपयोग होता है जिससे इसकी कीमत समाज और पर्यावरण दोनों को चुकानी पड़ती है।"
+   "text": "Many developing countries, with the assistance of developed countries, launched several ambitious schemes. The aim was to increase national wealth and accelerate the pace of economic development through mega-projects such as setting up steel plants in different parts of the country, mining, fertiliser production, and improving agricultural techniques. This model involves extensive use of energy for development, for which both society and the environment have to pay the price."
   },
   {
    "type": "text",
-   "text": "विकास मॉडल की आलोचना- विकासशील देशों के लिए इसमे वित्तीय लागत बहुत अधिक रही जिससे वह दीर्घकालीन कर्ज से दब गए। बांधों के निर्माण, औद्योगिक गातिविधियों और खनन कार्यों की वजह से बड़ी संख्या में लोगों का उनके घरों और क्षेत्रों से विस्थापन हुआ। विस्थापन से परंपरागत कौशल नष्ट हो गए। उनकी संस्कृति का भी विनाश हुआ क्योंकि विस्थापन से दरिद्रता के साथ- साथ लोगों की सामुदायिक जीवन पद्धति खो जाती है। विशाल जयंती भू-भाग बड़े बांधों के कारण डूब जाते है जिससे परिस्थिति का संतुलन बिगड़ता है।"
+   "text": "Criticism of the development model: The financial cost of this model was very high for developing countries, putting them under long-term debt. Due to the construction of dams, industrial activities, and mining operations, a large number of people were displaced from their homes and regions. Displacement destroyed traditional skills. Their culture was also ruined because displacement brings impoverishment along with the loss of people's community way of life. Vast tracts of forest land are submerged due to large dams, which disturbs the ecological balance."
   },
   {
    "type": "text",
-   "text": "उर्ज के उत्तरोतर बढ़ते उपयोग से पर्यावरण को नुकसान होता है क्योंकि इससे ग्रीन हाग्स गैसों का उत्सर्जन होता है। वायुमण्डल में गीन हाऊस गैसों के उत्सर्जन की वजह से आर्कटिक और अंटार्कटिक ध्रवों पर बर्फ पिघल रही है। परिणामस्वरूप बांग्लादेश एवं मालदीव जैसे निम्न भूमि वाले हुए क्षेत्र आ सकते है। विकास का फायदा विकासशील देशों में निम्नतर वर्ग तक नहीं पहुंचा इस कारण से समाज मे आर्थिक असमानता और बढ़ गई है। सर्वाधिक निर्धन एवं वंचित तबको के जीवन स्तर में सुधार नही आया।"
+   "text": "The ever-increasing use of energy harms the environment because it leads to the emission of greenhouse gases. Due to the emission of greenhouse gases into the atmosphere, ice at the Arctic and Antarctic poles is melting. Consequently, low-lying areas such as Bangladesh and the Maldives could be inundated. The benefits of development did not reach the lowest strata in developing countries, due to which economic inequality in society increased further. There was no improvement in the standard of living of the poorest and most deprived sections."
   },
   {
    "type": "heading",
-   "text": "विकास की वैकल्पिक अवधारण",
+   "text": "Alternative Conceptions of Development",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सहभागिता के आधार पर विकास की रणनीतियों में स्थानीय निर्णयकारी संस्थाओं की भागीदारी सुनिश्चित करना। 'ऊपर से नीचे' की रणनीति को त्यागते हुए विकास की प्राथमिकताओं रणनितियों के चयन व परियोजनाओ के वास्तविक कार्यान्वयन में स्थानीय लोगों के अनुभवों को महत्व देना तथा उनकी भागदारी को बढ़ावा | न्यायपूर्ण और सतत्विकास की अवधारणा को महतव देना। प्राकृतिक संसाधनों को सुरक्षित व संरक्षित रखने के प्रयास किए जाने चाहिए | हमें अपनी जीवन शैली को बदलकर उन साधनों का कम से कम प्रयोग करना चाहिए जिनका नवीनीकरण नहीं हो सकता। विकास की महंगी और पर्यावरण को नुकसान पहुंचाने वाली सोच से दूर होने की कोशिश करता है।"
+   "text": "Ensuring the participation of local decision-making bodies in development strategies based on participation. Abandoning the 'top-down' strategy, giving importance to the experiences of local people and promoting their participation in determining development priorities, selecting strategies, and the actual implementation of projects. Giving importance to the concept of equitable and sustainable development. Efforts should be made to protect and conserve natural resources. We should change our lifestyle and minimise the use of non-renewable resources. It seeks to move away from the expensive and environmentally damaging approach to development."
   },
   {
    "type": "heading",
-   "text": "मानव विकास सूचकांक और भारत की स्थिति",
+   "text": "Human Development Index and India's Position",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मानव विकास को मापने का एक तरीका है 'मानव विकास प्रतिवेदन' जिसे संयुक्त राष्ट्र विकास कार्यक्रम म (UNDP) वार्षिक तौर पर प्रकाशित करता है। इस प्रतिवदेन में साक्षरता और शैक्षिक स्तर, आयु संभाविता और मातृ-मृत्यु दर जैसे विभिन्न सामाजिक संकेतकों के आधार पर देशों का दर्जा निर्धारित किया जाता है।"
+   "text": "One way of measuring human development is the 'Human Development Report', which is published annually by the United Nations Development Programme (UNDP). This report ranks countries on the basis of various social indicators such as literacy and educational levels, life expectancy, and maternal mortality rate."
   },
   {
    "type": "icons",
@@ -86,19 +86,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "विकास से अभिप्रा"
+     "label": "Meaning of Development"
     },
     {
      "icon": "ic_4",
-     "label": "विकास का प्रचलित"
+     "label": "The Prevailing Model of Development"
     }
    ]
   }

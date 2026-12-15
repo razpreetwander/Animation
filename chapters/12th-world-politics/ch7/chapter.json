@@ -1,274 +1,274 @@
 {
- "title": "पुनरावृति नोटस",
+ "title": "Revision Notes",
  "subtitle": "CONTEMPORARY WORLD POLITICS · GRADE 12 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ-7 समकालीन विश्व में सुरक्षा",
+   "text": "Chapter-7 Security in the Contemporary World",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु-"
+   "text": "Points to Remember:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति नोटस",
+   "caption": "Revision Notes",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. समकालीन विश्व माना जाता है सुरक्षा- - शांति को खतरे से मुक्ति या खतरे से रक्षा। - किसी समाज व राष्ट्र के आधारभूत केन्द्रीय मूल्यों की ऐसे किसी भी खतरे से रक्षा करना जो उन्हें नष्ट या विकृत करने वाला हो। केन्द्रीय मूल्य = सम्प्रभुता + स्वतंत्रता + क्षेत्रीय अखण्डता।"
+    "1. Contemporary World Security - Freedom from threats to peace or defense against threats. - Protecting the fundamental core values of a society and nation from any threat that would destroy or distort them. Core values = Sovereignty + Independence + Territorial integrity."
    ]
   },
   {
    "type": "text",
-   "text": "सुरक्षा के प्रकार-"
+   "text": "Types of Security:"
   },
   {
    "type": "def",
-   "term": "परम्परागत सुरक्षा",
-   "text": "किसी राष्ट्र की स्वतंत्रता को हानि पहुंचाने वाले खतरे से मुक्ति।",
+   "term": "Traditional Security",
+   "text": "Freedom from threats endangering a nation's independence.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(A) बाह्य सुरक्षा:- दूसरे देश द्वारा किये जाने वाला आक्रमण तथा युद्ध बुनियादी स्तर पर किसी सरकार के पास युद्ध की स्थिति में तीन विकल्प होते हैं।",
-    "1. आत्मसमर्पण करना",
-    "2. अपरोध:- सुरक्षा नीति का संबंध युद्ध की आशंका को रोकना है।",
-    "3. रक्षा:- युद्ध को सीमित रखने अथवा उसको समाप्त करने से होता है |"
+    "(A) External Security: Attack and war by another country. Fundamentally, a government has three choices in the event of war:",
+    "1. Surrender",
+    "2. Deterrence: Security policy related to preventing the outbreak of war.",
+    "3. Defense: Limiting or ending war."
    ]
   },
   {
    "type": "heading",
-   "text": "परम्परागत सुरक्षा के उपाय",
+   "text": "Measures of Traditional Security",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उपाय नाम कार्य"
+   "text": "Measure, Name, Function:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. शसितुलन पड़ोसी देश के बराबर या अधिक सैन्य क्षमता का विकास",
-    "2. सैय गठबंधन अनेक देशों द्वारा सैन्य समझौते करके गठबंधन बनाना।",
-    "3. देशों द्वारा अस्त्र-शस्त्रों के भण्डार में कटौती |",
-    "4. युद्ध का प्रयोग आत्म रक्षा या दूसरों को जनसंहार से बचाना।",
-    "5. विवास बहाली देशों में एक दूसरे के प्रति विश्वास की भावना का विकास।",
-    "(B) आन्तरिक सुरक्षा:- जब देश की शासन व्यवस्था कमजोर हो तो वहां गृहयुद्ध, आन्तरिक कलह उत्पन्न होते हैं और पड़ोसी शत्रु इसका लाभ उठाकर आक्रमण कर देते हैं।"
+    "1. Balance of Power - Development of military capability equal to or greater than a neighboring country.",
+    "2. Military Alliances - Forming alliances through military agreements among multiple countries.",
+    "3. Reduction in stockpiles of arms and weapons by countries.",
+    "4. Use of war for self-defense or saving others from genocide.",
+    "5. Confidence Building - Development of mutual trust among countries.",
+    "(B) Internal Security: When a country's governance system is weak, civil wars and internal strife arise, and enemy neighbors take advantage to attack."
    ]
   },
   {
    "type": "text",
-   "text": "द्वितीय विश्व युद्ध के बाद आन्तरिक सुरक्षा का महत्व कम होना व बाहरी खतरे की आशंका होना:-"
+   "text": "After the Second World War, decrease in the importance of internal security and anticipation of external threats:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. पश्चिमी देशों द्वारा अपनी सीमा के अन्दर एकीकृत और शांति सम्पन्न होना।",
-    "2. पश्चिमी देशों के सामने अपनी सीमा के भीतर बसे समुदायों अथवा वर्गों से कोई गंभीर खतरा नही था।"
+    "1. Western countries integrated and prosperous within their borders.",
+    "2. Western countries faced no serious threat from communities or classes residing within their borders."
    ]
   },
   {
    "type": "heading",
-   "text": "बाहरी खतरे की आशंका",
+   "text": "Expectation of External Threats:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. अमेरिका व सोवियत संघ को अपने ऊपर एक दूसरे से सैन्य हमले का डर था।",
-    "2. यूरोपीय देशों को अपने उपनिवेशों में वहां की जनता से युद्ध की चिंता सता रही थी ये लोग आजादी चाहते थे। जैसे फ्रांस को वियतनाम व ब्रिटेन को केन्या से जूझना पड़ा।"
+    "1. America and the Soviet Union feared military attack from each other.",
+    "2. European countries worried about wars with the populations in their colonies who wanted independence, e.g., France had to struggle in Vietnam and Britain in Kenya."
    ]
   },
   {
    "type": "text",
-   "text": "एशिया और अफ्रीका के नव स्वतंत्र देशों के सम्मुख सुरक्षा की चुनौतियां"
+   "text": "Security challenges faced by newly independent countries of Asia and Africa:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. अपने पड़ौसी देश से सैन्य हमले की आंशका। सीमा रेखा, भूक्षेत्र तथा आबादी पर नियन्त्रण को लेकर।",
-    "2. अंदरूणी सैन्य संघर्ष:- अलगाववादी आन्दोलनों से खतरा जो अलग राष्ट्र बनाना चाहते थे।"
+    "1. Threat of military attack from neighboring countries over border lines, territory, and control over population.",
+    "2. Internal military conflicts: Threat from separatist movements wanting to form separate nations."
    ]
   },
   {
    "type": "heading",
-   "text": "निशस्त्रीकरण संधियां",
+   "text": "Disarmament Treaties",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. जैविक हथियार सन्धि (BWC) - 1972 में 155 देशों ने जैविक हथियार उत्पादन पर रोक",
-    "2. रसायनिक हथियार सन्धि (CWC) - 1992 में 181 देशों ने रसायनिक हथियार रोक",
-    "3. एंटीबैलेस्टिक मिसाइल सन्धि (ABM) - प्रक्षेपास्त्रों के भण्डार में कमी करना",
-    "4. सामरिक अस्त्र न्यूनीकरण सन्धि (START) - घातक हथियारों की संख्या में कमी",
-    "5. सामरिक अस्त्र परिसीमन सन्धि (SALT) - 1992, घातक हथियार परिसीमन",
-    "6. परमाणु अप्रसार सन्धि (NPT) - 1968 में सन्धि, 1967 के बाद परमाणु हथियारों का निर्माण नहीं।"
+    "1. Biological Weapons Convention (BWC) - 1972, 155 countries banned biological weapons production.",
+    "2. Chemical Weapons Convention (CWC) - 1992, 181 countries banned chemical weapons.",
+    "3. Anti-Ballistic Missile Treaty (ABM) - Reducing stockpiles of missiles.",
+    "4. Strategic Arms Reduction Treaty (START) - Reduction in the number of deadly weapons.",
+    "5. Strategic Arms Limitation Talks (SALT) - 1992, limitation of deadly weapons.",
+    "6. Nuclear Non-Proliferation Treaty (NPT) - Treaty in 1968, no manufacturing of nuclear weapons after 1967."
    ]
   },
   {
    "type": "text",
-   "text": "गैर परम्परागत सुरक्षा-"
+   "text": "Non-Traditional Security:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. मानव सुरक्षा:- सुरक्षित राज्य का अर्थ जनता का सुरक्षित होना नहीं है। युद्ध मानवाधिकार उल्लंघन, जनसंहार व आतंकवाद से अधिक लोग अकाल महामारी व आपदा से मरते हैं अर्थात अभाव तथा भय से मुक्ति।2. वैश्विक सुरक्षा:- जिन खतरों का सामना कोई देश अकेले नहीं कर सकता। यह वैश्विक प्रकृति की समस्या है इनके समाधन के लिए वैश्विक सहयोग आवश्यक है।"
+    "1. Human Security: A secure state does not mean secure people. More people die from famine, epidemics, and disasters than from war, human rights violations, massacres, and terrorism; i.e., freedom from want and fear. 2. Global Security: Threats that no country can face alone. These are global problems, and global cooperation is essential to solve them."
    ]
   },
   {
    "type": "text",
-   "text": "खतरे या भय के नवीन स्रोत: -"
+   "text": "New Sources of Threats or Fear:"
   },
   {
    "type": "heading",
-   "text": "(A) मानवता की सुरक्षा के खतरे",
+   "text": "(A) Threats to Human Security",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. आतंकवाद",
-    "2. विश्वव्यापी निर्धनता",
-    "3. असमानता",
-    "4. शरणार्थियों की जीवन बाधायें"
+    "1. Terrorism",
+    "2. Global poverty",
+    "3. Inequality",
+    "4. Livelihood hardships of refugees"
    ]
   },
   {
    "type": "heading",
-   "text": "(B) विश्व सुरक्षा के खतरे",
+   "text": "(B) Threats to World Security",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. महामारियां",
-    "2. पर्यावरण प्रदूषण",
-    "3. प्राकृतिक आपदायें",
-    "4. वैश्विक ताप वृद्धि",
-    "5. जनसंख्या वृद्धि",
-    "6. एड्स और बर्ड फलू"
+    "1. Pandemics",
+    "2. Environmental pollution",
+    "3. Natural disasters",
+    "4. Global warming",
+    "5. Population growth",
+    "6. AIDS and bird flu"
    ]
   },
   {
    "type": "heading",
-   "text": "मानवाधिकार विषयक चर्चा",
+   "text": "Discussion on Human Rights",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. राजनीतिक अधिकार जैसे अभिव्यक्ति व सभा करने की आजादी",
-    "2. आर्थिक और सामाजिक अधिकार",
-    "3. उपनिवेशकृत जनता तथा जातीय और मूलवासी अल्पसंख्यक के अधिकार इन वर्गीकरण को लेकर व्यापक सहमति है लेकिन किसे सार्वभौम मानवाधिकार की संज्ञा दी जाए इस पर सहमति नहीं है।"
+    "1. Political rights such as freedom of speech and assembly",
+    "2. Economic and social rights",
+    "3. Rights of colonized people and ethnic and indigenous minorities. There is broad agreement on this classification, but no agreement on what constitutes universal human rights."
    ]
   },
   {
    "type": "heading",
-   "text": "मानवाधिकार की सुरक्षा",
+   "text": "Protection of Human Rights",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "संयुक्त राष्ट्र संघ का घोषणापत्र में अन्तर्राष्ट्रीय बिरादरी को अधिकार देता है कि वह मानवाधिकार की रक्षा के लिए हथियार उठाये। संयुक्त राष्ट्र संघ मानवाधिकार उल्लंघन के किस मामले में कारवाई करेगा और किसमें नहीं।"
+   "text": "The UN Charter gives the international community the right to take up arms for the protection of human rights. In which cases of human rights violations the UN will take action and in which it will not remains debated."
   },
   {
    "type": "heading",
-   "text": "भारत की सुरक्षा रणनीतियां",
+   "text": "India's Security Strategies",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. अपनी सैन्य क्षमता बढ़ाना",
-    "2. अन्तर्राष्ट्रीय संस्थानों की मजबूती में सहयोग करना।",
-    "3. आंतरिक सुरक्षा व्यवस्था बढ़ाना",
-    "4. सामाजिक असमानता दूर करना",
-    "5. आर्थिक असमानता कम करना",
-    "6. सहयोग मूलक सुरक्षा नीति",
-    "7. सैन्य गुटबन्दी से अलग"
+    "1. Enhancing military capability",
+    "2. Cooperating in strengthening international institutions",
+    "3. Strengthening internal security arrangements",
+    "4. Removing social inequality",
+    "5. Reducing economic inequality",
+    "6. Cooperative security policy",
+    "7. Non-alignment with military blocs"
    ]
   },
   {
    "type": "heading",
-   "text": "सुरक्षा के लिए सहयोग",
+   "text": "Cooperation for Security",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. शक्ति संतुलन व गठबन्धन की स्थापना - सहयोग से",
-    "2. नवीन खतरे, आपदा से सुरक्षा, सेना नहीं - सहयोग से",
-    "3. आतंकवाद से सुरक्षा, सेना नहीं - सहयोग से",
-    "4. गरीबी, अशिक्षा, कुपोषण समाप्ति में अमीर देशों का - सहयोग",
-    "5. महामारियों को व बीमारियों को फैलने से रोकना - सहयोग द्वारा",
-    "6. सरकार यदि मानवाधिकारों का हनन करे तो मुक्ति के लिए जरूरी है अन्तर्राष्ट्रीय समाज का – सहयोग | -द्वितीय विश्व युद्ध के बाद का काल अर्थात्‌ 1945 के बाद का समय |",
-    "2. सुरक्षा का अर्थ है-खतरे से आजादी।",
-    "3. वर्तमान समय में मानव की सुरक्षा खतरे में है, चाहे वह युद्ध के कारण हो, चाहे आतंकवाद के कारण।",
-    "4. सुरक्षा की पारंपरिक अवधारण में दो प्रकार की सुरक्षा है-बाहरी सुरक्षा, आंतरिक सुरक्षा।",
-    "5. सुरक्षा की पारंपरिक अवधारणा के अनुसार सैन्य खतरे को किसी देश के लिए सबसे ज्यादा खतरनाक माना जाता है।",
-    "6. शक्ति संतुलन-शक्ति संतुलन में दो देशों या समूहों के पास बराबर शक्ति होती है, जिससे वे एक दूसरे पर आक्रमण करने से कतराते हैं, क्योंकि युद्ध का अर्थ ही है- विनाश, तबाही।",
-    "7. द्वितीय विश्व युद्ध के बाद शक्ति संतुलन बनाए रखने का र्य अमरीका तथा सोवियत संघ ने किया।",
-    "8. अमरीका पर आतंकवादी हमला-11 सितंबर, 2001 को औसामा बिन लादेन के नेतृत्व में अल-कायदा समूह ने संयुक्त राज्य अमरीका पर आतंकवादी हमला किया।",
-    "9. द्वितीय विश्व युद्ध के बाद दो विरोधी गुट विश्व में विद्यमान थे। वे हैं-पूँजीवादी गुट व साम्यवादी गुट।",
-    "10. 1945 के बाद सभी उपनिवेशों ने स्वतंत्रता के लिए संघर्ष आरंभ कर दिया।",
-    "11. 1950 में फ्रांस को वियतनाम में और 1950-1960 में ब्रिटेन को केनया में जूझना पड़ा।",
-    "12. उपनिवेशों ने स्वतंत्र होना आरंभ कर दिया-1940 के दशक के उत्तरा्ध में।",
-    "13. द्वितीय विश्व के बाद युद्धों के लिए जिम्मेदार रहा है-शीतयुद्ध।",
-    "14. नव स्वतंत्र देशों के सामने सबसे बड़ी चुनौती है-सुरक्षा।",
-    "15. युद्ध की स्थिति में सरकार के समक्ष तीन विकल्प होते हैं-आत्मसमर्पण, बिना युद्ध के दूसरे पक्ष की बात मान लेना, युद्ध की स्थिति में अपनी रक्षा करना और हमलावर कों पराजित कर देना।",
-    "16. परंपरागत सुरक्षा नीति के तत्त्व हैं-राष्ट्रीय सुरक्षा, शक्ति-संतुलन, गठबंधन, अपरोध।",
-    "17. केन्द्रीय मूल्य हैं- संप्रभुत्ता, स्वतंत्रता, क्षेत्रीय अखंडता |",
-    "18. पारंपरिक धारणा के अनुसार आंतरिक सुरक्षा-देश के भीतर रक्तपात, गृहयुद्ध, हिंसा की समाप्त करना तथा शांति तथा कानून के"
+    "1. Balance of power and establishment of alliances - through cooperation",
+    "2. New threats, disaster protection, not military - through cooperation",
+    "3. Protection from terrorism, not military - through cooperation",
+    "4. Cooperation of rich countries in ending poverty, illiteracy, malnutrition",
+    "5. Preventing epidemics and diseases from spreading - through cooperation",
+    "6. If a government violates human rights, international community cooperation is necessary for liberation. - The post-Second World War period, i.e., the time after 1945.",
+    "2. Security means freedom from danger.",
+    "3. In present times, human security is under threat, whether due to war or terrorism.",
+    "4. In the traditional conception of security, there are two types of security: external security and internal security.",
+    "5. According to the traditional conception of security, military threat is considered most dangerous for a country.",
+    "6. Balance of power - In a balance of power, two countries or groups possess equal power, making them hesitant to attack each other because war means destruction and devastation.",
+    "7. After the Second World War, the task of maintaining the balance of power was performed by America and the Soviet Union.",
+    "8. Terrorist attack on America - On September 11, 2001, the al-Qaeda group led by Osama bin Laden carried out terrorist attacks on the United States of America.",
+    "9. After the Second World War, two opposing blocs existed in the world: the capitalist bloc and the communist bloc.",
+    "10. After 1945, all colonies started struggling for independence.",
+    "11. In the 1950s, France had to struggle in Vietnam and Britain in Kenya in the 1950s-1960s.",
+    "12. Colonies began to attain independence — in the late 1940s.",
+    "13. Responsible for wars after the Second World War — the Cold War.",
+    "14. The biggest challenge before the newly independent countries is — security.",
+    "15. In the event of war, a government has three choices — to surrender, to accept the demands of the other side without war, and to defend itself in the event of war and defeat the aggressor.",
+    "16. The elements of traditional security policy are — national security, balance of power, alliance building, and deterrence.",
+    "17. The core values are — sovereignty, independence, and territorial integrity.",
+    "18. Internal security according to the traditional notion — ending bloodshed, civil war and violence within the country, and maintaining peace and"
    ]
   },
   {
    "type": "text",
-   "text": "शासन को बनाए रखना।"
+   "text": "upholding the rule of law."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "19. एशिया और अफ्रीका के नव स्वतंत्र देशों के समय चुनौतियाँ थी-पड़ोसी देशों के हमले की, आंतरिक संघर्ष की आतंकवादी घुसपैठ की।",
-    "20. गृहयुद्धों की संख्या में वृद्धि हुई हैं-।946 से 1991 के बीच।",
-    "21. न्याय युद्ध-किसी देश द्वारा युद्ध उचित कारणों अर्थात्‌ आत्मरक्षा अथवा दूसरों को नरसंहार से बचाने के लिए किया जाए।",
-    "22. सुरक्षा की अपारंपरिक धारणा को मानवता की सुरक्षा अथवा विश्व रक्षा कहा जाता है।",
-    "23. खतरों की सूची में केवल विदेशी युद्ध या सैन्य खतरा ही शामिल नहीं हैं, बल्कि इसमें-युद्ध, जन-संहार और आतंकवाद के साथ- साथ अकाल, महामारी और प्राकृतिक आपदा भी शामिल हैं।",
-    "24. विश्वव्यापी खतरों में शामिल हैं-वैश्विक तापवृद्धि, अंतर्राष्ट्रीय आतंकवाद तथा एड्स और बर्ड फ्लू आदि।",
-    "25. ग्लोबल वार्मिंग (वैश्विक तापवृद्धि) से प्रभावित राष्ट्रों में शामिल हैं-बांग्लादेश, कमोवेश थाइलैंड।",
-    "26. विभिन्न देशों में अप्रवास, व्यवसाय, पर्यटन और सैन्य अभियानों से बीमारियाँ तेजी से फैल रही हैं, जिसमें शामिल हैं-पाए- एड्स, बर्ड फ्लू और सार्स।",
-    "27. मानवाधिकार को तीन कोटियों में रखा गया है-अभिव्यक्ति और सभा करने की आजादी, आर्थिक और सामाजिक अधिकार, उपनिवेशीकृत जनता और मूलवासी अल्पसंख्यकों के अधिकार।",
-    "28. विश्व की 50 प्रतिशत आबादी है-चीन, भारत, पाकिस्तान, नाइजीरिया, बांग्लादेश और इंडोनेशिया में।",
-    "29. कुछ नई बीमारियाँ विश्व के सामने उभर कर आई हैं- एबोला वायरस, हैंटावायरस और हेपेटाईटिस-सी आदि।",
-    "30. सहयोग मूलक सुरक्षा की अवधारण अपारम्परिक खतरों से निपटने के लिए सैन्य संघर्ष के बजाए अंतर्राष्ट्रीय सहयोग से रणनीतियाँ तैयार करने पर बल देती हैं। यद्यपि अंतिम उपाय के रीप में बल प्रयोग किया जा सकता है।",
-    "31. सहयोग मूलक सुरक्षा में विभिन्न देशों के अतिरिक्त अंतर्राष्ट्रीय संगठन (संयुक्त राष्ट्र संघ, विश्व बैंक आदि), स्वयंसेवी संगठन"
+    "19. The challenges faced by the newly independent countries of Asia and Africa were — military attack by neighbouring countries, internal conflicts, and terrorist infiltration.",
+    "20. The number of civil wars increased — between 1946 and 1991.",
+    "21. Just war — war fought by a country for just reasons, namely self-defence or to protect others from genocide.",
+    "22. The non-traditional notion of security is called human security or global security.",
+    "23. The list of threats does not include only foreign war or military threats, but also includes — along with war, genocide and terrorism — famine, epidemics and natural disasters.",
+    "24. Global threats include — global warming, international terrorism, and AIDS and bird flu, etc.",
+    "25. Countries affected by global warming include — Bangladesh and, to some extent, Thailand.",
+    "26. Diseases are spreading rapidly across different countries due to migration, business, tourism and military operations, which include — AIDS, bird flu and SARS.",
+    "27. Human rights have been classified into three categories — freedom of expression and assembly, economic and social rights, and the rights of colonised people and indigenous minorities.",
+    "28. 50 per cent of the world's population lives in — China, India, Pakistan, Nigeria, Bangladesh and Indonesia.",
+    "29. Some new diseases have emerged before the world — Ebola virus, hantavirus and hepatitis C, etc.",
+    "30. The concept of cooperative security emphasises formulating strategies through international cooperation rather than military conflict to deal with non-traditional threats, although force may be used as a last resort.",
+    "31. Apart from various countries, cooperative security may involve international organisations (United Nations, World Bank, etc.), non-governmental organisations"
    ]
   },
   {
    "type": "text",
-   "text": "(रेडक्रास, एमनेस्टी इंटरनेशल आदि), व्यावसायिक संगठन व प्रसिद्ध हस्तियाँ (जैसे नेल्सन मंडेला, मदर टेरेसा आदि) शामिल हो सकती है।"
+   "text": "(Red Cross, Amnesty International, etc.), business organisations and prominent personalities (such as Nelson Mandela, Mother Teresa, etc.)."
   },
   {
    "type": "icons",
@@ -276,19 +276,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ-7 समकालीन वि"
+     "label": "Chapter 7: Contemporary World"
     },
     {
      "icon": "ic_2",
-     "label": "परम्परागत सुरक्ष"
+     "label": "Traditional security"
     },
     {
      "icon": "ic_3",
-     "label": "बाहरी खतरे की आश"
+     "label": "Apprehension of external threat"
     },
     {
      "icon": "ic_4",
-     "label": "निशस्त्रीकरण संध"
+     "label": "Disarmament treaty"
     }
    ]
   }

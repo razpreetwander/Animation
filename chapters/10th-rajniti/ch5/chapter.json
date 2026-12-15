@@ -1,184 +1,184 @@
 {
- "title": "पाठ - 5 : जन संघर्ष और आंदोलन",
- "subtitle": "LOKTANTRIK RAJNITI · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 5 : Popular Struggles and Movements",
+ "subtitle": "DEMOCRATIC POLITICS II (CIVICS) · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "नेपाल में लोकतंत्रा की स्थापना"
+   "text": "Establishment of Democracy in Nepal"
   },
   {
    "type": "def",
-   "term": "लोकतंत्र का अर्थ",
-   "text": "लोकतंत्र का अर्थ है एक ऐसा शासन जो लोगों का शासन हो, लोगों के लिए हो और लोगों के द्वारा चुनी गई सरकार का शासन हो।",
+   "term": "Meaning of Democracy",
+   "text": "Democracy means a governance that is the rule of the people, for the people, and by a government elected by the people.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 : जन संघर्ष और आंदोलन",
+   "caption": "Chapter - 5 : Popular Struggles and Movements",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "नेपाल में उठे आंदोलन का उद्देश्य",
-   "text": "नेपाल में 1990 के दशक में लोकतंत्र स्थापित हुआ।राजा को औपचारिक रूप से इस राज्य का प्रधान बना रहा परन्तु वास्तविक सत्ता का प्रयोग लोगों द्वारा चुने गए प्रतिनिधि करते थे नेपाल के राजा वीरेंद्र ने देश का संवैधानिक नेता बनना स्वीकार कर लिया था। परन्तु एक रहस्यमय कटने के बाद जब वहां के राजा वीरेंद्र की हत्या हो गई तो नेपाल में एक राजनीतिक संकट पैदा हो गया नया शासक राजा ज्ञानेन्द्र लोकतान्त्रिक शासन को स्वीकार करने को तैयार नहीं था इसलिए फरवरी दो हजार पांच एसपी को उसने तत्कालीन प्रधानमंत्री को अपदस्थ करके जनता द्वारा निर्वाचित सरकार को भंग कर दिया। अप्रैल दो हजार छे में नेपाल में एक जन आंदोलन शुरू हो गया है क्योंकि वहां के लोग लोकतंत्र बारी चाहते थे और सत्ता की बागडोर राजा के हाथ से लेकर दोबारा जनता के हाथ में सौंपना चाहते थे।इस आंदोलन ने राजा को अपने उन आदेशों को वापस लेने के लिए बाध्य कर दिया, जिन आदेशों के द्वारा राजा ने लोकतान्त्रिक सरकार को समाप्त कर दिया था",
+   "term": "Objective of the Movement Raised in Nepal",
+   "text": "Democracy was established in Nepal in the 1990s. Although the king formally remained the head of the state, the real power was exercised by popularly elected representatives. King Birendra of Nepal had accepted becoming the constitutional head of the country. However, after a mysterious incident, when King Birendra was assassinated there, a political crisis arose in Nepal. The new ruler, King Gyanendra, was not prepared to accept democratic rule; therefore, in February 2005 CE, he dismissed the then Prime Minister and dissolved the popularly elected government. In April 2006, a popular movement started in Nepal because the people there wanted to restore democracy and take the reins of power from the king's hands and place them back into the hands of the people. This movement forced the king to withdraw those orders by which he had ended the democratic government.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "नेपाल में लोकतंत्रा की स्थापना",
+   "text": "Establishment of Democracy in Nepal",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "नेपाल में लोकतंत्रा 1990 के दशक में कायम हुआ। राजा वीरेन्द्र ने संवैधानिक राजतंत्र को स्वीकार लिया। राजा वीरेन्द्र की हत्या के बाद राजा ज्ञानेंद्र ने लोकतंत्र को स्वीकार नहीं किया। राजा वीरेंद्र ने जनता द्वारा निर्वाचित सरकार को भंग कर दिया गया। 2006 में जो आंदोलन चला उसका लक्ष्य शासन की बागडोर राजा के हाथ में से लेकर दोबारा जनता के हाथों में सौंपना था, यानि कि लोकतंत्र की पुनः स्थापना करना।"
+   "text": "Democracy was established in Nepal in the 1990s. King Birendra accepted constitutional monarchy. After King Birendra's assassination, King Gyanendra did not accept democracy. The popularly elected government was dissolved. The goal of the movement that took place in 2006 was to take the reins of governance out of the king's hands and hand them back to the people, that is, to re-establish democracy."
   },
   {
    "type": "text",
-   "text": "संसद की बड़ी राजनीतिक पार्टियों ने मिलकर एक सेवेनपार्टी अलायंस बनाया और नेपाल की राजधानी काठमांडू में चार दिन के बंद का ऐलान किया। 21 अप्रैल के दिन आंदोलनकारियों ने राजा को अल्टीमेटम दे दिया। 24 अप्रैल 2006 अल्टीमेटम का अंतिम दिन था। इस दिन राजा तीनों माँगों को मानने के लिए बाध्य हुआ। एस.पी.ए. ने गिरिजा प्रसाद कोइराला को अंतरिम सरकार का प्रधानमंत्री चुना गया। राजा की समस्त शक्तियाँ वापस ले ली गई। इस संघर्ष को नेपाल का लोकतंत्र के लिए दूसरा संघर्ष कहा गया है।"
+   "text": "The major political parties in parliament came together to form a Seven Party Alliance (SPA) and called for a four-day strike in Nepal's capital, Kathmandu. On 21 April, the protesters gave an ultimatum to the king. 24 April 2006 was the last day of the ultimatum. On this day, the king was forced to concede all three demands. The SPA chose Girija Prasad Koirala as the Prime Minister of the interim government. All the powers of the king were taken away. This struggle has been called Nepal's second struggle for democracy."
   },
   {
    "type": "heading",
-   "text": "वर्ग विशेष के हित समूह और जन सामान्य के हित समूह",
+   "text": "Sectional Interest Groups and Public Interest Groups",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हित समूह का अर्थ:-हित समूह समाज के किसी खास हिस्से अथवा समूह के हितों को बढावा देने मे प्रयत्नशील होते हैं।"
+   "text": "Meaning of Interest Group:- Interest groups try to promote the interests of a particular section or group of society."
   },
   {
    "type": "def",
-   "term": "वर्ग-विशेष",
-   "text": "हित समूह आमतौर पर समाज के किसी विशेष हिस्से या समूह के हितों को बढ़ावा देते हैं।उन्हें वर्ग विशेष का हित समूह कहा जाता है। ये समाज के किसी खास तबके मसलन मजदूर, कर्मचारी, व्यवसायी, उद्योगपति, धर्म विशेष के अनुयायी अथवा किसी खास जाति का प्रतिनिधित्व करते है।",
+   "term": "Sectional",
+   "text": "Interest groups usually promote the interests of a particular section or group of society. They are called sectional interest groups. They represent a particular section of society, such as workers, employees, businesspersons, industrialists, followers of a particular religion, or a particular caste.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "विशेषता",
-   "text": "वर्ग विशेष के ही समूह का मुख्य देश पूरे समाज का नहीं वरन अपने सदस्यों की बेहतरी और कल्याण करना होता है। ये पूरे समाज का नहीं बल्कि अपने सदस्यों की बेहतरी के लिए कार्य करते है।",
+   "term": "Characteristic",
+   "text": "The main objective of sectional interest groups is the betterment and welfare of their own members, not the whole society. They work for the betterment of their members rather than the entire society.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "जन सामान्य के हित समूह",
-   "text": "जन सामान्य के हित समूह केवल एक ही तबके के हितों का ध्यान नहीं रखते वरन वे सर्व सामान्य हितों का प्रतिनिधित्व करते हैं। ऐसे संगठन किसी खास हित के बजाय सामूहिक हित का प्रतिनिधित्व करते हैं।",
+   "term": "Public Interest Groups",
+   "text": "Public interest groups do not look after the interests of just one section; rather, they represent general and common interests. Such organisations represent collective interests instead of a particular interest.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अपने हितों की बजाय सामूहिक हितों का ध्यान रखना"
+   "text": "Looking after collective interests rather than one's own sectional interests"
   },
   {
    "type": "text",
-   "text": "उदाहरण के लिए:- बामसेफ - बैकवर्ड एंड मायनॉरिटी कम्यूनिटी एम्पलाइज फेडरेशन।"
+   "text": "For example:- BAMCEF - Backward and Minority Communities Employees Federation."
   },
   {
    "type": "def",
-   "term": "दबाव समूह",
-   "text": "जब कुछ लोग अपने विशेष उद्देश्यों की पूर्ति के लिए संगठन बनाते हैं तो ऐसे संगठनों को दबाव समूह यही समूह का नाम दिया जाता है। ये दबाव समूह ने एक तरीकों से राजनीतिक पद पर दबाव डालते हैं।",
+   "term": "Pressure Groups",
+   "text": "When some people form an organisation to fulfil their specific objectives, such organisations are called pressure groups or interest groups. These pressure groups put pressure on political power in various ways.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "१.ये दबाव समूह थोड़े समय के लिए ही अस्तित्व में आते हैं और अपने सीमित उद्देश्यों की पूर्ति के प्रचार समाप्त हो जाते हैं।"
+   "text": "1. These pressure groups come into existence for a short time and cease to exist after fulfilling their limited objectives."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "२. किसी भी लोकतंत्रीय सरकार में ऐसे दबाव समूह बनते रहते हैं कभी वकील लोग कभी अध्यापक लोग कभी दुकानदार अपने अपने हितों की पूर्ति के लिए दबाव समूह बनाते रहते हैं।",
-    "३. राजनीतिक दल और सरकार पर दबाव डालकर अपने हितों के पक्ष में प्रदर्शन भी करते हैं।"
+    "2. In any democratic government, such pressure groups keep forming; sometimes lawyers, sometimes teachers, and sometimes shopkeepers form pressure groups to fulfil their respective interests.",
+    "3. They also demonstrate in favour of their interests by putting pressure on political parties and the government."
    ]
   },
   {
    "type": "def",
-   "term": "बोलीविया में आंदोलन",
-   "text": "बोलीविया लातिनी अमेरि का एक गरीब देश है। सन 2000 में वहां एक जन संघर्ष शुरू हुआ जो जन साधारण में 'जल युद्ध' के नाम से प्रसिद्ध हुआ। वहां की सरकार ने 1999 कोचबामबा नामक नगर में जलापूर्ति का अधिकारिक बहुराष्ट्रीय कंपनी को बेच दिया। इस कंपनी ने शीघ्र ही पानी की कीमत में चार गुना इजाफा कर दिया। इससे सब अोर त्राही त्राही मच गई। फिर क्या था लोगों ने शीघ्र ही सन 2000 में एक जन संघर्ष छेड़ दिया। देखते ही देखते अनेक श्रमिक संगठनों,सामुदायिक,सामुदायिक नेताओं और मानवाधिकार कार्यकर्ताओं ने एक गठबंधन की स्थापना की। पहले शहर भर में चार दिन की हड़ताल की गई परन्तु जब कुछ हाथ न लगा तो हड़तालों का ताता लग गया।फरवरी 2000 और फिर अप्रैल 2000 में हड़तालें हुई। जैसे सरकार बर्बरता पर उतर आई वैसे ही है संघर्ष और तीव्र होता चला गया। लोगों ने बहुराष्ट्रीय कंपनी के कर्मचारियों का ऐसा घेराव किया और उन्हें ऐसा डराया कि वे शहर छोड़कर भाग गए। विवश होकर सरकार को दोबारा जलापूर्ति का काम नगर पालिका को सौंपना पड़ा। पानी का यह संघर्ष बोलीविया के जल युद्ध के नाम से जाना जाता है।",
+   "term": "Movement in Bolivia",
+   "text": "Bolivia is a poor country in Latin America. In the year 2000, a popular struggle started there, which became famous among ordinary people as the 'Water War'. In 1999, the government there sold the rights of water supply in the city of Cochabamba to a multinational company. This company soon increased the price of water fourfold. This caused widespread distress all around. Soon after, in the year 2000, the people launched a popular struggle. Before long, several labour organisations, community leaders, and human rights activists formed an alliance. Initially, a four-day strike was observed across the city, but when nothing was achieved, a series of strikes followed. Strikes took place in February 2000 and then in April 2000. As the government resorted to brutality, the struggle grew even more intense. The people surrounded and frightened the employees of the multinational company so much that they fled the city. Compelled, the government had to hand over the water supply work back to the municipality. This struggle for water is known as Bolivia's Water War.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्नों के उत्तर दें।"
+   "text": "Answer the questions."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. सेवेन पार्टी अलायंस क्या था?",
-    "2. नेपाल के लोगों की मुख्य माँगे क्या थी?",
-    "3. नेपाल के आंदोलन का मुख्य उद्देश्य क्या था?",
-    "4. आंदोलनकारियों ने राजा को अल्टीमेटम कब दिया?",
-    "5. नेपाल में लोकतंत्र की स्थापना कैसे हुई?",
-    "6. वर्गविशेषी हित समूह और जन सामान्य हित समूह में क्या अंतर है?"
+    "1. What was the Seven Party Alliance?",
+    "2. What were the main demands of the people of Nepal?",
+    "3. What was the main objective of the movement in Nepal?",
+    "4. When did the protesters give an ultimatum to the king?",
+    "5. How was democracy established in Nepal?",
+    "6. What is the difference between sectional interest groups and public interest groups?"
    ]
   },
   {
    "type": "text",
-   "text": "7.जन सामान्य हित समूह की एक उदाहरण दो।"
+   "text": "7. Give one example of a public interest group."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "8. लोक कल्याणकारी समूह किसे कहते हैं?",
-    "9. दबाव-समूह और आंदोलन राजनीति को किस तरह प्रभावित करते हैं?"
+    "8. What are public welfare groups called?",
+    "9. How do pressure groups and movements influence politics?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:-"
+   "text": "Answer:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. नेपाल में भंग की गई संसद की सभी राजनीतिक पार्टियों ने मिलकर एक सेक्टर डेल्ही गठबंधन बनाया था जिसे सेवन पार्टी एलायंस कहा गया।",
-    "2. नेपाल में लोगों की मुख्य मांगे निम्नलिखित थी:--",
-    "१. लोकतंत्र को पुनः बहाल करना।"
+    "1. All the political parties of the dissolved parliament in Nepal came together to form a seven-party alliance, which was called the Seven Party Alliance.",
+    "2. The main demands of the people in Nepal were as follows:--",
+    "1. Restoration of democracy."
    ]
   },
   {
    "type": "text",
-   "text": "२.राजा से सभी शक्तियां वापस लेकर जनता के द्वारा चुनी गई सरकार के हाथों में देना।"
+   "text": "2. Taking back all powers from the king and handing them over to a government elected by the people."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "3. नेपाल में अप्रैल दो हजार छे को आंदोलन शुरू करने का मुख्य उद्देश्य लोकतंत्र को पुनः बहाल करना था।",
-    "4. आंदोलनकारियों ने राजा को अल्टीमेटम 21 2अप्रैल 2006 को दिया।",
-    "5. नेपाल में लोकतंत्र की स्थापना एक जन आंदोलन के द्वारा हुई।",
-    "6. वर्ग विशेष के हित समूह का उद्देश्य पूरे समाज का नहीं बल्कि अपने सदस्यों की बेहतरी और कल्याण करना होता है जबकि जन सामान्य हित समूह का उद्देश्य पूरे समाज की बेहतरी और कल्याण करने के लिए कार्य करना होता है।",
-    "7. 'बामसेफ' नामक समूह जन सामान्य के हित का एक समूह है।",
-    "8. लोक कल्याणकारी ही सम्मोहन समूहों को कहते हैं जो जन सामान्य के हितों को बढ़ावा देने वाले संगठन होते हैं।",
-    "9. जब कुछ लोग अपने विशेष उद्देश्यों की पूर्ति के लिए संगठित होते हैं तो इनके इन संगठनों को हित समूह या दबाव समूह को आ जाता है परंतु जब इन समूहों का आकार बढ़ जाता है और उद्देश्यों की प्राप्ति के लिए उनकी जाते हैं तो वे आंदोलन का रूप धारण कर लेते हैं परंतु दोनों का उद्देश्य सरकार में शामिल होना नहीं वरन सरकार को प्रभावित करना होता है वे कार्य निम्नलिखित ढंग से"
+    "3. The main objective of starting the movement in April 2006 in Nepal was to restore democracy.",
+    "4. The protesters gave an ultimatum to the king on 21 April 2006.",
+    "5. Democracy was established in Nepal through a popular mass movement.",
+    "6. The objective of a sectional interest group is the betterment and welfare of its own members rather than the whole society, whereas the objective of a public interest group is to work for the betterment and welfare of the entire society.",
+    "7. The group named 'BAMCEF' is a public interest group.",
+    "8. Public welfare groups are those organisations that promote the interests of the general public.",
+    "9. When some people organise themselves to fulfil their specific objectives, their organisations are called interest groups or pressure groups; however, when the size of these groups grows and they strive to achieve broader objectives, they take the form of a movement. However, the objective of both is not to join the government, but rather to influence the government. They work in the following ways"
    ]
   },
   {
    "type": "heading",
-   "text": "करते हैं",
+   "text": "as follows:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "१. विभिन्न दबाव समूह और आंदोलन अपने लक्ष्य की पूर्ति के लिए जनता की सहानुभूति और समर्थन प्राप्त करने का प्रयत्न करते हैं। ऐसे में वे बैठक करते हैं, जुलूस निकालते हैं, और सूचना अभियान चलाते हैं।",
-    "२. केवल जनता को ही नहीं ऐसे दबाव सम मीडिया को भी प्रभावित करने का प्रयत्न करते हैं ताकि मीडिया उनके मसलों पर ध्यान दें और ऐसे में सरकार और जनता का ध्यान उनकी ओर आकर्षित हो।",
-    "३. ऐसे दबाव समूह और आंदोलन केवल सूचना अभियान तक ही सीमित नहीं रहते है वरन वे धरना भी देते हैं, हड़ताल भी करते हैं, और सरकारी कामकाज में बाधा भी डालते हैं, ताकि सरकार उनकी मांगों को जल्दी से माने। बहुत से मजदूर संगठन कर्मचारी संघ आदि ऐसे ही तरीकों को अपनाते हैं, ताकि सरकार पर दबाव बना रहे।"
+    "1. Various pressure groups and movements try to gain public sympathy and support to achieve their goals. In doing so, they hold meetings, take out processions, and run information campaigns.",
+    "2. Not only the public, such pressure groups also try to influence the media so that the media pays attention to their issues and thus the attention of the government and the public is drawn towards them.",
+    "3. Such pressure groups and movements are not limited to information campaigns only; rather, they also stage sit-ins, hold strikes, and disrupt government work so that the government accepts their demands quickly. Many labour organisations, employee unions, etc., adopt such methods so that pressure remains on the government."
    ]
   },
   {
    "type": "text",
-   "text": "[. कुछ दबाव समूह आंदोलन अपनी बात को लोगों तक पहुंचाने के लिए सरकार को जगाने और सोए हुए को हिलाने के लिए महंगे विज्ञापनों का भी सहारा लेते हैं।"
+   "text": "4. Some pressure groups and movements also resort to expensive advertisements to convey their message to the people, awaken the government, and stir those who are asleep."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "५. कुछ दबाव समूह और आंदोलन विपक्ष के नेताओं को भी अपने पक्ष में लाने का प्रयत्न करते हैं और उनसे भाषण बाजी तक करवा देते हैं।अपना वोट बैंक बनाने के लिए विभिन्न राजनीतिक दल भी इन दबाव समूहो को अपने पक्ष में करने का प्रयत्न करते हैं।"
+    "5. Some pressure groups and movements also try to bring opposition leaders to their side and even have them deliver speeches. To build their vote bank, various political parties also try to win these pressure groups over to their side."
    ]
   },
   {
@@ -187,19 +187,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "नेपाल में लोकतंत"
+     "label": "Democracy in Nepal"
     },
     {
      "icon": "ic_2",
-     "label": "वर्ग विशेष के हि"
+     "label": "Sectional Interest Groups"
     },
     {
      "icon": "ic_3",
-     "label": "करते हैं"
+     "label": "as follows:"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

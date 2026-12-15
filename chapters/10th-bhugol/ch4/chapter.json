@@ -1,115 +1,115 @@
 {
- "title": "पाठ - 4 : कृषि",
- "subtitle": "SAMKALIN BHARAT II · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 4 : Agriculture",
+ "subtitle": "CONTEMPORARY INDIA II (GEOGRAPHY) · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "सारांश",
+   "text": "Summary",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "कृषि:-- कृषि एक प्राथमिक क्रिया है जो हमारे अधिकांश का खाद्यान्न उत्पन्न करती है।"
+   "text": "Agriculture: Agriculture is a primary activity, which produces most of the food that we consume."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 4 : कृषि",
+   "caption": "Chapter - 4 : Agriculture",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "प्रौद्योगिकीय और संस्थागत सुधार",
+   "text": "Technological and Institutional Reforms",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "स्वतंत्रता के पश्चात देश में संस्थागत सुधार करने के लिए जोतों की चकबंदी, सहकारिता तथा जमींदारी आदि समाप्त करने को प्राथमिकता दी गई। प्रथम पंचवर्षीय योजना में भूमि सुधार मुख्य लक्ष्य। पैकेज टैक्नोलॉजी पर आधारित हरित क्रांति और श्वेत क्रांति। विकास कुछ क्षेत्रों तक सीमित। 1980 और 1990 के दशकों में व्यापक भूमि विकास कार्यक्रम म शुरू जो संस्थागत और तकनीकी सुधारों पर आधारित था। सूखा, बाढ़, चक्रवात, आग तथा बीमारी के लिए फसल बीमा के प्रावधान।"
+   "text": "After Independence, collectivisation, consolidation of holdings, cooperation, and abolition of zamindari, etc. were given priority to bring about institutional reforms in the country. 'Land reform' was the main focus of our First Five Year Plan. The Green Revolution based on the use of package technology and the White Revolution. Development was limited to a few areas. In the 1980s and 1990s, a comprehensive land development programme was initiated, which included both institutional and technical reforms. Provision for crop insurance against drought, flood, cyclone, fire, and disease."
   },
   {
    "type": "text",
-   "text": "किसानों को कम दर पर ऋण सुविधाएँ प्रदान करने के लिए ग्रामीण बैंकों, सहकारी समितियों और बैंकों की स्थापना। किसान क्रेडिट कार्ड और व्यक्तिगत दुर्घटना बीमा योजना शुरू। आकाशवाणी और दूरदर्शन पर किसानों के लिए मौसम की जानकारी के बुलेटिन और कृषि कार्यक्रम म प्रसारित करना। किसानों को बिचैलियों और दलालों के शोषण से बचाने के लिए न्यूनतम सहायता मूल्य और कुछ महत्वपूर्ण फसलों के लाभदायक खरीद मूल्यों की सरकार घोषणा करती है।"
+   "text": "Establishment of Grameen banks, cooperative societies, and banks for providing loan facilities to the farmers at lower rates of interest. Kisan Credit Card and Personal Accident Insurance Scheme were introduced. Special weather bulletins and agricultural programmes for farmers were introduced on the radio and television. The government also announces minimum support price, remunerative and procurement prices for important crops to check the exploitation of farmers by speculators and middlemen."
   },
   {
    "type": "text",
-   "text": "कृषि का राष्ट्रीय अर्थव्यवस्था, रोजगार और उत्पादन में योगदान:- सकल घरेलू उत्पाद में कृषि का योगदान। जन संख्या के लिए योगदान। आजीविका का साधन भारत सरकार ने आधुनिकीकरण के लिए भरसक प्रयास भारतीय कृषि अनुसंधान परिषद व कृषि विश्वविद्यालयों की स्थापना। पशु चिकित्सा सेवाएँ और पशु प्रजनन केन्द्र की स्थापना। बागवानी विकास। मौसम विज्ञान और मौसम के पूर्वानुमान के क्षेत्र में अनुसंधान और विकास।"
+   "text": "Contribution of Agriculture to the National Economy, Employment and Output: Contribution of agriculture to Gross Domestic Product. Contribution for the population. Source of livelihood. Concerted efforts by the Government of India to modernise agriculture: Establishment of Indian Council of Agricultural Research and agricultural universities. Veterinary services and animal breeding centres. Horticulture development. Research and development in the field of meteorology and weather forecast."
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित प्रश्नों के उत्तर दीजिए",
+   "text": "Answer the following questions",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. कृषि में कौन से प्रौद्योगिकीय और संस्थागत सुधार किए गए हैं?",
-    "2. पैकेज टैक्नोलॉजी क्या है?",
-    "3. सरकार किसानों को फसल बीमा क्यों देती है?",
-    "4. भारत में कृषि का राष्ट्रीय अर्थव्यवस्था में योगदान कया है?",
-    "5. भारतीय कृषि को किस प्रकार आधुनिक बनाया जा सकता है?",
-    "6. किसानों के लिए टेलीविजन और रेडियों पर मौसम संबंधी जानकारी देने के पीछे कया उद्देश्य है?",
-    "7. जोतों की चकबंदी का क्या अर्थ है? इस की जरूरत क्यों पडी?",
-    "8. सरकार किसानों के लिए न्यूनतम सहायकता मूल्य क्यों निर्धारित करती है?"
+    "1. What technological and institutional reforms have been introduced in agriculture?",
+    "2. What is package technology?",
+    "3. Why does the government provide crop insurance to farmers?",
+    "4. What is the contribution of agriculture to the national economy in India?",
+    "5. How can Indian agriculture be modernised?",
+    "6. What is the objective behind broadcasting weather-related information on television and radio for farmers?",
+    "7. What is meant by consolidation of holdings? Why was it needed?",
+    "8. Why does the government fix minimum support prices for farmers?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:-"
+   "text": "Answer:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कृषि मेले में लिखित प्रौद्योगिकी है और संस्थागत सुधार किए गए हैं:--",
-    "१. प्रथम पंचवर्षीय योजना में किसी को विशेष महत्व दिया गया सिंचाई के लिए कई योजनाएं बनाई गई और कम उपयोग भूमि को भी खेती योग्य बनाने के लिए कदम उठाए गए।",
-    "२. नए और वैज्ञानिक ढंग से कृषि के साधन अपनाए गए नहीं और अधिक को कुछ देने वाले बीच तैयार किये गए किसानों को खाद इस्तेमाल करने के लिए प्रोत्साहित किया गया जो उन्हें कम कीमत पर देने का प्रबंध किया गया है।",
-    "३. इन सब उपायों के फलस्वरूप ही छठे दशक में कृषि में एक महान क्रांति हुई और कृषि वस्तुओं का उत्पादन तेजी से बढ़ा। विशेष रूप से गेहूं और चावल अधिक खाद्यान्नों की उत्पादन में पंजाब और हरियाणा के राज्यों में रिकॉर्ड वृद्धि हुई। कृषि उत्पादन में हुई इस महान क्रांति को हरित क्रांति का नाम दिया गया है।"
+    "1. The following technological and institutional reforms have been made in agriculture:",
+    "1. In the First Five Year Plan, special importance was given to agriculture; many irrigation schemes were formulated, and steps were taken to make less-used land cultivable.",
+    "2. New and scientific agricultural implements were adopted, new and high-yielding varieties of seeds were developed, and farmers were encouraged to use fertilisers, which were arranged to be provided to them at low prices.",
+    "3. As a result of all these measures, a great revolution took place in agriculture in the 1960s and the production of agricultural commodities increased rapidly. Particularly in the production of foodgrains like wheat and rice, record increases were achieved in the states of Punjab and Haryana. This great revolution in agricultural production has been named the Green Revolution."
    ]
   },
   {
    "type": "text",
-   "text": "[]. स्वर्त क्रांति ने ना केवल गेहूं और चावल अधिक उत्पादन में आत्मनिर्भर बनाया है वरण भारतीय समाज पर बड़े गहरे सामाजिक आर्थिक प्रभाव डाले हैं। अब हम कृषि के क्षेत्र में प्राप्त की गई अपनी सफलता पर गर्व कर सकते हैं। अब हमें अपना भोजन दूसरे देशों से नहीं मंगवाना पड़ता है।"
+   "text": "4. The Green Revolution has not only made us self-reliant in wheat and rice production, but has also left deep socio-economic impacts on Indian society. Today we can take pride in our success achieved in the field of agriculture. Now we do not have to import our food from other countries."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. पैकेज प्रौद्योगिकी संयोजन या पैकेज खेती के कई सुधार के तरीकों के तहत आदेश कृषि उत्पादन को बढ़ाने के लिए एक साथ अपनाया जाता है। हरित क्रांति के कारण ही हमारे देश में के का उत्पादन बढ़ा और इसका कारण पैकेज टेक्नोलॉजी था।",
-    "3. फसलें प्रायः प्राकृतिक आपदाओं जैसे सुखा,बाढ़, ओला वृष्टि,चक्रवातों, वृष्टि,चक्रवातों आप और अनेक लोगों आदि के कारण नष्ट हो जाया करती थी तो ऐसे में किसानों को बहुत उठा हाँ नहीं उठानी पड़ती थी बहुत से किसानों को भुखमरी का सामना करना पड़ता था इन आपदाओं से बचाने के लिए फसल बीमा योजना शुरू की गई इसके द्वारा आप घाटे की पूर्ति करना संभव हो गया है अब किसी भी प्रकार की आपदा से फसल नष्ट हो जाने पर किसानों को पूरा मुआवजा मिलता है। जिससे उनकी काफी सुरक्षा हो गई है।",
-    "4. (१) भारत एक कृषि प्रधान देश है। भारत की लगभग 70% जनता आज भी कृषि के कार्य में लगी हुई है।"
+    "2. Package technology refers to a combination or package of several improved farming methods adopted together to increase agricultural production. It was due to package technology that the Green Revolution took place and agricultural production increased in our country.",
+    "3. Crops were often destroyed due to natural calamities such as drought, flood, hailstorms, cyclones, fire, and various diseases, causing farmers to suffer heavy losses, and many farmers had to face starvation. To protect them from these calamities, the crop insurance scheme was launched, making it possible to compensate for the losses. Now, if crops are destroyed by any kind of calamity, farmers receive full compensation, which provides them considerable security.",
+    "4. (1) India is an agricultural country. About 70% of India's population is still engaged in agricultural work."
    ]
   },
   {
    "type": "text",
-   "text": "(२) कृषि से भारत की विशाल जनसंख्या को भोजन प्राप्त होता है।"
+   "text": "(2) Agriculture provides food to the vast population of India."
   },
   {
    "type": "text",
-   "text": "(३) हमारी कुल राष्ट्रीय आय का लगभग 45% कृषि, वन और मछली पालन से प्राप्त होता है।"
+   "text": "(3) About 45% of our total national income comes from agriculture, forestry, and fishing."
   },
   {
    "type": "text",
-   "text": "() इससे कृषि पर निर्भर उद्योगों को कच्चा माल मिलता है।"
+   "text": "(4) It provides raw materials to agro-based industries."
   },
   {
    "type": "text",
-   "text": "(५) हमारे देश का औद्योगिक ढांचा है हमारी खेती के विशाल आधार पर निर्मित किया गया हैकृषि पर आधारित दो रोजगार के अवसर प्रदान करते हैं विशेषकर ग्रामीण क्षेत्र में।"
+   "text": "(5) Our country's industrial structure has been built on the vast foundation of our agriculture. Agro-based industries provide employment opportunities, especially in rural areas."
   },
   {
    "type": "text",
-   "text": "(६) विदेशी मुद्रा कमाने के लिए भी है एक बड़ा स्रोत है।"
+   "text": "(6) It is also a major source for earning foreign exchange."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "5. भारत में कृषि में परंपरागत औजारों जैसे फावड़ा, खुरपी, कुदाल, हँसिया, बल्लम, के साथ ही आधुनिक मशीनों का प्रयोग भी किया जाता है। किसान जुताई के लिए ट्रैक्टर, कटाई के लिए हार्वेस्टर तथा गहाई के लिए श्रेसर का प्रयोग करते हैं। भारत में सिंचाई का मतलब खेती और कृषि गतिविधियों के प्रयोजन के लिए भारतीय नदियों, तालाबों, कुओं, नहरों और अन्य कृत्रिम परियोजनाओं से पानी की आपूर्ति करना होता है। भारत जैसे देश में, ६४% खेती करने की भूमि, मानसून पर निर्भर होती है। भारत में सिंचाई करने का आर्थिक महत्व है - उत्पादन में अस्थिरता को कम करना, कृषि उत्पादकता की उन्नती करना, मानसून पर निर्भरता को कम करना, खेती के अंतर्गत अधिक भूमि लाना, काम करने के अवसरों का सृजन करना, बिजली और परिवहन की सुविधा को बढ़ाना, बाढ़ और सूखे की रोकथाम को नियंत्रण मे करना। उपरोक्त उपायों द्वारा भारत में कृषि को आधुनिक बनाया जा सकता है।",
-    "6. आकाशवाणी और दूरदर्शन पर किसानों के लिए मौसम की जानकारी के बुलेटिन और कृषि कार्यक्रम म प्रसारित करने के पीछे है उद्देश्य था कि सानों को मौसम की सटीक जानकारी मिल सके तथा हुए उसके अनुरूप ही अपने फसलों को हो सके या खेतों को जोत सकें।",
-    "7. चकबंदी वह विधि है जिसके द्वारा व्यक्तिगत खेती को टुकड़ों में विभक्त हाने से रोका एवं संचयित किया जाता है तथा किसी ग्राम की समस्त भूमि को और कृषकों के बिखरे हुए भूमिखंडों को एक पृथक् क्षेत्र में पुनर्नियोजित किया जाता है। भारत में जहाँ प्रत्येक व्यक्तिगत भूमि (खेती) वैसे ही न्यूनतम है, वहाँ कभी खेत इतने छोटे हो जाते हैं कि कार्यक्षम खेती करने में भी बाधा पड़ती है। चकबंदी द्वारा चकों का विस्तार होता है, जिससे कृषक के लिये कृुषिविधियाँ सरल हो जाती हैं और पारिश्रमिक तथा समय की बचत के साथ चक की निगरानी करने में भी सरलता हो जाती है। इसके द्वारा उस भूमि की भी बचत हो जाती है जो बिखरे हुए खेतों की मेड़ों से घिर जाती है। अंततोगत्वा, यह अवसर भी प्राप्त होता है कि गाँव के वासस्थानों, सड़कों एवं मार्गों की योजना बनाकर सुधार किया जा सके।",
-    "8. न्यूनतम समर्थन मूल्य की नीति, राजनीति और अर्थनीति को अच्छे से समझ लेना जरूरी है. वर्ष 1965 से चल रही देश की खाद्य नीति के तहत सरकार कुछ कृषि उपजों का न्यूनतम समर्थन मूल्य निर्धारित करती है. इस मूल्य निर्धारण का मकसद होता है देश में खाद्यान्न और कृषि उपजों की कीमतों पर नियंत्रण रखते हुए किसानों को उपज का सही मूल्य सुनिश्चित करना. हमें यह सिखाया जाता है कि इसका मतलब केवल सरकारी खरीद से होता है,"
+    "5. In Indian agriculture, along with traditional tools like spade, khurpi, hoe, sickle, and spear, modern machines are also used. Farmers use tractors for ploughing, harvesters for harvesting, and threshers for threshing. In India, irrigation means supplying water from Indian rivers, ponds, wells, canals, and other artificial projects for farming and agricultural activities. In a country like India, 64% of cultivable land depends on the monsoon. The economic importance of irrigation in India lies in reducing instability in production, improving agricultural productivity, reducing dependence on the monsoon, bringing more land under cultivation, creating employment opportunities, expanding electricity and transport facilities, and controlling floods and droughts. Through the above measures, agriculture in India can be modernised.",
+    "6. The objective behind broadcasting weather bulletins and agricultural programmes for farmers on radio and television was so that farmers could get accurate weather information and sow their crops or plough their fields accordingly.",
+    "7. Consolidation of holdings is the method by which individual farms are prevented from being fragmented into pieces and are consolidated, and the entire land of a village and the scattered plots of farmers are reorganised into a separate compact block. In India, where individual landholdings are already small, sometimes fields become so tiny that they hinder efficient farming. Through consolidation, the size of holdings increases, making farming methods easier for the farmer and saving wages and time while also making it easier to supervise the plot. It also saves the land taken up by boundaries of scattered fields. Ultimately, it also provides an opportunity to plan and improve village settlements, roads, and pathways.",
+    "8. It is important to properly understand the policy, politics, and economics of Minimum Support Price. Under the country's food policy operating since 1965, the government fixes a Minimum Support Price for certain agricultural produce. The aim of fixing this price is to control the prices of foodgrains and agricultural produce in the country while ensuring a fair price for farmers' produce. We are taught that this means only government procurement,"
    ]
   },
   {
@@ -118,19 +118,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "सारांश"
+     "label": "Summary"
     },
     {
      "icon": "ic_2",
-     "label": "प्रौद्योगिकीय और"
+     "label": "Technological and"
     },
     {
      "icon": "ic_3",
-     "label": "निम्नलिखित प्रश्"
+     "label": "Following Questions"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "title": "4. पदार्थ: धातु एवं अधातु",
+ "title": "4. Materials: Metals and Non-Metals",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,43 +7,43 @@
    "type": "list",
    "color": "green",
    "items": [
-    "कुछ धातुए प्रकृति में स्वतंत्र अवस्था में पाई जाती है जिन्हे अक्रिय धातुए कहते है। जैसे - सोना, चाँदी, और प्लेटिनम इत्यादि।",
-    "जिन धातुओ को पिट कर चादर बनाई जा सकती हैं धातुओ के इस गुण को अधातवर्धयता कहते हैं।",
-    "जिन धातुओं को खिंच कर लंबी तार बनायी जा सकती है धातुओ के इस गुंग को तन्यता कहते है।",
-    "धातुए ठोस एवं चमकिली होती है।",
-    "धातुए वियुत की सुचालक होती है।",
-    "धातुएँ धन आयन बनाती है।",
-    "अधातुए ठोस एवं चमकिली नहीं होती है।",
-    "अधातुए ऋणायण बनाती है।",
-    "अधातुए वियुत की कुचालक होती है।",
-    "काॅपर में जंग लगता है तो उसका रंग हरा हो जाता है |",
-    "अधात्विक ऑक्साइड की प्रकृति अम्लीय होती हैं |",
-    "धातु अम्ल से अभिक्रिया करके हाइड्रोजन गैस उत्पन्न करते है |",
-    "टाइड्रोजन गैस जलने पर पाॅप ध्वनी उत्पन्न करता है।",
-    "कॉपर सल्फेट के जलीय विलयन में जिंक डालने पर कॉपर सल्फेट का नीला रंग अदृश्य हो जाता है क्योंकि जिंक अधिक अभिक्रियाशील होता है वह काॅपर को विस्थापित कर देता है।",
-    "पारा एक ऐसे धातु है जो कमरे के ताप पर द्रव अवस्था मे पाया जाता है|",
-    "सल्फरडाइऑक्साइड। जब सल्फरडाइऑक्साइड को जल में विलेय करते है तो सल्फ्युरस अम्ल प्रास होता है।",
-    "सोडियम और पोटैशियम दो ऐसे धातुयें हैं जिसे चाकु से काटा जा सकता है ।",
-    "फॉस्फोरस एक ऐसा सक्रिय अधातु है जिसको खुली वायु में रखने पर तुरंत आग पकड लेता है। ऑक्सीजन से संपर्क न हो इसलिए इसे जल में इबोकर रखा जाता है |",
-    "मैग्नीशियम रिबन को वायु में जलाने पर मैग्नीशियम ऑक्साइड बनता है।",
-    "पाॅप ध्वनी हाइड्रोजन गैस की उपस्थिति को दर्शाता है।",
-    "ऐसी अभिक्रिया जिसमें अधिक अभिक्रियाशील धातु कम अभिक्रियाशिल धातु को उसके यौगिक से बाहर कर देता है, ऐसी अभिक्रिया को विस्थापन अभिक्रिया कहते है।",
-    "सोडियम तथा पोटैशियम अत्यधिक क्रियाषील धातुएँ है। हवा के सम्पर्क में आते ही ये तीव्रता से ऑक्सीजन से अभिक्रिया करके ऑक्साइड बनाती है और आग पकड लेता है। अतः इनको सूरक्षित रखने के लिए मिट॒टी के तेल में रखा जाता है।",
-    "सोडियम तथा पोटैशियम को खुला वायु में छोड़ने पर आग पकड लेता है।",
-    "एक ही तत्व के अलग- अलग रूपो को अपररूप कहते है। कार्बन के दो अपररूप है।() हीरा (ii) ग्रेफाइट",
-    "धातुओ और अधातुओ के मिश्रण से बने पदार्थ मिश्र धातु कहलाते हैं। जैसे - स्टेनलेस स्टील, इरैलुमीन, काँसा इत्यादि।"
+    "Some metals are found in a free state in nature, which are called inert metals, such as gold, silver, and platinum, etc.",
+    "The property of metals by which they can be beaten into thin sheets is called malleability.",
+    "The property of metals by which they can be drawn into thin wires is called ductility.",
+    "Metals are solid and lustrous.",
+    "Metals are good conductors of electricity.",
+    "Metals form positive ions.",
+    "Non-metals are not solid and lustrous.",
+    "Non-metals form negative ions.",
+    "Non-metals are poor conductors of electricity.",
+    "When copper corrodes, its colour turns green.",
+    "Non-metallic oxides are acidic in nature.",
+    "Metals react with acids to produce hydrogen gas.",
+    "Hydrogen gas burns with a pop sound.",
+    "When zinc is added to an aqueous solution of copper sulphate, the blue colour of copper sulphate disappears because zinc is more reactive and displaces copper.",
+    "Mercury is the only metal that is found in the liquid state at room temperature.",
+    "Sulphur dioxide. When sulphur dioxide is dissolved in water, sulphurous acid is formed.",
+    "Sodium and potassium are two metals that can be cut with a knife.",
+    "Phosphorus is a very reactive non-metal that catches fire immediately if exposed to open air. To prevent contact with oxygen, it is stored in water.",
+    "Magnesium oxide is formed when a magnesium ribbon is burnt in air.",
+    "The pop sound indicates the presence of hydrogen gas.",
+    "A reaction in which a more reactive metal displaces a less reactive metal from its compound is called a displacement reaction.",
+    "Sodium and potassium are very reactive metals. On coming in contact with air, they react vigorously with oxygen to form oxides and catch fire. Therefore, to keep them safe, they are stored in kerosene.",
+    "Sodium and potassium catch fire when left in open air.",
+    "Different forms of the same element are called allotropes. Carbon has two allotropes: (i) Diamond (ii) Graphite.",
+    "Materials formed by mixing metals and non-metals (or two or more metals) are called alloys, such as stainless steel, duralumin, bronze, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त लघु-प्रश्नोत्तर",
+   "text": "Additional Short Q&A",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "4. पदार्थ: धातु एवं अधातु",
+   "caption": "4. Materials: Metals and Non-Metals",
    "color": "green"
   },
   {
@@ -52,619 +52,619 @@
   },
   {
    "type": "text",
-   "text": "प्रश्न - अक्रिय धातु किसे कहते है?"
+   "text": "Q - What are inert metals?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कुछ थधातुए प्रकृति में स्वतंत्र अवस्था में पाई जाती है जिन्हे अक्रिय धातुए कहते है। जैसे - सोना, चाँदी, और प्लेटिनम इत्यादिं।"
+   "text": "Answer - Some metals are found in a free state in nature, which are called inert metals, such as gold, silver, and platinum, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अधातवर्ध्यता कया है?"
+   "text": "Q - What is malleability?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जिन धातुओ को पिट कर चादर बनाई जा सकती हैं धातुओ के इस गुण को अधातवर्ध्यता कहते हैं।"
+   "text": "Answer - The property of metals by which they can be beaten into thin sheets is called malleability."
   },
   {
    "type": "text",
-   "text": "प्रश्न - तन्यता किसे कहते है?"
+   "text": "Q - What is ductility?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जिन धातुओं को खिंच कर लंबी तार बनायी जा सकती है धातुओ के इस गुंग को तन्यता कहते है।"
+   "text": "Answer - The property of metals by which they can be drawn into thin wires is called ductility."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कॉपर में जंग लगता है तो उसका रंग कैसा हो जाता है?"
+   "text": "Q - What colour does copper turn when it corrodes?"
   },
   {
    "type": "text",
-   "text": "उत्तर - हरा।"
+   "text": "Answer - Green."
   },
   {
    "type": "text",
-   "text": "प्रश्न - धात्विक ऑक्साइड की प्रकृति कैसी होती हैं?"
+   "text": "Q - What is the nature of metallic oxides?"
   },
   {
    "type": "text",
-   "text": "उत्तर - क्षारीय प्रकृति के होते है।"
+   "text": "Answer - They are basic in nature."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अधात्विक ऑक्साइड की प्रकृति कैसी होती हैं?"
+   "text": "Q - What is the nature of non-metallic oxides?"
   },
   {
    "type": "text",
-   "text": "उत्तर - अम्लीय।"
+   "text": "Answer - Acidic."
   },
   {
    "type": "text",
-   "text": "प्रश्न - धातु अम्ल से अभिक्रिया करके कौन सा गैस उत्पन्न करते है?"
+   "text": "Q - Which gas do metals produce on reacting with acids?"
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन गैस।"
+   "text": "Answer - Hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पॉप ध्वनी के साथ जलने वाले गैस का नाम लिखिए।"
+   "text": "Q - Name the gas that burns with a pop sound."
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन गैस।"
+   "text": "Answer - Hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कॉपर सल्फेट के जलीय विलयन में जिंक डालने पर कॉपर सल्फेट का नीला रंग अदृश्य क्यों हो जाता है?"
+   "text": "Q - Why does the blue colour of copper sulphate disappear when zinc is added to an aqueous solution of copper sulphate?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कॉपर सल्फेट का नीला रंग अद्श्य हो जाता है क्योंकि जिंक अधिक अभिक्रियाशील होता है वह कॉपर को विस्थापित कर देता है।"
+   "text": "Answer - The blue colour of copper sulphate disappears because zinc is more reactive and displaces copper."
   },
   {
    "type": "text",
-   "text": "प्रश्न - एक ऐसे धातु का नाम लिखो जो कमरे के ताप पर द्रव अवस्था मे पाया जाता है।"
+   "text": "Q - Name a metal that is found in the liquid state at room temperature."
   },
   {
    "type": "text",
-   "text": "उत्तर - पारा।"
+   "text": "Answer - Mercury."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सल्फर तथा ऑक्सीजन की अभिक्रिया से बनने वाले उत्पाद का नाम लिखिए। क्या होता है जब इस उत्पाद को जल में विलेय करते है? इस अभिक्रिया का रासायनिक समीकरण लिखिए।"
+   "text": "Q - Name the product formed by the reaction of sulphur and oxygen. What happens when this product is dissolved in water? Write the chemical equation for this reaction."
   },
   {
    "type": "text",
-   "text": "उत्तर - सल्फरडाइऑक्साइड। जब सल्फरडाइऑक्साइड को जल में विलेय करते है तो सल्फ्युरस अम्ल प्रा होता है।"
+   "text": "Answer - Sulphur dioxide. When sulphur dioxide is dissolved in water, sulphurous acid is formed."
   },
   {
    "type": "text",
-   "text": "SO2 + H2O ------> H2SO3 (सल्फरडाइऑक्साइड) (जल) (सल्फ्युरस अम्ल)"
+   "text": "SO₂ + H₂O ------> H₂SO₃ (Sulphur dioxide) (Water) (Sulphurous acid)"
   },
   {
    "type": "text",
-   "text": "प्रश्न - कॉपर को लंबे समय तक नम वायु में रखने पर इस पर एक हरे रंग की परत चढ़ जाती है इस हरे रंग के परत का नाम बताइए।"
+   "text": "Q - When a copper vessel is exposed to moist air for long, it acquires a dull green coating. Name this green coating."
   },
   {
    "type": "text",
-   "text": "उत्तर - यह हरा पदार्थ कॉपर हाइड्राक्साइड Cu(OH)2 CuCO3 और कॉपर कार्बोनेट CuCO3 का मिश्रण होता है।"
+   "text": "Answer - This green material is a mixture of copper hydroxide Cu(OH)₂ and copper carbonate CuCO₃."
   },
   {
    "type": "text",
-   "text": "प्रश्न - दो ऐसे धातुओं के नाम बताइए जिसे चाकु से काटा जा सकता है।"
+   "text": "Q - Name two metals that can be cut with a knife."
   },
   {
    "type": "text",
-   "text": "उत्तर - सोडियम और पोटैषियम।"
+   "text": "Answer - Sodium and potassium."
   },
   {
    "type": "text",
-   "text": "प्रश्न - फॉस्फोरस को जल में क्यों रखा जाता है?"
+   "text": "Q - Why is phosphorus stored in water?"
   },
   {
    "type": "text",
-   "text": "उत्तर - फॉस्फोरस एक ऐसा सक्रिय अधातु है जिसको खुली वायु में रखने पर तुरंत आग पकड़ लेता है। ऑक्सीजन से संपर्क न हो इसलिए इसे जल में इबोकर रखा जाता है।"
+   "text": "Answer - Phosphorus is a very reactive non-metal that catches fire immediately if exposed to open air. To prevent contact with oxygen, it is stored in water."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस गैस का नाम बताइए जिसके जलने पर पॉप की ध्वनी निकलती है।"
+   "text": "Q - Name the gas that burns with a pop sound."
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन गैस।"
+   "text": "Answer - Hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - मैग्नीषियम रिबन वायु में जलाने पर क्या होता हैं?"
+   "text": "Q - What happens when a magnesium ribbon is burnt in air?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मैग्नीषियम ऑक्साइड बनता है।"
+   "text": "Answer - Magnesium oxide is formed."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पॉप ध्वनी क्या दर्षाता है?"
+   "text": "Q - What does the pop sound indicate?"
   },
   {
    "type": "text",
-   "text": "उत्तर - पॉप ध्वनी हाइड्रोजन गैस की उपस्थिति को दर्षाता है।"
+   "text": "Answer - The pop sound indicates the presence of hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - विस्थापन अभिक्रिया किसे कहते है?"
+   "text": "Q - What is a displacement reaction?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ऐसी अभिक्रिया जिसमें अधिक अभिक्रियाषील धातु कम अभिक्रियाषील धातु को उसके यौगिक से बाहर कर देता है, ऐसी अभिक्रिया को विस्थापन अभिक्रिया कहते है।"
+   "text": "Answer - A reaction in which a more reactive metal displaces a less reactive metal from its compound is called a displacement reaction."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोडियम तथा पोटैषियम को मिट॒टी के तेल में क्यो रखा जाता है?"
+   "text": "Q - Why are sodium and potassium stored in kerosene?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सोडियम तथा पोटैषियम अत्यधिक क्रियाषील धातुएँ है। हवा के सम्पर्क में आते ही ये तीव्रता से ऑक्सीजन से अभिक्रिया करके ऑक्साइड बनाती है और आग पकड़ लेता है। अतः इनको सूरक्षित रखने के लिए मिट॒टी के तेल में रखा जाता है।"
+   "text": "Answer - Sodium and potassium are very reactive metals. On coming in contact with air, they react vigorously with oxygen to form oxides and catch fire. Therefore, to keep them safe, they are stored in kerosene."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोडियम तथा पोटैषियम खुला वायु में छोडने पर क्या होता है?"
+   "text": "Q - What happens when sodium and potassium are left in open air?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सोडियम तथा पोटैषियम खुला वायु में छोडने पर आग पकड लेता है।"
+   "text": "Answer - Sodium and potassium catch fire when left in open air."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अपररूप किसे कहते है? कार्बन के दो अपररूपो के नाम लिखो।"
+   "text": "Q - What are allotropes? Write the names of two allotropes of carbon."
   },
   {
    "type": "text",
-   "text": "उत्तर - एक ही तत्व के अलग - अलग रूपो को अपररूप कहते है।"
+   "text": "Answer - Different forms of the same element are called allotropes."
   },
   {
    "type": "text",
-   "text": "कार्बन के दो अपररूप है।"
+   "text": "Carbon has two allotropes:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. हीरा",
-    "2. ग्रेफाइट"
+    "1. Diamond",
+    "2. Graphite"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - मिश्र धातु किसे कहते है?"
+   "text": "Q - What is an alloy?"
   },
   {
    "type": "text",
-   "text": "उत्तर - धातुओ और अधातुओ के मिश्रण से पदार्थ मिश्र धातु कहलाते हैं।"
+   "text": "Answer - Substances made by mixing metals and non-metals (or two or more metals) are called alloys."
   },
   {
    "type": "text",
-   "text": "जैसे - स्टेनलेस स्टील, डरैलुमीन, काँसा इत्यादि।"
+   "text": "For example - stainless steel, duralumin, bronze, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न - इ्रैलुमिन का उपयोग लिखो।"
+   "text": "Q - Write the uses of duralumin."
   },
   {
    "type": "text",
-   "text": "उत्तर - इरैलुमिन नामक इस मिश्र धातु का उपयोग वायुयान के विभिन्‍न भाग, बर्तन, और प्रेशर कुकर बनाने में किया जाता है।"
+   "text": "Answer - This alloy called duralumin is used in making various parts of aircraft, utensils, and pressure cookers."
   },
   {
    "type": "text",
-   "text": "प्रश्न - आभूषण बनाने में कितने कैरैट सोने का उपयोग किया जाता है?"
+   "text": "Q - How many carat gold is used in making jewellery?"
   },
   {
    "type": "text",
-   "text": "उत्तर - आभूषण बनाने 24 कैरैट सोने का उपयोग किया जाता है।"
+   "text": "Answer - 24 carat gold is used in making jewellery."
   },
   {
    "type": "text",
-   "text": "प्रश्न - हाइड्रोकार्बन क्या है? किनन्‍्ही तीन हाइड्रोकार्बनो के नाम लिखो |"
+   "text": "Q - What are hydrocarbons? Write the names of any three hydrocarbons."
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन तथा कार्बन से बने यौगिको कों हाइड्रोकार्बन कहते है |"
+   "text": "Answer - Compounds made of hydrogen and carbon are called hydrocarbons."
   },
   {
    "type": "text",
-   "text": "तीन हाइड्रोकार्बनो के नाम निम्नलिखित है।"
+   "text": "The names of three hydrocarbons are as follows:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. मिथैन",
-    "2. इथेन",
-    "3. प्रोपेन"
+    "1. Methane",
+    "2. Ethane",
+    "3. Propane"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - सबसे सरल हाइड्रोकार्बन के नाम लिखो।"
+   "text": "Q - Write the name of the simplest hydrocarbon."
   },
   {
    "type": "text",
-   "text": "उत्तर - मिथैन |"
+   "text": "Answer - Methane."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोल्डर क्‍या है? और कहाँ उपयोग होता है?"
+   "text": "Q - What is solder and where is it used?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सोल्डर एक मिश्र धातु है जो टीन और लैड के मिश्रण से बनाया जाता है।"
+   "text": "Answer - Solder is an alloy made from a mixture of tin and lead."
   },
   {
    "type": "text",
-   "text": "इसे गिजली के तारो को जोडने में उपयोग किया जाता है।"
+   "text": "It is used for welding electrical wires together."
   },
   {
    "type": "text",
-   "text": "प्रश्न - हीरे तथा ग्रेफाइट के गुणों में क्या अंतर है?"
+   "text": "Q - What is the difference between the properties of diamond and graphite?"
   },
   {
    "type": "text",
-   "text": "उत्तर - हीरा - यह रंगहीन, पारदर्शी, ठोस तथा कठोर होता है |"
+   "text": "Answer - Diamond - It is colourless, transparent, solid, and hard."
   },
   {
    "type": "text",
-   "text": "यह वियुत का कुचालक होता है |"
+   "text": "It is a poor conductor of electricity."
   },
   {
    "type": "text",
-   "text": "ग्रेफाइट - यहकाला, चमकदार, ठोस, बहुतमुलायम, चिकना और फिसलदार होता है।"
+   "text": "Graphite - It is black, shiny, solid, very soft, smooth, and slippery."
   },
   {
    "type": "text",
-   "text": "यह विद्युत का सुचालक होता है।"
+   "text": "It is a good conductor of electricity."
   },
   {
    "type": "text",
-   "text": "प्रश्न - मिश्र धातुओ के बनाने के क्या फायदा है?"
+   "text": "Q - What are the advantages of making alloys?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मिश्र धातुओं के बनाने के फायदे:-"
+   "text": "Answer - Advantages of making alloys:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. मिश्र धातु तत्वों के मुकाबले अधिक मजबूत ओर कठोर होता है।",
-    "2. मिश्र धातुओ पर जंग नहीं लगता है।",
-    "3. मिश्र धातुओं से उपयोगी बस्तुए बनायी जाती है।"
+    "1. Alloys are stronger and harder than the constituent elements.",
+    "2. Alloys do not rust.",
+    "3. Useful objects are made from alloys."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - शुद्ध सोने के आभुषण क्यो नहीं बनाये जाते है?"
+   "text": "Q - Why is jewellery not made of pure gold?"
   },
   {
    "type": "text",
-   "text": "उत्तर - शुद्ध सोना 24 कैरेट का होता है। यह एक कोमल धातु हैं |"
+   "text": "Answer - Pure gold is 24 carat. It is a soft metal."
   },
   {
    "type": "text",
-   "text": "अगर शुद्ध सोने का आभुषण बनाये जाते है तो वे अपना आकार नहीं रख सकते है। इसी कारण इसके आभूषण नहीं बनाये जा है।"
+   "text": "If jewellery is made of pure gold, it cannot retain its shape. For this reason, jewellery is not made of it."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अक्रिय धातु किसे कहते है?"
+   "text": "Q - What are inert metals?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कुछ धातुए प्रकृति में स्वतंत्र अवस्था में पाई जाती है जिन्हे अक्रिय धातुए कहते है। जैसे - सोना, चाँदी, और प्लेटिनम इत्यादिं।"
+   "text": "Answer - Some metals are found in a free state in nature, which are called inert metals, such as gold, silver, and platinum, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अधातवर्धता क्या है?"
+   "text": "Q - What is malleability?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जिन धातुओ को पिट कर चादर बनाई जा सकती हैं धातुओ के इस गुण को अधातवध्यता कहते हैं।"
+   "text": "Answer - The property of metals by which they can be beaten into thin sheets is called malleability."
   },
   {
    "type": "text",
-   "text": "प्रश्न - तन्यता किसे कहते है?"
+   "text": "Q - What is ductility?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जिन धातुओं को खिंच कर लंबी तार बनायी जा सकती है धातुओ के इस गुंग को तन्यता कहते है।"
+   "text": "Answer - The property of metals by which they can be drawn into thin wires is called ductility."
   },
   {
    "type": "text",
-   "text": "प्रश्न: धातु एवं अधातु में अंतर लिखिए | धातु अधातु"
+   "text": "Q: Write the differences between metals and non-metals. | Metals | Non-metals"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. धातुए ठोस एवं चमकिली॥. ी है।",
-    "2. धातुए अधातवध्य एवं तन्या2. ी है।",
-    "3. धातुए वियुत की स ी है।",
-    "4. धातुएँ धन आयन बनाती4..... ठि।",
-    "1. अधातुए ठोस एवं चमकिली नहीं वी है।",
-    "2. अधातुए अधातवध्य एवं तन्य नहीं होती है।",
-    "3. अधातुए विद्युत की वी है।",
-    "4. अधातुए ऋणायण बनाती है।"
+    "1. Metals are solid and lustrous.",
+    "2. Metals are malleable and ductile.",
+    "3. Metals are good conductors of electricity.",
+    "4. Metals form positive ions.",
+    "1. Non-metals are not solid and lustrous.",
+    "2. Non-metals are neither malleable nor ductile.",
+    "3. Non-metals are poor conductors of electricity.",
+    "4. Non-metals form negative ions."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - काॅपर में जग लगता है तो उसका रग कैसा हो जाता है?"
+   "text": "Q - What colour does copper turn when it corrodes?"
   },
   {
    "type": "text",
-   "text": "उत्तर - हरा।"
+   "text": "Answer - Green."
   },
   {
    "type": "text",
-   "text": "प्रश्न - धात्विक ऑक्साइड की प्रकृति कैसी होती हैं?"
+   "text": "Q - What is the nature of metallic oxides?"
   },
   {
    "type": "text",
-   "text": "उत्तर - क्षारीय प्रकृति के होते है।"
+   "text": "Answer - They are basic in nature."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अधात्विक ऑक्साइड की प्रकृति कैसी होती हैं?"
+   "text": "Q - What is the nature of non-metallic oxides?"
   },
   {
    "type": "text",
-   "text": "उत्तर - अम्लीय।"
+   "text": "Answer - Acidic."
   },
   {
    "type": "text",
-   "text": "प्रश्न - धातु अम्ल से अभिक्रिया करके कौन सा गैस उत्पन्न करते है?"
+   "text": "Q - Which gas do metals produce on reacting with acids?"
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन गैस।"
+   "text": "Answer - Hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पाॅप ध्वनी के साथ जलने वाले गैस का नाम लिखिए।"
+   "text": "Q - Name the gas that burns with a pop sound."
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन गैस।"
+   "text": "Answer - Hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कॉपर सल्फेट के जलीय विलयन में जिंक डालने पर कॉपर सल्फेट का नीला रंग अदृश्य क्यों हो जाता है?"
+   "text": "Q - Why does the blue colour of copper sulphate disappear when zinc is added to an aqueous solution of copper sulphate?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कॉपर सल्फेट का नीला रंग अद्श्य हो जाता है क्योंकि जिंक अधिक अभिक्रियाशील होता है वह काॅपर को विस्थापित कर देता है।"
+   "text": "Answer - The blue colour of copper sulphate disappears because zinc is more reactive and displaces copper."
   },
   {
    "type": "text",
-   "text": "प्रश्न - एक ऐसे धातु का नाम लिखो जो कमरे के ताप पर द्रव अवस्था मे पाया जाता है।"
+   "text": "Q - Name a metal that is found in the liquid state at room temperature."
   },
   {
    "type": "text",
-   "text": "उत्तर - पारा।"
+   "text": "Answer - Mercury."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सल्फर तथा ऑक्सीजन की अभिक्रिया से बनने वाले उत्पाद का नाम लिखिए। क्या होता है जब इस उत्पाद को जल में विलेय करते है? इस अभिक्रिया का रासायनिक समीकरण लिखिए।"
+   "text": "Q - Name the product formed by the reaction of sulphur and oxygen. What happens when this product is dissolved in water? Write the chemical equation for this reaction."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सल्फर तथा ऑक्सीजन की अभिक्रिया से बनने वाले उत्पाद का नाम लिखिए। क्या होता है जब इस उत्पाद को जल में विलेय करते है? इस अभिक्रिया का रासायनिक समीकरण लिखिए।"
+   "text": "Q - Name the product formed by the reaction of sulphur and oxygen. What happens when this product is dissolved in water? Write the chemical equation for this reaction."
   },
   {
    "type": "text",
-   "text": "उत्तर - सल्फरडाइऑक्साइड। जब सल्फरडाइऑक्साइड को जल में विलेय करते है तो सल्फ्युरस अम्ल प्रा होता है। SO2 + H2O H2SO3 → (सल्फरडाइऑक्साइड) (जल) (सल्फ्युरस अम्ल )"
+   "text": "Answer - Sulphur dioxide. When sulphur dioxide is dissolved in water, sulphurous acid is formed. SO₂ + H₂O → H₂SO₃ (Sulphur dioxide) (Water) (Sulphurous acid)"
   },
   {
    "type": "text",
-   "text": "प्रश्न - कॉपर को लंबे समय तक नम वायु में रखने पर इस पर एक हरे रंग की परत चढ़ जाती है इस हरे रंग के परत का नाम बताइए।"
+   "text": "Q - When a copper vessel is exposed to moist air for long, it acquires a dull green coating. Name this green coating."
   },
   {
    "type": "text",
-   "text": "उत्तर - यह हरा पदार्थ कॉपर हाइड्राक्साइड Cu(OH)2 CuCO3 और कॉपर कार्बोनेट CuCO3 का मिश्रण होता है।"
+   "text": "Answer - This green material is a mixture of copper hydroxide Cu(OH)₂ and copper carbonate CuCO₃."
   },
   {
    "type": "text",
-   "text": "प्रश्न - दो ऐसे धातुओं के नाम बताइए जिसे चाकु से काटा जा सकता है।"
+   "text": "Q - Name two metals that can be cut with a knife."
   },
   {
    "type": "text",
-   "text": "उत्तर - सोडियम और पोटैशियम।"
+   "text": "Answer - Sodium and potassium."
   },
   {
    "type": "text",
-   "text": "प्रश्न - फॉस्फोरस को जल में क्यों रखा जाता है?"
+   "text": "Q - Why is phosphorus stored in water?"
   },
   {
    "type": "text",
-   "text": "उत्तर - फॉस्फोरस एक ऐसा सक्रिय अधातु है जिसको खुली वायु में रखने पर तुरंत आग पकड लेता है। ऑक्सीजन से संपर्क न हो इसलिए इसे जल में इबोकर रखा जाता है।"
+   "text": "Answer - Phosphorus is a very reactive non-metal that catches fire immediately if exposed to open air. To prevent contact with oxygen, it is stored in water."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस गैस का नाम बताइए जिसके जलने पर पाॅप की ध्वनी निकलती है।"
+   "text": "Q - Name the gas that produces a pop sound on burning."
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन गैस।"
+   "text": "Answer - Hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - मैग्नीशियम रिबन वायु में जलाने पर क्या होता हैं?"
+   "text": "Q - What happens when a magnesium ribbon is burnt in air?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मैग्नीशियम ऑक्साइड बनता है।"
+   "text": "Answer - Magnesium oxide is formed."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पाॅप ध्वनी क्या दर्शाता है?"
+   "text": "Q - What does the pop sound indicate?"
   },
   {
    "type": "text",
-   "text": "उत्तर - पाॅप ध्वनी हाइड्रोजन गैस की उपस्थिति को दर्शाता है।"
+   "text": "Answer - The pop sound indicates the presence of hydrogen gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - विस्थापन अभिक्रिया किसे कहते है?"
+   "text": "Q - What is a displacement reaction?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ऐसी अभिक्रिया जिसमें अधिक अभिक्रियाषील धातु कम अभिक्रियाषील धातु को उसके यौगिक से बाहर कर देता है, ऐसी अभिक्रिया को विस्थापन अभिक्रिया कहते है।"
+   "text": "Answer - A reaction in which a more reactive metal displaces a less reactive metal from its compound is called a displacement reaction."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोडियम तथा पोटैशियम को मिट॒टी के तेल में क्यो रखा जाता है?"
+   "text": "Q - Why are sodium and potassium stored in kerosene?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सोडियम तथा पोटैशियम अत्यधिक क्रियाषील धातुएँ है। हवा के सम्पर्क में आते ही ये तीव्रता से ऑक्सीजन से अभिक्रिया करके ऑक्साइड बनाती है और आग पकड़ लेता है। अतः इनको सूरक्षित रखने के लिए मिट॒टी के तेल में रखा जाता है।"
+   "text": "Answer - Sodium and potassium are very reactive metals. On coming in contact with air, they react vigorously with oxygen to form oxides and catch fire. Therefore, to keep them safe, they are stored in kerosene."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोडियम तथा पोटैशियम खुला वायु में छोडने पर क्या होता है?"
+   "text": "Q - What happens when sodium and potassium are left in open air?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सोडियम तथा पोटैशियम को खुला वायु में छोडने पर आग पकड लेता है।"
+   "text": "Answer - Sodium and potassium catch fire when left in open air."
   },
   {
    "type": "text",
-   "text": "प्रश्न - अपररूप किसे कहते है? कार्बन के दो अपररूपो के नाम लिखो।"
+   "text": "Q - What are allotropes? Write the names of two allotropes of carbon."
   },
   {
    "type": "text",
-   "text": "उत्तर - एक ही तत्व के अलग - अलग रूपों को अपररूप कहते है। कार्बन के दो अपररूप है।"
+   "text": "Answer - Different forms of the same element are called allotropes. Carbon has two allotropes."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. हीरा",
-    "2. ग्रेफाइट"
+    "1. Diamond",
+    "2. Graphite"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - मिश्र धातु किसे कहते है?"
+   "text": "Q - What is an alloy?"
   },
   {
    "type": "text",
-   "text": "उत्तर - धातुओ और अधातुओ के मिश्रण से पदार्थ मिश्र धातु कहलाते हैं। जैसे - स्टेनलेस स्टील, डरैलुमीन, काँसा इत्यादि।"
+   "text": "Answer - Substances made by mixing metals and non-metals (or two or more metals) are called alloys, such as stainless steel, duralumin, bronze, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न - इ्रैलुमिन का उपयोग लिखो।"
+   "text": "Q - Write the uses of duralumin."
   },
   {
    "type": "text",
-   "text": "उत्तर - इरैलुमिन नामक इस मिश्र धातु का उपयोग वायुयान के विभिन्‍न भाग, बर्तन, और प्रेशर कुकर बनाने में किया जाता है।"
+   "text": "Answer - This alloy called duralumin is used in making various parts of aircraft, utensils, and pressure cookers."
   },
   {
    "type": "text",
-   "text": "प्रश्न - आभूषण बनाने में कितने कैरैट सोने का उपयोग किया जाता है?"
+   "text": "Q - How many carat gold is used in making jewellery?"
   },
   {
    "type": "text",
-   "text": "उत्तर - आभूषण बनाने 24 कैरैट सोने का उपयोग किया जाता है।"
+   "text": "Answer - 24 carat gold is used in making jewellery."
   },
   {
    "type": "text",
-   "text": "प्रश्न - हाइड्रोकार्बन क्या है? किन्ही तीन हाइड्रोकार्बनो के नाम लिखो।"
+   "text": "Q - What are hydrocarbons? Write the names of any three hydrocarbons."
   },
   {
    "type": "text",
-   "text": "उत्तर - हाइड्रोजन तथा कार्बन से बने यौगिको कों हाइड्रोकार्बन कहते है। तीन हाइड्रोकार्बनो के नाम निम्नलिखित है।"
+   "text": "Answer - Compounds made of hydrogen and carbon are called hydrocarbons. The names of three hydrocarbons are as follows."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. मिथैन",
-    "2. इथेन",
-    "3. प्रोपेन"
+    "1. Methane",
+    "2. Ethane",
+    "3. Propane"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - सबसे सरल हाइड्रोकार्बन के नाम लिखो।"
+   "text": "Q - Write the name of the simplest hydrocarbon."
   },
   {
    "type": "text",
-   "text": "उत्तर - मिथैन।"
+   "text": "Answer - Methane."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सोल्डर क्‍या है? और कहाँ उपयोग होता है?"
+   "text": "Q - What is solder and where is it used?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सोल्डर एक मिश्र धातु है जो टीन और लैड के मिश्रण से बनाया जाता है। इसे गिजली के तारो को जोड़ने में उपयोग किया जाता है।"
+   "text": "Answer - Solder is an alloy made from a mixture of tin and lead. It is used for joining electrical wires."
   },
   {
    "type": "text",
-   "text": "प्रश्न - हीरे तथा ग्रेफाइट के गुणों में क्या अंतर है?"
+   "text": "Q - What is the difference between the properties of diamond and graphite?"
   },
   {
    "type": "text",
-   "text": "उत्तर -"
+   "text": "Answer -"
   },
   {
    "type": "heading",
-   "text": "हीरा",
+   "text": "Diamond",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) यह रंगहीन, पारदर्शी, ठोस तथा कठोर होता है।",
-    "(ii) यह वियुत का कुचालक होता है।"
+    "(i) It is colourless, transparent, solid, and hard.",
+    "(ii) It is a poor conductor of electricity."
    ]
   },
   {
    "type": "heading",
-   "text": "ग्रेफाइट",
+   "text": "Graphite",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) यह काला, चमकदार, ठोस, बहुत मुलायम, चिकना और फिसलदार होता है।",
-    "(ii) यह वियुत का सुचालक होता है।"
+    "(i) It is black, shiny, solid, very soft, smooth, and slippery.",
+    "(ii) It is a good conductor of electricity."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - मिश्र धातुओ के बनाने के क्या फायदा है?"
+   "text": "Q - What are the advantages of making alloys?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मिश्र धातुओं के बनाने के फायदे:-"
+   "text": "Answer - Advantages of making alloys:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. मिश्र धातु तत्वों के मुकाबले अधिक मजबूत ओर कठोर होता है।",
-    "2. मिश्र धातुओ पर जंग नहीं लगता है।",
-    "3. मिश्र धातुओं से उपयोगी बस्तुए बनायी जाती है।"
+    "1. Alloys are stronger and harder than the constituent elements.",
+    "2. Alloys do not rust.",
+    "3. Useful objects are made from alloys."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - शुद्ध सोने के आभुषण क्यो नहीं बनाये जाते है?"
+   "text": "Q - Why is jewellery not made of pure gold?"
   },
   {
    "type": "text",
-   "text": "उत्तर - शुद्ध सोना 24 कैरेट का होता है। यह एक कोमल धातु हैं। अगर शुद्ध सोने का आभुषण बनाये जाते है तो वे अपना आकार नहीं रख सकते है। इसी कारण इसके आभूषण नहीं बनाये जाते है।"
+   "text": "Answer - Pure gold is 24 carat. It is a soft metal. If jewellery is made of pure gold, it cannot retain its shape. For this reason, jewellery is not made of it."
   },
   {
    "type": "icons",
@@ -672,19 +672,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अतिरिक्त लघु-प्र"
+     "label": "Additional Short Questions"
     },
     {
      "icon": "ic_2",
-     "label": "हीरा"
+     "label": "Diamond"
     },
     {
      "icon": "ic_3",
-     "label": "ग्रेफाइट"
+     "label": "Graphite"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

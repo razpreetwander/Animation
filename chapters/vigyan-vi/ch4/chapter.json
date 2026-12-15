@@ -1,5 +1,5 @@
 {
- "title": "पाठ-4 वस्तुओं के समूह बनाना",
+ "title": "Chapter 4: Sorting Materials into Groups",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -10,31 +10,46 @@
      "type": "list",
      "color": "blue",
      "items": [
-      "हमारे चारों ओर की वस्तुएँ अनेक प्रकार के पदार्थों से बनी है। इन सभी वस्तुओं की आकृतियाँ रंग ( वर्ण ) तथा गुण भिन्न-भिन्न होते है।",
-      "हमारे चारों ओर की वस्तुएँ एक या एक से अधिक पदार्थों से बनी होती हैं।"
+      "The objects around us are made up of a large variety of materials. All these objects have different shapes, colours, and properties.",
+      "Objects around us are made of one or more materials."
      ]
     },
     {
      "type": "text",
-     "text": "जैसे :- काँच , धातुएँ , प्लास्टिक , कागज , मृदा आदि।"
+     "text": "For example: Glass, metals, plastics, paper, soil, etc."
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "glass_cup", "label": "काँच" },
-      { "icon": "metal_key", "label": "धातुएँ" },
-      { "icon": "plastic_bottle", "label": "प्लास्टिक" },
-      { "icon": "paper_sheet", "label": "कागज" },
-      { "icon": "soil_clod", "label": "मृदा" }
+      {
+       "icon": "glass_cup",
+       "label": "Glass"
+      },
+      {
+       "icon": "metal_key",
+       "label": "Metals"
+      },
+      {
+       "icon": "plastic_bottle",
+       "label": "Plastics"
+      },
+      {
+       "icon": "paper_sheet",
+       "label": "Paper"
+      },
+      {
+       "icon": "soil_clod",
+       "label": "Soil"
+      }
      ]
     }
    ]
   },
   {
    "type": "def",
-   "term": "वस्तु :-",
-   "text": "एक ही पदार्थ से बनी होती है। या एक ही वस्तु कई पदार्थों से भी बनी हो सकती हैं।",
+   "term": "Object:",
+   "text": "An object may be made of a single material, or an object could also be made of many materials.",
    "color": "purple"
   },
   {
@@ -42,8 +57,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पदार्थ :-",
-     "text": "प्रत्येक वस्तु जिसका कोई निश्चित भार (द्रव्यमान) होता तथा वह स्थान घेरती है, पदार्थ कहलाता है पृथ्वी में पदार्थ तीन अवस्थाओं में मुख्यतः पाए जाते हैं ठोस, द्रव, एवं गैस ।",
+     "term": "Matter:",
+     "text": "Anything that has a definite mass and occupies space is called matter. On Earth, matter is mainly found in three states: solid, liquid, and gas.",
      "color": "orange"
     },
     {
@@ -60,21 +75,30 @@
    "blocks": [
     {
      "type": "def",
-     "term": "ठोस :-",
-     "text": "पदार्थ की वह अवस्था जिसमें आकार एवं आयतन दोनों निश्चित हो, ठोस कहलाता है।",
+     "term": "Solid:",
+     "text": "The state of matter that has both a definite shape and a definite volume is called solid.",
      "color": "red"
     },
     {
      "type": "text",
-     "text": "जैसे- लकड़ी, लोहा, बर्फ का टुकड़ा"
+     "text": "For example - Wood, iron, a piece of ice"
     },
     {
      "type": "icons",
      "color": "red",
      "items": [
-      { "icon": "wood_log", "label": "लकड़ी" },
-      { "icon": "iron_bar", "label": "लोहा" },
-      { "icon": "ice_cube", "label": "बर्फ का टुकड़ा" }
+      {
+       "icon": "wood_log",
+       "label": "Wood"
+      },
+      {
+       "icon": "iron_bar",
+       "label": "Iron"
+      },
+      {
+       "icon": "ice_cube",
+       "label": "A piece of ice"
+      }
      ]
     }
    ]
@@ -84,21 +108,30 @@
    "blocks": [
     {
      "type": "def",
-     "term": "द्रव :-",
-     "text": "पदार्थ की वह अवस्था जिसका आकार अनिश्चित एवं आयतन निश्चित हो द्रव कहलाता है।",
+     "term": "Liquid:",
+     "text": "The state of matter that has an indefinite shape and a definite volume is called liquid.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "जैसे – पानी, तेल, अल्कोहल"
+     "text": "For example – Water, oil, alcohol"
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "water", "label": "पानी" },
-      { "icon": "oil", "label": "तेल" },
-      { "icon": "alcohol_flask", "label": "अल्कोहल" }
+      {
+       "icon": "water",
+       "label": "Water"
+      },
+      {
+       "icon": "oil",
+       "label": "Oil"
+      },
+      {
+       "icon": "alcohol_flask",
+       "label": "Alcohol"
+      }
      ]
     }
    ]
@@ -108,33 +141,42 @@
    "blocks": [
     {
      "type": "def",
-     "term": "गैस :-",
-     "text": "पदार्थ की वह अवस्था जिसमें आकार एवं आयतन दोनों अनिश्चित होता हो गैस कहलाता है।",
+     "term": "Gas:",
+     "text": "The state of matter in which both shape and volume are indefinite is called gas.",
      "color": "purple"
     },
     {
      "type": "text",
-     "text": "जैसे- हवा, ऑक्सीजन, कार्बन डाइऑक्साइड।"
+     "text": "For example - Air, oxygen, carbon dioxide."
     },
     {
      "type": "icons",
      "color": "purple",
      "items": [
-      { "icon": "wind_air", "label": "हवा" },
-      { "icon": "oxygen_tank", "label": "ऑक्सीजन" },
-      { "icon": "co2_cloud", "label": "कार्बन डाइऑक्साइड" }
+      {
+       "icon": "wind_air",
+       "label": "Air"
+      },
+      {
+       "icon": "oxygen_tank",
+       "label": "Oxygen"
+      },
+      {
+       "icon": "co2_cloud",
+       "label": "Carbon dioxide"
+      }
      ]
     }
    ]
   },
   {
    "type": "text",
-   "text": "हम अपने दैनिक जीवन में कई वस्तुओं का उपयोग करते हैं तथा कई वस्तुओं का उपभोग करते हैं, पर उनमें हर वस्तु अलग-अलग प्रकार की होती है।"
+   "text": "We use and consume many objects in our daily life, and each of those objects is of a different kind."
   },
   {
    "type": "def",
-   "term": "पदार्थों के गुण :-",
-   "text": "किसी पदार्थ को बनाने के लिए किसी पदार्थ का चयन उस पदार्थ के गुणों तथा उपयोग की जाने वाली वस्तु के प्रयोजन पर निर्भर है।",
+   "term": "Properties of materials:",
+   "text": "We choose a material to make an object depending on its properties and the purpose for which the object is to be used.",
    "color": "green"
   },
   {
@@ -142,17 +184,17 @@
    "blocks": [
     {
      "type": "def",
-     "term": "दिखावट :-",
-     "text": "पदार्थ प्रायः एक-दूसरे से भिन्न दिखाई देते हैं।",
+     "term": "Appearance:",
+     "text": "Materials usually look different from each other.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "जैसे :- लकड़ी लोहे से बिल्कुल भिन्न दिखाई देती है।"
+     "text": "For example: Wood looks very different from iron."
     },
     {
      "type": "text",
-     "text": "कुछ पदार्थ चमकदार , खुरदरे , चिकने , कठोर तथा कोमल लगते हैं।"
+     "text": "Some materials appear shiny, rough, smooth, hard, or soft."
     },
     {
      "type": "figure",
@@ -165,14 +207,14 @@
   },
   {
    "type": "def",
-   "term": "कोमल पदार्थ :-",
-   "text": "वे पदार्थ जिन्हें आसानी से संपीड़ित किया अथवा खरोंचा जा सकता हैं।",
+   "term": "Soft materials:",
+   "text": "Materials which can be compressed or scratched easily.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "कठोर पदार्थ :-",
-   "text": "वे पदार्थ जिन्हें संपीड़ित करना कठिन होता है।",
+   "term": "Hard materials:",
+   "text": "Materials which are difficult to compress.",
    "color": "red"
   },
   {
@@ -180,22 +222,34 @@
    "blocks": [
     {
      "type": "def",
-     "term": "धातु :-",
-     "text": "पदार्थ जिनमें इस प्रकार की द्युति होती है, वे प्रायः धातु होते है।",
+     "term": "Metals:",
+     "text": "Materials that have such lustre are usually metals.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "उदाहरण :- लोहा , ताँबा , एलुमिनियम तथा सोना आदि।"
+     "text": "Examples: Iron, copper, aluminium, and gold, etc."
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "iron_bar", "label": "लोहा" },
-      { "icon": "copper_wire", "label": "ताँबा" },
-      { "icon": "aluminium_foil", "label": "एलुमिनियम" },
-      { "icon": "gold_bar", "label": "सोना" }
+      {
+       "icon": "iron_bar",
+       "label": "Iron"
+      },
+      {
+       "icon": "copper_wire",
+       "label": "Copper"
+      },
+      {
+       "icon": "aluminium_foil",
+       "label": "Aluminium"
+      },
+      {
+       "icon": "gold_bar",
+       "label": "Gold"
+      }
      ]
     }
    ]
@@ -205,23 +259,23 @@
    "blocks": [
     {
      "type": "def",
-     "term": "विलेय :-",
-     "text": "कुछ पदार्थ जल में घुल जाते है।",
+     "term": "Soluble:",
+     "text": "Some substances dissolve in water.",
      "color": "green"
     },
     {
      "type": "text",
-     "text": "जैसे :- पानी और नमक ।"
+     "text": "For example: Water and salt."
     },
     {
      "type": "def",
-     "term": "अविलेय :-",
-     "text": "कुछ पदार्थ जल के साथ मिश्रित नही होते है।",
+     "term": "Insoluble:",
+     "text": "Some substances do not mix with water.",
      "color": "red"
     },
     {
      "type": "text",
-     "text": "जैसे :- पानी और धूल।"
+     "text": "For example: Water and dust."
     },
     {
      "type": "figure",
@@ -237,8 +291,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पारदर्शिता :-",
-     "text": "पदार्थों का वह गुण है जिसमे वह प्रकाश को स्वंय से पार जाने की अनुमति देते हैं।",
+     "term": "Transparency:",
+     "text": "It is the property of materials by which they allow light to pass through them.",
      "color": "purple"
     },
     {
@@ -255,21 +309,30 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पारदर्शी :-",
-     "text": "ऐसा पदार्थ जिसके आर पार देखा जा सकता है पारदर्शी पदार्थ कहते हैं। पारदर्शी पदार्थों में प्रकाश आर-पार जा सकता है।",
+     "term": "Transparent:",
+     "text": "Substances or materials through which things can be seen are called transparent materials. Light can pass through transparent materials.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "जैसे- कांच, जल, वायु"
+     "text": "For example - Glass, water, air"
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "glass_cup", "label": "कांच" },
-      { "icon": "water", "label": "जल" },
-      { "icon": "wind_air", "label": "वायु" }
+      {
+       "icon": "glass_cup",
+       "label": "Glass"
+      },
+      {
+       "icon": "water",
+       "label": "Water"
+      },
+      {
+       "icon": "wind_air",
+       "label": "Air"
+      }
      ]
     }
    ]
@@ -279,21 +342,30 @@
    "blocks": [
     {
      "type": "def",
-     "term": "अपारदर्शी :-",
-     "text": "वैसे पदार्थ जिनमें से होकर आप वस्तुओं के आर-पार नहीं देख सकते उन्हें अपारदर्शी पदार्थ कहते हैं",
+     "term": "Opaque:",
+     "text": "Materials through which you are not able to see objects are called opaque materials.",
      "color": "red"
     },
     {
      "type": "text",
-     "text": "जैसे- पेपर, धातुएं, लकड़ी"
+     "text": "For example - Paper, metals, wood"
     },
     {
      "type": "icons",
      "color": "red",
      "items": [
-      { "icon": "paper_sheet", "label": "पेपर" },
-      { "icon": "metal_key", "label": "धातुएं" },
-      { "icon": "wood_log", "label": "लकड़ी" }
+      {
+       "icon": "paper_sheet",
+       "label": "Paper"
+      },
+      {
+       "icon": "metal_key",
+       "label": "Metals"
+      },
+      {
+       "icon": "wood_log",
+       "label": "Wood"
+      }
      ]
     }
    ]
@@ -303,20 +375,26 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पारभासी :-",
-     "text": "वैसे पदार्थ जिससे आप आपकी वस्तु को आर पार देख तो सकते हैं परंतु स्पष्ट रूप से नहीं इन पदार्थों को पारभासी पदार्थ कहते हैं।",
+     "term": "Translucent:",
+     "text": "The materials through which objects can be seen, but not clearly, are known as translucent materials.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "जैसे- बटर पेपर, मोटी काँच"
+     "text": "For example - Butter paper, thick glass"
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "butter_paper", "label": "बटर पेपर" },
-      { "icon": "thick_glass", "label": "मोटी काँच" }
+      {
+       "icon": "butter_paper",
+       "label": "Butter paper"
+      },
+      {
+       "icon": "thick_glass",
+       "label": "Thick glass"
+      }
      ]
     }
    ]
@@ -326,8 +404,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "आर्किमीडीज का सिद्धांत ( Principle of Archimedes ) :-",
-     "text": "जब कोई वस्तु किसी द्रव में पूरी अथवा आंशिक रूप से डुबोई जाती है तो उसके भार में कमी का आभास होता है । भार में यह आभासी कमी वस्तु द्वारा हटाए गए द्रव के भार के बराबर होती हैं इसे ‘ आर्किमीडीज का सिद्धान्त ’ कहते हैं । इसके अनुप्रयोग निम्न प्रकार हैं –",
+     "term": "Archimedes' Principle:",
+     "text": "When an object is immersed fully or partially in a fluid, it experiences an apparent loss in weight. This apparent loss in weight is equal to the weight of the fluid displaced by the object. This is called Archimedes' Principle. Its applications are as follows –",
      "color": "blue"
     },
     {
@@ -341,7 +419,7 @@
      "type": "list",
      "color": "blue",
      "items": [
-      "लोहे की बनी छोटी – गेंद पानी में डूब जाती है तथा बड़ा जहाज तैरता रहता है क्योंकि जहाज द्वारा विस्थापित किए गए जल का भार उसके भार के बराबर होता है ।"
+      "A small ball made of iron sinks in water, whereas a large ship keeps floating because the weight of the water displaced by the ship is equal to its weight."
      ]
     }
    ]

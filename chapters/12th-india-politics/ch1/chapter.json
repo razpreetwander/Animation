@@ -1,161 +1,161 @@
 {
- "title": "पुनरावृति नोटस",
+ "title": "Revision Notes",
  "subtitle": "POLITICS IN INDIA II · GRADE 12 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "भाग-2 पाठ-1",
+   "text": "Part-2 Chapter-1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "राष्ट्र-निर्माण की चुनौतियाँ स्मरणीय बिन्दु-"
+   "text": "Challenges of Nation Building: Key Points to Remember -"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति नोटस",
+   "caption": "Revision Notes",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. स्वतंत्र भारत के प्रथम प्रधानमंत्री जवाहरलाल नेहरू का प्रसिद्ध भाषण (सन् 1947 के 14-15 अगस्त की मध्यरात्रि) 'भाग्यवधू से चिर-प्रतीक्षित भेंट' या 'ट्रिस्ट विद् डेस्टिनी' के नाम से जाना गया।",
-    "2. यह भाषण उन्होंने संविधान सभा के विशेष सत्र को संबोधित करते समय दिया था।",
-    "3. स्वाधीनता के तुरंत पश्चात्‌, भारत को कई चुनौतियों का सामना करना पड़ा, जैसे-देश को एक रखने की चुनौती, लोकतंत्र को कायम करना तथा विकास एवं कल्याण सुनिश्चित करने तथा आर्थिक विकास एवं गरीबी व बेरोजगारी उन्मूलन के लिए प्रभावी कदम उठाना।",
-    "4. भारत के विभाजन के समय, मुहम्मद अली जिन्ना ने द्वि-राष्ट्र सिद्धांत का प्रतिपादन किया, जिसमें मुस्लिमों के लिए अलग राष्ट्र के निर्माण की माँग की गई। इसके परिणामस्वरूप भारत और पाकिस्तान का विभाजन हुआ तथा इससे अनेक समस्याएँ उत्पन्न हुई, जैसे-पश्चिम व पूर्व पाकिस्तान, पश्चिमोत्तर सीमा-प्रांत का विलय, गैर-मुस्लिम आबादी वाले पंजाब व बंगाल प्रांत, अल्पसंख्यकों की समस्याएँ आदि।",
-    "5. सन् 1947 का यह विभाजन आकस्मिक, अनियोजित और त्रासदी से भरा हुआ था। इसने धर्म के नाम पर समुदाय बाँट दिए, औरतों को अगवा कर लिया गया या मार दिया गया, शरणार्थियों का शरणार्थी शिविर में जीवन काटना, वित्तीय संपदा का भी विभाजन हुआ तथा हिन्दू-मुस्लिम प्रतिस्पर्धा शुरू हो गई।",
-    "6. ब्रिटिश इंडिया दो हिस्सों में था। एक हिस्से में ब्रिटिश प्रभुत्व वाले भारतीय प्रांत थे, तो दूसरे हिस्से में देसी रजवाड़े। ब्रिटिश प्रभुत्व वाले भारतीय प्रांतों पर अंग्रेजी सरकार का सीधा नियंत्रण था व देसी रजवाड़े ब्रिटिश राज की सर्वोच्च सत्ता को स्वीकारते थे व इसके अंतर्गत वे अपने राज्य के घरेलू मामलों का शासन चलाते थे।",
-    "7. स्वतंत्रता के तुरंत पश्चात्‌, रजवाड़ों का विलय करना एक गंभीर समस्या के रूप में उभरकर आया। कारण-अंग्रेजी शासन ने घोषणा की कि भारत पर ब्रिटिश प्रभुत्व के साथ ही रजवाड़े भी ब्रिटिश अधीनता से आज़ाद हो जाएँगे और यहाँ के राजाओं को अधिकार होगा कि वे अपनी मर्जी से भारत या पाकिस्तान में शामिल हो सकते हैं या अपनी स्वाधीनता भी कायम रख सकते हैं।",
-    "8. देसी रजवाड़ों की इस चर्चा से तीन बातें सामने आई। पहली अधिकतर रजवाड़ों के लोग भारतीय संघ में शामिल होना चाहते थे, दूसरी भारत सरकार का रुख लचीला था, जो कुछ इलाकों को स्वायत्तता देने के लिए भी तैयार था, तीसरा विभाजन की वजह से देश की क्षेत्रीय अखंडता व एकता का सवाल।",
-    "9. सरदार बल्लभभाई पटेल ने रजवाड़ों को भारतीय संघ में मिलाने के लिए बहुत महत्वपूर्ण भूमिका निभाई। परन्तु जूनागढ़, हैदराबाद, कश्मीर व मणिपुर की रियासतों का विलय बाकियों की तुलना में थोड़ा कठिन साबित हुआ।",
-    "10. हैदराबाद की रियासत बहुत बड़ी थी व वहाँ का शासक ‘निज़ाम' कहा जाता था। वहाँ के लोग निज़ाम के शासन से दुखी थे,"
+    "1. The famous speech delivered by Jawaharlal Nehru, the first Prime Minister of independent India (at midnight on 14-15 August 1947), came to be known as 'Tryst with Destiny'.",
+    "2. He delivered this speech while addressing a special session of the Constituent Assembly.",
+    "3. Immediately after independence, India had to face several challenges, such as the challenge of shaping a united nation, establishing democracy, ensuring development and well-being, and taking effective steps for economic development and the eradication of poverty and unemployment.",
+    "4. At the time of India's Partition, Muhammad Ali Jinnah propounded the 'two-nation theory', demanding the creation of a separate nation for Muslims. As a result, India and Pakistan were partitioned, which gave rise to numerous problems, such as West and East Pakistan, the merger of the North-West Frontier Province, the provinces of Punjab and Bengal with non-Muslim populations, the problems of minorities, etc.",
+    "5. This Partition of 1947 was sudden, unplanned, and tragic. It divided communities in the name of religion; women were abducted or killed; refugees had to spend their lives in refugee camps; financial assets were also divided; and Hindu-Muslim rivalry began.",
+    "6. British India was divided into two parts: one part consisted of the British Indian Provinces, and the other consisted of the Princely States. The British Indian Provinces were directly under the control of the British government, while the Princely States accepted the paramountcy of the British Crown and, under it, governed the internal affairs of their states.",
+    "7. Immediately after independence, the integration of the Princely States emerged as a serious problem. The reason was that British rule announced that along with British paramountcy over India, the Princely States would also become free from British suzerainty, and the rulers there would have the right to join either India or Pakistan according to their wish or even maintain their independence.",
+    "8. Three points emerged from this discussion of the Princely States. First, the people of most of the Princely States wanted to join the Indian Union. Second, the approach of the Government of India was flexible, as it was prepared to grant autonomy to some regions. Third, due to Partition, there was the question of the territorial integrity and unity of the country.",
+    "9. Sardar Vallabhbhai Patel played a very important role in integrating the Princely States into the Indian Union. However, the integration of the states of Junagadh, Hyderabad, Kashmir, and Manipur proved somewhat more difficult compared to the others.",
+    "10. The Princely State of Hyderabad was very large, and its ruler was called the 'Nizam'. The people there were unhappy with the Nizam's rule,"
    ]
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "उन्होंने उसके खिलाफ आन्दोलन छेड़ दिया व जवाब में निजाम ने भी एक अर्धसैनिक बल 'रज़ाकार' रवाना किया।",
+   "term": "Therefore,",
+   "text": "they launched a movement against him, and in response the Nizam also deployed a paramilitary force called the 'Razakars'.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "11. रज़ाकारों के सांप्रदायिक व अत्याचारी खेमे को देखते हुए भारतीय सेना ने सितंबर, 1948 में लम्बे संघर्ष के बाद रज़ाकारों को काबू में किया व निज़ाम के आत्मसमर्पण के साथ ही हैदराबाद का भारत में विलय हो गया।",
-    "12. मणिपुर के महाराजा बोधचंद्र सिंह ने भारत सरकार के साथ भारतीय संघ में अपनी रियासत के विलय के समझौते पर हस्ताक्षर किए थे, जिसमें मणिपुर की स्वायत्तता बरकरार रखने का आश्वासन दिया गया था।",
-    "13. जनमत के दबाव में महाराजा ने 1948 के जून में चुनाव करवाया, जिसने मणिपुर में संवैधानिक राजतंत्र कायम किया। इसके साथ ही मणिपुर भारत का पहला भाग बन गया, जहाँ सार्वभौम वयस्क मताधिकार के सिद्धांत को अपनाकर चुनाव हुए।",
-    "14. मणिपुर की निर्वाचित विधानसभा से परामर्श किए बगैर भारत सरकार ने महाराजा पर मणिपुर को भारत संघ में विलय वाले समझौते पर हस्ताक्षर करने के लिए दबाव डाला व इसमें भारत सरकार को सफलता भी मिली।",
-    "15. आजादी और बँटवारे के बाद हमारे नेताओं को चिंता हुई कि अगर भाषा के आधार पर प्रांत बनाए गए, तो देश की अखंडता व एकता को खतरा पैदा हो सकता है।",
-    "16. इसीलिए लोकतंत्र की भावना को कायम करते हुए भाषा के आधार पर राज्यों का पुनर्गठन हुआ, जिसने कुछ सीमा तक राज्यों की क्षेत्रीय व भाषाई स्वायत्तता को बरकरार भी रखा।",
-    "17. इस तरह के संघर्षों से बाध्य होकर केंद्र सरकार ने 1953 में राज्य पुनर्गठन आयोग बनाया, जिसका काम राज्यों के सीमांकन के मामले पर गौर करना था तथा इस आयोग ने भाषा के आधार पर राज्यों की सीमाओं के निर्धारण का समर्थन किया।",
-    "18. इस आयोग की रिपोर्ट के आधार पर 1956 में राज्य पुनर्गठन अधिनियम पास हुआ व इसके आधार पर 14 राज्य और 6 केंद्र शासित प्रदेश बनाए गए।"
+    "11. Seeing the communal and oppressive actions of the Razakars, the Indian Army in September 1948, after a prolonged struggle, brought the Razakars under control, and with the surrender of the Nizam, Hyderabad merged with India.",
+    "12. The Maharaja of Manipur, Bodhachandra Singh, signed the Instrument of Accession with the Government of India for the merger of his state into the Indian Union, in which an assurance was given to maintain the autonomy of Manipur.",
+    "13. Under the pressure of public opinion, the Maharaja held elections in June 1948, which established a constitutional monarchy in Manipur. With this, Manipur became the first part of India where elections were held by adopting the principle of universal adult franchise.",
+    "14. Without consulting the elected Legislative Assembly of Manipur, the Government of India pressurised the Maharaja into signing a Merger Agreement integrating Manipur into the Indian Union, and the Government of India succeeded in this.",
+    "15. After Independence and Partition, our leaders were worried that if provinces were created on the basis of language, it might pose a threat to the integrity and unity of the country.",
+    "16. Therefore, upholding the spirit of democracy, the reorganisation of states on a linguistic basis took place, which also preserved the regional and linguistic autonomy of the states to some extent.",
+    "17. Compelled by such struggles, the Central Government set up the States Reorganisation Commission in 1953, whose task was to look into the question of redrawing the boundaries of states, and this Commission supported determining the boundaries of states on the basis of language.",
+    "18. On the basis of this Commission's report, the States Reorganisation Act was passed in 1956, and on its basis 14 states and 6 union territories were created."
    ]
   },
   {
    "type": "text",
-   "text": "14-15 अगस्त को मध्यरात्रि हिन्दुस्तान आजाद हुआ तथा भारत व पाकिस्तान के रूप में दो राष्ट्र आसितत्व में आये विभाजन से देश की एकता खण्डित हो गई। 14-15 अगस्त की मध्यरात्रि को जवाहर लाल नेहरू का भाषण ट्रस्ट विद डेस्टिनी के नाम से जाना जाता है। दि राष्ट्र के सिद्धांत पर धार्मिक बहुसंख्या को विभाजन का आधार बनाया गया जिसमे मुख्य रूप से पंजाब व बंगाल प्रभावित हुए इसीलिये पाकिस्तान पश्चिमी व पूर्वी पाकिस्तान के रूप में आसितत्व में आया। स्वतंत्रता के पश्चात दो बातों पर आम सहमति थी। देश का शासन लोकतांत्रिक तरीके से चलाया जायेगा। सरकार सबके भले के लिए कार्य करेगी। आजादी के बाद देश के समक्ष मुख्य तीन चुनौतियां थी-"
+   "text": "India attained independence at midnight on 14-15 August, and two nations came into existence as India and Pakistan; Partition shattered the unity of the country. Jawaharlal Nehru's speech at midnight on 14-15 August is known as 'Tryst with Destiny'. On the basis of the two-nation theory, religious majority was made the basis of Partition, which mainly affected Punjab and Bengal; therefore Pakistan came into existence as West and East Pakistan. After Independence, there was consensus on two things: the country would be governed through a democratic system, and the government would work for the good of all. After Independence, the country faced three main challenges:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. देश को एकता के सूत्र में बांधना एकता एवं अखंडता की चुनौती- भारत अपने आकार ओअर विविधता में किसी महादेश के बराबर था। यहाँ विभिन्न भाषा, संस्कृति और धर्मों के अनुयायी रहते थे, इन सभी को एकजुट करने की चुनौती थी।",
-    "2. लोकतंत्र की स्थापना भारत ने संसदीय शासन पर आधारित प्रतिनिधित्वमूलक लोकतंत्र को अपनाया है। और भारतीय संविधान में प्रत्येक नागरिक को मौलिक अधिकार तथा मतदान का अधिकार दिया गया है।",
-    "3. सबका विकास समानता पर आधारित विकास- ऐसा विकास जिससे सम्पूर्ण समाज का कल्याण हो, न कि किसी एक वर्ग का अर्थात्‌ सभी के दात समानता का व्यवहार किया जाए और सामाजिक रूप से वंचित वर्गों तथा धार्मिक सांस्कृतिक"
+    "1. Shaping a United Nation (Challenge of Unity and Integrity): India was equal to a continent in its size and diversity. Followers of different languages, cultures, and religions lived here; the challenge was to unite all of them.",
+    "2. Establishing Democracy: India has adopted representative democracy based on parliamentary governance, and the Indian Constitution grants fundamental rights and the right to vote to every citizen.",
+    "3. Development of All (Development Based on Equality): Such development as brings about the welfare of the entire society and not of any one section—that is, everyone is treated equally and socially disadvantaged groups as well as religious and cultural"
    ]
   },
   {
    "type": "text",
-   "text": "अल्पसंख्यक समुदायों को विशेष सुरक्षा दी जाए। विभाजन की रूप रेखा स्पष्ट न होने के कारण 14-15 अगस्त की मध्यरात्रि तक भी लोगों को यह पता नहीं था कि वह भारत में हैं या पाकिस्तान में। विभाजन की सबसे कठिन व भयानक समस्या अल्पसंख्यकों की थी। पाकिस्तान में हिंदू व सिखों की बड़ी तादाद थी जबकि भारत में मुसलमान अल्पसंख्यको की संख्या कुल आबादी का 12 प्रतिशत थी। शरणार्थियों का पुनर्वास भी सरकार के लिए एक समस्या थी।"
+   "text": "minority communities are given special protection. Because the blueprint of Partition was not clear, even until midnight on 14-15 August people did not know whether they were in India or in Pakistan. The hardest and most terrible problem of Partition was that of minorities. There was a large number of Hindus and Sikhs in Pakistan, whereas the Muslim minority in India accounted for 12 per cent of the total population. The rehabilitation of refugees was also a problem for the government."
   },
   {
    "type": "text",
-   "text": "एक दूसरी विकट समस्या हिंसा व मारकाट की थी जो दोनों तरफ काबू से बाहर हो गई थी। लाखों शरणार्थियों के लिए देश की आजादी का मतलब था बेघर और बेठिकाना होकर महीनों और कभी सालों तक किसी शरणार्थी शिविर में जिंदगी गुजारना था। विभाजन के दौरान लगभग 80 लाख लोगों को सीमा पार जाना पड़ा। 5 से 10 लाख लोगों को जान से हाथ धोना पड़ा। बच्चे मां-बाप से बिछुड़ गये हजारों महिलाओं को अगवा किया गया कुछ परिवारों ने कुल की मर्यादा के नाम पर खुद ही बहू बेटियों को मार डाला।"
+   "text": "A second grave problem was violence and killings, which had gone out of control on both sides. For lakhs of refugees, the country's independence meant becoming homeless and shelterless and spending months, and sometimes years, in a refugee camp. During Partition, about 80 lakh people had to migrate across the border. 5 to 10 lakh people lost their lives. Children were separated from their parents, thousands of women were abducted, and some families themselves killed their own daughters-in-law and daughters in the name of family honour."
   },
   {
    "type": "text",
-   "text": "30 जनवरी 1948 को गांधीजी की एक हिंदू अतिवादी नाथूराम गोडसे द्वारा हत्या के बाद विभाजन से जुड़े क्रोध व हिंसा जादुई तौर पर मंद पड़ गयी। आजादी के बाद भारत में रह गये एक अल्पसंख्यक मुस्लिम परिवार के समक्ष आई समस्याओं पर आधारित फिल्म “गर्म हवा’ सन् 1973 में बनी थी। स्वतंत्रता के समय भारत में देशी रियासतों की संख्या 565 थी जिन्हें ब्रिटिश सरकार उनकी स्वेच्छा पर छोड़ गई थी इन रियासतों का भारत में विलय एक महत्वपूर्ण कार्य था। सरदार वल्लभ भाई पटेल ने श्री वी.पी."
+   "text": "After Gandhiji's assassination on 30 January 1948 by a Hindu extremist, Nathuram Godse, the anger and violence associated with Partition subsided as if by magic. The film 'Garam Hawa', based on the problems faced by a minority Muslim family that remained in India after Independence, was made in 1973. At the time of Independence, there were 565 Princely States in India, which the British government had left to their own discretion; integrating these states into India was an important task. Sardar Vallabhbhai Patel, along with Shri V.P."
   },
   {
    "type": "text",
-   "text": "मेनन के साथ इस समस्या को बड़े ही सुनियोजित ढंग से सुलझाया। रजवाड़ों का भारतीय संघ ने विलय सहमति पत्र 'इंस्ट्रमेंट ऑफ एक्सेशन' पर हस्ताक्षर द्वारा होता था। हैदराबाद, काश्मीर, जूनागढ़ व मणिपुर का विलय अन्य रियासतों की तुलना में थोड़ा कठिन साबित हुआ। केन्द्रीय सरकार ने 1953 में राज्य पुनर्गठन आयोग की स्थापना की। आयोग ने अपनी रिपोर्ट में कहा कि राज्यों का निर्माण वहां बोली जाने वाली भाषाओं के आधार पर किया जाये।"
+   "text": "Menon, resolved this problem in a very well-planned manner. The merger of the Princely States into the Indian Union took place through signing the 'Instrument of Accession'. The accession of Hyderabad, Kashmir, Junagadh, and Manipur proved somewhat more difficult compared to other Princely States. The Central Government established the States Reorganisation Commission in 1953. In its report, the Commission stated that states should be formed on the basis of the languages spoken there."
   },
   {
    "type": "text",
-   "text": "तेलुगु भाषी राज्य आंध्र प्रदेश के निर्माण के लिये पोट्टी श्री रामुलु ने आमरण अनशन किया जिसमें उनकी मृत्यु हो गई। 1956 में राज्य पुनर्गठन अधिनियम पारित हुआ जिसके आधार पर 14 राज्य व 6 केन्द्र शासित प्रदेश बनाये गये। क्षेत्रीय संस्कृति व क्षेत्रीय असंतुलन के आधार पर तीन राज्य झारखण्ड, छत्तीसगढ़ व उत्तरांचल (अब उत्तराखण्ड) सन् 2000 में बनाये गये हैं। आंध्र प्रदेश में तेलंगाना, महाराष्ट्र में विदर्भ व पश्चिमी उत्तर प्रदेश में हरित प्रदेश राज्य बनान के लिये आंदोलन अब भी चल रहे हैं।"
+   "text": "For the creation of the Telugu-speaking state of Andhra Pradesh, Potti Sriramulu went on a fast unto death, in which he died. In 1956, the States Reorganisation Act was passed, on the basis of which 14 states and 6 union territories were created. On the basis of regional culture and regional imbalance, three states—Jharkhand, Chhattisgarh, and Uttaranchal (now Uttarakhand)—were created in the year 2000. Movements are still going on to create Telangana in Andhra Pradesh, Vidarbha in Maharashtra, and Harit Pradesh in Western Uttar Pradesh."
   },
   {
    "type": "text",
-   "text": "भाषा की समस्या को हल करने के लिये त्रिभाषायी फार्मूले को अपनाया गया था।"
+   "text": "To solve the language problem, the Three-Language Formula was adopted."
   },
   {
    "type": "text",
-   "text": "भारत के विभाजन का आधार धार्मिक बहुसंख्या को बनाया गया। जिसके कारण कई प्रकार की समस्याएँ उत्पन्न हुई जिनका विवरण निम्नलिखित है-"
+   "text": "Religious majority was made the basis of the Partition of India, due to which several kinds of problems arose, the details of which are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. मुसलमानों की जनसंख्या के आधार पर पाकिस्तान में दो इलाके शामिल होगे पश्चिमी पाकिस्तान और पूर्वी पाकिस्तान और इनके मध्य में भारतीय भू-भाग का बड़ा विस्तार रहेगा।",
-    "2. मुस्लिम-बहुल प्रत्येक इलाका पाकिस्तान में जाने को राजी नहीं था। पश्चिमोत्तर सीमाप्रांत के नेता खान-अब्दुल गफ्फार खाँ जिन्हें 'सीमांत गांधी’ के नाम से जाना जाता है, वह “द्वि-राष्ट्र सिद्धांत' के एकदम खिलाफ थे।",
-    "3. “ब्रिटिश इंडिया’ के मुस्लिम-बहुल प्रान्त पंजाब और बंगाल में अनेक हिस्से बहुसंख्यक गैर-मुस्लिम आबादी वाले थे। ऐसे में इन प्रान्तों का बँटवारा धार्मिक बहुसंख्या के आधार पर जिले या उससे निचले स्तर के प्रशासनिक हलके को आधार बनाकर किया गया।",
-    "4. भारत विभाजन केवल धर्म के आधार पर हुआ था। इसलिए दोनों ओर के अल्पसंख्यक वर्ग बड़े असमंजस में थे, कि उनका क्या होगा। वह कल से पाकिस्तान के नागरिक होगों या भारत के।",
-    "5. विभाजन की समस्या:- भारत-विभाजन की योजना में यह नहीं कहा गया कि दोनों भागों से अल्पसंख्यकों का विस्थापन भी होगा। विभाजन से पहले ही दोनों देशों के बँटने वाले इलाकों में हिन्दु-मुस्लिम दंगे भड़क उठे। पश्चिमी पंजाब में रहने वाले अल्पसंख्यक गैर मुस्लिम लोगों को अपना घर-बार, जमीन-जायदाद छोड़कर अपनी जान बचाने के लिए वहाँ से पूर्वी पंजाब या भारत आना पड़ा। और इसी प्रकार मुसलमानों को पाकिस्तान जाना पड़ा।",
-    "6. विभाजन की प्रक्रिया में भारत की भूमि का ही बँटवारा नहीं हुआ बल्कि भारत की सम्पदा का भी बँटवारा हुआ।",
-    "7. आजादी एवं विभाजन के कारण भारत को विरासत के रूप में शरणार्थियों के पुर्ववास की समस्या मिली। लोगों के पुनर्वास को बड़े ही संयम ढंग से व्यावहारिक रूप प्रदान किया। शरणार्थियों के पुनर्वास के लिए सर्वप्रथम एक पुनर्वास मंत्रालय बनाया गया।"
+    "1. On the basis of Muslim population, Pakistan would comprise two territories—West Pakistan and East Pakistan—and between them there would be a large expanse of Indian territory.",
+    "2. Not every Muslim-majority area was willing to go to Pakistan. Khan Abdul Ghaffar Khan, the leader of the North-West Frontier Province who is known as 'Frontier Gandhi', was completely opposed to the 'two-nation theory'.",
+    "3. In the Muslim-majority provinces of 'British India', Punjab and Bengal, several parts had a majority non-Muslim population. Thus, the division of these provinces was carried out on the basis of religious majority by taking the district or lower-level administrative unit as the basis.",
+    "4. The Partition of India had taken place solely on the basis of religion. Therefore, the minorities on both sides were in great confusion about what would happen to them—whether from the next day they would be citizens of Pakistan or of India.",
+    "5. Problem of Partition: The scheme of India's Partition did not state that there would also be a transfer of minorities from both parts. Even before Partition, Hindu-Muslim riots broke out in the areas to be divided in both countries. Minority non-Muslims living in West Punjab had to leave their homes, land, and property and come to East Punjab or India to save their lives. And similarly, Muslims had to go to Pakistan.",
+    "6. In the process of Partition, it was not only India's land that was divided, but India's assets were also divided.",
+    "7. Due to Independence and Partition, India inherited the problem of refugee rehabilitation. The rehabilitation of people was carried out practically with great restraint. First of all, a Ministry of Rehabilitation was set up for the rehabilitation of refugees."
    ]
   },
   {
    "type": "heading",
-   "text": "राज्यों का पुनर्गठन",
+   "text": "Reorganisation of States",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "औपनिवेशिक शासन के समय प्रातो का गठन प्रशासनिक सुविधा के अनुसार किया गया था, लेकिन स्वतंत्र भारत में भाषाई और सांस्कृतिक बहुलता के आधार पर राज्यों के गठन की माँग हुई। भाषा के आधार पर प्रांतो के गठन का राजनीतिक मुद्दा कांग्रेस के नागपुर अधिवेशन (1920) में पहली बार शामिल किया गया था। तेलगुभाषी, लोगों ने माँग की कि मद्रास प्रांत के तेलुगुभाषी इलाकों को अलग करके एक नया राज्य आंध्र प्रदेश बनाया जाए। आंदोलन के दौरान काँग्रेस के एक वरिष्ठ नेता पोट्टी श्री रामुलू की लगभग 56 दिनों की भूख-हड़ताल के बाद मृत्यु हो गई। इसके कारण सरकार को दिसम्बर 1952 में आध्र प्रदेश नाम से अलग राज्य बनाने की घोषण करनी पड़ी। इस प्रकार आंध्रप्रदेश भाषा के आधार पर गठित पहला राज्य बना।"
+   "text": "During colonial rule, provinces were formed according to administrative convenience, but in independent India, demands were raised for the formation of states on the basis of linguistic and cultural plurality. The political issue of reorganising provinces on a linguistic basis was first included in the Nagpur Session of the Congress (1920). Telugu-speaking people demanded that the Telugu-speaking areas of the Madras province be separated to form a new state, Andhra Pradesh. During the movement, a senior Congress leader, Potti Sriramulu, died after a hunger strike of about 56 days. Because of this, the government had to announce the creation of a separate state named Andhra Pradesh in December 1952. Thus, Andhra Pradesh became the first state formed on a linguistic basis."
   },
   {
    "type": "heading",
-   "text": "राज्य पुनर्गठन आयोग (SRC)",
+   "text": "States Reorganisation Commission (SRC)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "1953 में केन्द्र सरकार ने उच्चतम न्यायालय के भूतपूर्व न्यायाधीश फजल अली की अध्यक्षता में तीन सदस्यीय राज्य पुनर्गठन आयोग का गठन किया। आयोग की प्रमुख सिफारिशे:-"
+   "text": "In 1953, the Central Government constituted a three-member States Reorganisation Commission under the chairmanship of Fazl Ali, a former judge of the Supreme Court. Major recommendations of the Commission:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. त्रिस्तरीय (भाग A/B/C) राज्य प्रणाली को समाप्त किया जाए।",
-    "2. केवल 3 केन्द्रशासित क्षेत्रों (अंडमान और निकोबार, दिल्ली, मणिपुर) को छोड़कर बाकी के न्द्रशासित क्षेत्रों को"
+    "1. The three-tier (Part A/B/C) state system should be abolished.",
+    "2. Leaving only 3 centrally administered territories (Andaman and Nicobar, Delhi, Manipur), the remaining centrally administered territories should be"
    ]
   },
   {
    "type": "text",
-   "text": "उनके नजदीकी राज्यों में मिला दिया जाए।"
+   "text": "merged with their neighbouring states."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "3. राज्यों की सीमा का निर्धारण वहाँ पर बोली जाने वाली भाषा होनी चाहिए। इस आयोग ने अपनी रिपोर्ट 1955 में प्रस्तुत की तथा इसके आधार पर संसद में राज्य पुनर्गठन अधिनियम 1956 पारित किया गया और देश को 14 राज्यों एवं 6 संघ शासित क्षेत्रों में बाँटा गया। क्र.सं. सं. मूल राज्य नए राज्य बने वर्ष",
-    "1. बबईमहारा, गुजरात 1960",
-    "2. असम नागालड 1963",
-    "3. वृहर पंजाब हरयाणा, हिमाचल देश, पंजाब 1966",
-    "4. असम मेघालय, मणिपुर, पिुरा 1972",
-    "5. असम मिजोरम, अणाचलदेश 1987",
-    "6. उत्तर प्रदेश उत्तराखण्ड 2000 बिहार झारखंड मध्य प्रदेश छत्तीसगढ़",
-    "7. आंध्र प्रदेश तेलंगाना 2014"
+    "3. The boundary of a state should be determined by the language spoken there. This Commission submitted its report in 1955, and on its basis Parliament passed the States Reorganisation Act, 1956, dividing the country into 14 states and 6 union territories. S.No. | Original State | New States Formed | Year",
+    "1. Bombay | Maharashtra, Gujarat | 1960",
+    "2. Assam | Nagaland | 1963",
+    "3. Greater Punjab | Haryana, Himachal Pradesh, Punjab | 1966",
+    "4. Assam | Meghalaya, Manipur, Tripura | 1972",
+    "5. Assam | Mizoram, Arunachal Pradesh | 1987",
+    "6. Uttar Pradesh -> Uttarakhand; Bihar -> Jharkhand; Madhya Pradesh -> Chhattisgarh | 2000",
+    "7. Andhra Pradesh | Telangana | 2014"
    ]
   },
   {
    "type": "text",
-   "text": "गोवा 1987 सिक्किम 1975 संघ शासित क्षेत्र जो बाद में राज्य बने- मिजोरम, मणिपुर, त्रिपुरा और गोवा आदि।"
+   "text": "Goa: 1987; Sikkim: 1975. Union Territories that later became states: Mizoram, Manipur, Tripura, and Goa, etc."
   },
   {
    "type": "icons",
@@ -163,19 +163,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "भाग-2 पाठ-1"
+     "label": "Part-2 Chapter-1"
     },
     {
      "icon": "ic_2",
-     "label": "राज्यों का पुनर्"
+     "label": "Reorganisation of States"
     },
     {
      "icon": "ic_3",
-     "label": "राज्य पुनर्गठन आ"
+     "label": "States Reorganisation Commission"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,243 +1,243 @@
 {
- "title": "अर्थशास्त्र में सांख्यिकी: अर्थशास्त्र की परिभाषा:",
+ "title": "Statistics in Economics: Definition of Economics:",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "अर्थशास्त्र (Economics)",
-   "text": "अर्थशास्त्र मानवीय व्यवहार का अध्ययन कराता है जिससे मनुष्य कि आर्थिक क्रियाओं से उत्पन्न होने वाली समस्याओं को समझने एवं विश्लेषण में लाभदायक होता है | अर्थशास्त्र की अवधारणा (0८८ of Economic): अर्थशास्त्र एक सामाजिक विज्ञान है, जो मनुष्य के आर्थिक व्यवहार का अध्ययन कराता है |",
+   "term": "Economics",
+   "text": "Economics studies human behavior, which is helpful in understanding and analyzing problems arising from human economic activities. Concept of Economics: Economics is a social science that studies human economic behavior.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "उत्पादन इकाइयाँ (ए7०तपटघं०ा Units)",
-   "text": "वे सभी साधन जहाँ से धन उपार्जन किया जाता है उत्पादन इकाइयाँ कहलाती है | जैसे- ऑफिस, दुकान, फैक्ट्री, कृषि आदि |",
+   "term": "Production Units",
+   "text": "All those means from which wealth is generated are called production units, such as offices, shops, factories, agriculture, etc.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "अर्थशास्त्र में सांख्यिकी: अर्थशास्त्र की प...",
+   "caption": "Statistics in Economics: Definition of Economics.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अर्थव्यवस्था (Economy)",
-   "text": "अर्थव्यवस्था आजीविका कमाने का एक महत्त्वपूर्ण साधन है |सभी उत्पादन इकाइयाँ मिलकर अर्थव्यवस्था का निर्माण करती हैं | रोटी, कपड़ा और मकान इन्ही तीन कारकों के लिए मनुष्य अपनी आजीविका कमाता है एवं सभी प्रकार की आर्थिक क्रियाएँ करता है | हम अपने दैनिक जीवन में बहुत सी क्रियाएँ करते रहते है जिनमें से कई धन-उपार्जन से उदेश्य से की जाती है तो कई बिना किसी स्वार्थ एवं धन-उपार्जन के उदेश्य के बिना ही की जाती हैं |",
+   "term": "Economy",
+   "text": "Economy is an important means of earning a livelihood. All production units together constitute an economy. Human beings earn their livelihood and perform all kinds of economic activities for these three basic requirements: food, clothing, and shelter. In our daily life, we perform many activities, some of which are undertaken with the objective of earning wealth, while others are performed without any selfishness or objective of earning wealth.",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "1. आर्थिक क्रियाएँ (Economical Activities)",
+   "text": "1. Economic Activities",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "वे क्रियाएँ जिनसे व्यक्ति धन व संपति प्रात कर अपनी इच्छा-पूर्ति कर सकता है अर्थात धन उपार्जन के उद्देश्य से कि गयी सभी क्रियाएँ आर्थिक क्रियाएँ है | जैसे - कपडे बेचना, नौकरी करना, मजदूरी करना, व्यवसाय करना आदि | संसार के सभी व्यक्ति उपभोक्ता हैं हम अपनी आवश्यकताओं की संतुष्टि के लिए विभिन्‍न वस्तुओं अथवा सेवाओं का उपभोग करते है |"
+   "text": "Activities through which an individual can acquire wealth and property to fulfill their desires, i.e., all activities undertaken with the objective of earning wealth, are economic activities. For example: selling clothes, doing a job, doing wage labor, running a business, etc. All people in the world are consumers; we consume various goods or services to satisfy our needs."
   },
   {
    "type": "def",
-   "term": "उपभोग (consumption)",
-   "text": "उपभोग एक क्रिया है जिसके अंतर्गत हम अपनी आवश्यकताओं की प्रत्यक्ष संतुष्टि के लिए वस्तुओं एवं सेवाओं के उपयोगिता मूल्य का प्रयोग करते है | जैसे - वस्तुओं का उपभोग (प्रफ़८ consumption of Articles): भोजन लेना, चायपीना, दूधपीना, कपडे पहना, जूते पहनना, कारचलाना, पुस्तकें पढ़ना आदि वस्तुओं का उपभोग है |",
+   "term": "Consumption",
+   "text": "Consumption is an activity under which we use the utility value of goods and services for the direct satisfaction of our needs. For example — Consumption of goods: taking food, drinking tea, drinking milk, wearing clothes, wearing shoes, driving a car, reading books, etc.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सेवाओं का उपभोग (7८ consumption of services): डॉक्टर से ईलाज करवाना, दरजी से कपडे सिलवाना, मोची से जूते पॉलिश करवाना, शिक्षक से शिक्षा लेना, वकील से केस लड़वाना आदि सेवाओं का उपभोग है |"
+   "text": "Consumption of services: getting treatment from a doctor, getting clothes stitched by a tailor, getting shoes polished by a cobbler, taking education from a teacher, getting a case fought by a lawyer, etc., are examples of consumption of services."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "यदि हम वस्तुओं या सेवाओं का उपभोग नहीं करे तो इन वस्तुओं एवं"
+    "If we do not consume goods or services, then production of these goods and"
    ]
   },
   {
    "type": "text",
-   "text": "सेवाओं का उत्पादन भी नहीं होगा |"
+   "text": "services will also not take place."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "यदि कोई समाचार पत्र ही नहीं पढ़े तो अख़बार क्यों छपेंगे? एक अन्य"
+    "If no one reads a newspaper, why would newspapers be printed? Another"
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण है लोगों ने ब्लैक एंड व्हाईट टेलीविज़न को देखना बंद कर दिया अर्थात उपभोग बंद कर किया तो इन टेलीविज़नों का उत्पादन लगभग समा हो चूका है |"
+   "text": "example is that people stopped watching black and white televisions, meaning consumption stopped, so the production of these televisions has almost ceased."
   },
   {
    "type": "def",
-   "term": "उत्पादन (ए०तए८४०णा)",
-   "text": "वह प्रक्रिया जिसके द्वारा कच्चे माल को उपयोगी वस्तुओं में परिवर्तित कर उपभोग लायक बनाया जाता है ताकि वस्तु की उपयोगिता तथा सेवाओं में वृद्धि की जा सके, उत्पादन कहलाता है | जैसे- गेंह एवं चीनी जैसे कच्चे माल के उपयोग से बिस्कुट बनना एक उत्पादन क्रिया है | मेडिकल कॉलेज द्वारा छात्रों को डॉक्टर बनाना, लॉ कॉलेज द्वारा छात्रों को वकील बनाना आदि सेवा क्षेत्र में उत्पादन के उदाहरण हैं |",
+   "term": "Production",
+   "text": "The process by which raw materials are converted into useful goods to make them fit for consumption, thereby increasing the utility and services of the goods, is called production. For example — manufacturing biscuits using raw materials like wheat and sugar is a production activity. Training students to become doctors in a medical college, or lawyers in a law college, are examples of production in the service sector.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "उत्पादक (भधक्ाप्धिटपा€)",
-   "text": "वह व्यक्ति जो आय अर्जित करने के उदेश्य से वस्तुओं एवं सेवाओं का उत्पादन करता है, एवं उससे लाभ कमाता है उत्पादक कहलाता है | जैसे - किसान, बढाई, लोहार, सुनार, वस्तुएँ बनाने वाली कंपनियाँ, सरकार आदि | कई क्षेत्रों में सरकार भी उत्पादन का कार्य करती है, इसलिए वह भी एक उत्पादक है| |",
+   "term": "Producer",
+   "text": "A person who produces goods and services with the objective of earning income and earns profit from them is called a producer. For example — farmers, carpenters, blacksmiths, goldsmiths, manufacturing companies, government, etc. In many sectors, the government also performs production activities, so it is also a producer.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "आय (ए०णाए९)",
-   "text": "हम अपनी सेवाओं या वस्तुओं के बदले कुछ धन प्रात करते हैं इसे ही आय कहते हैं | आय को दैनिक, मासिक अथवा वार्षिक रूप में मापते है |",
+   "term": "Income",
+   "text": "We receive some money in exchange for our services or goods; this is called income. Income is measured on a daily, monthly, or annual basis.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "बचत (५४भग्र)",
-   "text": "आय का वह भाग जिसका उपभोग नहीं कर पाते है बचत कहलाता है |",
+   "term": "Savings",
+   "text": "The part of income that we are unable to consume is called savings.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "व्यय",
-   "text": "आय का वह भाग जिसका हम उपभोग करते है व्यय कहलाता है |",
+   "term": "Expenditure",
+   "text": "The part of income that we consume is called expenditure.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "निवेश (फा+८५धाएशा)",
-   "text": "वह प्रक्रिया जिसके द्वारा भविष्य में अधिक से अधिक वस्तुओं का उत्पादन एवं सेवाओं में वृद्धि करने के उद्देश्य से नए परिसम्पतियों (Assets) का निर्माण किया जाता है, निवेश कहलाता है |",
+   "term": "Investment",
+   "text": "The process by which new assets are created with the objective of producing more goods and increasing services in the future is called investment.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "वितरण (ए05घकणघंणा)",
-   "text": "वितरण एक क्रिया है जिसमें उत्पादन के कारकों जैसे - भूमि, श्रम, पूँजी एवं उद्यम के बीच आय का सही प्रकार से वितरण, ताकि अधिक से अधिक लाभ अर्जित किया जा सके | यह एक अध्ययन का विषय है जिसे वितरण का सिद्धांत कहा जाता है | उत्पादन के चार कारक (साधन) हैं एवं जिनके मूल्य निम्नलिखित हैं:",
+   "term": "Distribution",
+   "text": "Distribution is an activity involving the proper distribution of income among the factors of production, such as land, labor, capital, and enterprise, so as to maximize profit. This is a subject of study known as the theory of distribution. There are four factors (means) of production and their respective factor payments are:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) भूमि: भूमि से प्राप्त होता है - किराया |",
-    "(ii) श्रम: श्रम से प्राप्त होता है - मजदूरी |",
-    "(iii) पूँजी: पूँजी से प्राप्त होता है - - ब्याज |",
-    "(iv) उद्यम: उद्यम से प्राप्त होता है - लाभ |"
+    "(i) Land: Land yields — Rent.",
+    "(ii) Labor: Labor yields — Wages.",
+    "(iii) Capital: Capital yields — Interest.",
+    "(iv) Enterprise: Enterprise yields — Profit."
    ]
   },
   {
    "type": "text",
-   "text": "उपभोग, उत्पादन एवं वितरण ये तीन अर्थशास्त्र के मुख्य घटक भी हैं |"
+   "text": "Consumption, production, and distribution are also the three main components of economics."
   },
   {
    "type": "def",
-   "term": "विनिमय (Exchange)",
-   "text": "विनिमय एक आर्थिक क्रिया है जिसमें वस्तुओं एवं सेवाओं की खरीद-बिक्री से सम्बंधित है | आजकल विनिमय की क्रिया मुद्रा के द्वारा की जाती है |",
+   "term": "Exchange",
+   "text": "Exchange is an economic activity related to the buying and selling of goods and services. Nowadays, exchange is conducted through money.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "2. गैर-आर्थिक क्रियाएँ (Non-Economical Activities)",
+   "text": "2. Non-Economic Activities",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वे सभी क्रियाएँ जो बिना धन-उपार्जन के उदेश्य से की जाती हैं गैर-आर्थिक क्रियाएँ कहलाती हैं | जैसे - सामाजिक कार्य, धार्मिक कार्य, मनोरंजन करना, संगीत सुनना, माता-पिता एवं भाई-बहन की सेवा आदि |"
+   "text": "All activities that are undertaken without the objective of earning wealth are called non-economic activities. For example — social work, religious activities, entertainment, listening to music, serving parents and siblings, etc."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "सभी गैर-आर्थिक क्रियाएँ प्यार, सहानुभूति, कर्तव्य एवं देशप्रेम के उदेश्य से"
+    "All non-economic activities are performed with the motive of love, sympathy, duty, and patriotism. Economic Problem: An economic problem is a problem of choice which shows that resources are scarce in relation to our wants and have alternative uses. Due to the scarcity of resources, we have to face economic problems, and economics is a science or an art of finding solutions to these economic problems."
    ]
   },
   {
    "type": "text",
-   "text": "की जाती है | आर्थिक समस्या (एट८णाणाएंट9ा Problems): आर्थिक समस्या एक चयन की समस्या है जो यह बतलाते हैं कि हमारी आवश्यकताओं की तुलना में संसाधन दुर्नभ है और इनके वैकल्पिक उपयोग है | संसाधनों के दुर्लभ होने के कारण हमें आर्थिक समस्याओं कासामनाकरनापड़ताहै | और अर्थशास्त्र इन्ही आर्थिक क समस्याओं का हल निकालने का एक विज़ानं अथवा एक कला है |"
+   "text": "Economic Problem: An economic problem is a problem of choice which shows that our resources are scarce in comparison to our wants and have alternative uses. Because resources are scarce, we face economic problems, and Economics is a science or an art of finding solutions to these economic problems."
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी (Statistics)",
+   "text": "Statistics",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सांख्यिकी (५६४॥58८५)",
-   "text": "ऐसे वक्तव्य (५(8(शधा।शा।5) जिनमें संख्या संबंधी तथ्य हो, सांख्यिकी या समंक कहलाता है | अर्थात सांख्यिकी संख्यात्मक सूचनाओं का भंडार है |",
+   "term": "Statistics",
+   "text": "Statements containing numerical facts are called statistics or data. In other words, statistics is a storehouse of numerical information.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "परिभाषा",
-   "text": "वह विज्ञान जिसमें संख्यात्मक विश्लेषण की विभिन्‍न विधियों का अध्ययन करते हैं, सांख्यिकी कहा जाता है | जैसे -",
+   "term": "Definition",
+   "text": "The science in which various methods of numerical analysis are studied is called statistics. For example —",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "सांख्यिकी में केवल संख्यात्मक तथ्यों का अध्यनन किया जाता है |",
-    "इसमें गुणात्मक तथ्यों का अध्ययन नहीं किया जाता है |",
-    "सांख्यिकी संख्यात्मक सूचनाओं का भंडार है |"
+    "In statistics, only numerical facts are studied.",
+    "Qualitative facts are not studied in it.",
+    "Statistics is a storehouse of numerical information."
    ]
   },
   {
    "type": "def",
-   "term": "सांख्यिकी के जन्मदाता",
-   "text": "जर्मनी के एक प्रसिद्ध विद्वान गाटफ्रायड ओकेनवाल (Gottfried Achenwall) 1749 में | सांख्यिकी को दो प्रकार से परिभाषित किया जाता है |",
+   "term": "Father of Statistics",
+   "text": "A famous German scholar Gottfried Achenwall in 1749. Statistics is defined in two ways:",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "(1) बहुवचन सांख्यिकी के रूप मैं",
+   "text": "(1) Statistics in the plural sense",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "(2) एकवचन सांख्यिकी के रूप में",
+   "text": "(2) Statistics in the singular sense",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) बहुवचन संज्ञा के रूप में सांख्यिकी: बहुवचन संज्ञा के रूप मैं सांख्यिकी"
+    "(1) Statistics in the plural sense: Statistics in the plural sense"
    ]
   },
   {
    "type": "text",
-   "text": "से अभिप्राय है अंकों में व्यक्त की गयी सूचनाओं अथवा आँकड़ों से जिनका हम सांख्यिकी के विभिन्‍न विधियों में प्रयोग करते है |"
+   "text": "refers to information or data expressed in numbers, which we use in various methods of statistics."
   },
   {
    "type": "heading",
-   "text": "बहुवचन संज्ञा ा के रूप में सांख्यिकी की परिभाषा",
+   "text": "Definition of statistics in the plural sense",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "बहुवचन संज्ञा के रूप में सांख्यिकी संख्यात्मक तथ्यों का समूह होता है जिनमें सभी समंकों को संख्या के रूप में प्रकट किया जाता है | कोई भी statements जिसमें संख्यात्मक विवरण दो सांख्यिकी नहीं कहा जा सकता, अर्थात सभी संख्यात्मक सूचनाएँ सांख्यिकी नहीं होती है |"
+   "text": "Statistics in the plural sense is a aggregate of numerical facts in which all data are expressed in numbers. Any statement containing numerical details cannot be called statistics; that is, all numerical information is not statistics."
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी की विशेषतायें",
+   "text": "Characteristics of Statistics",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वे सभी संख्यात्मक सूचनाएँ सांख्यिकी हो सकती है जिनमें निम्नलिखित गुण हो |"
+   "text": "All numerical information can be statistics if it possesses the following qualities:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "सूचनाएँ तथ्यों के समूह के रूप में हो ताकि तुलनात्मक अध्ययन किया जा"
+    "Information should be in the form of aggregates of facts so that comparative study can be made."
    ]
   },
   {
    "type": "text",
-   "text": "सके |"
+   "text": "Information should be affected by a multiplicity of causes rather than being affected by a single cause."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "सूचनाएँ एक कारण से प्रभावित न होकर अनेक कारणों से प्रभावित होते हो"
+    "They should be mutually related."
    ]
   },
   {
@@ -248,300 +248,300 @@
    "type": "list",
    "color": "orange",
    "items": [
-    "एक दुसरे से सम्बंधित हो |",
-    "संख्यात्मक रूप में व्यक्त हो गुणात्मक रूप में नहीं |",
-    "उनका संकलन एक निश्चित उदेश्य हुआ हो |",
-    "सभी सूचनाएँ समान प्रवृति के हो |",
-    "अनुसन्धान के उदेश्य, उसकी प्रकृति एवं आकार के आधार पर यें उचित"
+    "They should be expressed in numerical form, not in qualitative form.",
+    "They should be collected with a predetermined objective.",
+    "All information should be of the same uniformity/nature.",
+    "They should be collected with a definite objective.",
+    "They should be reasonably accurate based on the purpose, nature, and scope of the inquiry."
    ]
   },
   {
    "type": "text",
-   "text": "मात्रा में परिशुद्ध हो | वे सभी संख्यात्मक सूचनाएँ सांख्यिकी नहीं हो सकती जिनमें निम्नलिखित गुण न हो।| |"
+   "text": "All numerical information cannot be statistics if it lacks the following qualities:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "यदि तुलनात्मक अध्ययन संभव नहीं है |",
-    "संख्यात्मक समूह में न हो |",
-    "एक दुसरे से संबंधित न हो |",
-    "समान प्रवृति के न हो |",
-    "अनेक कारणों से प्रभावित न हो |",
-    "अकेली संख्यात्मक विवरण न हो |"
+    "If comparative study is not possible.",
+    "If not in numerical groups.",
+    "If not mutually related.",
+    "If not of uniform nature.",
+    "If not affected by multiple causes.",
+    "If it is a single numerical statement."
    ]
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी नहीं है",
+   "text": "Not statistics",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) राम की आयु मोहन आयु दुगुनी है |",
-    "(ii) अमेरिका की अर्थव्यस्था भारत की अर्थव्यस्था से आधी है |",
-    "(iii) सचिन बड़ा है और गोपी छोटा है |",
-    "(iv) करीम की उम्र 32 वर्ष है |",
-    "(v) मोहन गरीब है और सोहन अमीर है |",
-    "(vi) हमारे विद्यालय में 40 शिक्षक हैं |"
+    "(i) Ram's age is twice Mohan's age.",
+    "(ii) America's economy is half of India's economy.",
+    "(iii) Sachin is taller and Gopi is shorter.",
+    "(iv) Karim's age is 32 years.",
+    "(v) Mohan is poor and Sohan is rich.",
+    "(vi) There are 40 teachers in our school."
    ]
   },
   {
    "type": "heading",
-   "text": "सायकह",
+   "text": "Statistics (Examples)",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) भारत में मृत्यु-दर 15 प्रति हजार है |",
-    "(ii) 2015 में सीबीएसई के परीक्षा में 97 प्रतिशत विद्यार्थी सफल रहे हैं |",
-    "(iii) भारत में 65 प्रतिशत आबादी युवा है |",
-    "(iv) मोहन ने रमेश से 25 % अधिक अंक प्राप्त किये |",
-    "(v) ग्यारहर्वी कक्षा के विद्यार्थियों का औसत जेब खर्च 250 रुपये प्रतिमाह है |"
+    "(i) The death rate in India is 15 per thousand.",
+    "(ii) In 2015, 97 percent of students passed the CBSE examination.",
+    "(iii) 65 percent of the population in India is young.",
+    "(iv) Mohan obtained 25% more marks than Ramesh.",
+    "(v) The average pocket allowance of eleventh-grade students is Rs 250 per month."
    ]
   },
   {
    "type": "text",
-   "text": "कोई अकेली संख्यात्मक सूचना सांख्यिकी नहीं होती - कोई अकेली संख्यात्मक सूचना सांख्यिकी नहीं होती क्योंकि इसका तुलनात्मक विश्लेषण नहीं किया जा सकता है | और नहीं इन पर कोई प्रकाश डाला जा सकता है |"
+   "text": "No single numerical information is statistics — No single numerical information is statistics because comparative analysis cannot be made of it, nor can any light be thrown on it."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(2) एकवचन संज्ञा के रूप में सांख्यिकी: एकवचन संज्ञा ा के रूप में"
+    "(2) Statistics in the singular sense: Statistics in the singular sense"
    ]
   },
   {
    "type": "text",
-   "text": "सांख्यिकी का अभिप्राय है सांख्यिकी की उन विधियों से जिनमें हम सांख्यिकी के संख्यात्मक आंकड़ों का संग्रह करना, प्रस्तुतीकरण, विश्लेषण, तथा उनका निर्वचन आदि अध्ययन करते है |"
+   "text": "refers to those statistical methods in which we study the collection, presentation, analysis, and interpretation of numerical data."
   },
   {
    "type": "heading",
-   "text": "एकवचन संज्ञा ा के रूप में सांख्यिकी की परिभाषा",
+   "text": "Definition of statistics in the singular sense",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "वह विधि जो संख्यात्मक आंकड़ों का संकलन, वर्गीकरण, प्रस्तुतीकरण, विश्लेषण एवं निर्वचन का अध्यनन करती एकवचन सांख्यिकी कहते हैं |"
+   "text": "The method that studies the collection, classification, presentation, analysis, and interpretation of numerical data is called statistics in the singular sense."
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी अध्ययन की अवस्थाएँ अथवा विधियाँ",
+   "text": "Stages or methods of statistical study",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(A) औआँकड़ों का संकलन (Collection of Data): जब कोई अन्वेषक"
+    "(A) Collection of Data: When an investigator"
    ]
   },
   {
    "type": "text",
-   "text": "(Investigator) अपने अध्ययन के लिए आँकड़ों को स्वयं अथवा अन्य प्रकाशित या अप्रकाशित विश्वस्त सूत्रों से प्राप्त करता है तो इस प्रक्रिया को आँकड़ों का संकलन कहा जाता है |"
+   "text": "obtains data for their study either themselves or from other published or unpublished reliable sources, this process is called collection of data."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(B) आँकड़ों का व्यवस्थितिकरण (07छ्रक्रांड8घंणा। of Data): जब इन संकलित"
+    "(B) Organization of Data: When these collected"
    ]
   },
   {
    "type": "text",
-   "text": "ऑआँकड़ों को क्रमानुसार व्यवस्थित करते है, वर्गीकरण करते है या संपादन करते है तो इस प्रक्रिया को ऑआँकड़ों का व्यवस्थितिकरण कहा जाता है |"
+   "text": "data are arranged chronologically, classified, or edited, this process is called organization of data."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(C) आँकड़ों का प्रस्तुतीकरण (ए7८५लाधिघंणा of Data): इन व्यवस्थित आँकड़ों"
+    "(C) Presentation of Data: When these organized data"
    ]
   },
   {
    "type": "text",
-   "text": "को जब अन्वेषक के द्वारा सारणियन, आरेखीय प्रस्तुतीकरण या चित्रमय प्रस्तुतीकरण किया जाता है, तो इस प्रक्रिया को आँकड़ों का प्रस्तुतीकरण कहाँ जाता है |"
+   "text": "are presented by the investigator through tabulation, diagrammatic presentation, or graphical presentation, this process is called presentation of data."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(D) आँकड़ों का विश्लेषण (&पराहणंड of Data): आँकड़ों को उपयुक्त विधि द्वारा"
+    "(D) Analysis of Data: After presenting data through appropriate"
    ]
   },
   {
    "type": "text",
-   "text": "प्रस्तुतीकरण के बाद इनका विश्लेषण अनेक विधियाँ जैसे - माध्य, माध्यक, अपकिरण अथवा सहसंबंध आदि से प्रयोग से किया जाता है, इस प्रक्रिया को आँकड़ों का विश्लेषण कहा जाता है |"
+   "text": "methods, their analysis is carried out using various methods such as mean, median, dispersion, or correlation; this process is called analysis of data."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(E) ऑआँकड़ों का निर्वचन (ए(लफू€0ा of Data): जब कोई अन्वेषक विश्लैषित"
+    "(E) Interpretation of Data: When an investigator draws"
    ]
   },
   {
    "type": "text",
-   "text": "आँकड़ों के आधार पर कोई निष्कर्ष निकालता है तो इस प्रक्रिया को आँकड़ों का निर्वचन कहा जाता है |"
+   "text": "conclusions on the basis of analyzed data, this process is called interpretation of data."
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी विज्ञान एवं कला दोनों है",
+   "text": "Statistics is both a science and an art",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी एक विज्ञान: विज्ञान की भांति ही इसमें पूर्वानुमान लगाये जा",
+   "text": "Statistics as a science: Like science, forecasts can be made",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सकते हैं, इससे निष्कर्ष निकाला जा सकता है, इसमें शोध (८४फलपंगाला।) संभव है तथा इसकी सभी विधियाँ वैज्ञानिक मतों पर आधारित, व्यवस्थित एवं क्रमबद्ध होती है |"
+   "text": "from it, conclusions can be drawn, research is possible in it, and all its methods are based on scientific principles, systematic, and orderly."
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी विज्ञान के रूप में विशेषताएँ",
+   "text": "Characteristics of statistics as a science",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) इसमें ज्ञान का क्रमबद्ध समूह और अध्ययन हो |",
-    "(ii) इसकी विधियाँ क्रमानुसार हों |",
-    "(iii) इसके नियम सार्वभौमिक हों |",
-    "(iv) इसमें पूर्वानुमान लगाने की क्षमता हों |",
-    "(v) इसमें गतिशीलता का गुण हों |",
-    "(vi) इससे कारण और प्रभाव का सम्बन्ध स्पष्ट हों |"
+    "(i) It has an orderly body of knowledge and study.",
+    "(ii) Its methods are systematic.",
+    "(iii) Its laws are universal.",
+    "(iv) It possesses forecasting capability.",
+    "(v) It possesses the attribute of dynamism.",
+    "(vi) It clearly establishes cause and effect relationships."
    ]
   },
   {
    "type": "def",
-   "term": "सांख्यिकी एक कला",
-   "text": "कला का संबंध कार्य से है, कार्य करने की क्रिया को कला कहते हैं | जिससे हमें कार्य करने का ढंग, कौशल, निपुणता, परिणाम तथा अनुभव प्राप्त होता है | यही कारण है कि सांख्यिकी को कला भी कहा जाता है |",
+   "term": "Statistics as an art",
+   "text": "Art is related to action; the act of doing work is called art, through which we acquire the manner, skill, proficiency, result, and experience of doing work. This is why statistics is also called an art.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी कला के रूप में विशेषताएं",
+   "text": "Characteristics of statistics as an art",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) यह कार्य करने के व्यवस्थित ढंग को सिखाता है |",
-    "(ii) कला लक्ष्य ओर पहुँचाता है |",
-    "(iii) कला से आत्मसंयम एवं अनुभव की प्राप्ति होती है |",
-    "(iv) कला से समस्याओं का समाधान मिलता है |",
-    "(v) कला से कौशल, निपुणता के साथ-साथ परिणाम प्राप्त होते हैं |"
+    "(i) It teaches systematic ways of working.",
+    "(ii) Art leads towards the goal.",
+    "(iii) Art imparts self-control and experience.",
+    "(iv) Art provides solutions to problems.",
+    "(v) Art yields skills and proficiency along with results."
    ]
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी के कार्य",
+   "text": "Functions of statistics",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) सांख्यिकी जटिल सूचनाओं को सरल बनाती है |",
-    "(ii) यह जटिल सूचनाओं को विश्लेषण एवं निर्वचन योग्य बनाती है |",
-    "(iii) सांख्यिकी तथ्यों को संख्या के रूप में प्रस्तुत करती है |",
-    "(iv) सांख्यिकी ज्ञान एवं कला दोनों रूपों में कार्य करती है |",
-    "(v) सांख्यिकी विभिन्‍न मदों के बीच तुलनात्मक अध्ययन कराती है |",
-    "(vi) यह निति निर्धारण एवं पूर्वानुमान में सहायक है |"
+    "(i) Statistics simplifies complex information.",
+    "(ii) It makes complex information amenable to analysis and interpretation.",
+    "(iii) Statistics presents facts in numerical form.",
+    "(iv) Statistics functions in both forms as a science and an art.",
+    "(v) Statistics enables comparative study between various items.",
+    "(vi) It is helpful in policy formulation and forecasting."
    ]
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी की सीमाएँ",
+   "text": "Limitations of statistics",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) सांख्यिकी व्यक्तिगत इकाईयों का अध्ययन नहीं करती है |",
-    "(ii) सांख्यिकीय निष्कर्ष भ्रम पैदा कर देते है |",
-    "(iii) सांख्यिकी सिर्फ संख्यात्मक तथ्यों का अध्ययन कराती है |",
-    "(iv) सांख्यिकी नियम केवल औसत पर ही सत्य उतरते हैं |",
-    "(v) इसका उपयोग केवल विशेषज्ञों द्वरा ही संभव है |",
-    "(vi) इसका दुरूपयोग संभव है |"
+    "(i) Statistics does not study individual units.",
+    "(ii) Statistical conclusions can create confusion.",
+    "(iii) Statistics studies only numerical facts.",
+    "(iv) Statistical laws are true only on average.",
+    "(v) Its use is possible only by experts.",
+    "(vi) Its misuse is possible."
    ]
   },
   {
    "type": "heading",
-   "text": "सांख्यिकी की सीमारँ",
+   "text": "Limitations of statistics",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) सांख्यिकी व्यक्तिगत इकाईयों का अध्ययन नहीं करती है |",
-    "(ii) सांख्यिकीय निष्कर्ष भ्रम पैदा कर देते है |",
-    "(iii) सांख्यिकी सिर्फ संख्यात्मक तथ्यों का अध्ययन कराती है |",
-    "(iv) सांख्यिकी नियम केवल औसत पर ही सत्य उतरते हैं |",
-    "(v) इसका उपयोग केवल विशेषज्ञों द्वरा ही संभव है |",
-    "(vi) इसका दुरूपयोग संभव है |"
+    "(i) Statistics does not study individual units.",
+    "(ii) Statistical conclusions can create confusion.",
+    "(iii) Statistics studies only numerical facts.",
+    "(iv) Statistical laws are true only on average.",
+    "(v) Its use is possible only by experts.",
+    "(vi) Its misuse is possible."
    ]
   },
   {
    "type": "text",
-   "text": "सांख्यिकी का अर्थशास्त्र में महत्व (Importance of Statistics in Economic):"
+   "text": "Importance of Statistics in Economics:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) सांख्यिकी उपभोग संबंधित आंकड़ों का अध्ययन कराता है |",
-    "(b) यह आर्थिक नियोजन के लिए ढाँचा प्रदान करता है |",
-    "(c) व्यापार एवं उत्पादन में सांख्यिकी व्यापार का आकार बढ़ने पर मांग एवं पूर्ति"
+    "(a) Statistics studies data related to consumption.",
+    "(b) It provides a framework for economic planning.",
+    "(c) In trade and production, statistics helps in establishing harmony between demand and supply as the scale of business expands."
    ]
   },
   {
    "type": "text",
-   "text": "में सामंजस्य स्थापित करने में सहायता करता है |"
+   "text": "(d) Through statistical data, studies related to exchange can be easily conducted, which are necessary for national and international requirements."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(d) सांख्यिकी आंकड़ों के द्वारा विनिमय संबंधित अध्ययन आसानी से किया जा"
+    "Some people distrust statistics; the reasons for their distrust are:"
    ]
   },
   {
    "type": "text",
-   "text": "सकता है, जो राष्रिय एवं अन्तराष्ट्रीय आवश्यकताओं के लिए आवश्यक है | कुछ लोग सांख्यिकी पर अविश्वास करते हैं, उनके अविश्वास करने के निम्न कारण"
+   "text": "which is necessary for national and international requirements. Some people distrust statistics; the reasons for their distrust are as follows:"
   },
   {
    "type": "heading",
-   "text": "ह",
+   "text": "h",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) अधिकांश लोग आँकड़ों पर विश्वास कर लेते है, चाहे वह झूठी ही क्यों नहो |"
+    "(i) Most people trust data whether it is false or not."
    ]
   },
   {
    "type": "text",
-   "text": "इसलिए कुछ संस्थाएँ इस विश्वास का फायदा उठाकर सही चीज को झूठी तथा झूठी चीज को सही साबित करने के लिए गलत आँक्डे प्रस्तुत कर देते है |"
+   "text": "Therefore, some organizations take advantage of this trust and present wrong data to prove the right thing false and the false thing right."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) एक ही समस्या से सम्बंधित अनेक औआँक्डे होते है |",
-    "(iii) पूर्व निर्धारित ऑआँकड़ों को सिद्ध करने के लिए आँकड़ों को बदला जा सकता है"
+    "(ii) There are multiple sets of data related to the same problem.",
+    "(iii) Data can be manipulated to prove pre-determined conclusions."
    ]
   },
   {
@@ -552,167 +552,167 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(iv) सही आंकड़ों को भी इस प्रकार प्रस्तुत किया जा सकता है जिससे श्रम की"
+    "(iv) Correct data can also be presented in such a way as to create confusion."
    ]
   },
   {
    "type": "text",
-   "text": "स्थिति पैदा हो |"
+   "text": "state of affairs."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(v) आँकड़ों का संकलन पक्षपातपूर्ण ढंग से किया जा सकता है जिससे गलत"
+    "(v) Data collection can be done in a biased manner, leading to wrong conclusions."
    ]
   },
   {
    "type": "text",
-   "text": "निष्कर्ष निकलते है |"
+   "text": "conclusions."
   },
   {
    "type": "heading",
-   "text": "अभ्यास के लिए प्रश्नावली: (Assignment)",
+   "text": "Assignment Questions:",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "एक अंक वाले प्रश्न",
+   "text": "One-mark questions",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. अर्थशास्त्र की परिभाषा लिखिए।"
+   "text": "Q1. Write the definition of economics."
   },
   {
    "type": "text",
-   "text": "Q2. दुर्नभता का क्या अर्थ है?"
+   "text": "Q2. What is the meaning of scarcity?"
   },
   {
    "type": "text",
-   "text": "Q3. बहुवचन में सांख्यिकी की परिभाषा लिखिए।"
+   "text": "Q3. Define statistics in the plural sense."
   },
   {
    "type": "text",
-   "text": "Q4. एकवचन में सांख्यिकी की परिभाषा लिखिए।"
+   "text": "Q4. Define statistics in the singular sense."
   },
   {
    "type": "text",
-   "text": "Q5. सांख्यिकी की एक सीमा बताइए।"
+   "text": "Q5. State one limitation of statistics."
   },
   {
    "type": "text",
-   "text": "Q6. आर्थिक क्रिया से आप क्या समझते हो?"
+   "text": "Q6. What do you understand by economic activity?"
   },
   {
    "type": "text",
-   "text": "Q7. अनार्थिक क्रियाएं क्या होती हैं?"
+   "text": "Q7. What are non-economic activities?"
   },
   {
    "type": "text",
-   "text": "Q8. सांख्यिकी का कोई एक कार्य लिखिए।"
+   "text": "Q8. Write any one function of statistics."
   },
   {
    "type": "text",
-   "text": "Q9. उपभोक्ता की परिभाषा लिखिए।"
+   "text": "Q9. Define consumer."
   },
   {
    "type": "text",
-   "text": "Q10. उत्पादक कौन होता है?"
+   "text": "Q10. Who is a producer?"
   },
   {
    "type": "text",
-   "text": "Q11. आर्थिक समस्या क्यों उत्पन्न होती है?"
+   "text": "Q11. Why do economic problems arise?"
   },
   {
    "type": "heading",
-   "text": "तीन अंक वाले प्रश्न",
+   "text": "Three-mark questions",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. 'सेवाधारी' तथा 'सेवा प्रदाता” शब्दों की व्याख्या कीजिए तथा प्रत्येक का एक-एक उदाहरण भी दीजिए।"
+   "text": "Q1. Explain the terms 'service provider' and 'service recipient' and give one example of each."
   },
   {
    "type": "text",
-   "text": "Q2. वर्तमान समय में सांख्यिकी के क्षेत्र को समझाइए।"
+   "text": "Q2. Explain the scope of statistics in present times."
   },
   {
    "type": "text",
-   "text": "Q3. अर्थशास्र में सांख्यिकी के महत्त्व की व्याख्या कीजिए।"
+   "text": "Q3. Explain the importance of statistics in economics."
   },
   {
    "type": "text",
-   "text": "Q4. 'मात्रात्मक' तथा “गुणात्मक' औऑकड़ों में अंतर बताइए तथा प्रत्येक का एक-एक उदाहरण भी लिखिए।"
+   "text": "Q4. Differentiate between 'quantitative' and 'qualitative' data and write one example of each."
   },
   {
    "type": "text",
-   "text": "Q5. उत्पादन, उपभोग व वितरण आर्थिक क्रियाएं हैं, वर्णन कीजिए।"
+   "text": "Q5. Production, consumption, and distribution are economic activities; describe them."
   },
   {
    "type": "text",
-   "text": "Q6. आप अर्थशास्त्र का अध्ययन करना चाहते हैं? कारण बताइए।"
+   "text": "Q6. Do you want to study economics? Give reasons."
   },
   {
    "type": "text",
-   "text": "Q7. निम्नलिखित में कौन-सी क्रिया आर्थिक क्रिया है? कारण भी लिखिए। (क) नदी के किनारे से रेत को शहर तक पहुँचाना। (ख) शादी के समारोह में शामिल होना। (ग) माता-पिता का उनके बच्चों को प्यार करना।"
+   "text": "Q7. Which of the following is an economic activity? Give reasons. (a) Transporting sand from river banks to the city. (b) Attending a wedding ceremony. (c) Parents loving their children."
   },
   {
    "type": "text",
-   "text": "Q8. निम्नलिखित में अनार्थिक क्रिया को पहचानिए तथा कारण भी लिखिए। (क) समाचार पत्रों की छपाई करने के लिए छपाई मशीन का उत्पादन। (ख) हास्पिटल में डॉक्टर के द्वारा प्रदान की जाने वाली सेवा। (ग) निःशुल्क चिकित्सा केन्द्र की स्थापना।"
+   "text": "Q8. Identify the non-economic activity from the following and give reasons. (a) Production of printing machine for printing newspapers. (b) Service provided by a doctor in a hospital. (c) Establishment of a free medical center."
   },
   {
    "type": "text",
-   "text": "Q9. सांख्यिकी की कोई तीन सीमायें लिखियें?"
+   "text": "Q9. Write any three limitations of statistics."
   },
   {
    "type": "heading",
-   "text": "एक अंक वाले प्रश्नों के उत्तर",
+   "text": "Answers to one-mark questions",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. अर्थशास्त्र ऐसे विषय का अध्ययन है जिसमें मनुष्य व समाज वैकल्पिक उपयोग वाले सीमित संसाधनों से चुनाव द्वारा अपनी असीमित आवश्यकताओं की संतुष्टि करते हैं।"
+   "text": "Q1. Economics is the study of how human beings and society satisfy their unlimited wants through choices using limited resources with alternative uses."
   },
   {
    "type": "text",
-   "text": "Q2. दुर्बभता से अभिप्राय है, वस्तुओं तथा संसाधनों का उनकी मांग की तुलना में अभाव।"
+   "text": "Q2. Scarcity refers to the shortage of goods and resources in relation to their demand."
   },
   {
    "type": "text",
-   "text": "Q3. बहुवचन में सांख्यिकी से तात्पर्य “व्यवस्थित रूप में संगृहित संख्यात्मक तथ्यों से है।”'"
+   "text": "Q3. In the plural sense, statistics refers to 'systematically collected numerical facts.'"
   },
   {
    "type": "text",
-   "text": "Q4. एकवचन में सांख्यिकी से अभिप्राय सांख्यिकीय विधियों से है जैसे ऑकड़ों का संकलन, संगठन, प्रस्तुतीकरण, विश्लेषण व निर्वाचन।"
+   "text": "Q4. In the singular sense, statistics refers to statistical methods such as collection, organization, presentation, analysis, and interpretation of data."
   },
   {
    "type": "text",
-   "text": "Q5. सांख्यिकी केवल मात्रात्मक तथ्यों का अध्ययन करती है।"
+   "text": "Q5. Statistics studies only quantitative facts."
   },
   {
    "type": "text",
-   "text": "Q6. वे क्रियाएं जो मानवीय आवश्यकताओं की संतुष्टि के लिए दुर्लभ संसाधनों के प्रयोग से संबंधित हैं आर्थिक क्रियाएं कहलाती है।"
+   "text": "Q6. Activities related to the use of scarce resources for the satisfaction of human wants are called economic activities."
   },
   {
    "type": "text",
-   "text": "Q7. अनार्थिक क्रियाएं वे क्रियाएं होती है जिनका कोई आर्थिक पहलू नहीं होता है अर्थात्‌ धन कमाने से इनका कोई संबंध नहीं होता है।"
+   "text": "Q7. Non-economic activities are those activities that have no economic aspect, i.e., they have no relation to earning money."
   },
   {
    "type": "text",
-   "text": "Q8. सांख्यिकी ऑकाहों को संगठित रूप मैं प्रस्तुत करती है।"
+   "text": "Q8. Statistics presents data in an organized form."
   },
   {
    "type": "text",
-   "text": "Q9. उपभोक्ता वह आर्थिक एजेंट होता है जो वस्तुओं व सेवाओं का क्रय आवश्यकताओं की संतुष्टिकि लिए करता है।"
+   "text": "Q9. A consumer is an economic agent who purchases goods and services for the satisfaction of wants."
   },
   {
    "type": "text",
-   "text": "Q10. व्यक्ति या संस्था जो वस्तु व सेवाओं का उत्पादन/बिक्री धन कमाने के लिए करता है। उत्पादक कहलाता है।"
+   "text": "Q10. A person or institution that produces/sells goods and services for earning money is called a producer."
   },
   {
    "type": "text",
-   "text": "Q11. आर्थिक समस्या संसाधनों की दुर्नभता एवं सीमितता के कारण उत्पन्न होती है।"
+   "text": "Q11. Economic problems arise due to the scarcity and limitation of resources."
   },
   {
    "type": "icons",
@@ -720,19 +720,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "आर्थिक क्रियाएँ "
+     "label": "Economic Activities"
     },
     {
      "icon": "ic_2",
-     "label": "गैर-आर्थिक क्रिय"
+     "label": "Non-Economic Activities"
     },
     {
      "icon": "ic_3",
-     "label": "सांख्यिकी (Stati"
+     "label": "Statistics"
     },
     {
      "icon": "ic_4",
-     "label": "(1) बहुवचन सांख्"
+     "label": "(1) Statistics in plural sense"
     }
    ]
   }

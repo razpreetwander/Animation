@@ -1,47 +1,47 @@
 {
- "title": "10. परिक्षेपण के माप",
+ "title": "10. Measures of Dispersion",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "परिक्षेपण",
-   "text": "परिक्षेपण का शाब्दिक अर्थ विचरणशीलता अथवा बिखराव है, यह किसी श्रृंखला के विभिन्‍न मदों में आपस में कितना अंतर तथा माध्य से कितना अंतर है यह इस तथ्य को बताता है |",
+   "term": "Dispersion",
+   "text": "The literal meaning of dispersion is variability or scatter; it indicates how much various items in a series differ from each other and from the mean.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "परिक्षेपण का माप",
-   "text": "वह सांख्यिकी विधि जिससे केन्द्रीय प्रवृति के माप के बिखराव के विस्तार को मापा जाता है, परिक्षेपण का माप कहलाता है |",
+   "term": "Measure of dispersion",
+   "text": "The statistical method by which the extent of scatter of measures of central tendency is measured is called a measure of dispersion.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "10. परिक्षेपण के माप",
+   "caption": "10. Measures of Dispersion",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(A) निरपेक्ष माप ( Absolute Measure): जब परिक्षेपण के माप को उन्तीं"
+    "(A) Absolute Measure: When the measure of dispersion is expressed in the same"
    ]
   },
   {
    "type": "text",
-   "text": "ईकाइयों में व्यक्त किया जाता है जिन ईकाइयों में मूल ऑकडे दिए गए हैं तो यह निरपेक्ष माप कहलाता है |"
+   "text": "units in which the original data are given, it is called absolute measure."
   },
   {
    "type": "text",
-   "text": "जैसे -"
+   "text": "For example —"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "इसके द्वारा दो या दो से अधिक श्रृंखखाओं की तुलना नहीं की जा सकती है"
+    "Comparison of two or more series cannot be made through it."
    ]
   },
   {
@@ -52,92 +52,92 @@
    "type": "list",
    "color": "orange",
    "items": [
-    "(B) सापेक्ष माप (Relative Measure): सापेक्ष माप में आँकड़ों के अंतर या"
+    "(B) Relative Measure: In relative measure, the difference or scatter of data"
    ]
   },
   {
    "type": "text",
-   "text": "बिखराव (परिक्षेपण के माप) को अनुपात या प्रतिशत के रूप में व्यक्त किया जाता है, तो यह सापेक्ष माप कहलाता है |"
+   "text": "(measure of dispersion) is expressed as a ratio or percentage; it is called relative measure."
   },
   {
    "type": "text",
-   "text": "जैसे - 10 प्रतिशत विद्यार्थी अनुपस्थित है |"
+   "text": "For example — 10 percent of students are absent."
   },
   {
    "type": "def",
-   "term": "उपयोग",
-   "text": "जहाँ दो या दो से अधिक श्रृंखलाओं की तुलना करनी है |",
+   "term": "Uses",
+   "text": "Where two or more series are to be compared.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इसे परिक्षेपण गुणांक (Coefficient of Dispersion) भी कहा जाता है| |"
+   "text": "It is also called Coefficient of Dispersion."
   },
   {
    "type": "heading",
-   "text": "परिक्षेपण के माप ज्ञात करना",
+   "text": "Calculating measures of dispersion",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "परिक्षेपण के निरपेक्ष माप ज्ञात करने की विधियां निम्न है |"
+   "text": "Methods for calculating absolute measures of dispersion are as follows."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) परास या विस्तार (Range)",
-    "(ii) चतुर्थक विचलन (Quartile Deviation)",
-    "(iii) अंतर-चतुर्थक विस्तार (ाटा-00क्षप6 Range)",
-    "(iv) माध्य-विचलन (Mean Deviation)",
-    "(v) मानक या प्रमाप विचलन (Standerd Deviation)",
-    "(vi) लॉरेन्ज वक्र (Lorenz Curve)"
+    "(i) Range",
+    "(ii) Quartile Deviation",
+    "(iii) Inter-quartile Range",
+    "(iv) Mean Deviation",
+    "(v) Standard Deviation",
+    "(vi) Lorenz Curve"
    ]
   },
   {
    "type": "text",
-   "text": "परिक्षेपण के सापेक्ष माप ज्ञात करने की विधियाँ निम्न है |"
+   "text": "Methods for calculating relative measures of dispersion are as follows."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) परास या विस्तार गुणांक (Coefficient of Range)",
-    "(ii) चतुर्थक विचलन गुणांक (Coefficient of Quartile Deviation)",
-    "(iii) माध्य विचलन गुणांक (Coefficient of Mean Deviation)",
-    "(iv) मानक या प्रमाप विचलन गुणांक (Coefficient of Standerd Deviation)"
+    "(i) Coefficient of Range",
+    "(ii) Coefficient of Quartile Deviation",
+    "(iii) Coefficient of Mean Deviation",
+    "(iv) Coefficient of Standard Deviation"
    ]
   },
   {
    "type": "def",
-   "term": "परास या विस्तार (रशा४०)१",
-   "text": "किसी श्रृंखला के अधिकतम मूल्य (Highest Value) तथा न्यूनतम मूल्य (.0फ%6५। Value) के अंतर को परास या विस्तार (range) कहा जाता है | इसे निम्न सूत्र द्ररा निकाला जाता है |",
+   "term": "Range",
+   "text": "The difference between the maximum value (Highest Value) and minimum value (Lowest Value) of a series is called range. It is calculated by the following formula.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "परास (Range) = H - L"
+   "text": "Range = H - L"
   },
   {
    "type": "text",
-   "text": "(जहाँ H = मदों की अधिकतम मूल्य (मपांछ्ठा१८५६ Value) तथा L मदों की न्यूनतम मूल्य (Lowest Value) }"
+   "text": "(Where H = Maximum value of items (Highest Value) and L = Minimum value of items (Lowest Value) }"
   },
   {
    "type": "heading",
-   "text": "परास या विस्तार गुणांक (Coefficient of Range)",
+   "text": "Coefficient of Range",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "परास या विस्तार गुणांक किसी श्रेणी के मदों की अधिकतम मूल्य (पांछ्रा7८५/ Value) तथा न्यूनतम मूल्य (Lowest Value) के अंतर तथा इनके योगका अनुपात परास गुणांक (Coefficient of Range) कहलाता है| | इसकों ज्ञात करने के लिए निम्न सूत्र प्रयोग किये जाते है |"
+   "text": "The ratio of the difference between the maximum value (Highest Value) and minimum value (Lowest Value) of items in a series to their sum is called coefficient of range. The following formula is used to calculate it."
   },
   {
    "type": "text",
-   "text": "परास गुणांक (CR) = H - L /H + L"
+   "text": "Coefficient of Range (CR) = (H - L) / (H + L)"
   },
   {
    "type": "heading",
-   "text": "विभिन्‍न श्रृंखखाओं के लिए परास या विस्तार ज्ञात करना",
+   "text": "Calculating range for various series",
    "color": "purple"
   },
   {
@@ -149,17 +149,17 @@
    "type": "list",
    "color": "green",
    "items": [
-    "1. व्यक्तिगत श्रृंखला (Individual Series) में"
+    "1. In individual series"
    ]
   },
   {
    "type": "heading",
-   "text": "परास (Range) तथा परास गुणांक (CR)",
+   "text": "Range and Coefficient of Range (CR)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "व्यक्तिगत श्रृंखला में श्रृंखला के मदों (८05) की अधिकतम मूल्य (म) तथा उन्ही मदों की न्यूनतम मूल्य (L) का अंतर परास (Range) कहलाता है |"
+   "text": "In individual series, the difference between the maximum value (H) of items of the series and the minimum value (L) of those same items is called range."
   },
   {
    "type": "heading",
@@ -168,19 +168,19 @@
   },
   {
    "type": "text",
-   "text": "11 वीं कक्षा के कुछ छात्रों का प्रतिदिन का जेब खर्च निम्नलिखित है | इनके जेब खर्च का परास (range) तथा परास गुणांक (CR) ज्ञात कीजिए | 20, 25, 30, 35, 40, 50, 60, 70, 75, 80, 90, 100"
+   "text": "Daily pocket allowance of some students of 11th grade is given below. Find the range and coefficient of range (CR) of their pocket allowance. 20, 25, 30, 35, 40, 50, 60, 70, 75, 80, 90, 100"
   },
   {
    "type": "text",
-   "text": "व्यक्तिगत श्रृंखला के इस श्रेणी के मदों का अधिकतम मूल्य (8) = 100 है, तथा"
+   "text": "The maximum value (H) of items of this series in individual series is 100, and"
   },
   {
    "type": "text",
-   "text": "न्यूनतम मूल्य (L) = 20 है |"
+   "text": "minimum value (L) is 20."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -192,7 +192,7 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, परास (R) = H - L"
+   "text": "Therefore, Range (R) = H - L"
   },
   {
    "type": "text",
@@ -204,13 +204,13 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "जेब खर्च का परास 80 है |",
+   "term": "Therefore,",
+   "text": "The range of pocket allowance is 80.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "परास गुणांक (CR) = H - L / H + L"
+   "text": "Coefficient of Range (CR) = (H - L) / (H + L)"
   },
   {
    "type": "text",
@@ -228,29 +228,29 @@
    "type": "list",
    "color": "purple",
    "items": [
-    "2. विविक्त श्रृंखला या खंडित श्रृंखला (55766 Series) या आवृति विन्यास श्रृंखला"
+    "2. Discrete series or frequency array series"
    ]
   },
   {
    "type": "text",
-   "text": "में इसमें भी मदों की अधिकतम मूल्य (पर) तथा न्यूनतम मूल्य (.) के अंतर द्वारा ही परास (Range) जात किया जाता है | परन्तु इसकी गणना में आवृतियों (Frequency) का कोई लेना-देना नहीं है |"
+   "text": "In this also, range is calculated by the difference between the maximum value (H) and minimum value (L) of items. However, frequencies have nothing to do with its calculation."
   },
   {
    "type": "heading",
-   "text": "उदाहरण देखिए",
+   "text": "See example",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "निम्नलिखित आँकड़ों से परास (धाए८) तथा परास गुणांक (०धिए2ा। of range) ज्ञात कीजिए |"
+   "text": "Find range and coefficient of range from the following data."
   },
   {
    "type": "text",
-   "text": "कि (Marks) 6 7 8 10 12 14 15 वाथियकसया (f) 12 6 10 8 5 3 6 इस प्रश्न को हल करते समय हमें विद्यार्थियों की संख्या (रणाए0€ा of Student) जो की आपृति (क्‍व्पुण्ला०्श) है हल से कोई लेना देना नहीं है | हमें सिर्फ अंक (Marks) के अधिकतम मूल्य (H) तथा न्यूनतम मूल्य (L) को ही लेना है |"
+   "text": "Marks 6 7 8 10 12 14 15 Number of students (f) 12 6 10 8 5 3 6 While solving this question, we have nothing to do with the number of students (frequency). We only need to take the maximum value (H) and minimum value (L) of marks."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -258,7 +258,7 @@
   },
   {
    "type": "text",
-   "text": "परास (Range) = H - L"
+   "text": "Range = H - L"
   },
   {
    "type": "text",
@@ -270,11 +270,11 @@
   },
   {
    "type": "text",
-   "text": "अत: R = 9"
+   "text": "Therefore R = 9"
   },
   {
    "type": "text",
-   "text": "परास गुणांक (CR) = H - L / H + L"
+   "text": "Coefficient of Range (CR) = (H - L) / (H + L)"
   },
   {
    "type": "text",
@@ -290,64 +290,64 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "CR = 0.43 (निकटतम मान रखने पर )",
+   "term": "Therefore,",
+   "text": "CR = 0.43 (on rounding to the nearest value)",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "मानक विचलन (Standard Deviation)",
+   "text": "Standard Deviation",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसे ग्रीक के अक्षर σ द्वरा दर्शाया जाता है |"
+   "text": "It is denoted by the Greek letter σ."
   },
   {
    "type": "heading",
-   "text": "मानक विचलन की विशेषताएँ",
+   "text": "Characteristics of Standard Deviation",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "इसकी दो विशेषताएँ हैं",
+   "text": "It has two main characteristics:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) इसके मूल्य के विचलन हमेशा समांतर माध्य से ही निकाले जाते हैं |",
-    "(ii) (+) तथा (-) चिन्हों को छोड़ा नहीं जाता है |"
+    "(i) The deviations of values are always calculated from the arithmetic mean.",
+    "(ii) Positive (+) and negative (-) signs are not ignored."
    ]
   },
   {
    "type": "heading",
-   "text": "मानक विचलन की गणना",
+   "text": "Calculation of Standard Deviation",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(A) व्यक्तिगत श्रृंखला मैं: मानक विचलन"
+    "(A) In Individual Series: Standard Deviation"
    ]
   },
   {
    "type": "heading",
-   "text": "विधियाँ",
+   "text": "Methods",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) प्रत्यक्ष विधि (9८८६ Method): इस विधि का उपयोग तब किया जाता है"
+    "(i) Direct Method: This method is used when"
    ]
   },
   {
    "type": "text",
-   "text": "जब मदद्दे (05) एवं अवृतियाँ एक या दो अंकों की होती है एवं समांतर माध्य पूर्ण अंक में आता है जिसमें गुणन क्रिया आसानी से किया जा सके |"
+   "text": "items and frequencies are of one or two digits and the arithmetic mean comes as a whole number, making multiplication easy."
   },
   {
    "type": "heading",
@@ -358,24 +358,24 @@
    "type": "list",
    "color": "green",
    "items": [
-    "(1) सर्वप्रथम निम्न सूत्र द्वारा श्रृंखला का समांतर माध्य ज्ञात किया जाता है |",
-    "(2) इसके बाद प्रत्येक मूल्य में से समांतर माध्य को घटाकर विचलन"
+    "(1) First, the arithmetic mean of the series is calculated using the following formula.",
+    "(2) Then, deviation x = X - X̄ is calculated by subtracting the arithmetic mean from each value."
    ]
   },
   {
    "type": "text",
-   "text": "(deviation) x = X - X निकाला जाता है |"
+   "text": "(deviation) x = X - X̄ is calculated."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(3) इन विचलनों (५) का वर्ग (५2) ज्ञात किया जाता है | फिर सबको जोड़ लिया"
+    "(3) The square of these deviations (x) (x²) is found. Then all are added"
    ]
   },
   {
    "type": "text",
-   "text": "जाता है अर्थात 5४2 जात किया जाता है |"
+   "text": "together, i.e., ∑x² is calculated."
   },
   {
    "type": "list",
@@ -386,63 +386,63 @@
   },
   {
    "type": "heading",
-   "text": "लघु विधि (Short-CutMethod)",
+   "text": "Short-Cut Method",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) दिए हुए मदों में से किसी एक मद (605) को कल्पित माध्य (&55एा€्त"
+    "(1) One of the given items is assumed as Assumed Mean"
    ]
   },
   {
    "type": "text",
-   "text": "Mean) अर्थात A मान लिया जाता है |"
+   "text": "Mean, i.e., A is taken."
   },
   {
    "type": "def",
-   "term": "नोट",
-   "text": "(वैसे किसी भी मद को कल्पित माध्य A माना जा सकता है लेकिन बीच के कोई मद (items) को यदि A माना जाय तो हल करने में असानी होता है |)",
+   "term": "Note",
+   "text": "(Though any item can be assumed as mean A, choosing a middle item makes solving easier.)",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(2) कन्पित माध्य से एक-एक कर सभी मदों (८0५) का विचलन (0४ = X -"
+    "(2) Deviation of all items from the assumed mean is calculated as dx = X -"
    ]
   },
   {
    "type": "text",
-   "text": "A) निकला जाता है |"
+   "text": "A."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(3) उसके बाद सभी विचलनों का योग ∑dx ज्ञात किया जाता है |",
-    "(4) अगले स्तम्भ में विचलनों का वर्ग ज्ञात कर फिर उनका योग ड'क४४ प्राप्त"
+    "(3) After that, the sum of all deviations ∑dx is found.",
+    "(4) In the next column, the square of deviations is found and their sum ∑dx² is obtained."
    ]
   },
   {
    "type": "text",
-   "text": "किया जाता है |"
+   "text": "obtained."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(5) इस विधि से मानक विचलन (०) ज्ञात करने के लिए निम्न सूत्र का उपयोग"
+    "(5) To find the standard deviation (σ) by this method, the following formula is used:"
    ]
   },
   {
    "type": "text",
-   "text": "किया जाता है |"
+   "text": "obtained."
   },
   {
    "type": "heading",
-   "text": "पद विचलन विधि (Step deviation Method)",
+   "text": "Step Deviation Method",
    "color": "green"
   },
   {
@@ -454,35 +454,35 @@
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) दिए गए मदों में से किसी एक को कल्पित माध्य (&) मानकर उस कल्पित"
+    "(1) Assuming one of the given items as assumed mean (A), deviations of all items"
    ]
   },
   {
    "type": "text",
-   "text": "माध्य से सभी मदों का विचलन (dx = X - A ) निकाला जाता है |"
+   "text": "dx = X - A are calculated."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(2) इन सभी विचलनों को इनके सार्व गुणनखंड द्वारा भाग कर दिया जाता है"
+    "(2) All these deviations are divided by their common factor"
    ]
   },
   {
    "type": "text",
-   "text": "जिससे पद विचलन (dx') प्राप्त किया जाता है |"
+   "text": "to obtain the step deviation (dx')."
   },
   {
    "type": "text",
-   "text": "इसके लिए सूत्र है dx' = dx/C,"
+   "text": "The formula for this is dx' = dx / C."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(3) फिर इन पद विचलनों का वर्ग (dx')2 ज्ञात कर लिया जाता है |",
-    "(4) इसके बाद इन विचलनों के वर्गों का योग ड'क४'2 ज्ञात किया जाता है |",
-    "(5) इसके बाद निम्न सूत्र द्वारा मानक विचलन (0) ज्ञात कर लिया जाता है |"
+    "(3) Then the square of these step deviations (dx')² is found.",
+    "(4) After that, the sum of squares of these deviations ∑(dx')² is calculated.",
+    "(5) Then standard deviation (σ) is calculated using the following formula:"
    ]
   },
   {
@@ -491,15 +491,15 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "परिक्षेपण के माप"
+     "label": "Measures of Dispersion"
     },
     {
      "icon": "ic_2",
-     "label": "परास या विस्तार "
+     "label": "Range"
     },
     {
      "icon": "ic_3",
-     "label": "विभिन्‍न श्रृंखख"
+     "label": "Various series"
     },
     {
      "icon": "ic_4",

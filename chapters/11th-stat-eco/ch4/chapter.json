@@ -1,92 +1,92 @@
 {
- "title": "4. आँकड़ों का प्रस्तुतीकरण",
+ "title": "4. Presentation of Data",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "आँकड़ों के प्रस्तुतीकरण के प्रकार",
+   "text": "Types of presentation of data",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) पाठ्य या वर्णात्मक प्रस्तुतिकरण",
-    "(ii) सारणियन प्रस्तुतीकरण",
-    "(ii) चित्रमय प्रस्तुतीकरण"
+    "(i) Textual or descriptive presentation",
+    "(ii) Tabular presentation",
+    "(iii) Diagrammatic presentation"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "4. आँकड़ों का प्रस्तुतीकरण",
+   "caption": "4. Presentation of Data",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "1. आँकड़ों का पाठ्य प्रस्तुतीकरण",
+   "text": "1. Textual presentation of data",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "एक अच्छी सारणी गुण या विशेषताएँ",
+   "text": "Qualities or features of a good table",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) सारणी का शीर्षक सबसे ऊपर एवं बीच में दिया. जाना चाहिए |",
-    "(ii) जिन संख्याओं की तुलना की जानी है उन संख्याओं को एक दुसरे के पास"
+    "(i) The title of the table should be given at the very top and in the center.",
+    "(ii) Numbers to be compared should be placed in adjacent rows or columns."
    ]
   },
   {
    "type": "text",
-   "text": "वाले पंक्तियों या कॉलम में रखा जाना चाहिए |"
+   "text": "columns."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) सारणी का आदर्श आकार तय करने से पहले उनका एक रफ़ ड्राफ्ट बना लेना"
+    "(iii) Before deciding the ideal size of the table, a rough draft of it should be prepared."
    ]
   },
   {
    "type": "text",
-   "text": "चाहिए |"
+   "text": "should be made."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) यदि सामग्री उपलब्ध नहीं है तो इसे (०.४) या(-) अथवा किसी अन्य शब्द"
+    "(iv) If material is not available, (N.A.) or (-) or some other word should be used."
    ]
   },
   {
    "type": "text",
-   "text": "का प्रयोग किया जाना चाहिए |"
+   "text": "should be used."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(v) शीर्षक में जहाँ तक संभव हो एक वचन का प्रयोग किया जाना चाहिए |",
-    "(vi) संक्षिप्त शब्द () का प्रयोग शीर्षक या उपशीर्षक में नहीं किया जाना चाहिए |",
-    "(vii) सारणी के आँकड़ों के प्रत्येक वर्ग के लिए उप-योग (५ण-(0श) तथासभी"
+    "(v) Singular form should be used in the title as far as possible.",
+    "(vi) Abbreviations should not be used in the title or subtitle.",
+    "(vii) Sub-totals for each class of data in the table and total for all"
    ]
   },
   {
    "type": "text",
-   "text": "संयुक्त वर्गों के लिए कुल योग लिखा जाना चाहिए |"
+   "text": "combined classes should be written."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(viii) यदि द्वितीयक आँकड़े हो तो उनके स्रोत लिखे जाने चाहिए |",
-    "(ix) सारणी सरल एवं सुन्दर होने चाहिए ताकि सुगमता समझ में आ सके |"
+    "(viii) If data are secondary, their sources should be stated.",
+    "(ix) The table should be simple and neat so that it can be easily understood."
    ]
   },
   {
@@ -95,19 +95,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "आँकड़ों के प्रस्"
+     "label": "Presentation of data."
     },
     {
      "icon": "ic_2",
-     "label": "आँकड़ों का पाठ्य"
+     "label": "Textual presentation of data."
     },
     {
      "icon": "ic_3",
-     "label": "एक अच्छी सारणी ग"
+     "label": "Qualities of a good table."
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

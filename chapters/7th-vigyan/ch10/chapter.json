@@ -1,138 +1,138 @@
 {
- "title": "पाठ-10 जीवों में श्वसन",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-10 Respiration in Organisms",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "श्वसन:- सभी जीवों के जीवित रहने के लिए अनिवार्य है। यह जीव द्वारा लिए गए भोजन से ऊर्जा को निर्मुक्त करता है।",
-    "श्वसन द्वारा:- जो वायु शरीर के अंदर लेते हैं, उसमें उपस्थित ऑक्सीजन का उपयोग ग्लूकोस को कार्बन डाइऑक्साइड और जल में विखंडन के लिए किया जाता हैं, यह प्रक्रम में ऊर्जा निर्मुक्त होती है।",
-    "जीव:- जीव की प्रत्येक कोशिका पोषण, परिवहन, उत्सर्जन, जनन जैसे कार्यों में भूमिका निभाती है।",
-    "कोशिकीय श्वसन:- कोशिका में भोजन के विखंडन के प्रक्रम में ऊर्जा होती है, जिसे कोशिकीय श्वसन कहते हैं। सभी जीवों की कोशिकाओं में कोशिकीय श्वसन होता है।",
-    "वायवीय श्वसन:- जब ग्लूकोस का विखंडन ऑक्सीजन के उपयोग द्वारा होता है, तो यह वायवीय श्वसन कहलाता है।",
-    "अवायवीय श्वसन;- ऑक्सीजन की अनुपस्थिति में भी भोजन विखंडित हो सकता है, यह प्रक्रम अवायवीय श्वसन कहलाता है।भोजन के विखंडन से ऊर्जा निमूर्क्त होती है।"
+    "Respiration: Essential for all living organisms to survive. It releases energy from the food taken by the organism.",
+    "Through Respiration: The oxygen present in the air taken inside the body is used to break down glucose into carbon dioxide and water, releasing energy in this process.",
+    "Organism: Every cell of an organism plays a role in functions such as nutrition, transport, excretion, and reproduction.",
+    "Cellular Respiration: The process of breakdown of food in the cell with the release of energy is called cellular respiration. Cellular respiration takes place in the cells of all organisms.",
+    "Aerobic Respiration: When the breakdown of glucose occurs with the use of oxygen, it is called aerobic respiration.",
+    "Anaerobic Respiration: Food can also be broken down in the absence of oxygen. This process is called anaerobic respiration. Energy is released from the breakdown of food."
    ]
   },
   {
    "type": "text",
-   "text": "ऑक्सीजन की उपस्थिति में ग्लूकोस —————————— कार्बन डाइऑक्साइड + जल + ऊर्जा"
+   "text": "Glucose (in the presence of oxygen) —————————— Carbon dioxide + Water + Energy"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-10 जीवों में श्वसन",
+   "caption": "Chapter-10 Respiration in Organisms",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "अनेक जीव, वायु की अनुपस्थिति में जीवित रह सकते है।"
+    "Many organisms can survive in the absence of air."
    ]
   },
   {
    "type": "text",
-   "text": "ऑक्सीजन की उपस्थिति में ग्लूकोस —————————— ऐल्कोहॉल + +कार्बन डाइऑक्साइड + ऊर्जा"
+   "text": "Glucose (in the absence of oxygen) —————————— Alcohol + Carbon dioxide + Energy"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "यीस्ट एक-कोशिका जीव है। यह अवायवीय रूप से श्वसन करते है इस प्रक्रिया के समय ऐल्कोहॉल निर्मित करते हैं।",
-    "व्यायाम करते समय हमारे शरीर की कुछ पेशियाँ अवायवीय द्वारा श्वसन की अतिरिक्त माँग को पूरा करती हैं।"
+    "Yeast is a single-celled organism. They respire anaerobically and produce alcohol during this process.",
+    "During exercise, some muscles of our body meet the extra demand for respiration anaerobically."
    ]
   },
   {
    "type": "text",
-   "text": "ऑक्सीजन की अनुपस्थिति में ग्लूकोस —————————— लैक्टिंक अम्ल++ ऊर्जा"
+   "text": "Glucose (in the absence of oxygen) —————————— Lactic acid + Energy"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "अनेक जीव, वायु की अनुपस्थिति में जीवित रह सकते है।"
+    "Many organisms can survive in the absence of air."
    ]
   },
   {
    "type": "text",
-   "text": "ऑक्सीजन की अनुस्थिति में ग्लूकोस —————————— ऐल्कोहॉल + +कार्बन डाइऑक्साइड + ऊर्जा"
+   "text": "Glucose (in the absence of oxygen) —————————— Alcohol + Carbon dioxide + Energy"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "श्वसन:- ऑक्सीजन से समृद्ध वायु को अंदर खींचना और कार्बन डाइऑक्साइड से समृद्ध वायु को बाहर निकलना।",
-    "अंत: श्वसन:- ऑक्सीजन से समृद्ध वायु को बाहर निकालना अंत: श्वसन कहलाता है।",
-    "उच्छवसन:- कार्बन डाइऑक्साइड से समृद्ध वायु को बाहर निकालना उच्छवसन कहलाता है।",
-    "श्वसन दर:- कोई व्यक्ति एक मिनट में जितनी बार श्वसन करता है, वह उसकी श्वसन दर कहलाती है।",
-    "साँस का अर्थ:- एक अंत: श्वसन और एक उच्छवसन।",
-    "कोई वयस्क व्यक्ति विश्राम की अवस्था में एक मिनट में औसतन 15-18 बार साँस अंदर लेता है और बाहर निकालता है। अधिक व्यायाम करने में श्वसन दर 25 बार प्रति मिनट तक बढ़ सकती है। सामान्य व्यक्ति हर मिनट 15 बार सांस लेता छोड़ता है। पूरे दिन में लगभग 21,600 बार सांस लेने और छोड़ने की प्रक्रिया करता है.",
-    "हम श्वसन कैसे लेते:- हम अपने नथुनों (नासा-द्वार) अंदर लेते हैं। नाक और मुंह: उद्घाटन जो बाहरी हवा को फेफड़ों में जाने की अनुमति देते हैं।"
+    "Breathing: Taking in air rich in oxygen and giving out air rich in carbon dioxide.",
+    "Inhalation: Taking in air rich in oxygen is called inhalation.",
+    "Exhalation: Giving out air rich in carbon dioxide is called exhalation.",
+    "Breathing Rate: The number of times a person breathes in a minute is called their breathing rate.",
+    "Meaning of a breath: One inhalation and one exhalation.",
+    "An adult human at rest breathes in and out an average of 15-18 times in a minute. During heavy exercise, the breathing rate can increase up to 25 times per minute. A normal person breathes 15 times every minute, performing the process of breathing in and out approximately 21,600 times in a whole day.",
+    "How we breathe: We take in air through our nostrils. Nose and mouth: Openings that allow outside air to enter the lungs."
    ]
   },
   {
    "type": "def",
-   "term": "ग्रसनी (गला)",
-   "text": "नाक और मुंह से स्वरयंत्र तक हवा को निर्देशित करता है। स्वरयंत्र (वॉयस बॉक्स): वायु को श्वासनली की ओर निर्देशित करता है और इसमें स्वर के लिए मुखर तार होते हैं। श्वासनली (विंडपाइप): बाएं और दाएं ब्रोन्किंयल ट्यूबों में विभाजित होती है जो बाएं और दाएं फेफड़ों में हवा को निर्देशित करती है।",
+   "term": "Pharynx (throat)",
+   "text": "Directs air from the nose and mouth to the larynx. Larynx (voice box): Directs air into the trachea and contains vocal cords for sound. Trachea (windpipe): Divides into left and right bronchial tubes that direct air into the left and right lungs.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "०फेफड़े: छाती गुहा में युग्मित अंग जो रक्त और वायु के बीच गैस विनिमय को सक्षम करते हैं। फेफड़ों को पांच पालियों में बांटा गया है। ब्रोन्कियल ट्यूब: फेफड़ों के भीतर नलिकाएं जो हवा को ब्रोंची ओल्‍स में निर्देशित करती हैं और फेफड़ों से हवा को बाहर निकलने देती हैं।",
-    "ब्रोन्कियल स्यूब: फेफड़ों के भीतर नलिकाएं जो हवा को ब्रोंची ओलस में निर्देशित करती हैं और फेफड़ों से हवा को बाहर निकलने देती हैं।",
-    "०ब्रोन्किंओल्‍्स: फेफड़ों के भीतर छोटी ब्रोन्कियल नलिकाएं जो वायु को छोटे वायुकोशों में निर्देशित करती हैं जिन्हें एल्वियोली कहा जाता है।",
-    "एल्विंयोली: ब्रोन्किओल टर्मिनल थैली जो केशिकाओं से घिरी होती है और फेफड़ों की श्वसन सतह होती है।",
-    "०पत्मोनरी धमनियां: रक्त वाहिकाएं जो ऑक्सीजन-रहिंत रक्त को हृदय से फेफड़ों तक ले जाती हैं।",
-    "०फुफ्फुसीय शिराएँ: रक्त वाहिकाएँ जो फेफड़ों से ऑक्सीजन युक्त रक्त को वापस हृदय तक पहुँचाती हैं। श्वसन की मांसपेशियां",
-    "०डायाफ्राम: पेशीय विभाजन जो छाती गुहा को उदर गुहा से अलग करता है। यह सांस लेने को सक्षम करने के लिए सिंकुड़ता है और आराम करता है।",
-    "इंटरकोस्टल मांसपेशियां: पसलियों के बीच स्थित मांसपेशियों के कई समूह जो सांस लेने में सहायता के लिए छाती गुहा को विस्तार और सिकोड़ने में मदद करते हैं। पेट की मांसपेशियां: हवा को तेजी से बाहर निकालने में सहायता करती हैं।",
-    "हमारे श्वसन तंत्र के अंगों में मुख्यतः नासिका, नासामार्ग, ग्रसनी, कंठ नली, वायुनाल, श्वसनी, श्वासनली तथा फेंफड़े सम्मिलित होते हैं।",
-    "जब हम हवा को अंदर खींचते हैं तो इसमें मुख्यतः 79 प्रतिशत नाइट्रोजन, लगभग 21 प्रतिशत ऑक्सीजन तथा 0.04 प्रतिशत कार्बन-डाइ-ऑक्साइड होती है। श्वसन क्रिया में एक अणु ग्लूकोज के ऑक्सीकरण के फलस्वरूप कार्बन डाइऑक्साइड, जल वाष्प तथा लगभग 686 किलो कैलोरी ऊर्जा निकलती है।",
-    "हम श्वसन कैसे लेते:- हम अपने नथुनों (नासा-द्वार) अंदर लेते हैं नाक और मुंह: उद्घाटन जो बाहरी हवा को फेफड़ों में जाने की अनुमति देते हैं। ग्रसनी (गला): नाक और मुंह से स्वरयंत्र तक हवा को निर्देशित करता है।",
-    "०स्वरयंत्र (वॉयस बॉक्स): वायु को श्वासनली की ओर निर्देशित करता है और इसमें स्वर के लिए मुखर तार होते हैं।"
+    "Lungs: Paired organs in the chest cavity that enable gas exchange between blood and air. The lungs are divided into five lobes. Bronchial tubes: Tubes within the lungs that direct air into bronchioles and allow air to exit the lungs.",
+    "Bronchial tubes: Tubes within the lungs that direct air into bronchioles and allow air to exit the lungs.",
+    "Bronchioles: Smaller bronchial tubes within the lungs that direct air into tiny air sacs called alveoli.",
+    "Alveoli: Terminal sacs of bronchioles surrounded by capillaries, forming the respiratory surface of the lungs.",
+    "Pulmonary arteries: Blood vessels that carry deoxygenated blood from the heart to the lungs.",
+    "Pulmonary veins: Blood vessels that carry oxygenated blood back from the lungs to the heart. Muscles of Respiration",
+    "Diaphragm: Muscular partition that separates the chest cavity from the abdominal cavity. It contracts and relaxes to enable breathing.",
+    "Intercostal muscles: Several groups of muscles located between the ribs that help expand and contract the chest cavity to assist in breathing. Abdominal muscles: Assist in forcefully expelling air.",
+    "The organs of our respiratory system mainly include the nose, nasal passage, pharynx, larynx, windpipe, bronchi, trachea, and lungs.",
+    "When we inhale air, it mainly contains 79 percent nitrogen, about 21 percent oxygen, and 0.04 percent carbon dioxide. In respiration, oxidation of one molecule of glucose releases carbon dioxide, water vapour, and about 686 kilocalories of energy.",
+    "How we breathe: We take in air through our nostrils. Nose and mouth: Openings that allow outside air to enter the lungs. Pharynx (throat): Directs air from the nose and mouth to the larynx.",
+    "Larynx (voice box): Directs air into the trachea and contains vocal cords for sound."
    ]
   },
   {
    "type": "def",
-   "term": "श्वासनली (विंडपाइप)",
-   "text": "बाएं और दाएं ब्रोन्कियल ट्यूबों में विभाजित होती है जो बाएं और दाएं फेफड़ों में हवा को निर्देशित करती है।",
+   "term": "Trachea (windpipe)",
+   "text": "Divides into left and right bronchial tubes that direct air into the left and right lungs.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "०फेफड़े: छाती गुहा में युग्मित अंग जो रक्त और वायु के बीच गैस विनिमय को सक्षम करते हैं। फेफड़ों को पांच पालियों में बांटा गया है।",
-    "ब्रोन्कियल स्यूब: फेफड़ों के भीतर नलिकाएं जो हवा को ब्रोंची ओलस में निर्देशित करती हैं और फेफड़ों से हवा को बाहर निकलने देती हैं।",
-    "०ब्रोन्किंओल्‍्स: फेफड़ों के भीतर छोटी ब्रोन्कियल नलिकाएं जो वायु को छोटे वायुकोशों में निर्देशित करती हैं जिन्हें एल्वियोली कहा जाता है।",
-    "एल्विंयोली: ब्रोन्किओल टर्मिनल थैली जो केशिकाओं से घिरी होती है और फेफड़ों की श्वसन सतह होती है।",
-    "०पत्मोनरी धमनियां: रक्त वाहिकाएं जो ऑक्सीजन-रहित रक्त को हृदय से फेफड़ों तक ले जाती हैं।",
-    "०फुफ्फुसीय शिराएँ: रक्त वाहिकाएँ जो फेफड़ों से ऑक्सीजन युक्त रक्त को वापस हृदय तक पहुँचाती हैं। श्वसन की मांसपेशियां",
-    "०डायाफ्राम: पेशीय विभाजन जो छाती गुहा को उदर गुहा से अलग करता है। यह सांस लेने को सक्षम करने के लिए सिंकुड़ता है और आराम करता है।",
-    "इंटरकोस्टल मांसपेशियां: पसलियों के बीच स्थित मांसपेशियों के कई समूह जो सांस लेने में सहायता के लिए छाती गुहा को विस्तार और सिंकोड़ने में मदद करते हैं।",
-    "पेट की मांसपेशियां: हवा को तेजी से बाहर निकालने में सहायता करती हैं। हमारे श्वसन तंत्र के अंगों में"
+    "Lungs: Paired organs in the chest cavity that enable gas exchange between blood and air. The lungs are divided into five lobes.",
+    "Bronchial tubes: Tubes within the lungs that direct air into bronchioles and allow air to exit the lungs.",
+    "Bronchioles: Smaller bronchial tubes within the lungs that direct air into tiny air sacs called alveoli.",
+    "Alveoli: Terminal sacs of bronchioles surrounded by capillaries, forming the respiratory surface of the lungs.",
+    "Pulmonary arteries: Blood vessels that carry deoxygenated blood from the heart to the lungs.",
+    "Pulmonary veins: Blood vessels that carry oxygenated blood back from the lungs to the heart. Muscles of Respiration",
+    "Diaphragm: Muscular partition that separates the chest cavity from the abdominal cavity. It contracts and relaxes to enable breathing.",
+    "Intercostal muscles: Several groups of muscles located between the ribs that help expand and contract the chest cavity to assist in breathing.",
+    "Abdominal muscles: Assist in forcefully expelling air. The organs of our respiratory system"
    ]
   },
   {
    "type": "def",
-   "term": "मुख्यतः",
-   "text": "नासिका, नासामार्ग, ग्रसनी, कंठ नली, वायुनाल, श्वसनी, श्वासनली तथा फेंफड़े सम्मिलित होते हैं। जब हम हवा को अंदर खींचते हैं तो इसमें मुख्यतः 79 प्रतिशत नाइट्रोजन, लगभग 21 प्रतिशत ऑक्सीजन तथा 0.04 प्रतिशत कार्बन-डाइ-ऑक्साइड होती है। श्वसन क्रिया में एक अणु ग्लूकोज के ऑक्सीकरण के फलस्वरूप कार्बन डाइऑक्साइड, जल वाष्प तथा लगभग 686 किलो कैलोरी ऊर्जा निकलती है।",
+   "term": "Mainly",
+   "text": "include the nose, nasal passage, pharynx, larynx, windpipe, bronchi, trachea, and lungs. When we inhale air, it mainly contains 79 percent nitrogen, about 21 percent oxygen, and 0.04 percent carbon dioxide. In respiration, oxidation of one molecule of glucose releases carbon dioxide, water vapour, and about 686 kilocalories of energy.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "जंतुओं में श्वसन:- गाय, मैंस, कुत्ते, और बिल्ली जैसे जीवों में श्वसन अंग और श्वसन प्रक्रम मानव के समान ही होते है।",
-    "कॉकरोच:- कीटों में गैस के विनिमय के लिए वायु नलियों का जाल बिछा होता है।",
-    "केंचुआ:- केंचुए में गैसों का विनिमय उसकी आर्द्र त्वचा के माध्यम से होता है।",
-    "मछली:- मछलियों में क्लोम या गिल का प्रयोग करते है।",
-    "पादप:- पादप में प्रत्येक अंग वायु से स्वतंत्र रूप से ऑक्सीजन ग्रहण करके कार्बन डाइऑक्साइड को निर्मुक्त करते है।"
+    "Breathing in Other Animals: Animals such as cows, buffaloes, dogs, and cats have respiratory organs and breathing processes similar to humans.",
+    "Cockroach: Insects have a network of air tubes for gas exchange.",
+    "Earthworm: In earthworms, the exchange of gases takes place through their moist skin.",
+    "Fish: Fishes use gills for breathing.",
+    "Plants: In plants, each part can independently take in oxygen from the air and release carbon dioxide."
    ]
   },
   {
@@ -141,19 +141,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,158 +1,158 @@
 {
- "title": "पाठ-2 प्राणिंयों में पोषण",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-2 Nutrition in Animals",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "पोषण:- सजीवों द्वारा भोजन ग्रहण करने एवं इसके उपयोग की विधि को पोषण कहते हैं।",
-    "पोषण:- भोजन कई रासायनिक पदार्थों के सम्मिश्रण से बना होता है।"
+    "Nutrition :- Nutrition is the mode of taking food by an organism and its utilisation by the body.",
+    "Nutrition :- Food is made up of a mixture of several chemical substances."
    ]
   },
   {
    "type": "text",
-   "text": "1.वसा"
+   "text": "1. Fats"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-2 प्राणिंयों में पोषण",
+   "caption": "Chapter-2 Nutrition in Animals",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "2. प्रोटीन"
+    "2. Proteins"
    ]
   },
   {
    "type": "text",
-   "text": "3.विटामिन"
+   "text": "3. Vitamins"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "4. कार्बोहाइड्रेट"
+    "4. Carbohydrates"
    ]
   },
   {
    "type": "text",
-   "text": "5.खनिज लवण"
+   "text": "5. Minerals"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "प्राणियों के पोषण में पोषक तत्त्यो की आवश्यकता आहार ग्रहण करने की विधि और शरीर में इसके उप्योगबकी विधि सम्मिलित हैं।",
-    "कार्बोहाइड्रेट संघटक जटिल पदार्थ हैं।",
-    "पाचन:- जटिल खाद्य पदार्थों का सरल को सरल में रूप में बदल देते है, इस प्रक्रम को पाचन कहते हैं।",
-    "प्राणियों में पोषण की आवश्यकताओं के लिए भोजन अंतर्प्रहण की विधियाँ एवं शरीर मे इनका उपयोग सम्मिलित है।"
+    "Animal nutrition includes nutrient requirement, mode of intake of food and its utilisation in the body.",
+    "Carbohydrates are complex substances.",
+    "Digestion :- The breakdown of complex food substances into simpler substances is called digestion.",
+    "Nutrition in animals includes nutrient requirements, modes of food ingestion and their utilisation in the body."
    ]
   },
   {
    "type": "text",
-   "text": "आहार नाल तथा स्त्रावी ग्रन्थियाँ संयुक्त रूप से मानव के पाचन तंत्र का निर्माण करती हैं।"
+   "text": "The alimentary canal and the secretory glands together constitute the human digestive system."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. मुख-गुहिका",
-    "2. ग्रसिका",
-    "3. आमाशय",
-    "4. क्षुद्रांत्र (छोटी आँत )",
-    "5. बृहदांत्र (बड़ी आँत )",
-    "6. गुदा",
-    "ये सभी भाग मिलकर आहार नाल ( पाचन नली ) का निर्माण करते हैं।"
+    "1. Buccal cavity",
+    "2. Oesophagus (foodpipe)",
+    "3. Stomach",
+    "4. Small intestine",
+    "5. Large intestine",
+    "6. Anus",
+    "All these parts together form the alimentary canal (digestive tract)."
    ]
   },
   {
    "type": "heading",
-   "text": "• पाचक रस स्त्रावित करने वाली मुख्य ग्रन्थियाँ है",
+   "text": "• The main glands that secrete digestive juices are",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. लाला-ग्रन्थि",
-    "2. यकृत",
-    "3. अग्न्याशय",
-    "पाचन तंत्र:- पाचक रस जटिल पदार्थों को सरल रूप में बदल देते हैं।",
-    "अंतर्प्रहण:- भोजन के अंतर्प्रहण मुख द्वारा होता है। आहार को शरीर के अंदर लेने की क्रिया अंतर्थ्रहण कहलाती हैं।",
-    "वयस्कों के पास आमतौर पर 32 दांत होते हैं"
+    "1. Salivary glands",
+    "2. Liver",
+    "3. Pancreas",
+    "Digestive System :- Digestive juices convert complex substances into simpler forms.",
+    "Ingestion :- Food is ingested through the mouth. The process of taking food into the body is called ingestion.",
+    "Adults usually have 32 teeth."
    ]
   },
   {
    "type": "text",
-   "text": "दांतो के प्रकार कुछ इस तरह के हैं।"
+   "text": "The types of teeth are as follows."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) कृंतक या छेदक दांत:- दांत के प्रकार में कृतंक दांत तेज धार वाले छैनी जैसे चौड़े होते हैं और भोजन के पकड़ने, काटने या कुतरने का र्य करती है। हर जबड़े (Jaw) में इनकी संख्या चार होती है।"
+    "(1) Incisors or cutting teeth :- Among the types of teeth, incisors are wide, chisel-like teeth with sharp edges that function to hold, cut, or nibble food. They are four in number in each jaw."
    ]
   },
   {
    "type": "def",
-   "term": "(2)भेदक या रदनक दांत",
-   "text": "दांत के प्रकार (Types of teeth) में रदनक दांत नुकीले दांत होते हैं और भोजन को चीरने या फाड़ने का र्य करती है। प्रत्येक जबड़े में दो की संख्या में होते हैं।",
+   "term": "(2) Piercing or canine teeth",
+   "text": "Among the types of teeth, canines are pointed teeth that function to pierce or tear food. They are two in number in each jaw.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(3) अग्रचवर्णक दांत:- दांत के प्रकार में अग्रचवर्णक दांत किनारे पर चपटे, चौकोर व रेखादार होते हैं। इनका कार्य भोजन को चबाना है और ये हमारे प्रत्येक जबड़े में 4 की संख्या में होते हैं।",
-    "(4) चर्वणक दांत:- दांत के प्रकार (Types of teeth) में चर्वणक दांत के सिर चौरस व तेज धार के होते हैं। इसका मुख्य कार्य भोजन को चबाना है और प्रत्येक जबड़े में छह की संख्या में होते",
-    "मुख एवं मुख-गुहिका:- भोजन का अंतर्प्रहण मुख द्वारा होता है। आहार को शरीर के अंदर लेने की क्रिया अंतर्प्रहण कहलाती हैं।",
-    "लाला रस चावल के मंड को शर्करा में बदल देता है।",
-    "जीभ एक माँसल पेशीय अंग है, जो पीछे की ओर मुख-गुहिका के अधर तल से जुड़ीं होती हैं।",
-    "हम बोलने के लिए जीभ का उपयोग करते हैं।",
-    "जीभ पर स्वाद-कलिंकाएँ होती हैं, जिनकी सहायता से हमें विभिन्‍न प्रकार के स्वाद का पता चलता है।",
-    "भोजन नली:-गप्रासनली (ईसॉफगस) लगभग 25 सेंटीमीटर लंबी एक संकरी पेशीय नली होती है जो मुख के पीछे गलकोष से आरंभ होती है, सीने से थोरेसिक डायफ्राम से गुज़रती है और उदर स्थित हृदय द्वार पर जाकर समाप्त होती है। ग्रासनली, ग्रसनी से जुड़ी तथा नीचे आमाशय में खुलने वाली नली होती है।",
-    "आमाशय:- आमाशय, ग्रास नली और छोटी आंत के बीच में स्थित होता है। यह छोटी आंतों में ओ...",
-    "अग्न्याशय:- हल्के पीले रंग की बड़ी ग्रन्थि है, जो आमाशय के ठीक नीचे स्थित होती हैं।",
-    "‘ अग्न्याशयिक रस ‘, कार्बोहाइड्रेट एवं प्रोटीन पर क्रिया करके सरल रूप में परिवर्तित कर देता है।",
-    "आंशिक रूप से पचा भोजन क्षुद्वांत्र में पहुँचा देता है।",
-    "कार्बोहाइड्रेट सरल शर्करा को ग्लूकोस में परिवर्तित कर देता है।",
-    "‘ वसा ‘, वसा अम्ल एवं गिलसरॉल में परिवर्तित कर देता है।",
-    "‘ प्रोटीन ‘, ऐमिनो अम्ल में परिवर्तित कर देता है।",
-    "क्षुद्रांत्र अवशोषण:- भोजन के सभी घटकों का पाचन क्षुद्रांत्र में पूरा हो जाता है।",
-    "अवशोषण:- पचा हुआ भोजन अवशोषित होकर क्षुद्रांत्र की भीति से रुघिर वाहिकाओं में जाने की प्रक्रिया अवशोषण कहलाता है।",
-    "दीर्घरोम:- पचे हुए भोजन के अवशोषण की तल क्षेत्र को बढ़ा देते है।",
-    "स्वांगीकरण:- अवशोषित पदार्थों का स्थानांतरण रुघिर वाहिकाओं द्वारा शरीर के विभिन्‍न भागों में जटिल पदार्थों को बनाने में किया जाता है।",
-    "बृहदांत्र (बड़ी आँत ):- यह लगभग 1.5 मीटर लंबी होती हैं। इसका कार्य एवं कुछ लवणों का अवशोषण करना है।",
-    "घास खाने वाले जंतुओं में पाचन:- गाय, मैंस तथा घास खाने वाले जन्तु",
-    "रूमेन:- ये जन्तु पहले घास को जल्दी-जल्दी निगलकर आमाशय के एक भाग में भंडारित कर लेते है। यह भाग रूमेन ( प्रथम आमाशय ) कहलाता है।",
-    "रुमिंनैन्ट में आमाशय चार वर्गों ने बँटा होता है।"
+    "(3) Premolars :- Among the types of teeth, premolars are flat, square, and ridged on the sides. Their function is to chew food, and they are 4 in number in each jaw.",
+    "(4) Molars :- Among the types of teeth, molars have square, sharp-edged crowns. Their main function is to chew food, and they are six in number in each jaw.",
+    "Mouth and Buccal Cavity :- Food is ingested through the mouth. The process of taking food into the body is called ingestion.",
+    "Saliva breaks down the starch of rice into sugar.",
+    "The tongue is a fleshy muscular organ attached at the back to the floor of the buccal cavity.",
+    "We use the tongue for talking.",
+    "The tongue has taste buds that help us detect different types of tastes.",
+    "Foodpipe :- The oesophagus is a narrow muscular tube about 25 cm long that starts from the pharynx behind the mouth, passes through the thoracic diaphragm in the chest, and ends at the cardiac opening in the abdomen. The oesophagus is a tube connected to the pharynx and opening below into the stomach.",
+    "Stomach :- The stomach is located between the foodpipe and the small intestine. It opens into the small intestine.",
+    "Pancreas :- A large light-yellow gland located just below the stomach.",
+    "Pancreatic juice acts on carbohydrates and proteins and changes them into simpler forms.",
+    "It passes partially digested food into the small intestine.",
+    "Carbohydrates are broken down into simple sugars such as glucose.",
+    "Fats are converted into fatty acids and glycerol.",
+    "Proteins are converted into amino acids.",
+    "Absorption in Small Intestine :- Digestion of all components of food is completed in the small intestine.",
+    "Absorption :- The process by which digested food passes through the wall of the small intestine into the blood vessels is called absorption.",
+    "Villi :- They increase the surface area for absorption of the digested food.",
+    "Assimilation :- The absorbed substances are transported via the blood vessels to different parts of the body where they are used to build complex substances.",
+    "Large Intestine :- It is about 1.5 metres long. Its function is to absorb water and some salts.",
+    "Digestion in Grass-eating Animals :- Cows, buffaloes and grass-eating animals",
+    "Rumen :- These animals quickly swallow the grass and store it in a part of the stomach. This part is called the rumen (first stomach).",
+    "In ruminants, the stomach is divided into four compartments."
    ]
   },
   {
    "type": "text",
-   "text": "1.।.रूमेन में आंशिक पाचन होता है, जिसे जुगाल (कड) कहते है।"
+   "text": "1. Partial digestion takes place in the rumen, which is called cud."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. बाद में जन्तु इसको छोटे पिंडको के रूप में पुनः मुख में लाता है तथा जिसे वह चबाता रहता है जिसे रोमन्थन (जुगाली करना ) कहते है।",
-    "ऐसे जन्तु रुमिनैन्ट अथवा रोमन्थी कहलाते हैं।",
-    "घास में सेलुलोस की प्रचुरता होती है, जो एक प्रकार का र्बोहाइड्रेट है।",
-    "रुमिनैन्ट जन्तु ही सेलुलोस का पाचन कर सकते है बहुत से जन्तु एवं मानव सेलुलोस का पाचन नही कर पाते।",
-    "घोड़ा, खरगोश आदि में क्षुद्रांत्र एवं बृहदांत्र के बीच एक थैलीनुमा बड़ी संरचना होती हैं।",
-    "अमीबा में संभरण एवं पाचन",
-    "अमीबा जलाशयों में पाया जाने वाला एककोशिक जीव है।अमीबा के कोशिका में एक कोशिका झिल्ली होती है।",
-    "अमीबा निरंतर अपनी आकृति एवं स्थिति बदलता रहता है।",
-    "पादाभ ( कृत्रिम पाँव ) जिससे ये गति करते है एवं भोजन पकड़ते हैं।",
-    "खाद्य पदार्थ उसकी खाद्य धानी में फँस जाते है।",
-    "खाद्य धानी में ही पाचक रस स्रावित होते है जिससे खाद्य पदार्थ को सरल रूप में बदल देते है।"
+    "2. Later, the animal brings it back to the mouth in small lumps and chews it, which is called rumination (chewing the cud).",
+    "Such animals are called ruminants.",
+    "Grass is rich in cellulose, which is a type of carbohydrate.",
+    "Only ruminants can digest cellulose; many animals and humans cannot digest cellulose.",
+    "In horses, rabbits, etc., there is a large sac-like structure between the small intestine and the large intestine.",
+    "Feeding and Digestion in Amoeba",
+    "Amoeba is a single-celled organism found in ponds. The cell of Amoeba has a cell membrane.",
+    "Amoeba constantly changes its shape and position.",
+    "Pseudopodia (false feet) with which it moves and captures food.",
+    "Food particles get trapped in its food vacuole.",
+    "Digestive juices are secreted in the food vacuole itself, which convert the food particles into simpler forms."
    ]
   },
   {
@@ -161,19 +161,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• पाचक रस स्त्रा"
+     "label": "• Secretion of digestive juices"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

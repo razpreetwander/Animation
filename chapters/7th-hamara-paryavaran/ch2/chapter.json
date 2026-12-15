@@ -1,70 +1,70 @@
 {
- "title": "पाठ-2 हमारी पृथ्वी के अंदर",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2: Inside Our Earth",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "हमारी पृथ्वी के अंदर",
-   "text": "हमारी पृथ्वी एक गतिशील ग्रह हैं। इसके अंदर एवं बाहर निरंतर परिवर्तन होता रहता है।",
+   "term": "Inside Our Earth",
+   "text": "Our Earth is a dynamic planet. It is constantly undergoing changes inside and outside.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पृथ्वी का आंतरिक भाग:– पृथ्वी के अन्दर के हिस्से को तीन भागो में बाँटा गया है –1. -।.भू-पर्पटी 2. मैंटल 3.आंतरिक क्रोड"
+   "text": "Interior of the Earth: The interior of the Earth is divided into three parts – 1. Crust 2. Mantle 3. Inner Core"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-2 हमारी पृथ्वी के अंदर",
+   "caption": "Chapter 2: Inside Our Earth",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. भू-पर्पटी:- पृथ्वी के ऊपरी परत को भू-पर्पटी कहते हैं। यह महाद्वीप के सतह के नीचे 35 किलोमीटर तक है और ये सिलिका एवं एलुमिना (सीएल )जैसी खनिजों से बनी है। और महासागर सतह के नीचे 5 किलोमीटर तक है। सिलिका एवं मैगनीशियम की बनी हैं इसे सीमै कहा जाता है।",
-    "2. पर्पटी के ठीक निचे मैंटल होता है जो 2,900 किलोमीटर की गहराई तक फैला होता है।",
-    "3. इसकी सबसे आंतरिक परत क्रोड है, जिसकी त्रिज्या लगभग 3,500 किलोमीटर है। यह निकल एवं लोहे की बनी होती है इसे निफे भी कहते है।"
+    "1. Crust: The uppermost layer over the Earth's surface is called the crust. It is about 35 km on the continental masses and mainly consists of silica and alumina (sial). It is only 5 km on the ocean floors and mainly consists of silica and magnesium; it is therefore called sima.",
+    "2. Just beneath the crust is the mantle, which extends up to a depth of 2,900 km.",
+    "3. The innermost layer is the core with a radius of about 3,500 km. It is mainly made up of nickel and iron and is called nife."
    ]
   },
   {
    "type": "text",
-   "text": "पृथ्वी के आयतन का केवल 1% हिस्सा ही पर्पटी है। 84% मेंटल एंव 15% हिस्सा क्रोड है। पृथ्वी की त्रिज्या 6,371 किलोमीटर है।"
+   "text": "The crust forms only 1% of the volume of the Earth, 84% consists of the mantle, and 15% makes the core. The radius of the Earth is 6,371 km."
   },
   {
    "type": "def",
-   "term": "शैल",
-   "text": "पृथ्वी की पर्पटी अनेक प्रकार के शैलों से बनी है।",
+   "term": "Rocks",
+   "text": "The Earth's crust is made up of various types of rocks.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "शैल तीन प्रकार की होती है",
+   "text": "There are three major types of rocks",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. आग्नेय शैल:- यह मैग्मा या लावा के जमने से बनती है।उदाहरण के लिए ग्रेनाइट -मसालें तथा चूर्ण ग्रेनाइट से बने होते है। बेसाल्ट -दक्कन पठार बेसाल्ट शैलों से बने होते है। आग्नेय शैल दो प्रकार की होती"
+    "1. Igneous Rocks: When the molten magma or lava cools, it becomes solid and forms igneous rocks. For example, granite – grinding stones used to prepare paste/powder of spices and grains are made of granite; basalt – the Deccan plateau is made up of basalt rocks. Igneous rocks are of two types:"
    ]
   },
   {
    "type": "def",
-   "term": "है",
-   "text": "अंतर्भेदी शैल एवं बहिर्मेदी शैल 2.अवसादी शैल:-प्रकृति के कारकों द्वारा शैल किसी स्थान पर जमा हो जाते है और दबकर एवं कठोर होकर शैल बन जाते हैं।उदाहरण के लिए, बलुआ पत्थर, रेट के दानों से बनता है। दिल्‍ली का लाल किला बलुआ पत्थर से बना है।",
+   "term": "are",
+   "text": "intrusive rocks and extrusive rocks. 2. Sedimentary Rocks: Through agents of nature, rocks are deposited at a place and are compressed and hardened to form layers of rocks. For example, sandstone is made from grains of sand. The Red Fort in Delhi is made of sandstone.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "3.कायांतरित शैल:- आग्नेय एवं अवसादी शैल उच्च तप एवं दाब के कारण कायांतरित शैल में परिवतिर्त हो सकती है।उदाहरण के लिए, चिकनी मिट्टी स्लेट में एवं चूना पत्थर संगमरमर में परिवतिर्त हो जाता है – ताजमहल सफेद संगमरमर से बना है।"
+   "text": "3. Metamorphic Rocks: Igneous and sedimentary rocks can change into metamorphic rocks under great heat and pressure. For example, clay changes into slate and limestone into marble – the Taj Mahal is made of white marble."
   },
   {
    "type": "def",
-   "term": "जीवाश्म",
-   "text": "शैलो की परतो में दबे मृत पौधो एवं जन्तुओ के अवशेषो को जीवाश्म कहते हैं।",
+   "term": "Fossils",
+   "text": "The remains of the dead plants and animals trapped in the layers of rocks are called fossils.",
    "color": "red"
   },
   {
@@ -73,19 +73,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "शैल तीन प्रकार क"
+     "label": "Three types of rocks"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

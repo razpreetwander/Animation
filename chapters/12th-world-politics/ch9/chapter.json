@@ -1,233 +1,233 @@
 {
- "title": "पुनरावृति नोटस",
+ "title": "Revision Notes",
  "subtitle": "CONTEMPORARY WORLD POLITICS · GRADE 12 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पाठ-9 वैश्वीकरण",
+   "text": "Chapter 9: Globalisation",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु-"
+   "text": "Points to Remember:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति नोटस",
+   "caption": "Revision Notes",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. बीसवीं शताब्दी के अन्तिम 10 वर्षों में एक परिवार, एक राज्य, एक विश्व की भावना का विकास हुआ। यह भावना वैश्वीकरण कहलाती है अर्थात विश्व एकीकरण की भावना वैश्वीकरण है।",
-    "2. वैश्वीकरण-वैश्वीकरण एक अवधारणा है, जिसका सम्बन्ध प्रवाह से लिया जाता है। प्रवाह कई प्रकार के हो सकते हैं। विश्व के एक हिस्से के विचारों का दूसरे हिस्सों में पहुँचना, पूँजी का एक से ज्यादा जगहों पर जाना, वस्तुओं का कई-कई देशों में पहुँचना और उनका व्यापार तथा बेहतर आजीविका की तलाश में दुनिया के विभिन्न हिस्सों में लोगों की आवाजाही। यहाँ सबसे जरूरी बात है 'विश्वव्यापी पारस्परिक जुड़ाव', जो ऐसे प्रवाहों की निरन्तरता से पैदा हुआ है और कायम भी है।",
-    "3. विश्व के विभिन्न भागों में क्रांति लाने वाले साधन हैं-टेलीग्राफ, टेलिफोन और माइक्रोचिप के नवीनतम आविष्कार।",
-    "4. प्रौद्योगिकी के क्षेत्र में तरक्की संभव हो पाई निम्न कारणों से-विचार, पूँजी, वस्तु और लोगों की विश्व के विभिन्न भागों में आवाजाही से।",
-    "5. वैश्वीकरण आर्थिक, राजनीतिक और सांस्कृतिक बहुआयामी अवधारणा है।",
-    "6. बहुराष्ट्रीय निगम-बहुराष्ट्रीय निगम ऐसी कम्पनियाँ हैं, जो विभिन्न देशों में एक-साथ अपनी आर्थिक गतिविधियाँ चलाती हैं, जैसे- पूँजी निवेश, उत्पादन, वितरण और व्यापार आदि।",
-    "7. वैश्वीकरण का राजनीतिक प्रभाव-राज्य लोक कल्याणकारी राज्य की जगह, अब आर्थिक और सामाजिक प्राथमिकताओं का प्रमुख निर्धारक है। पूरे विश्व में बहुराष्ट्रीय निगम पैर पसार चुके हैं और उनकी भूमिका बढ़ी है। इससे सरकारों के अपने दम पर फैसला करने की क्षमता में कमी आई है।",
-    "8. वैश्वीकरण का आर्थिक प्रभाव-वैश्वीकरण के चलते पूरी दुनिया में वस्तुओं के व्यापार में इजाफा हुआ है। धनी देश के निवेशकर्त्ता अपना धन अपने देश की जगह कहीं और निवेश करते हैं। वैश्वीकरण के कारण जिस सीमा तक वस्तुओं और पूँजी का प्रवाह बढ़ा है, उस सीमा तक लोगों की आवाजाही नहीं बढ़ सकी।",
-    "9. वैश्वीकरण का सांस्कृतिक प्रभाव-राजनीतिक और आर्थिक रूप से प्रभुत्वशाली संस्कृति कम ताकतवर समाजों पर अपनी छाप छोड़ती है। पूरे विश्व की समृद्ध सांस्कृतिक धरोहर धीरे-धीरे खत्म होती जा रही है।",
-    "10. विश्व की महत्वपूर्ण आर्थिक संस्थाएँ हैं-अंतर्रष्ट्रीय मुद्रा कोष और विश्व व्यापार संगठन।",
-    "11. मैक्डोनॉल्डीकरण-विभिन्न देशों की संस्कृतियाँ अपने-आप को प्रभुत्वशाली अमरीकी ढर्र पर ढालने लगी हैं।",
-    "12. भारत में वैश्वीकरण की नीति की शुरुआत 1991 में हुई।",
-    "13. संरक्षणवाद-अपने देश की धरोहर का संरक्षण करना ही संरक्षणवाद है। भारत दूसरे देशों की निर्यात की अनुमति नहीं देगा, ताकि हमारे अपने उत्पादक चीजों को बनाना सीख सकें। यह भारत ने स्वतंत्रता के बाद निर्णय लिया।",
-    "14. वैश्वीकरण की विश्वव्यापी आलोचना हो रही है, क्योंकि इससे धनिक ओर धनिक तथा निर्धन और निर्धन होते जा रहे हैं।",
-    "15. साम्राज्यवाद-जब कोई भी देश किसी अन्य देश के क्षेत्र पर आर्थिक और राजनीतिक आधिपत्य स्थापित करता है, तो ऐसी"
+    "1. In the last 10 years of the twentieth century, the spirit of one family, one state, one world developed. This spirit is called globalisation; that is, the spirit of global integration is globalisation.",
+    "2. Globalisation — Globalisation as a concept fundamentally deals with flows. These flows could be of various kinds: ideas moving from one part of the world to another, capital shunted between two or more places, commodities being traded across borders, and people moving in search of better livelihoods to different parts of the world. The crucial element here is 'worldwide interconnectedness' that is created and sustained as a consequence of these constant flows.",
+    "3. The instruments that have brought about a revolution in different parts of the world are — the telegraph, the telephone and the latest inventions of the microchip.",
+    "4. Advances in technology made possible — the movement of ideas, capital, commodities and people across different parts of the world.",
+    "5. Globalisation is a multidimensional concept having political, economic and cultural manifestations.",
+    "6. Multinational Corporations (MNCs) — Multinational corporations are companies that simultaneously carry out their economic activities in various countries, such as capital investment, production, distribution and trade, etc.",
+    "7. Political consequences of globalisation — Instead of being a welfare state, it now mainly determines economic and social priorities. Multinational corporations have expanded all over the world and their role has grown. This has led to a reduction in the capacity of governments to make decisions on their own.",
+    "8. Economic consequences of globalisation — Owing to globalisation, trade in commodities across the entire world has increased. Investors from rich countries invest their money elsewhere rather than in their own country. However, the movement of people has not increased to the same extent as the flow of commodities and capital due to globalisation.",
+    "9. Cultural impact of globalization - Politically and culturally dominant culture leaves its mark on weaker societies. The rich cultural heritage of the entire world is gradually disappearing.",
+    "10. Important economic institutions of the world are the International Monetary Fund and the World Trade Organization.",
+    "11. McDonaldization - Cultures of various countries have begun to model themselves on the dominant American pattern.",
+    "12. The policy of globalization was introduced in India in 1991.",
+    "13. Protectionism - Protecting the heritage of one's own country is protectionism. India decided after independence not to allow imports from other countries so that our own producers could learn to make things.",
+    "14. Globalization is facing worldwide criticism because it is making the rich richer and the poor poorer.",
+    "15. Imperialism - When any country establishes economic and political dominance over the territory of another country, such"
    ]
   },
   {
    "type": "text",
-   "text": "स्थिति को साम्राज्यवाद कहते हैं।"
+   "text": "a situation is called imperialism."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "16. पुन: उपनिवेशीकरण-विभिन्न देशों (ब्रिटेन, डच, पुर्तगाल, फ्रांस) ने एशिया, अफ्रीका तथा लैटिन अमरीका को वर्षों तक उपनिवेश बनाए रखा तथा लंबे संघर्ष के बाद इन्होंने स्वतंत्रता प्राप्त की है। अब ये बहुराष्ट्रीय कम्पनियों के माध्यम से किसी भी देश का दोबारा उपनिवेश नहीं बनना चाहते।",
-    "17. पारस्परिक निर्भरता-आज प्रत्येक देश अपनी आवश्यकताओं के लिए दूसरे देश पर निर्भर करता है। यही पारस्परिक निर्भरता है।"
+    "16. Neo-colonialism - Various countries (Britain, Dutch, Portugal, France) kept Asia, Africa, and Latin America colonized for years, and they gained independence after a long struggle. Now they do not want to become colonies of any country again through multinational companies.",
+    "17. Interdependence - Today every country depends on other countries for its requirements. This is interdependence."
    ]
   },
   {
    "type": "text",
-   "text": "वैश्वीकरण- विश्व के देशों का सामाजिक, आर्थिक, राजनीतिक मेल मिलाप। व्यक्ति, वस्तु, विचार, पूंजी का एक देश से दूसरे देश में मुक्त प्रवाह। वैश्वीकरण न पूर्णतः आर्थिक, न पूर्णतः राजनीतिक, न पूर्णतः सामाजिक मेल है बल्कि इन सबका मिला जुला प्रभाव है।"
+   "text": "Globalization - Social, economic, and political integration of the countries of the world. Free flow of individuals, goods, ideas, and capital from one country to another. Globalization is neither completely economic, nor completely political, nor completely social integration, but the combined effect of all these."
   },
   {
    "type": "heading",
-   "text": "वैश्वीकरण के उदाहरण",
+   "text": "Examples of Globalization",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "विभिन्न विदेशी वस्तुओं की भारत में उपलब्धता। युवाओं को कैरियर के विभिन्न नए अवसरों का मिलना। किसी भारतीय का अमेरिकी कैलेंडर एवं समयानुसार सेवा प्रदान करना। फसल के खराब हो जाने से कुछ किसानों द्वारा आत्म-हत्या कर लेना। अनेक खुदरा (रिटेल) व्यापारियों को डर है कि रिटेल में प्रत्यक्ष विदेशी निवेश (FDI) लागू होने से बड़ी रिटेल कम्पनियाँ आयेंगी और उनका रोजगार छिन जायेगा। लोगों के बीच आर्थिक असमानता में वृद्धि। ये उदाहरण सकारात्मक एवं नकारात्मक दोनों प्रकृति के हो सकते है। वैश्वीकरण के प्रभाव मुख्यत: तीन प्रकार के है राजनीतिक, आर्थिक और सांस्कृतिक।"
+   "text": "Availability of various foreign goods in India. Youth getting various new career opportunities. An Indian providing services according to an American calendar and time zone. Suicide by some farmers due to crop failure. Many retail traders fear that the implementation of Foreign Direct Investment (FDI) in retail will bring large retail companies and take away their employment. Increase in economic inequality among people. These examples can be of both positive and negative nature. The impacts of globalization are mainly of three types: political, economic, and cultural."
   },
   {
    "type": "text",
-   "text": "वैश्वीकरण की विशेषताएंः-"
+   "text": "Characteristics of Globalization:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. आपसी जुड़ाव पर बल",
-    "2. आपसी जुड़ाव से हितों में समानता",
-    "3. आपसी जुड़ाव से संस्कृतियों में अन्तः क्रिया",
-    "4. प्रवाह में गतिशीलता",
-    "5. उदार पूंजीवादी व्यवस्था को बढ़ावा",
-    "6. साझा बाजार को बढ़ावा",
-    "7. वैश्विक समस्याओं का हल, वैश्विक सहयोग",
-    "8. विभिन्न आर्थिक घटनाएँ जैसे मंदी और तेजी तथा महामारियों जैसे एंश्रेक्स, इबोला, HIV AIDS, स्वाइन फ्लू जैसे मामलों में"
+    "1. Emphasis on interconnectedness",
+    "2. Equality of interests through interconnectedness",
+    "3. Interaction among cultures through interconnectedness",
+    "4. Dynamism in flows",
+    "5. Promotion of liberal capitalist system",
+    "6. Promotion of shared markets",
+    "7. Solution of global problems, global cooperation",
+    "8. Global cooperation and impact in various economic events such as recession and boom, and pandemics like anthrax, Ebola, HIV/AIDS, swine flu"
    ]
   },
   {
    "type": "text",
-   "text": "वैश्विक सहयोग एवं प्रभाव"
+   "text": "Global cooperation and impact"
   },
   {
    "type": "heading",
-   "text": "वैश्वीकरण के कारण",
+   "text": "Causes of Globalization",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. विज्ञान व तकनीक का विकास FDI",
-    "2. देशों की आपसी निर्भरता",
-    "3. वैश्वित घटनाओं का वैश्विक प्रभाव",
-    "4. परिवहन तथा संचार साधनों में उन्नति",
-    "5. उदारीकरण की नीति। बाजार व्यवस्था",
-    "6. बहुराष्ट्रीय कम्पनियों द्वारा विश्व को एक बाजार बनाने का प्रयास"
+    "1. Development of science and technology, FDI",
+    "2. Mutual interdependence of countries",
+    "3. Global impact of global events",
+    "4. Advances in transport and communication means",
+    "5. Policy of liberalization, market system",
+    "6. Effort by multinational companies to make the world a single market"
    ]
   },
   {
    "type": "heading",
-   "text": "वैश्वीकरण के राजनीतिक प्रभाव",
+   "text": "Political Impacts of Globalization",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सकारात्मक प्रभाव- नकारात्मक प्रभाव- सूचना तकनीक की उन्नति से राज्य की कार्य क्षमता में वृद्धि। कल्याणकारी राज्य का स्थान उदारवादी राज्य ने लिया।"
+   "text": "Positive impact - Negative impact - Increase in state working capacity due to advancement of information technology. The welfare state has been replaced by the liberal state."
   },
   {
    "type": "text",
-   "text": "आंतरकशासनभावशाली।अहतेपक नीति से राय के कायेम कमी। आपसी सहयोग से आतंकवाद पर अंकुश संभव। बहुराष्ट्रीय नियमों के कारण राज्य की विदेश नीति प्रभावित। बहुराष्ट्रीय नियमों के कारण राज्य की सीमाओं पर नियंत्राण प्रभावित।"
+   "text": "Internal governance affected. Reduction in state functions due to the policy of laissez-faire. Curbing terrorism possible through mutual cooperation. Foreign policy of the state influenced by multinational rules. Control over state borders affected by multinational rules."
   },
   {
    "type": "heading",
-   "text": "वैश्वीकरण के आर्थिक प्रभाव",
+   "text": "Economic Impacts of Globalization",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "A. सकारात्मक प्रभाव-"
+   "text": "A. Positive Impact:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. अन्तर्राष्ट्रीय आर्थिक संस्थाओं द्वारा आर्थिक नीतियों का निर्धारण।",
-    "2. आर्थिक प्रभाव बढ़ा।",
-    "3. खुलेपन के कारण गरीबी कम हुई।",
-    "4. समान व्यापारिक तथा श्रम नियमों से संतुलित आर्थिक विकास।"
+    "1. Formulation of economic policies by international economic institutions.",
+    "2. Economic influence increased.",
+    "3. Poverty reduced due to openness.",
+    "4. Balanced economic development through uniform trade and labor rules."
    ]
   },
   {
    "type": "heading",
-   "text": "B. नकारात्मक प्रभाव",
+   "text": "B. Negative Impact:",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. पूंजीवादी व्यवस्था से अमीरों की संख्या कम तथा गरीबों की संख्या अधिक हुई।",
-    "2. सरकार ने गरीब व वंचित वर्गों के कल्याण कार्य व सुरक्षा कार्य कम हुए।",
-    "3. आर्थिक संस्थाओं ने गरीब देशों के हितों की अनदेखी की।",
-    "4. बहु राष्ट्रीय कम्पनियों से कुटीर उद्योगों को नुकसान तथा बेरोजगारी बढ़ी।"
+    "1. Capitalist system increased the number of the rich and decreased the number of the poor (increased poverty).",
+    "2. Reduction in welfare and security work by the government for poor and underprivileged classes.",
+    "3. Economic institutions ignored the interests of poor countries.",
+    "4. Cottage industries damaged by multinational companies and unemployment increased."
    ]
   },
   {
    "type": "text",
-   "text": "वैश्वीकरण के सांस्कृतिक प्रभाव-"
+   "text": "Cultural Impacts of Globalization:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. सांस्कृतिक समरूपता द्वारा विश्व में पश्चिमी संस्कृतियों को बढ़ावा।",
-    "2. खाने-पीने एवं पहनावे में विकल्पों की संख्या में वृद्धि।",
-    "3. लोगों में सांस्कृतिक परिवर्तनों पर दुविधा।",
-    "4. संस्कृतियों की मौलिकता पर बुरा असर।",
-    "5. सांस्कृतिक वैभिन्नीकरण जिसमें प्रत्येक संस्कृति कही ज्यादा अलग और विशिष्ट हो रही है।"
+    "1. Promotion of Western cultures in the world through cultural uniformity.",
+    "2. Increase in choices of food and attire.",
+    "3. Confusion among people regarding cultural changes.",
+    "4. Adverse effect on the originality of cultures.",
+    "5. Cultural diversification where every culture is becoming much more distinct and specific."
    ]
   },
   {
    "type": "heading",
-   "text": "आर्थिक परिणाम",
+   "text": "Economic Outcomes",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. व्यापारिक प्रतिबंधें की कमी - देशों द्वारा आयात वस्तु पर प्रतिबंध लगाते थे उसमें कमी होना और निवेशकों द्वारा दूसरे देशों में धन लगाकर अधिक मुनाफा प्राप्त करना।",
-    "2. वीजा नीति - विकसित देश इस नीति द्वारा अपने राष्ट्र कर सीमाओं को अभेद्य बनाये रखते हैं ताकि दूसरे देश के नागरिक विकसित देशों में आकर नौकरी धंधे न हथिया लें।",
-    "3. सामाजिक सुरक्षा कवच - इस नीति द्वारा आर्थिक रूप से कमजोर तबको पर दुष्प्रभाव को कम करने की कोशिश की जायेगी।"
+    "1. Reduction in trade restrictions - reduction in restrictions imposed by countries on imported goods and investors earning higher profits by investing money in other countries.",
+    "2. Visa policy - developed countries maintain impenetrable national borders through this policy so that citizens of other countries cannot come and grab jobs in developed countries.",
+    "3. Social safety net - through this policy, efforts will be made to reduce adverse effects on economically vulnerable sections."
    ]
   },
   {
    "type": "heading",
-   "text": "वैश्वीकरण के सामाजिक प्रभाव",
+   "text": "Social Impacts of Globalization",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सकारात्मक (लाभ) प्रभाव- नकारात्मक (हानि) प्रभाव- विदेशी संस्कृतियों के मेल से पसंदो का क्षेत्र बढ़ा। धनी देशों की संस्कृति गरीब देशों के समाज पर प्रभावी। वेशभूषा परवतन।संकृतिकमौलकतासमा। मेल मिलाप से खाद्य व्यवस्था प्रभावित। विकासशील देशों की संस्कृतियों का पश्चिमीकरण। युवा पीढ़ी म तनाव।"
+   "text": "Positive (benefit) impact - Negative (harm) impact - Field of preferences expanded through mixing of foreign cultures. Rich countries' culture dominant over poor countries' society. Attire changes. Loss of cultural originality. Food system affected by mingling. Westernization of cultures of developing countries. Tension among the younger generation."
   },
   {
    "type": "def",
-   "term": "वैश्वीकरण का प्रतिरोध",
-   "text": "- वामपन्थी विचार के अनुसार वैश्वीकरण धनी वर्ग को बढ़ावा देकर, धनी तथा गरीब के अन्तर को बढ़ाया है। दक्षिण पंथी विचारक संस्कृतियों की मौलिकता समाप्त तथा घरेलू उद्योगों पर हुए बुरे प्रभाव के कारण वैश्वीकरण का विरोध करते है। विश्व स्तर पर वैश्वीकरण का विरोध करने के लिए World Social Forum नामक मंच बनाया गया है इस मंच की पहली बैठक 2001 में पोर्ट अलगोरे में हुई।",
+   "term": "Resistance to Globalization",
+   "text": "- According to leftist thinkers, globalization has promoted the wealthy class and widened the gap between rich and poor. Right-wing thinkers oppose globalization due to the loss of cultural originality and adverse effects on domestic industries. To oppose globalization at the world level, a platform named World Social Forum has been established; the first meeting of this forum was held in 2001 in Porto Alegre.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "भारत और वैश्वीकारण- ब्रिटिश भारत कच्चे माल का निर्यातक तथा तैयार माल का आयातक था। स्वतंत्रता के बाद घरेलू उद्योगों को बढ़ावा देने के लिए संरक्षण वाद की नीति अपनाई गई परन्तु आर्थिक वृद्धि दर धीमी रही। 1991 में विकास दर बढ़ाने के लिए आर्थिक सुधार कर विदेशी निवेश पर भारत में बल दिया गया। आजादी के बाद भारत ने संरक्षणवाद की नीति अपनाकर अपने घरेलू उत्पादों पर जोर दिया ताकि भारत आत्मनिर्भर रहे।"
+   "text": "India and Globalization - British India was an exporter of raw materials and importer of finished goods. After independence, the policy of protectionism was adopted to promote domestic industries, but the economic growth rate was slow. In 1991, economic reforms were introduced to increase the growth rate, and foreign investment was emphasized in India. After independence, India adopted a policy of protectionism and emphasized domestic products so that India remained self-reliant."
   },
   {
    "type": "text",
-   "text": "आज वैश्वीकरण के कारण भारत की आर्थिक वृद्धि दर 7.5 प्रतिशत वार्षिक की दर से बढ़ रहो है। जो 1990 में 5.5 प्रतिशत वार्षिक थी। भारत के अनिवासी भारतीय विदेशों में भारतीय संस्कृति को बढ़ावा दे रहे है। भारत के लोग कम्प्यूटर में अपना वर्चस्व स्थापित करने में कामयाब रहे है। आज भारतीय लोग वैश्विक स्तर पर उच्च पदों पर आसीन होने में सफल हुए है।"
+   "text": "Today, due to globalization, India's economic growth rate is increasing at 7.5 percent annually, which was 5.5 percent annually in 1990. Non-resident Indians (NRIs) are promoting Indian culture abroad. Indians have succeeded in establishing their supremacy in computers. Today, Indians have succeeded in occupying high positions at the global level."
   },
   {
    "type": "text",
-   "text": "भारत निम्नलिखित तरीकों से वैश्वीकरण को प्रभावित कर रहा है- भारत से लोग विदेशों में जाकर अपनी संस्कृति एवं रीति-रिवाज को बढ़ावा दे रहे है। भारत में उपलब्ध सस्ते श्रम ने विश्व के देशों को अपनी और आकर्षित किया है। भारत ने कम्पयूटर एवं प्रौद्योगिकी के क्षेत्र में तीव्र प्रगति करके अपना प्रभुंत्व जमाया है।"
+   "text": "India is influencing globalization in the following ways: Indians going abroad and promoting their culture and customs. The cheap labor available in India has attracted countries of the world. India has established its dominance by making rapid progress in the field of computer and technology."
   },
   {
    "type": "heading",
-   "text": "भारत व वैश्वीकरण का विरोध",
+   "text": "India and Opposition to Globalization",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सामाजिक आन्दोलनों तथा वामपंथी विचारकों ने इसके आर्थिक पक्ष का विरोध किया। दक्षिण पंथी विचारकों ने इसके सांस्कृतिक पक्ष का विरोध किया जिसमें टी.वी. चैनलों पर पश्चिमी। प्रभाव तथा वैलेन्टाइन डे आदि शामिल हैं। वामपंथी विचारक इसके विभिन्न पक्षों की आलोचना करते है। राजनीतिक अर्थों में उन्हें राज्य के कमजोर होने की चिंता है। आर्थिक क्षेत्र में वे कम से कम कुछ क्षेत्रों में आर्थिक निर्भरता एवं संरक्षणवाद का दौर कायम करना चाहते है।"
+   "text": "Social movements and leftist thinkers opposed its economic aspect. Right-wing thinkers opposed its cultural aspect, which includes Western influence on TV channels and Valentine's Day, etc. Leftist thinkers criticize its various aspects. In political terms, they are concerned about the weakening of the state. In the economic sphere, they want to maintain an era of economic dependence and protectionism in at least some sectors."
   },
   {
    "type": "text",
-   "text": "सांस्कृतिक संदर्भ में इनकी चिंता है कि परंपरागत संस्कृति को हानि होगी और लोग अपने सदियों पुराने जीवन मूल्य तथा तौर तरीकों से हाथ धो देंगे। वर्ल्ड सोशल फोरम (WSF) नव उदारवादी वैश्वीकरण के विरोध का एक विश्वव्यापी मंच है इसके तहत मानवाधिकार कार्यकर्ता, पर्यावरणवादी मजदूर, युवा और महिला कार्यकर्ता आते है। 1999 में सिएट्ल में विश्व व्यापार संगठन की मंत्री-स्तरीय बैठक का विरोध हुआ जिसका कारण आर्थिक रूप से ताकतवर देशों द्वारा व्यापार के अनुचित तौर -तरीकों के विरोध में हुआ।"
+   "text": "In the cultural context, they are concerned that traditional culture will be harmed and people will lose their centuries-old life values and ways. World Social Forum (WSF) is a global platform for opposing neo-liberal globalization; it brings together human rights activists, environmentalists, laborers, youth, and women activists. In 1999, the WTO ministerial meeting in Seattle was protested because of unfair trade practices by economically powerful countries."
   },
   {
    "type": "heading",
-   "text": "एक इंटरनेशनल रिसर्च के दावे के अनुसार",
+   "text": "According to the claim of an international research,",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विश्व व्यापार में अमेरिका और यूरोपीय भागीदारी घट रही है और विकासशील देश अपनी बढ़ती उपभोक्ता मांगो, खास जरूरतों और सस्ते यातायात के कारण आपस में ज्यादा-से-ज्यादा व्यापार करने लगे हैं। अमेरिका व यूरोपीय कंपनी के लिए एशिया में कारोबार स्थापित करना तो आसान है लेकिन लागत और कीमत के अनुपात में स्थानीय उत्पादों से मुकाबला कर पाना कठिन है वे कम लागत और सीमित मार्जन का मंत्र जानती है। समान आर्थिक और सामाजिक परिस्थितियों वाले देश एक दूसरे की जरूरतों को बेहतर समझते है जैसे:- भारत के ग्रामीण रास्तों पर पंचर न होने वाले टायरों की जरूरत को चीन ने समझा।"
+   "text": "America and European participation in world trade is declining, and developing countries have begun to trade more and more among themselves due to their rising consumer demand, specific needs, and cheap transportation. Establishing a business in Asia is easy for American and European companies, but competing with local products in terms of cost and price ratio is difficult; they know the mantra of low cost and limited margins. Countries with similar economic and social conditions understand each other's needs better, such as China understanding the need for puncture-proof tires on Indian rural roads."
   },
   {
    "type": "icons",
@@ -235,19 +235,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पाठ-9 वैश्वीकरण"
+     "label": "Chapter 9: Globalisation"
     },
     {
      "icon": "ic_2",
-     "label": "वैश्वीकरण के उदा"
+     "label": "Examples of Globalization"
     },
     {
      "icon": "ic_3",
-     "label": "वैश्वीकरण के कार"
+     "label": "Causes of Globalization"
     },
     {
      "icon": "ic_4",
-     "label": "वैश्वीकरण के राज"
+     "label": "Political impacts of globalization"
     }
    ]
   }

@@ -1,90 +1,90 @@
 {
- "title": "पाठ 15. प्रायिकता",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 15 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 15. Probability",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 15 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रायिकता 15.1",
+   "text": "Exercise 15.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित कथनों को पूरा कीजिए:"
+   "text": "Q1. Complete the following statements:"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 15. प्रायिकता",
+   "caption": "Chapter 15. Probability",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) घटना E की प्रायिकता + घटना 'E नहीं' की प्रायिकता =............है |",
-    "(ii) उस घटना कि प्रायिकता जो घटित नहीं हो सकती.........है | ऐसी घटना.........कहलाती है |",
-    "(iii) उस घटना कि प्रायिकता जिसका घटित होना निश्चित है.........है | ऐसी घटना"
+    "(i) Probability of an event E + Probability of the event 'not E' = . .",
+    "(ii) The probability of an event that cannot happen is . . Such an event is called . .",
+    "(iii) The probability of an event that is certain to happen is . . Such an event"
    ]
   },
   {
    "type": "text",
-   "text": ".........कहलाती है |"
+   "text": "is called . ."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iv) किसी प्रयोग कि सभी प्रारंक्षिक घटनाओं की प्रायिकताओं का योग........है |",
-    "(v) किसी घटना की प्रायिकता........से........से बड़ी या उसके बराबर होती है तथा.........से छोटी या उसके"
+    "(iv) The sum of the probabilities of all the elementary events of an experiment is . .",
+    "(v) The probability of an event is greater than or equal to . and less than or"
    ]
   },
   {
    "type": "text",
-   "text": "बराबर होती है |"
+   "text": "equal to . ."
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित प्रयोगों में से किन -किन प्रयोगों के परिणाम समप्रायिक हैं? स्पष्ट कीजिए |"
+   "text": "Q2. Which of the following experiments have equally likely outcomes? Explain."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) एक ड्राइवर कार चलाने का प्रयत्न करता है | कार चलना प्रारंभ हो जाती है या कार चलना प्रारंभ"
+    "(i) A driver attempts to start a car. The car starts or does not"
    ]
   },
   {
    "type": "text",
-   "text": "नहीं होती है |"
+   "text": "start."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) एक खिलाड़ी बास्केटबौल को बास्केट में डालने का प्रयत्न करती है | वह बास्केट मैं बौल डाल"
+    "(ii) A player attempts to shoot a basketball. She/he shoots or misses"
    ]
   },
   {
    "type": "text",
-   "text": "पाती है या नहीं डाल पाती है |"
+   "text": "the shot."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iii) एक सत्य - असत्य प्रश्न का अनुमान लगाया जाता है | उत्तर सही है या गलत होगा |",
-    "(iv) एक बच्चे का जन्म होता है | वह एक लड़का है या एक लड़की है |"
+    "(iii) A trial is made to answer a true-false question. The answer is right or wrong.",
+    "(iv) A baby is born. It is a boy or a girl."
    ]
   },
   {
    "type": "text",
-   "text": "Q3. फुटबौल के खेल को प्रांभ करते समय यह निर्णय लेने के लिए कि कौन सी टीम पहले बौल लेगी, इसके लिए सिक्का उछलना एक न्यायसंगत विधि क्यों माना जाता है?"
+   "text": "Q3. Why is tossing a coin considered to be a fair way of deciding which team should get the ball at the beginning of a football game?"
   },
   {
    "type": "text",
-   "text": "Q4. निम्नलिखित में से कौन सी संख्या किसी घटना की प्रायिकता नहीं हो सकती?"
+   "text": "Q4. Which of the following cannot be the probability of an event?"
   },
   {
    "type": "list",
@@ -98,322 +98,322 @@
   },
   {
    "type": "text",
-   "text": "Q5. यदि P(E) = 0.05 है, तो 'E नहीं' कि प्रायिकता क्या है?"
+   "text": "Q5. If P(E) = 0.05, what is the probability of 'not E'?"
   },
   {
    "type": "text",
-   "text": "Q6. एक थैले में केवल नींबू कि महक वाली मीठी गोलियां हैं | मालिनी बिना थैले में झाँके उसमें से एक गोली निकालती है | इसकी क्या प्रायिकता है कि वह निकाली गई गोली"
+   "text": "Q6. A bag contains lemon flavoured candies only. Malini takes out one candy without looking into the bag. What is the probability that she takes out"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) संतरे कि महक वाली है?",
-    "(ii) नींबू कि महक वाली है?"
+    "(i) an orange flavoured candy?",
+    "(ii) a lemon flavoured candy?"
    ]
   },
   {
    "type": "text",
-   "text": "Q7. यह दिया हुआ है कि 3 विधार्थियों के एक समूह में से 2 विधार्थियों के जन्मदिन एक ही दिन न होने कि प्रायिकता 0.9992 है | इसकी क्या प्रायिकता है कि इन 2 विधार्थियों का जन्मदिन एक ही दिन हो?"
+   "text": "Q7. It is given that in a group of 3 students, the probability of 2 students not having the same birthday is 0.9992. What is the probability that the 2 students have the same birthday?"
   },
   {
    "type": "text",
-   "text": "Q8. एक थैले में 3 लाल और 5 काली गेंदें हैं | इस थैले में से एक गेंद यदच्छया निकाली जाती है|"
+   "text": "Q8. A bag contains 3 red balls and 5 black balls. A ball is drawn at random from the bag."
   },
   {
    "type": "heading",
-   "text": "इसकी प्रायिकता क्या है कि गेंद",
+   "text": "What is the probability that the ball drawn is",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) लाल हो",
-    "(ii) लाल नहीं हो?"
+    "(i) red?",
+    "(ii) not red?"
    ]
   },
   {
    "type": "text",
-   "text": "Q9. एक डिब्बे में 5 लाल कंचे, 8 सफेद कंचे और 4 हरे कंचे हैं | इस डिब्बे में से एक कंचा"
+   "text": "Q9. A box contains 5 red marbles, 8 white marbles and 4 green marbles. One marble is taken out of the box at random. What is the probability that the marble taken out will be"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) लाल है?",
-    "(ii) सफेद है?",
-    "(iii) हरा नहीं है?"
+    "(i) red?",
+    "(ii) white?",
+    "(iii) not green?"
    ]
   },
   {
    "type": "text",
-   "text": "Q10. एक पिग्गी बैंक (piggy bank) में;, 50 पैसे के सौ सिक्के है, 1 रू के पचास सिक्के हैं, 2 रू के बीस सिक्के गिरने के परिणाम समप्रायिक हैं, तो इसकी क्या प्रायिकता है कि वह गिरा हुआ सिक्का"
+   "text": "Q10. A piggy bank contains hundred 50 paise coins, fifty ₹ 1 coins, twenty ₹ 2 coins. If the outcomes of a coin falling out are equally likely, what is the probability that the coin"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) 50 पैसे का होगा?",
-    "(ii) 5 रू का नहीं होगा?"
+    "(i) will be a 50 paise coin?",
+    "(ii) will not be a ₹ 5 coin?"
    ]
   },
   {
    "type": "text",
-   "text": "Q11. गोपी अपने जल - जीव कुंड (aquarium) के लिए एक दुकान से मछली खरीदती है | दुकानदार एक टंकी, जिसमें 5 नर मछली और 8 मादा मछली है, में से एक मछली यादच्छया उसे देने के लिए निकालती है (देखिए आकृति 15.4) | इसकी प्रायिकता है कि निकाली गई मछली नर मछली है?"
+   "text": "Q11. Gopi buys a fish from a shop for his aquarium. The shopkeeper takes out one fish at random from a tank containing 5 male fish and 8 female fish (see Fig. 15.4). What is the probability that the fish taken out is a male fish?"
   },
   {
    "type": "text",
-   "text": "Q12. संयोग (chance) के एक खेल में;, एक तीर को घुमाया जाता है, जो विश्राम में आने के बाद संख्याओं 1,2,3,4,5,6,7, और 8 में से किसी एक संख्या को इंगित करता है (देखिए आकृति 15.5 ) | यदि ये सभी परिणाम समप्रायिक हों तो इसकी क्या प्रायिकता है कि यह तीर इंगित"
+   "text": "Q12. A game of chance consists of spinning an arrow which comes to rest pointing at one of the numbers 1, 2, 3, 4, 5, 6, 7, and 8 (see Fig. 15.5), and these are equally likely outcomes. What is the probability that it will point at"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) 8 को करेगा?",
-    "(ii) एक विषम संख्या को करेगा?",
-    "(iii) 2 से बड़ी संख्या को करेगा?",
-    "(iv) 9 से छोटी संख्या को करेगा?"
+    "(i) 8?",
+    "(ii) an odd number?",
+    "(iii) a number greater than 2?",
+    "(iv) a number less than 9?"
    ]
   },
   {
    "type": "text",
-   "text": "Q13. एक पासे को एक बार फेंका जाता है | निम्नलिखित को प्राप्त करने कि प्रायिकता ग्यत५"
+   "text": "Q13. A die is thrown once. Find the probability of"
   },
   {
    "type": "heading",
-   "text": "कीजिए",
+   "text": "getting",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) एक अभाज्य संख्या",
-    "(ii) 2 और 6 के बीच स्थित कोई संख्या",
-    "(iii) एक विषम संख्या"
+    "(i) a prime number;",
+    "(ii) a number lying between 2 and 6;",
+    "(iii) an odd number."
    ]
   },
   {
    "type": "text",
-   "text": "Q14. 52 पत्तों कि अच्छी प्रकार से फेटी गई एक गड़डी में से एक पत्ता निकला जाता है |"
+   "text": "Q14. One card is drawn from a well-shuffled deck of 52 cards."
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित को प्राप्त करने कि प्रायिकता ज्ञात कीजिए",
+   "text": "Find the probability of getting",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) लाल रंग का बादशाह",
-    "(ii) एक फेस कार्ड अर्थात्‌ तस्वीर वाला पत्ता",
-    "(iii) लाल रंग का तस्वीर वाला पत्ता",
-    "(iv) पान का गुलाम",
-    "(v) हुकुम का पत्ता",
-    "(vi) एक ईंट कि बेगम"
+    "(i) a king of red colour",
+    "(ii) a face card",
+    "(iii) a red face card",
+    "(iv) the jack of hearts",
+    "(v) a spade",
+    "(vi) the queen of diamonds"
    ]
   },
   {
    "type": "text",
-   "text": "Q15. ताश के पाँच पत्तों - ईट का दहला, गुलाम, बेगम, बादशाह और इक्का - को पलट करके अच्छी प्रकार फेटा जाता है | फिर इनमें से यादच्छया एक पत्ता निकाला जाता है |"
+   "text": "Q15. Five cards—the ten, jack, queen, king and ace of diamonds, are well-shuffled with their face downwards. One card is then picked up at random."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) इसकी क्या प्रायिकता है कि यह पत्ता एक बेगम है |",
-    "(ii) यदि बेगम निकल आती है, तो उसे अलग रख दिया जाता है और एक अन्य निकाला जाता है |"
+    "(i) What is the probability that the card is the queen?",
+    "(ii) If the queen is drawn and put aside, and another card is drawn."
    ]
   },
   {
    "type": "text",
-   "text": "इसकी क्या प्रायिकता है कि दूसरा निकाला गया पत्ता"
+   "text": "What is the probability that the second card drawn is"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) एक इक्का है?",
-    "(b) एक बेगम है?"
+    "(a) an ace?",
+    "(b) a queen?"
    ]
   },
   {
    "type": "text",
-   "text": "Q16. किसी कारण 12 खराब पेन 132 अच्छे पेनों में मिल गए हैं | केवल देखकर यह नहीं बताया जा सकता है कि कोई पेन खराब है या अच्छा है | इस मिश्रण में से, एक पेन यादच्छया निकाला जाता है | निकले गए पेन कि अच्छा होने कि प्रायिकता ज्ञात कीजिए |"
+   "text": "Q16. 12 defective pens are accidentally mixed with 132 good ones. It is not possible to just look at a pen and tell whether or not it is defective. One pen is taken out at random from this lot. Determine the probability that the pen taken out is a good one."
   },
   {
    "type": "text",
-   "text": "Q17. (i) 20 बल्बों के एक समूह में 4 बल्ब खराब हैं | इस समूह में से एक बल्ब यादच्छ्या निकाला जाता है | निकाले गए पेन कि अच्छा है | इसकी क्या प्रायिकता है कि यह बल्ब खराब होगा ?"
+   "text": "Q17. (i) A lot of 20 bulbs contain 4 defective ones. One bulb is drawn at random from the lot. What is the probability that this bulb is defective?"
   },
   {
    "type": "text",
-   "text": "Q18. एक पेटी में 90 डिस्क (discs) हैं;, जिन पर 1 से 90 तक संख्याएँ अंकित हैं | यदि इस पेटी में से एक डिस्क याइच्छया निकाली जाती है तो इसकी प्रायिकता ज्ञात कीजिए कि इस डिस्क पर"
+   "text": "Q18. A box contains 90 discs which are numbered from 1 to 90. If one disc is drawn at random from the box, find the probability that it"
   },
   {
    "type": "heading",
-   "text": "अंकित होगी",
+   "text": "bears",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) दो अंकों कि एक संख्या",
-    "(ii) एक पूर्ण वर्ग संख्या",
-    "(iii) 5 से विभाज्य एक संख्या |"
+    "(i) a two-digit number",
+    "(ii) a perfect square number",
+    "(iii) a number divisible by 5."
    ]
   },
   {
    "type": "text",
-   "text": "Q19. एक बच्चे के पास ऐसा पासा है जिसके फलकों पर निम्नलिखित अक्षर अंकित है:"
+   "text": "Q19. A child has a die whose six faces show the letters as given below:"
   },
   {
    "type": "heading",
-   "text": "इस पासे को एक बार फेंका जाता है | इसकी क्या प्रायिकता है कि",
+   "text": "The die is thrown once. What is the probability of getting",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) A प्राप्त हो?",
-    "(ii) D प्राप्त हो?"
+    "(i) A?",
+    "(ii) D?"
    ]
   },
   {
    "type": "text",
-   "text": "Q20. मान लीजिये आप एक पासे को आकृति 15.6 में दर्शाए आयताकार क्षेत्र में याइच्छया रूप से गिराते हैं | इसकी क्या प्रायिकता है कि वह पासा 1m व्यास वाले वृत्त के अन्दर गिरेगा?"
+   "text": "Q20. Suppose you drop a die at random on the rectangular region shown in Fig. 15.6. What is the probability that it will land inside the circle with diameter 1 m?"
   },
   {
    "type": "text",
-   "text": "Q21. 144 बाल पेनों के एक समूह में 20 बाल पेन खराब हैं और शेष अच्छे हैं | आप वाही पेन खरीदना चाहेंगे जो अच्छा हो, परन्तु खराब पेन आप खरीदना नहीं चाहेंगे | दुकानदार इन पेनों में से, याइच्छया एक पेन निकालकर आपको देता है | इसकी क्या प्रायिकता है कि"
+   "text": "Q21. A lot consists of 144 ball pens of which 20 are defective and the others are good. You will buy a pen if it is good, but will not buy if it is defective. The shopkeeper draws one pen at random and gives it to you. What is the probability that"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) आप वह पेन खरीदेंगे?",
-    "(ii) आप वह पेन नहीं खरीदेंगे?"
+    "(i) you will buy it?",
+    "(ii) you will not buy it?"
    ]
   },
   {
    "type": "text",
-   "text": "Q22. उदाहरण 13 को देखिए |"
+   "text": "Q22. Refer to Example 13."
   },
   {
    "type": "heading",
-   "text": "(i) निम्नलिखित सारणी को पूरा कीजिए",
+   "text": "(i) Complete the following table:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(ii) एक विधार्थी यह तर्क देता है कि 'यहाँ कुल 11 परिणाम 2,3,4,5,6,7,8,9,10,11 और 12 है"
+    "(ii) A student argues that 'there are 11 possible outcomes 2, 3, 4, 5, 6, 7, 8, 9, 10, 11 and 12."
    ]
   },
   {
    "type": "text",
-   "text": "| अतः प्रत्येक कि प्रायिकता 1/11 है।' क्या आप इस तर्क से सहमत है? सकारण उत्ततर दीजिए |"
+   "text": "Therefore, each of them has a probability 1/11.' Do you agree with this argument? Justify your answer."
   },
   {
    "type": "text",
-   "text": "Q23. एक खेल में एक रूपए के सिक्के को तीन बार उछाला जाता है और प्रत्येक बार का परिणाम लिख लिया जाता है | तीनों परिणाम समान होने पर, अर्थात्‌ तीन चित या तीन पट प्राप्त होने पर, हनीफ खेल में जीत जाएगा, अन्यथा वह हार जाएगा | हनीफ के खेल में हार जाने कि प्रायिकता परिकलित कीजिए |"
+   "text": "Q23. A game consists of tossing a one rupee coin 3 times and noting its outcome each time. Hanif wins if all the tosses give the same result i.e., three heads or three tails, and loses otherwise. Calculate the probability that Hanif will lose the game."
   },
   {
    "type": "heading",
-   "text": "024.एक पासे को दो बार फेंका जाता है | इसकी क्या प्रायिकता है कि",
+   "text": "Q24. A die is thrown twice. What is the probability that",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) 5 किसी भी बार में नहीं आएगा?",
-    "(ii) 5 कम से कम एक बार आएगा?"
+    "(i) 5 will not come up either time?",
+    "(ii) 5 will come up at least once?"
    ]
   },
   {
    "type": "def",
-   "term": "[संकेत",
-   "text": "एक पासे को दो बार फेंकना और दो पासों को एक साथ फेंकना एक ही प्रयोग माना जाता है |]",
+   "term": "[Hint:",
+   "text": "Throwing a die twice and throwing two dice simultaneously are treated as the same experiment.]",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q25. निम्नलिखित में से कौन से तर्क सत्य है और कौन से तर्क असत्य है? सकारण उत्तर दीजिए |"
+   "text": "Q25. Which of the following arguments are correct and which are not correct? Give reasons for your answer."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) यदि दो सिक्कों को एक साथ उछाला जाता है, तो इसके तीन संभावित परिणाम - दो चित, दो"
+    "(i) If two coins are tossed simultaneously there are three possible outcomes—two heads, two"
    ]
   },
   {
    "type": "text",
-   "text": "पट या प्रत्येक एक बार हैं | अतः इनमें से प्रत्येक परिणाम कि प्रायिकता 1/3 है |"
+   "text": "tails or one of each. Therefore, for each of these outcomes, the probability is 1/3."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) यदि एक पासे को फेंका जाता है, तो इसके दो संभावित परिणाम - एक विषम संख् या एक"
+    "(ii) If a die is thrown, there are two possible outcomes—an odd number or an"
    ]
   },
   {
    "type": "text",
-   "text": "सम संख्या हैं | अतः एक विषम संख्या ज्ञात करने की प्रायिकता 1/2 है |"
+   "text": "even number. Therefore, the probability of getting an odd number is 1/2."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 15.2",
+   "text": "Exercise 15.2",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. दो ग्राहक श्याम और एकता एक विशेष दुकान पर एक ही सप्ताह में जा रहे हैं ( मंगलवार से शनिवार तक ) | प्रत्येक द्वारा दुकान पर किसी दिन या किसी अन्य दिन जाने के परिणाम समप्रायिक है | इसकी क्या प्रायिकता है कि दोनों उस दुकान पर"
+   "text": "Q1. Two customers Shyam and Ekta are visiting a particular shop in the same week (Tuesday to Saturday). Each is equally likely to visit the shop on any day as on another day. What is the probability that both will visit the shop on"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) एक ही दिन जाएँगे?",
-    "(ii) क्रमागत दिनों में जाएँगे?",
-    "(iii) भिन्न - भिन्न दिनों में जाएँगे?"
+    "(i) the same day?",
+    "(ii) consecutive days?",
+    "(iii) different days?"
    ]
   },
   {
    "type": "text",
-   "text": "Q2. एक पासे के फलकों पर संख्याएँ 1,2,2,3,3, और 6 लिखी हुई हैं | इसे दो बार फेंका जाता है तथा दोनों बार प्राप्त हुई संख्याओं के योग लिख लिए जाते हैं | दोनों बार फेंकने के बाद, प्राप्त योग के कुछ संभावित मान निम्नलिखित सारणी में दिए हैं इस सारणी को पूरा कीजिए |"
+   "text": "Q2. A die is numbered in such a way that its faces show the numbers 1, 2, 2, 3, 3, and 6. It is thrown two times and the total score in two throws is noted. Complete the following table which gives a few values of the total score on the two throws:"
   },
   {
    "type": "heading",
-   "text": "इसकी क्या प्रायिकता है कि कुल योग",
+   "text": "What is the probability that the total score is",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) एक सम संख्या होगा?",
-    "(ii) 6 है?",
-    "(iii) कम से कम 6 है?"
+    "(i) even?",
+    "(ii) 6?",
+    "(iii) at least 6?"
    ]
   },
   {
    "type": "text",
-   "text": "Q3. एक थैले में 5 लाल गेंद और कुछ नीली गेंदे है यदि इस थैले में से नीली गेंद निकलने की प्रायिकता लाल गेंद निकालने की प्रायिकता कि दुगुनी है, तो थैले में गेंदों कि संख्या ज्ञात कीजिए |"
+   "text": "Q3. A bag contains 5 red balls and some blue balls. If the probability of drawing a blue ball is double that of a red ball, determine the number of blue balls in the bag."
   },
   {
    "type": "text",
-   "text": "04.एक पेटी में 12 गेंदे है, जिनमें से x गेंद काली है | यदि इसमें से एक गेंद याइच्छया निकली जाती है, तो इसकी प्रायिकता ज्ञात कीजिए कि यह गेंद काली है |"
+   "text": "Q4. A box contains 12 balls out of which x are black. If one ball is drawn at random from the box, what is the probability that it will be a black ball?"
   },
   {
    "type": "text",
-   "text": "Q5. एक जार में 24 कंचे है जिनमे कुछ हरे हैं और शेष नीले हैं | यदि इस जार में से याइच्छया एक कंचा निकालना जाता है तो इस कंचे के हरा होने कि प्रायिकता 2/3 है | जार में नीले कंचों कि संख्या ज्ञात कीजिए |"
+   "text": "Q5. A jar contains 24 marbles, some are green and others are blue. If a marble is drawn at random from the jar, the probability that it is green is 2/3. Find the number of blue marbles in the jar."
   },
   {
    "type": "icons",
@@ -421,19 +421,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रायिकता 15.1"
+     "label": "Exercise 15.1"
     },
     {
      "icon": "ic_2",
-     "label": "इसकी प्रायिकता क"
+     "label": "What is the probability that"
     },
     {
      "icon": "ic_3",
-     "label": "कीजिए"
+     "label": "getting"
     },
     {
      "icon": "ic_4",
-     "label": "निम्नलिखित को प्"
+     "label": "Find the following"
     }
    ]
   }

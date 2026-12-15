@@ -1,138 +1,138 @@
 {
- "title": "पाठ 12. हीरोन सूत्र",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 12. Heron's Formula",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 12 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 12.1",
+   "text": "Exercise 12.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. एक यातायात संकेत बोर्ड पर ‘आगे स्कूल है’ लिखा है और यह भुजा 'a' वाले एक समबाहु त्रिभुज के आकार का है। हीरोन के सूत्र का प्रयोग करके इस बोर्ड का क्षेत्रफल ज्ञात कीजिए। यदि संकेत बोर्ड का परिमाप 180 cm है, तो इसका क्षेत्रफल क्या होगा?"
+   "text": "Q1. A traffic signal board, indicating 'SCHOOL AHEAD', is an equilateral triangle with side 'a'. Find the area of the signal board, using Heron's formula. If its perimeter is 180 cm, what will be the area of the signal board?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 12. हीरोन सूत्र",
+   "caption": "Chapter 12. Heron's Formula",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q2. किसी फ्रलाईओवर (flyover) की त्रिभुजाकार दीवार को विज्ञापनों के लिए प्रयोग किया जाता है। दीवार की भुजाओं की लंबाइयाँ 122 m, 22 m और 120 m हैं (देखिए आकृति 12.9)। इस विज्ञापन से प्रति वर्ष 5000 रु प्रति m² की प्राप्ति होती है। एक कम्पनी ने एक दीवार को विज्ञापन देने के लिए 3 महीने के लिए किराए पर लिया। उसने कुल कितना किराया दिया?"
+   "text": "Q2. The triangular side walls of a flyover have been used for advertisements. The sides of the walls are 122 m, 22 m and 120 m (see Fig. 12.9). The advertisements yield an earning of Rs 5000 per m² per year. A company hired one of its walls for 3 months. How much rent did it pay?"
   },
   {
    "type": "text",
-   "text": "हल: a = 122 m, b = 22 m और c = 120 m"
+   "text": "Solution: a = 122 m, b = 22 m and c = 120 m"
   },
   {
    "type": "text",
-   "text": "Q3. किसी पार्क में एक फिसल पट्टी (slide) बनी हुई है। इसकी पार्श्वीय दीवारों (side walls) में से एक दीवार पर किसी रंग से पेंट किया गया है और उस पर \" \"पार्क को हरा-भरा और साफ रखिए\"\" लिखा हुआ है। यदि इस दीवार की विमाएँ 15m, 11m और 6m ह, तो रंग से पेंट हुए भाग का क्षेत्रफल ज्ञात कीजिए।"
+   "text": "Q3. There is a slide in a park. One of its side walls has been painted in some colour with a message \"KEEP THE PARK GREEN AND CLEAN\". If the sides of the wall are 15 m, 11 m and 6 m, find the area painted in colour."
   },
   {
    "type": "text",
-   "text": "Q4. उस त्रिभुज का क्षेत्रफल ज्ञात कीजिए जिसकी दो भुजाएँ 18 cm और 10 cm हैं तथा उसका परिमाप 42 cm है।"
+   "text": "Q4. Find the area of a triangle two sides of which are 18 cm and 10 cm and the perimeter is 42 cm."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "a = 18 cm, b = 10 cm और c =?"
+   "text": "a = 18 cm, b = 10 cm and c = ?"
   },
   {
    "type": "text",
-   "text": "परिमाप = 42 cm a + b + c = 42"
+   "text": "Perimeter = 42 cm, a + b + c = 42"
   },
   {
    "type": "text",
-   "text": "या 18 + 10 + c = 42"
+   "text": "Or 18 + 10 + c = 42"
   },
   {
    "type": "text",
-   "text": "या c = 42 - 28"
+   "text": "Or c = 42 - 28"
   },
   {
    "type": "text",
-   "text": "या c = 14 cm"
+   "text": "Or c = 14 cm"
   },
   {
    "type": "text",
-   "text": "Q5. एक त्रिभुज की भुजाओं का अनुपात 12: 17: 25 है और उसका परिमाप 540cm है। इस त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+   "text": "Q5. Sides of a triangle are in the ratio of 12 : 17 : 25 and its perimeter is 540 cm. Find its area."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "माना भुजाएँ a = 12x, b = 17x और c = 25x है |"
+   "text": "Let the sides be a = 12x, b = 17x and c = 25x."
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "a + b + c = 540 cm",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "या 12x + 17x + 25x = 540"
+   "text": "Or 12x + 17x + 25x = 540"
   },
   {
    "type": "text",
-   "text": "या 54x = 540"
+   "text": "Or 54x = 540"
   },
   {
    "type": "text",
-   "text": "Q6. एक समदविबाहु त्रिभुज का परिमाप 30 cm है और उसकी बराबर भुजाएँ 12 cm लम्बाई की हैं। इस त्रिभुज का क्षेत्रफल ज्ञात कीजिए।"
+   "text": "Q6. An isosceles triangle has perimeter 30 cm and each of the equal sides is 12 cm. Find the area of the triangle."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "a = 12 cm, b = 12 cm और c =?",
+   "term": "Given",
+   "text": "a = 12 cm, b = 12 cm and c = ?",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "a + b + c = 30 cm",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "या 12 + 12 + c = 30 cm"
+   "text": "Or 12 + 12 + c = 30 cm"
   },
   {
    "type": "text",
-   "text": "या c = 30 - 24 cm"
+   "text": "Or c = 30 - 24 cm"
   },
   {
    "type": "text",
-   "text": "या c = 6 cm"
+   "text": "Or c = 6 cm"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 12.2",
+   "text": "Exercise 12.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. एक पार्क चतुर्भुज ABCD के आकार का है, जिसमें LCC = 90°, AB = 9 m, BC = 12 m, CD = 5 m और AD"
+   "text": "Q1. A park, in the shape of a quadrilateral ABCD, has ∠C = 90°, AB = 9 m, BC = 12 m, CD = 5 m and AD"
   },
   {
    "type": "text",
-   "text": "= 8 m है। इस पार्क का कितना क्षेत्रफल है?"
+   "text": "= 8 m. How much area does it occupy?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -140,19 +140,19 @@
   },
   {
    "type": "text",
-   "text": "Q2. एक चतुर्भुज ABCD का क्षेत्रफल ज्ञात कीजिए, जिसमें AB = 3 cm, BC = 4 cm, CD = 4 cm, DA = 5 cm"
+   "text": "Q2. Find the area of a quadrilateral ABCD in which AB = 3 cm, BC = 4 cm, CD = 4 cm, DA = 5 cm"
   },
   {
    "type": "text",
-   "text": "और AC = 5 cm है।"
+   "text": "and AC = 5 cm."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "अत: चतुर्भुज ABCD का क्षेत्रफल = ΔABC का क्षेत्रफल + ΔACD का क्षेत्रफल",
+   "text": "Therefore, area of quadrilateral ABCD = area of ΔABC + area of ΔACD",
    "color": "purple"
   },
   {
@@ -161,19 +161,19 @@
   },
   {
    "type": "text",
-   "text": "Q3. राधा ने एक रंगीन कागज से एक हवाईजहाज का चित्र बनाया, जैसा कि आकृति 12.15 में दिखाया गया है। प्रयोग किए गए कागज का कुल क्षेत्रफल ज्ञात कीजिए।"
+   "text": "Q3. Radha made a picture of an aeroplane with coloured paper as shown in Fig. 12.15. Find the total area of the paper used."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "भाग-I एक समद्विबाहु त्रिभुज है |"
+   "text": "Part-I is an isosceles triangle."
   },
   {
    "type": "text",
-   "text": "अतः a = 5 cm, b = 5 cm और c = 1 cm"
+   "text": "Hence, a = 5 cm, b = 5 cm and c = 1 cm"
   },
   {
    "type": "heading",
@@ -182,7 +182,7 @@
   },
   {
    "type": "heading",
-   "text": "हीरोन सूत्र से त्रिभुज का क्षेत्रफल = √(s(s - a)(s - b)(s - c)",
+   "text": "By Heron's formula, area of triangle = √(s(s - a)(s - b)(s - c)",
    "color": "green"
   },
   {
@@ -195,12 +195,12 @@
   },
   {
    "type": "heading",
-   "text": "भाग-II का क्षेत्रफल = लम्बाई × चौड़ाई = 6.5 × 1 = 6.5 cm²",
+   "text": "Area of Part-II = length × breadth = 6.5 × 1 = 6.5 cm²",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हवाई जहाज का क्षेत्रफल = 2.49 cm² + 6.5 cm² + 1.68 cm² + 4.5 cm² + 4.5 cm²"
+   "text": "Area of the aeroplane = 2.49 cm² + 6.5 cm² + 1.68 cm² + 4.5 cm² + 4.5 cm²"
   },
   {
    "type": "text",
@@ -208,75 +208,75 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "हवाई जहाज का क्षेत्रफल 19.67 cm² है।",
+   "term": "Therefore,",
+   "text": "Area of the aeroplane is 19.67 cm².",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q4. एक त्रिभुज और एक समांतर चतुर्भुज का एक ही आधर है और क्षेत्रफल भी एक ही है। यदि त्रिभुज की भुजाएँ 26 cm, 28 cm और 30 cm हैं तथा समांतर चतुभुज 28 cm के आधर पर स्थित है, तो उसकी संगत ऊँचाई ज्ञात कीजिए।"
+   "text": "Q4. A triangle and a parallelogram have the same base and the same area. If the sides of the triangle are 26 cm, 28 cm and 30 cm, and the parallelogram stands on the base 28 cm, find the height of the parallelogram."
   },
   {
    "type": "text",
-   "text": "अब चूँकि समांतर चतुर्भुज BCDE का क्षेत्रफल ΔABC के बराबर है।"
+   "text": "Now, since area of parallelogram BCDE is equal to ΔABC,"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "समांतर चतुर्भुज BCDE का क्षेत्रफल = 336 cm²",
+   "term": "Therefore,",
+   "text": "area of parallelogram BCDE = 336 cm²",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "या b × h = 336 cm²"
+   "text": "Or b × h = 336 cm²"
   },
   {
    "type": "text",
-   "text": "या 28 × h = 336 cm²"
+   "text": "Or 28 × h = 336 cm²"
   },
   {
    "type": "text",
-   "text": "Q5. एक समचतुर्भुजाकार घास के खेत में 18 गायों के चरने के लिए घास है। यदि इस समचतुर्भुज की प्रत्येक भुजा 30 m है और बड़ा विकर्ण 48m है, तो प्रत्येक गाय को चरने के लिए इस घास के खेत का कितना क्षेत्रफल प्राप्त होगा?"
+   "text": "Q5. A rhombus shaped field has green grass for 18 cows to graze. If each side of the rhombus is 30 m and its longer diagonal is 48 m, how much area of grass field will each cow be getting?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q6. दो विभिन्‍न रंगों के कपड़ों के 10 त्रिभुजाकार टुकड़ों को सीकर एक छाता बनाया गया है (देखिए आकृति 12.16)। प्रत्येक टुकड़े के माप 20 cm, 50 cm और 50 cm हैं। छाते में प्रत्येक रंग का कितना कपड़ा लगा है?"
+   "text": "Q6. An umbrella is made by stitching 10 triangular pieces of cloth of two different colours (see Fig. 12.16), each piece measuring 20 cm, 50 cm and 50 cm. How much cloth of each colour is required for the umbrella?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "Q7. एक पतंग तीन भिन्न-भिन्न शेडों (shades) के कागजों से बनी है। इन्हें आकृति 12.17 F I, II और III से दर्शाया गया है। पतंग का ऊपरी भाग 32 cm विकर्ण का एक वर्ग है और निचला भाग 6 cm, 6 cm और 8 cm भुजाओं का एक समदविबाहु त्रिभुज है। ज्ञात कीजिए कि प्रत्येक शेड का कितना कागज प्रयुक्त किया गया है।"
+   "text": "Q7. A kite in the shape of a square with a diagonal 32 cm and an isosceles triangle of base 8 cm and sides 6 cm each is to be made of three different shades as shown in Fig. 12.17 (I, II and III). How much paper of each shade has been used in it?"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "भाग I का क्षे० = 256 cm²"
+   "text": "Area of Part I = 256 cm²"
   },
   {
    "type": "text",
-   "text": "भाग II का क्षे० = 256 cm²"
+   "text": "Area of Part II = 256 cm²"
   },
   {
    "type": "text",
-   "text": "भाग III का क्षे० = 17.92 cm²"
+   "text": "Area of Part III = 17.92 cm²"
   },
   {
    "type": "text",
-   "text": "Q8. फर्श पर एक फूलों का डिज़ाइन 16 त्रिभुजाकार टाइलों से बनाया गया है, जिनमें से प्रत्येक की भुजाएँ 9 cm, 28 cm और 35 cm हैं (देखिए आकृति 12.18)। इन टाइलों को 50 पैसे प्रति cm² की दर से पालिश कराने का व्यय ज्ञात कीजिए।"
+   "text": "Q8. A floral design on a floor is made up of 16 tiles which are triangular, the sides of the triangle being 9 cm, 28 cm and 35 cm (see Fig. 12.18). Find the cost of polishing the tiles at the rate of 50 paise per cm²."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
@@ -284,8 +284,8 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "इन सभी 16 टाइल्स का क्षेत्रफल = 88.2 × 16",
+   "term": "Therefore,",
+   "text": "Area of all these 16 tiles = 88.2 × 16",
    "color": "red"
   },
   {
@@ -294,31 +294,31 @@
   },
   {
    "type": "text",
-   "text": "टाइलों पर पॉलिश कराने का खर्च = 1411.2 × 0.50"
+   "text": "Cost of polishing the tiles = 1411.2 × 0.50"
   },
   {
    "type": "text",
-   "text": "= 705.60 रुपये।"
+   "text": "= Rs 705.60."
   },
   {
    "type": "text",
-   "text": "Q9. एक खेत समलंब के आकार का है जिसकी समांतर भुजाएँ 25 m और 10 m हैं। इसकी असमांतर भुजाएँ 14 m और 13 m हैं। इस खेत का क्षेत्रफल ज्ञात कीजिए।"
+   "text": "Q9. A field is in the shape of a trapezium whose parallel sides are 25 m and 10 m. The non-parallel sides are 14 m and 13 m. Find the area of the field."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "AB के बराबर भुजा BC पर DE काटा"
+   "text": "Cut off DE equal to AB on side BC"
   },
   {
    "type": "text",
-   "text": "अत: DE = 10 m"
+   "text": "Hence, DE = 10 m"
   },
   {
    "type": "text",
-   "text": "इसलिए, EC = DC - DE"
+   "text": "Therefore, EC = DC - DE"
   },
   {
    "type": "text",
@@ -326,12 +326,12 @@
   },
   {
    "type": "text",
-   "text": "अब चूँकि AB = DE है और AB || DE इसलिए ABED एक समांतर चतुर्भुज है |"
+   "text": "Now, since AB = DE and AB || DE, therefore ABED is a parallelogram."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AD = BE = 14 m DBCE में, a = 14 m, b = 15 m और c = 13 m",
+   "term": "Therefore,",
+   "text": "AD = BE = 14 m. In ΔBCE, a = 14 m, b = 15 m and c = 13 m",
    "color": "green"
   },
   {
@@ -340,31 +340,31 @@
   },
   {
    "type": "text",
-   "text": "क्षेत्रफल (ΔBCE) = 84 m²"
+   "text": "Area (ΔBCE) = 84 m²"
   },
   {
    "type": "text",
-   "text": "या (1/2) × b × h = 84 m²"
+   "text": "Or (1/2) × b × h = 84 m²"
   },
   {
    "type": "text",
-   "text": "या (1/2) × 15 × h = 84 m²"
+   "text": "Or (1/2) × 15 × h = 84 m²"
   },
   {
    "type": "text",
-   "text": "या h = 84 × 2/15 = 168/15 = 11.2 m"
+   "text": "Or h = 84 × 2/15 = 168/15 = 11.2 m"
   },
   {
    "type": "text",
-   "text": "समांतर भुजाओं का योग (a + b) = (10 + 25) = 35 m"
+   "text": "Sum of parallel sides (a + b) = (10 + 25) = 35 m"
   },
   {
    "type": "text",
-   "text": "ऊंचाई h = 11.2 m"
+   "text": "Height h = 11.2 m"
   },
   {
    "type": "heading",
-   "text": "अब समलंब ABCD का क्षेत्रफल = (1/2) × (a + b) × h",
+   "text": "Now area of trapezium ABCD = (1/2) × (a + b) × h",
    "color": "orange"
   },
   {
@@ -377,15 +377,15 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 12.1"
+     "label": "Exercise 12.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली 12.2"
+     "label": "Exercise 12.2"
     },
     {
      "icon": "ic_3",
-     "label": "अत: चतुर्भुज"
+     "label": "Therefore, quadrilateral"
     },
     {
      "icon": "ic_4",

@@ -1,268 +1,268 @@
 {
- "title": "पाठ 6. लोकतान्त्रिक अधिकार",
- "subtitle": "LOKTANTRIK RAJNITI I · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6. Democratic Rights",
+ "subtitle": "DEMOCRATIC POLITICS I (CIVICS) · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "प्रश्न 1: पुराने युगोस्लाविया का वह कौन - सा एक प्रान्त था जो अब टूटकर अलग हो गया है?"
+   "text": "Question 1: Which was a province of the old Yugoslavia that has now split away?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कोसोवो |"
+   "text": "Answer: Kosovo."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 6. लोकतान्त्रिक अधिकार",
+   "caption": "Chapter 6. Democratic Rights",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: कोसोवो में किन लोगो की संख्या अधिक थी?"
+   "text": "Question 2: Which people were in the majority in Kosovo?"
   },
   {
    "type": "text",
-   "text": "उत्तर: अल्बानियाई लोगो की |"
+   "text": "Answer: Ethnic Albanians."
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: अधिकार क्या है?"
+   "text": "Question 3: What are rights?"
   },
   {
    "type": "text",
-   "text": "उत्तर: अधिकार किसी व्यक्ति का अपने लोगो,अपने समाज और अपनी सरकार से दावा है |"
+   "text": "Answer: Rights are claims of a person over other fellow beings, over the society and over the government."
   },
   {
    "type": "text",
-   "text": "प्रश्न 4: मौलिक अधिकार किसे कहते है?"
+   "text": "Question 4: What are Fundamental Rights?"
   },
   {
    "type": "text",
-   "text": "उत्तर: हमारे जीवन के लिए बुनियादी रूप से जरूरी अधिकारों को विशेष दर्जी दिया जाता है,इसे मौलिक अधिकार कहते है |"
+   "text": "Answer: Some rights which are fundamental to our life are given a special status. They are called Fundamental Rights."
   },
   {
    "type": "text",
-   "text": "प्रश्न 5: भारत के संविधान की एक महत्त्वपूर्ण बुनियादी विशेष क्या है?"
+   "text": "Question 5: What is an important basic feature of the Indian Constitution?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मौलिक अधिकार |"
+   "text": "Answer: Fundamental Rights."
   },
   {
    "type": "text",
-   "text": "प्रश्न 6: हमारा सविधान कितने मौलिक अधिकार प्रदान करता है?"
+   "text": "Question 6: How many Fundamental Rights does our Constitution provide?"
   },
   {
    "type": "text",
-   "text": "उत्तर: हमारा सविधान छः मौलिक अधिकार प्रदान करता है:-"
+   "text": "Answer: Our Constitution provides for six Fundamental Rights:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) समानता का अधिकार |",
-    "(2) स्वतंत्रता का अधिकार |",
-    "(3) शोषण के विरुद्ध अधिकार |",
-    "(4) धार्मिक स्वतंत्रता का अधिकार |",
-    "(5) सांस्कृतिक और शैक्षिक अधिकार |",
-    "(6) संवैधानिक उपचार का अधिकार |"
+    "(1) Right to Equality",
+    "(2) Right to Freedom",
+    "(3) Right against Exploitation",
+    "(4) Right to Freedom of Religion",
+    "(5) Cultural and Educational Rights",
+    "(6) Right to Constitutional Remedies"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 7: कानून का राज किसे कहते है?"
+   "text": "Question 7: What is meant by the rule of law?"
   },
   {
    "type": "text",
-   "text": "उत्तर: किसी व्यक्ति का दर्जा या पद, चाहे जो हो सब पर कानून समान रूप से लागू होता है | इसे कानून का राज कहते है |"
+   "text": "Answer: The laws apply in the same manner to all, regardless of a person's status. This is called the rule of law."
   },
   {
    "type": "text",
-   "text": "प्रश्न 8: समानता का अधिकार का क्या मतलब है?"
+   "text": "Question 8: What is the meaning of the Right to Equality?"
   },
   {
    "type": "text",
-   "text": "उत्तर: समानता का मतलब है हर किसी से उसकी जरूरी का ख्याल रखते हुए सामान व्यवहार करना | समानता का मतलब है हर आदमी को उसकी क्षमता के अनुसार काम करने का समान अवसर उपलब्ध हो |"
+   "text": "Answer: Equality means giving everyone an equal opportunity to achieve whatever one is capable of, while treating everyone equally keeping their needs in mind."
   },
   {
    "type": "text",
-   "text": "प्रश्न 9: सविधान ने छुआछूत को दंडनीय अपराध घोषित किया है क्यों?"
+   "text": "Question 9: Why has the Constitution made untouchability a punishable offence?"
   },
   {
    "type": "text",
-   "text": "उत्तर: यहाँ छुआछूत का मतलब कुछ खास जातियो के लोगो के शरीर को छूने से बचना भर नहीं है |यह उन सारे सामाजिक मान्यताओ और आचरणो को भी गलत करार देता है | |जिसमे किसी विशेष जाति में जन्म लेने भर से लोगो को नीची नजर से देखा जाता है अथवा उनके साथ अलग तरह का व्यवहार किया जाता है | इसलिए सविधान ने छुआछूत को दंडनीय अपराध घोषित किया है |"
+   "text": "Answer: Untouchability here does not only mean refusal to touch people belonging to certain castes. It refers to any belief or social practice which looks down upon people on account of their birth with certain caste labels, or treats them differently. Therefore, the Constitution made untouchability a punishable offence."
   },
   {
    "type": "text",
-   "text": "प्रश्न 10: भारतीय सविधान ने प्रत्येक नागरिक को किस तरह की स्वतंत्रता दी है?"
+   "text": "Question 10: What kinds of freedoms has the Indian Constitution given to every citizen?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारतीय सविधान ने प्रत्येक नागरिक को कई तरह की स्वतंत्रता दी है:-"
+   "text": "Answer: Under the Indian Constitution, all citizens have the right to:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) अभिव्यक्ति की स्वतंत्रता |",
-    "(2) संगठन और संघ बनाने की स्वतंत्रता |",
-    "(3) शांतिपूर्ण ढंग से जमा होने की स्वतंत्रता |",
-    "(4) देश में कही भी आने - जाने की स्वतंत्रता |",
-    "(5) देश के किसी भी भाग में रहने - बसने की स्वतंत्रता |",
-    "(6) कोई भी काम करने, धंधा चुनने अथवा पेशा करने की स्वतंत्रता |"
+    "(1) Freedom of speech and expression",
+    "(2) Form associations and unions",
+    "(3) Assembly in a peaceful manner",
+    "(4) Move freely throughout the country",
+    "(5) Reside in any part of the country",
+    "(6) Practice any profession, or to carry on any occupation, trade or business."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 11: हमारे लोकतन्त्र की एक बुनियादी विशेषता लिखो?"
+   "text": "Question 11: Write one basic feature of our democracy."
   },
   {
    "type": "text",
-   "text": "उत्तर: अभिव्यक्ति की आजादी |"
+   "text": "Answer: Freedom of speech and expression."
   },
   {
    "type": "text",
-   "text": "प्रश्न 12: अभिव्यक्ति की आजादी में क्या - कया शामिल है?"
+   "text": "Question 12: What is included in freedom of speech and expression?"
   },
   {
    "type": "text",
-   "text": "उत्तर: अभिव्यक्ति की आजादी में बोलना, लिखना और कला के विभिन्‍न रूपो को व्यक्त करना शामिल है |"
+   "text": "Answer: Freedom of speech and expression includes speaking, writing and expressing oneself through various forms of art."
   },
   {
    "type": "text",
-   "text": "प्रश्न 13: कानूनी आधार होने पर सरकार या पुलिस अधिकारी किसी नागरिक को गिरफ्तार कर सकता है | इसके लिए उन्हें किन नियमों का पालन करना पड़ता है?"
+   "text": "Question 13: A government or police officer can arrest or detain any citizen unless he has proper legal justification. Even when they do, what procedures do they have to follow?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कानूनी आधार होने पर सरकार या पुलिस अधिकारी किसी नागरिक को गिरफ्तार कर सकता है | इसके लिए उन्हें कुछ नियमों का पालन करना पड़ता है -"
+   "text": "Answer: A government or police officer can arrest any citizen only with proper legal justification. For this, they have to follow some procedures:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) गिरफ्तार या हिरासत से लिए गए व्यक्ति को उसकी गिरफ़्तारी और हिरासत में लेने के कारणों की जानकारी |",
-    "(2) गिरफ़्तारी या हिरासत से लिए गए व्यक्ति को सबसे निकट के मजिस्ट्रेट के सामने गिरफ़्तारी के 24 घंटे के अन्दर प्रस्तुत करना होता है |",
-    "(3) ऐसे व्यक्ति को वकील से विचार - विमर्श करने और अपने बचाव के लिए वकील रखने का अधिकार होता है |"
+    "(1) A person who is arrested and detained in custody will have to be informed of the reasons for such arrest and detention.",
+    "(2) A person who is arrested and detained shall be produced before the nearest magistrate within a period of 24 hours of arrest.",
+    "(3) Such a person has the right to consult a lawyer or engage a lawyer for his defence."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 14: सविधान ने खास तौर पर जिस तीन बुराईयों का जिक्र किया है और जिन्हें गैर - कानूनी घोषित किया है | बताइए?"
+   "text": "Question 14: Mention three specific evils that the Constitution mentions and declares illegal."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) पहला, सविधान मनुष्य जाति के अवैध व्यक्ति का निषेध करता है | आम तौर पर ऐसे धंधे का शिकार महिलाएं होती है | जिनका अनैतिक कामो के लिए शोषण होता है |",
-    "(2) दूसरा, हमारा सविधान किसी किस्म के 'बेगार' या जबरन काम लेने का निषेध करता है | बेगार प्रथा मैं मजदूरों को अपने मालिक के लिए मुक्त या बहुत थोड़े से अनाज व गैरह के लिए जबरन काम करना पड़ता है | जब यहीं काम मजदूर को जीवन भर करना पड़ता है तो उसे बन्धूआ मजदूर कहते है |",
-    "(3) तीसरा, सविधान बाल मजदूरी का भी निषेध करता है| किसी कारखाने - खदान या रेलवे और बंदरगाह जैसे खतरनाक काम में कोई भी 14 मजदूरी वषे से कम उम्र के बच्चे से काम नहीं करा सकता |"
+    "(1) First, the Constitution prohibits traffic in human beings. Usually women are the victims of such trade, who are exploited for immoral purposes.",
+    "(2) Second, our Constitution prohibits forced labour in any form. In the system of forced labour, workers are forced to render service to the master free of charge or at a nominal remuneration. When this practice takes place on a life-long basis, it is called the practice of bonded labour.",
+    "(3) Finally, the Constitution also prohibits child labour. No one can employ a child below the age of fourteen to work in any factory or mine or in any other hazardous work, such as railways and ports."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 15: एक धर्मनिरपेक्ष देश का नाम बताओ?"
+   "text": "Question 15: Name a secular country."
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत |"
+   "text": "Answer: India."
   },
   {
    "type": "text",
-   "text": "प्रश्न 16: धर्मनिरपेक्ष शासन क्या है?"
+   "text": "Question 16: What is a secular state?"
   },
   {
    "type": "text",
-   "text": "उत्तर: धर्मनिरपेक्ष शासन वह है जहाँ किसी भी धर्म को अधिकारिक धर्म मान्यता नहीं होती |"
+   "text": "Answer: A secular state is one that does not establish any one religion as official religion."
   },
   {
    "type": "text",
-   "text": "प्रश्न 17: 47:किस प्रकार सरकार किसी धर्म या धार्मिक संस्था को बढ़ावा देने या उसके रख - रखाव के लिए कर देने के लिए किसी व्यक्ति को मजबूर नहीं कर सकता |"
+   "text": "Question 17: How can the government not compel any person to pay any taxes for the promotion or maintenance of any particular religion or religious institution?"
   },
   {
    "type": "text",
-   "text": "उत्तर: धर्मनिरपेक्ष शासन का मतलब किसी एक धर्म का पक्ष लेना या उसे विशेषाधिकार देना भी नहीं है | न ही ऐसा शासन किसी व्यक्ति को उसकी धार्मिक मान्यताओ के कारण सजा दे सकता है या उसके साथ भेदभाव कर सकता है | इसी प्रकार सरकार किसी धर्म या धार्मिक संस्था को बढ़ावा देने या उसके रख - रखाव के लिए कर देने के लिए किसी व्यक्ति को मजबूर नहीं कर सकता |"
+   "text": "Answer: Secularism does not mean favouring or conferring any privilege on any one religion. Nor can such a state punish or discriminate against people on the basis of religion they follow. Thus the government cannot compel any person to pay any taxes for the promotion or maintenance of any particular religion or religious institution."
   },
   {
    "type": "text",
-   "text": "प्रश्न 18: अल्पसंख्यक को अपने किन हितों की संरक्षण की जरूरत होती है?"
+   "text": "Question 18: Which interests of minorities need protection?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भाषा, संस्कृति और धर्म के विशेष संरक्षण की |"
+   "text": "Answer: Special protection of language, culture and religion."
   },
   {
    "type": "text",
-   "text": "प्रश्न 19: हमारे देश की न्यायपालिका किससे स्वतंत्र रखा गया है?"
+   "text": "Question 19: From whom is the judiciary of our country kept independent?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सरकार और संसद से|"
+   "text": "Answer: From the government and Parliament."
   },
   {
    "type": "text",
-   "text": "प्रश्न 20: एक महत्त्वपूर्ण संवैधानिक अधिकार लिखो?"
+   "text": "Question 20: Write one important constitutional right."
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनावं में वोट देने का अधिकार |"
+   "text": "Answer: Right to vote in elections."
   },
   {
    "type": "text",
-   "text": "प्रश्न 21: संविधान अल्पसंख्यको किन - किन अधिकारों को स्पष्ट करता है?"
+   "text": "Question 21: Which rights of minorities does the Constitution specify?"
   },
   {
    "type": "text",
-   "text": "उत्तर: संविधान अल्पसंख्यको के सांस्कृतिक और शैक्षिक अधिकारों को स्पष्ट करता है |"
+   "text": "Answer: The Constitution specifies the cultural and educational rights of the minorities."
   },
   {
    "type": "text",
-   "text": "प्रश्न 22: संवैधानिक उपचार का अधिकार किसे कहते है?"
+   "text": "Question 22: What is the Right to Constitutional Remedies?"
   },
   {
    "type": "text",
-   "text": "उत्तर: हमें उपर्युक्त अधिकारों को लागु करने की मांग करने का अधिकार है, हमारे पास उन्हैं लागु कराने के उपाय है | इसे संवैधानिक उपचार का अधिकार कहते है |"
+   "text": "Answer: We have a right to seek the enforcement of the above mentioned rights, and we have remedies to get them enforced. This is called the Right to Constitutional Remedies."
   },
   {
    "type": "text",
-   "text": "प्रश्न 23: दक्षिण अफ्रीका के सविधान में नागरिक को कौन - कौन से नए अधिकार मिले है?"
+   "text": "Question 23: Which new rights have citizens received in the Constitution of South Africa?"
   },
   {
    "type": "text",
-   "text": "उत्तर: दक्षिण अफ्रीका के सविधान में नागरिक को कई तरह के नए अधिकार मिले है:-"
+   "text": "Answer: The Constitution of South Africa guarantees its citizens several kinds of new rights:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) निजता का अधिकार:- इसके अनुसार नागरिक और घरो की तालाशी नहीं की जा सकती, उनके फोन टैप नहीं किए जा सकते, उनकी चिट्ठी - पत्री को खोल कर नहीं पढ़ा जा सकता है |"
+    "(1) Right to privacy: So that citizens or their homes cannot be searched, their phones cannot be tapped, their communication cannot be opened."
    ]
   },
   {
    "type": "heading",
-   "text": "(2) पर्याप्त आवास पाने का अधिकार",
+   "text": "(2) Right to have access to adequate housing.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(3) पर्यावरण का अधिकार:- ऐसा पर्यावरण पाने का अधिकार जो नागरिकों के स्वास्थ्य या कुशलक्षेम के प्रतिकूल न हो |",
-    "(4) स्वास्थ्य सेवाओ, पर्याप्त भोजन और पानी तक पहुँच अधिकार:- किसी को भी आपात चिकित्सा देने से इन्कर्म नहीं किया जा सकता |"
+    "(3) Right to an environment that is not harmful to their health or well-being.",
+    "(4) Right to have access to health care services, sufficient food and water: No one may be refused emergency medical treatment."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 24: किस कारण डा. अंबेडकर ने संवैधानिक उपचार के अधिकार को हमारे संविधान की \" \"आत्मा\"\" और \" \"हृदय\"\" कहा था?"
+   "text": "Question 24: Why did Dr. Ambedkar call the Right to Constitutional Remedies the \"heart\" and \"soul\" of our Constitution?"
   },
   {
    "type": "text",
-   "text": "उत्तर: संवैधानिक उपचार का अधिकार अन्य अधिकारों को प्रभावी बनाता है | संभव है की कई बार हमारे अधिकारों का उल्लंघन कोई और नागरिक या कोई संस्था या फिर स्वयं सरकार ही कर रही हो | पर जब इनमे से हमारे किसी भी अधिकार का उल्लंघन हो रहा हो तो हम अदालत के जारिए उसे रोक सकते है, इस समस्या का निदान पा सकते है | अगर मौलिक अधिकारों का मामला हो तो हम सीधे सर्वोच्च न्यायालय या किसी राज्य के उच्च न्यायालय में जा सकते है | इसी कारण डा. अंबेडकर ने संवैधानिक उपचार के अधिकार को हमारे संविधान की \" \"आत्मा\"\" और \" \"हृदय\"\" कहा था |"
+   "text": "Answer: The Right to Constitutional Remedies makes the other rights effective. It is possible that sometimes our rights may be violated by fellow citizens, private bodies or by the government. When any of our rights are violated we can seek remedy through courts. If it is a Fundamental Right we can directly approach the Supreme Court or the High Court of a state. That is why Dr. Ambedkar called the Right to Constitutional Remedies, the \"heart\" and \"soul\" of our Constitution."
   },
   {
    "type": "icons",
@@ -270,19 +270,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "(2) पर्याप्त"
+     "label": "(2) Adequate"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     }
    ]
   }

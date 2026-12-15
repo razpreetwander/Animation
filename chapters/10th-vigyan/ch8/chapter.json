@@ -1,377 +1,377 @@
 {
- "title": "• जनन—",
+ "title": "• Reproduction—",
  "subtitle": "SCIENCE · GRADE 10 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "जीव जनन कैसे करते हैं",
+   "text": "How do Organisms Reproduce",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) जनन वह प्रक्रिया है जिसके द्वारा सजीव अपने जैसे नए जीव उत्पन्न करते हैं। यह पृथ्वी पर जीवन की निरंतरता को बनाए रखने के लिए आवश्यक है।",
-    "(ii) कोशिका के केन्द्रक में पाए जाने वाले गुणसूत्रें के डी- एन- ए- (DNA-डिआॉक्सीराइबो न्यूक्लीक अम्ल) के अणुओं में आनुवंशिक गुण होते हैं।",
-    "(iii) डी- एन- ए- (DNA) प्रतिकृति बनाता है तथा नई कोशिकाएँ बनाता है। इससे कोशिकाओं में विभिन्नता उत्पन्न होती है। ये नई कोशिकाएँ एकसमान हैं परन्तु समरूप नहीं।"
+    "(i) Reproduction is the process by which living organisms produce new individuals similar to themselves. It is essential for maintaining the continuity of life on Earth.",
+    "(ii) The chromosomes in the nucleus of a cell contain information for inheritance of features in the form of DNA (Deoxyribo Nucleic Acid) molecules.",
+    "(iii) DNA creates copies of itself and forms new cells. This introduces variations in the cells. These new cells are similar, but not identical."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "• जनन—",
+   "caption": "• Reproduction—",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "विभिन्नता का महत्तव",
+   "text": "Importance of Variation",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) लम्बे समय तक प्रजाति (स्पीशीज) की उत्तर—जीविता बनाए रखने में उपयोगी।",
-    "(ii) जैस विकास का आधार। प्रजनन के प्रकार— (i) अलैंगिक प्रजनन",
-    "(ii) लैंगिक प्रजनन",
-    "(i) अलैंगिक प्रजनन—",
-    "एकल जीव नए जीव उत्पन्न करता है।",
-    "युग्मक का निर्माण नहीं होता है।",
-    "नया जीव पैतृक जीव के समान/समरूप होता है।",
-    "सतत् गुणन के लिए यह एक बहुत ही उपयोगी माध्यम है।",
-    "यह निम्न वर्ग के जीवों में अधिक पाया जाता है।",
-    "(ii) लैंगिक प्रजनन—",
-    "दो एकल जीव (एक नर व एक मादा) मिलकर नया जीव उत्पन्न करते हैं।",
-    "नर युग्मक व मादा युग्मक बनते हैं।",
-    "नया जीव अनुवांशिक रूप से पैतृक जीवों के समान होता है परन्तु समरूप नहीं।",
-    "प्रजाति में विभिन्नताएँ उत्पन्न करने में सहायक होता है।",
-    "उच्च वर्ग के जीवों में पाया जाता है।"
+    "(i) Useful for the survival of species over time.",
+    "(ii) Basis of biological evolution. Types of Reproduction— (i) Asexual reproduction",
+    "(ii) Sexual reproduction",
+    "(i) Asexual Reproduction—",
+    "A single individual gives rise to new individuals.",
+    "Gametes are not formed.",
+    "The new individual is similar/identical to the parent.",
+    "It is a very useful means for rapid multiplication.",
+    "It is commonly found in lower organisms.",
+    "(ii) Sexual Reproduction—",
+    "Two individuals (one male and one female) are needed to give rise to new individuals.",
+    "Male and female gametes are formed.",
+    "The new individual is genetically similar to the parents but not identical.",
+    "Helps in generating variations in the species.",
+    "Found in higher organisms."
    ]
   },
   {
    "type": "heading",
-   "text": "अलैंगिक प्रजनन की विधियाँ",
+   "text": "Modes of Asexual Reproduction",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) विखंडन—इस प्रक्रम में एक कोशिका दो या दो से अधिक कोशिकाओं में विभाजित हो जाती है।"
+    "(i) Fission—In this process, a single cell divides into two or more cells."
    ]
   },
   {
    "type": "text",
-   "text": "(क) द्विखंडन—जीव दो कोशिकाओं में विभाजित होता है।"
+   "text": "(a) Binary fission—The organism divides into two cells."
   },
   {
    "type": "text",
-   "text": "उदाहरण—अमीबा (ख) बहुखंडन—जीव बहुत सारी कोशिकाओं में विभाजित हो जाता है।"
+   "text": "Example—Amoeba (b) Multiple fission—The organism divides into many daughter cells simultaneously."
   },
   {
    "type": "text",
-   "text": "उदाहरण—प्लैज्मोडियम"
+   "text": "Example—Plasmodium"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) खंडन—इस प्रजनन विधि में सरल संरचना वाले बहुकोशिकीय जीव विकसित होकर छोटे-छोटे टुकड़ों में खंडित हो जाता है। ये टुकड़े वृद्धि कर नए जीव में विकसित हो जाते हैं। उदाहरण—स्पाइरोगाइरा",
-    "(iii) पुनरुद्भवन (पुनर्जनन)—इस प्रक्रम में किसी कारणवश, जब कोई जीव कुछ टुकड़ों में टूट जाता है, तब प्रत्येक टुकड़ा नए जीव में विकसित हो जाता है।"
+    "(ii) Fragmentation—In this mode of reproduction, multicellular organisms with relatively simple body organisation simply break up into smaller pieces upon maturation. These pieces or fragments grow into new individuals. Example—Spirogyra",
+    "(iii) Regeneration—In this process, if the individual is somehow cut or broken up into many pieces, many of these pieces grow into separate individuals."
    ]
   },
   {
    "type": "heading",
-   "text": "जीव जनन कैसे करते हैं",
+   "text": "How do Organisms Reproduce",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उदाहरण—प्लेनेरिया, हाइड्रा"
+   "text": "Example—Planaria, Hydra"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iv) मुकुलन—इस प्रक्रम में, जीव के शरीर पर एक उभार उत्पन्न होता है जिसे मुकुल कहते हैं। यह मुकुल पहले नन्हें फिर पूर्ण जीव में विकसित हो जाता है तथा जनक से अलग हो जाता है। उदाहरण—हाइड्रा, यीस्ट (खमीर)",
-    "(v) बीजाणु समासंघ—कुछ जीवों के तंतुओं के सिरे पर बीजाणु धानी बनती है जिनमें बीजाणु होते हैं। बीजाणु गोल संरचनाएँ होती हैं जो एक मोटी भित्ती से रक्षित होती हैं। अनुकूल परिस्थिति मिलने पर बीजाणु वृद्धि करने लगते हैं।",
-    "(vi) कायिक प्रवर्धन—कुछ पौधों में नए पौधें का निर्माण उसके कायिक भाग जैसे जड़, तना पत्तियाँ आदि से होता है, इसे कायिक प्रवर्धन कहते हैं।",
-    "(a) प्राकृतिक विधियाँ—",
-    "जड़ द्वारा — डेहलिया, शकरकंदी",
-    "तने द्वारा — आलू, अदरक",
-    "पत्तियों द्वारा — ब्रायोफिलम की पत्तियों की कोर पर कलिकाएँ होती हैं, जो विकसित होकर नया पौधा बनाती है।",
-    "(b) कृत्रिम विधियाँ—",
-    "रोपण — आम",
-    "कर्तन — गुलाब",
-    "लेयरिंग — चमेली",
-    "ऊतक संवर्धन — इस विधि में शाखा के सिरे से कोशिकाएँ लेकर उन्हें पोषक माध्यम में रखा जाता है। ये कोशिकाएँ गुणन कर कोशिकाओं के गुच्छे जिसे कैलस कहते हैं में परिवर्तित हो जाती है। कैलस को हॉर्मोन माध्यम में रखा जाता है, जहाँ उसमें विभेदन होकर नए पौधे का निर्माण होता है जिसे फिर मिट्टी में रोपित कर देते है। उदहारण—आर्किक, सजावटी पौधे।"
+    "(iv) Budding—In this process, a bud develops as an outgrowth on the body of the organism. This bud develops into a tiny individual and, when fully mature, detaches from the parent body and becomes a new independent individual. Example—Hydra, Yeast",
+    "(v) Spore Formation—In some organisms, tiny blob-on-a-stick structures called sporangia develop at the tips of hyphae, containing spores. Spores are round structures covered by thick walls that protect them until they come into contact with another moist surface and can begin to grow under favourable conditions.",
+    "(vi) Vegetative Propagation—In some plants, new plants develop from vegetative parts like the root, stem, and leaves under appropriate conditions; this is called vegetative propagation.",
+    "(a) Natural Methods—",
+    "By roots — Dahlia, sweet potato",
+    "By stems — Potato, ginger",
+    "By leaves — Buds produced in the notches along the leaf margin of Bryophyllum fall on the soil and develop into new plants.",
+    "(b) Artificial Methods—",
+    "Grafting — Mango",
+    "Cutting — Rose",
+    "Layering — Jasmine",
+    "Tissue Culture — In this method, new plants are grown by removing tissue or separating cells from the growing tip of a plant and placing them in an artificial nutrient medium. These cells divide rapidly to form a small group of cells called a callus. The callus is transferred to another medium containing hormones for growth and differentiation, forming plantlets which are then placed in the soil so that they can grow into mature plants. Example—Orchids, ornamental plants."
    ]
   },
   {
    "type": "heading",
-   "text": "कायिक संवर्धन के लाभ",
+   "text": "Advantages of Vegetative Propagation",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "बीज उत्पन्न न करने वाले पौधे; जैसे—केला, गुलाब आदि के नए पौधे बना सकते हैं।",
-    "नए पौधे आनुवंशिक रूप में जनक के समान होते हैं।",
-    "बीज रहित फल उगाने में मदद मिलती है।",
-    "पौधे उगाने का सस्ता और आसान तरीका है।"
+    "Makes possible the propagation of plants that have lost the capacity to produce seeds, such as banana, rose, etc.",
+    "All plants produced are genetically similar enough to the parent plant to have all its characteristics.",
+    "Helps in growing seedless fruits.",
+    "It is a cheaper and easier method of growing plants."
    ]
   },
   {
    "type": "heading",
-   "text": "लैंगिक प्रजनन",
+   "text": "Sexual Reproduction",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "लैंगिक प्रजनन नर व मादा युग्मक के मिलने से होता है।",
-    "नर व मादा युग्मक के मिलने के प्रक्रम को निषेचन कहते हैं।",
-    "संतति में विभिन्नता उत्पन्न होती है।"
+    "Sexual reproduction occurs through the fusion of male and female gametes.",
+    "The process of fusion of male and female gametes is called fertilisation.",
+    "Produces variations in the offspring."
    ]
   },
   {
    "type": "heading",
-   "text": "पुष्पी पौधों में लैंगिक जनन",
+   "text": "Sexual Reproduction in Flowering Plants",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "फूल पौधे का जनन अंग है।",
-    "एक फूल के मुख्य भाग—बाह्य दल, पंखुडी स्त्रीकेसर एवं पुंकेसर होते हैं।"
+    "The flower is the reproductive organ of the plant.",
+    "The main parts of a flower are sepals, petals, stamens, and pistil."
    ]
   },
   {
    "type": "heading",
-   "text": "जीव जनन कैसे करते हैं",
+   "text": "How do Organisms Reproduce",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "फूल के प्रकार",
+   "text": "Types of Flowers",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) उभयलिंगी पुष्प—स्त्रीकेसर व पुंकेसर दोनों उपस्थित होते हैं। उदाहरण—सरसों, गुड़हल।",
-    "(ii) एक लिंगी पुष्प—स्त्रीकेसर और पुंकेसर में से कोई एक ही जननांग उपस्थित होता है। उदाहरण—पपीता, तरबूज।"
+    "(i) Bisexual flower—Both stamens and pistil are present. Example—Mustard, Hibiscus.",
+    "(ii) Unisexual flower—Contains either stamens or pistil. Example—Papaya, watermelon."
    ]
   },
   {
    "type": "heading",
-   "text": "पुष्प की संरचना",
+   "text": "Structure of a Flower",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "बीज निर्माण की प्रक्रिया",
+   "text": "Process of Seed Formation",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) परागकोश में उत्पन्न परागकण, हवा, पानी या जन्तु द्वारा उसी फूल के वर्तिक्राग (स्वपरागण) या दूसरे फूल के वर्तिकाग्र (परपरागण) पर स्थानांतरित हो जाते हैं।",
-    "(ii) परागकण से एक नलिका विकसित होती है जो वर्तिका से होते हुए बीजांड तक पहुँचती है।",
-    "(iii) अंडाशय के अन्दर नर व मादा युग्मक का निषेचन होता है तथा युग्मनज का निर्माण होता है,",
-    "(iv) युग्मनज में विभाजन होकर भू्रण का निर्माण होता है। बीजांड से एक कठोर आवरण विकसित होकर बीज में बदल जाता है।",
-    "(v) अंडाशय फल में बदल जाता है तथा फूल के अन्य भाग झड़ जाते हैं।"
+    "(i) Pollen grains produced in the anther are transferred by wind, water, or animals to the stigma of the same flower (self-pollination) or to the stigma of another flower (cross-pollination).",
+    "(ii) A tube grows out of the pollen grain and travels through the style to reach the ovary/ovule.",
+    "(iii) Inside the ovary, the male and female gametes fuse (fertilisation) to form a zygote.",
+    "(iv) The zygote divides several times to form an embryo within the ovule. The ovule develops a tough coat and is gradually converted into a seed.",
+    "(v) The ovary grows rapidly and ripens to form a fruit, while the petals, sepals, stamens, style, and stigma may shrivel and fall off."
    ]
   },
   {
    "type": "heading",
-   "text": "वर्तिकाग्र पर परागकणों का अंकुरण",
+   "text": "Germination of pollen on stigma",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "मानव में प्रजनन",
+   "text": "Reproduction in Human Beings",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "मानवों में लैंगिक जनन होता है।",
-    "लैंगिक परिपक्वता—जीवन का वह काल जब नर में शुक्राणु तथा मादा में अंड-कोशिका का निर्माण शुरू हो जाता है। किशोरावस्था की इस अवधि को यौवनारंभ कहते हैं।"
+    "Humans undergo sexual reproduction.",
+    "Sexual maturity—The period of life when the production of sperms in males and egg cells in females begins. This period of adolescence is called puberty."
    ]
   },
   {
    "type": "heading",
-   "text": "यौवनारंभ पर परिवर्तन",
+   "text": "Changes at Puberty",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) किशोरों में एक समान—",
-    "कांख व जननांग के पास गहरे बालों का उगना।",
-    "त्वचा का तैलीय होना तथा मुँहासे निकलना।",
-    "(b) लड़कियों में—",
-    "स्तन के आकार में वृद्धि होने लगती है।",
-    "रजोधर्म होने लगता है।",
-    "(c) लड़कों में—",
-    "चेहरे पर दाढ़ी-मूँछ निकलना।",
-    "आवाज का फटना। ये परिवर्तन संकेत देते हैं कि लैंगिक परिपक्वता हो रही है।"
+    "(a) Common in both boys and girls—",
+    "Growth of thick hair in the armpits and the genital area.",
+    "Skin frequently becomes oily and pimples may develop.",
+    "(b) In girls—",
+    "Breast size begins to increase.",
+    "Menstruation begins.",
+    "(c) In boys—",
+    "New thick hair growth on the face (beard and moustache).",
+    "Voices begin to crack. These changes signal that sexual maturation is taking place."
    ]
   },
   {
    "type": "heading",
-   "text": "जीव जनन कैसे करते हैं",
+   "text": "How do Organisms Reproduce",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "नर जनन तंत्र",
+   "text": "Male Reproductive System",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) वृषण—वृषण उदर गुहा के बाहर वृषण कोष में उपस्थित होते हैं। वृषण कोष तापमान तुलनात्मक रूप से कम होता है, जो शुक्राणु बनने के लिए आवश्यक है। नर युग्मक (शुक्राणु) यहाँ पर बनते हैं। वृषण ग्रन्थी, टेस्टोस्टेरॉन हार्मोन उत्पन्न करती है। टेस्टोस्टेरॉन के कार्य :",
-    "(a) शुक्राणु उत्पादन का नियंत्रण",
-    "(b) लड़कों में यौवनावस्था परिवर्तन",
-    "(ii) शुक्रवाहिनी—ये शुक्राणुओं को वृषण से शिश्न तक पहुँचाती है।",
-    "(iii) मूत्रमार्ग—यह मूत्र और वीर्य दोनों के बाहर जाने का मार्ग हैं। बाहरी आवरण के साथ इसे शिश्न कहते हैं।",
-    "(iv) संबंधित ग्रंथियाँ—शुक्राशय ग्रथि तथा प्रोस्ट्रेट ग्रंथि अपने स्राव शुक्रवाहिनी में डालते हैं। इससे— शुक्राणु तरल माध्यम में आ जाते हैं। यह माध्यम उन्हें पोषण प्रदान करता है। उनके स्थानांतरण में सहायता करता है। शुक्राणु तथा ग्रंथियों का स्राव मिलकर वीर्य बनाते हैं।"
+    "(i) Testes—Testes are located outside the abdominal cavity in the scrotum because sperm formation requires a lower temperature than the normal body temperature. Male gametes (sperms) are produced here. The testes secrete the hormone testosterone. Functions of testosterone:",
+    "(a) Regulates the formation of sperms.",
+    "(b) Brings about changes seen in boys at the time of puberty.",
+    "(ii) Vas deferens—It delivers the sperms from the testes up to the penis.",
+    "(iii) Urethra—It forms a common passage for both the sperms and urine. Along with its outer covering, it is called the penis.",
+    "(iv) Associated glands—The seminal vesicles and prostate gland add their secretions to the vas deferens so that the sperms are now in a fluid medium, which makes their transport easier and also provides nutrition. Sperms along with the secretions of the glands form semen."
    ]
   },
   {
    "type": "heading",
-   "text": "मानव का नर जनन तंत्र",
+   "text": "Human Male Reproductive System",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "मादा जनन तंत्र",
+   "text": "Female Reproductive System",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) अंडाशय—मादा युग्मक अथवा अंड-कोशिका का निर्माण अंडाशय में होता है। लड़की के जन्म के समय ही अंडाशय में हजारों अपरिपक्व अंड होते हैं। यौवनारंभ पर इनमें से कुछ अंड परिपक्व होने लगते हैं। दो में से एक अंडाशय द्वारा हर महीने एक परिपक्व अंड उत्पन्न किया जाता है। अंडाशय एस्ट्रोजन व प्रोजैस्ट्रोन हॉर्मोन भी उत्पन्न करता है।",
-    "(ii) अंडवाहिका (फेलोपियन ट्यूब)— अंडाशय द्वारा उत्पन्न अंड कोशिका को गर्भाशय तक स्थानांतरण करती है। अंड कोशिका व शुक्राणु का निषेचन यहाँ पर होता है।",
-    "(iii) गर्भाशय—यह एक थैलीनुमा संरचना है जहाँ पर शिशु का विकास होता है। गर्भाशय ग्रीवा द्वारा योनि में खुलता हैं।"
+    "(i) Ovaries—The female gametes or egg cells are made in the ovaries. When a girl is born, the ovaries already contain thousands of immature eggs. On reaching puberty, some of these start maturing. One egg is produced every month by one of the ovaries. The ovaries also produce the hormones oestrogen and progesterone.",
+    "(ii) Oviduct (Fallopian tube)—The egg is carried from the ovary to the womb through a thin oviduct. Fertilisation of the egg cell and sperm takes place here.",
+    "(iii) Uterus—It is an elastic bag-like structure where the embryo develops. The uterus opens into the vagina through the cervix."
    ]
   },
   {
    "type": "heading",
-   "text": "मानव का मादा जनन तंत्र",
+   "text": "Human Female Reproductive System",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "जब अंड-कोशिका का निषेचन होता है",
+   "text": "When the egg is fertilised",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "निषेचित अंड युग्मनज कहलाता है, जो गर्भाशय में रोपित होता है। गर्भाशय में रोपण के पश्चात् युग्मनज में विभाजन व विभेदन होता है तथा भू्रण का निर्माण होता है।"
+   "text": "The fertilised egg is called a zygote, which gets implanted in the lining of the uterus. After implantation in the uterus, the zygote divides and differentiates to form an embryo."
   },
   {
    "type": "text",
-   "text": "प्लैसेंटा—यह एक विशिष्ट उत्तक हैं जिसकी तश्तरीनुमा संरचना गर्भाशय में धंसी होती है। इसका मुख्य कार्य—"
+   "text": "Placenta—This is a special tissue whose disc-like structure is embedded in the uterine wall. Its main functions are:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) माँ के रक्त से ग्लाूकोज आॉक्सीजन आदि (पोषण) भू्रण को प्रदान करना।",
-    "(ii) भ्रूण द्वारा उत्पादित अपशिष्ट पदाथों का निपटान। अंड के निषेचन से लेकर शिशु के जन्म तक के समय को गर्भकाल कहते हैं। इसकी अवधि लगभग 9 महीने होती है।"
+    "(i) Providing nutrition such as glucose and oxygen from the mother's blood to the embryo.",
+    "(ii) Removing waste substances generated by the embryo. The time period from fertilisation of the egg up to the birth of the baby is called the gestation period. It lasts for about 9 months."
    ]
   },
   {
    "type": "heading",
-   "text": "जब अंड का निषेचन नहीं होता",
+   "text": "When the egg is not fertilised",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "हर महीने गर्भाशय खुद को निषेचित अंड प्राप्त करने के लिए तैयार करता है।"
+   "text": "Every month, the uterus prepares itself to receive a fertilised egg."
   },
   {
    "type": "text",
-   "text": "गर्भाशय की भित्ती मांसल एवं स्पोंजी हो जाती है। यह भू्रण के विकास के लिए जरूरी है।"
+   "text": "The lining of the uterus becomes thick and spongy. This would be required for nourishing the embryo if fertilisation had taken place."
   },
   {
    "type": "heading",
-   "text": "जीव जनन कैसे करते हैं",
+   "text": "How do Organisms Reproduce",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "यदि निषेचन नहीं होता है तो इस भित्ति की आवश्यकता नहीं रहती। अतः यह पर्त धीरे-धीरे टूट कर योनि मार्ग से रक्त एवं म्यूकस के रूप में बाहर निकलती है।"
+   "text": "If the egg is not fertilised, this lining is not needed any longer. So, the lining slowly breaks and comes out through the vagina as blood and mucous."
   },
   {
    "type": "text",
-   "text": "यह चक्र लगभग एक महीने का समय लेता है तथा इसे ऋतुस्राव अथवा रजोधर्म कहते हैं।"
+   "text": "This cycle takes place roughly every month and is known as menstruation."
   },
   {
    "type": "text",
-   "text": "40 से 50 वर्ष की उम्र के बाद अंडाशय से अंड का उत्पन्न होना बन्द हो जाता है। फलस्वरूप रजोधर्म बन्द हो जाता है जिसे रजोनिवृति कहते हैं।"
+   "text": "After the age of 40 to 50 years, the ovaries stop producing eggs. Consequently, menstruation stops, which is called menopause."
   },
   {
    "type": "heading",
-   "text": "जनन स्वास्थ्य",
+   "text": "Reproductive Health",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "जनन स्वास्थ्य का अर्थ है, जनन से संबंधित सभी आयाम जैसे शारीरिक, मानसिक, सामाजिक एवं व्यावहारिक रूप से स्वस्थ्य होना।"
+   "text": "Reproductive health means a total well-being in all aspects of reproduction, i.e., physical, emotional, behavioural, and social."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "रोगों का लैंगिक संचरण—(STD's) अनेक रोगों का लैंगिक संचरण भी हो सकता है; जैसे— (a) जीवाणु जनित—गोनेरिया, सिफलिस",
-    "(b) विषाणु जनित—मस्सा (warts), HIV-AIDS । कंडोम के उपयोग से इन रोगाें का संचरण कुछ सीमा तक रोकना संभव है।",
-    "गर्भरोधन—गर्भधारण को रोकना गर्भरोधन कहलाता है।"
+    "Sexually Transmitted Diseases (STDs)—Many diseases can also be sexually transmitted, such as: (a) Bacterial infections—Gonorrhoea, syphilis",
+    "(b) Viral infections—Warts, HIV-AIDS. Using a condom helps to prevent transmission of many of these infections to some extent.",
+    "Contraception—Preventing pregnancy is called contraception."
    ]
   },
   {
    "type": "heading",
-   "text": "गर्भरोधन के प्रकार",
+   "text": "Methods of Contraception",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) यांत्रिक अवरोध—शुक्राणु को अंडकोशिका तक नहीं पहुँचने दिया जाता।"
+    "(a) Mechanical Barrier—Sperm is prevented from reaching the egg."
    ]
   },
   {
    "type": "heading",
-   "text": "उदाहरण—",
+   "text": "Example:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "शिश्न को ढकने वाले कंडोम",
-    "योनि में रखे जाने वाले सरवाइकल कैप",
-    "(b) रासायनिक तकनीक— मादा में अंड को न बनने देना, इसके लिए दवाई ली जाती है जो हॉर्मोन के संतुलन को परिवर्तित कर देती है। इनके अन्य प्रभाव (विपरीत प्रभाव) भी हो सकते हैं।",
+    "Condoms on the penis",
+    "Similar coverings worn in the vagina (cervical cap)",
+    "(b) Chemical Technique—Changing the hormonal balance of the body so that eggs are not released and fertilisation cannot occur; drugs are taken orally as pills for this. Since they change hormonal balances, they can cause side-effects too.",
     "(c) IUCD (Intra Uterine contraceptive device)—",
-    "लूप या कॉपर-T को गर्भाशय में स्थापित किया जाता है। जिससे गर्भधारण नहीं होता।",
-    "(d) शल्यक्रिया तकनीक—",
-    "(i) नसबंधी—पुरुषों में शुक्रवाहिकाओं को रोक कर, उसमें से शुक्राणुओं के स्थानांतरण को रोकना।",
-    "(ii) ट्यूबेक्टोमी—महिलाओं में अंडवाहनी को अवरुद्ध कर, अंड के स्थानांतरण को रोकना। भू्रण हत्या—मादा भू्रण को गर्भाशय में ही मार देना भू्रण हत्या कहलाता है। एक स्वस्थ्य समाज के लिए, संतुलित लिंग अनुपात आवश्यक है। यह तभी संभव होगा जब लोगों में जागरूकता फैलाई जाएगी व भू्रण हत्या तथा भू्रण लिंग निर्धारण जैसी घटनाओं को रोकना होगा।"
+    "(c) Intrauterine Contraceptive Devices—Devices such as the loop or the copper-T are placed in the uterus to prevent pregnancy.",
+    "(d) Surgical Methods—",
+    "(i) Vasectomy—Blocking the vas deferens in males so that sperm transfer is prevented.",
+    "(ii) Tubectomy—Blocking the fallopian tube in females so that the egg will not be able to reach the uterus. Female Foeticide—Killing the female foetus in the womb itself is called female foeticide. For a healthy society, the female-male sex ratio must be maintained. This will only be possible when awareness is spread among people and practices like female foeticide and prenatal sex determination are stopped."
    ]
   },
   {
@@ -380,19 +380,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "जीव जनन कैसे करत"
+     "label": "How do Organisms Reproduce"
     },
     {
      "icon": "ic_2",
-     "label": "विभिन्नता का महत"
+     "label": "Importance of Variation"
     },
     {
      "icon": "ic_3",
-     "label": "अलैंगिक प्रजनन क"
+     "label": "Modes of Asexual Reproduction"
     },
     {
      "icon": "ic_4",
-     "label": "जीव जनन कैसे करत"
+     "label": "How do Organisms Reproduce"
     }
    ]
   }

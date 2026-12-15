@@ -1,116 +1,116 @@
 {
- "title": "पाठ - 1 हज़ार वर्षों के दौरान हुए परिवर्तन की पड़ताल",
- "subtitle": "HAMARE ATEET II · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1 - Tracing Changes Through a Thousand Years",
+ "subtitle": "OUR PASTS II (HISTORY) · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "मानचित्र 1",
-   "text": "अरब भूगोलवेता ‘ अल-इदरीसी ‘ ने 1154 में बनाया था। यहाँ जो नक्शा दिया गया है वह उसके.ारा बनाए गए दुनिया के बड़े मानचित्र का हिस्सा है और भरतीय उपमहा.ीप को दर्शाता है। इस समय चीजों की जानकारी का अभाव था और मानचित्र बनाने का तकनीक था। जिसके कारण ये मानचित्र उल्टा दर्शाया गया है।",
+   "term": "Map 1",
+   "text": "Made by the Arab geographer Al-Idrisi in 1154. The map given here is a section of his larger map of the world and depicts the Indian subcontinent. At that time there was a lack of detailed information and map-making techniques, due to which this map is shown upside down.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "मानचिंत्र 2",
-   "text": "फ्रांसीसी मानचित्रकार ने 1720 में बनाया था। इस समय मानचित्रकार बनाने का तकनीक में काफ़ी बदल गई थीं। ये मानचित्रकार लगभग 600 वर्ष बाद बनाया गया। यूरोप के नाविक तथा व्यापारी अपनी समुद्र यात्रा के लिए इस नक्शे का इस्तेमाल किया करते थे। नई और पुरानी",
+   "term": "Map 2",
+   "text": "Made by a French cartographer in 1720. By this time, map-making techniques had changed considerably. This map was made nearly 600 years later. European sailors and merchants used this map for their sea voyages. New and Old",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 1 हज़ार वर्षों के दौरान हुए परिवर्तन क...",
+   "caption": "Chapter 1 - Tracing Changes Through a Thousand.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "शब्दवली",
-   "text": "ऐतिहासिक अभिलेख कई तरह की भाषाओं में मिलते हैंऔर ये भाषाएँ भी समय के साथ-साथ बहुत बदली हैं। उदाहरण के लिए ‘ हिंदुस्तान ‘ शब्द ही लीजिए। आज हम ऐसे आधुनिक राष्ट्र राज्य ‘ भारत ‘ के अर्थ में लेते हैं। तेरहवीं सदी में ज़ब फ़ारसी के इतिहासकार मिन्हाज -ए -सिंराज ने हिंदुस्तान शब्द का प्रयोग किया था तो उसका आशय पंजाब, हरियाणा और गंगा-यमुना के बिच में स्थित इलाकों से था। उसने इस शब्द का राजनितिक अर्थ में उन इलाकों के लिए इस्तेमाल किया जो दिल्‍ली के ‘ सुल्तान ‘ के अधिकार क्षेत्र में आते थे।",
+   "term": "Terminologies",
+   "text": "Historical records exist in a variety of languages which have changed considerably over the years. Take the term 'Hindustan', for example. Today we understand it as 'India', the modern nation-state. When the term was used in the thirteenth century by Minhaj-i-Siraj, a chronicler who wrote in Persian, he meant the areas of Punjab, Haryana, and the lands between the Ganga and Yamuna. He used the term in a political sense for lands that were a part of the dominions of the Delhi Sultan.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "हिंदुस्तान शब्द दक्षिण भारत के समावेश में कभी नहीं हुआ। सोलहवीं सदी के आरंभ में बाबर ने हिंदुस्तान शब्द का प्रयोग इस उपमहा.ीप के भूगोल, पशु-पक्षियों और यहाँ के निवासियों की संस्कृति का वर्णन कने के लिंए किया। मगर ‘ भारत ‘ को एक भौगोलिक और सांस्कृतिक सत्त्व के रूप में पहचाना जा रहा था वहाँ हिंदुस्तान शब्द से वे राजनितिक और राष्ट्रीय अर्थ नहीं जुड़े थे जो हम आज जोड़ते हैं। मानो किसी गाँव में आने वाला कोई भी अनजान व्यक्ति, जो उसे समाज या संस्कृति का अंग न हो,’ विदेशी ‘ कहलाता था।"
+   "text": "The term Hindustan never included South India. In the early sixteenth century, Babur used Hindustan to describe the geography, the fauna, and the culture of the inhabitants of the subcontinent. While the idea of a geographical and cultural entity like 'India' did exist, the term 'Hindustan' did not carry the political and national meanings which we associate with it today. Any stranger who appeared in a given village, someone who was not a part of that society or culture, was called a 'foreigner'."
   },
   {
    "type": "def",
-   "term": "स्त्रोत",
-   "text": "इतिहासकार किस युग का अध्ययन करते हैं और उनकी खोज की प्रकृति क्या है, इसे देखते हुए वे अलग-अलग तरह के स्रोतों का सहारा लेते है। इस पुस्तक में हम मोटे तौर 700 से 1750 ईस्वी तक लगभग हज़ार वर्षों के बारे में पढ़ेंगे। इतिहासकार इस काल के बारे में सूचना इकट्ठी करने के लिए अभी भी सिक्कों, शिलालेखों, स्थापत्य ( भवन निर्माण कला ) तथा लिखित सामग्री पर निर्भर करते हैं।",
+   "term": "Sources",
+   "text": "Historians use different types of sources to learn about the past depending upon the period of their study and the nature of their investigation. In this book, we will read about roughly a thousand years, from 700 to 1750 CE. Historians still rely on coins, inscriptions, architecture, and textual records for information to study this period.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इस युग में प्रामाणिक लिखित सामग्री की संख्या और विविधता आश्चर्यजनक रूप से बढ़ गई। इस"
+   "text": "The number and variety of textual records increased dramatically during this period. Through this"
   },
   {
    "type": "def",
-   "term": "समय के दौरान कागज क्रमश",
-   "text": "सस्ता होता गया और बड़े पैमाने पर उपलब्ध भी होने लगा। लोग घर्मग्रंथ, शासकों के वृतांत, संतो के लेखन तथा उपदेश, अर्जि याँ, अदालतों के दस्तावेज, हिसाब तथा करों के खाते आदि लिखने में इसका उपयोग करने लगे। धनी व्यक्ति, शासक, जन, मठ तथा मंदिर पांडुलिंपियाँ एकत्रित किया करते थे।",
+   "term": "period, paper gradually",
+   "text": "became cheaper and more widely available. People used it to write holy texts, chronicles of rulers, letters and teachings of saints, petitions and judicial records, and for registers of accounts and taxes. Manuscripts were collected by wealthy people, rulers, monasteries, and temples.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इन पांडुलिंपियों को पुस्तकालयों तथा अभिलेखागारों में रखा जाता है इन पांडुलिपियों तथा दस्तावेजों से इतिहासकारों को बहुत सारी विस्तृत जानकारी मिलती है मगर साथ ही इनका उपयोग कठिन हैं।"
+   "text": "These manuscripts were placed in libraries and archives. These manuscripts and documents provide a lot of detailed information to historians, but they are also difficult to use."
   },
   {
    "type": "def",
-   "term": "नए सामाजिक और रजनीतिक समूह",
-   "text": "700 और 1750 के बीच के हज़ार वर्षों का अध्ययन इतिहासकारों के आगे भारी चुनौती रखता है, मुख्य रूप से इसलिए कि इस पूरे काल में बड़े पैमाने पर और अनेक तरह के परिवर्तन हुए। इस काल में अलग-अलग समय पर और नई प्रौद्योगिकी के",
+   "term": "New Social and Political Groups",
+   "text": "The study of the thousand years between 700 and 1750 is a huge challenge to historians largely because of the scale and variety of developments that occurred over the period. At different moments in this period, new technologies made their",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "दर्शन होते हैं जैसे",
-   "text": "सिं चाई में रहट, कताई में चर्खे और युद्ध में आग्नेयास्त्रों ( बारूद वाले हथियार ) का इस्तेमाल।",
+   "term": "appearance, like",
+   "text": "the Persian wheel in irrigation, the spinning wheel in weaving, and firearms in combat.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इस उपमहा.ीप में नई तरह का खान-पान भी आया-आलू, मक्का, मिर्च, चाय और कॉफ़ी। ध्यान रहे कि ये तमाम परिवर्तन नई प्रौद्योगिकीयाँ और फ़सलें- उन लोगों के साथ आए जो विचार भी लेकर आए थे। परिणामस्वरूप यह काल आर्थिक क, राजनीतिक, सामाजिक और सांस्कृतिक परिवर्तनों का भी काल रहा।"
+   "text": "New foods and beverages also arrived in the subcontinent — potatoes, corn, chillies, tea, and coffee. Remember that all these innovations — new technologies and crops — came along with people, who brought other ideas with them as well. As a result, this was a period of economic, political, social, and cultural changes."
   },
   {
    "type": "def",
-   "term": "राजपूत",
-   "text": "इस काल में जिन समुदायों का महत्त्व बढ़ा उनमे से एक समुदाय था राजपूत, जिसका नाम ‘ राजपूत ‘ ( अर्थात राजा का पुत्र ) से निकला है। आठवीं से चौदवहीं सदी के बीच यह नाम आमतौर पर योद्धाओं के उस समूह के लिए प्रयुक्त होता था जो क्षत्रिय वर्ण के होने का दावा करते थे।",
+   "term": "Rajputs",
+   "text": "One group of people who became important in this period were the Rajputs, a name derived from 'Rajaputra' (the son of a ruler). Between the eighth and fourteenth centuries, the term was applied more generally to a group of warriors who claimed Kshatriya caste status.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "क्षेत्र और साप्रज्य",
-   "text": "इस काल में राज्यों के अंतर्गत कई सारे क्षेत्रभा जाते थे दिल्‍ली के सुल्तान ग़यासुद्दीन बलबन (1266-1287 ) की प्रशंसा में एक संस्कृत प्रशस्ति में उसे एक विशाल साम्राज्य का शासक बताया गया है जो पूर्व में बंगाल ( गौड़ ) से लेकर पश्चिम में अफगानिस्तान के गजनी ( गज्जन ) तक फैला हुआ था और जिसमें संपूर्ण दक्षिण भारत ( द्रविड़ ) भी आ जाता था। गौड़, आंध्र , केरल, कर्नाटक, महराष्ट्र और गुजरात आदि। 700 तक कई क्षेत्रों के अपने-अपने भौगोलिक आयाम तय हो चुके थे र उनकी भाषा तथा स्संस्कृतिक विशेषताएँ स्पष्ट हो गयी थी।",
+   "term": "Region and Empire",
+   "text": "During this period, states encompassed many regions. A Sanskrit prashasti praising the Delhi Sultan Ghiyasuddin Balban (1266-1287) explained that he was the ruler of a vast empire that stretched from Bengal (Gauda) in the east to Ghazni (Gajjana) in Afghanistan in the west and included all of South India (Dravida), such as Gauda, Andhra, Kerala, Karnataka, Maharashtra, and Gujarat. By 700, many regions already possessed distinct geographical dimensions and their own language and cultural characteristics.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "पुराने और नए धर्म",
-   "text": "इतिहास के जिन हज़ार वर्षों की पड़ताल हम कर रहे हैं, इनके दौरान धर्मिक क परंपराओं में कई बड़े परिवर्तन आए। दैविक तत्त्व में लोगों का आस्था कभी-कभी बिल्कुल ही वैयक्तिक स्तर पर होती थी मगर आम तौर पर इस आस्था का स्वरूप सामूहिक होता था। किसी दैविक तत्त्व में सामूहिक आस्था, यानि घर्म, प्राय: स्थानीय समुदायों के सामाजिक और आर्थिक क संगठन से संबंघित होती थी। जैसे-जैसे इन समुदायों का सामाजिक संसार बदलता गया वैसे ही इनकी आस्थां में भी परिवर्तन आता गया।",
+   "term": "Old and New Religions",
+   "text": "The thousand years of history that we are exploring witnessed major developments in religious traditions. People's belief in the divine was sometimes deeply personal, but more usually it was collective. Collective belief in a supernatural agency — religion — was often closely connected with the social and economic organisation of local communities. As the social worlds of these groups altered, so too did their beliefs.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "हिंद धर्म",
-   "text": "आज जिसे हम हिन्दू धर्म कहते है, उसमें भी इसी युग में महत्वपूर्ण बदलाव आए। इन परिवर्तनों में से कुछ थे नए देवी -देवताओं की पूजा राजाओं.ारा मंदिरों का निर्माण और समाज में पुरोहितों के रूप में ब्राह्मणों का बढ़ता महत्व बढ़ती सत्ता आदि।",
+   "term": "Hinduism",
+   "text": "It was during this period that important changes occurred in what we call Hinduism today. These included the worship of new deities, the construction of temples by royalty, and the growing importance of Brahmanas, the priests, as dominant groups in society.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "संरक्षक",
-   "text": "संस्कृत ग्रंथों के ज्ञान के कारण समाज में ब्राह्मणों का बड़ा आदर होता था। यही युग था जिसमें इस उपमहा.ीप में नए-नए धर्मों का भी आगमन हुआ। कुरान शरीफ़ का संदेश भारत म सातवीं सदी में व्यापारियों और आप्रवासियों के जरिए पहुँचा मुसलमान, कुरान शरीफ़ को अपना धर्मग्रंथ मानते है केवल एक ईश्वर-अल्लाह की सत्ता को स्वीकार करते है।",
+   "term": "Patrons",
+   "text": "Their knowledge of Sanskrit texts earned the Brahmanas a lot of respect in society. This was also the period when new religions appeared in the subcontinent. Merchants and migrants first brought the teachings of the holy Quran to India in the seventh century. Muslims regard the Quran as their holy book and accept the sovereignty of the one God, Allah.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इस्लाम विद्वान घर्मशस्त्रियों और न्यायशस्त्रियों ‘ उलेमा ‘ को संरक्षण देते थे। इस्लाम के अनुयायी में कुछ शिया थे जो पैगंबर साहब तथा कुछ सुननी थे जो पैगंबर साहब के दामाद अली को मुसलमानो का विधिसम्मत नेता मानते थे।"
+   "text": "Islamic rulers were patrons of learned theologians and jurists, the ulama. Among the followers of Islam, there were Shias and Sunnis; Shia Muslims believed that Prophet Muhammad's son-in-law, Ali, was the legitimate leader of the Muslim community."
   },
   {
    "type": "def",
-   "term": "समय और इतिहास के कालखंडो पर विचार",
-   "text": "इतिहासकार समय को केवल घड़ी या कैलेंडर की तरह नहीं देखते यानि कि केवल घंटो, दिन या वर्षों के बीतने के रूप में ही नहीं देखते है। बल्कि कुछ बड़े-बड़े हिस्सों-युगों या कालों-में बाँट दिया जाए तो समय का अध्ययन कुछ आसान हो जाता है। उननीसवीं सदी के मध्य में अंग्रेज़ इतिहासकारो ने भारत के इतिहास को तीन युगों में बाँटा था: ‘ हिंदू ‘ ,’ मुस्लिम ‘, और ‘ ब्रिटिश ‘।",
+   "term": "Thinking About Time and Historical Periods",
+   "text": "Historians do not see time just as a passing of hours, days, or years — as a clock or a calendar. Study of time is made somewhat easier by dividing the past into large segments — periods — that possess shared characteristics. In the middle of the nineteenth century, British historians divided the history of India into three periods: 'Hindu', 'Muslim', and 'British'.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "यह विभाजन इस विचार पर आधारित था की शासकों का धर्म ही एकमात्र महत्वपूर्ण ऐतिहासिक परिवर्तन होता है और अर्थव्यवस्था, समाज और संस्कृति में और कोई भी महत्वपूर्ण बदलाव नहीं आता। इस दृष्टिकोण में इस उपमह.ीप की अपार विविधता की भी उपेक्षा हो जाती थी। इस काल विभाजन को आज बहुत कम इतिहासकार आर्थिक क तथा सामाजिक कारकों के आधार पर ही अतीत के विभिन्‍न कालखंडो की विशेषताएँ तय करते हैं।"
+   "text": "This division was based on the idea that the religion of rulers was the only important historical change, and that there were no other significant developments — in the economy, society, or culture. Such a division also ignored the rich diversity of the subcontinent. Few historians follow this periodisation today; most look to economic and social factors to characterise the major elements of different moments of the past."
   },
   {
    "type": "icons",
@@ -118,19 +118,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,233 +1,233 @@
 {
- "title": "पाठ 3. परमाणु एवं अणु",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 3. Atoms and Molecules",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "किसी पदार्थ का वह मुल पदार्थ जिसे सरलीकृत नहीं किया जा सके तत्व कहलाता है | जैसे- हाइड्रोजन, कार्बन, ऑक्सीजन, आयरन, चाँदी और सोना आदि | पदार्थ का वह सूक्ष्मतम कण जिसे और आगे विभाजित नहीं किया जा सके वह परमाणु कहलाता है | एक ही तत्व या भिन्न-भिन्न के दो या दो से अधिक परमाणुओं के समूह जो रासायनिक से एक दुसरे से बंधे होते है"
+   "text": "The basic form of a substance that cannot be simplified further is called an element, such as hydrogen, carbon, oxygen, iron, silver, and gold, etc. The smallest particle of matter that cannot be divided further is called an atom. A group of two or more atoms of the same element or different elements that are chemically bonded together"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 3. परमाणु एवं अणु",
+   "caption": "Chapter 3. Atoms and Molecules",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अणु कहलाते हैं | उदाहरण",
-   "text": "O2, H2, N2, H2O, CO2, MgCl2 इत्यादि | अणु जो एक से अधिक तत्वों से मिलकर बना है यौगिक कहलाता है | उदाहरण: H2O, CO2, NH3, BrCl2, CH4 इत्यादि | किसी तत्व के सबसे छोटे कण परमाणु होते हैं | जैसे - हाइड्रोजन के परमाणु (H), ऑक्सीजन के परमाणु (O), कार्बन के परमाणु (C), मैग्नीशियम के परमाणु (Mg) इत्यादि |",
+   "term": "is called a molecule. Examples",
+   "text": "O2, H2, N2, H2O, CO2, MgCl2, etc. A molecule composed of more than one element is called a compound. Examples: H2O, CO2, NH3, BrCl2, CH4, etc. The smallest particles of an element are atoms, such as hydrogen atoms (H), oxygen atoms (O), carbon atoms (C), magnesium atoms (Mg), etc.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "ट्रव्यमान संरक्षण का नियम",
-   "text": "द्रव्यमान संरक्षण के नियम के अनुसार किसी रासायनिक अभिक्रिया मैं द्रव्यमान का नहीं तो सृजन होता है और नहीं विनाश होता है |",
+   "term": "Law of Conservation of Mass",
+   "text": "According to the law of conservation of mass, mass can neither be created nor destroyed in a chemical reaction.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "निश्चित अनुपात का नियम",
-   "text": "किसी भी यौगिक में तत्व सदैव एक निश्चित द्रव्यमान के अनुपात मैं विद्यमान होते हैं | दिए गए तत्व के सभी परमाणुओं का द्रव्यमान एवं रासायनिक गुणधर्म समान होते हैं। भिन्न-भिन्न तत्वों के परमाणुओं के द्रव्यमान एवं रासायनिक गुणधर्म भिन्न-भिन्न होते हैं। डाल्टन के परमाणु सिद्धांत में परमाणु द्रव्यमान सबसे विशिष्ट संकल्पना थी और उनके अनुसार प्रत्येक तत्व का एक अभिलाक्षणिक परमाणु द्रव्यमान होता है |",
+   "term": "Law of Constant Proportions",
+   "text": "In any compound, the elements are always present in definite proportions by mass. All atoms of a given element have identical mass and chemical properties. Atoms of different elements have different masses and chemical properties. Atomic mass was the most distinctive concept in Dalton's atomic theory, and according to him, each element has a characteristic atomic mass.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "परमाणु ट्रव्यमान इकाई",
-   "text": "किसी तत्व के सापेक्षिक परमाणु ट्रव्यमान को उसके परमाणुओं के औसत द्रव्यमान का कार्बन-2-12 परमाणु के द्रव्यमान के 1/12 /72वें भाग के अनुपात को परमाणु द्रव्यमान इकाई कहते है | किसी तत्व या यौगिक का अणु उस तत्व या यौगिक के सभी गुण धर्म को प्रदर्शित करते हैं एक ही तत्व के परमाणु अथवा भिन्न-भिन्न तत्वों के' परमाणु परस्पर संयोग करके अणु निर्मित करते हैं। आर्गन (Ar) हीलियम (He) इत्यादि जैसे अनेक उत्कृष्ट (गैसों) तत्वों के अणु उसी तत्व के केवल एक परमाणु द्वारा निर्मित होते हैं। अत: ये एक परमाणुक होते हैं क्योंकि उत्कृष्ट गैसें किसी भी तत्व से यहाँ तक की खुद से भी संयोजन नहीं करती है | किसी अणु संरचना में प्रयुक्त होने वाले परमाणुओं की संख्या को उस अणु की परमाणुकता कहते है | जैसे - ऑक्सीजन के अणु (O2) की परमाणुकता 2 है |, फोस्फोरस के अणु (P4) की परमाणुकता 4 है | कुछ तत्व जैसे ऑक्सीजन, हाइड्रोजन और लोरनआद अपने दो परमाणुओं से अणु बनाते हैं | ऐसे तत्व को दूवि--",
+   "term": "Atomic Mass Unit",
+   "text": "One atomic mass unit is defined as the ratio of the average mass of the atoms of an element to 1/12th the mass of one carbon-12 atom. A molecule of an element or compound shows all the properties of that element or compound. Atoms of the same element or of different elements combine together to form molecules. Molecules of many noble gas elements, such as argon (Ar), helium (He), etc., are made up of only one atom of that element. Therefore, they are monoatomic because noble gases do not combine with any element, not even with themselves. The number of atoms constituting a molecule is known as its atomicity. For example, the atomicity of an oxygen molecule (O2) is 2, and the atomicity of a phosphorus molecule (P4) is 4. Some elements like oxygen, hydrogen, and chlorine, etc., form molecules from two of their atoms. Such elements are called di-",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "परमाणुक अणु कहते हैं उदाहरण",
-   "text": "(a) हाइड्रोजन (H2) (b) ऑक्सीजन (O2) | वह अणु जो तीन परमाणुओं से मिलकर बना होता है त्रि-परमाणुक-परमाणुक अणु कहलाता है | जैसे - ओजोन (O3) | किसी तत्व के वें अणु जिसमें चार परमाणु होते हैं चतुर्परमाणुक अणु कहलाता है | जैसे - फोस्फोरस (P4) | किसी तत्व के वें अणु जिसमें परमाणुओं की संख्या चार से अधिक हो बहुपरमाणुक अणु कहलाता है | जैसे - (a) सल्फर (S8) | किसी परमाणु में प्रोट्रॉन तथा इलेक्ट्रान बराबर संख्या में होते हैं | अक्रिय गैस को छोड़कर सभी परमाणुओं का इलेक्ट्रोनिक रचनाएँ अस्थायी होते हैं | परमाणु स्वतंत्र रूप से अस्तित्व में नहीं रह सकते हैं | परमाणु अस्तित्व में बने रहने के लिए इलेक्ट्रॉन्स की साझेदारी करते हैं | आयन विद्युत आवेशित कण होते हैं | आयनों का इलेक्ट्रोनिक रचनाएँ स्थायी होते हैं | आयन स्वतंत्र रूप से अस्तित्व में रह सकते हैं | आयनिक यौंगिकों में पहला तत्व धातु (metal) होता है जो धनायन (cation) बनाता है और दूसरा तत्व अधातु (non-metal) होता है जो ऋणायन (anion) बनाता है | मोल एक प्रकार से बहुत सारे परमाणुओं का ढेर (heap) है | जिसमें'' किसी भी तत्व के परमाणुओं, अणुओं अथवा आयनों की संख्या 6.022 x 1023 होता है | मोल पदार्थ की वह मात्रा है जिसमें कणों की संख्या (परमाणु, आयन, अणु या सूत्र इकाई इत्यादि) कार्बन-2-12 के ठीक 12 g मैं विद्यमान परमाणुओं के बराबर होती है।",
+   "term": "atomic molecules. Examples",
+   "text": "(a) Hydrogen (H2) (b) Oxygen (O2). A molecule made up of three atoms is called a triatomic molecule, such as ozone (O3). Molecules of an element containing four atoms are called tetra-atomic molecules, such as phosphorus (P4). Molecules of an element containing more than four atoms are called polyatomic molecules, such as (a) sulphur (S8). An atom has an equal number of protons and electrons. Except for noble gases, the electronic configurations of all atoms are unstable. Atoms cannot exist independently. Atoms share electrons to remain in existence. Ions are electrically charged particles. Ions have stable electronic configurations. Ions can exist independently. In ionic compounds, the first element is a metal that forms a cation, and the second element is a non-metal that forms an anion. A mole is like a heap of a large number of atoms, in which the number of atoms, molecules, or ions of any element is 6.022 x 1023. A mole is the amount of a substance in which the number of particles (atoms, ions, molecules, or formula units, etc.) is equal to the number of atoms present in exactly 12 g of carbon-12.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "किसी पदार्थ के एक मोल मैं HUN (परमाणु, अणु अथवा आयन) की संख्या निश्चित होती है | जिसका मान 6.022 x 1023 होता है | इसी संख्या को आवोगाद्रौ स्थिरांक या आवोगाद्रो संख्या कहते हैं | किसी तत्व के परमाणुओं के एक मोल का द्रव्यमान को मोलर द्रव्यमान कहते है | परमाणुओं के मोलर द्रव्यमान को ग्राम परमाणु द्रव्यमान भी कहते हैं |"
+   "text": "The number of particles (atoms, molecules, or ions) in one mole of any substance is fixed, having a value of 6.022 x 1023. This number is called the Avogadro constant or Avogadro number. The mass of one mole of atoms of an element is called its molar mass. The molar mass of atoms is also called gram atomic mass."
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. एक अभिक्रिया में 5.3 ग्राम सोडियम कार्बेनेट तथा 6.0 ग्राम एथेनोइक अम्ल अभिकृत होता है | 2.2 ग्राम कार्बन डाइऑक्साइड 8.2 g सोडियम एथेनोएट एवं 0.9 g जल उत्पादन के रूप में प्राप्त होता है| इस अभिक्रिया gar दिखाइए की यह परिक्षण द्रव्यमान संरक्षण के नियम के अनुरूप है | सोडियम कार्बेनेट + एथेनोइक अम्ल -> सोडियम एथेनाएट + कार्बन डाइऑक्साइड +जल"
+   "text": "Q1. In a reaction, 5.3 g of sodium carbonate and 6.0 g of ethanoic acid react. 2.2 g of carbon dioxide, 8.2 g of sodium ethanoate and 0.9 g of water are obtained as products. Show that these observations are in agreement with the law of conservation of mass. Sodium carbonate + ethanoic acid -> sodium ethanoate + carbon dioxide + water"
   },
   {
    "type": "text",
-   "text": "उत्तर- अभिकारकों का द्रव्यमान = सोडियम कार्बेनिट का द्रव्यमान + एथेनोइक अम्ल (विलयन) का द्रव्यमान =5.3 ग्राम +6. ग्राम०>.3=11.3 ग्राम उत्पादों का द्रव्यमान = >सोडियम एथेनोइक का द्रव्यमान = CO2 का दर्व्यमान =जल का द्रव्यमान =8.2 ग्राम +2.2 ग्राम +0.9 ग्राम =11.3 ग्राम"
+   "text": "Answer - Mass of reactants = Mass of sodium carbonate + Mass of ethanoic acid (solution) = 5.3 g + 6.0 g = 11.3 g. Mass of products = Mass of sodium ethanoate + Mass of CO2 + Mass of water = 8.2 g + 2.2 g + 0.9 g = 11.3 g"
   },
   {
    "type": "text",
-   "text": "Q2. हाइड्रोजन एवं ऑक्सीजन द्रव्यमान के अनुसार 1.8 के अनुपाद में संयोग करके जल निर्मित करते है | 3g हाइड्रोजन गैस के साथ पूर्ण रूप से संयोग करने के लिए कितने ऑक्सीजन गैस के द्रव्यमान की आवश्यकता होगी?"
+   "text": "Q2. Hydrogen and oxygen combine in the ratio of 1:8 by mass to form water. What mass of oxygen gas would be required to react completely with 3 g of hydrogen gas?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2H2 + O2 → 2H2O 4g 32g 1:8 1g हाइड्रोजन से सम्पूर्ण अभिक्रिया के लिए ऑक्सीजन की जरुरत = 8g 3g हाइड्रोजन से सम्पूर्ण अभीक्रिया के लिए ऑक्सीजन की"
+   "text": "Answer: 2H2 + O2 → 2H2O 4g 32g 1:8 Oxygen required for complete reaction with 1 g of hydrogen = 8 g; Oxygen required for complete reaction with 3 g of hydrogen"
   },
   {
    "type": "text",
-   "text": "Q3 reed के परमाणु सिद्धांत का कौन-सा HALT द्रव्यमान के संरक्षण के नियम का प्ररिणाम है?"
+   "text": "Q3. Which postulate of Dalton's atomic theory is the result of the law of conservation of mass?"
   },
   {
    "type": "text",
-   "text": "उत्तरः: परमाणुओं के समूह जिन पर नेट आवेश विद्यमान हो उसे बहुपरमाणुक आयन कहते हैं।"
+   "text": "Answer: A group of atoms carrying a net charge is known as a polyatomic ion."
   },
   {
    "type": "text",
-   "text": "उदाहरण: N3- + H44+ = NH4+"
+   "text": "Example: N3- + H44+ = NH4+"
   },
   {
    "type": "text",
-   "text": "Q4. steed के परमाणु सिद्धांत का कौन-सा अभिगुहीत निश्चित अनुपात के नियम की व्याख्या करता है?"
+   "text": "Q4. Which postulate of Dalton's atomic theory can explain the law of definite proportions?"
   },
   {
    "type": "text",
-   "text": "उत्तर:(a) मैग्नीशियम FARES"
+   "text": "Answer: (a) Magnesium chloride"
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: MgCl2"
+   "text": "Chemical formula: MgCl2"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(b) कैल्सियम FARSS"
+    "(b) Calcium chloride"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: CaCl2"
+   "text": "Chemical formula: CaCl2"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(c) काॅपर नाइट्रेट"
+    "(c) Copper nitrate"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: Cu(NO3)2"
+   "text": "Chemical formula: Cu(NO3)2"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(d) ऐलुमिनियम क्लोराइड"
+    "(d) Aluminium chloride"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: AlCl3"
+   "text": "Chemical formula: AlCl3"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(e) कैल्सियम कार्बेनेट"
+    "(e) Calcium carbonate"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: CaCO3"
+   "text": "Chemical formula: CaCO3"
   },
   {
    "type": "text",
-   "text": "Q5. निम्नलिखित यौँगिकों में विद्यमान तत्वों का नाम दीजिएः"
+   "text": "Q5. Give the names of the elements present in the following compounds:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) बुझा हुआ चूना",
-    "(b) हाइड्रोजन ब्रोमाइड",
-    "(c) बेकिंग पाउडर (खाने वाला सोडा)",
-    "(d) पोटैशियम सल्फेट"
+    "(a) Quick lime",
+    "(b) Hydrogen bromide",
+    "(c) Baking powder",
+    "(d) Potassium sulphate"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) बुझा हुआ चूना (CaO) में विद्यमान तत्व कैल्शियम और ऑक्सीजन है |",
-    "(b) हाइड्रोजन ब्रोमाइड (HBr) में विद्यमान तत्व हाइड्रोजन और ब्रोमिन है |",
-    "(c) बेकिंग पाउडर (खाने वाला सोडा) (NaHCO3) में विद्यमान तत्व सोडियम, हाइड्रोजन, कार्बन और ऑक्सीजन हैं |",
-    "(d) पोटैशियम सल्फेट (K2SO4) में विद्यमान तत्व पोटैशियम, Tew और ऑक्सीजन हैं |"
+    "(a) Elements present in quick lime (CaO) are calcium and oxygen.",
+    "(b) Elements present in hydrogen bromide (HBr) are hydrogen and bromine.",
+    "(c) Elements present in baking powder (NaHCO3) are sodium, hydrogen, carbon and oxygen.",
+    "(d) Elements present in potassium sulphate (K2SO4) are potassium, sulphur and oxygen."
    ]
   },
   {
    "type": "text",
-   "text": "Q6. निम्नलिखित पदार्थों के मोलर द्रव्यमान का परिकलन कीजिए:"
+   "text": "Q6. Calculate the molar mass of the following substances:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) एथाइन C2H2",
-    "(b) सल्फर अणु, S8",
-    "(c) फोस्फोरस अणु P4 (फोस्फोरस का परमाणु द्रव्यमान = 31)",
-    "(d) हाइड्रोक्लोरिक अम्ल, HCl",
-    "(e) नाइट्रिक अम्ल, HNO3"
+    "(a) Ethyne, C2H2",
+    "(b) Sulphur molecule, S8",
+    "(c) Phosphorus molecule, P4 (Atomic mass of phosphorus = 31)",
+    "(d) Hydrochloric acid, HCl",
+    "(e) Nitric acid, HNO3"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) एथाइन C2H2 मोलर द्रव्यमान = 2 (कार्बन का परमाणु द्रव्यमान) + 2 (हाइड्रोजन का परमाणु द्रव्यमान) = 2 × 12 + 2 × 1 = 24 + 2 = 26 g",
-    "(b) सल्फर अणु, S8 मोलर द्रव्यमान = 8( सल्फर का परमाणु द्रव्यमान) = 8 × 32 = 256 g",
-    "(c) फोस्फोरस अणु P4 (फोस्फोरस का परमाणु द्रव्यमान = 31) मोलर द्रव्यमान = 4( फोस्फोरस का परमाणु द्रव्यमान) = 4 × 31 = 124 g",
-    "(d) हाइड्रोक्लोरिक अम्ल, HCl मोलर द्रव्यमान = हाइड्रोजन का परमाणु द्रव्यमान + FARIA का परमाणु द्रव्यमान = 1 + 35.5 = 36.5 g",
-    "(e) नाइट्रिक अम्ल, HNO3 मोलर द्रव्यमान = हाइड्रोजन का परमाणु द्रव्यमान + नाइट्रोजन का परमाणु द्रव्यमान + 3( ऑक्सीजन का परमाणु द्रव्यमान) = 1 + 14 + 3 × 16 = 63 g"
+    "(a) Ethyne C2H2 Molar mass = 2 (Atomic mass of carbon) + 2 (Atomic mass of hydrogen) = 2 × 12 + 2 × 1 = 24 + 2 = 26 g",
+    "(b) Sulphur molecule, S8 Molar mass = 8 (Atomic mass of sulphur) = 8 × 32 = 256 g",
+    "(c) Phosphorus molecule P4 (Atomic mass of phosphorus = 31) Molar mass = 4 (Atomic mass of phosphorus) = 4 × 31 = 124 g",
+    "(d) Hydrochloric acid, HCl Molar mass = Atomic mass of hydrogen + Atomic mass of chlorine = 1 + 35.5 = 36.5 g",
+    "(e) Nitric acid, HNO3 Molar mass = Atomic mass of hydrogen + Atomic mass of nitrogen + 3 (Atomic mass of oxygen) = 1 + 14 + 3 × 16 = 63 g"
    ]
   },
   {
    "type": "text",
-   "text": "Q7. निम्न का द्रव्यमान क्या होगाः"
+   "text": "Q7. What is the mass of:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) 1 मोल नाइट्रोजन परमाणु?",
-    "(b) 4 मोल ऐलुमिनियम परमाणु (ऐलुमिनियम का परमाणु द्रव्यमान = 27)?"
+    "(a) 1 mole of nitrogen atoms?",
+    "(b) 4 moles of aluminium atoms (Atomic mass of aluminium = 27)?"
    ]
   },
   {
    "type": "heading",
-   "text": "(c)10 मोल सोडियम सल्फाईट (Na2SO3)?",
+   "text": "(c) 10 moles of sodium sulphite (Na2SO3)?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) 1 मोल नाइट्रोजन परमाणु का द्रव्यमान = N = 14u = 14 g",
-    "(b) 4 मोल ऐलुमिनियम परमाणु का द्रव्यमान = 4 × 27 = 108 g",
-    "(c) 10 मोल सोडियम सल्फाईट का द्रव्यमान = 10(2 × 23 + 32 + 3 × 16 ) = 10 (46 + 32 + 48)"
+    "(a) Mass of 1 mole of nitrogen atoms = N = 14u = 14 g",
+    "(b) Mass of 4 moles of aluminium atoms = 4 × 27 = 108 g",
+    "(c) Mass of 10 moles of sodium sulphite = 10(2 × 23 + 32 + 3 × 16) = 10(46 + 32 + 48)"
    ]
   },
   {
@@ -236,789 +236,789 @@
   },
   {
    "type": "text",
-   "text": "Q8. मोल में परिवर्तित कीजिए:"
+   "text": "Q8. Convert into mole:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) 12 g ऑक्सीजन गैस",
-    "(b) 20 g जल",
-    "(c) 22 g कार्बन डाइऑक्साइड"
+    "(a) 12 g of oxygen gas",
+    "(b) 20 g of water",
+    "(c) 22 g of carbon dioxide"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) ऑक्सीजन अणु O2 का आण्विक द्रव्यमान = 2 × 16 = 32 g"
+    "(a) Molecular mass of oxygen molecule O2 = 2 × 16 = 32 g"
    ]
   },
   {
    "type": "text",
-   "text": "32 g ऑक्सीजन गैस में 1 मोल ∴ 1 g ऑक्सीजन गैस में 1/32 मोल ∴ 12 g ऑक्सीजन गैस में 12/32 = 0.375 मोल"
+   "text": "32 g of oxygen gas contains 1 mole ∴ 1 g of oxygen gas contains 1/32 mole ∴ 12 g of oxygen gas contains 12/32 = 0.375 mole"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(b) जल H2O का आण्विक द्रव्यमान = 2 × 1 + 16 = 18 g"
+    "(b) Molecular mass of water H2O = 2 × 1 + 16 = 18 g"
    ]
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "18 g जल में जल का 1 मोल होता है |",
+   "term": "Therefore,",
+   "text": "18 g of water contains 1 mole of water.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∴ 1 g जल में 1 / 18 मोल ∴ 20 g जल में 20 / 18 = 1.11 मोल"
+   "text": "∴ 1 g of water contains 1 / 18 mole ∴ 20 g of water contains 20 / 18 = 1.11 moles"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(c) कार्बन डाइऑक्साइड (CO2 ) का आण्विक द्रव्यमान = 12 + 2 × 16 = 44 g"
+    "(c) Molecular mass of carbon dioxide (CO2) = 12 + 2 × 16 = 44 g"
    ]
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "44 ITH कार्बन डाइऑक्साइड में 1 मोल होता है |",
+   "term": "Therefore,",
+   "text": "44 g of carbon dioxide contains 1 mole.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "∴ 1 g कार्बन डाइऑक्साइड में 1 / 44 मोल ∴ 22 g कार्बन डाइऑक्साइड में 22/44 = 0.5 मोल"
+   "text": "∴ 1 g of carbon dioxide contains 1 / 44 mole ∴ 22 g of carbon dioxide contains 22/44 = 0.5 mole"
   },
   {
    "type": "text",
-   "text": "Q9. निम्न का द्रव्यमान FIT होगाः"
+   "text": "Q9. What is the mass of:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) 0.2 मोल ऑक्सीजन परमाणु?",
-    "(b) 0.5 मोल जल अणु?"
+    "(a) 0.2 mole of oxygen atoms?",
+    "(b) 0.5 mole of water molecules?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) 1 मोल ऑक्सीजन परमाणु = 16 g ∴ 0.2 मोल ऑक्सीजन परमाणु = 0.2 × 16g = 3.2 g",
-    "(b) 1 मोल जल अणु का द्रव्यमान = 18 g ∴ 0.5 मोल जल अणु का द्रव्यमान = 0.5 × 18g = 9.0 g"
+    "(a) 1 mole of oxygen atoms = 16 g ∴ 0.2 mole of oxygen atoms = 0.2 × 16 g = 3.2 g",
+    "(b) Mass of 1 mole of water molecules = 18 g ∴ Mass of 0.5 mole of water molecules = 0.5 × 18 g = 9.0 g"
    ]
   },
   {
    "type": "text",
-   "text": "Q10.16 g ठोस में सल्फर (S8) के अणुओं की संख्या का परिकलन कीजिए।"
+   "text": "Q10. Calculate the number of molecules of sulphur (S8) present in 16 g of solid sulphur."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "सल्फर (S8) का आण्विक द्रव्यमान = 8 × 32 = 256 g 256 g सल्फर में अणुओं की संख्या = 6.022 × 1023"
+   "text": "Molecular mass of sulphur (S8) = 8 × 32 = 256 g Number of molecules in 256 g of sulphur = 6.022 × 1023"
   },
   {
    "type": "text",
-   "text": "Q11. 0.051 g ऐलुमिनियम ऑक्साइड (Al2O3) में ऐलुमिनियम आयन की संख्या का परिकलन कीजिए।"
+   "text": "Q11. Calculate the number of aluminium ions present in 0.051 g of aluminium oxide (Al2O3)."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "def",
-   "term": "(संकेत",
-   "text": "किसी आयन का द्रव्यमान उतना ही होता है जितना कि उसी तत्व के परमाणु का द्रव्यमान होता है। ऐलुमिनियम का परमाणु द्रव्यमान = 27 u है।)",
+   "term": "(Hint:",
+   "text": "The mass of an ion is the same as that of an atom of the same element. Atomic mass of aluminium = 27 u.)",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "अति-लघुउत्तरीय प्रश्न",
+   "text": "Very Short Answer Questions",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. 0.24 g ऑक्सीजन एवं बोराॅन युक्त यौगिक के नमूने में विश्लेषण द्वारा यह पाया गया कि उसमें 0.096 g बोराॅन एवं 0.144 g ऑक्सीजन है। उस यौगिक के प्रतिशत संघटन का भारात्मक रूप में परिकलन कीजिए।"
+   "text": "Q1. A 0.24 g sample of compound of oxygen and boron was found by analysis to contain 0.096 g of boron and 0.144 g of oxygen. Calculate the percentage composition of the compound by weight."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "ऑक्सीजन एवं बोराॅन युक्त यौगिक के नमूने का द्रव्यमान (m)= 0.24 g नमूने में का बोरान द्रव्यमान = 0.096 g"
+   "text": "Mass of the sample of compound containing oxygen and boron (m) = 0.24 g Mass of boron in the sample = 0.096 g"
   },
   {
    "type": "text",
-   "text": "Q2. 3.0 g कार्बन 8.00 g ऑक्सीजन में जलकर 11.00 g कार्बन डाइऑक्साइड निर्मित करता है। जब 3.00 g कार्बन को 50.00 g ऑक्सीजन में जलाएँगे तो कितने ग्राम कार्बन डाइऑक्साइड का निर्माण होगा? आपका उत्तर रासायनिक संयोजन के किस नियम पर आधारित होगा?"
+   "text": "Q2. When 3.0 g of carbon is burnt in 8.00 g oxygen, 11.00 g of carbon dioxide is produced. What mass of carbon dioxide will be formed when 3.00 g of carbon is burnt in 50.00 g of oxygen? Which law of chemical combination will govern your answer?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब 3.00 g कार्बन को 50.00 g ऑक्सीजन में जलाएँगे तो कार्बन डाइऑक्साइड का निर्माण करने के लिए 8.00 g ऑक्सीजन ही प्रयुक्त करेगा | चाहे उसे कितनी भी मात्रा के ऑक्सीजन में क्यों न जलाया जाये | यह रासायनिक संयोजन के निश्चित अनुपात के नियम पर आधारित है | तत्व यौगिक के ट्रव्यमान के एक निश्चित अनुपात मैं विद्यमान रहते हैं |"
+   "text": "Answer: When 3.00 g of carbon is burnt in 50.00 g of oxygen, only 8.00 g of oxygen will be used to form carbon dioxide, regardless of the amount of oxygen it is burnt in. This is based on the law of constant proportions of chemical combination. Elements are present in a definite proportion by mass in a compound."
   },
   {
    "type": "text",
-   "text": "Q3. बहुपरमाणुक आयन क्या होते हैं? उदारहरण दीजिए।"
+   "text": "Q3. What are polyatomic ions? Give examples."
   },
   {
    "type": "text",
-   "text": "उत्तरः: परमाणुओं के समूह जिन पर नेट आवेश विद्यमान हो उसे बहुपरमाणुक आयन कहते हैं।"
+   "text": "Answer: A group of atoms carrying a net charge is known as a polyatomic ion."
   },
   {
    "type": "text",
-   "text": "उदाहरण: N³⁻ + H₄⁴⁺ = NH₄⁺"
+   "text": "Example: N³⁻ + H₄⁴⁺ = NH₄⁺"
   },
   {
    "type": "text",
-   "text": "Q4. निम्नलिखित के रासायनिक सूत्र लिखिए:"
+   "text": "Q4. Write the chemical formulae of the following:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) मैग्नीशियम FARES",
-    "(b) कैल्सियम FARES",
-    "(c) काॅपर नाइट्रेट",
-    "(d) ऐलमिनियम क्लोराइड",
-    "(e) कैल्सियम कार्बनेट"
+    "(a) Magnesium chloride",
+    "(b) Calcium chloride",
+    "(c) Copper nitrate",
+    "(d) Aluminium chloride",
+    "(e) Calcium carbonate"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) मैग्नीशियम क्लोराइड"
+    "(a) Magnesium chloride"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: MgCl2"
+   "text": "Chemical formula: MgCl2"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(b) कैल्सियम FARSS"
+    "(b) Calcium chloride"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: CaCl2"
+   "text": "Chemical formula: CaCl2"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(c) काॅपर नाइट्रेट"
+    "(c) Copper nitrate"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: Cu(NO3)2"
+   "text": "Chemical formula: Cu(NO3)2"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(d) ऐलुमिनियम क्लोराइड"
+    "(d) Aluminium chloride"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: AlCl3"
+   "text": "Chemical formula: AlCl3"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(e) कैल्सियम कार्बेनेट"
+    "(e) Calcium carbonate"
    ]
   },
   {
    "type": "text",
-   "text": "रासायनिक सूत्र: CaCO3"
+   "text": "Chemical formula: CaCO3"
   },
   {
    "type": "text",
-   "text": "Q5. निम्नलिखित यौँगिकों में विद्यमान तत्वों का नाम दीजिएः"
+   "text": "Q5. Give the names of the elements present in the following compounds:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) बुझा हुआ चूना",
-    "(b) हाइड्रोजन ब्रोमाइड",
-    "(c) बेकिंग पाउडर (खाने वाला सोडा)",
-    "(d) पोटैशियम सल्फेट"
+    "(a) Quick lime",
+    "(b) Hydrogen bromide",
+    "(c) Baking powder",
+    "(d) Potassium sulphate"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(a) बुझा हुआ चूना (CaO) में विद्यमान तत्व कैल्शियम और ऑक्सीजन है |",
-    "(b) हाइड्रोजन ब्रोमाइड (HBr) मैं विद्यमान तत्व हाइड्रोजन और ब्रोमिन है |",
-    "(c) बेकिंग पाउडर (खाने वाला सोडा) (NaHCO3) में विद्यमान तत्व सोडियम, हाइड्रोजन, कार्बन और ऑक्सीजन हैं |",
-    "(d) पोटैशियम सल्फेट (K2SO4) में विद्यमान तत्व पोटैशियम, Few और ऑक्सीजन हैं |"
+    "(a) Elements present in quick lime (CaO) are calcium and oxygen.",
+    "(b) Elements present in hydrogen bromide (HBr) are hydrogen and bromine.",
+    "(c) Elements present in baking powder (NaHCO3) are sodium, hydrogen, carbon and oxygen.",
+    "(d) Elements present in potassium sulphate (K2SO4) are potassium, sulphur and oxygen."
    ]
   },
   {
    "type": "text",
-   "text": "Q6. निम्नलिखित पदार्थों के मोलर द्रव्यमान का परिकलन कीजिए:"
+   "text": "Q6. Calculate the molar mass of the following substances:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) एथाइन C2H2",
-    "(b) सल्फर अणु, S8",
-    "(c) फोस्फोरस अणु P4 (फोस्फोरस का परमाणु द्रव्यमान = 31)",
-    "(d) हाइड्रोक्लोरिक अम्ल, HCl",
-    "(e) नाइट्रिक अम्ल, HNO3"
+    "(a) Ethyne, C2H2",
+    "(b) Sulphur molecule, S8",
+    "(c) Phosphorus molecule, P4 (Atomic mass of phosphorus = 31)",
+    "(d) Hydrochloric acid, HCl",
+    "(e) Nitric acid, HNO3"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) एथाइन C₂H₂ मोलर द्रव्यमान = 2 (कार्बन का परमाणु द्रव्यमान) + 2 (हाइड्रोजन का परमाणु द्रव्यमान) = 2 × 12 + 2 × 1 = 24 + 2 = 26 g",
-    "(b) Hew अणु, S8 मोलर द्रव्यमान = 8( सल्फर का परमाणु द्रव्यमान) = 8 × 32 = 256 g",
-    "(c) फोस्फोरस अणु P4 (फोस्फोरस का परमाणु द्रव्यमान = 31) मोलर द्रव्यमान = 4( फोस्फोरस का परमाणु द्रव्यमान) = 4 × 31 = 124 g",
-    "(d) हाइड्रोक्लोरिक अम्ल, HCl मोलर द्रव्यमान = हाइड्रोजन का परमाणु द्रव्यमान + FARIA का परमाणु द्रव्यमान = 1 + 35.5 = 36.5 g",
-    "(e) नाइट्रिक अम्ल, HNO3 मोलर द्रव्यमान = हाइड्रोजन का परमाणु द्रव्यमान + नाइट्रोजन का परमाणु द्रव्यमान + 3( ऑक्सीजन का परमाणु द्रव्यमान) = 1 + 14 + 3 × 16 = 63 g"
+    "(a) Ethyne C₂H₂ Molar mass = 2 (Atomic mass of carbon) + 2 (Atomic mass of hydrogen) = 2 × 12 + 2 × 1 = 24 + 2 = 26 g",
+    "(b) Sulphur molecule, S8 Molar mass = 8 (Atomic mass of sulphur) = 8 × 32 = 256 g",
+    "(c) Phosphorus molecule P4 (Atomic mass of phosphorus = 31) Molar mass = 4 (Atomic mass of phosphorus) = 4 × 31 = 124 g",
+    "(d) Hydrochloric acid, HCl Molar mass = Atomic mass of hydrogen + Atomic mass of chlorine = 1 + 35.5 = 36.5 g",
+    "(e) Nitric acid, HNO3 Molar mass = Atomic mass of hydrogen + Atomic mass of nitrogen + 3 (Atomic mass of oxygen) = 1 + 14 + 3 × 16 = 63 g"
    ]
   },
   {
    "type": "text",
-   "text": "Q7. निम्न का द्रव्यमान क्या होगाः"
+   "text": "Q7. What is the mass of:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) 1 मोल नाइट्रोजन परमाणु?",
-    "(b) 4 मोल ऐलुमिनियम परमाणु (ऐलुमिनियम का परमाणु द्रव्यमान = 27)?"
+    "(a) 1 mole of nitrogen atoms?",
+    "(b) 4 moles of aluminium atoms (Atomic mass of aluminium = 27)?"
    ]
   },
   {
    "type": "heading",
-   "text": "(c)10 मोल सोडियम सल्फाईट (Na2SO3)?",
+   "text": "(c) 10 moles of sodium sulphite (Na2SO3)?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) 1 मोल नाइट्रोजन परमाणु का द्रव्यमान = N = 14u = 14 g",
-    "(b) 4 मोल ऐलुमिनियम परमाणु का द्रव्यमान = 4 × 27 = 108 g",
-    "(c) 10 मोल सोडियम सल्फाईट का द्रव्यमान = 10(2 × 23 + 32 + 3 × 16 ) = 10 (46 + 32 + 48) = 10 × 126 = 1260 g"
+    "(a) Mass of 1 mole of nitrogen atoms = N = 14u = 14 g",
+    "(b) Mass of 4 moles of aluminium atoms = 4 × 27 = 108 g",
+    "(c) Mass of 10 moles of sodium sulphite = 10(2 × 23 + 32 + 3 × 16) = 10(46 + 32 + 48) = 10 × 126 = 1260 g"
    ]
   },
   {
    "type": "text",
-   "text": "Q8. मोल में परिवर्तित कीजिए:"
+   "text": "Q8. Convert into mole:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(a) 12 g ऑक्सीजन गैस",
-    "(b) 20 g जल",
-    "(c) 22 g कार्बन डाइऑक्साइड"
+    "(a) 12 g of oxygen gas",
+    "(b) 20 g of water",
+    "(c) 22 g of carbon dioxide"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) ऑक्सीजन अणु O2 का आण्विक द्रव्यमान = 2 × 16 = 32 g"
+    "(a) Molecular mass of oxygen molecule O2 = 2 × 16 = 32 g"
    ]
   },
   {
    "type": "text",
-   "text": "32 g ऑक्सीजन गैस मैं 1 मोल ∴ 1 g ऑक्सीजन गैस में 1/32 मोल ∴ 12 g ऑक्सीजन गैस में 12/32 = 0.375 मोल"
+   "text": "32 g of oxygen gas contains 1 mole ∴ 1 g of oxygen gas contains 1/32 mole ∴ 12 g of oxygen gas contains 12/32 = 0.375 mole"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(b) जल H2O का आण्विक द्रव्यमान = 2 × 1 + 16 = 18 g"
+    "(b) Molecular mass of water H2O = 2 × 1 + 16 = 18 g"
    ]
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "18 g जल में जल का 1 मोल होता है |",
+   "term": "Therefore,",
+   "text": "18 g of water contains 1 mole of water.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "∴ 1 g जल में 1 / 18 मोल ∴ 20 g जल में 20 / 18 = 1.11 मोल"
+   "text": "∴ 1 g of water contains 1 / 18 mole ∴ 20 g of water contains 20 / 18 = 1.11 moles"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(c) कार्बन डाइऑक्साइड (CO2 ) का आण्विक द्रव्यमान = 12 + 2 × 16 = 44 g"
+    "(c) Molecular mass of carbon dioxide (CO2) = 12 + 2 × 16 = 44 g"
    ]
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "44 ITH कार्बन डाइऑक्साइड में 1 मोल होता है |",
+   "term": "Therefore,",
+   "text": "44 g of carbon dioxide contains 1 mole.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∴ 1 g कार्बन डाइऑक्साइड में 1 / 44 मोल ∴ 22 g कार्बन डाइऑक्साइड में 22/44 = 0.5 मोल"
+   "text": "∴ 1 g of carbon dioxide contains 1 / 44 mole ∴ 22 g of carbon dioxide contains 22/44 = 0.5 mole"
   },
   {
    "type": "text",
-   "text": "Q9. निम्न का द्रव्यमान FIT होगाः"
+   "text": "Q9. What is the mass of:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(a) 0.2 मोल ऑक्सीजन परमाणु?",
-    "(b) 0.5 मोल जल अणु?"
+    "(a) 0.2 mole of oxygen atoms?",
+    "(b) 0.5 mole of water molecules?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(a) 1 मोल ऑक्सीजन परमाणु = 16 g ∴ 0.2 मोल ऑक्सीजन परमाणु = 0.2 × 16g = 3.2 g",
-    "(b) 1 मोल जल अणु का द्रव्यमान = 18 g ∴ 0.5 मोल जल अणु का द्रव्यमान = 0.5 × 18g = 9.0 g"
+    "(a) 1 mole of oxygen atoms = 16 g ∴ 0.2 mole of oxygen atoms = 0.2 × 16 g = 3.2 g",
+    "(b) Mass of 1 mole of water molecules = 18 g ∴ Mass of 0.5 mole of water molecules = 0.5 × 18 g = 9.0 g"
    ]
   },
   {
    "type": "text",
-   "text": "Q10.16 g ठोस में सल्फर (S8) के अणुओं की संख्या का परिकलन कीजिए।"
+   "text": "Q10. Calculate the number of molecules of sulphur (S8) present in 16 g of solid sulphur."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "सल्फर (S8) का आण्विक द्रव्यमान = 8 × 32 = 256 g 256 g सल्फर मैं अणुओं की संख्या = 6.022 × 10²³"
+   "text": "Molecular mass of sulphur (S8) = 8 × 32 = 256 g Number of molecules in 256 g of sulphur = 6.022 × 10²³"
   },
   {
    "type": "text",
-   "text": "Q11. 0.051 g ऐलुमिनियम ऑक्साइड (Al2O3) में ऐलुमिनियम आयन की संख्या का परिकलन कीजिए।"
+   "text": "Q11. Calculate the number of aluminium ions present in 0.051 g of aluminium oxide (Al2O3)."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "def",
-   "term": "(संकेत",
-   "text": "किसी आयन का द्रव्यमान उतना ही होता है जितना कि उसी तत्व के परमाणु का द्रव्यमान होता है। ऐलुमिनियम का परमाणु द्रव्यमान = 27 u है।)",
+   "term": "(Hint:",
+   "text": "The mass of an ion is the same as that of an atom of the same element. Atomic mass of aluminium = 27 u.)",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "अति-लघुउत्तरीय प्रश्न",
+   "text": "Very Short Answer Questions",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "Q1. अमोनिया में हाइड्रोजन के कितने परमाणु होते है?",
+   "text": "Q1. How many atoms of hydrogen are present in ammonia?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "ऊतर: 4"
+   "text": "Answer: 4"
   },
   {
    "type": "text",
-   "text": "Q2. steed ने अपनी जीविका किस रूप में शुरू की?"
+   "text": "Q2. In what role did Dalton begin his career?"
   },
   {
    "type": "text",
-   "text": "उत्तर: शिक्षक के रूप में"
+   "text": "Answer: As a teacher"
   },
   {
    "type": "text",
-   "text": "Q3. परमाणुओं का वह पुंज जो आयन की तरह व्यवहार करता है क्या कहलाता है?"
+   "text": "Q3. What is a cluster of atoms that acts like an ion called?"
   },
   {
    "type": "text",
-   "text": "उत्तर: बहुपरमाणुक आयन |"
+   "text": "Answer: Polyatomic ion."
   },
   {
    "type": "heading",
-   "text": "Q4. एक अधातु का नाम जिसकी संयोजकता 1 होती है?",
+   "text": "Q4. Name a non-metal whose valency is 1.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: हाइड्रोजन, FRI |"
+   "text": "Answer: Hydrogen, chlorine."
   },
   {
    "type": "heading",
-   "text": "Q5. एक नैनो मीटर कितने मीटर के बराबर होता है?",
+   "text": "Q5. One nanometre is equal to how many metres?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: 10⁻⁹m"
+   "text": "Answer: 10⁻⁹ m"
   },
   {
    "type": "text",
-   "text": "Q6. कार्बन के किस समस्थानिक को परमाणु द्रव्यमान ईकाई का मात्रक बनाया गया है |"
+   "text": "Q6. Which isotope of carbon has been chosen as the standard unit for atomic mass unit?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कार्बन-2-12"
+   "text": "Answer: Carbon-12"
   },
   {
    "type": "text",
-   "text": "Q7. हाइड्रोजन के अणु की परमाणुकता क्या है?"
+   "text": "Q7. What is the atomicity of a hydrogen molecule?"
   },
   {
    "type": "text",
-   "text": "उत्तर: दूवि-परमाणुक-परमाणुक |"
+   "text": "Answer: Diatomic."
   },
   {
    "type": "text",
-   "text": "Q8. कार्बन का एक परमाणु अभिक्रिया के दौरान Feller के कितने परमाणुओं से बंध (अणु) बनयेगा |"
+   "text": "Q8. With how many atoms of chlorine will one atom of carbon form a bond (molecule) during a reaction?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 4"
+   "text": "Answer: 4"
   },
   {
    "type": "text",
-   "text": "Q9. 18 ग्राम जल में कितना मोल होगा?"
+   "text": "Q9. How many moles will be there in 18 grams of water?"
   },
   {
    "type": "text",
-   "text": "ऊतर: 1 मोल|"
+   "text": "Answer: 1 mole."
   },
   {
    "type": "text",
-   "text": "Q10. एक अधातु जिसका एटॉमिक न० 7 है |"
+   "text": "Q10. A non-metal whose atomic number is 7."
   },
   {
    "type": "text",
-   "text": "उत्तर: नाइट्रोजन |"
+   "text": "Answer: Nitrogen."
   },
   {
    "type": "text",
-   "text": "Q11. Anion (ऋणायन) जो 2- इलेानहोड करता है |"
+   "text": "Q11. An anion that holds a 2- charge."
   },
   {
    "type": "text",
-   "text": "उत्तर: ऑक्साइड (O²⁻)"
+   "text": "Answer: Oxide (O²⁻)"
   },
   {
    "type": "text",
-   "text": "Q12. स्थिर अनुपात का नियम देने वाले वैज्ञानिक का नाम –"
+   "text": "Q12. Name of the scientist who gave the law of constant proportions –"
   },
   {
    "type": "text",
-   "text": "उत्तर: जे. एल. प्राउस्ट |"
+   "text": "Answer: J. L. Proust."
   },
   {
    "type": "heading",
-   "text": "Q13. AMU का पूरा नाम –",
+   "text": "Q13. Full form of AMU –",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर: एटॉमिक मास यूनिट (atomic mass unit)"
+   "text": "Answer: Atomic mass unit"
   },
   {
    "type": "text",
-   "text": "Q14. हाइड्रोजन को अपना अष्टक पूरा करने के लिए कुल कितने इलेक्ट्रान होने चाहिए?"
+   "text": "Q14. How many electrons in total should hydrogen have to complete its outermost shell?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2"
+   "text": "Answer: 2"
   },
   {
    "type": "text",
-   "text": "Q15. उस वैज्ञानिक का नाम जिन्होंने परमाणु सिद्धांत दिया |"
+   "text": "Q15. Name the scientist who gave the atomic theory."
   },
   {
    "type": "text",
-   "text": "उत्तर: डाल्टन |"
+   "text": "Answer: Dalton."
   },
   {
    "type": "heading",
-   "text": "Q16. IUPAC क्या काम करता है?",
+   "text": "Q16. What does IUPAC do?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर: तत्वों के नाम एवं प्रतिक चिन्ह प्रदान करता है |"
+   "text": "Answer: It approves the names and symbols of elements."
   },
   {
    "type": "heading",
-   "text": "Q17. परमाणु त्रिज्या मापने की इकाई को क्या कहते है?",
+   "text": "Q17. What is the unit for measuring atomic radius called?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: नैनोमीटर (nm) |"
+   "text": "Answer: Nanometre (nm)."
   },
   {
    "type": "text",
-   "text": "Q18. डाल्टन के परमाणु सिद्धांत के अनुसार परमाणु की परिभाषा लिखिए।"
+   "text": "Q18. Write the definition of an atom according to Dalton's atomic theory."
   },
   {
    "type": "text",
-   "text": "उत्तर: सभी द्रव्य चाहे तत्व, यौगिक या मिश्रण हो सूक्ष्म कणों से बने होते है जिन्हे परमाणु कहते है।"
+   "text": "Answer: All matter, whether an element, a compound, or a mixture, is composed of small particles called atoms."
   },
   {
    "type": "heading",
-   "text": "Q19. आयन क्या है? यह कितने प्रकार का होता है?",
+   "text": "Q19. What is an ion? How many types does it have?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: अणु या परमाणु के आवेशित कण को आयन कहते है। यह दो प्रकार का होता है।"
+   "text": "Answer: A charged particle of a molecule or an atom is called an ion. It is of two types."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) धनायन (ii) ऋणायन"
+    "(i) Cation (ii) Anion"
    ]
   },
   {
    "type": "text",
-   "text": "Q20. आणविक द्रव्यमान से आप FAT समझते है?"
+   "text": "Q20. What do you understand by molecular mass?"
   },
   {
    "type": "text",
-   "text": "उत्तर - किसी पदार्थ का आण्विक द्रव्यमान उसके सभी संघटक परमाणुओं के द्रव्यमान का योग होता है। इस प्रकार यह अणु का वह सापेक्ष द्रव्यमान है जिसे परमाणु द्रव्यमान इकाई द्वारा व्यक्त किया जाता है।"
+   "text": "Answer - The molecular mass of a substance is the sum of the atomic masses of all the constituent atoms in a molecule. It is therefore the relative mass of a molecule expressed in atomic mass units."
   },
   {
    "type": "heading",
-   "text": "अति-लघुउत्तरीय प्रश्न",
+   "text": "Very Short Answer Questions",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "Q1. अमोनिया में हाइड्रोजन के कितने परमाणु होते है?",
+   "text": "Q1. How many atoms of hydrogen are present in ammonia?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ऊतर: 4"
+   "text": "Answer: 4"
   },
   {
    "type": "text",
-   "text": "Q2. steed ने अपनी जीविका किस रूप में शुरू की?"
+   "text": "Q2. In what role did Dalton begin his career?"
   },
   {
    "type": "text",
-   "text": "उत्तर: शिक्षक के रूप में"
+   "text": "Answer: As a teacher"
   },
   {
    "type": "text",
-   "text": "Q3. परमाणुओं का वह पुंज जो आयन की तरह व्यवहार करता है FIT कहलाता है?"
+   "text": "Q3. What is a cluster of atoms that acts like an ion called?"
   },
   {
    "type": "text",
-   "text": "उत्तर: बहुपरमाणुक आयन |"
+   "text": "Answer: Polyatomic ion."
   },
   {
    "type": "heading",
-   "text": "Q4. एक अधातु का नाम जिसकी संयोजकता 1 होती है?",
+   "text": "Q4. Name a non-metal whose valency is 1.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर: हाइड्रोजन, FRI |"
+   "text": "Answer: Hydrogen, chlorine."
   },
   {
    "type": "heading",
-   "text": "Q5. एक नैनो मीटर कितने मीटर के बराबर होता है?",
+   "text": "Q5. One nanometre is equal to how many metres?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: 10⁻⁹m"
+   "text": "Answer: 10⁻⁹ m"
   },
   {
    "type": "text",
-   "text": "Q6. कार्बन के किस समस्थानिक को परमाणु द्रव्यमान ईकाई का मात्रक बनाया गया है |"
+   "text": "Q6. Which isotope of carbon has been chosen as the standard unit for atomic mass unit?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कार्बन-2-12"
+   "text": "Answer: Carbon-12"
   },
   {
    "type": "text",
-   "text": "Q7. हाइड्रोजन के अणु की परमाणुकता क्या है?"
+   "text": "Q7. What is the atomicity of a hydrogen molecule?"
   },
   {
    "type": "text",
-   "text": "उत्तर: दूवि-परमाणुक-परमाणुक |"
+   "text": "Answer: Diatomic."
   },
   {
    "type": "text",
-   "text": "Q8. कार्बन का एक परमाणु अभिक्रिया के दौरान Feller के कितने परमाणुओं से बंध (अणु) बनयेगा |"
+   "text": "Q8. With how many atoms of chlorine will one atom of carbon form a bond (molecule) during a reaction?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 4"
+   "text": "Answer: 4"
   },
   {
    "type": "text",
-   "text": "Q9. 18 ग्राम जल में कितना मोल होगा?"
+   "text": "Q9. How many moles will be there in 18 grams of water?"
   },
   {
    "type": "text",
-   "text": "ऊतर: 1 मोल|"
+   "text": "Answer: 1 mole."
   },
   {
    "type": "text",
-   "text": "Q10. एक अधातु जिसका एटॉमिक न० 7 है |"
+   "text": "Q10. A non-metal whose atomic number is 7."
   },
   {
    "type": "text",
-   "text": "उत्तर: नाइट्रोजन |"
+   "text": "Answer: Nitrogen."
   },
   {
    "type": "text",
-   "text": "Q11. Anion (ऋणायन) जो 2- इलेानहोड करता है |"
+   "text": "Q11. An anion that holds a 2- charge."
   },
   {
    "type": "text",
-   "text": "उत्तर: ऑक्साइड (O²⁻)"
+   "text": "Answer: Oxide (O²⁻)"
   },
   {
    "type": "text",
-   "text": "Q12. स्थिर अनुपात का नियम देने वाले वैज्ञानिक का नाम –"
+   "text": "Q12. Name of the scientist who gave the law of constant proportions –"
   },
   {
    "type": "text",
-   "text": "उत्तर: जे. एल. प्राउस्ट |"
+   "text": "Answer: J. L. Proust."
   },
   {
    "type": "heading",
-   "text": "Q13. AMU का पूरा नाम –",
+   "text": "Q13. Full form of AMU –",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: एटॉमिक मास यूनिट (atomic mass unit)"
+   "text": "Answer: Atomic mass unit"
   },
   {
    "type": "text",
-   "text": "Q14. हाइड्रोजन को अपना अष्टक पूरा करने के लिए कुल कितने इलेक्ट्रान होने चाहिए?"
+   "text": "Q14. How many electrons in total should hydrogen have to complete its outermost shell?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 2"
+   "text": "Answer: 2"
   },
   {
    "type": "text",
-   "text": "Q15. उस वैज्ञानिक का नाम जिन्होंने परमाणु सिद्धांत दिया |"
+   "text": "Q15. Name the scientist who gave the atomic theory."
   },
   {
    "type": "text",
-   "text": "उत्तर: डाल्टन |"
+   "text": "Answer: Dalton."
   },
   {
    "type": "heading",
-   "text": "Q16. IUPAC क्या काम करता है?",
+   "text": "Q16. What does IUPAC do?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: तत्वों के नाम एवं प्रतिक चिन्ह प्रदान करता है |"
+   "text": "Answer: It approves the names and symbols of elements."
   },
   {
    "type": "heading",
-   "text": "Q17. परमाणु त्रिज्या मापने की इकाई को क्या कहते है?",
+   "text": "Q17. What is the unit for measuring atomic radius called?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर: नैनोमीटर (nm) |"
+   "text": "Answer: Nanometre (nm)."
   },
   {
    "type": "text",
-   "text": "Q18. डाल्टन के परमाणु सिद्धांत के अनुसार परमाणु की परिभाषा लिखिए।"
+   "text": "Q18. Write the definition of an atom according to Dalton's atomic theory."
   },
   {
    "type": "text",
-   "text": "उत्तर: सभी द्रव्य चाहे तत्व, यौगिक या मिश्रण हो सूक्ष्म कणों से बने होते है जिन्हे परमाणु कहते है।"
+   "text": "Answer: All matter, whether an element, a compound, or a mixture, is composed of small particles called atoms."
   },
   {
    "type": "heading",
-   "text": "Q19. आयन क्या है? यह कितने प्रकार का होता है?",
+   "text": "Q19. What is an ion? How many types does it have?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर: अणु या परमाणु के आवेशित कण को आयन कहते है। यह दो प्रकार का होता है।"
+   "text": "Answer: A charged particle of a molecule or an atom is called an ion. It is of two types."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) धनायन (ii) ऋणायन"
+    "(i) Cation (ii) Anion"
    ]
   },
   {
    "type": "text",
-   "text": "Q20. आणविक द्रव्यमान से आप FAT समझते है?"
+   "text": "Q20. What do you understand by molecular mass?"
   },
   {
    "type": "text",
-   "text": "उत्तर - किसी पदार्थ का आण्विक द्रव्यमान उसके सभी संघटक परमाणुओं के द्रव्यमान का योग होता है। इस प्रकार यह अणु का वह सापेक्ष द्रव्यमान है जिसे परमाणु द्रव्यमान इकाई द्वारा व्यक्त किया जाता है।"
+   "text": "Answer - The molecular mass of a substance is the sum of the atomic masses of all the constituent atoms in a molecule. It is therefore the relative mass of a molecule expressed in atomic mass units."
   },
   {
    "type": "icons",
@@ -1026,19 +1026,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_3",
-     "label": "(c)10 मोल"
+     "label": "(c) 10 moles"
     },
     {
      "icon": "ic_4",
-     "label": "अति-लघुउत्तरीय"
+     "label": "Very Short Answer"
     }
    ]
   }

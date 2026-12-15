@@ -1,86 +1,86 @@
 {
- "title": "पाठ - 7 हमारे आस पास के बाजार",
- "subtitle": "SAMAJIK EVAM RAJNITI · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 7 Markets Around Us",
+ "subtitle": "SOCIAL AND POLITICAL LIFE II (CIVICS) · GRADE 7 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "साप्ताहिक बाजार के लाभ",
+   "text": "Advantages of a Weekly Market",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "वस्तुएं कम दाम पर उपलब्ध हो जाती है",
-    "सभी प्रकार की वस्तुएं एक स्थान पर प्राप्त हो जाती है जैसे सब्जी कपड़े बर्तन इत्यादि",
-    "वस्तुएं के अधिक विकल्प"
+    "Goods are available at cheaper rates.",
+    "All kinds of goods are available at one place, such as vegetables, clothes, utensils, etc.",
+    "More choices of goods."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 7 हमारे आस पास के बाजार",
+   "caption": "Chapter - 7 Markets Around Us",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "मोहल्ले की दुकानें",
+   "text": "Shops in the Neighbourhood",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "इस प्रकार की दुकानें स्थाई होती हैं तथा हर मोहल्ले में उपलब्ध होती है हम यहां से सामान किसी भी दिन खरीद सकते हैं इन दुकानों के उदाहरण है । दूध की डेरी की दुकान तेल मसाले की दुकान स्टेशनरी की दुकान मोहल्ले की दुकान के पास सड़क किनारे फुटपाथ पर सब्जियों के कुछ छोटे दुकानदार फल विक्रेता और कुछ गाड़ी मैकेनिक आदि भी होते हैं ।"
+   "text": "These shops are permanent and are available in every neighbourhood. We can buy goods from here on any day. Examples of these shops are dairy shops selling milk, shops selling oil and spices, and stationery shops. Near neighbourhood shops, on the roadside pavement, there are also some small vegetable vendors, fruit sellers, and a few vehicle mechanics, etc."
   },
   {
    "type": "heading",
-   "text": "मोहल्ले की दुकान के लाभ",
+   "text": "Advantages of Neighbourhood Shops",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "स्थाई होती है जिस कारण हम किसी भी दिन सामान खरीद सकते हैं",
-    "इन दुकानों से हम आसानी से उधार ले सकते हैं"
+    "They are permanent, because of which we can buy goods on any day.",
+    "We can easily get goods on credit from these shops."
    ]
   },
   {
    "type": "heading",
-   "text": "शॉपिंग काम्प्लेक्स और मॉल",
+   "text": "Shopping Complexes and Malls",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "शहरों में कुछ अन्य प्रकार के बाजार भी होते हैं, जहां एक साथ कई तरह की दुकानें होती है इन्हें लोग शॉपिंग कंपलेक्स के नाम से जानते हैं । अब कुछ शहरी इलाकों में आपको बहुमंजिला वातानुकूलित दुकाने भी देखने को मिलेंगी जिनकी अलग-अलग मंजिलों पर अलग-अलग तरह की वस्तुएं मिलती है । इन्हें मॉल कहा जाता है ।"
+   "text": "In urban areas, there are other kinds of markets where there are many shops together, popularly known as shopping complexes. Now, in some urban areas, you also find large multi-storeyed air-conditioned buildings with shops on different floors selling different kinds of goods, known as malls."
   },
   {
    "type": "text",
-   "text": "इस प्रकार की दुकानों में महंगा सामान तथा ब्रांडेड उत्पाद मिलते हैं जिन्हें बहुत कम लोग ही खरीद पाते हैं ।"
+   "text": "In these kinds of shops, expensive goods and branded products are sold, which very few people can afford to buy."
   },
   {
    "type": "heading",
-   "text": "बाजार की श्रंखला",
+   "text": "Chain of Markets",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "वे लोग जो वस्तु के उत्पादन और वस्तु के उपभोक्ता के बीच में होते हैं उन्हें व्यापारी कहा जाता है । पहले थोक व्यापारी बड़ी मात्रा में सामान खरीद लेते हैं । इन्हें वह दूसरे व्यापारी को बेचते हैं । यहां खरीदने वाले बेचने वाले दोनों प्रकार के व्यापारी होते हैं । व्यापारियों की लंबी श्रृंखला का वह अंतिम व्यापारी जो वस्तु उपभोक्ता को भेजता है खुदरा या फुटकर व्यापारी कहलाता है । हर शहर में थोक बाजार का एक क्षेत्र होता है । यहां वस्तुएं पहले पहुंचती है और यहां से अन्य व्यापारियों तक पहुंचती है ।"
+   "text": "The people in between the producer and the final consumer are the traders. The wholesale trader first buys goods in large quantities and then sells them to other traders. In these markets, buying and selling takes place between traders. The trader who finally sells this to the consumer is the retailer. Every city has an area for wholesale markets; this is where goods first reach and are then supplied to other traders."
   },
   {
    "type": "heading",
-   "text": "बाजार और समानता",
+   "text": "Markets and Equality",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "जिस प्रकार से एक छोटा दुकानदार कम लाभ अर्जित करता है । वहीं दूसरी ओर मॉल का व्यापारी अधिक लाभ अर्जित करता है । उसी प्रकार से उपभोक्ता भी अपनी आर्थिक स्थिति के आधार पर सबसे सस्ती वस्तुएं तथा ब्रांडेड वस्तुएं खरीदते हैं । यह हमारी आर्थिक स्थिति पर निर्भर करता है कि हम किस प्रकार के बाजार से सामान खरीदते हैं ।"
+   "text": "Just as a small shopkeeper earns little profit, on the other hand, a trader in a mall earns much higher profit. Similarly, consumers also buy the cheapest goods or branded products based on their financial condition. It depends on our economic situation which kind of market we buy goods from."
   },
   {
    "type": "def",
-   "term": "बाजार की श्रंखला",
-   "text": "यह चारों की एक संख्या है जो परस्पर एक दूसरे से कड़ियों से तरह जुड़ी होती है । क्योंकि उत्पाद एक बाजार से होते हुए दूसरे बाजार में पहुंचता है ।",
+   "term": "Chain of Markets",
+   "text": "This is a series of markets that are connected like links in a chain because products pass from one market to another.",
    "color": "purple"
   },
   {
@@ -89,19 +89,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "साप्ताहिक बाजार "
+     "label": "Weekly Market"
     },
     {
      "icon": "ic_2",
-     "label": "मोहल्ले की दुकान"
+     "label": "Neighbourhood Shop"
     },
     {
      "icon": "ic_3",
-     "label": "मोहल्ले की दुकान"
+     "label": "Neighbourhood Shop"
     },
     {
      "icon": "ic_4",
-     "label": "शॉपिंग काम्प्लेक"
+     "label": "Shopping Complex"
     }
    ]
   }

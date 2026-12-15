@@ -1,39 +1,39 @@
 {
- "title": "पाठ-8 पवन, तूफ़ान और चक्रवात",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-8 Winds, Storms and Cyclones",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "वायु दाब:-पृथ्वी की सतह पर वायु के भार द्वारा लगाया गया दाब, वायु दाब कहलाता है। हमारे आस- पास की वायु दाब डालती है।",
-    "पवन:- उच्च दाब क्षेत्र से निम्न दाब क्षेत्र की ओर वायु की गति को ‘ पवन ‘ कहते हैं। पवन सदैव अधिक वायु दाब वाले क्षेत्र से कम वायु दाब वाले क्षेत्र की ओर गति करती है। गतिशील वायु पवन कहलाती है।",
-    "पवन का वेग बढ़ने से वायु दाब वास्तव में कम हो जाता है। गर्म किए जाने पर वायु का प्रसार होता है। गर्म वायु, ठंडी वायु की अपेक्षा हल्की होती है।",
-    "पवन धाराएँ:- पृथ्वी के वायुमंडल में पवन धाराएँ उत्पन्न होती है। पृथ्वी के आसमान रूप से गर्म होने के कारण उत्पन्न होती है।"
+    "Air Pressure: The pressure exerted by the weight of air on the Earth's surface is called air pressure. The air around us exerts pressure.",
+    "Wind: The movement of air from a high-pressure region to a low-pressure region is called 'wind'. Wind always moves from a region of high air pressure to a region of low air pressure. Moving air is called wind.",
+    "Increased wind speed reduces air pressure. Air expands on heating. Warm air is lighter than cold air.",
+    "Wind Currents: Wind currents are generated in the Earth's atmosphere due to uneven heating of the Earth."
    ]
   },
   {
    "type": "text",
-   "text": "भूमध्यरेखीय और ध्रुवीय क्षेत्रों का आसमान रूप से गर्म होना। थल और जल का आसमान रूप से गर्म होना। गर्म मानसून हवाएँ अपने साथ जलवाष्प लाती हैं, जिससे वर्षा होती है।"
+   "text": "Uneven heating between the equator and the poles. Uneven heating of land and water. Warm monsoon winds carry water vapour with them, which brings rain."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-8 पवन, तूफ़ान और चक्रवात",
+   "caption": "Chapter-8 Winds, Storms and Cyclones",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "ग्रीष्मकाल:- दक्षिणी-पश्चिमी दिशा से मानसून निर्मित होता है।",
-    "शीतकाल:– उत्तर-पश्चिम के अपेक्षाकृत ठंडे स्थानों से आती है।",
-    "तड़िंत झंझावात:- झंझा के साथ तड़ित (बिजली) भी गिरे, तो उसे तड़ित झंझावात कहते है। कम वायुमंडलीय दवाब के क्षेत्र के चारों ओर गर्म हवा की तेज आंधी चलती वही चक्रवात कहलता है।",
-    "दक्षिणी गोला द्ध में इन गर्म हवाओं को चक्रवात के नाम से जानते हैं और ये घड़ी की सुई के चलने की दिशा में चलती हैं।",
-    "०उत्तरी गोला द्ध में इन गर्म हवाओं को हरीकेन या टाइफून कहा जाता है। ये घड़ी की सुई के विपरीत दिशा में घूमती हैं।",
-    "टॉरनेडो:- टॉरनेडो गहरे रंग के कीपाकर बादल होते है। इनकी कीप जैसी संरचना आकाश से पृथ्वी तल की ओर आती हुई प्रतीत होती हैं। उपग्रहों तथा राडार जैसी उन्नत प्रौद्योगि की सहायता से चक्रवातों को मॉनिटर करना आसान हो गया है।"
+    "Summer: Monsoon winds originate from the south-west direction.",
+    "Winter: Winds blow from the relatively colder places in the north-west.",
+    "Thunderstorm: If a storm is accompanied by lightning, it is called a thunderstorm. When fast warm winds circulate around a low atmospheric pressure area, it is called a cyclone.",
+    "In the Southern Hemisphere, these warm winds are known as cyclones and move in the clockwise direction.",
+    "In the Northern Hemisphere, these warm winds are called hurricanes or typhoons. They rotate in the anti-clockwise direction.",
+    "Tornado: A tornado is a dark funnel-shaped cloud. Its funnel-like structure appears to come down from the sky towards the Earth's surface. With the help of advanced technology like satellites and radars, it has become easier to monitor cyclones."
    ]
   },
   {
@@ -42,19 +42,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

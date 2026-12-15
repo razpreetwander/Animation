@@ -1,170 +1,170 @@
 {
- "title": "3. ग्रामीण क्षेत्र पर शासन चलाना",
- "subtitle": "HAMARE ATEET III · GRADE 8 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "3. Ruling the Countryside",
+ "subtitle": "OUR PASTS III (HISTORY) · GRADE 8 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिंदु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अध्याय-समीक्षा"
+   "text": "Chapter Review"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "3. ग्रामीण क्षेत्र पर शासन चलाना",
+   "caption": "3. Ruling the Countryside",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "12 अगस्त 765 को मुगल बादशाह ने ईस्ट इंडिया कंपनी को बंगाल का दीवान तैनात किया। बंगाल की दीवानी हाथ आ जाना अंग्रेजों के लिए निश्वय ही एक बड़ी घटना थी।",
-    "दीवान के तौर पर कंपनी अपने नियंत्रण वाले भूभाग के आर्थिक मामलों की मुख्य शासक बन गई थी।",
-    "1865 से पहले कंपनी ब्रिटेन से सोने और चाँदी का आयात करती थी और इन चीजों के बदले सामान ख़रीदती थी। अब बंगाल में इकट्ठा होने वाले पैसे से ही निर्यात के लिए चीजों ख़रीदी जा सकती थीं।",
-    "बंगाल की अर्थव्यवस्था एक गहरे संकट में फँसती जा रही थी। कारीगर गाँव छोड़कर भाग रहे थे क्योंकि उन्हें बहुत कम कीमत पर अपनी चीजें कंपनी को जबरन बेचनी पड़ती थीं। किसान अपना लगान नहीं चुका पा रहे थे। कारीगरों का उत्पादन गिर रहा था और खेती चौपट होने की दिशा में बढ़ रही थी |",
-    "1770 में पड़े अकाल ने बंगाल में एक करोड़ लोगों को मौत की नींद सुला दिया। इस अकाल में लगभग एक तिहाई आबादी समाप्त हो गई।",
-    "बंगाल की अर्थव्यवस्था संकट में थी | इसलिए कंपनी ने स्थायी बंदोबस्त लागु किया |",
-    "मगर स्थायी बंदोबस्त ने भी समस्या पैदा कर दी। कंपनी के अफसरों ने पाया कि अभी भी जमींदार जमीन में सुधार के लिए खर्चा नहीं कर रहे थे। असल में, कंपनी ने जो राजस्व तय किया था वह इतना ज़्यादा था कि उसको चुकाने में जमींदारों को भारी परेशानी हो रही थी।",
-    "जो जमींदार राजस्व चुकाने में विफल हो जाता था उसकी जमींदारी छीन ली जाती थी। बहुत सारी जर्ींदारियों को कंपनी बाकायदा नीलाम कर चुकी थी।",
-    "उन्‍नीसवीं सदी के पहले दशक तक हालात बदल चुके थे। बाजार में कीमतें बठीं और धीरे-धीरे खेती का विस्तार होने लगा। इससे जर्मीदारों की आमदनी में तो सुधार आया लेकिन कंपनी को कोई फायदा नहीं हुआ क्योंकि कंपनी तो हमेशा के लिए राजस्व तय कर चुकी थी। अब वह राजस्व में वृद्धि",
-    "नहीं कर सकती थी।",
-    "महल- ब्रिटिश राजस्व दस्तावेजों में महल एक राजस्व इकाई थी। यह एक गाँव या गाँवों का एक समूह होती थी।",
-    "किसान को जो लगान चुकाना था वह बहुत ज़्यादा था और जमीन पर उसका अधिकार सुरक्षित नहीं था। लगान चुकाने के लिए अकसर महाजन से",
-    "कर्जा लेना पड़ता था। अगर वह लगान नहीं चुका पाता था तो उसे पुश्तैनी जमीन से बेदखल कर दिया जाता था।",
-    "उन्नीसवीं सदी की शुरुआत में ही कंपनी के बहुत सारे अधिकारियों को इस",
-    "बात का यकीन हो चुका था कि राजस्व बंदोबस्त में दोबारा बदलाव लाना",
-    "जरह।",
-    "राजस्व इकट्ठा करने और उसे कंपनी को अदा करने का जिम्मा जमींदार की बजाय गाँव के मुखिया को सौंप दिया गया। इस व्यवस्था को महालवारी बंदोबस्त का नाम दिया गया।",
-    "ब्रिटिश नियंत्रण वाले दक्षिण भारतीय इलाकों में भी स्थायी बंदोबस्त की",
-    "जगह नयी व्यवस्था अपनाने का प्रयास किया जाने लगा। वहाँ जो नयी",
-    "व्यवस्था विकसित हुई उसे रैयतवार या (रैयतवारी) का नाम दिया गया।",
-    "रैयतवार या (रैयतवारी) व्यवस्था को ही मुनरों व्यवस्था कहा जाता है |"
+    "On 12 August 1765, the Mughal emperor appointed the East India Company as the Diwan of Bengal. Taking over the Diwani of Bengal was undoubtedly a major event for the British.",
+    "As Diwan, the Company became the chief financial administrator of the territory under its control.",
+    "Before 1865, the Company had purchased goods in India by importing gold and silver from Britain. Now the revenue collected in Bengal could finance the purchase of goods for export.",
+    "The Bengal economy was facing a deep crisis. Artisans were deserting villages since they were being forced to sell their goods to the Company at very low prices. Peasants were unable to pay the dues that were being demanded from them. Artisanal production was in decline, and agricultural cultivation showed signs of collapse.",
+    "In 1770, a terrible famine killed ten million people in Bengal. About one-third of the population was wiped out.",
+    "Bengal's economy was in crisis. Therefore, the Company introduced the Permanent Settlement.",
+    "However, the Permanent Settlement also created problems. Company officials soon discovered that the zamindars were in fact not investing in the improvement of land. The revenue that had been fixed was so high that the zamindars found it difficult to pay.",
+    "Anyone who failed to pay the revenue lost his zamindari. Numerous zamindaris were sold off at auctions organised by the Company.",
+    "By the first decade of the nineteenth century, the situation changed. The prices in the market rose and cultivation slowly expanded. This meant an increase in the income of the zamindars, but no gain for the Company since it could not increase a revenue demand that had been fixed permanently.",
+    "could not be increased.",
+    "Mahal – In British revenue records, a mahal is a revenue estate which may be a village or a group of villages.",
+    "The rent the peasant had to pay to the zamindar was high and his right on the land was insecure. To pay the rent he often had to take a loan from the moneylender.",
+    "If he failed to pay the rent, he was evicted from the land he had cultivated for generations.",
+    "By the early nineteenth century, many of the Company officials were convinced that the system of revenue had to be changed again.",
+    "It was necessary to bring changes in the revenue settlement.",
+    "necessary.",
+    "The charge of collecting the revenue and paying it to the Company was given to the village headman, rather than the zamindar. This system came to be known as the Mahalwari settlement.",
+    "In the British territories in the south, there was also a similar move away from the idea of Permanent Settlement.",
+    "The new system that was devised there",
+    "came to be known as the Ryotwar or Ryotwari system.",
+    "The Ryotwari system is also known as the Munro system."
    ]
   },
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण-प्रश्नोत्तर",
+   "text": "Important Questions and Answers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न: मुगल बादशाह ने ईस्ट इंडिया कंपनी को बंगाल का दीवान कब तैनात किया?"
+   "text": "Question: When did the Mughal emperor appoint the East India Company as the Diwan of Bengal?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 12 अगस्त 765 को मुगल बादशाह ने ईस्ट इंडिया कंपनी को बंगाल का दीवान तैनात किया |"
+   "text": "Answer: On 12 August 1765, the Mughal emperor appointed the East India Company as the Diwan of Bengal."
   },
   {
    "type": "text",
-   "text": "प्रश्न: नील का पौधा मुख्य रूप से कहा पाया जाता है?"
+   "text": "Question: Where does the indigo plant mainly grow?"
   },
   {
    "type": "text",
-   "text": "उत्तर: नील का पौधा मुख्य रूप से उष्णकटिबंधीय पाया जाता है|"
+   "text": "Answer: The indigo plant grows primarily in the tropics."
   },
   {
    "type": "text",
-   "text": "प्रश्न: किस अंग्रेज़ ने एक महालवारी व्यवस्था तैयार की उसे कब लागू किया गया?"
+   "text": "Question: Which Englishman devised the Mahalwari system and when was it introduced?"
   },
   {
    "type": "text",
-   "text": "उत्तर: होल्ट मैकेंजी नामक अंग्रेज़ ने महालवारी व्यवस्था तैयार की जिसे 822 में लागू किया गया|"
+   "text": "Answer: An Englishman named Holt Mackenzie devised the Mahalwari system, which came into effect in 1822."
   },
   {
    "type": "text",
-   "text": "प्रश्न: नील की खेती कितने प्रकार की होती है?"
+   "text": "Question: How many types of indigo cultivation were there?"
   },
   {
    "type": "text",
-   "text": "उत्तर: नील की खेती दो प्रकार की होती है|"
+   "text": "Answer: There were two main systems of indigo cultivation:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. निज 2. रैयती"
+    "1. Nij   2. Ryoti"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: स्थानीय बंदोबस्त की स्थापना किसने,कब और कहा की?"
+   "text": "Question: Who introduced the Permanent Settlement, when, and where?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चार्ल्स कार्नवालिस ने 1793 में बंगाल में की |"
+   "text": "Answer: Charles Cornwallis introduced it in Bengal in 1793."
   },
   {
    "type": "text",
-   "text": "प्रश्न: मद्रास का गवर्नर कौन था?"
+   "text": "Question: Who was the Governor of Madras?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मद्रास का गवर्नर टॉमस मुनरो था|"
+   "text": "Answer: Thomas Munro was the Governor of Madras."
   },
   {
    "type": "text",
-   "text": "प्रश्न: दुनिया का नील उत्पादन कब आधा रह गया था?"
+   "text": "Question: When did the world's indigo production fall by half?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 1783 से 1789 के बीच दुनिया का नील उत्पादन आधा रह गया था|"
+   "text": "Answer: Between 1783 and 1789, the production of indigo in the world fell by half."
   },
   {
    "type": "text",
-   "text": "प्रश्न:।865 मैं पहले कंपनी ब्रिटेन से किस वस्तु का आयात करते थे?"
+   "text": "Question: What did the Company import from Britain before 1865?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 1865 में पहले कंपनी ब्रिटेन से सोना और चांदी आयात करते थे।|"
+   "text": "Answer: Before 1865, the Company imported gold and silver from Britain."
   },
   {
    "type": "text",
-   "text": "प्रश्न: ब्रिटेन द्वारा आयात कब किया गया?"
+   "text": "Question: When was indigo imported by Britain?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 1788 में ब्रिटेन द्वारा किया गया|"
+   "text": "Answer: By 1788, indigo was being imported by Britain."
   },
   {
    "type": "text",
-   "text": "प्रश्न: रीड और मुनरो जैसी जातियों की क्या तर्क था?"
+   "text": "Question: What was the argument of officials like Read and Munro?"
   },
   {
    "type": "text",
-   "text": "उत्तर: उनका यह तर्क था कि उन्हें सीधे किसानों से ही बंदोबस्त करना चाहिए जो पीठीयों से जमीन पर खेती करतें आ रहे है। राजस्व अनकूलन से पहले उनकी जमीनो का सावधानी पूर्वक और अलग से सर्वेक्षण होना चाहिए।|"
+   "text": "Answer: They felt that in the south there were no traditional zamindars. The settlement, they argued, had to be made directly with the cultivators (ryots) who had tilled the land for generations. Their fields had to be carefully and separately surveyed before the revenue assessment was made."
   },
   {
    "type": "text",
-   "text": "प्रश्न: किन्ही छ: राज्यो मैं ऊगाये जाने फसलो के नाम लिखो?"
+   "text": "Question: Name the crops grown in any six states/regions."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) बंगाल में पटसन,",
-    "(2) असम में चाय,",
-    "(3) उत्तरप्रदेश में गन्ना,",
-    "(4) पंजाब में गेहू और कपास,",
-    "(5) महाराष्ट्र में कपास,",
-    "(6) मद्रास में चावल |"
+    "(1) Jute in Bengal,",
+    "(2) Tea in Assam,",
+    "(3) Sugarcane in the United Provinces (Uttar Pradesh),",
+    "(4) Wheat and cotton in Punjab,",
+    "(5) Cotton in Maharashtra,",
+    "(6) Rice in Madras."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: स्थानीय बंदोबस्त किसे कहते है?"
+   "text": "Question: What is the Permanent Settlement?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जमीन में निवेश करना और खेती के लिए अंग्रेजों ने कानून बनाया कि इस बंदोबस्त की शर्तों के हिसाब से राजाओं और तालुकदारो को जमीनदारो के रूप में मान्यता दी गई| उन्हें किसानों से लगान वसूलने और कंपनी को राजस्व चुकाने का जिम्मा सौपा गया| उनकी ओर से चुकाई जाने वाली राशि स्थायी रूप से तय कर दी गई थी | इसे स्थानीय बंदोबस्त कहते है |"
+   "text": "Answer: To encourage investment in land and improve agriculture, the British introduced the Permanent Settlement. Under the terms of the settlement, the rajas and taluqdars were recognised as zamindars. They were asked to collect rent from the peasants and pay revenue to the Company. The amount to be paid was fixed permanently. This is known as the Permanent Settlement."
   },
   {
    "type": "icons",
@@ -172,19 +172,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "महत्त्वपूर्ण-प्र"
+     "label": "Important Questions"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

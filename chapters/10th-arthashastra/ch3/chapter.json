@@ -1,156 +1,156 @@
 {
- "title": "अर्थशास्त्र - पाठ - 3",
- "subtitle": "ARTHASHASTRA · GRADE 10 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
+ "title": "Economics - Chapter - 3",
+ "subtitle": "ECONOMICS · GRADE 10 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुद्रा और साख",
+   "text": "Money and Credit",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "वस्तु विनियम प्रणाली",
-   "text": "इस प्रणाली में मुद्रा का उपयोग किये बिना वस्तुओं का लेन देन होता है।",
+   "term": "Barter system",
+   "text": "In this system, goods are exchanged without using money.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "अर्थशास्त्र - पाठ - 3",
+   "caption": "Economics - Chapter - 3",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "आवश्यकताओं का दोहरा संयोग",
-   "text": "विनियम में दोनो पक्ष एक दूसरे से चीज खरीदने और बेचने पर सहमति रखते हो। वस्तु विनियम प्रणाली में आवश्यकताओं का दोहरा संयोग होना आवश्यक है।",
+   "term": "Double coincidence of wants",
+   "text": "In exchange, both parties agree to buy and sell things from each other. Double coincidence of wants is essential in the barter system.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "विनियम का माध्यम",
-   "text": "मुद्रा विनियम प्रक्रिया में मध्यस्थता का काम करती है। इसे विनियम का माध्यम कहा जाता है। किसी देश की सरकार इसे प्राधिकृत करती है।",
+   "term": "Medium of exchange",
+   "text": "Money acts as an intermediary in the exchange process. It is called a medium of exchange. The government of a country authorizes it.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "मुद्रा का प्रयोग:--"
+   "text": "Use of money:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "१. मुद्रा का प्रयोग ने एक प्रकार की चीजें खरीदने और बेचने में किया जाता है।",
-    "२. मुद्रा का प्रयोग विभिन्न प्रकार की सेवाएं प्राप्त करने में भी किया जा सकता है जैसे वकील से परामर्श लेने में या डॉक्टर की सलाह लेने में अादि।",
-    "३. मुद्रा की सहायता से कोई भी अपनी चीजें बेच भी सकता है और हमने एक दूसरी चीजें खरीद भी सकता है।"
+    "1. Money is used in buying and selling various types of goods.",
+    "2. Money can also be used to obtain various services such as taking consultation from a lawyer or advice from a doctor, etc.",
+    "3. With the help of money, anyone can sell their goods and buy other goods."
    ]
   },
   {
    "type": "text",
-   "text": "[]. इसी प्रकार में मुद्रा से सेवाओं का भी लेनदेन कर सकता है मुद्रा में भुगतान करने में बड़ी आसानी रहती है।"
+   "text": "4. Similarly, one can transact services using money; making payments in money is very convenient."
   },
   {
    "type": "text",
-   "text": "लोग बैंकों में अतिरिक्त नकद अपने नाम से खाता खोलकर जमा कर देते है। खातों में जमा धन की मांग जरिए निकाला जा सकता है जिसे मांग जमा कहाँ जाता है। चेक एक ऐसा कागज है जो बैंक को किसी के खाते से चेक पर लिखे नाम के किसी दूसरे व्यक्ति को एक खास रकम का भुगतान करने का आदेश देता है।"
+   "text": "People deposit extra cash in banks by opening accounts in their name. The money deposited in accounts can be withdrawn on demand, which is called demand deposits. A cheque is a paper that instructs the bank to pay a specific amount from the person's account to another person whose name is written on the cheque."
   },
   {
    "type": "heading",
-   "text": "बैंकों की ऋण संबंधी गतिविधियाँ",
+   "text": "Loan activities of banks",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "भारत में बैंक जमा का केवल 15 प्रतिशत हिस्सा अपने पास रखते है। इसे किसी एक दिन में जमाकर्ताओं द्वारा धन निकालने की संभावना को देखते हुए यह प्रावधान किया जाता है। बैंक जमा राशि के एक बड़े भाग को ऋण देने के लिए इस्तेमाल करते है। ब्याज के बीच का अंतर बैंकों की आय का प्रमुख स्रोत है।"
+   "text": "Banks in India keep only 15 percent of their deposits as cash. This provision is made keeping in view the possibility of depositors withdrawing money on any given day. Banks use a major portion of the deposit amount to extend loans. The difference between interest rates is the main source of income for banks."
   },
   {
    "type": "heading",
-   "text": "ऋण की शर्ते",
+   "text": "Terms of credit",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "ब्याज की दर समर्थक ऋणाधार आवश्यक कागजात भुगतान के तरीके विभिन्न ऋण व्यवस्थाओं में ऋण की शर्ते अलग-अलग है।"
+   "text": "Interest rate, collateral, required documents, mode of repayment. Terms of credit vary across different credit arrangements."
   },
   {
    "type": "heading",
-   "text": "भारत में औपचारिक क्षेत्रक में साख",
+   "text": "Credit in the formal sector in India",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बैंक और सहकारी समितियों से लिए कर्ज औपचारिक क्षेत्रक ऋण कहलाते है।"
+   "text": "Loans taken from banks and cooperative societies are called formal sector loans."
   },
   {
    "type": "heading",
-   "text": "भारतीय रिजर्व बैंक के कार्य",
+   "text": "Functions of the Reserve Bank of India",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "केन्द्रीय सरकार की तरफ से करेंसी और नोट जारी करता है। देखता है कि बैंक वास्तव में नकद शेष बनाए हुए है। समय-समय पर बैंकों से यह जानकारी लेता है कि कितना और किनको, किस ब्याज दर पर ऋण दे रहा है।"
+   "text": "Issues currency and notes on behalf of the Central Government. Ensures that banks actually maintain cash balances. Periodically takes information from banks regarding how much and to whom loans are being given at what interest rate."
   },
   {
    "type": "heading",
-   "text": "अनौपचारिक क्षेत्रक में साख",
+   "text": "Credit in the informal sector",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "साहूकार, व्यापारी, मालिक, रिश्तेदार, दोस्त इत्यादि ऋण उपलब्ध कराते है। ऋणदाताओं की गतिविधियों की देखरेख करने वाली कोई संस्था नहीं है। ऋणदाता ऐच्छिक दरों पर ऋण देते है। नाजायज तरीकों से अपना ऋण वापिस लेते है।"
+   "text": "Moneylenders, traders, employers, relatives, friends, etc., provide loans. There is no organization to supervise the activities of lenders. Lenders give loans at discretionary rates and recover loans through unfair means."
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. मुद्रा आवश्यकताओं के दोहरे संयोग की समस्या को किस तरह सुलझाती है?",
-    "2. चैक क्या है? चैक द्वारा भुगतान कैसे किया जाता है? उदाहरण देकर समझाएँ।",
-    "3. भारतीय रिजर्व बैंक अन्य बैंकों की गतिविधियों पर किस तरह नजर रखता है? यह जरूरी क्यों है?",
-    "4. लोग अनौपचारिक क्षेत्र से अधिक ऋण क्यों लेते है?"
+    "1. How does money solve the problem of double coincidence of wants?",
+    "2. What is a cheque? How is payment made through a cheque? Explain with an example.",
+    "3. How does the Reserve Bank of India supervise the functioning of other banks? Why is this necessary?",
+    "4. Why do people take more loans from the informal sector?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. मुद्रा वस्तु और सेवाओं के विनिमय में बड़ी उपयोगी सिद्ध होती है--",
-    "१. आप मुद्रा द्वारा बाजार से जो खरीदना चाहते हैं जैसे कपडा, बर्तन, जूते आदि आसानी से खरीद सकते हैं।",
-    "२. आप मुद्रा द्वारा किसी भी कारीगर से चाहे वह बढ़ाई हो, लोहार को, मकान बनाने वाला मिस्री हो, या दीवारों पर रंग करने वाला पेंटर हो, अपनी आवश्यकता के अनुसार काम ले सकते हैं।",
-    "३. मुद्रा आपको आवश्यकताओं के दोहरे संयोग की समस्या से भी बचाती है इससे काफी सर दर्द कम हो जाता है।"
+    "1. Money proves to be very useful in the exchange of goods and services:",
+    "1. You can easily buy anything you want to buy from the market using money, such as clothes, utensils, shoes, etc.",
+    "2. You can get work done according to your needs through money from any artisan, whether carpenter, blacksmith, mason, or painter.",
+    "3. Money also saves you from the problem of double coincidence of wants, which reduces a lot of hassle."
    ]
   },
   {
    "type": "text",
-   "text": "फर्स्ट करो एक जूता बेचने वाला गेहूं खरीदना चाहता है पहले तो उसे जूता खरीदने वाला व्यक्ति ढूँढना पड़ेगा और फिर उसे देखना पड़ेगा कि ऐसा व्यक्ति कहाँ हो जो एक तरफ जूता खरीदना चाहता हो और दूसरी तरफ गेहूँ भेजना चाहता है। इस प्रकार इस लेनदेन में संयोगों की आवश्यकता पड़ती है। पहले तो जूता खरीदने वाला व्यक्ति ढूँढा जाए और दूसरे वह जो गेहूँ बेचने के लिए तैयार हो। परंतु मुद्रा के प्रयोग से जूता बनाने वाला किसी को भी अपना जूता बेचकर मुद्रा प्राप्त कर सकता है और इस मुद्रा से जहाँ से चाहे वह गेहूं खरीद सकता है। ऐसे में मुद्रा द्वारा दोहरे सहयोग की समस्या पैदा नहीं होगी और वे मुद्रा के प्रयोग से अपने आप ही हल हो जाएगी।"
+   "text": "Suppose a shoe seller wants to buy wheat. First, they will have to find someone who wants to buy shoes, and then find someone who wants to sell wheat. Thus, this transaction requires a coincidence of wants. However, with the use of money, the shoemaker can sell their shoes to anyone to get money, and with that money buy wheat from wherever they want. In this case, the problem of double coincidence of wants does not arise and is solved automatically by using money."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. चेैक (आम तौर पर) काग़ज़ का एक ऐसा टुकड़ा होता है जो धन के भुगतान का आदेश देता है। चेैक लिखने वाला व्यक्ति, जिसे निर्माता कहते हैं, उसका आम तौर पर एक जमा खाता होता है (एक \"मांग खाता\"), जहां उसका धन जमा होता है चैककर्ता, चॅक पर धनराशि, दिनांक और आदाता सहित कई विवरण लिखता है और यह आदेश देते हुए हस्ताक्षर करता है कि उल्लिखित धनराशि को इस व्यक्ति या कंपनी को उनके बैंक द्वारा भुगतान किया जाए।",
-    "3. रिजर्व बैंक ऋणों के औपचारिक सत्रोतो की कार्यप्रणाली पर नजर रखता है बैंक औपचारिक रेंट देने का मुख्य स्रोत है इसलिए रिजर्व बैंक उन पर अनेक ढंगों से नजर रखता है।"
+    "2. A cheque is generally a piece of paper that instructs the payment of money. The person writing the cheque, called the drawer, generally has a deposit account (a \"demand deposit\") where their money is deposited. The drawer writes details such as amount, date, and payee on the cheque and signs it, ordering their bank to pay the specified amount to that person or company.",
+    "3. The Reserve Bank monitors the functioning of formal sources of loans. Banks are the main source of providing formal loans, which is why the Reserve Bank monitors them in various ways."
    ]
   },
   {
    "type": "text",
-   "text": "रिजर्व बैंक की प्रणाली:--"
+   "text": "System of the Reserve Bank:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "१. हर बैंक अपने पास जमा पूंजी की एक न्यूनतम राशि रखता है रिजर्व बैंक इस बात का ध्यान रखता है कि प्रत्येक बैंक ने वेन्यू नतम राशि अपने पास रखी है या नहीं।",
-    "२. रिजर्व बैंक इस बात पर भी नजर रखता है कि बैंक केवल लाभ कमाने वाली इकाइयों और व्यापारियों को ही तो रेंट नहीं दे रहे हैं बल्कि वे छोटे किसानों छोटे, उद्योग चलाने वालों, और छोटे ऋण प्राप्त करने वालों को भी ऋण दे ताकि जन साधारण का भी कल्याण हो सके।",
-    "३. रिजर्व बैंक विभिन्न बैंकों से यह भी निरन्तर जानकारी प्राप्त करता रहता है कि वह किन को कर्ज दे रहे हैं और यह है कि दर से किसी से अन्याय न हो सके और कोई ठगा न जाए।",
-    "4. लोग अनौपचारिक क्षेत्रों से अधिक ऋण इसलिए लेते हैं क्योंकि ग्रामीण भारत में रहने वाले गरीब लोग छोटे किसान और कारीगरों को सस्ते ब्याज पर रेंट न मिलना एक बड़ी समस्या है और औपचारिक स्रोतों का ज्यादा न होना इसलिए और जो भी औपचारिक स्रोत उपलब्ध हैं उनमें अधिक से अधिक कागजी कार्रवाई होना भी इसका मुख्य कारण है।"
+    "1. Every bank keeps a minimum amount of its deposited capital with itself. The Reserve Bank ensures whether each bank has kept this minimum amount or not.",
+    "2. The Reserve Bank also monitors whether banks are giving loans only to profit-making units and traders, or also to small farmers, small scale industries, and small borrowers so that the general public can also benefit.",
+    "3. The Reserve Bank continuously collects information from various banks regarding whom they are lending to and at what interest rate, so that no injustice is done and no one is cheated.",
+    "4. People take more loans from informal sectors because for poor people, small farmers, and artisans living in rural areas, getting loans at cheap interest rates is a major problem, coupled with the scarcity of formal sources and excessive paperwork in available formal sources."
    ]
   },
   {
@@ -159,19 +159,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुद्रा और साख"
+     "label": "Money and Credit"
     },
     {
      "icon": "ic_2",
-     "label": "बैंकों की ऋण संब"
+     "label": "Credit activities of banks"
     },
     {
      "icon": "ic_3",
-     "label": "ऋण की शर्ते"
+     "label": "Terms of credit"
     },
     {
      "icon": "ic_4",
-     "label": "भारत में औपचारिक"
+     "label": "Formal sector in India"
     }
    ]
   }

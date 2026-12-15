@@ -1,93 +1,93 @@
 {
- "title": "7. रेखीय ग्राफ या कालिक श्रृंखला ग्राफ",
+ "title": "7. Line graph or time series graph",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "ग्राफ रचना के नियम",
+   "text": "Rules for constructing graphs",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) दिए गए ग्राफ का उपयुक्त एवं स्पष्ट शीर्षक होना चाहिए |",
-    "(ii) ग्राफ बनाने से पहले दिए गए आँकड़ों के अनुसार एक उपयुक्त पैमाने की"
+    "(i) The given graph must have a suitable and clear title.",
+    "(ii) Before constructing a graph, a suitable scale should be chosen according to the given data."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "7. रेखीय ग्राफ या कालिक श्रृंखला ग्राफ",
+   "caption": "7. Line graph or time series graph",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "चुनाव कर लेना चाहिए |"
+   "text": "chosen."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iii) पैमाना ऐसा होना चाहिए जिससे सभी आँकड़े प्रदर्शित किये जा सके |",
-    "(iv) ग्राफ बनाते समय जहाँ तक संभव हो +-अक्ष, y अक्ष की तुलना मैं डेढ़ गुनी"
+    "(iii) The scale should be such that all data can be displayed.",
+    "(iv) While constructing a graph, as far as possible, the x-axis should be one and a half times longer than the y-axis."
    ]
   },
   {
    "type": "text",
-   "text": "लंबी होनी चाहिए |"
+   "text": "long."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(v) आर्थिक एवं व्यावसायिक आँकड़े प्राय: धनात्मक होते है | इसलिए मूल बिंदु"
+    "(v) Economic and business data are generally positive. Therefore, the origin"
    ]
   },
   {
    "type": "text",
-   "text": "ग्राफ पेपर के नीचे एवं बायीं ओर रखा जाता है |"
+   "text": "is placed at the bottom and to the left of the graph paper."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(vi) x अक्ष क्षैतिज रेखा होती है और y अक्ष उर्ध्वाधर रेखा होती है |",
-    "(vii) ग्राफ पेपर पर बिन्दुओं को अंकित करने के बाद बिन्दुओं को मिला देना"
+    "(vi) The x-axis is a horizontal line and the y-axis is a vertical line.",
+    "(vii) After plotting points on the graph paper, the points should be joined"
    ]
   },
   {
    "type": "text",
-   "text": "चाहिए एवं रेखा कही मोटी और कही पतली नहीं होनी चाहिए |"
+   "text": "and the line should not be thick at some places and thin at others."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(viii) ग्राफ के साथ-साथ आँकड़ों की सारणी भी देनी चाहिए ताकि बनाये गए ग्राफ"
+    "(viii) Along with the graph, the table of data should also be given so that the accuracy"
    ]
   },
   {
    "type": "text",
-   "text": "की शुद्धता की जाँच की जा सके |"
+   "text": "of the constructed graph can be checked."
   },
   {
    "type": "heading",
-   "text": "ग्राफ के प्रकार",
+   "text": "Types of graphs",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "चर के अनुसार ग्राफ के दो प्रकार होते है |"
+   "text": "According to variables, there are two types of graphs:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) एक चर वाला ग्राफ",
-    "(ii) दो चर वाला ग्राफ"
+    "(i) Single variable graph",
+    "(ii) Two variable graph"
    ]
   },
   {
@@ -96,19 +96,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "ग्राफ रचना के नि"
+     "label": "Rules for constructing graphs."
     },
     {
      "icon": "ic_2",
-     "label": "ग्राफ के प्रकार"
+     "label": "Types of graphs"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

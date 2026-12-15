@@ -1,73 +1,73 @@
 {
- "title": "पाठ - 2 स्वास्थ्य में सरकार की भूमिका",
- "subtitle": "SAMAJIK EVAM RAJNITI · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 2 - Role of the Government in Health",
+ "subtitle": "SOCIAL AND POLITICAL LIFE II (CIVICS) · GRADE 7 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "स्वास्थ्य",
+   "text": "Health",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "बीमारियों व चोट आदि से मुक्त रखना।",
-    "स्वच्छ पानी, प्रदूषण मुक्त वातावरण",
-    "भरपेट भोजन घुटनभरी अवस्था से मुक्ति,"
+    "Remaining free from illnesses, injuries, and similar ailments.",
+    "Clean water and a pollution-free environment.",
+    "Nutritious food in sufficient quantity and freedom from cramped, suffocating living conditions."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 2 स्वास्थ्य में सरकार की भूमिका",
+   "caption": "Chapter 2 - Role of the Government in Health",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "सार्वजनिक:— वह सेवा या कार्य जो देश के सब लोगों के लिए है और मुख्य रूप से सरकार.ारा आयोजित किया जाता है स्कूल अस्पताल टेलीविज़न इत्यादि सेवा की मांग कर सकते हैं संस्थाओं की सवाल उठा सकते हैं निजी:— वह सेवा या कार्य जो किसी व्यक्ति या कंपनी.ारा अपने लाभ के लिए आयोजित किया जाता है।"
+   "text": "Public: Services or activities meant for everyone in the country and primarily organised by the government, such as schools, hospitals, and television; citizens can demand these services and question institutions. Private: Services or activities organised by an individual or company for its own profit."
   },
   {
    "type": "text",
-   "text": "सार्वजनिक स्वास्थ्य सेवाएँ:— स्वास्थ्य केंद्रों वह अस्पतालों की एक श्रृंखला है यह सरकार.ारा चलाई जाती है।"
+   "text": "Public Health Services: A network of health centres and hospitals operated by the government."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) ग्राम स्तर पर एक स्वास्थ्य केंद्र – एक नर्स, 1 ग्राम स्वास्थ्य सेवक यह कई गांवों की जरूरत को पूरा करता है।"
+    "(1) A health centre at the village level — one nurse and 1 village health worker, serving the needs of several villages."
    ]
   },
   {
    "type": "text",
-   "text": "(2). जिला अस्पताल ( जिला स्तर पर )"
+   "text": "(2) District Hospital (at the district level)"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "यह स्वास्थ्य केंद्रों की देखरेख करता है।",
-    "बड़े शहरों में कई सरकारी अस्पताल होते हैं।"
+    "It supervises the health centres.",
+    "Major cities have several government hospitals."
    ]
   },
   {
    "type": "text",
-   "text": "निजी स्वास्थ्य सेवाएं:— इन पर सरकारी स्वामित्व व नियंत्रण नहीं होता है इन में धन व्यय करना पड़ता है. ग्रामीण क्षेत्रों में पंजीकृत चिकित्सा व्यवसायी ( R. PM.) मिल जाते हैं।"
+   "text": "Private Health Services: These are neither owned nor controlled by the government and require spending money; in rural areas, Registered Medical Practitioners (RMPs) are found."
   },
   {
    "type": "def",
-   "term": "केरल",
-   "text": "1996 मैं केरल सरकार ने राज्य में कुल बजट का 40% पंचायतों को दे दिया गया जिससे वहां पर्याप्त मात्रा में स्वास्थ सुविधा सुनिश्चित की जा सकी।",
+   "term": "Kerala",
+   "text": "In 1996, the Kerala government allocated 40% of the state's total budget to panchayats so that adequate healthcare facilities could be ensured locally.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "कोस्टारिका (दक्षिण अमेरिका):— यह देश सेना नहीं रखता बल्कि उसका बजट शिक्षा व स्वास्थ्य पर लगाता है।"
+   "text": "Costa Rica (South America): This nation maintains no army and instead invests that budget in education and health."
   },
   {
    "type": "text",
-   "text": "O. P. D:- आउट पेशेंट डिपार्टमेंट बाहय रोगी विभाग का संक्षिप्त रूप है अस्पताल में किसी विशेष वार्ड में भर्ती होने से पहले रोगी ओपीडी में जाता है।"
+   "text": "OPD: Abbreviation for Out Patient Department; patients first visit the OPD before being admitted to any specialised ward in a hospital."
   },
   {
    "type": "icons",
@@ -75,19 +75,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "स्वास्थ्य"
+     "label": "Health"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

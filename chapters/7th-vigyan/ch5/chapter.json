@@ -1,55 +1,55 @@
 {
- "title": "पाठ-5 अम्ल, क्षारक और लवण",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-5 Acids, Bases and Salts",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "अम्ल:- अम्ल स्वाद में खट्टा होता है। पदार्थों का स्वाद खट्टा इसलिए होता है,क्योंकि इनमें अम्ल"
+    "Acids: Acids are sour in taste. Substances taste sour because they contain acids"
    ]
   },
   {
    "type": "text",
-   "text": "( एसिड ) होते है। एसिड शब्द की उत्पत्ति “लैटिन शब्द एसियर ” से है जिसका अर्थ है खट्टा।"
+   "text": "in them. The word acid comes from the Latin word 'acere' which means sour."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-5 अम्ल, क्षारक और लवण",
+   "caption": "Chapter-5 Acids, Bases and Salts",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "दही, नींबू का रस, संतरे का रस, सिरके का स्वाद खट्टा होता है।",
-    "क्षार:- क्षार स्वाद में कड़वा होता है। ऐसे पदार्थ, जिनका स्वाद कड़वा होता है और जो स्पर्श करने पर साबुन जैसे लगते हैं, क्षारक कहलाते हैं।",
-    "सूचक:- कोई पदार्थअम्लीय अथवा क्षरकीय है इसका परीक्षण करने के लिए विशेष प्रकार के पदार्थों का उपयोग किया जाता है।",
-    "लिटमस:-सामान्य रूप से उपयोग किया जाने वाला प्राकृतिक सूचक लिटमस है। इसे लाइकेन से निष्कर्षित किया जाता है। लाइकेन में अम्लीय विलयन मिलाया जाता है, तो यह लाल हो जाता है। लाइकेन में क्षारीय विलयन मिलाया जाता है, तो यह नीला हो जाता है। यह लाल और नीले लिटमस पत्र के रूप उपलब्ध होता है।",
-    "उदासीन विलयन:- ऐसे विलयन, जो लाल अथवा नीले लिटमस पत्र के रंग को परिवर्तित नही करते, उदासीन विलयन कहलाते हैं। ऐसे पदार्थ न तो अम्लीय होते हैं और न ही क्षारकीय।",
-    "उदासीनीकरण:- किसी अम्ल और किसी क्षारक के बीच होने वाली अभिक्रिया उदासीनीकरण कहलाती है। इस प्रक्रम में ऊष्मा के निमूर्क्त होने के साथ-साथ लवण और जल निर्मित होते हैं।",
-    "अम्ल + क्षारक –> लवण + जल"
+    "Curd, lemon juice, orange juice and vinegar taste sour.",
+    "Bases: Bases are bitter in taste. Substances like these which are bitter in taste and feel soapy on touching are known as bases.",
+    "Indicators: Special type of substances are used to test whether a substance is acidic or basic.",
+    "Litmus: The most commonly used natural indicator is litmus. It is extracted from lichens. When added to an acidic solution, it turns red, and when added to a basic solution, it turns blue. It is available in the form of red and blue litmus paper.",
+    "Neutral Solutions: The solutions which do not change the colour of either red or blue litmus are known as neutral solutions. These substances are neither acidic nor basic.",
+    "Neutralisation: The reaction between an acid and a base is known as neutralisation. Salt and water are produced in this process with the evolution of heat.",
+    "Acid + Base -> Salt + Water"
    ]
   },
   {
    "type": "text",
-   "text": "उदाहरण:- हाइड्रोक्लोरिक अम्ल (HCI ) + सोडियम हाईड्रॉक्साइड (NaOH ) –> सोडियम क्लोराइड"
+   "text": "Example: Hydrochloric acid (HCl) + Sodium hydroxide (NaOH) -> Sodium chloride"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "( NaC1) + जल (H2O) + (उष्मा)",
-    "फिंनॉल्फ़थेलिन:- जिसका अभी तक उपयोग नही किया है। इसे फिनॉल्फ़थेलिन कहते है।",
-    "अपाचन:- हमारे आमाशय में हाइड्रोक्लोरिक अम्ल पाया जाता है।",
-    "भोजन के पाचन में हमारी सहायता करता है, लेकिन आमाशय में अम्ल की आवश्यकता से अधिक मात्रा होने से अपाचन होता है।",
-    "चींटी का डंक:- जब चींटी काटती है तो यह त्वचा में अम्लीय डाल देती है। ढंक के प्रभाव को नमीयुक्त खाने का सोडा (सोडियम हैड्रोजनककार्बोनिट ) अथवा कैलेमाइन विलयन मलकर उदासीन किया जाता है,जिसमें जिंक कार्बोनिट होता है।",
-    "मृदा उपचार:- यदि मृदा अत्यधिक अम्लीय अथवा अत्यधिक क्षारकीय हो, तो पादपों ( पौधों ) की वृद्धि अच्छी नही होती। मृदा अत्यधिक अम्लीय होने पर, उसे बिना बुझा हुआ चुना ( कैल्शियम हाईड्रॉक्साइड ) जैसे क्षारकों से उपचारित किया जाता है",
-    "यदि मृदा क्षारकीय हो, तो इसमें जैव पदार्थ मिलाए जाते हैं। जैव पदार्थ ( कम्पोस्ट खाद ) मृदा में अम्ल निमूर्क्त करते हैं।",
-    "कारखानों का अपशिष्ट:- कारखानों के अपशिष्ट को जलाशयों व नदियों में विसर्जित करने से पहले क्षारकीय पदार्थ मिलाकर उदासीन किया जाता हैं।"
+    "(NaCl) + Water (H2O) + (Heat)",
+    "Phenolphthalein: An indicator which has not been used so far is called phenolphthalein.",
+    "Indigestion: Our stomach contains hydrochloric acid.",
+    "It helps us to digest food, but too much of acid in the stomach causes indigestion.",
+    "Ant Bite: When an ant bites, it injects the acidic liquid into the skin. The effect of the sting can be neutralised by rubbing moist baking soda (sodium hydrogencarbonate) or calamine solution, which contains zinc carbonate.",
+    "Soil Treatment: Plants do not grow well when the soil is either too acidic or too basic. When the soil is too acidic, it is treated with bases like quick lime or slaked lime (calcium hydroxide).",
+    "If the soil is basic, organic matter is added to it. Organic matter (compost) releases acids which neutralises the basic nature of the soil.",
+    "Factory Wastes: Factory wastes are neutralised by adding basic substances before releasing them into water bodies and rivers."
    ]
   },
   {
@@ -58,19 +58,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

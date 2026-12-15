@@ -1,80 +1,80 @@
 {
- "title": "पाठ 10. वृत्त",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 10. Circles",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 10.1",
+   "text": "Exercise 10.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. एक वृत्त की कितनी स्पर्श रेखाएँ हो सकती हैं?"
+   "text": "Q1. How many tangents can a circle have?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 10. वृत्त",
+   "caption": "Chapter 10. Circles",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: अनेक |"
+   "text": "Answer: Infinitely many."
   },
   {
    "type": "text",
-   "text": "Q2. रिक्त स्थानों की पूर्ति कीजिए:"
+   "text": "Q2. Fill in the blanks:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) किसी वृत्त की स्पर्श रेखा उसे........................... बिन्दुओं पर प्रतिच्छेद करती है |",
-    "(ii) वृत्त को दो बिन्दुओं पर प्रतिच्छेद करने वाली रेखा को................ कहते हैं |",
-    "(iii) एक वृत्त की................ समांतर स्पर्श रेखाएँ हो सकती हैं |",
-    "(iv) वृत्त तथा उसकी स्पर्श रेखा के उभयनिष्ट बिन्दु को......... कहते हैं |"
+    "(i) A tangent to a circle intersects it in . point(s).",
+    "(ii) A line intersecting a circle in two points is called a .",
+    "(iii) A circle can have . parallel tangents at the most.",
+    "(iv) The common point of a tangent to a circle and the circle is called ."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) एक",
-    "(ii) जीवा",
-    "(iii) दो",
-    "(iv) स्पर्श बिंदु"
+    "(i) One",
+    "(ii) Chord",
+    "(iii) Two",
+    "(iv) Point of contact"
    ]
   },
   {
    "type": "text",
-   "text": "Q3. 5 सेमी त्रिज्या वाले एक वृत्त के बिन्दु पर स्पर्श रेखा PQ केंद्र O से जाने वाली एक रेखा से बिन्दु Q"
+   "text": "Q3. A tangent PQ at a point P of a circle of radius 5 cm meets a line through the centre O at a point Q"
   },
   {
    "type": "text",
-   "text": "पर इस प्रकार मिलती है की OQ = 12 सेमी | PQ की लंबाई है:"
+   "text": "so that OQ = 12 cm. Length PQ is:"
   },
   {
    "type": "text",
-   "text": "√(A) 12 सेमी"
+   "text": "(A) 12 cm"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(B) 13 सेमी",
-    "(C) 8.5 सेमी",
-    "(D) √119 सेमी"
+    "(B) 13 cm",
+    "(C) 8.5 cm",
+    "(D) √119 cm"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: (D)"
+   "text": "Answer: (D)"
   },
   {
    "type": "text",
@@ -94,32 +94,32 @@
   },
   {
    "type": "text",
-   "text": "PQ = √119 सेमी"
+   "text": "PQ = √119 cm"
   },
   {
    "type": "text",
-   "text": "Q4. एक वृत्त खींचिए और दो एक दी गई रेखा के समांतर दो ऐसी रेखाएँ खींचिए की उनमें से एक स्पर्श रेखा हो तथा दूसरी छेदक रेखा हो |"
+   "text": "Q4. Draw a circle and two lines parallel to a given line such that one is a tangent and the other, a secant to the circle."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 10.2",
+   "text": "Exercise 10.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न सं. 1,2, 3 में सही विकल्प चुनिए एंव उचित कारण दीजिए |"
+   "text": "In Q. 1, 2, 3, choose the correct option and give justification."
   },
   {
    "type": "text",
-   "text": "Q1. एक बिंदु Q से एक वृत्त पर स्पर्श रेखा की लंबाई 24 cm तथा Q की केंद्र से दूरी 25 cm है | वृत्त"
+   "text": "Q1. From a point Q, the length of the tangent to a circle is 24 cm and the distance of Q from the centre is 25 cm. The radius"
   },
   {
    "type": "heading",
-   "text": "की त्रिज्या है",
+   "text": "of the circle is",
    "color": "purple"
   },
   {
@@ -134,15 +134,15 @@
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "त्रिज्या (OP) =?"
+   "text": "Radius (OP) = ?"
   },
   {
    "type": "text",
-   "text": "OQ = 24 cm, PQ = 25 cm चूँकि OP ⊥ PQ है, पैथागोरस प्रमेय से -"
+   "text": "OQ = 24 cm, PQ = 25 cm. Since OP ⊥ PQ, by Pythagoras Theorem -"
   },
   {
    "type": "text",
@@ -166,7 +166,7 @@
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 10.11 में;, यदि TP केंद्र O वाले किसी वृत्त पर दो स्पर्श रेखाएँ इस प्रकार है की ८१00 = 110o, तो ८।?शा0 बराबर है:"
+   "text": "Q2. In Fig. 10.11, if TP and TQ are the two tangents to a circle with centre O so that ∠POQ = 110°, then ∠PTQ is equal to:"
   },
   {
    "type": "list",
@@ -180,31 +180,31 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: (B) 70o"
+   "text": "Answer: (B) 70°"
   },
   {
    "type": "text",
-   "text": "हल: ∠POQ + ∠PTQ = 180०"
+   "text": "Solution: ∠POQ + ∠PTQ = 180°"
   },
   {
    "type": "text",
-   "text": "=> 110० + ∠PTQ = 180०"
+   "text": "=> 110° + ∠PTQ = 180°"
   },
   {
    "type": "text",
-   "text": "=> ∠PTQ = 180० - 110०"
+   "text": "=> ∠PTQ = 180° - 110°"
   },
   {
    "type": "text",
-   "text": "=> 70०"
+   "text": "=> 70°"
   },
   {
    "type": "text",
-   "text": "Q3. यदि एक बिन्दु P से O केंद्र वाले किसी वृत्त पर PA, PB स्पर्श रेखाएँ 80o के कोण पर झुकी हों, तो"
+   "text": "Q3. If tangents PA and PB from a point P to a circle with centre O are inclined to each other at angle of 80°, then"
   },
   {
    "type": "heading",
-   "text": "∠POA बराबर है",
+   "text": "∠POA is equal to",
    "color": "red"
   },
   {
@@ -219,114 +219,114 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: (A) 50o"
+   "text": "Answer: (A) 50°"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "∠APB = 80०",
+   "term": "Given",
+   "text": "∠APB = 80°",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠APO = 80०/2 = 40०"
+   "text": "Therefore, ∠APO = 80°/2 = 40°"
   },
   {
    "type": "text",
-   "text": "स्पर्श बिंदु पर ∠A = 90० त्रिभुज AOP में,"
+   "text": "At the point of contact ∠A = 90°. In triangle AOP,"
   },
   {
    "type": "text",
-   "text": "=> ∠A + ∠APO + ∠POA = 180०"
+   "text": "=> ∠A + ∠APO + ∠POA = 180°"
   },
   {
    "type": "text",
-   "text": "=> 90० + 40० + ∠POA = 180०"
+   "text": "=> 90° + 40° + ∠POA = 180°"
   },
   {
    "type": "text",
-   "text": "=> ∠POA = 180० - 130०"
+   "text": "=> ∠POA = 180° - 130°"
   },
   {
    "type": "text",
-   "text": "=> ∠POA = 50०"
+   "text": "=> ∠POA = 50°"
   },
   {
    "type": "text",
-   "text": "Q4. सिद्ध कीजिए कि किसी वृत्त के किसी व्यास के सिरों पर खींची गई स्पर्श रेखाएँ समांतर होती है |"
+   "text": "Q4. Prove that the tangents drawn at the ends of a diameter of a circle are parallel."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "O केंद्र वाले वृत्त की दो स्पर्श रेखाएँ AB तथा CD हैं जो वृत्त को X तथा Y पर क्रमश: स्पर्श करती है |",
+   "term": "Given",
+   "text": "AB and CD are two tangents to a circle with centre O touching the circle at X and Y respectively.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: AB || CD"
+   "text": "To prove: AB || CD"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "OX ⊥ AB (स्पर्श बिंदु को केंद्र से मिलाने वाली रेखा स्पर्श बिंदु पर लंब होती है )"
+   "text": "OX ⊥ AB (The line joining the point of contact to the centre is perpendicular at the point of contact)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠BXO = 90०........ (i) इसीप्रकार, OY ⊥ CD",
+   "term": "Therefore,",
+   "text": "∠BXO = 90° . (i) Similarly, OY ⊥ CD",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠DYO = 90०........ (i) समीकरण (i) तथा (ii) जोड़ने पर",
+   "term": "Therefore,",
+   "text": "∠DYO = 90° . (ii) Adding equations (i) and (ii)",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∠BXO + ∠DYO = 90० + 90०"
+   "text": "∠BXO + ∠DYO = 90° + 90°"
   },
   {
    "type": "text",
-   "text": "=> ∠BXO + ∠DYO = 180०"
+   "text": "=> ∠BXO + ∠DYO = 180°"
   },
   {
    "type": "def",
-   "term": "चूँकि एक ही ओर से अंत",
-   "text": "आसन्न कोण संपूरक हैं, इसलिए AB || CD Proved",
+   "term": "Since the interior angles on the same side",
+   "text": "The adjacent angles are supplementary, therefore AB || CD. Proved",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q5. सिद्ध कीजिए की स्पर्श बिन्दु से स्पर्श रेखा पर खींचा गया लंब वृत्त के ंद्र से होकर जाता है|"
+   "text": "Q5. Prove that the perpendicular at the point of contact to the tangent to a circle passes through the centre."
   },
   {
    "type": "text",
-   "text": "(06.एक बिन्दु A से जो एक वृत्त के ंद्र से 5cm दूरी पर है, वृत्त पर स्पर्श रेखा की लंबाई 4cm है | वृत्त की त्रिज्या ज्ञात कीजिए |"
+   "text": "Q6. The length of a tangent from a point A at distance 5 cm from the centre of the circle is 4 cm. Find the radius of the circle."
   },
   {
    "type": "text",
-   "text": "हल: बिंदु A से केंद्र की दुरी (OA) = 5 cm"
+   "text": "Solution: Distance of point A from the centre (OA) = 5 cm"
   },
   {
    "type": "text",
-   "text": "स्पर्श रेखा AB की लंबाई = 4 cm"
+   "text": "Length of tangent AB = 4 cm"
   },
   {
    "type": "text",
-   "text": "वृत्त की त्रिज्या OB =?"
+   "text": "Radius of the circle OB = ?"
   },
   {
    "type": "text",
-   "text": "समकोण त्रिभुज AOB में, पैथागोरस प्रमेय से"
+   "text": "In right triangle AOB, by Pythagoras Theorem"
   },
   {
    "type": "text",
@@ -354,30 +354,30 @@
   },
   {
    "type": "text",
-   "text": "Q7. दो सकेंद्रिय वृत्तों की त्रिज्याएँ 5 cm तथा 3 cm है | बड़े वृत्त की उस जीवा की लंबाई ज्ञात कीजिए जो छोटे वृत्त को स्पर्श करती हो |"
+   "text": "Q7. Two concentric circles are of radii 5 cm and 3 cm. Find the length of the chord of the larger circle which touches the smaller circle."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "text",
-   "text": "दो संकेंद्री वृत्त जिसका केंद्र O है और बड़े वृत्त की जीवा AB है जो छोटे वृत्त को बिंदु M पर प्रतिच्छेद करती है |"
+   "text": "Two concentric circles with centre O and AB is the chord of the larger circle which touches the smaller circle at point M."
   },
   {
    "type": "def",
-   "term": "त्रिज्याएँ क्रमश",
-   "text": "AO = 5 cm और OM = 3 cm है |",
+   "term": "Radii respectively",
+   "text": "AO = 5 cm and OM = 3 cm.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "OM ⊥ AB है | (चूँकि जीवा को केंद्र से मिलाने वाली रेखाखण्ड जीवा पर लंब होती है |)"
+   "text": "OM ⊥ AB. (Since the line segment joining the centre to the chord is perpendicular to the chord.)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "समकोण त्रिभुज AOM में, पाइथागोरस प्रमेय से,",
+   "term": "Therefore,",
+   "text": "In right triangle AOM, by Pythagoras Theorem,",
    "color": "purple"
   },
   {
@@ -406,17 +406,17 @@
   },
   {
    "type": "def",
-   "term": "अत",
+   "term": "Therefore,",
    "text": "AB = 2 × AM",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "= 2 × 4 = 8 cm जीवा की लंबाई 8 cm है |"
+   "text": "= 2 × 4 = 8 cm. The length of the chord is 8 cm."
   },
   {
    "type": "text",
-   "text": "Q8. एक वृत्त के परिगत एक चतुर्भज ABCD खींचा गया है (देखिए आकृति 10.12 ) | सिद्ध कीजिए"
+   "text": "Q8. A quadrilateral ABCD is drawn to circumscribe a circle (see Fig. 10.12). Prove that"
   },
   {
    "type": "text",
@@ -424,49 +424,49 @@
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक O 0 वाले वृत्त के परिगत बना चतुर्भुज है | रेखाएँ AB, BC, CD और AD",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral drawn to circumscribe a circle with centre O. The lines AB, BC, CD and AD",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "क्रमश",
-   "text": "बिंदु P, Q, R और S पर स्पर्श करती हैं |",
+   "term": "respectively. Show that",
+   "text": "touch the circle at points P, Q, R and S respectively.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "AB + CD = AD + BC",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "P और S $ स्पर्श बिंदु हैं |",
+   "term": "Proof",
+   "text": "P and S are points of contact.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AP = AS............... (i) प्रमेय 10.2 से (बाहय बिंदु से खिंची गई स्पर्श रेखाएँ समान लंबाई की होती है |) इसीप्रकार,",
+   "term": "Therefore,",
+   "text": "AP = AS . (i) By Theorem 10.2 (Tangents drawn from an external point are equal in length.) Similarly,",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "BP = BQ............... (ii)"
+   "text": "BP = BQ. (ii)"
   },
   {
    "type": "text",
-   "text": "CR = CQ............... (iii)"
+   "text": "CR = CQ. (iii)"
   },
   {
    "type": "text",
-   "text": "और DR = DS............... (iv) समी० (i), (ii), (iii) और (iv) जोड़ने पर"
+   "text": "and DR = DS . (iv) Adding Eqs. (i), (ii), (iii) and (iv)"
   },
   {
    "type": "text",
@@ -478,92 +478,92 @@
   },
   {
    "type": "text",
-   "text": "Q9. आकृति 10.13 म XY तथा X'Y', O 0 वाले किसी वृत्त पर दो समांतर स्पर्श रेखाएँ हैं और स्पर्श बिन्दु C पर स्पर्श रेखा AB, XY को A तथा X'Y' को B पर प्रतिच्छेद करती है | सिद्ध कीजिए"
+   "text": "Q9. In Fig. 10.13, XY and X'Y' are two parallel tangents to a circle with centre O and another tangent AB with point of contact C intersecting XY at A and X'Y' at B. Prove"
   },
   {
    "type": "text",
-   "text": "की ८/08 = 90o है |"
+   "text": "that ∠AOB = 90°."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "XY तथा X'Y', O केंद्र वाले किसी वृत्त पर दो समांतर स्पर्श रेखाएँ हैं और स्पर्श बिन्दु C पर स्पर्श रेखा AB, XY को A तथा X'Y' को B पर प्रतिच्छेद करती है |",
+   "term": "Given",
+   "text": "XY and X'Y' are two parallel tangents to a circle with centre O and tangent AB with point of contact C intersects XY at A and X'Y' at B.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "८/१08 = 90o",
+   "term": "To prove",
+   "text": "∠AOB = 90°",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "DAOP और DAOC मैं"
+   "text": "In ΔAOP and ΔAOC"
   },
   {
    "type": "text",
-   "text": "PA = CA (भुजा) प्रमेय 10.2 से"
+   "text": "PA = CA (Side) by Theorem 10.2"
   },
   {
    "type": "text",
-   "text": "८/९0 = ८/#0८0 90% प्रत्येक"
+   "text": "∠APO = ∠ACO = 90° each"
   },
   {
    "type": "text",
-   "text": "AO = AO उभयनिष्ठ कर्ण RHS सर्वागसमता नियम से DAOP @ DAOC"
+   "text": "AO = AO Common hypotenuse. By RHS congruence rule, ΔAOP ≅ ΔAOC"
   },
   {
    "type": "text",
-   "text": "इसलिए, ८१,860 = ८06/#0 (i) BY CPCT इसीप्रकार DBOQ @ DBOC"
+   "text": "Therefore, ∠PAO = ∠CAO . (i) by CPCT. Similarly, ΔBOQ ≅ ΔBOC"
   },
   {
    "type": "text",
-   "text": "इसलिए, ८ (080 = ८0७80 (ii) BY CPCT अब XY || X'Y' दिया है |"
+   "text": "Therefore, ∠QBO = ∠CBO . (ii) by CPCT. Now XY || X'Y' is given."
   },
   {
    "type": "text",
-   "text": "इसलिए, ८?/06 + ८080 = 80* (तिर्यक रेखा के एक ही ओर के अंत:कोणों का योग )"
+   "text": "Therefore, ∠PAC + ∠QBC = 180° (Sum of interior angles on the same side of a transversal)"
   },
   {
    "type": "text",
-   "text": "या (८।?/0 + ८0८/0) + (८080 + ८0७80) = 80*"
+   "text": "or (∠PAO + ∠CAO) + (∠QBO + ∠CBO) = 180°"
   },
   {
    "type": "text",
-   "text": "या (८00 + ८0/0) + (८0७80 + ८0८80) = 80*. (समी० (i) तथा (ii) के प्रयोग से )"
+   "text": "or (∠CAO + ∠CAO) + (∠CBO + ∠CBO) = 180° (Using Eqs. (i) and (ii))"
   },
   {
    "type": "text",
-   "text": "या 2 ८0/0 + 2 ८080 = 80%*"
+   "text": "or 2∠CAO + 2∠CBO = 180°"
   },
   {
    "type": "text",
-   "text": "या 2 (८0७/0 + ८080) = 80*"
+   "text": "or 2(∠CAO + ∠CBO) = 180°"
   },
   {
    "type": "text",
-   "text": "या ८0/0 + ८080 = 90*................ (iii) अब त्रिभुज AOB में,"
+   "text": "or ∠CAO + ∠CBO = 90° . (iii) Now in triangle AOB,"
   },
   {
    "type": "text",
-   "text": "८१08 + ८2 0७/.0 + ८2080 = 80*"
+   "text": "∠AOB + ∠CAO + ∠CBO = 180°"
   },
   {
    "type": "text",
-   "text": "2/१08 + 90* = 80*"
+   "text": "∠AOB + 90° = 180°"
   },
   {
    "type": "text",
-   "text": "८/१08 = 80* - 90*"
+   "text": "∠AOB = 180° - 90°"
   },
   {
    "type": "text",
@@ -571,120 +571,120 @@
   },
   {
    "type": "text",
-   "text": "Q10. सिद्ध कीजिए कि किसी बाहय बिन्दु से किसी वृत्त पर खींची गई स्पर्श रेखाओं के बीच का कोण स्पर्श बिन्दुओं को मिलाने वाले रेखाखंड द्वारा केद्र पर अंतरित कोण का संपूरक होता है |"
+   "text": "Q10. Prove that the angle between the two tangents drawn from an external point to a circle is supplementary to the angle subtended by the line-segment joining the points of contact at the centre."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "O केंद्र वाले वृत्त की की बाहय बिंदु P से खिंची गई स्पर्श रेखाओं AP तथा BP है |",
+   "term": "Given",
+   "text": "AP and BP are tangents drawn from an external point P to a circle with centre O.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "८१08 + ८/?8 = 80%",
+   "term": "To prove",
+   "text": "∠AOB + ∠APB = 180°",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "OA ⊥ AP और OB ⊥ BP (चूँकि स्पर्श रेखा से केंद्र को मिलाने वाली रेखाखंड लंब होती है |)"
+   "text": "OA ⊥ AP and OB ⊥ BP (Since the line segment joining the centre to the point of contact is perpendicular to the tangent.)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "८0/0? = 907........... (i)",
+   "term": "Therefore,",
+   "text": "∠OAP = 90° . (i)",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "और ८08? = 90*........... (ii) चूँकि APBO एक चतुर्भुज है इसलिए,"
+   "text": "and ∠OBP = 90° . (ii) Since APBO is a quadrilateral, therefore,"
   },
   {
    "type": "text",
-   "text": "८(0/0? + ८08 + ८08? + ८28 = 360%"
+   "text": "∠OAP + ∠AOB + ∠OBP + ∠APB = 360°"
   },
   {
    "type": "text",
-   "text": "=> 90* + ८08 + 90* + ८/.?8 = 360\""
+   "text": "=> 90° + ∠AOB + 90° + ∠APB = 360°"
   },
   {
    "type": "text",
-   "text": "=> 480* + ८/08 + ८/?8 = 360\""
+   "text": "=> 180° + ∠AOB + ∠APB = 360°"
   },
   {
    "type": "text",
-   "text": "=> ८08 + ८/0?8 = 360? - 480*"
+   "text": "=> ∠AOB + ∠APB = 360° - 180°"
   },
   {
    "type": "text",
-   "text": "=> ८१08 + ८#?8 = 480* Proved"
+   "text": "=> ∠AOB + ∠APB = 180° Proved"
   },
   {
    "type": "text",
-   "text": "Q11. सिद्ध कीजिए कि किसी वृत्त के परिगत समान्तर चतुर्भुज समचतुर्भुज होता है |"
+   "text": "Q11. Prove that the parallelogram circumscribing a circle is a rhombus."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक O 0 वाले वृत्त के परिगत बना समांतर चतुर्भुज है | रेखाएँ AB, BC, CD",
+   "term": "Given",
+   "text": "ABCD is a parallelogram circumscribing a circle with centre O. Lines AB, BC, CD",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "और AD क्रमश",
-   "text": "बिंदु P, Q, R और S पर स्पर्श करती हैं |",
+   "term": "and AD respectively",
+   "text": "touch the circle at points P, Q, R and S respectively.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "ABCD एक समचतुर्भुज है |",
+   "term": "To prove",
+   "text": "ABCD is a rhombus.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "चूँकि ABCD एक समांतर चतुर्भुज है इसलिए",
+   "term": "Proof",
+   "text": "Since ABCD is a parallelogram, therefore",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "AB = CD............ (i) (समांतर चतुर्भुज की सम्मुख भुजा)"
+   "text": "AB = CD . (i) (Opposite sides of a parallelogram)"
   },
   {
    "type": "text",
-   "text": "इसीप्रकार, BC = AD......... (ii) अब, P और S $ स्पर्श बिंदु हैं |"
+   "text": "Similarly, BC = AD . (ii) Now, P and S are points of contact."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AP = AS............... (iii) प्रमेय 10.2 से (बाहय बिंदु से खिंची गई स्पर्श रेखाएँ समान लंबाई की होती है |) इसीप्रकार,",
+   "term": "Therefore,",
+   "text": "AP = AS . (iii) By Theorem 10.2 (Tangents drawn from an external point are equal in length.) Similarly,",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "BP = BQ............... (iv)"
+   "text": "BP = BQ. (iv)"
   },
   {
    "type": "text",
-   "text": "CR = CQ............... (v)"
+   "text": "CR = CQ. (v)"
   },
   {
    "type": "text",
-   "text": "और DR = DS............... (vi) समी० (iii), (iv), (v) और (vi) जोड़ने पर"
+   "text": "and DR = DS . (vi) Adding Eqs. (iii), (iv), (v) and (vi)"
   },
   {
    "type": "text",
@@ -692,19 +692,19 @@
   },
   {
    "type": "text",
-   "text": "या AB + CD = AD + BC"
+   "text": "or AB + CD = AD + BC"
   },
   {
    "type": "text",
-   "text": "या AB + AB = AD + AD समी० (i) तथा (ii) से"
+   "text": "or AB + AB = AD + AD From Eqs. (i) and (ii)"
   },
   {
    "type": "text",
-   "text": "या 2 AB = 2 AD"
+   "text": "or 2 AB = 2 AD"
   },
   {
    "type": "text",
-   "text": "या AB = AD......... (vii) समीकरण (i), (ii) और (vii) से"
+   "text": "or AB = AD . (vii) From equations (i), (ii) and (vii)"
   },
   {
    "type": "text",
@@ -712,39 +712,39 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "ABCD एक समचतुर्भुज है | Proved",
+   "term": "Therefore,",
+   "text": "ABCD is a rhombus. Proved",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q12. 4cm त्रिज्या वाले एक वृत्त के परिगत एक त्रिभुज ABC इस खींचा गया है की रेखाखंड BD और DC 00 (जिनमें स्पर्श बिन्दु D द्वारा BC विभाजित है ) लंबाई क्रमशः 8 8 cm और 6 cm हैं ( देखिए आकृति 10.14) | भुजाएँ AB और AC ज्ञात कीजिए |"
+   "text": "Q12. A triangle ABC is drawn to circumscribe a circle of radius 4 cm such that the segments BD and DC into which BC is divided by the point of contact D are of lengths 8 cm and 6 cm respectively (see Fig. 10.14). Find the sides AB and AC."
   },
   {
    "type": "text",
-   "text": "हल: माना AF = AE = x cm (प्रमेय 10.2 से)"
+   "text": "Solution: Let AF = AE = x cm (By Theorem 10.2)"
   },
   {
    "type": "text",
-   "text": "इसी प्रकार CD = CE = 6 cm"
+   "text": "Similarly, CD = CE = 6 cm"
   },
   {
    "type": "text",
-   "text": "और BD = BF = 8 cm"
+   "text": "and BD = BF = 8 cm"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AB = 8 + x cm, BC = 8 + 6 = 14 cm और AC = 6 + x cm",
+   "term": "Therefore,",
+   "text": "AB = 8 + x cm, BC = 8 + 6 = 14 cm and AC = 6 + x cm",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "OD = OF = OE = 4 cm (त्रिज्या) अब त्रिभुज का क्षेत्रफल हेरॉन सूत्र से"
+   "text": "OD = OF = OE = 4 cm (Radius) Now area of the triangle by Heron's formula"
   },
   {
    "type": "text",
-   "text": "a = 8 + x cm, b = 14 cm और c = 6 + x cm समीकरण (i) और (ii) से चूँकि दोनों त्रिभुज ABC के क्षेत्रफल हैं |"
+   "text": "a = 8 + x cm, b = 14 cm and c = 6 + x cm. From equations (i) and (ii), since both are areas of triangle ABC,"
   },
   {
    "type": "text",
@@ -760,11 +760,11 @@
   },
   {
    "type": "text",
-   "text": "=> 48x = 16 (14 + x) सरल करने पर"
+   "text": "=> 48x = 16(14 + x) On simplifying"
   },
   {
    "type": "text",
-   "text": "=> 3x = (14 + x) सरल करने पर"
+   "text": "=> 3x = (14 + x) On simplifying"
   },
   {
    "type": "text",
@@ -780,51 +780,51 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "भुजाएँ AB = 8 + 7 = 15 cm और AC = 6 + 7 = 13 cm",
+   "term": "Therefore,",
+   "text": "Sides AB = 8 + 7 = 15 cm and AC = 6 + 7 = 13 cm",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q13. सिद्ध कीजिए की वृत्त के परिगत बनी चतुर्भुज की आमने - सामने भुजाएँ केंद्र पर संपूरक कोण अंतरित करती हैं |"
+   "text": "Q13. Prove that opposite sides of a quadrilateral circumscribing a circle subtend supplementary angles at the centre of the circle."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD O 0 वाले एक वृत्त के परिगत बना चतुर्भुज है |",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral circumscribing a circle with centre O.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "∠AOB + ∠COD = 180°",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ΔAOP ≅ ΔAOR प्रमेय 10.2 से | अतः ∠1 = ∠2 ......... (i) संगत भाग",
+   "term": "Proof",
+   "text": "ΔAOP ≅ ΔAOR by Theorem 10.2. Therefore ∠1 = ∠2 . (i) Corresponding parts",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इसी प्रकार, ∠3 = ∠4 ......... (ii) ; ∠5 = ∠6 ......... (iii) ; ∠7 = ∠8 ......... (iv)"
+   "text": "Similarly, ∠3 = ∠4 . (ii); ∠5 = ∠6 . (iii); ∠7 = ∠8 . (iv)"
   },
   {
    "type": "text",
-   "text": "अब ∠1 + ∠2 + ∠3 + ∠4 + ∠5 + ∠6 + ∠7 + ∠8 = 360° (केंद्र पर अंतरित कोण)"
+   "text": "Now ∠1 + ∠2 + ∠3 + ∠4 + ∠5 + ∠6 + ∠7 + ∠8 = 360° (Angles subtended at the centre)"
   },
   {
    "type": "text",
-   "text": "या ∠2 + ∠2 + ∠3 + ∠3 + ∠6 + ∠6 + ∠7 + ∠7 = 360° ; समी० (i) (ii) (iii) और (iv) के प्रयोग से:"
+   "text": "or ∠2 + ∠2 + ∠3 + ∠3 + ∠6 + ∠6 + ∠7 + ∠7 = 360°; Using Eqs. (i), (ii), (iii) and (iv):"
   },
   {
    "type": "text",
-   "text": "या 2∠2 + 2∠3 + 2∠6 + 2∠7 = 360° ⇒ 2(∠2 + ∠3 + ∠6 + ∠7) = 360° ⇒ (∠2 + ∠3 + ∠6 + ∠7) = 360°/2 ⇒ ∠AOB + ∠COD = 180° Proved"
+   "text": "or 2∠2 + 2∠3 + 2∠6 + 2∠7 = 360° ⇒ 2(∠2 + ∠3 + ∠6 + ∠7) = 360° ⇒ (∠2 + ∠3 + ∠6 + ∠7) = 360°/2 ⇒ ∠AOB + ∠COD = 180° Proved"
   },
   {
    "type": "icons",
@@ -832,19 +832,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 10.1"
+     "label": "Exercise 10.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रश्नावली 10.2"
+     "label": "Exercise 10.2"
     },
     {
      "icon": "ic_3",
-     "label": "की त्रिज्या है"
+     "label": "of the circle is"
     },
     {
      "icon": "ic_4",
-     "label": "∠POA बराबर है"
+     "label": "∠POA is equal to"
     }
    ]
   }

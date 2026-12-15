@@ -1,21 +1,21 @@
 {
- "title": "पाठ - 4 पूर्ण प्रतिस्पर्धा की स्थिति में फर्म का सिद्धांत",
+ "title": "Chapter 4 - Theory of a Firm under Perfect Competition",
  "subtitle": "MICROECONOMICS · GRADE 12 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "स्मरणीय बिन्दु- प्रत्येक फर्म को यह निर्णय लेना पड़ता है कि कितना उत्पादन करना है। यह मान्यता है कि प्रत्येक फर्म कठोर रूप से लाभ अधिकतमकर्ता होती है। एक फर्म के संतुलन के आधार पर फर्म का पूर्ति वक्र ज्ञात किया जाता है। व्यक्तिगत फर्मों के पूर्ति वक्रों को समूहित किया जाता है तथा बाज़ार पूर्ति वक्र प्राप्त किया जाता है।"
+   "text": "Points to Remember: Every firm has to decide how much to produce. It is assumed that every firm is strictly a profit maximizer. The supply curve of a firm is derived on the basis of firm equilibrium. Supply curves of individual firms are aggregated to obtain the market supply curve."
   },
   {
    "type": "text",
-   "text": "पूर्ण प्रतिस्पर्धा-पारिभाषिक लक्षण क्रेताओं और विक्रेताओं की बड़ी संख्या समरूप वस्तु पूर्ण ज्ञान स्वतन्त्र प्रवेश व छोड़ना स्वतन्त्र निर्णय लेना पूर्ण गतिशीलता अतिरिक्त यातायात लागत का अभाव संप्राप्ति किसी वस्तु की बिक्री करने से एक फर्म को, जो कुल रकम प्राप्त होती है उसे फर्म की संप्राप्ति कहा जायेगा। कुल संप्राप्ति वह है जो एक फर्म को विक्रय करने पर कुल मौद्रिक प्राप्तियां होती हैं। सीमान्त संप्राप्ति वह राशि है जो वस्तु की अंतिम इकाई बेचकर प्राप्त की जाती हैं। सीमान्त प्राप्ति कुल संप्राप्ति का वह अंतर है, जो उत्पादन की एक अतिरिक्त इकाई बेचकर प्राप्त होता है। औसत संप्राप्ति से अभिप्राय है उत्पादन की प्रति इकाई की बिक्री से प्राप्त संप्राप्ति।"
+   "text": "Perfect Competition - Defining characteristics: Large number of buyers and sellers, homogeneous product, perfect knowledge, free entry and exit, independent decision making, perfect mobility, absence of additional transportation costs. Revenue: The total amount of money received by a firm from the sale of a commodity is called revenue of the firm. Total revenue is the total monetary receipts obtained by a firm on selling output. Marginal revenue is the amount received from selling the last unit of output. Marginal revenue is the change in total revenue obtained by selling an additional unit of output. Average revenue refers to the revenue received per unit of output sold."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 4 पूर्ण प्रतिस्पर्धा की स्थिति में फर...",
+   "caption": "Chapter 4 - Theory of a Firm under Perfect Competition",
    "color": "green"
   },
   {
@@ -32,123 +32,123 @@
   },
   {
    "type": "text",
-   "text": "TR = TRn - TRn - 1 संप्राप्ति की अवधारणा"
+   "text": "TR = TR_n - TR_{n-1}. Concept of Revenue."
   },
   {
    "type": "def",
-   "term": "कुल संप्राप्ति TR",
-   "text": "यह वह मौद्रिक राशि होती है जो एक निश्चित समयावधि में फर्म को उत्पाद की दी हुई इकाईयों की बिक्री से प्राप्त होती है।",
+   "term": "Total Revenue (TR)",
+   "text": "This is the monetary amount obtained by a firm from the sale of a given quantity of output within a specified time period.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "TR = कीमत (AR) × बेची गई मात्रा (Q) अथवा TR = MR"
+   "text": "TR = Price (AR) × Quantity Sold (Q) or TR = ∑ MR."
   },
   {
    "type": "def",
-   "term": "औसत संप्राप्ति",
-   "text": "बेची गई वस्तु की प्रति इकाई सम्प्राप्ति को औसत संप्राप्ति कहते हैं। यह वस्तु की कीमत के बराबर होती है।",
+   "term": "Average Revenue",
+   "text": "Revenue per unit of output sold is called average revenue. It is equal to the price of the commodity.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अथवा AR = कीमत वस्तु की एक अतिरिक्त इकाई बेचने से कुल संप्राप्ति में होने वाला परिवर्तन सीमांत संप्राप्ति कहलाता है।"
+   "text": "Alternatively, AR = Price. The change in total revenue resulting from the sale of one additional unit of output is called marginal revenue."
   },
   {
    "type": "text",
-   "text": "or MRn = MRn - TRn-1 MR तथा AR में संबंध जब MR > AR, AR बढ़ता है।"
+   "text": "or MR_n = TR_n - TR_{n-1}. Relationship between MR and AR: When MR > AR, AR rises."
   },
   {
    "type": "text",
-   "text": "जब MR = AR, AR अधिकतम तथा स्थिर होता है। जब MR < AR, AR घटता है।"
+   "text": "When MR = AR, AR is maximum and constant. When MR < AR, AR falls."
   },
   {
    "type": "text",
-   "text": "जब प्रति इकाई कीमत स्थिर रहती है तब औसत, सीमांत व कुल संप्राप्ति में संबंध (पूर्ण प्रतियोगिता) a. औसत व सीमांत संप्राप्ति उत्पादन के सभी स्तरों पर स्थिर रहती है तथा इनका वक्र ह-अक्ष के समांतर होता है। b. कुल संप्राप्ति स्थिर दर से बढ़ती है व इसका वक्र मूल बिन्दु से गुजरने वाली सीधी धनात्मक ढ़ाल वाली 45° रेखा के समान होता है। जब वस्तु की अतिरिक्त मात्रा बेचने के लिए प्रति इकाई कीमत घटाई जाए अथवा एकाधिकार व एकाधिकारात्मक बाजार में TR, AR तथा MR में संबंध। a."
+   "text": "Relationship between average, marginal and total revenue when per unit price remains constant (Perfect Competition): a. Average and marginal revenue remain constant at all levels of output and their curve is parallel to the horizontal axis. b. Total revenue increases at a constant rate and its curve resembles a straight line with a positive slope of 45° passing through the origin. When per unit price is reduced to sell an additional quantity of the commodity, or in monopoly and monopolistic competition markets, the relationship between TR, AR and MR: a."
   },
   {
    "type": "text",
-   "text": "AR व MR वक्र नीचे की ओर गिरते हुए ऋणात्मक ढ़ाल वाले होते हैं। MR वक्र&२ वक्र के नीचे रहता है। b. MR, AR की तुलना में दो गुणा दर से घटता है, यदि दोनों वक्र सीधी रेखा हो। c. TR घटते हुए दर से बढ़ता है MR भी घटता है परन्तु धनात्मक रहता है। d. TR में उस स्थिति तक वृद्धि होती है जब तक MR धनात्मक होता है जहाँ MR शून्य होगा वहाँ TR अधिकतम होता है और जब MR ऋणात्मक हो जाता है तब TR घटने लगता है।"
+   "text": "AR and MR curves slope downwards with a negative slope. MR curve lies below the AR curve. b. MR falls at twice the rate of AR, if both curves are straight lines. c. TR increases at a diminishing rate while MR also falls but remains positive. d. TR increases as long as MR is positive; where MR is zero, TR is maximum, and when MR becomes negative, TR begins to fall."
   },
   {
    "type": "text",
-   "text": "उत्पादक संतुलन की अवधारणा उत्पादक का संतुलन वह अवस्था है, जिसमें उत्पादक को प्राप्त होने वाले लाभ अधिकतम होते हैं। वह उस अवस्था को बदलना नहीं चाहता है। सीमांत लागत व सीमांत संप्राप्ति विचारधारा: इस विचारधारा के अनुसार संतुलन की शर्ते निम्न हैं- a. सीमांत संप्राप्ति व सीमांत लागत समान हों। b. संतुलन बिन्दु के पश्चात्‌ उत्पादन में वृद्धि की स्थिति में सीमांत लागत संप्राप्ति से अधिक हो।"
+   "text": "Concept of Producer's Equilibrium: Producer's equilibrium is that state where the profit received by the producer is maximum. He does not want to change that state. Marginal Cost and Marginal Revenue approach: According to this approach, the conditions for equilibrium are as follows: a. Marginal revenue and marginal cost are equal. b. Marginal cost is greater than marginal revenue in the event of an increase in output beyond the equilibrium point."
   },
   {
    "type": "text",
-   "text": "पूर्ण प्रतियोगिता के अन्तर्गत संप्राप्ति की अवधारणाओं में अंतर्सबंध पूर्ण प्रतियोगिता फर्म कीमत स्वीकारक (Pricetaker) होती है। इसका कीमत पर कोई नियंत्रण नहीं होता। जो कीमत बाज़ार माँग तथा बाज़ार पूर्ति द्वारा निर्धारित होती है, वह प्रत्येक फर्म को स्वीकार करनी पड़ती है। कीमत प्रत्येक इकाई पर समान रहने पर AR वक्र -अक्ष के समांतर होता है। गिरि वक्र यदि स्थिर रहे तो MR वक्र भी स्थिर होगा तथा AR वक्र एवं MR वक्र एक ही हो जायेंगे अर्थात्‌ उत्पादन के"
+   "text": "Interrelationship among revenue concepts under perfect competition: A perfectly competitive firm is a price taker. It has no control over price. The price determined by market demand and market supply has to be accepted by every firm. Since price remains constant at every unit, the AR curve is parallel to the horizontal axis. If the AR curve remains constant, the MR curve will also remain constant, and the AR curve and MR curve will coincide, meaning at"
   },
   {
    "type": "text",
-   "text": "प्रत्येक स्तर (AR = MR होगा)। TR वक्र मूल बिन्दु से शुरू तो हुआ हो एक सीधी रेखा होता है, जो समान दर पर (स्थिर MR) बढ़ता है।"
+   "text": "every level of output (AR = MR). The TR curve starts from the origin and is a straight line, increasing at a constant rate (constant MR)."
   },
   {
    "type": "text",
-   "text": "एकाधिकार बाज़ार तथा एकाधिकारिक प्रतियोगी बाज़ार में TR, MR तथा AR में अंतर्सबंध एकाधिकार तथा एकाधिकारिक, प्रतियोगी बाज़ार में औसत संप्राप्ति वक्र तथा सीमान्त संप्राप्ति वक्र बाएँ से दाएँ नीचे की ओर गिरते हुए होते हैं। इसका अर्थ है कि एकाधिकार या एकाधिकारिक प्रतियोगी बाज़ार में उत्पादक को अधिक मात्रा विक्रय करने के लिए कीमत कम करनी पड़ती है। जब AR कम होता है तो MR उससे अधिक दर से कम होता है। TR पहले घटती दर पर पहुंचता है, अपने अधिकतम पर पहुँचता है और फिर गिरने लगता है।"
+   "text": "Interrelationship among TR, MR and AR in Monopoly Market and Monopolistic Competitive Market: In monopoly and monopolistic competitive markets, average revenue curve and marginal revenue curve slope downwards from left to right. This means that in a monopoly or monopolistic competitive market, the producer has to reduce the price to sell a larger quantity. When AR falls, MR falls at a faster rate. TR first increases at a diminishing rate, reaches its maximum, and then begins to fall."
   },
   {
    "type": "text",
-   "text": "उत्पादक संतुलन उत्पादक संतुलन से अभिप्राय उस स्थिति से है, जब उत्पादक अधिकतम लाभ कम हो रहा है। एक उत्पादक का संतुलन उत्पादन के उस स्तर पर होता है जहाँ लाभ अधिकतम होता है अर्थात्‌"
+   "text": "Producer's Equilibrium: Producer's equilibrium refers to the situation when the producer's profit is maximized. A producer's equilibrium is at that level of output where profit is maximum, i.e.,"
   },
   {
    "type": "text",
-   "text": "लाभ = TR - TC अधिकतम हो।"
+   "text": "Profit = TR - TC is maximum."
   },
   {
    "type": "text",
-   "text": "जहाँ TR = कुल संप्राप्ति, TC = कुल लागत जब TR > TC तो इसे असामान्य लाभ की स्थिति कहा जाता है। जब TR < TC तो इसे हानि की स्थिति कहा जाता है।"
+   "text": "Where TR = Total Revenue, TC = Total Cost. When TR > TC, it is called a situation of abnormal profit. When TR < TC, it is called a situation of loss."
   },
   {
    "type": "text",
-   "text": "सीमांत संप्राप्ति तथा सीमांत लागत दृष्टिकोण इसके अनुसार उत्पादक तब संतुलन में होता है जब"
+   "text": "Marginal Revenue and Marginal Cost Approach: According to this, a producer is in equilibrium when:"
   },
   {
    "type": "text",
-   "text": "i. MR =MC ii. MC बढ़ रहा हो।"
+   "text": "i. MR = MC, ii. MC is rising."
   },
   {
    "type": "text",
-   "text": "यदि MR = MC हो परन्तु उस बिन्दु पर MC घट रहा हो तो वह उत्पादक संतुलन बिन्दु नहीं है।"
+   "text": "If MR = MC but MC is falling at that point, it is not a producer equilibrium point."
   },
   {
    "type": "text",
-   "text": "कुछ महत्त्वपूर्ण बिन्दु"
+   "text": "Some Important Points"
   },
   {
    "type": "text",
-   "text": "जब TR = TC हो तो उसे समविच्छेद बिन्दु (8 neck Even Point) या लाभ कहा जाता है। यह एक ऐसा बिन्दु होता है, जिस पर उत्पादक को न लाभ होता है न हानि।"
+   "text": "When TR = TC, it is called the Break-Even Point or normal profit point. This is a point at which the producer earns neither profit nor loss."
   },
   {
    "type": "text",
-   "text": "जब AR = AVC हो तो उसे उत्पादन बन्दी बिन्दु कहा जाता हैं लाभ अधिकतमीकरण करने वाली फर्म किसी ऐसे उत्पादन स्तर पर कार्यशील नहीं रहेगी जहाँ बाज़ार कीमत औसत परिवर्ती लागत की तुलना में कम हो। दीर्घकाल में फर्म किसी ऐसे उत्पादन स्तर पर कार्यशील नहीं रहेगी जहां बाज़ार कीमत औसत लागत की तुलना में कम हो।"
+   "text": "When AR = AVC, it is called the shutdown point. A profit-maximizing firm will not operate at any level of output where market price is less than average variable cost. In the long run, a firm will not operate at any level of output where market price is less than average cost."
   },
   {
    "type": "text",
-   "text": "जब TR = TC हो तो इसे सामान्य लाभ बिन्दु कहा जाता है। जब TR > TC हो तो इसे अधिसामान्य लाभ बिन्दु कहा जाता है।"
+   "text": "When TR = TC, it is called the normal profit point. When TR > TC, it is called the supernormal profit point."
   },
   {
    "type": "text",
-   "text": "पूर्ति का अर्थ किसी वस्तु की पूर्ति से अभिप्राय एक समयावधि में एक वस्तु की विभिन्न कीमतों पर उत्पादक द्वारा बेची जाने वाली विभिन्न मात्राओं से है। अन्य शब्द में किसी वस्तु की पूर्ति से अभिप्राय उस अनुसूची या तालिका से है, जो वस्तु की उन मात्राओं को दर्शाती है, जो उत्पादक वस्तु की विभिन्न कीमतों पर एक निश्चित समय पर बेचने के लिए तैयार है।"
+   "text": "Meaning of Supply: Supply of a commodity refers to the various quantities of a commodity that a producer is willing to sell at various prices during a period of time. In other words, supply of a commodity refers to the schedule or table showing those quantities of the commodity which the producer is willing to sell at various prices at a fixed time."
   },
   {
    "type": "text",
-   "text": "किसी वस्तु की पूर्ति को प्रभावित करने वाले कारक वस्तु की कीमत अन्य संबंधित वस्तुओं की कीमतें आगतों की कीमतें उत्पादक की तकनीक फर्मों की संख्या फर्मों का उद्देश्य कर तथा आर्थिक सहायता से संबंधित सरकारी नीति।"
+   "text": "Factors affecting supply of a commodity: Price of the commodity, prices of related goods, prices of inputs, technology of the producer, number of firms, objective of firms, government policy regarding taxes and subsidies."
   },
   {
    "type": "text",
-   "text": "पूर्ति वक्र एवं उसका ढ़ाल पूर्ति वक्र का ढ़ाल धनात्मक होता है। यह वस्तु की कीमत तथा उसकी पूर्ति में प्रत्यक्ष संबंध को बताता है।"
+   "text": "Supply Curve and its Slope: The slope of the supply curve is positive. It shows a direct relationship between the price of a commodity and its supply."
   },
   {
    "type": "text",
-   "text": "पूर्ति वक्र का ढाल = कीमत में परिवर्तन / पूर्ति मात्रा में परिवर्तन पूर्ति अनुसूची पूर्ति अनुसूची एक तालिका है जो वस्तु की विभिन्न संभव कीमतों पर बिक्री के लिए प्रस्तुत की जाने वाली उस वस्तु की विभिन्न मात्राओं को दर्शाती है। यह दो प्रकार की हो सकती है-व्यक्तिगत पूर्ति अनुसूची तथा बाज़ार पूर्ति अनुसूची। व्यक्तिगत पूर्ति अनुसूची से अभिप्राय बाज़ार में किसी एक फर्म की पूर्ति अनुसूची से है। बाज़ार पूर्ति अनुसूची से अभिप्राय बाज़ार में किसी विशेष वस्तु का उत्पादन करने वाली सभी फर्मों की पूर्ति के योग से है।"
+   "text": "Slope of supply curve = Change in price / Change in quantity supplied. Supply Schedule: A supply schedule is a table showing the various quantities of a commodity offered for sale at various possible prices. It can be of two types - individual supply schedule and market supply schedule. Individual supply schedule refers to the supply schedule of a single firm in the market. Market supply schedule refers to the sum of supplies of all firms producing a particular commodity in the market."
   },
   {
    "type": "text",
-   "text": "पूर्ति वक्र पूर्ति वक्र पूर्ति अनुसूची का रेखाचित्रीय प्रस्तुतीकरण है। यह किसी वस्तु की विभिन्न संभव कीमतों पर बिक्री के लिए प्रस्तुत की जाने वाले अलार्म (no profit no loss) उस वस्तु की विभिन्न मात्राओं को एक रेखाचित्र में दर्शाती है। पूर्ति वक्र दो प्रकार का हो सकता है– है-व्यक्तिगत पूर्ति वक्र तथा बाज़ार पूर्ति वक्र। व्यक्तिगत पूर्ति वक्र बाज़ार में एक व्यक्ति फर्म की पूर्ति को रेखाचित्र के रूप में दर्शाता है। बाज़ार पूर्ति वक्र संपूर्ण (फर्मों के जोड़) की पूर्ति को रेखाचित्र के रूप में दर्शाता है।"
+   "text": "Supply Curve: The supply curve is the graphical representation of the supply schedule. It shows in a graph the various quantities of a commodity offered for sale at various possible prices. The supply curve can be of two types - individual supply curve and market supply curve. Individual supply curve represents the supply of an individual firm in the market graphically. Market supply curve represents the total supply (sum of firms) graphically."
   },
   {
    "type": "text",
-   "text": "पूर्ति के निर्धारक तत्व पूर्ति फलन किसी वस्तु की पूर्ति तथा उसके निर्धारक तत्वों के बीच के फलनात्मक संबंध का अध्ययन करता है। इसे निम्नलिखित समीकरण द्वारा प्रकट किया गया है-"
+   "text": "Determinants of Supply: Supply function studies the functional relationship between the supply of a commodity and its determinants. It is expressed by the following equation:"
   },
   {
    "type": "text",
@@ -156,151 +156,151 @@
   },
   {
    "type": "text",
-   "text": "जहाँ Sn = वस्तु x की पूर्ति"
+   "text": "Where S_n = Supply of commodity x"
   },
   {
    "type": "text",
-   "text": "Pn = वस्तु x की कीमत"
+   "text": "P_n = Price of commodity x"
   },
   {
    "type": "text",
-   "text": "Pr = संबंधित वस्तुओं की कीमत"
+   "text": "P_r = Price of related goods"
   },
   {
    "type": "text",
-   "text": "G = फर्म का उद्देश्य"
+   "text": "G = Objective of the firm"
   },
   {
    "type": "text",
-   "text": "Gp = सरकारी नीतियां"
+   "text": "G_p = Government policies"
   },
   {
    "type": "text",
-   "text": "C = लागत"
+   "text": "C = Cost"
   },
   {
    "type": "text",
-   "text": "T = तकनीक की स्थिति"
+   "text": "T = State of technology"
   },
   {
    "type": "text",
-   "text": "N = फर्मी की संख्या वस्तु की अपनी कीमत या वस्तु की पूर्ति में धनात्मक संबंध है। कीमत बढ़ने पर पूर्ति बढ़ती है तथा विपरीत। संबंधित वस्तुओं की कीमत तथा वस्तु की पूर्ति में ऋणात्मक संबंध है। संबंधित वस्तुओं की कीमत बढ़ने पर वस्तु की पूर्ति कम होती है तथा विपरीत। यदि फर्म का उद्देश्य लाभ को अधिकतम करना है, तो केवल अधिक कीमत पर पूर्ति में वृद्धि की जायेगी। वस्तु की उत्पादन लागत तथा पूर्ति में ऋणात्मक संबंध है। वस्तु की उतपादन लागत बढ़ने पर पूर्ति कम होगी तथा विपरीत।"
+   "text": "N = Number of firms. There is a positive relationship between a commodity's own price and its supply. With an increase in price, supply increases and vice versa. There is a negative relationship between the price of related goods and supply of the commodity. With an increase in the price of related goods, supply of the commodity decreases and vice versa. If the firm's objective is profit maximization, supply will be increased only at a higher price. There is a negative relationship between cost of production and supply. With an increase in cost of production, supply will decrease and vice versa."
   },
   {
    "type": "text",
-   "text": "सरकारी नीतियाँ भी पूर्ति को प्रभावित करती हैं। जिस वस्तु पर कर बढ़ाया जाता है उसकी पूर्ति कम हो जाती है तथा विपरीत। जिस वस्तु पर आर्थिक सहायता बढ़ाई जाती है उसकी पूर्ति बढ़ जाती है तथा विपरीत। तकनीक में सुधार होने पर पूर्ति में वृद्धि हो जाती है। फर्मों की संख्या जितनी अधिक होगी पूर्ति उतनी अधिक होगी तथा विपरीत।"
+   "text": "Government policies also affect supply. The supply of a commodity on which tax is increased decreases and vice versa. The supply of a commodity on which subsidy is increased increases and vice versa. Improvement in technology leads to an increase in supply. The greater the number of firms, the greater the supply and vice versa."
   },
   {
    "type": "text",
-   "text": "पूर्ति का नियम पूर्ति के नियम के अनुसार, \"अन्य बातें समान रहने पर किसी वस्तु की पूर्ति की गई मात्रा तथा उसकी कीमत में धनात्मक संबंध है। अतः कीमत बढ़ने पर वस्तु की पूर्ति की गई मात्रा भी बढ़ती है तथा कीमत कम होने पर वस्तु की पूर्ति की गई मात्रा भी कम होती है। कीमत।. पूर्ति (₹) इकाइयाँ 1 2 2 4 3 6 4 8 पूर्ति वक्र पर संचलन तथा पूर्ति वक्र में खिसकाव पूर्ति वक्र पर संचलन वस्तु की अपनी कीमत में परिवर्तन के कारण होता है, जबकि पूर्ति वक्र में खिसकाव वस्तु की अपनी कीमत के अतिरिक्त अन्य कारकों में परिवर्तन के कारण होता है।"
+   "text": "Law of Supply: According to the law of supply, \"Other things remaining constant, there is a positive relationship between the quantity supplied of a commodity and its price. Therefore, with an increase in price, the quantity supplied of the commodity also increases, and with a decrease in price, the quantity supplied of the commodity also decreases.\" Price | Supply (₹) Units\n1 | 2\n2 | 4\n3 | 6\n4 | 8\nMovement along the supply curve and shift in supply curve: Movement along the supply curve takes place due to a change in the commodity's own price, whereas a shift in the supply curve takes place due to a change in factors other than the commodity's own price."
   },
   {
    "type": "text",
-   "text": "पूर्ति वक्र पर संचलन का अध्ययन दो भागों में किया जा सकता है-पूर्ति का विस्तार तथा पूर्ति का संकुचन। पूर्ति वक्र में खिसकाव का अध्ययन भी दो भागों में किया जा सकता है-पूर्ति में वृद्धि तथा पूर्ति में कमी। जब वस्तु की अपनी कीमत बढ़ने से पूर्ति की गई मात्रा बढ़ती है, तो इसे पूर्ति में विस्तार कहते हैं। जब वस्तु की अपनी कीमत के अतिरिक्त किसी अन्य कारण से पूर्ति की गई मात्रा बढ़ती है तो इसे पूर्ति में वृद्धि कहते हैं। जब वस्तु की अपनी कीमत कम होने से पूर्ति की गई मात्रा कम होती है, जो इसे पूर्ति में संकुचन कहते हैं। जब वस्तु की अपनी कीमत के अतिरिक्त किसी अन्य कारण से पूर्ति की गई मात्रा घटती है तो इसे पूर्ति में कमी कहते हैं।"
+   "text": "Movement along the supply curve can be studied in two parts - expansion of supply and contraction of supply. Shift in the supply curve can also be studied in two parts - increase in supply and decrease in supply. When the quantity supplied increases due to an increase in the commodity's own price, it is called expansion of supply. When the quantity supplied increases due to any reason other than the commodity's own price, it is called increase in supply. When the quantity supplied decreases due to a decrease in the commodity's own price, it is called contraction of supply. When the quantity supplied decreases due to any reason other than the commodity's own price, it is called decrease in supply."
   },
   {
    "type": "text",
-   "text": "पूर्ति की कीमत लोच एक वस्तु की पूर्ति की कीमत लोच, वस्तु की कीमत में परिवर्तनों के कारण वस्तु की पूर्ति की मात्रा की अनुक्रियाशीलता को मापती है। अधिक स्पष्ट रूप से, पूर्ति की कीमत की कीमत लोच वस्तु की पूर्ति की मात्रा में प्रतिशत परिवर्तन तथा वस्तु की कीमत में प्रतिशत परिवर्तन का अनुपात है।"
+   "text": "Price Elasticity of Supply: Price elasticity of supply of a commodity measures the responsiveness of quantity supplied of a commodity to changes in its price. More precisely, price elasticity of supply is the ratio of percentage change in quantity supplied of a commodity to percentage change in price of the commodity."
   },
   {
    "type": "text",
-   "text": "पूर्ति की कीमत लोच के माप प्रतिशत विधि- इस विधि के अनुसार ज्यामितीय विधि- एक सीधी रेखा वाले पूर्ति वक्र पर ESP ज्ञात करने के लिए उसे आगे तक बढ़ाते हैं।"
+   "text": "Measurement of Price Elasticity of Supply: Percentage method. According to this method, geometric method - to find E_s on a straight-line supply curve, it is extended further."
   },
   {
    "type": "text",
-   "text": "यदि बढ़ाने पर पूर्ति वक्र मूल बिन्दु पर मिलता है तो ESP = 1 यदि बढ़ाने पर पूर्ति वक्र -अक्ष के धनात्मक भाग पर काटता है तो ESP < 1 यदि बढ़ाने पर पूर्ति वक्र X अक्ष के ऋणात्मक भाग पर काटता है तो ESP > 1 पूर्ति की कीमत लोच के प्रकार"
+   "text": "If upon extension the supply curve meets at the origin, E_s = 1. If upon extension the supply curve cuts the positive part of the Y-axis, E_s < 1. If upon extension the supply curve cuts the negative part of the X-axis, E_s > 1. Types of Price Elasticity of Supply:"
   },
   {
    "type": "text",
-   "text": "पूर्णतया बेलोचदार पूर्ति (EDP = 0) बेलोचदार पूर्ति (EDP < 0)"
+   "text": "Perfectly Inelastic Supply (E_s = 0), Inelastic Supply (E_s < 1)."
   },
   {
    "type": "text",
-   "text": "इकाई के बराबर लोचदार पूर्ति (EDP = 1) लोचदार पूर्ति (EDP > 1)"
+   "text": "Unitary Elastic Supply (E_s = 1), Elastic Supply (E_s > 1)."
   },
   {
    "type": "text",
-   "text": "पूर्णतया लोचदार पूर्ति (EDP = ) पूर्ति की लोच को प्रभावित करने वाले कारक"
+   "text": "Perfectly Elastic Supply (E_s = ∞). Factors Affecting Price Elasticity of Supply:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. प्रयोग किए जाने वाले आगतों की प्रकृति",
-    "2. प्राकृतिक बाधाएँ",
-    "3. उत्पादन की जोखिम सहन करने की क्षमता",
-    "4. उत्पादन लागत",
-    "5. समयावधि",
-    "6. उत्पादन की तकनीक",
-    "7. वस्तु की प्रकृति"
+    "1. Nature of inputs used",
+    "2. Natural obstacles",
+    "3. Risk-taking capacity in production",
+    "4. Cost of production",
+    "5. Time period",
+    "6. Production technology",
+    "7. Nature of the commodity"
    ]
   },
   {
    "type": "text",
-   "text": "पूर्ति की मात्रा में परिवर्तन बनाम पूर्ति में परिवर्तन"
+   "text": "Change in Quantity Supplied versus Change in Supply:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. पूर्ति मात्रा में परिवर्तन (पूर्ति वक्र के साथ संचलन)"
+    "1. Change in Quantity Supplied (Movement along the supply curve)"
    ]
   },
   {
    "type": "text",
-   "text": "कारण- वस्तु की कीमत में परिवर्तन (अन्य कारक स्थिर)"
+   "text": "Cause: Change in commodity's own price (other factors remain constant)"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. पूर्ति मात्रा में वृद्धि (पूर्ति का विस्तार)",
-    "1. पूर्ति वक्र पर ऊपर की ओर संचलन।",
-    "2. वस्तु की कीमत में वृद्धि के कारण",
-    "2. पूर्ति मात्रा में कमी (पूर्ति का संकुचन)",
-    "1. पूर्ति वक्र पर नीचे की ओर संचलन",
-    "2. वस्तु की कीमत में कमी के कारण",
-    "2. पूर्ति में परिवर्तन (पूर्ति वक्र का विवर्तन (खिसकाव)"
+    "1. Increase in quantity supplied (Expansion of supply)",
+    "1. Upward movement along the supply curve.",
+    "2. Due to an increase in the commodity's price.",
+    "2. Decrease in quantity supplied (Contraction of supply)",
+    "1. Downward movement along the supply curve.",
+    "2. Due to a decrease in the commodity's price.",
+    "2. Change in Supply (Shift in the supply curve)"
    ]
   },
   {
    "type": "text",
-   "text": "कारण- अन्य कारकों में परिवर्तन"
+   "text": "Cause: Change in other factors"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. पूर्ति में वृद्धि (पूर्ति वक्र का दायी ओर खिसकना)"
+    "1. Increase in supply (Rightward shift of the supply curve)"
    ]
   },
   {
    "type": "text",
-   "text": "अन्य कारकों में अनुकूल परिवर्तन"
+   "text": "Favorable changes in other factors:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. आगतों की कीमत में कमी।",
-    "2. सम्बन्धित वस्तुओं की कीमतों में कमी।",
-    "3. तकनीकी प्रगति।",
-    "4. फर्मों की संख्या में वृद्धि।",
-    "2. पूर्ति में कमी (पूर्ति वक्र का बायीं ओर खिसकना)"
+    "1. Fall in input prices.",
+    "2. Fall in prices of related goods.",
+    "3. Technological progress.",
+    "4. Increase in the number of firms.",
+    "2. Decrease in supply (Leftward shift of the supply curve)"
    ]
   },
   {
    "type": "text",
-   "text": "अन्य कारकों में प्रतिकूल परिवर्तन"
+   "text": "Unfavorable changes in other factors:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. आगतों की कीमत में वृद्धि।",
-    "2. सम्बन्धित वस्तुओं की कीमतों में वृद्धि।",
-    "3. पुरानी तकनीक।",
-    "4. फर्मों की संख्या में कमी।"
+    "1. Rise in input prices.",
+    "2. Rise in prices of related goods.",
+    "3. Obsolete technology.",
+    "4. Decrease in the number of firms."
    ]
   },
   {
@@ -309,19 +309,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

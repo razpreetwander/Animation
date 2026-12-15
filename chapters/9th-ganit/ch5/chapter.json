@@ -1,33 +1,33 @@
 {
- "title": "पाठ 5. युक्लिड के ज्यामिति का परिचय",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 5. Introduction to Euclid's Geometry",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली: 5.1",
+   "text": "Exercise 5.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. निम्नलिखित कथनों में से कौन-से कथन सत्य हैं और कौन-से कथन असत्य हैं? अपने rea) के लिए कारण दीजिए।"
+   "text": "Q1. Which of the following statements are true and which are false? Give reasons for your answers."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 5. युक्लिड के ज्यामिति का परिचय",
+   "caption": "Chapter 5. Introduction to Euclid's Geometry",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) एक बिंदु से होकर केवल एक ही रेखा खींची जा सकती है।",
-    "(ii) दो भिन्न बिंदुओं से होकर जाने वाली असंख्य रेखाएँ हैं।",
-    "(iii) एक सांत रेखा दोनों ओर अनिश्चित रूप से बढ़ाई जा सकती है।",
-    "(iv) यदि दो वृत्त बराबर हैं, तो उनकी त्रिज्याएँ बराबर होती हैं।",
-    "(v) आकृति 5.9 में, यदि AB = PQ और PQ = XY, तो AB = XY होगा |"
+    "(i) Only one line can pass through a single point.",
+    "(ii) There are an infinite number of lines which pass through two distinct points.",
+    "(iii) A terminated line can be produced indefinitely on both the sides.",
+    "(iv) If two circles are equal, then their radii are equal.",
+    "(v) In Fig. 5.9, if AB = PQ and PQ = XY, then AB = XY."
    ]
   },
   {
@@ -39,26 +39,26 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(i) असत्य, एक बिंदु से होकर अनंत रेखाएं खिंची जा सकती है |",
-    "(ii) असत्य, दो भिन्न forge से होकर केवल एक रेखा खिंची जा सकती है |",
-    "(iii) सत्य, एक सांत रेखा दोनों ओर अनिश्चित रूप से बढ़ाई जा सकती है।",
-    "(iv) सत्य, बराबर त्रिज्याओं से बराबर वृत्त खिंचा जाता है |",
-    "(v) सत्य, सभी तीनों रेखाएँ एक दुसरे के बराबर हैं |"
+    "(i) False, infinitely many lines can be drawn passing through a single point.",
+    "(ii) False, only one line can be drawn passing through two distinct points.",
+    "(iii) True, a terminated line can be produced indefinitely on both the sides.",
+    "(iv) True, equal circles are drawn with equal radii.",
+    "(v) True, all three line segments are equal to each other."
    ]
   },
   {
    "type": "text",
-   "text": "Q2. निम्नलिखित पदों में से प्रत्येक की परिभाषा दीजिए। क्या इनके लिए कुछ ऐसे पद हैं, जिन्हें परिभाषित करने की आवश्यकता है? वे क्या हैं और आप इन्हें कैसे परिभाषित कर पाएँगे?"
+   "text": "Q2. Give a definition for each of the following terms. Are there other terms that need to be defined first? What are they, and how might you define them?"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) समांतर रेखाएँेँ",
-    "(ii) लम्ब रेखाएँ",
-    "(iii) रेखाखंड",
-    "(iv) वृत्त की त्रिज्या",
-    "(v) वर्ग"
+    "(i) Parallel lines",
+    "(ii) Perpendicular lines",
+    "(iii) Line segment",
+    "(iv) Radius of a circle",
+    "(v) Square"
    ]
   },
   {
@@ -70,53 +70,53 @@
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) समांतर रेखाएँ: वे दो रेखाएँ JAR कहलाती है जो एक दुसरे से कभी नहीं मिलती है और"
+    "(i) Parallel lines: Those two lines are called parallel lines which never intersect each other and"
    ]
   },
   {
    "type": "text",
-   "text": "उनकी बीच की दुरी सदैव सामान रहता है |"
+   "text": "the distance between them always remains the same."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) लम्ब रेखाएँ: दो रेखाएँ एक दुसरे पर इस प्रकार खड़ी रहती है कि उनके बीच का कोण एक"
+    "(ii) Perpendicular lines: If two lines stand on each other in such a way that the angle between them is a"
    ]
   },
   {
    "type": "text",
-   "text": "समकोण होता है तो ऐसे रेखाओं को लम्ब रेखाएँ कहते हैं |"
+   "text": "right angle, then such lines are called perpendicular lines."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) रेखाखंड: जिस रेखा के दो अंत बिंदु हो उसे रेखाखंड कहते है |",
-    "(iv) वृत्त की त्रिज्या: वृत्त के ंद्र और परिधि के बीच की दुरी को त्रिज्या कहते हैं |",
-    "(v) वर्ग: वह बंद आकृति जिसके सभी भुजाएँ बराबर हो |"
+    "(iii) Line segment: A line which has two end points is called a line segment.",
+    "(iv) Radius of a circle: The distance between the centre and the circumference of a circle is called its radius.",
+    "(v) Square: A closed figure whose all sides are equal."
    ]
   },
   {
    "type": "text",
-   "text": "Q3. नीचे दी हुई दो अभिधरणाओं पर विचार कीजिए:"
+   "text": "Q3. Consider two 'postulates' given below:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) दो भिन्न बिंदु A और B दिए रहने पर, एक तीसरा बिंदु C ऐसा विद्यमान है जो A और B के बीच"
+    "(i) Given any two distinct points A and B, there exists a third point C which is in between"
    ]
   },
   {
    "type": "text",
-   "text": "Rae होता है।"
+   "text": "A and B."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) यहाँ कम से कम ऐसे तीन बिंदु विद्यमान हैं कि वे एक रेखा पर स्थित नहीं हैं।"
+    "(ii) There exist at least three points that are not on the same line."
    ]
   },
   {
@@ -126,19 +126,19 @@
   },
   {
    "type": "text",
-   "text": "हाँ, यह अभिधारणा में दो अपरिभाषित तथ्य है जिसमें रेखाएँ और बिंदु है |"
+   "text": "Yes, there are two undefined terms in these postulates, which are lines and points."
   },
   {
    "type": "text",
-   "text": "हाँ, यह अभिधारणा असंगत है क्योंकि ये दो भिन्न स्थितियों से संबंधित है और इनमें से कोई भी युक्लिड की अभिधारणा से का अनुसरण नहीं करता है |"
+   "text": "Yes, these postulates are consistent because they deal with two different situations and neither of them follows from Euclid's postulates."
   },
   {
    "type": "text",
-   "text": "Q4. यदि दो बिन्दुओं A और B के बीच एक बिंदु C ऐसा स्थित है कि AC = CD है, तो सिद्ध"
+   "text": "Q4. If a point C lies between two points A and B such that AC = BC, then prove"
   },
   {
    "type": "text",
-   "text": "कीजिए कि AC = ½AB है | एक आकृति खींच कर इसे स्पष्ट कीजिए |"
+   "text": "that AC = ½AB. Explain by drawing a figure."
   },
   {
    "type": "heading",
@@ -147,29 +147,29 @@
   },
   {
    "type": "text",
-   "text": "दिया है: AC = BC"
+   "text": "Given: AC = BC"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: AC = AB"
+   "text": "To prove: AC = ½AB"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
+   "term": "Proof",
    "text": "AC +BC = AB",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अथवा AC + AC = AB"
+   "text": "or AC + AC = AB"
   },
   {
    "type": "text",
-   "text": "अथवा 2AC = AB"
+   "text": "or 2AC = AB"
   },
   {
    "type": "text",
-   "text": "Q5. प्रश्न 4 में, बिंदु C रेखाखंड AB का एक मध्यविंदू कहलाता है | सिद्ध कीजिए कि एक रेखाखंड का एक और केवल एक ही मध्य-बिंदु होता है |"
+   "text": "Q5. In Question 4, point C is called a mid-point of line segment AB. Prove that every line segment has one and only one mid-point."
   },
   {
    "type": "heading",
@@ -178,15 +178,15 @@
   },
   {
    "type": "text",
-   "text": "C रेखाखंड AB का मध्य-बिंदु है |"
+   "text": "C is the mid-point of line segment AB."
   },
   {
    "type": "text",
-   "text": "इसलिए, AC = BC माना, C' रेखाखंड AB पर है जो AB का मध्य-बिंदु है |"
+   "text": "Therefore, AC = BC. Suppose C' is another point on line segment AB which is the mid-point of AB."
   },
   {
    "type": "text",
-   "text": "इसलिए, AC` = BC` समीकरण (1) और (2) से"
+   "text": "Therefore, AC' = BC'. From equations (1) and (2),"
   },
   {
    "type": "text",
@@ -194,17 +194,17 @@
   },
   {
    "type": "text",
-   "text": "अथवा C`= C इसलिए, C और C` एक ही बिंदु है अर्थात संपाती है |"
+   "text": "or C' = C. Therefore, C and C' are the same point, i.e., they coincide."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "एक रेखाखंड के एक ही मध्य-बिंदु होते हैं |",
+   "term": "Therefore,",
+   "text": "A line segment has only one mid-point.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q6. आकृति 5.10 में, यदि AC = BD है तो सिद्ध कीजिए कि AB = CD है |"
+   "text": "Q6. In Fig. 5.10, if AC = BD, then prove that AB = CD."
   },
   {
    "type": "heading",
@@ -213,16 +213,16 @@
   },
   {
    "type": "text",
-   "text": "दिया है: AC = BD"
+   "text": "Given: AC = BD"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: AB = CD"
+   "text": "To prove: AB = CD"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "AC = BD ……… (1) समीकरण (1) में से BC घटाने पर;",
+   "term": "Proof",
+   "text": "AC = BD ……… (1) Subtracting BC from equation (1);",
    "color": "green"
   },
   {
@@ -237,7 +237,7 @@
   },
   {
    "type": "text",
-   "text": "Q7. यूक्लिड की अभिगृहीतों की सूची में दिया हुआ अभिगृहीत 5 एक सर्वव्यापी सत्य क्यों माना जाता है? (ध्यान दीजिए कि यह प्रश्न पाँचवीं अभिधरणा से संबंधित नहीं है।)"
+   "text": "Q7. Why is Axiom 5, in the list of Euclid's axioms, considered a 'universal truth'? (Note that the question is not about the fifth postulate.)"
   },
   {
    "type": "heading",
@@ -246,20 +246,20 @@
   },
   {
    "type": "text",
-   "text": "अभिगृहीत 5 fay के सभी जगह सत्य है इसलिए इसे सर्वव्यापी माना जाता है?"
+   "text": "Axiom 5 is true everywhere in the world, therefore it is considered a universal truth."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 5.2",
+   "text": "Exercise 5.2",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. आप यूक्लिड की पाँचवीं अभिधरणा को किस प्रकार लिखेंगे ताकि वह सरलता से समझी जा सके?"
+   "text": "Q1. How would you rewrite Euclid's fifth postulate so that it would be easier to understand?"
   },
   {
    "type": "text",
-   "text": "Q2. क्या यूक्लिड की पाँचवीं अभिधरणा से समांतर रेखाओं के अस्तित्व का औदचित्य निर्धरित होता है? स्पष्ट कीजिए।"
+   "text": "Q2. Does Euclid's fifth postulate imply the existence of parallel lines? Explain."
   },
   {
    "type": "icons",
@@ -267,7 +267,7 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली: 5.1"
+     "label": "Exercise 5.1"
     },
     {
      "icon": "ic_2",
@@ -275,11 +275,11 @@
     },
     {
      "icon": "ic_3",
-     "label": "प्रश्नावली 5.2"
+     "label": "Exercise 5.2"
     },
     {
      "icon": "ic_4",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     }
    ]
   }

@@ -1,219 +1,219 @@
 {
- "title": "पाठ - 9 खेल चिकित्सा",
+ "title": "Chapter 9: Sports Medicine",
  "subtitle": "PHYSICAL EDUCATION · GRADE 12 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिन्दु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. खेल चिकित्सा को अवधारणा, परिभाषा, लक्ष्य तथा क्षेत्र",
-    "2. खेल–चोटे वर्गीकरण कारण तथा बचाव (निवारण)",
-    "3. प्राथमिक चिकित्सा-लक्ष्य तथा उद्देश्य।",
-    "4. चोटो का प्रबन्ध A. कोमल उत्तक चोटे-रंगड या छिलना, गुमचोट, विदारण, चीरा, मोच तथा खिंचाव। B. कोठर उत्तक चोटे- विस्थापन, अस्थिभंग:- कच्चा अस्थिभंग, बहुखंड अस्थि भंग, पच्चड़ी, अनुप्रस्थ अस्थिभंग, तिरछा अस्थिभंग, तनाव अस्थिभंग",
-    "1. A. खेल चिकित्सा का अर्थ (अवधारणा) - खेल-कूद के कौशलों का विज्ञान सम्मत निर्धारण, - प्रदर्शन का मनोवैज्ञानिक पहलू - हृदय बीमारी से बचाव और पुनर्वास में व्यायाम - प्रदर्शन से सम्बन्धित हृदय, श्वसन तंत्र कार्य - प्रतियोगात्मक प्रदर्शन से सम्बन्धित पोषण और चयापचय - सहनशीलता प्रदर्शन पर ऊँचाई का प्रभाव - विश्व स्तर पर एफ. आई. एम. एस क प्रस्ताव (अंतर्राष्ट्रीय खेल औषधि विज्ञान) B. खेल चिकित्सा की परिभाषा “खेल चिकित्सा विज्ञान की एक शाखा है जिसके अन्तर्गत शारीरिक पुष्टिता (Physical fitness) तथा खेलों अथवा चिकित्सा में वे सभी सैद्धान्तिक और व्यवहारिक औषधि प्रणाली और पद्धित है जिसे व्यायाम, प्रशिक्षण एवं खेलों के प्रभाव का खिलाड़ियों पर, अध्ययन किया जाता है।” C. खेल चिकित्सा केके उद्देश्य"
+    "1. Concept, definition, aims and scope of sports medicine",
+    "2. Sports injuries: classification, causes and prevention",
+    "3. First aid: aims and objectives.",
+    "4. Management of injuries: A. Soft tissue injuries — Abrasion, Contusion, Laceration, Incision, Sprain and Strain. B. Hard tissue injuries — Dislocation, Fractures: Greenstick fracture, Comminuted fracture, Impacted fracture, Transverse fracture, Oblique fracture, Stress fracture.",
+    "1. A. Meaning (Concept) of Sports Medicine: - Scientific determination of sports skills - Psychological aspect of performance - Exercise in the prevention and rehabilitation of heart disease - Cardiovascular and respiratory system functions related to performance - Nutrition and metabolism related to competitive performance - Effect of altitude on endurance performance - Proposal of F.I.M.S. (International Federation of Sports Medicine) at the global level. B. Definition of Sports Medicine: \"Sports medicine is a branch of science under which physical fitness and all those theoretical and practical medical systems and methods in sports or medicine are included through which the effects of exercise, training and sports on sportspersons are studied.\" C. Objectives of Sports Medicine"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 9 खेल चिकित्सा",
+   "caption": "Chapter 9: Sports Medicine",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "(क) खिलाड़ियों को विभिन्न खेलों में लगने वाली संभावित चोटों से अवगत कराना। (ख) चोट लगने के विभिन्न कारणों पर ध्यान केन्द्रित करना।"
+   "text": "(a) To make sportspersons aware of the potential injuries that may occur in various sports. (b) To focus on the various causes of injuries."
   },
   {
    "type": "heading",
-   "text": "- शरीर गमनि (Warming up) की क्रिया में कमी",
+   "text": "- Lack of warming up",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "- तकनीक और कौशल में कमी - पर्यावरण - मनोवैज्ञानिक तत्व - शारीरिक स्वस्थता के विभिन्न पहलु/ आवश्यक तत्व (ग) पुर्नवास केन्द्रों को पर्याप्त एवं उचित सहायता प्रदान करना तथा उपचार के विभिन्न तरीकों और उपकरणों की जानकारी देना।"
+   "text": "- Lack of technique and skill - Environment - Psychological factors - Various aspects/essential elements of physical fitness. (c) To provide adequate and proper assistance to rehabilitation centres and to give information about various methods of treatment and equipment."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. इन्फ्रा रैड किरणें",
-    "2. फ़िज़ियों थैरपी",
-    "3. उष्ण चिकित्सा",
-    "4. बिजली द्वारा उपचार"
+    "1. Infrared rays",
+    "2. Physiotherapy",
+    "3. Heat therapy",
+    "4. Electrotherapy"
    ]
   },
   {
    "type": "text",
-   "text": "(घ) विभिन्न प्रकार की चोटों का सही आंकलन और पहचान, चिकित्सा और रोकथाम।"
+   "text": "(d) Accurate assessment and identification, treatment and prevention of various types of injuries."
   },
   {
    "type": "heading",
-   "text": "D. खिलाड़ी का पोषण (Scope of Sports Medicine)",
+   "text": "D. Nutrition of the Sportsperson (Scope of Sports Medicine)",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. खिलाड़ी का पोषण",
-    "2. खेलों में दुर्घटनाओं से बचाव",
-    "3. मादक द्रव्य सेवन जाँच की नयी विधियाँ",
-    "4. खेल और समाज",
-    "5. खेल प्रतिभा का पता लगाने की विधि",
-    "6. खेल-कूद में वैज्ञानिक उन्नति",
-    "7. खेल मैदान",
-    "8. मनोवैज्ञानिक पक्ष",
-    "9. विशिष्ट पुष्टि",
-    "10. मानव शरीर रचना एवं क्रियाविज्ञान",
-    "11. उपकरण और सुविधाएँ",
-    "12. प्राथमिक चिकित्सा एवं खेल",
-    "13. खेल चोटों का पुर्नावास",
-    "14. खेल और महिलाएँ",
-    "15. रूधिर (रक्त) और खेल",
-    "16. विभिन्न आयु वर्ग में भार के प्रभाव की जानकारी",
-    "17. तरणताल",
-    "18. अनुसंधान",
-    "19. भौतिक चिकित्सा",
-    "2. खेल चोटें: वर्गीकरण, कारण तथा बचाव खेल चोटे (Sports Injuries) “खेलों में अभ्यास, प्रशिक्षण या स्पर्धा के दौरान, खिलाड़ियों को लगने वाली खेल चोटें कही जाती है,” खेल चोटे, 'खेलों में खेलते समय, शारीरिक क्रियाकलाप के दौरान घटने वाली दुर्घटनाऐ या परिस्थिति है जिससे खिलाड़ियों में खेलों में भाग लेने की स्थिति नहीं रहती या काम करने की क्षमता में कमी आ जाती है। इस स्थिति को भी खेल चोटें कहा जाता"
+    "1. Nutrition of the sportsperson",
+    "2. Prevention of accidents in sports",
+    "3. New methods of drug-abuse testing",
+    "4. Sports and society",
+    "5. Method of identifying sports talent",
+    "6. Scientific advancement in sports",
+    "7. Playgrounds",
+    "8. Psychological aspect",
+    "9. Specific fitness",
+    "10. Human anatomy and physiology",
+    "11. Equipment and facilities",
+    "12. First aid and sports",
+    "13. Rehabilitation of sports injuries",
+    "14. Sports and women",
+    "15. Blood and sports",
+    "16. Knowledge of the effects of load across different age groups",
+    "17. Swimming pool",
+    "18. Research",
+    "19. Physical therapy",
+    "2. Sports Injuries: Classification, Causes and Prevention. Sports Injuries: \"Injuries sustained by sportspersons during practice, training or competition in sports are called sports injuries.\" Sports injuries 'are accidents or conditions occurring during physical activity while playing sports, due to which sportspersons are unable to participate in sports or experience a reduction in their capacity to work. This condition is also called sports injuries"
    ]
   },
   {
    "type": "text",
-   "text": "है।' A. खेल चोटे: वर्गीकरण खेल चोटों का वर्गीकरण बाहरी चोटे- कोमल/मुलायम उत्तक चोटे"
+   "text": ".' A. Sports Injuries: Classification. Classification of sports injuries: External injuries — Soft tissue injuries"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. रंगड़",
-    "2. गुमचोट",
-    "3. विदारण, फटना",
-    "4. चीरा आंतरिक चोटे- कोमल/मुलायंक उत्तक मोच खिंचाव कठोर उत्तक चोटे अस्थिभंग",
-    "1. तनाव अस्थिभंग",
-    "2. कच्चा अस्थिभंग",
-    "3. बहुखण्ड अस्थिभंग",
-    "4. अनुप्रस्थ अस्थिभंग",
-    "5. तिरछा अस्थिभंग",
-    "6. पच्चड़ी अस्थिभंग अतिप्रयोग",
-    "1. टेनिस एल्बों",
-    "2. टेनेडाइटिस",
-    "3. पिंडली की चोट",
-    "4. कंधें की चोट B. खेल चोटों केके कारक आंतरिक कारक- - शारीरिक क्षमता में कमी - अपयप्ति गरमाने व ठंडा करने की विधि - मांसपेशियों का अत्यंत उपयोग - मांसपेशियों का असंतुलन - व्यक्तिगत कारक",
-    "1. आयु व लिंग",
-    "2. पोषक तत्व",
-    "3. थकान",
-    "4. आसन संबंधी विकृतिया बाहरी कारक- - खराब विधि - अपर्याप्त ज्ञान",
-    "1. कौशल",
-    "2. नियमों का",
-    "3. सामाजिक वातावरण",
-    "4. वातावरण",
-    "5. सुविधाएँ",
-    "6. सामान वातावरण कारक - जलवायु - सतह - सुरक्षित यन्त्र - चिकित्सा की सुविधा C. खेल चोटों सेसे बचाव",
-    "1. शरीर को गरमाने का उचित अभ्यास",
-    "2. समुचित अनुकूलन",
-    "3. बचावकारी खेल",
-    "4. उचित विधियों का प्रयोग",
-    "5. खेल कौशल का सही ज्ञान",
-    "6. शरीर को उचित शीतलीकरण",
-    "7. खेल-कूद का समूचित पर्यावरण",
-    "8. खेल चोटों का प्रबंध",
-    "9. खेल अधिकारियों का व्यवहार",
-    "10. खेल वातावरण",
-    "11. पुनर्वास",
-    "12. अच्छी गुणवत्ता के उपरकरण",
-    "13. संतुलित आहार",
-    "14. सुरक्षा नियमों का पालन करना",
-    "15. अति प्रशिक्षण प्राथमिक चिकित्सा: (First aids) लक्ष्य तथा उद्देश्य:-– प्राथमिक चिकित्सा “एक ऐसी चिकित्सा जिसमें आपातकालीन व दुर्घटना के समय डाक्टर के पहुँचने से पहले घायल व्यक्ति को अस्थाई तौर पर दर्द से आराम देने के लिए दी जाती है।'”"
+    "1. Abrasion",
+    "2. Contusion",
+    "3. Laceration",
+    "4. Incision. Internal injuries — Soft tissue: Sprain, Strain. Hard tissue injuries: Fractures",
+    "1. Stress fracture",
+    "2. Greenstick fracture",
+    "3. Comminuted fracture",
+    "4. Transverse fracture",
+    "5. Oblique fracture",
+    "6. Impacted fracture. Overuse injuries:",
+    "1. Tennis elbow",
+    "2. Tendinitis",
+    "3. Shin injury",
+    "4. Shoulder injury. B. Causes of sports injuries: Intrinsic factors — - Lack of physical fitness - Improper warming-up and cooling-down methods - Overuse of muscles - Muscular imbalance - Personal factors",
+    "1. Age and gender",
+    "2. Nutrients",
+    "3. Fatigue",
+    "4. Postural deformities. Extrinsic factors — - Faulty technique - Insufficient knowledge",
+    "1. Skill",
+    "2. Of rules",
+    "3. Social environment",
+    "4. Environment",
+    "5. Facilities",
+    "6. Equipment. Environmental factors: - Climate - Surface - Protective equipment - Medical facilities. C. Prevention of sports injuries",
+    "1. Proper warming-up",
+    "2. Proper conditioning",
+    "3. Defensive play",
+    "4. Use of proper techniques",
+    "5. Correct knowledge of sports skills",
+    "6. Proper cooling-down of the body",
+    "7. Proper sports environment",
+    "8. Management of sports injuries",
+    "9. Behaviour of sports officials",
+    "10. Sports environment",
+    "11. Rehabilitation",
+    "12. Good-quality equipment",
+    "13. Balanced diet",
+    "14. Following safety rules",
+    "15. Overtraining. First Aid: Aims and Objectives — First aid \"is a treatment given temporarily to an injured person at the time of an emergency or accident to relieve pain before the arrival of a doctor.'\""
    ]
   },
   {
    "type": "heading",
-   "text": "3. A “प्राथमिक चिकित्सा का लक्ष्य",
+   "text": "3. A \"Aim of First Aid",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. जान बचाना (to Prevent life)",
-    "2. बीमार और दर्द से आराम दिलवाना (To alleviate pain & suffering)",
-    "3. घायल और बीमार व्यक्ति को संभालने की कोशिश करना (To prevent the condition from Worsening of sick or accident person.)",
-    "4. पुनः शक्ति प्राप्ति की कोशिश करना (To promote Recovery)",
-    "5. तेजी से चिकित्सा उपलब्ध करवाना (To provide medical aids) a. चिकित्सक (Doctor) b. उपकरण (Equipment) c. सुविधाएँ (Facilities) d. विशेष सेवाएँ (Specific aids)- व्यक्तिगत, मनोवैज्ञानिक आदि",
-    "4. चोटों का प्रबन्ध (Management of injuries) A. मुलायम या कोमल उत्तकों की चोटों का प्रबंधन (Management of soft tissue Injuries.)",
-    "1. PRICE (प्राइस थेरेपी)"
+    "1. To preserve life",
+    "2. To alleviate pain and suffering",
+    "3. To prevent the condition of the sick or injured person from worsening",
+    "4. To promote recovery",
+    "5. To provide medical aid promptly: a. Doctor b. Equipment c. Facilities d. Specific aids — personal, psychological, etc.",
+    "4. Management of injuries: A. Management of soft tissue injuries.",
+    "1. PRICE Therapy"
    ]
   },
   {
    "type": "text",
-   "text": "P- Protection सुरक्षा R- Rest आराम I- lce बर्फ C- Compression दबाव E- Elevation ऊपर उठाना"
+   "text": "P - Protection, R - Rest, I - Ice, C - Compression, E - Elevation"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. MICE Therapy (माइस थेरेपी)"
+    "2. MICE Therapy"
    ]
   },
   {
    "type": "text",
-   "text": "M- Mobilisation गतिशीलता I- lce बर्फ C- Compression दबाव E– Elevation ऊपर उठाना"
+   "text": "M - Mobilisation, I - Ice, C - Compression, E - Elevation"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "3. first aids (प्राथमिक चिकित्सा)"
+    "3. First Aid"
    ]
   },
   {
    "type": "text",
-   "text": "F- Observe (देखों) I- Impression (लक्षण) R- Rest (आराम) S- support (सहायता करना) T- Tie (बांधना) A- Assistance (सहायक बनना) I- ln (में) D- Distress (संकट) S- Safety (सुरक्षा)"
+   "text": "F - Observe, I - Impression, R - Rest, S - Support, T - Tie, A - Assistance, I - In, D - Distress, S - Safety"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. REST (आराम थेरेपी)"
+    "4. REST Therapy"
    ]
   },
   {
    "type": "text",
-   "text": "R- Rest आराम E- Elevate दबाव S- Support सहारा देना T- Tight सहारे के साथ बांधना।"
+   "text": "R - Rest, E - Elevate, S - Support, T - Tight (bandaging with support)."
   },
   {
    "type": "heading",
-   "text": "B. जोड़ों की चोट का प्रबंधन (management of joints Injuries)",
+   "text": "B. Management of joint injuries",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "a. REST R- Rest E- Elevate S- Support T- Tight b. PRICE P– Portion रक्षण R- Rest आराम I- lce बर्फ C- Compression दाब (खून निकलने की परिस्थिति) C. हड्डी को चोटों का प्रबंध: Management of bone injuries."
+   "text": "a. REST: R - Rest, E - Elevate, S - Support, T - Tight. b. PRICE: P - Protection, R - Rest, I - Ice, C - Compression (in case of bleeding). C. Management of bone injuries."
   },
   {
    "type": "heading",
-   "text": "प्राइस थेरेपी (Price Therapy)",
+   "text": "PRICE Therapy",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "P- Protection सुरक्षा R- Rest आराम I- lce बर्फ C- Compression संपीडन या दबाना E- Elevation ऊँचाई पुनर्वास (Rehabilitation) i. सामान्य गतिविधि (Normal movement) a. इलाज (Treatment) b. भौतिकी चिकित्सा (Physiotherapy) c. मालिश (Massage) ii. सामान्य पुष्टि प्रशिक्षण व अभ्यास (General fitness, coaching & training) a. शक्ति b. लचक c. सहन क्षमता d. समन्वय e. चपलता f. गति।"
+   "text": "P - Protection, R - Rest, I - Ice, C - Compression, E - Elevation. Rehabilitation: i. Normal movement: a. Treatment b. Physiotherapy c. Massage. ii. General fitness, coaching and training: a. Strength b. Flexibility c. Endurance d. Coordination e. Agility f. Speed."
   },
   {
    "type": "heading",
-   "text": "iii. विशेष पुष्टि (Specific fitness)",
+   "text": "iii. Specific fitness",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "iv. मापन व मापक (Test & measurement of body part)"
+   "text": "iv. Test and measurement of body part"
   },
   {
    "type": "icons",
@@ -221,19 +221,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिन्दु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "शरीर गमनि (Warmi"
+     "label": "Warming up"
     },
     {
      "icon": "ic_3",
-     "label": "D. खिलाड़ी का पो"
+     "label": "D. Nutrition of the sportsperson"
     },
     {
      "icon": "ic_4",
-     "label": "A “प्राथमिक चिकि"
+     "label": "A. First aid"
     }
    ]
   }

@@ -1,56 +1,56 @@
 {
- "title": "9. केन्द्रीय प्रवृति के माप - माध्यिका ए माध्यिका:",
+ "title": "9. Measures of Central Tendency — Median | Median:",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "माध्यिका किसी श्रृंखला का वह संख्या है जो उस श्रृंखला को दो बराबर भागों में इस प्रकार बाँट देता है कि उसके ऊपर तथा नीचे की मदों की संख्या बराबर होती है और उसके एक ओर के सभी मद उससे छोटे होते है और दूसरी ओर के सभी मद उससे बड़े होते हैं |"
+   "text": "Median is that number of a series that divides the series into two equal parts such that the number of items above and below it are equal, and all items on one side are smaller than it while all items on the other side are larger than it."
   },
   {
    "type": "heading",
-   "text": "व्यक्तिगत श्रृंखला में माध्यिका की गणना",
+   "text": "Calculation of median in individual series",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "9. केन्द्रीय प्रवृति के माप - माध्यिका ए मा...",
+   "caption": "9. Measures of Central Tendency — Median.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) श्रृंखला में दिए गए सभी मदों को आरोही या अवरोही क्रम में लिखिए |",
-    "(ii) श्रृंखला में मदों की संख्या (१९) ज्ञात कर यह देखा जाता है कि N एकसम"
+    "(i) Write all items given in the series in ascending or descending order.",
+    "(ii) Find the number of items (N) in the series and see whether N is an even"
    ]
   },
   {
    "type": "text",
-   "text": "संख्या (Even number) है अथवा विषम संख्या (Odd number) है |"
+   "text": "number or an odd number."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iii) यदि N एक विषम संख्या (076 number) हो तो निम्न सूत्र द्वारा माध्यिका"
+    "(iii) If N is an odd number, find the median by the following formula."
    ]
   },
   {
    "type": "text",
-   "text": "ज्ञात करे |"
+   "text": "calculate."
   },
   {
    "type": "text",
-   "text": "M = size of (n+1/2) th item (n+1/2) वाँ पद ज्ञात कर देखा जाता है कि श्रूखला में वह पद कौन सा है और वहीं पद माध्यिका (M) होता है |"
+   "text": "M = size of (n+1)/2 th item. By finding the (n+1)/2 th item, it is seen which item that is in the series, and that same item is the median (M)."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iv) यदि N एक सम संख्या हो तो माध्यिका निम्न सूत्र द्वारा ज्ञात कीजिए |"
+    "(iv) If N is an even number, calculate the median by the following formula."
    ]
   },
   {
@@ -59,19 +59,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "व्यक्तिगत श्रृंख"
+     "label": "Individual series."
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

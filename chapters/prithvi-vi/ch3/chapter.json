@@ -1,27 +1,27 @@
 {
- "title": "पाठ-3 पृथ्वी की गतियाँ",
+ "title": "Chapter 3: Motions of the Earth",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "पृथ्वी की गतियाँ :-",
-   "text": "1. पृथ्वी का अपने अक्ष पर घूमना घूर्णन कहलाता है।",
+   "term": "Motions of the Earth:",
+   "text": "1. Rotation is the movement of the earth on its axis.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "सूर्य के चारों ओर एक स्थिर कक्ष में पृथ्वी की गति को परिक्रमण कहते हैं।"
+   "text": "The movement of the earth around the sun in a fixed path or orbit is called Revolution."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "पृथ्वी सूर्य से प्रकाश प्राप्त करती है। पृथ्वी का आकार गोले के समान है , इसलिए एक समय में सिर्फ इसके आधे भाग पर ही रोशनी प्राप्त होती है। सूर्य की ओर वाले भाग में दिन होता है , जबकि दूसरा भाग जो सूर्य से दूर होता हैं वहाँ रात होती है।",
-    "ग्लोब पर वृत्त जो दिन तथा रात को विभाजित करता है उसे प्रदीप्ति वृत्त कहते हैं।",
-    "पृथ्वी अपने अक्ष पर चक्कर पूरा करने में लगभग 24 घंटे का समय लेती है।",
-    "घूर्णन के समय काल को पृथ्वी दिन कहा जाता। यह पृथ्वी की दैनिक गति है।",
-    "पृथ्वी की दूसरी गति जो सूर्य के चारों ओर कक्ष में होती है उसे परिक्रमण कहा जाता है।"
+    "The earth receives its light from the sun. Due to the spherical shape of the earth, only half of it gets light from the sun at a time. The portion facing the sun experiences day while the other half away from the sun experiences night.",
+    "The circle that divides the day from night on the globe is called the circle of illumination.",
+    "The earth takes about 24 hours to complete one rotation around its axis.",
+    "The period of rotation is known as the earthday. This is the daily motion of the earth.",
+    "The second motion of the earth around the sun in its orbit is called revolution."
    ]
   },
   {
@@ -31,9 +31,9 @@
      "type": "list",
      "color": "orange",
      "items": [
-      "पृथ्वी एक वर्ष या 365 1/4 दिन में सूर्य का चक्कर लगाती है। चार वर्षों में प्रत्येक वर्ष के बचे हुए 6 घंटे मिलकर एक दिन यानि 24 घंटे के बराबर हो जाते हैं।",
-      "इसके अतिरिक्त दिन को फरवरी के महीने में जोड़ा जाता है। इस प्रकार प्रत्येक चौथे वर्ष फरवरी माह 28 के बदले 29 दिन का होता है। ऐसा वर्ष जिसमें 366 दिन होते हैं उसे लिप वर्ष कहा जाता है।",
-      "सामान्यतः एक वर्ष को चारऋतुओं में बाँटा जाता है। गर्मी , सर्दी , वंसत एवं शरद"
+      "It takes 365 1/4 days (one year) to revolve around the sun. Six hours saved every year are added to make one day (24 hours) over a span of four years.",
+      "This surplus day is added to the month of February. Thus every fourth year, February is of 29 days instead of 28 days. Such a year with 366 days is called a leap year.",
+      "A year is usually divided into four seasons: summer, winter, spring and autumn."
      ]
     },
     {
@@ -47,19 +47,19 @@
   },
   {
    "type": "text",
-   "text": "ऋतुओं में परिवर्तन सूर्य के चारों ओर पृथ्वी की स्थिति में परिवर्तन के कारण होता है।"
+   "text": "Seasons change due to the change in the position of the earth around the sun."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "21 जून को उत्तरी गोलार्ध सूर्य की तरफ झुका होता है जिसके कारण सूर्य की किरणे कर्क रेखा पर सीधी पड़ती हैं। जिससे उत्तरी गोलार्ध के बहुत बड़े भाग में सूर्य की रोशनी प्राप्त होती है , इसलिए विषुवत वृत्त के उत्तरी भाग में गर्मी का मौसम होता है।",
-    "21 जून को इन क्षेत्रों में सबसे लंबा दिन तथा सबसे छोटी रात होती है। पृथ्वी की इस अवस्था को उत्तर अयनांत कहते है।",
-    "22 दिसंबर को दक्षिण ध्रुव के सूर्य की ओर झुके होने के कारण मकर रेखा पर सूर्य की किरणें सीधी पड़ती हैं। चूँकि , सूर्य की किरणें मकर पर लंबवत पड़ती है इसलिए दक्षिणी गोलार्ध के बहुत बड़े भाग में प्रकाश प्राप्त होता है। इसलिए , दक्षिणी गोलार्ध में लंबे दिन तथा छोटी रातों वाली ग्रीष्म ऋतु होती है।",
-    "21 मार्च एवं 23 सितंबर को सूर्य की किरणें विषुवत वृत्त पर सीधी पड़ती हैं। इस अवस्था में कोई भी ध्रुव सूर्य की ओर नहीं झुका होता , इसलिए पूरी पृथ्वी पर रत एवं दिन बराबर होते हैं। इसे विषुव कहा जाता है।",
-    "23 सितंबर को उत्तरी गोलार्ध मर शरद ऋतु होती है , जबकि दक्षिणी गोलार्ध में वसंत ऋतु होती है।",
-    "21 मार्च को स्थिति इसके विपरीत होती है जब उत्तरी गोलार्ध में वंसत ऋतु तथा दक्षिणी गोलार्ध में शरद ऋतु होती है।",
-    "इस प्रकार , स्पष्ट है की पृथ्वी के घूर्णन एवं परिक्रमण के कारण दिन एवं रात तथा ऋतुओं में परिवर्तन होता है।"
+    "On 21st June, the Northern Hemisphere is tilted towards the sun. The rays of the sun fall directly on the Tropic of Cancer. As a result, these areas receive more heat, and it is summer in the regions north of the equator.",
+    "The longest day and the shortest night at these places occur on 21st June. This position of the earth is called the Summer Solstice.",
+    "On 22nd December, the Tropic of Capricorn receives direct rays of the sun as the South Pole tilts towards it. As the sun's rays fall vertically at the Tropic of Capricorn, a larger portion of the Southern Hemisphere gets light. Therefore, it is summer in the Southern Hemisphere with longer days and shorter nights.",
+    "On 21st March and 23rd September, direct rays of the sun fall on the equator. At this position, neither of the poles is tilted towards the sun; so, the whole earth experiences equal days and equal nights. This is called an equinox.",
+    "On 23rd September, it is autumn season in the Northern Hemisphere and spring season in the Southern Hemisphere.",
+    "The opposite is the case on 21st March, when it is spring in the Northern Hemisphere and autumn in the Southern Hemisphere.",
+    "Thus, it is clear that days and nights and changes in the seasons occur because of the rotation and revolution of the earth respectively."
    ]
   },
   {
@@ -68,15 +68,15 @@
    "items": [
     {
      "icon": "day_night",
-     "label": "प्रदीप्ति वृत्त"
+     "label": "Circle of Illumination"
     },
     {
      "icon": "leap_feb",
-     "label": "लिप वर्ष (366 दिन)"
+     "label": "Leap Year (366 days)"
     },
     {
      "icon": "four_seasons",
-     "label": "चार ऋतुएँ"
+     "label": "Four Seasons"
     }
    ]
   }

@@ -1,276 +1,276 @@
 {
- "title": "पाठ - 5 : औद्योगीकरण का युग",
- "subtitle": "BHARAT AUR SAMKALIN VISHVA II · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 5 : The Age of Industrialisation",
+ "subtitle": "INDIA AND THE CONTEMPORARY WORLD II (HISTORY) · GRADE 10 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "पूर्व औद्योगीकरण",
-   "text": "यूरोप में सबसे पहले कारखाने लगने के पहले के काल को पूर्व औद्योगीकरण का काल कहते हैं। इस अवधि में शहर के व्यापारी गाँवों में बने हुए सामान खरीदते थे।",
+   "term": "Proto-industrialisation",
+   "text": "The phase of industrialisation before factories began to dot the landscape in England and Europe is referred to as proto-industrialisation. During this period, merchants from the towns moved to the countryside, buying goods produced there.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "व्यापारियों का गाँवों पर ध्यान देने का कारण: शहरों में जो ट्रेड और क्राफ्ट गिल्ड होते थे वे काफी शक्तिशाली होते थे। इस तरह के संगठन प्रतिस्पर्धा और कीमतों पर अपना नियंत्रण रखते थे और नये लोगों को बाजार में काम शुरु करने से भी रोकते थे। इसलिए व्यापारियों के लिए शहरों में नया व्यवसाय शुरु करना मुश्किल होता था। इसलिए वे शहरों की बजाय गाँवों पर ज्यादा ध्यान देते थे।"
+   "text": "Why merchants focused on the countryside: In the towns, urban crafts and trade guilds were powerful. These were associations of producers that trained craftspeople, maintained control over production, regulated competition and prices, and restricted the entry of new people into the trade. It was therefore difficult for new merchants to set up business in towns. So they turned to the countryside."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 5 : औद्योगीकरण का युग",
+   "caption": "Chapter - 5 : The Age of Industrialisation",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "ब्रिटेन में पूर्व औद्योगीकरण के लक्षण",
+   "text": "Features of Proto-industrialisation in Britain",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "गाँवों के किसानों को व्यापारियों द्वारा पैसे दिये जाते थे। वे उन किसानों को अंतर्रष्ट्रीय बाजार के लिए उत्पाद बनाने के लिए प्रोत्साहित करते थे। गाँवों में जमीन की कमी होती जा रही थी। बढ़ती हुई जनसंख्या की जरूरतें जमीन के छोटे टुकड़ों से पूरी नहीं होती थी। किसानो आय के अतिरिक्त साधनों की तलाश में रहते थे। पूर्व औद्योगीकरण के समय एक प्रकार से विनिमयों का जाल फैला हुआ था; जिसे व्यापारी लोग नियंत्रित करते थे। सामान का उत्पादन वैसे किसानों द्वारा किया जाता था जो कारखानों की बजाय अपने खेतों में काम करते थे। अंतिम उत्पाद कई चरणों से गुजरता हुआ लंदन के बाजारों तक पहुँचता था। लंदन से इन उत्पादों को अंतर्राष्ट्रीय बाजारों में भेजा जाता था।"
+   "text": "Merchants from the towns in Europe began moving to the countryside, supplying money to peasants and artisans, persuading them to produce for an international market. In the countryside, open fields were disappearing and commons were being enclosed. Cottagers and poor peasants who had earlier depended on common lands for their survival now had to look for alternative sources of income. During proto-industrialisation, there was a close relationship between the town and the countryside, controlled by merchants. Goods were produced by a vast number of producers working within their family farms, not in factories. The finishing was done in London before the export merchant sold the cloth in the international market."
   },
   {
    "type": "def",
-   "term": "कारखानों की शुरुआत",
-   "text": "इंगलैंड में कारखाने सबसे पहले 1730 के दशक में बनना शुरु हुए। अठारहवीं सदी के आखिर तक पूरे इंगलैड में जगह कारखाने दिखने लगे। 1760 में ब्रिटेन में 2.5 मिलियन पाउंड का कपास आयातित होता था। 1787 तक यह मात्रा बढ़कर 22 मिलियन पाउंड हो गई थी।",
+   "term": "The Coming Up of the Factory",
+   "text": "The earliest factories in England came up by the 1730s. But it was only in the late eighteenth century that the number of factories multiplied. In 1760 Britain was importing 2.5 million pounds of raw cotton to feed its cotton industry. By 1787 this import soared to 22 million pounds.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "कारखानों से लाभ",
-   "text": "कारखानों ने श्रमिकों की कार्यकुशलता को बढ़ा दिया। नई मशीनों की सहायता से एक श्रमिक ज्यादा अधिक मात्रा में बेहतर उत्पाद बना सकता था। औद्योगीकरण मुख्य रूप से सूती कपड़ा उद्योग में हुआ। श्रमिकों की निगरानी और उनसे काम लेना गाँवों की तुलना में कारखानों में अधिक आसान हो गया।",
+   "term": "Advantages of Factories",
+   "text": "A series of inventions in the eighteenth century increased the efficacy of each step of the production process. With new machines, each worker could produce more and make stronger threads and yarn. Industrialisation occurred mainly in the cotton textile industry. In factories, a more careful supervision over the production process, a watch over quality, and the regulation of labour became easier than in the countryside.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "औद्योगिक परिवर्तन की गति",
-   "text": "ब्रिटेन में सूती कपड़ा और धातु उद्योग सबसे गतिशील उद्योग थे। औद्योगीकरण के पहले दौर में (1840 के दशक तक) सूती कपड़ा उद्योग अग्रणी क्षेत्रक था। रेलवे के प्रसार के बाद लोहा इस्पात उद्योग में तेजी से वृद्धि हुई। रेल का प्रसार इंगलैंड में 1840 के दशक में हुआ और उपनिवेशों में यह 1860 के दशक में हुआ। 1873 आते ब्रिटेन से लोहा और इस्पात के निर्यात की कीमत 77 मिलियन पाउंड हो गई। यह सूती कपड़े के निर्यात का दोगुना था।",
+   "term": "The Pace of Industrial Change",
+   "text": "The most dynamic industries in Britain were clearly cotton and metals. Growing at a rapid pace, cotton was the leading sector in the first phase of industrialisation up to the 1840s. After that the iron and steel industry led the way. With the expansion of railways, in England from the 1840s and in the colonies from the 1860s, the demand for iron and steel increased rapidly. By 1873 Britain was exporting iron and steel worth about £77 million, double the value of its cotton export.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उन्नीसवीं सदी के अंत तक पूरे कामगारों का 20% से भी कम तकनीकी रूप से उन्नत औद्योगिक क्षेत्रक में नियोजित था। इससे यह पता चलता है कि नये उद्योग पारंपरिक उद्योगों को विस्थापित नहीं कर पाये थे।"
+   "text": "Less than 20 per cent of the total workforce was employed in technologically advanced industrial sectors even at the end of the nineteenth century. This shows that the new industries could not easily displace traditional industries."
   },
   {
    "type": "text",
-   "text": "सूती कपड़ा और धातु उद्योग पारंपरिक उद्योगों में बदलाव नहीं ला पाये। लेकिन पारंपरिक उद्योगों में भी कई परिवर्तन हुए जो बड़े ही साधारण से दिखने वाले लेकिन नई खोजों के कारण हुए। इस तरह के उद्योगों के उदाहरण हैं; खाद्य संसाधन, भवन निर्माण, बर्तन निर्माण, काँच, चमड़ा उद्योग, फर्नीचर, आदि।"
+   "text": "Textiles and metals could not transform traditional industries completely. Yet, ordinary and small innovations were the basis of growth in many non-mechanised sectors such as food processing, building, pottery, glass work, tanning, furniture making, and production of implements."
   },
   {
    "type": "text",
-   "text": "नई तकनीकों को पैर जमाने में काफी वक्त लगा। मशीनों की ऊँची कीमत और महंगे मरम्मत के कारण व्यापारी और उद्योगपति नई मशीनों से दूर ही रहना पसंद करते थे। नई मशीनें उतनी भी कुशल नहीं थी जैसा कि उनके आविष्कारकों या निर्माताओं द्वारा दावा किया जाता था।"
+   "text": "Technological changes occurred slowly. New technology was expensive and merchants and industrialists were cautious about using it. The machines often broke down and repair was costly. They were not as effective as their inventors and manufacturers claimed."
   },
   {
    "type": "text",
-   "text": "इतिहासकार इस बात को मानते हैं कि उन्नीसवीं सदी के मध्य का एक आम श्रमिक कोई मशीन चलाने वाला नहीं बल्कि एक पारंपरिक कारीगर या श्रमिक होता था।"
+   "text": "Historians now have come to increasingly recognise that the typical worker in the mid-nineteenth century was not a machine operator but the traditional craftsperson and labourer."
   },
   {
    "type": "def",
-   "term": "मानव शक्ति और भाप की शक्ति",
-   "text": "उस जमाने में श्रमिकों की कोई कमी नहीं थी। श्रमिकों की अच्छी आपूर्ति के कारण श्रमिकों की कमी या अधिक पारिश्रमिक जैसी कोई समस्या नहीं थी। इसलिए व्यापारी और उद्योगपति महंगी मशीनों में पूँजी लगाने की अपेक्षा श्रमिकों से काम लेना बेहतर समझते थे।",
+   "term": "Hand Labour and Steam Power",
+   "text": "In Victorian Britain there was no shortage of human labour. So industrialists had no problem of labour shortage or high wage costs. They did not want to introduce machines that got rid of human labour and required large capital investment.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मशीन से बनी चीजें एक ही जैसी होती थीं और वे हाथ से बनी चीजों की गुणवत्ता और सुंदरता का मुकाबला नहीं कर सकती थीं। उच्च वर्ग के लोग हाथ से बनी हुई चीजों को अधिक पसंद करते थे।"
+   "text": "Machine-made goods were uniform and could not match the quality and intricate designs of handmade products. The upper classes — the aristocrats and the bourgeoisie — preferred things produced by hand."
   },
   {
    "type": "text",
-   "text": "लेकिन उन्नीसवीं सदी के अमेरिका में स्थिति कुछ अलग थी। वहाँ पर श्रमिकों की कमी होने के कारण मशीनीकरण ही एकमात्र रास्ता बचा था।"
+   "text": "In countries with labour shortage, like nineteenth-century America, industrialists were keen on using mechanical power so that the need for human labour can be minimised."
   },
   {
    "type": "def",
-   "term": "श्रमिकों का जीवन",
-   "text": "काम की तलाश में भारी संख्या में लोग गाँवों से शहरों की ओर पलायन कर रहे थे। नौकरी मिलना इस बात पर निर्भर करता था कि किसी के कितने अधिक दोस्त या रिश्तेदार पहले से ही वहाँ काम पर लगे हैं। जिन लोगों की शहरों में जान पहचान नहीं होती थी उन्हें नौकरी मुश्किल से मिलती थी। कई लोगों को नौकरी पाने के लिए महीनों इंतजार करना पड़ता था। ऐसे लोगों को अपनी रातें पुलों या रैन बसेरों में बितानी पड़ती थी। कई निजी लोगों ने भी रैन बसेरे बनवाये थे। गरीबों के लिए बनी पूअर लॉ अथॉरिटी ऐसे लोगों के लिए कैजुअल वार्ड की व्यवस्था करती थी।",
+   "term": "Life of the Workers",
+   "text": "A large number of people were migrating from villages to cities in search of work. Getting a job depended largely on how many friends or relatives one already had working there. Those who had no acquaintances in the cities found it very difficult to get employment. Many had to wait for months to find a job. Such people had to spend their nights under bridges or in night shelters. Several private individuals had also built night shelters. The Poor Law authorities, set up for the poor, arranged casual wards for such people.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "कई नौकरियाँ साल के कुछ गिने चुने महीनों में ही मिलती थीं। जैसे ही वे व्यस्त महीने समाप्त हो जाते थे तो बेचारे गरीब फिर से सड़क पर आ जाते थे। उनमें से कुछ तो अपने गाँव लौट जाते थे लेकिन ज्यादातर शहर में ही रुक जाते थे ताकि छोटे मोटे काम पा सकें।"
+   "text": "Many jobs were available only for a few select months of the year. As soon as those busy months ended, the poor workers were back on the streets again. Some of them returned to their villages, while most stayed on in the city to look for odd jobs."
   },
   {
    "type": "text",
-   "text": "उन्नीसवीं सदी की शुरुआत में पारिश्रमिक में थोड़ा सा इजाफा हुआ था। लेकिन विभिन्न क्षेत्रकों के आँकड़े प्राप्त करना मुश्किल है क्योंकि उनमें हर साल काफी उतार चढ़ाव होता था। किसी भी श्रमिक के जीवन स्तर पर नियोजन की अवधि का पूरा असर पड़ता था। उन्नीसवीं सदी के मध्य तक अच्छे दौर में भी शहरों की आबादी का लगभग 10% अत्यधिक गरीब हुआ करता था। आर्थिक मंदी के दौर में बेरोजगारी बढ़कर 35 से 75% के बीच हो जाती थी।"
+   "text": "Wages increased somewhat in the early nineteenth century. However, it is difficult to obtain data for different sectors because there were wide fluctuations from year to year. The standard of living of any worker depended greatly on the period of employment. Until the mid-nineteenth century, even in the best of times, about 10% of the urban population was extremely poor. During periods of economic slump, unemployment rose to between 35% and 75%."
   },
   {
    "type": "text",
-   "text": "कई बार बेरोजगारी के डर से श्रमिक लोग नई तकनीक का जमकर विरोध करते थे। उदाहरण के लिए जब स्पिनिंग जेनी को लाया गया तो महिलाओं ने इन नई मशीनों को तोड़ना शुरु किया क्योंकि वे हाथ से कताई करके अपना गुजारा करती थीं।"
+   "text": "Sometimes, fearing unemployment, workers strongly opposed new technology. For example, when the Spinning Jenny was introduced, women began attacking these new machines because they survived on hand spinning."
   },
   {
    "type": "text",
-   "text": "1840 के दशक के बाद शहरों में भवन निर्माण में तेजी आई। इससे रोजगार के नये अवसर उदित हुए। 1840 में यातायात के क्षेत्र में श्रमिकों की संख्या दोगुनी हो गई जो आने वाले तीस वर्षों में फिर से दोगुनी हो गई।"
+   "text": "After the 1840s, building activity intensified in the cities. This created new opportunities for employment. In the 1840s, the number of workers employed in the transport industry doubled, and doubled again in the subsequent thirty years."
   },
   {
    "type": "def",
-   "term": "भारत में कपड़ा उद्योग का युग",
-   "text": "अठारहवीं सदी के मध्य तक ईस्ट इंडिया कम्पनी ने अपना बिजनेस जमा लिया था। इस अवधि में व्यापार के तब तक रह चुके केंद्रों (जैसे सूरत और हुगली) का पतन हो चुका था। इसी दौरान व्यापार के नये केंद्रों (जैसे कलकत्ता और बम्बई) का उदय हुआ।",
+   "term": "The Age of Indian Textiles",
+   "text": "By the mid-eighteenth century, the East India Company had consolidated its business. During this period, earlier centres of trade (such as Surat and Hooghly) declined. At the same time, new centres of trade (such as Calcutta and Bombay) emerged.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जब एक बार ईस्ट इंडिया कम्पनी ने अपनी राजनैतिक प्रभुता स्थापित कर ली तो इसने व्यापार पर अपने एकाधिकार को जताना शुरु कर दिया।"
+   "text": "Once the East India Company established its political supremacy, it began to assert a monopoly over trade."
   },
   {
    "type": "text",
-   "text": "कम्पनी ने कपड़ा व्यवसाय से जुड़े हुए तत्कालीन व्यापारियों और दलालों को उखाड़ना शुरु किया। इसने बुनकरों पर सीधा नियंत्रण बनाने की कोशिश की। इस काम के लिए लोगों को वेतन पर रखा गया। ऐसे लोगों को गुमाश्ता कहा जाता था। गुमाश्ता का काम था बुनकरों के काम की निगरानी करना, आने वाले माल का संग्रहण करना और कपड़े की क्वालिटी की जाँच करना।"
+   "text": "The Company began to eliminate the existing traders and brokers connected with the cloth trade. It tried to establish direct control over the weavers. For this purpose, paid servants were appointed. Such persons were called gomasthas. The job of a gomastha was to supervise weavers, collect supplies, and examine the quality of cloth."
   },
   {
    "type": "text",
-   "text": "कम्पनी यह कोशिश भी करती थी कि बुनकर किसी दूसरे ग्राहक के साथ डील न कर लें। इस काम को एडवांस के सिस्टम द्वारा पुख्ता किया जाता था। इस सिस्टम के तहत बुनकरों को कच्चे माल खरीदने के लिए कर्ज दिया जाता था। जब कोई बुनकर कर्ज ले लेता था तो फिर वह किसी अन्य व्यापारी को अपना माल नहीं बेच सकता था।"
+   "text": "The Company also tried to prevent weavers from dealing with other buyers. This was ensured through a system of advances. Under this system, weavers were given loans to purchase raw material. Once a weaver took an advance, he could no longer sell his produce to any other trader."
   },
   {
    "type": "text",
-   "text": "एडवांस के इस नये सिस्टम ने बुनकरों के लिए कई समस्याएँ खड़ी कर दी। पहले वे अपने खेतों पर कुछ अनाज उगाया करते थे जिससे उनके परिवार का काम चल जाता था। अब उनके पास खेती के लिए समय ही नहीं बचता था और अपनी जमीन काश्तकारों को देनी पड़ती थी।"
+   "text": "This new system of advances created many problems for the weavers. Earlier, they used to grow some food crops on their small plots of land, which helped sustain their families. Now they had no time left for cultivation and had to lease out their land to tenant farmers."
   },
   {
    "type": "text",
-   "text": "पारंपरिक व्यापारियों के विपरीत गोमाश्ता बाहरी आदमी होता था जिसका गाँव में कोई नातेदार रिश्तेदार नहीं होता था। वह सिपाहियों और चपरासियों के साथ आता था और समय पर काम न पूरा होने की स्थिति में बुनकरों को दंड भी देता था। गोमाश्ता अक्सर हेकड़ी दिखाया करता था। गाँवों में कई बार गोमाश्ता और बुनकरों के बीच लड़ाई हो जाती थी।"
+   "text": "Unlike traditional merchants, the gomastha was an outsider who had no relatives or social ties in the village. He marched in with sepoys and peons, and punished weavers for delays in supply. The gomastha often behaved arrogantly. In many villages, clashes broke out between weavers and gomasthas."
   },
   {
    "type": "text",
-   "text": "एडवांस के सिस्टम के कारण कई बुनकर कर्ज के जाल में फँस गये। कर्णाटक और बंगाल के कई स्थानों पर तो बुनकर अपने गाँव छोड़कर दूसरे गाँवों में चले गये ताकि अपना करघा लगा सकें। कई बुनकरों ने एडवांस लेने से मना कर दिया, अपनी दुकान बंद कर दी और खेती करने लगे।"
+   "text": "Due to the system of advances, many weavers fell into a debt trap. In many places in the Carnatic and Bengal, weavers deserted their villages and migrated to other villages to set up their looms. Many weavers refused loans, closed down their workshops, and took to agricultural labour."
   },
   {
    "type": "def",
-   "term": "मैनचेस्टर का भारत में प्रकोप",
-   "text": "उन्नीसवीं सदी की शुरुआत से ही भारत से कपड़ों के निर्यात में कमी आने लगी। 1811 – 12 में भारत से होने वाले निर्यात में सूती कपड़े की हिस्सेदारी 33% थी जो 1850 – 51 आते मात्र 3% रह गई।",
+   "term": "Manchester Comes to India",
+   "text": "From the beginning of the nineteenth century, there was a long decline in textile exports from India. In 1811–12, piece-goods accounted for 33% of India's exports, but by 1850–51 this share had fallen to just 3%.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "ब्रिटेन के निर्माताओं के दबाव के कारण सरकार इंपोर्ट ड्यूटी लग्गा दी ताकि इंगलैंड में सिर्फ वहाँ बनने वाली वस्तुएँ ही बिकें। उन्होंने ईस्ट इंडिया कम्पनी पर भी इस बात के लिए दबाव डाला कि वह ब्रिटेन में बनी चीजों को भारत के बाजारों में बेचे। अठारहवीं सदी के अंत तक भारत में सूती कपड़ों का आयात न के बराबर था। लेकिन 1850 आते-आते कुल आयात में 31% हिस्सा सूती कपड़े का था। 1870 के दशक तक यह हिस्सेदारि बढ़कर 70% हो गई।"
+   "text": "Under pressure from British manufacturers, the government imposed import duties on cotton textiles so that Manchester goods could sell in Britain without facing competition. They also persuaded the East India Company to sell British manufactures in Indian markets as well. By the end of the eighteenth century, there had been virtually no import of cotton piece-goods into India. However, by 1850 cotton piece-goods constituted over 31% of the value of Indian imports, and by the 1870s this figure had risen to 70%."
   },
   {
    "type": "text",
-   "text": "भारत में हाथ से बने सूती कपड़ों की तुलना में मशीन से बने हुए कपड़े अधिक सस्ते थे। इसलिए ब्रिटेन से होने वाले आयात के मुकाबले यहाँ के बुनकरों का मार्केट शेअर गिर गया। 1850 का दशक आते भारत के सूती कपड़े के अधिकांश केंद्रों में भारी गिरावट आ गई।"
+   "text": "Machine-made cloth was much cheaper than hand-woven cotton textiles in India. Consequently, the market share of local weavers collapsed in the face of British imports. By the 1850s, most cotton-weaving centres in India had fallen into severe decline."
   },
   {
    "type": "text",
-   "text": "1860 के दशक में संयुक्त राज्य अमेरिका में गृह युद्ध शुरु हो चुका था। इसलिए वहाँ से ब्रिटेन को मिलने वाले कपास की सप्लाई बंद हो चुकी थी। इसके परिणामस्वरूप ब्रिटेन को भारत की ओर मुँह करना पड़ा। उससे भारत के बुनकरों के लिए कच्चे कपास की भारी कमी हो गई।"
+   "text": "In the 1860s, the Civil War broke out in the United States, cutting off cotton supplies from the US to Britain. As a result, Britain had to turn to India for raw cotton. This caused a severe shortage of raw cotton for Indian weavers."
   },
   {
    "type": "text",
-   "text": "उन्नीसवीं सदी के अंत तक भारत में भी सूती कपड़े के कारखाने खुलने लगे। भारत के पारंपरिक सूती कपड़ा उद्योग के लिए यह किसी आखिरी आघात से कम न था।"
+   "text": "By the end of the nineteenth century, factories also began to be set up in India. This proved to be the final blow to India's traditional cotton textile industry."
   },
   {
    "type": "def",
-   "term": "भारत में कारखानों की शुरुआत",
-   "text": "बम्बई में पहला सूती कपड़ा मिल 1854 में बना और उसमें उत्पादन दो वर्षों के बाद शुरु हो गया। 1862 तक चार मिल चालू हो गये थे। उसी दौरान बंगाल में जूट मिल भी खुल गये। कानपुर में 1860 के दशक में एल्गिन मिल की शुरुआत हुई। अहमदाबाद में भी इसी अवधि में पहला सूती मिल चालू हुआ। मद्रास के पहले सूती मिल में 1874 में उत्पादन शुरु हो चुका था।",
+   "term": "Factories Come Up in India",
+   "text": "The first cotton mill in Bombay came up in 1854 and it went into production two years later. By 1862, four mills were at work. Around the same time, jute mills came up in Bengal. In Kanpur, the Elgin Mill was started in the 1860s, and a year later the first cotton mill of Ahmedabad was set up. By 1874, the first spinning and weaving mill of Madras began production.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "शुरु के व्यवसायी",
-   "text": "कई बिजनेस ग्रुप का इतिहास में चीन के साथ होने वाला व्यापार छुपा हुआ है। अठारहवीं सदी के आखिर से ब्रिटिश ने भारत अफीम का निर्यात चीन को करना शुरु किया और वहाँ से चाय का आयात करना शुरु किया। इस काम में कई भारतीय व्यापारियों ने बढ़ चढ़कर हिस्सा लिया। वे पूँजी लगाते थे, माल मंगवाते थे और फिर माल को भेजते थे। जब उन व्यापारियों ने अच्छे पैसे कमा लिए तो वे भारत में औद्योगिक उपक्रम बनाने के सपने भी देखने लगे।",
+   "term": "The Early Entrepreneurs",
+   "text": "The history of many business groups goes back to trade with China. From the late eighteenth century, the British in India began exporting opium to China and importing tea from China to England. Many Indians became junior players in this trade, providing finance, procuring supplies, and shipping consignments. Having earned wealth through trade, some of these businessmen began dreaming of developing industrial enterprises in India.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ऐसे लोगों में द्वारकानाथ टैगोर एक अग्रणी व्यक्ति थे जिन्होंने 1830 और 1840 के दशक में उद्योग लगाने शुरु किये। टैगोर का उद्योग 1840 के व्यापार संकट के दौर में तबाह हो गया। लेकिन उन्नीसवीं सदी के आखिरी दौर में कई व्यापारी सफल उद्योगपति हो गये। बम्बई में दिनशॉ पेटिट और जमशेदजी नसेरवनजी टाटा जैसे पारसी लोगों ने बड़े उद्योग स्थापित किये। कलकत्ता में पहला जूट मिल 1917 में एक मारवाड़ी उद्यमी सेठ हुकुमचंद द्वारा खोला गया था। इसी तरह से चीन से सफल व्यापार करने वालों ने बिड़ला ग्रुप को बनाया था।"
+   "text": "Among such pioneers was Dwarkanath Tagore, who began setting up industries in the 1830s and 1840s. Tagore's enterprises sank in the wider business crises of the 1840s. However, later in the nineteenth century, many of the China traders became successful industrialists. In Bombay, Parsis like Dinshaw Petit and Jamsetjee Nusserwanjee Tata built huge industrial empires. In Calcutta, the first Indian jute mill was set up in 1917 by Seth Hukumchand, a Marwari businessman. Similarly, those who traded successfully with China went on to establish the Birla group."
   },
   {
    "type": "text",
-   "text": "बर्मा, खाड़ी देशों और अफ्रिका के व्यापार नेटवर्क के रास्ते भी पूँजी जमा की गई थी।"
+   "text": "Capital was also accumulated through other trade networks with Burma, the Middle East, and Africa."
   },
   {
    "type": "text",
-   "text": "भारत के व्यवसाय पर ब्रिटिश लोगों का ऐसा शिकंजा था कि उसमें भारतीय व्यापारियों को बढ़ने के लिए अवसर ही नहीं थे। पहले विश्व युद्ध तक भारतीय उद्योग के अधिकतम हिस्से पर यूरोप की एजेंसियों की पकड़ हुआ करती थी।"
+   "text": "British control over Indian trade was so tight that Indian merchants had very limited space within which to function. Until the First World War, European Managing Agencies controlled a large sector of Indian industries."
   },
   {
    "type": "text",
-   "text": "मजदूर कहाँ से आते थे?: ज्यादातर औद्योगिक क्षेत्रों आस पास के जिलों से मजदूर आते थे। इनमें से अधिकांश मजदूर आस पास के गाँवों से पलायन करके आये थे। फसल की कटाई और त्योहारों के समय वे अपने गाँव भी जाते थे ताकि अपनी जड़ों से भी जुड़े रहें।"
+   "text": "Where Did the Workers Come From?: In most industrial regions, workers came from the districts around. Most of these workers were migrants from nearby villages. They returned to their village homes during harvests and festivals to stay connected to their roots."
   },
   {
    "type": "text",
-   "text": "कुछ समय बीतने के बाद, लोग काम की तलाश में अधिक दूरी तक भी जाने लगे। उदाहरण के लिए यूनाइटेड प्रोविंस के लोग भी बम्बई और कलकत्ता की तरफ पलायन करने लगे।"
+   "text": "Over time, people began travelling greater distances in search of work. For example, people from the United Provinces began migrating to Bombay and Calcutta."
   },
   {
    "type": "text",
-   "text": "लेकिन काम मिलना आसान नहीं होता था। उद्योगपति अक्सर लोगों को काम पर रखने के लिए जॉबर की मदद लेते थे। अक्सर कोई पुराना और भरोसेमंद मजदूर जॉबर बन जाता था। जॉबर अक्सर अपने गाँव के लोगों को प्रश्रय देता था। वह उन्हें शहर में बसने में मदद करता था और जरूरत के समय कर्ज भी देता था। इस तरह से जॉबर एक प्रभावशाली व्यक्ति बन गया था। वह लोगों से बदले में पैसे और उपहार माँगता था और मजदूरों के जीवन में भी दखल देता था।"
+   "text": "However, getting jobs was always difficult. Industrialists usually employed a jobber to get new recruits. Very often the jobber was an old and trusted worker. He got people from his village, ensured them jobs, helped them settle in the city, and provided them money in times of crisis. The jobber therefore became a person with some authority and power. He began demanding money and gifts for his favour and controlling the lives of workers."
   },
   {
    "type": "def",
-   "term": "औद्योगिक विकास का अनूठापन",
-   "text": "यूरोप की मैनेजिंग एजेंसी कुछ खास तरह के उत्पादों में ही रुचि दिखाती थी। वे अपना ध्यान चाय और कॉफी के बागानों, खनन, नील और जूट पर लगाती थीं। ऐसे उत्पाद की जरूरत मुख्य रूप से निर्यात के लिए होती थी और उन्हें भारत में बेचा नहीं जाता था।",
+   "term": "The Peculiarities of Industrial Growth",
+   "text": "European Managing Agencies were interested in certain kinds of products. They focused on tea and coffee plantations, mining, indigo, and jute. Most of these were products required primarily for export trade and not for sale in India.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "भारत के व्यवसायी यहाँ के बाजार में मैनचेस्टर के सामानों से प्रतिस्पर्धा से बचना चाहते थे। उदाहरण के लिए वे सूट के मोटे कपड़े बनाते थे जिनका इस्तेमाल या तो हथकरघा वाले करते थे या जिनका निर्यात चीन को होता था बीसवीं सदी के पहले दशक तक औद्योगीकरण के ढ़रें पर कई बदलावों का प्रभाव पड़ चुका था। यह वह समय था जब स्वदेशी आंदोलन जोर पकड़ रहा था। औद्योगिक समूहों ने संगठित होना शुरु कर दिया था ताकि सरकार से अपने सामूहिक हितों की बात कर सकें।"
+   "text": "Indian businessmen avoided competing with Manchester goods in the Indian market. For example, they produced coarse cotton yarn, which was used by handloom weavers in India or exported to China. By the first decade of the twentieth century, a series of changes affected the pattern of industrialisation. This was the time when the Swadeshi movement was gathering momentum. Industrial groups organised themselves to protect their collective interests and press the government for concessions."
   },
   {
    "type": "text",
-   "text": "उन्होंने सरकार पर आयात शुल्क बढ़ाने और अन्य रियायतें देने के लिए दबाव डाला। यह वह समय था जब भारत से चीन को होने वाला भारतीय धागे का निर्यात घट रहा था। ऐसा इसलिए हुआ क्योंकि चीनी और जापानी मिलों के उत्पाद ने चीन के बाजार को भर दिया था। भारतीय उत्पादकों ने सूती धागे को छोड़कर वस्त्र बनाने पर अधिक जोर दिया। 1900 और 1912 के बीच भारत में सूती कपड़े का उत्पादन दोगुना हो गया।"
+   "text": "They pressurised the government to increase tariff protection and grant other concessions. This was also the period when export of Indian yarn to China declined because produce from Chinese and Japanese mills flooded the Chinese market. Industrialists in India therefore began shifting from yarn to cloth production. Cotton piece-goods production in India doubled between 1900 and 1912."
   },
   {
    "type": "text",
-   "text": "पहले विश्व युद्ध तक उद्योग के विकास की दर धीमी थी। युद्ध ने स्थिति बदल दी। ब्रिटेन की मिलें सेना की जरूरतें पूरा करने में व्यस्त हो गईं। इससे भारत में आयात घट गया। भारत की मिलों के सामने एक बड़ा घरेलू बाजार तैयार था। भारत की मिलों को ब्रिटेन की सेना के लिए सामान बनाने के लिए भी कहा गया। इससे उद्योग धंधे में तेजी आ गई।"
+   "text": "Until the First World War, industrial growth was slow. The war created a dramatically new situation. With British mills busy with war production to meet the needs of the army, Manchester imports into India declined. Suddenly, Indian mills had a vast home market to supply. Indian factories were also called upon to supply war needs for the British army. This led to a boom in industrial production."
   },
   {
    "type": "text",
-   "text": "युद्ध खत्म होने के बाद भी मैनचेस्टर यहाँ के बाजार में अपनी खोई हुई पकड़ दोबारा नहीं बना पाया। अब ब्रिटेन के उद्योग संयुक्त राज्य अमेरिका, जर्मनी और जापान से टक्कर लेने की स्थिति में नहीं थे।"
+   "text": "Even after the war, Manchester could never recapture its old position in the Indian market. British industry was no longer able to compete with the United States, Germany, and Japan."
   },
   {
    "type": "def",
-   "term": "लघु उद्योगों का वर्चस्व",
-   "text": "उद्योग में वृद्धि के बावजूद अर्थव्यवस्था में बड़े उद्योगों का शेअर बहुत कम था। लगभग 67% बड़े उद्योग बंगाल और बम्बई में थे। देश के बाकी हिस्सों में लघु उद्योग का बोलबाला था। कामगारों का एक बहुत छोटा हिस्सा ही रजिस्टर्ड कम्पनियों में काम करता था। 1911 में यह शेअर 5% था और 1931 में 10%|",
+   "term": "Small-scale Industries Predominate",
+   "text": "Despite industrial growth, large industries formed only a small segment of the economy. About 67% of large industries were located in Bengal and Bombay. Over the rest of the country, small-scale production continued to predominate. Only a small proportion of the total industrial labour force worked in registered factories. This share was 5% in 1911 and 10% in 1931.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बीसवीं सदी में हाथ से होने वाले उत्पाद में इजाफा हुआ। हथकरघा उद्योग में लोगों ने नई टेक्नॉलोजी को अपनाया। बुनकरों ने अपने करचघों में फ्लाई शटल का इस्तेमाल शुरु किया। 1941 आते भारत के 35% से अधिक हथकरघों में फ्लाई शटल लग चुका था। त्रावणकोर, मद्रास, मैसूर, कोचिन और बंगाल जैसे मुख्य क्षेत्रों में तो 70 से 80% हथकरचघों में फ्लाई शटल लगे हुए थे। इसके अलावा और भी कई नये सुधार हुए जिससे हथकरघा के क्षेत्र में उत्पादन क्षमता बढ़ गई थी।"
+   "text": "In the twentieth century, handloom cloth production expanded steadily. Handloom weavers adopted new technology. Weavers began using a fly shuttle in their looms. By 1941, over 35% of handlooms in India were fitted with fly shuttles. In major regions like Travancore, Madras, Mysore, Cochin, and Bengal, the proportion was 70 to 80%. There were several other small innovations that helped weavers improve their productivity."
   },
   {
    "type": "def",
-   "term": "बाजार में होड़",
-   "text": "ग्राहकों को रिझाने के लिए उत्पादक कई तरीके अपनाते थे। ग्राहक को आकर्षित करने के लिए विज्ञापन एक जाना माना तरीका है।",
+   "term": "Market for Goods",
+   "text": "Producers used various methods to persuade customers to buy their goods. Advertising is a well-known way to attract consumers.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मैनचेस्टर के उत्पादक अपने लेबल पर उत्पादन का स्थान जरूर दिखाते थे। ‘मेड इन मैनचेस्टर' का लबेल क्वालिटी का प्रतीक माना जाता था। इन लेबल पर सुंदर चित्र भी होते थे। इन चित्रों में अक्सर भारतीय देवी देवताओं की तस्वीर होती थी। स्थानीय लोगों से तारतम्य बनाने का यह एक अच्छा तरीका था।"
+   "text": "Manchester industrialists put labels on the cloth bundles showing the place of manufacture. The 'MADE IN MANCHESTER' label was expected to make buyers feel confident about buying the cloth. These labels also carried beautiful illustrations. Very often, they carried images of Indian gods and goddesses. This was a good way to make the product from a foreign land appear somewhat familiar to Indian people."
   },
   {
    "type": "text",
-   "text": "उन्नीसवीं सदी के उत्तरार्ध तक उत्पादकों ने अपने उत्पादों को मशहूर बनाने के लिए कैलेंडर बाँटने भी शुरु कर दिये थे। किसी अखबार या पत्रिका की तुलना में एक कैलेंडर की शेल्फ लाइफ लंबी होती है। यह पूरे साल तक ब्रांड रिमाइंडर का काम करता था।"
+   "text": "By the late nineteenth century, manufacturers were printing calendars to popularise their products. Unlike newspapers and magazines, a calendar has a longer shelf life. It served as a brand reminder throughout the year."
   },
   {
    "type": "text",
-   "text": "भारत के उत्पादक अपने विज्ञापनों में अक्सर राष्ट्रवादी संदेशों को प्रमुखता देते थे ताकि अपने ग्राहकों से सीधे तौर पर जुड़ सकें।"
+   "text": "Indian manufacturers often highlighted nationalist messages clearly in their advertisements so as to connect directly with their consumers."
   },
   {
    "type": "heading",
-   "text": "सारांश –",
+   "text": "Summary –",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "संरक्षण तटकर - आयात की जाने वाली वस्तुओं पर उनके आयात को रोकने के लिए तटकर का लगाना। घरेलू उद्योगों को संरक्षण देने के उद्देश्य से किया जाता है। संरक्षण तटकर के द्वारा घरेलू वस्तुओं को विदेशी वस्तुओं की प्रतियोगिता से बचाने के लिए और स्थानीय निर्माताओं के हितों की रक्षा करने के लिए।"
+   "text": "Protective tariff - Imposing customs duties on imported goods to restrict their import, with the aim of protecting domestic industries. Protective tariffs are meant to shield domestic goods from foreign competition and safeguard the interests of local manufacturers."
   },
   {
    "type": "text",
-   "text": "मुक्त व्यापार की नीति - अर्थशास्त्रियों का कहना है कि विकास की गति तीव्र करने के लिए वाणिज्यवाद या मुक्त व्यापार की नीति अपनाई जानी चाहिए। सरकार को उद्योग एवं व्यापार में या तो बिल्कुल भी हस्तक्षेप नहीं करना चाहिए या फिर कम से कम हस्तक्षेप ही करना चाहिए। इस सिद्धांत को 1776 में ब्रिटेन के अर्थशास्त्री एइम स्थिम ने पेश किया था। संरक्षण की नीति - नए उद्योगों को कठोर प्रतियोगिता से बचाने के लिए नीति को लागू करना।"
+   "text": "Policy of free trade - Economists argue that to accelerate growth, a policy of free trade or laissez-faire should be adopted. The government should either not intervene at all in industry and trade or intervene minimally. This principle was put forward in 1776 by the British economist Adam Smith. Policy of protection - Implementing policies to protect newly established industries from stiff competition."
   },
   {
    "type": "text",
-   "text": "शाही प्राथमिकता - ब्रिटिश शासन काल में ब्रिटेन से भारत में आयात की जा रही वस्तुओं को विशेष सुविधाएँ एवं विशेषाधिकार प्रदान करना। चैंबर ऑफ़ कॉमर्स - सामूहिक चिंता के मुद्दों पर फैसला लेने और व्यवसाय ठीक तरह से चला सके 19 9वीं सदी में इस उद्देश्य को पूरा करने के लिए चैंबर ऑफ़ कॉमर्स की स्थापना की गई। भारत में पहला चैंबर मद्रास में खोला गया। राष्ट्रवादी संदेश - भारतीय निर्माताओं के विज्ञापनों में राष्ट्रवादी संदेश साफ दिखाई देता था।"
+   "text": "Imperial Preference - Granting special concessions and privileges to goods imported into India from Britain during British rule. Chamber of Commerce - Established in the 19th century to take decisions on matters of collective concern and regulate business smoothly. The first Chamber of Commerce in India was opened in Madras. Nationalist message - Nationalist messages were clearly visible in the advertisements of Indian manufacturers."
   },
   {
    "type": "text",
-   "text": "उनका कहना था कि अगर राष्ट्र की परवाह करते हो तो उन चीजों को खरीदे जिन्हें, भारतीय ने बनाया हैं। विज्ञापन स्वदेशी वस्तुओं के राष्ट्रवादी संदेश के वाहक बन गये थे।"
+   "text": "They declared that if you care for the nation, then buy products that Indians produce. Advertisements became a vehicle of the nationalist message of Swadeshi."
   },
   {
    "type": "text",
-   "text": "प्रश्न:-"
+   "text": "Questions:-"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. ब्रिटेन ने संरक्षण तटकर नीति को अपनाना क्यों जरूरी समझा?",
-    "2. सरकार को उद्योग व व्यापार में दखल न देने के लिए अर्थशास्त्रियों ने किस नीति को अपनाने का सुझाव दिया?",
-    "3. आदि औद्योगिकरण से क्या अभिप्राय हैं?",
-    "4. चैंबर ऑफ़ कॉमर्स का पहला कार्यालय भारत में कहाँ स्थापित हुआ? इसकी स्थापना के पीछे एक प्रमुख उद्देश्य क्या था?",
-    "5. नये उपभोक्तों को लुभाने के लिए विज्ञापनों का कया महत्त्व है। इन के द्वारा राष्ट्रवादी संदेश कैसे पहुंचाया जाता था?"
+    "1. Why did Britain feel the need to adopt a policy of protective tariffs?",
+    "2. Which policy did economists suggest adopting so that the government would not interfere in industry and trade?",
+    "3. What is meant by proto-industrialisation?",
+    "4. Where was the first office of the Chamber of Commerce established in India? What was one main objective behind its establishment?",
+    "5. What is the importance of advertisements in attracting new consumers? How was the nationalist message conveyed through them?"
    ]
   },
   {
@@ -279,19 +279,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "ब्रिटेन में पूर्"
+     "label": "Earlier in Britain"
     },
     {
      "icon": "ic_2",
-     "label": "सारांश –"
+     "label": "Summary –"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

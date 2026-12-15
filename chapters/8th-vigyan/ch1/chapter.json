@@ -1,528 +1,528 @@
 {
- "title": "1. फसल उत्पादन एवं प्रबन्ध",
+ "title": "1. Crop Production and Management",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "विज्ञान पाठ -1"
+   "text": "Science Chapter - 1"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "जब एक ही किस्म के पौधे किसी स्थान पर बड़े पैमाने पर उगाये जाते है, तो इसे फसल कहते हैं |",
-    "मिट्टी तैयार करना, बुआई, खाद एवं उर्वरक देना, सिंचाई, खरपतवार से सुरक्षा, कटाई तथा भण्डारण ये सभी किसानों के द्वारा उपयोग में लाये जाने वाली कृषि पध्दतियाँ है |",
-    "मिट्टी को उलटने - पलटने एवं पोला करने की प्रक्रिया को जुताई कहते है |",
-    "वे पदार्थ जिन्हें मिट॒टी में पोषक स्तर बनाये रखने के लिए मिलाया जाता है उन्हें खाद एवं उर्वरक कहते है |",
-    "जैविक खाद बनाने के लिए अपशिष्टों का अपघटन सूक्ष्म जीवों के द्वारा द्वारा होता है?",
-    "खेतो में लगातार फसल उगाने से खेतो में पोषक तत्वों की कमी हो जाती है |",
-    "यूरिया, अमोनियम सल्फेट, पोटाश आदि उर्वरक हैं |",
-    "उर्वरक फकिट्रियों में बनाया जाता है खाद जैविक प्रक्रिया द्वारा बनता है |",
-    "केंचुए एवं सूक्ष्म जीव मिट्टी को पलटकर पोला करते है तथा द्यूमस बनाते है तथा रसायनिक प्रक्रिया द्वारा मिट्टी की उर्वरा शक्ति बढ़ा देते है |",
-    "कल्टीवेटर के उपयोग से श्रम और समय की बचत होती है |",
-    "फसलों को अदल-बदल कर बोना फसल चक्रण कहलाता है |",
-    "राइजोबियम जीवाणु वायुमंडलीय नाइट्रोजन का स्थितिकरण करते है",
-    "मोट, चेन पम्प, ढेकली और रहट सभी सिंचाई के पारंपरिक तरीके है |",
-    "खाद में द्यूमस की मात्रा होने के कारण इससे मिटटी में जल धारण की क्षमता में वृद्धि होती है |",
-    "कुएँ, जलकूप, तालाब/झील, नदियाँ, बांध और नहर आदि सिंचाई के मुख्य स्रोत है |",
-    "छिड़काव तंत्र – इस विधि का उपयोग असमतल भूमि के लिए किया जाता है जहाँ पर जल काम मात्र में उपलब्ध है |",
-    "जब हम एक ही जमीन पर बार-बार पौधे उगाते है तो ये पौधे मिट॒टी में से पोषक तत्वों को सोॉंख लेते है और मिट्टी में इन पोषक तत्वों की कमी हो जाती है |",
-    "फसलों में पौधों के साथ कुछ अनचाहे पौधें भी उग आते है | इन पौधों को हम खरपतवार कहते है |",
-    "फसल या फसल उत्पादों को हानि पहुँचाने वाले जीवों को मारने वाली रासायनिक दवाओं को पीडकनाशी कहते है",
-    "वह मशीन जो हार्वेस्टर तथा श्रेशर दोनों का कार्य करता है कॉम्बाइन मशीन कहलाता है |",
-    "पीडकनाशियों के उपयोग से पौधे को हानि पहुँचाने वाले जीव नष्ट हो जाते है , परन्तु पौधों को कोई हानि नहीं पहुंचती है |",
-    "पीडक नाशी जल स्रोतों में मिलकर जल प्रदुषण का कारण बनते है |"
+    "When plants of the same kind are cultivated at one place on a large scale, it is called a crop.",
+    "Preparation of soil, sowing, adding manure and fertilisers, irrigation, protecting from weeds, harvesting, and storage are all agricultural practices used by farmers.",
+    "The process of loosening and turning of the soil is called tilling or ploughing.",
+    "The substances which are added to the soil in the form of nutrients for the healthy growth of plants are called manure and fertilisers.",
+    "Decomposition of wastes to prepare organic manure is carried out by microorganisms.",
+    "Continuous cultivation of crops in a field makes the soil poor in nutrients.",
+    "Urea, ammonium sulphate, potash, etc. are fertilisers.",
+    "Fertilisers are produced in factories, whereas manure is prepared by natural biological decomposition.",
+    "Earthworms and microbes further turn and loosen the soil, add humus to it, and increase soil fertility through biochemical processes.",
+    "The use of a cultivator saves labour and time.",
+    "Growing different crops alternately in the same field is called crop rotation.",
+    "Rhizobium bacteria fix atmospheric nitrogen.",
+    "Moat, chain pump, dhekli, and rahat are all traditional methods of irrigation.",
+    "Because manure contains a lot of humus, it enhances the water holding capacity of the soil.",
+    "Wells, tubewells, ponds/lakes, rivers, dams, and canals are the main sources of irrigation.",
+    "Sprinkler system – This method is more useful on uneven land where sufficient water is not available.",
+    "When we grow plants continuously on the same land, the plants absorb nutrients from the soil and the soil becomes deficient in these nutrients.",
+    "In a field, many other undesirable plants may grow naturally along with the crop. These undesirable plants are called weeds.",
+    "Chemical substances used to kill organisms that damage crops or crop produce are called pesticides.",
+    "A machine that acts as both a harvester and a thresher is called a combine.",
+    "The use of pesticides destroys the organisms that harm the crops without causing harm to the crop plants themselves.",
+    "Pesticides mix with water sources and cause water pollution."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "1. फसल उत्पादन एवं प्रबन्ध",
+   "caption": "1. Crop Production and Management",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त एवं महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Additional and Important Questions and Answers",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न: फसल किसे कहते है?"
+   "text": "Question: What is a crop?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब एक ही किस्म के पौधे किसी स्थान पर बड़े पैमाने पर उगाये जाते है, तो इसे फसल कहते हैं | उदहारण के लिए, गेंदूं की फसल का अर्थ है कि खेत में उगाये जाने वाले सभी पौधें गेंहूं के हैं |"
+   "text": "Answer: When plants of the same kind are cultivated at one place on a large scale, it is called a crop. For example, a crop of wheat means that all the plants grown in a field are those of wheat."
   },
   {
    "type": "text",
-   "text": "प्रश्न: किसानो द्वारा उपयोग में लाये जाने वाली कृषि पध्दतियाँ कौन कौन सी है?"
+   "text": "Question: What are the agricultural practices used by farmers?"
   },
   {
    "type": "text",
-   "text": "उत्तर: किसानो द्वारा उपयोग में लाये जाने वाली कृषि पध्दतियाँ निम्न है |"
+   "text": "Answer: The agricultural practices used by farmers are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. मिट्टी तैयार करना |",
-    "2. बुआई |",
-    "3. खाद एवं उर्वरक देना |",
-    "4. सिंचाई |",
-    "5. खरपतवार से सुरक्षा |",
-    "6. कटाई |",
-    "7. भण्डारण |"
+    "1. Preparation of soil.",
+    "2. Sowing.",
+    "3. Adding manure and fertilisers.",
+    "4. Irrigation.",
+    "5. Protecting from weeds.",
+    "6. Harvesting.",
+    "7. Storage."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: जुताई किसे कहते है?"
+   "text": "Question: What is tilling (ploughing)?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मिट्टी को उलटने - पलटने एवं पोला करने की प्रक्रिया को जुताई कहते है |"
+   "text": "Answer: The process of loosening and turning of the soil is called tilling or ploughing."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खाद एवं उर्वरक क्या है?"
+   "text": "Question: What are manure and fertilisers?"
   },
   {
    "type": "text",
-   "text": "उत्तर: वे पदार्थ जिन्हें मिट॒टी में पोषक स्तर बनाये रखने के लिए मिलाया जाता है उन्हें खाद एवं उर्वरक कहते है |"
+   "text": "Answer: The substances which are added to the soil to maintain its nutrient level are called manure and fertilisers."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सीड -ड्रिल क्या है? इसके उपयोग के क्‍या फायदे है?"
+   "text": "Question: What is a seed drill? What are the advantages of using it?"
   },
   {
    "type": "text",
-   "text": "उत्तर: यह उपकरण बुआई के लिए ट्रैक्टर में उपयोग किया जाता है | इसके ऊपयोग के निम्न फायदे है |"
+   "text": "Answer: This tool is used for sowing with the help of tractors. Its advantages are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. इसके द्वारा बीजों में समान दूरी एवं गहराई बनी रहती है |",
-    "2. बुआई के बाद बीज मिट॒टी द्वारा ढक जाये |",
-    "3. इसके उपयोग से श्रम और समय बचत होती है |"
+    "1. It sows the seeds uniformly at equal distance and depth.",
+    "2. It ensures that seeds get covered by the soil after sowing.",
+    "3. Its use saves time and labour."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: जैविक खाद बनाने के लिए अपशिष्टों का अपघटन किसके द्वारा होता है?"
+   "text": "Question: What carries out the decomposition of wastes to prepare organic manure?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सूक्ष्म जीवों के द्वारा होता है |"
+   "text": "Answer: It is carried out by microorganisms."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खेतो में लगातार फसल उगाने के क्या हानियाँ है?"
+   "text": "Question: What are the disadvantages of continuous cultivation of crops in fields?"
   },
   {
    "type": "text",
-   "text": "उत्तर: खेतो में लगातार फसल उगाने से खेतो में पोषक तत्वों की कमी हो जाती है |"
+   "text": "Answer: Continuous cultivation of crops makes the soil poor in nutrients."
   },
   {
    "type": "text",
-   "text": "प्रश्न: तीन उर्वरकों के नाम लिखों?"
+   "text": "Question: Name three fertilisers."
   },
   {
    "type": "text",
-   "text": "उत्तर: यूरिया, अमोनियम सल्फेट, पोटाश आदि |"
+   "text": "Answer: Urea, ammonium sulphate, potash, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खाद और उर्वरक में क्या अन्तर है?"
+   "text": "Question: What are the differences between manure and fertilisers?"
   },
   {
    "type": "text",
-   "text": "उत्तर: खाद और उर्वरक में निम्न अन्तर है | खाद उवरक"
+   "text": "Answer: The differences between manure and fertiliser are as follows: Manure | Fertiliser"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. यह एक जैविक पदा |",
-    "2. यह अपशिकमिटम दबाकर बनाया जाता है |",
-    "3. इसमे सभी प्रकार के पोषक तत्व पाए जाते है |",
-    "1. यह एक रसायनिक पदा |",
-    "2. यह फयम बनता ह |",
-    "3. इसमे विशेष प्रकार के पोषक तत्व पाए जाते है |"
+    "1. Manure is a natural organic substance.",
+    "2. It is prepared by burying and decomposing wastes in soil.",
+    "3. It contains all types of nutrients.",
+    "1. Fertiliser is a man-made chemical substance.",
+    "2. It is prepared in factories.",
+    "3. It is rich in specific plant nutrients."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: मिट॒टी में कैंचुए एवं सूक्ष्म जीव किस मित्र है कैसे?"
+   "text": "Question: How are earthworms and microbes in the soil friends of the farmer?"
   },
   {
    "type": "text",
-   "text": "उत्तर: क्योंकि ये मिट्टी को पत्टकर पोला करते है तथा द्यूमस बनाते है तथा रसायनिक प्रक्रिया द्वारा मिट्टी की उर्वरा शक्ति बढ़ा बढ़ा देते है |"
+   "text": "Answer: Because they turn and loosen the soil, add humus to it, and increase soil fertility through biochemical processes."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कल्टीवेटर किसे कहते है?"
+   "text": "Question: What is a cultivator?"
   },
   {
    "type": "text",
-   "text": "उत्तर: आजकल जुताई ट्रैक्टर द्वारा संचालित कल्टीवेटर के द्वारा की जाती है | कल्टीवेटर के उपयोग से श्रम और समय की बचत होती है |"
+   "text": "Answer: Nowadays ploughing is done by a tractor-driven cultivator. The use of a cultivator saves labour and time."
   },
   {
    "type": "text",
-   "text": "प्रश्न: फसल चक्रण क्या है?"
+   "text": "Question: What is crop rotation?"
   },
   {
    "type": "text",
-   "text": "उत्तर: फसलों को अदल-बदल कर बोना फसल चक्रण कहलाता है |"
+   "text": "Answer: Growing different crops alternately in the same field is called crop rotation."
   },
   {
    "type": "text",
-   "text": "प्रश्न: उस जीवाणु का नाम बताईये जो वायुमंडलीय नाइट्रोजन का स्थितिकरण करते है?"
+   "text": "Question: Name the bacteria that fix atmospheric nitrogen."
   },
   {
    "type": "text",
-   "text": "उत्तर: राइजोबियम जीवाणु |"
+   "text": "Answer: Rhizobium bacteria."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सिंचाई के पारम्परिक तरीके कौन-कौन से है?"
+   "text": "Question: What are the traditional methods of irrigation?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) मोट",
-    "(2) चेन पम्प",
-    "(3) ढेकली और",
-    "(4) रहट"
+    "(1) Moat",
+    "(2) Chain pump",
+    "(3) Dhekli, and",
+    "(4) Rahat"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: खाद के लाभ लिखिए |"
+   "text": "Question: Write the advantages of manure."
   },
   {
    "type": "text",
-   "text": "उत्तर: खाद के लाभ:"
+   "text": "Answer: Advantages of manure:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. इससे मिट्टी की जल धारण की क्षमता में वृद्धि होती है |",
-    "2. इससे मिटटी भुरभुरी एवं सरंध्र हो जाती है |",
-    "3. इससे मित्र जीवाणुओं की संख्या में वृद्धि हो जाती है |",
-    "4. जैविक खाद से मिट्टी का गठन सुधर जाता है |"
+    "1. It enhances the water holding capacity of the soil.",
+    "2. It makes the soil porous due to which exchange of gases becomes easy.",
+    "3. It increases the number of friendly microbes.",
+    "4. Organic manure improves the texture of the soil."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: सिंचाई के मुख्य स्रोतों के नाम बताईये?"
+   "text": "Question: Name the main sources of irrigation."
   },
   {
    "type": "text",
-   "text": "उत्तर: कुएँ, जलकूप, तालाब/झील, नदियाँ, बांध और नहर आदि |"
+   "text": "Answer: Wells, tubewells, ponds/lakes, rivers, dams, and canals, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सिंचाई के आधुनिक तरीके कौन-कौन से है?"
+   "text": "Question: What are the modern methods of irrigation?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सिंचाई के आधुनिक तरीके निम्न है |"
+   "text": "Answer: The modern methods of irrigation are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. छिड़काव तंत्र – इस विधि का उपयोग असमतल भूमि के लिए किया जाता है जहाँ पर जल काम मात्र में उपलब्ध है |",
-    "2. ड्रिप तंत्र – इस विधि में जल बून्द-बून्द कर गिरता है | अतः इसे ड्रिप तंत्र कहते है |"
+    "1. Sprinkler system – This method is more useful on uneven land where sufficient water is not available.",
+    "2. Drip system – In this system, the water falls drop by drop directly near the roots. Therefore, it is called the drip system."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: मिट्टी में पोषक तत्व की कमी जाती है कैसे?"
+   "text": "Question: How does the soil become deficient in nutrients?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जब हम एक ही जमीन पर बार-बार पौधे ऊगाते है तो ये पौधे मिट॒टी में से पोषक तत्वों को सॉंख लेते है और मिट॒टी में इन पोषक तत्वों की कमी हो जाती है |"
+   "text": "Answer: When we grow plants continuously on the same land, the plants absorb nutrients from the soil and the soil becomes deficient in these nutrients."
   },
   {
    "type": "text",
-   "text": "प्रश्न: उर्वरक किसे कहते है? किन्ही दो उर्वरकों के नाम लिखो |"
+   "text": "Question: What is a fertiliser? Name any two fertilisers."
   },
   {
    "type": "text",
-   "text": "उत्तर: मिट्टी की उर्वरक शक्ति को बढ़ाने वाले तत्वों को उर्वरक कहते है | जैसे - यूरिया एवं फॉस्फेट |"
+   "text": "Answer: Substances added to increase the fertility of the soil are called fertilisers, such as urea and phosphate."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खरपतवार किसे कहते है?"
+   "text": "Question: What are weeds?"
   },
   {
    "type": "text",
-   "text": "उत्तर: फसलों में पौधों के साथ कुछ अनचाहे पौधें भी उग आते है | इन पौधों को हम खरपतवार कहते है |"
+   "text": "Answer: In a field, many other undesirable plants may grow naturally along with the crop. These undesirable plants are called weeds."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पीडकनाशी किसे कहते है?"
+   "text": "Question: What are pesticides?"
   },
   {
    "type": "text",
-   "text": "उत्तर: फसल या फसल उत्पादों को हानि पहुँचाने वाले जीवों को मारने वाली रासायनिक दवाओं को पीडकनाशी कहते है |"
+   "text": "Answer: Chemical substances used to kill organisms that damage crops or crop produce are called pesticides."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खरपतवारों को हम किन विधियों से नष्ट कर सकते है?"
+   "text": "Question: By what methods can we destroy weeds?"
   },
   {
    "type": "text",
-   "text": "उत्तर: खरपतवारों को हम निम्न दो विधियों से नष्ट कर सकते है |"
+   "text": "Answer: We can destroy weeds by the following two methods:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. निराई के द्वारा",
-    "2. पीडक-नाशी के उपयोग से"
+    "1. By weeding",
+    "2. By the use of pesticides"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: किसी खेत में एक ही फसल को बार बार बोने से क्या हानियाँ हो सकती है ?"
+   "text": "Q: What disadvantages can occur from sowing the same crop repeatedly in a field?"
   },
   {
    "type": "text",
-   "text": "उत्तर: किसी खेत में एक ही फसल को बार बार बोने से एक ही प्रकार के पोषक तत्व की कमी हो सकती है |"
+   "text": "Answer: Sowing the same crop repeatedly in a field can cause a deficiency of the same type of nutrients."
   },
   {
    "type": "text",
-   "text": "प्रश्न: वह कौन-सा जीवाणु है जो मिट्टी की उर्वरता को बढाता है? या दालों की फसलों की जड़ों में कौन-सा जीवाणु पाया जाता है?"
+   "text": "Q: Which bacterium increases soil fertility? Or which bacterium is found in the roots of leguminous crops?"
   },
   {
    "type": "text",
-   "text": "उत्तर: राइजोबियम नामक जीवाणु |"
+   "text": "Answer: Rhizobium bacterium."
   },
   {
    "type": "text",
-   "text": "प्रश्न: हरित क्रांति से क्या तात्पर्य है?"
+   "text": "Q: What is meant by the Green Revolution?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कृषि उत्पादन में तेजी से वृद्धि हुई है इसे दी हरित क्रांति कहते है |"
+   "text": "Answer: Rapid increase in agricultural production is called the Green Revolution."
   },
   {
    "type": "text",
-   "text": "प्रश्न: दो पीडकनाशी रसायनों का नाम लिखो?"
+   "text": "Q: Write the names of two pesticidal chemicals."
   },
   {
    "type": "text",
-   "text": "उत्तर: 2 और 4-D"
+   "text": "Answer: 2,4-D"
   },
   {
    "type": "text",
-   "text": "प्रश्न: हार्वेस्टर किसे कहते है?"
+   "text": "Q: What is a harvester?"
   },
   {
    "type": "text",
-   "text": "उत्तर: वह मशीन जिससे फसलों कटाई जाती है उसे हार्वेस्टर कहते है |"
+   "text": "Answer: The machine with which crops are harvested is called a harvester."
   },
   {
    "type": "text",
-   "text": "प्रश्न: थ्रेशिंग किसे कहते है?"
+   "text": "Q: What is threshing?"
   },
   {
    "type": "text",
-   "text": "उत्तर: काटी गई फसलों से बीजों/दानों को भूसे से अलग करने की विधि को थ्रेशिंग कहते है |"
+   "text": "Answer: The method of separating seeds/grains from the chaff in the harvested crop is called threshing."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कॉम्बाइन मशीन किसे कहते है?"
+   "text": "Q: What is a combine machine?"
   },
   {
    "type": "text",
-   "text": "उत्तर: वह मशीन जो हार्वेस्टर तथा श्रेशर दोनों का कार्य करता है कॉम्बाइन मशीन कहलाता है |"
+   "text": "Answer: The machine that performs the functions of both a harvester and a thresher is called a combine machine."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खेत में लगातार फसल उगाने से मिट्टी पर क्या प्रभाव पड़ता है? व्याख्या कीजिये |"
+   "text": "Q: What effect does continuous plantation of crops in a field have on the soil? Explain."
   },
   {
    "type": "text",
-   "text": "उत्तर: खेत में लगातार फसल उगाने से मिट॒टी की उर्वरता कम हो जाती है कई बार एक ही किस्म के पौधे उगाने से एक विशेष प्रकार के पोषक तत्वों की कमी हो जाती है | इस समस्या को फसल चक्रण या खेत को कुछ समय के लिए खाली छोड़ कर हल किया जा सकता है|"
+   "text": "Answer: Continuous plantation of crops in a field reduces soil fertility. Growing the same variety of plants repeatedly causes a deficiency of a particular type of nutrients. This problem can be solved by crop rotation or by leaving the field fallow for some time."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पीडकनाशियों के उपयोग से होने वाले लाभ और हानियों का वर्णन कीजिये |"
+   "text": "Q: Describe the advantages and disadvantages of using pesticides."
   },
   {
    "type": "text",
-   "text": "उत्तर: पीडकनाशियों के उपयोग से होने वाले लाभ और हानियां निम्नलिखित है:"
+   "text": "Answer: The advantages and disadvantages of using pesticides are as follows:"
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. पीडकनाशियों के उपयोग से पौधे को हानि पहुँचाने वाले जीव नष्ट हो जाते है , परन्तु पौधों को कोई हानि नहीं पहुंचती है |",
-    "2. पौधे रोग मुक्त रहते है तथा फसल उत्पादन अधिक होता है |"
+    "1. By using pesticides, organisms that harm plants are destroyed, while no harm is caused to the plants.",
+    "2. Plants remain disease-free and crop production is higher."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. पीडकनाशियों के उपयोग से कुछ लाभदायक कीटों व सूक्ष्म जीवों को भी नष्ट कर देता है |",
-    "2. जलीय जीवों व पौधों में धीरे-धीरे इनका सांद्रण होने लगता है, क्योंकि रसायन सूक्ष्मजीवों के द्वारा अपघटित न होने के कारण लम्बे समय तक मिट्टी तथा जल आदि में बने रहते है | फिर खाद्य श्रृंखला में प्रवेश करके सभी जीवों के साथ मनुष्यों में भी रोग उत्पन्न करते हैं |",
-    "3. यह जल स्रोतों में मिलकर जल प्रदुषण का कारण बनते है |",
-    "4. पीडकनाशियों के उपयोग से अनुवांशिक रोग उत्पन्न होते है |"
+    "1. The use of pesticides also destroys some useful insects and microorganisms.",
+    "2. They gradually accumulate in aquatic organisms and plants because the chemicals, not being decomposed by microorganisms, remain in soil and water for a long time. Then, entering the food chain, they cause diseases in all organisms including humans.",
+    "3. They mix with water sources and cause water pollution.",
+    "4. The use of pesticides causes genetic disorders."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: खरपतवार किसे कहते है?"
+   "text": "Question: What are weeds?"
   },
   {
    "type": "text",
-   "text": "उत्तर: फसलों में पौधों के साथ कुछ अनचाहे पौधें भी उग आते है | इन पौधों को हम खरपतवार कहते है |"
+   "text": "Answer: In a field, many other undesirable plants may grow naturally along with the crop. These undesirable plants are called weeds."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पीडकनाशी किसे कहते है?"
+   "text": "Question: What are pesticides?"
   },
   {
    "type": "text",
-   "text": "उत्तर: फसल या फसल उत्पादों को हानि पहुँचाने वाले जीवों को मारने वाली रासायनिक दवाओं को पीडकनाशी कहते है |"
+   "text": "Answer: Chemical substances used to kill organisms that damage crops or crop produce are called pesticides."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खरपतवारों को हम किन विधियों से नष्ट कर सकते है?"
+   "text": "Question: By what methods can we destroy weeds?"
   },
   {
    "type": "text",
-   "text": "उत्तर: खरपतवारों को हम निम्न दो विधियों से नष्ट कर सकते है |"
+   "text": "Answer: We can destroy weeds by the following two methods:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. निराई के द्वारा",
-    "2. पीडक-नाशी के उपयोग से"
+    "1. By weeding",
+    "2. By the use of pesticides"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: किसी खेत में एक ही फसल को बार बार बोने से क्या हानियाँ हो सकती है ?"
+   "text": "Q: What disadvantages can occur from sowing the same crop repeatedly in a field?"
   },
   {
    "type": "text",
-   "text": "उत्तर: किसी खेत में एक ही फसल को बार बार बोने से एक ही प्रकार के पोषक तत्व की कमी हो सकती है |"
+   "text": "Answer: Sowing the same crop repeatedly in a field can cause a deficiency of the same type of nutrients."
   },
   {
    "type": "text",
-   "text": "प्रश्न: वह कौन-सा जीवाणु है जो मिट्टी की उर्वरता को बढाता है? या दालों की फसलों की जड़ों में कौन-सा जीवाणु पाया जाता है?"
+   "text": "Q: Which bacterium increases soil fertility? Or which bacterium is found in the roots of leguminous crops?"
   },
   {
    "type": "text",
-   "text": "उत्तर: राइजोबियम नामक जीवाणु"
+   "text": "Answer: Rhizobium bacterium"
   },
   {
    "type": "text",
-   "text": "प्रश्न: हरित क्रांति से क्या तात्पर्य है?"
+   "text": "Q: What is meant by the Green Revolution?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कृषि उत्पादन में तेजी से वृद्धि हुई है इसे ही हरित क्रांति कहते है |"
+   "text": "Answer: Rapid increase in agricultural production is called the Green Revolution."
   },
   {
    "type": "text",
-   "text": "प्रश्न: दो पीडकनाशी रसायनों का नाम लिखो?"
+   "text": "Q: Write the names of two pesticidal chemicals."
   },
   {
    "type": "text",
-   "text": "उत्तर: 2 और 4-D"
+   "text": "Answer: 2,4-D"
   },
   {
    "type": "text",
-   "text": "प्रश्न: हार्वेस्टर किसे कहते है?"
+   "text": "Q: What is a harvester?"
   },
   {
    "type": "text",
-   "text": "उत्तर: वह मशीन जिससे फसलों कटाई जाती है उसे हार्वेस्टर कहते है |"
+   "text": "Answer: The machine with which crops are harvested is called a harvester."
   },
   {
    "type": "text",
-   "text": "प्रश्न: थ्रेशिंग किसे कहते है?"
+   "text": "Q: What is threshing?"
   },
   {
    "type": "text",
-   "text": "उत्तर: काटी गई फसलों से बीजों/दानों को भूसे से अलग करने की विधि को थ्रेशिंग कहते है |"
+   "text": "Answer: The method of separating seeds/grains from the chaff in the harvested crop is called threshing."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कॉम्बाइन मशीन किसे कहते है?"
+   "text": "Q: What is a combine machine?"
   },
   {
    "type": "text",
-   "text": "उत्तर: वह मशीन जो हार्वेस्टर तथा श्रेशर दोनों का कार्य करता है कॉम्बाइन मशीन कहलाता है |"
+   "text": "Answer: The machine that performs the functions of both a harvester and a thresher is called a combine machine."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खेत में लगातार फसल उगाने से मिट॒टी पर क्या प्रभाव पड़ता है? व्याख्या कीजिये |"
+   "text": "Q: What effect does continuous plantation of crops in a field have on the soil? Explain."
   },
   {
    "type": "text",
-   "text": "उत्तर: खेत में लगातार फसल उगाने से मिट॒टी की उर्वरता कम हो जाती है कई बार एक ही किस्म के पौधे ऊगाने से एक विशेष प्रकार के पोषक तत्वों की कमी हो जाती है | इस समस्या को फसल चक्रण या खेत को कुछ समय के लिए खाली छोड़ कर हल किया जा सकता है|"
+   "text": "Answer: Continuous plantation of crops in a field reduces soil fertility. Growing the same variety of plants repeatedly causes a deficiency of a particular type of nutrients. This problem can be solved by crop rotation or by leaving the field fallow for some time."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पीडकनाशियों के उपयोग से होने वाले लाभ और हानियों का वर्णन कीजिये |"
+   "text": "Q: Describe the advantages and disadvantages of using pesticides."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "लाभ",
+   "text": "Advantages",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. पीडकनाशियों के उपयोग से पौधे को हानि पहुँचाने वाले जीव नष्ट हो जाते है , परन्तु पौधों को कोई हानि नहीं पहुंचती है |",
-    "2. पौधे रोग मुक्त रहते है तथा फसल उत्पादन अधिक होता है |"
+    "1. By using pesticides, organisms that harm plants are destroyed, while no harm is caused to the plants.",
+    "2. Plants remain disease-free and crop production is higher."
    ]
   },
   {
    "type": "heading",
-   "text": "हानियाँ",
+   "text": "Disadvantages",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. पीडकनाशियों के उपयोग से कुछ लाभदायक कीटों व सूक्ष्म जीवों को भी नष्ट कर देता है |",
-    "2. जलीय जीवों व पौधों में धीरे-धीरे इनका सांद्रण होने लगता है, क्योंकि रसायन सूक्ष्मजीवों के द्वारा अपघटित न होने के कारण लम्बे समय तक मिट्टी तथा जल आदि में बने रहते है | फिर खाद्य श्रृंखला में प्रवेश करके सभी जीवों के साथ मनुष्यों में भी रोग उत्पन्न करते हैं |",
-    "3. यह जल स्रोतों में मिलकर जल प्रदुषण का कारण बनते है |",
-    "4. पीडकनाशियों के उपयोग से अनुवांशिक रोग उत्पन्न होते है |"
+    "1. The use of pesticides also destroys some useful insects and microorganisms.",
+    "2. They gradually accumulate in aquatic organisms and plants because the chemicals, not being decomposed by microorganisms, remain in soil and water for a long time. Then, entering the food chain, they cause diseases in all organisms including humans.",
+    "3. They mix with water sources and cause water pollution.",
+    "4. The use of pesticides causes genetic disorders."
    ]
   },
   {
@@ -531,19 +531,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अतिरिक्त एवं महत"
+     "label": "Additional and Important"
     },
     {
      "icon": "ic_2",
-     "label": "हानियाँ"
+     "label": "Disadvantages"
     },
     {
      "icon": "ic_3",
-     "label": "हानियाँ"
+     "label": "Disadvantages"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

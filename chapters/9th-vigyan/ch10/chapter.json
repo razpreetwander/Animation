@@ -1,212 +1,212 @@
 {
- "title": "पाठ 10. गुरुत्वाकर्षण",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 10. Gravitation",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "दो कण एक दूसरे को बल लगाकर अपनी ओर आकिर्षित करतें हैं। इस प्रकार के बल को गुरूत्वाकर्षण बल कहते हैं। पृथ्वी द्वारा लगाए गए बल को गुरूत्व बल कहते है। गुरूत्वाकर्षण बल वस्तुओ के द्रव्यमानो के गुणनफल के अनुक्रमानुपाती होता है तथा उनकी बीच की दूरी के वर्ग का व्युत्क्रमानुपाती होता हैं। जिन दो वस्तुओ के बीच यह बल लगता हैं। कोई पिंड गुरूत्व बल अपने केन्द्र से लगाती हैं। जब कोई भी वस्तु पृथ्वी की तरफ गिरती हैं तो हम कहते हैं कि वस्तु मुक्त पतन में हैं।"
+   "text": "Two particles attract each other by applying a force towards each other. This type of force is called gravitational force. The force applied by the Earth is called the force of gravity. Gravitational force is directly proportional to the product of the masses of the objects and inversely proportional to the square of the distance between the two objects on which this force acts. A body exerts gravitational force from its centre. Whenever an object falls towards the Earth, we say that the object is in free fall."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 10. गुरुत्वाकर्षण",
+   "caption": "Chapter 10. Gravitation",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "मुक्त रूप से गिरते हुए favs के गुरूत्व बल के कारण उत्पन्न त्वरण को गुरूत्वीय त्वरण कहते हैं। GOHAN वस्तु मे उपस्थित कुल पदार्थ की मात्रा होती हैं। यह वस्तु के जड़त्व की माप होती है। भार किसी वस्तु पर लगने वाला वह बल हैं, जिससे पृथ्वी किसी वस्तु को अपने केन्द्र की ओर खींचती हैं। od में रखी किसी वस्तु के ऊपर, ऊपर की ओर द्रव के बल लगाने की प्रवृत्ति को उत्पलावकता कहते हैं।"
+   "text": "The acceleration produced due to the gravitational force of a freely falling body is called acceleration due to gravity. Mass is the total quantity of matter present in an object. It is the measure of inertia of the object. Weight is the force acting on an object with which the Earth pulls the object towards its centre. The tendency of a liquid to exert an upward force on an object placed in the liquid is called buoyancy."
   },
   {
    "type": "text",
-   "text": "G समानुपातिक रूप से स्थिर रहता है और ब्रम्हाण्ड के सभी स्थानों पर इसका मान समान रहता है इसलिए इसे सार्वत्रिक गुरूत्व स्थिरांक कहते है। इसका मान 6.673 x 10⁻¹¹ N m² Kg⁻² इसका S.I मात्रक N m² Kg⁻². गुरुत्वीय त्वरण का मान 9.8 ms⁻² है | किसी वस्तु की सतह के लंबवत् लगने वाले बल को प्रणोद कहते है। इसका S.I मात्रक न्युटन N है। प्रति एकांक क्षेत्रफल पर लगने वाले प्रणोद को दाब कहते है। इसका S.I मात्रक न्युटन Nm⁻² है। इसे पास्कल Pa भी कहते है।"
+   "text": "G remains proportionally constant and its value remains the same at all places in the universe; therefore, it is called the universal gravitational constant. Its value is 6.673 × 10⁻¹¹ N m² kg⁻². Its S.I. unit is N m² kg⁻². The value of acceleration due to gravity is 9.8 m s⁻². The force acting perpendicular to the surface of an object is called thrust. Its S.I. unit is newton (N). The thrust acting per unit area is called pressure. Its S.I. unit is newton per square metre (N m⁻²). It is also called pascal (Pa)."
   },
   {
    "type": "text",
-   "text": "जब किसी वस्तु को किसी तरल में पूर्ण या आंशिक रूप से डुबोया जाता है तो वह उपर की दिशा में एक बल का अनुभव करती है जो वस्तु द्वारा हटाये गए तरल के भार के बराबर होता है। कागज की गेंद की अपेक्षा कागज पर वायु लगाया गया प्रतिरोध अधिक होता है। वायु भी कागज को इधर उधर हटा सकती हैं। अंत: कागज की शीट भी उसी के परिवर्तित रूप से गेंद से मन्द गिरेगी।"
+   "text": "When an object is immersed fully or partially in a fluid, it experiences an upward force that is equal to the weight of the fluid displaced by it. The resistance offered by air to a sheet of paper is more than that offered to a paper ball. Air can also push the paper here and there. Therefore, the sheet of paper will fall more slowly than the paper ball."
   },
   {
    "type": "text",
-   "text": "गुरूत्वीय त्वरण का मान पृथ्वी की अन्य जगहो की अपेक्षा ध्रुवों पर अधिक है क्योकि पृथ्वी का धु्रव अन्य जगहों की अपेक्षा चपटा है जिससे पृथ्वी के न्द्र से कम हो जाता है जिससे त्वरण का मान बढ़ जाता हैं।"
+   "text": "The value of acceleration due to gravity is greater at the poles than at other places on the Earth because the poles of the Earth are flattened compared to other places, due to which the distance from the centre of the Earth decreases, and hence the value of acceleration increases."
   },
   {
    "type": "heading",
-   "text": "पाठगत प्रश्नोत्तर",
+   "text": "In-text Q&A",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "पेज संख्या: 149"
+   "text": "Page number: 149"
   },
   {
    "type": "text",
-   "text": "Q1. गुरुत्वाकर्षण का सार्वत्रिक नियम बताइए |"
+   "text": "Q1. State the universal law of gravitation."
   },
   {
    "type": "text",
-   "text": "उत्तर: गुरुत्वाकर्षण के सार्वत्रिक नियम के अनुसार:"
+   "text": "Answer: According to the universal law of gravitation:"
   },
   {
    "type": "text",
-   "text": "गुरूत्वाकर्षण बल वस्तूओ के द्रव्यमानों के गुणनफल के अनुक्रमानुपाती होता है तथा उनकी बीच की दूरी के वर्ग का व्युत्क्रमानुपाती होता हैं। जिन दो वस्तुओ के बीच यह बल लगता हैं। इसे ही गुरुत्वाकर्षण का सार्वत्रिक नियम कहते है |"
+   "text": "Gravitational force is directly proportional to the product of the masses of the objects and inversely proportional to the square of the distance between the two objects on which this force acts. This is called the universal law of gravitation."
   },
   {
    "type": "text",
-   "text": "Q2. पृथ्वी तथा उसकी सतह पर रखी किसी वस्तु के बीच लगने वाले गुरुत्वाकर्षण बल का परिणाम ज्ञात करने का सूत्र लिखिए |"
+   "text": "Q2. Write the formula to find the magnitude of the gravitational force between the Earth and an object on the surface of the Earth."
   },
   {
    "type": "text",
-   "text": "उत्तर: यदि पृथ्वी का द्रव्यमान = m1 और वस्तु का द्रव्यमान = m2 उनकी बीच की दुरी = r और उनके बीच लगने वाला बल = F तो गुरुत्वाकर्षण के सार्वत्रिक नियम से - यहाँ G सार्वत्रिक गुरुत्वीय स्थिरांक है जिसका मान 6.67 × 10⁻¹¹ Nm²kg⁻² है |"
+   "text": "Answer: If mass of the Earth = m₁ and mass of the object = m₂, distance between them = r, and force acting between them = F, then by the universal law of gravitation - Here G is the universal gravitational constant whose value is 6.67 × 10⁻¹¹ N m² kg⁻²."
   },
   {
    "type": "text",
-   "text": "पेज संख्या: 152"
+   "text": "Page number: 152"
   },
   {
    "type": "text",
-   "text": "Q1. मुक्त पतन से आप FIT समझते है?"
+   "text": "Q1. What do you mean by free fall?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पृथ्वी वस्तुओं को अपनी ओर आकर्षित करती है। पृथ्वी के इस आकर्षण बल को गुरुत्वीय बल कहते हैं। अतः जब वस्तुएँ पृथ्वी की ओर केवल इसी गुरुत्वीय बल के कारण गिरती हैं, हम कहते हैं ico वस्तुएँ मुक्त पतन में हैं।"
+   "text": "Answer: The Earth attracts objects towards itself. This force of attraction of the Earth is called the gravitational force. Therefore, whenever objects fall towards the Earth under this force alone, we say that the objects are in free fall."
   },
   {
    "type": "heading",
-   "text": "Q2. गुरुत्वीय त्वरण से आप क्या समझते हैं?",
+   "text": "Q2. What do you mean by acceleration due to gravity?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर: पृथ्वी के गुरुत्वीय बल के कारण उत्पन्न त्वरण को गुरुत्वीय त्वरण कहते है | जब कोई वस्तु पृथ्वी के आकर्षण बल के कारण गिरती है तो उसके वेग में परिवर्तन होता है | इस वेग में परिवर्तन से त्वरण उत्पन्न होता है | इसे ही गुरुत्वीय त्वरण कहते हैं |"
+   "text": "Answer: The acceleration produced due to the gravitational force of the Earth is called acceleration due to gravity. When an object falls due to the force of attraction of the Earth, there is a change in its velocity. This change in velocity produces acceleration. This is called acceleration due to gravity."
   },
   {
    "type": "text",
-   "text": "पेज संख्या: 153"
+   "text": "Page number: 153"
   },
   {
    "type": "text",
-   "text": "Q1. किसी वस्तु के द्रव्यमान तथा भार में क्या अंतर है?"
+   "text": "Q1. What are the differences between the mass of an object and its weight?"
   },
   {
    "type": "text",
-   "text": "उत्तर: वस्तु के द्रव्यमान तथा भार में अंतर:"
+   "text": "Answer: Differences between the mass and weight of an object:"
   },
   {
    "type": "heading",
-   "text": "द्रव्यमान",
+   "text": "Mass",
    "color": "red"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. वस्तु मे उपस्थित कुल पदार्थ की मात्रा होती हैं। यह वस्तु के जड़त्व की माप होती है।",
-    "2. यह प्रत्येक स्थान पर अचर होता है।",
-    "3. इसका मात्रक किलोग्राम (kg) हैं।",
-    "4. यह भौतिक तुला से मापा जाता हैं।",
-    "5. यह एक अदिश राशि हैं।"
+    "1. It is the total quantity of matter present in an object. It is the measure of inertia of the object.",
+    "2. It remains constant at every place.",
+    "3. Its unit is kilogram (kg).",
+    "4. It is measured by a beam balance.",
+    "5. It is a scalar quantity."
    ]
   },
   {
    "type": "heading",
-   "text": "भार",
+   "text": "Weight",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. वह वस्तु बल हैं, जिससे पृथ्वी किसी वस्तु को अपने केन्द्र की ओर खींचती हैं।",
-    "2. वस्तु का भार स्थान स्थान पर बदलता रहता हैं।",
-    "3. इसका मात्रक न्यूटन (N) है।",
-    "4. यह कमानीदार तुला से मापा जाता हैं।",
-    "5. यह एक सदिश राशि हैं।"
+    "1. It is the force with which the Earth attracts an object towards its centre.",
+    "2. The weight of an object keeps changing from place to place.",
+    "3. Its unit is newton (N).",
+    "4. It is measured by a spring balance.",
+    "5. It is a vector quantity."
    ]
   },
   {
    "type": "text",
-   "text": "Q2. किसी वस्तु का चन्द्रमा पर भार पृथ्वी पर इसके भार का 1/6 गुणा क्यों होता है?"
+   "text": "Q2. Why is the weight of an object on the Moon 1/6th its weight on the Earth?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "पेज संख्या: 157"
+   "text": "Page number: 157"
   },
   {
    "type": "text",
-   "text": "Q1. एक पतली तथा मजबूत डोरी से बने Tg की सहायता से स्कूल बैग उठाना कठिन होता है, क्यों?"
+   "text": "Q1. Why is it difficult to hold a school bag having a strap made of a thin and strong string?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "Q2. उत्प्लावकता से आप क्या समझते हैं?",
+   "text": "Q2. What do you mean by buoyancy?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर: पृथ्वी वस्तुओं को अपनी ओर आकर्षित करती है। पृथ्वी के इस आकर्षण बल को गुरुत्वीय बल कहते हैं। अतः जब वस्तुएँ पृथ्वी की ओर केवल इसी गुरुत्वीय बल के कारण गिरती हैं, हम कहते हैं कि वस्तुएँ मुक्त पतन में हैं।"
+   "text": "Answer: The Earth attracts objects towards itself. This force of attraction of the Earth is called the gravitational force. Therefore, whenever objects fall towards the Earth under this force alone, we say that the objects are in free fall."
   },
   {
    "type": "text",
-   "text": "Q3. पानी की सतह पर रखने पर कोई वस्तु क्यों तैरती या डूबती है?"
+   "text": "Q3. Why does an object float or sink when placed on the surface of water?"
   },
   {
    "type": "text",
-   "text": "पेज संख्या: 158"
+   "text": "Page number: 158"
   },
   {
    "type": "text",
-   "text": "Q1. एक तुला (Weighing machine) पर आप अपना द्रव्यमान 42 kg नोट करते हैं | क्या आपका द्रव्यमान 42 kg से अधिक है या कम?"
+   "text": "Q1. You find your mass to be 42 kg on a weighing machine. Is your mass more or less than 42 kg?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "Q2. आपके पास एक रुई का बोरा तथा एक लोहे की छड हैं | तुला पर मापने पर दोनों 100 kg द्रव्यमान दर्शाते हैं | वास्तविकता में एक-दुसरे से भारी है | क्या आप बता सकते हैं कि कौन-सा भारी है और क्यों?"
+   "text": "Q2. You have a bag of cotton and an iron bar, each indicating a mass of 100 kg when measured on a weighing machine. In reality, one is heavier than other. Can you say which one is heavier and why?"
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न: द्रव्यमान और भार में अंतर स्पष्ट करो |"
+   "text": "Question: Explain the difference between mass and weight."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "text",
-   "text": "द्रव्यमान भार"
+   "text": "Mass | Weight"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) यह वस्तु में उपस्थित कुल पदार्थ की मात्रा होती है | द्रव्यमान वस्तु के जड़त्व की माप होती है |",
-    "(2) वस्तु का द्रव्यमान प्रत्येक स्थान पर अचर रहता है |",
-    "(3) इसका मात्रक किलोग्राम (kg) है |",
-    "(1) भार किसी वस्तु पर लगने वाला बल है जो पृथ्वी ART किसी वस्तु को अपने केंद्र की ओर खींचने के लिए लगाया जाता है |",
-    "(2) वस्तु का भार अलग-अलग स्थान पर बदलता रहता है |",
-    "(4) यह भौतिक तुला से मापा जाता है | (3) इसका मात्रक न्यूटन (N) होता है |",
-    "(5) यह एक 52528 अदिश राशि है | (4) यह कमानीदार तुला से मापा जाता है |",
-    "(5) यह एक सदिश राशि है |"
+    "(1) It is the total quantity of matter present in an object. Mass is the measure of inertia of the object.",
+    "(2) The mass of an object remains constant at every place.",
+    "(3) Its unit is kilogram (kg).",
+    "(1) Weight is the force acting on an object that is applied by the Earth to pull an object towards its centre.",
+    "(2) The weight of an object keeps changing from place to place.",
+    "(4) It is measured by a beam balance. | (3) Its unit is newton (N).",
+    "(5) It is a scalar quantity. | (4) It is measured by a spring balance.",
+    "(5) It is a vector quantity."
    ]
   },
   {
@@ -215,19 +215,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "पाठगत प्रश्नोत्त"
+     "label": "In-text Questions"
     },
     {
      "icon": "ic_3",
-     "label": "Q2. गुरुत्वीय"
+     "label": "Q2. Gravitational"
     },
     {
      "icon": "ic_4",
-     "label": "द्रव्यमान"
+     "label": "Mass"
     }
    ]
   }

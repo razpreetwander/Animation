@@ -1,30 +1,30 @@
 {
- "title": "पाठ-9 सजीव एवं उनका परिवेश",
+ "title": "Chapter 9: The Living Organisms and Their Surroundings",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "उद्दीपन",
-   "text": "हम आस-पास होने वाले परिवर्तनों के प्रति अनुक्रिया करते हैं वातावरण में होने वाले परिवर्तनों को उद्दीपन कहते हैं।",
+   "term": "Stimuli",
+   "text": "We respond to changes taking place around us. Changes in our surroundings that make us respond to them are called stimuli.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "उत्सर्जन :-",
-   "text": "शरीर का अपशिष्ट पदार्थ सजीवों द्वारा निष्कासन के प्रक्रम को उत्सर्जन कहते हैं।",
+   "term": "Excretion:",
+   "text": "The process of getting rid of wastes by organisms is known as excretion.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "आवास :-",
-   "text": "किसी सजीव का वह परिवेश जिसमें वह रहता है , उसका आवास कहलाता है।",
+   "term": "Habitat:",
+   "text": "The surroundings where organisms live is called a habitat.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अनुकूलन :-",
-   "text": "जिन विशिष्ट संरचनाओं अथवा स्वभाव की उपस्थिति किसी पौधे अथवा जंतु को उसके परिवेश में रहने के योग्य बनाती है , अनुकूलन कहलाता हैं।",
+   "term": "Adaptation:",
+   "text": "The presence of specific features or certain habits, which enable an organism to live naturally in a place, is called adaptation.",
    "color": "green"
   },
   {
@@ -36,11 +36,11 @@
      "items": [
       {
        "svg": "art/terrestrial_hab.svg",
-       "text": "**स्थलीय आवास :-** स्थल ( जमीन ) पर पाए जाने वाले पौधों एवं जंतुओं के आवास को स्थलीय आवास कहते हैं। उदाहरण :- वन , घास के मैदान , मरुस्थल , तटीय एवं पर्वतीय क्षेत्र आदि।"
+       "text": "**Terrestrial habitats:** The plants and animals that live on land are said to live in terrestrial habitats. Examples: Forests, grasslands, deserts, coastal and mountain regions, etc."
       },
       {
        "svg": "art/aquatic_hab.svg",
-       "text": "**जलीय आवास :-** जलाशय , दलदल , झील , नदियाँ , एवं समुद्र , जहाँ पौधे एवं जंतु जल में रहते हैं , जलीय आवास कहलाता है।"
+       "text": "**Aquatic habitats:** The habitats of plants and animals that live in water—such as ponds, swamps, lakes, rivers, and oceans—are called aquatic habitats."
       }
      ]
     }
@@ -51,19 +51,19 @@
    "blocks": [
     {
      "type": "def",
-     "term": "जैव घटक :-",
-     "text": "पारिस्थितिकी तंत्र के संजीव घटकों को जैव घटक कहते हैं। इसमें पेड़-पौधे तथा जन्तु होते हैं।",
+     "term": "Biotic components:",
+     "text": "The living components of an ecosystem are called biotic components. These include plants and animals.",
      "color": "green"
     },
     {
      "type": "def",
-     "term": "अजैव घटक :-",
-     "text": "किसी पारिस्थितिक तन्त्र में पाए जाने वाले सभी निर्जीव पदार्थ उसके अजैवक घटक हैं। जैसे :- चट्टान , मिट्टी , वायु एवं जल आदि।",
+     "term": "Abiotic components:",
+     "text": "All non-living things present in an ecosystem are its abiotic components, such as rocks, soil, air, and water, etc.",
      "color": "orange"
     },
     {
      "type": "text",
-     "text": "सूर्य का प्रकाश एवं ऊष्मा भी परिवेश के अजैव घटक हैं।"
+     "text": "Sunlight and heat are also abiotic components of the surroundings."
     },
     {
      "type": "figure",
@@ -81,12 +81,30 @@
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "plant_ic", "label": "पेड़-पौधे" },
-      { "icon": "deer", "label": "जन्तु" },
-      { "icon": "rock", "label": "चट्टान" },
-      { "icon": "soil", "label": "मिट्टी" },
-      { "icon": "water", "label": "जल" },
-      { "icon": "sun", "label": "सूर्य प्रकाश" }
+      {
+       "icon": "plant_ic",
+       "label": "Plants"
+      },
+      {
+       "icon": "deer",
+       "label": "Animals"
+      },
+      {
+       "icon": "rock",
+       "label": "Rocks"
+      },
+      {
+       "icon": "soil",
+       "label": "Soil"
+      },
+      {
+       "icon": "water",
+       "label": "Water"
+      },
+      {
+       "icon": "sun",
+       "label": "Sunlight"
+      }
      ]
     }
    ]
@@ -96,22 +114,22 @@
    "blocks": [
     {
      "type": "def",
-     "term": "अंकुरण :-",
-     "text": "बीज से नए पौधे का प्रारंभ है , जब बीज से अंकुरण निकल आता है तो इस प्रक्रिया को अंकुरण कहते हैं।",
+     "term": "Germination:",
+     "text": "It is the beginning of a new plant from a seed; when a sprout comes out from the seed, this process is called germination.",
      "color": "green"
     },
     {
      "type": "def",
-     "term": "प्रजनन :-",
-     "text": "जीव-जंतु प्रजनन द्वारा अपने समान संतान उत्पन्न करते हैं।",
+     "term": "Reproduction:",
+     "text": "Living organisms produce more of their own kind through reproduction.",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "purple",
      "items": [
-      "कुछ जंतु अंडे देते हैं।",
-      "कुछ जंतु शिशु को जन्म देते हैं।"
+      "Some animals lay eggs.",
+      "Some animals give birth to young ones."
      ]
     }
    ]
@@ -121,20 +139,20 @@
    "blocks": [
     {
      "type": "def",
-     "term": "गति :-",
-     "text": "सभी सजीव एक स्थान से दूसरे स्थान तक जाते हैं तथा उनके शरीर मे अन्य प्रकार की गति भी करते हैं।",
+     "term": "Movement:",
+     "text": "All living organisms move from one place to another and also show other body movements.",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "भोजन :-",
-     "text": "भोजन सजीवों को उनकी वृद्धि के लिए आवश्यक ऊर्जा प्रदान करता है।",
+     "term": "Food:",
+     "text": "Food gives organisms the energy needed for them to grow.",
      "color": "orange"
     },
     {
      "type": "def",
-     "term": "वृद्धि :-",
-     "text": "जंतुओं के बच्चे भी वृद्धि कर वयस्क हो जाते है।",
+     "term": "Growth:",
+     "text": "Young ones of animals also grow into adults.",
      "color": "green"
     }
    ]
@@ -144,18 +162,18 @@
    "blocks": [
     {
      "type": "def",
-     "term": "श्वसन क्रिया :-",
-     "text": "हम वायु से ऑक्सीजन लेते है और कार्बनडाइऑक्साइड को श्वास द्वारा बाहर निकल देते है।",
+     "term": "Respiration:",
+     "text": "We inhale oxygen from the air and breathe out carbon dioxide during respiration.",
      "color": "blue"
     },
     {
      "type": "list",
      "color": "blue",
      "items": [
-      "**श्वसन सभी सजीवों के लिए आवश्यक है।**",
-      "**केंचुआ त्वचा द्वारा साँस लेता हैं।**",
-      "**मछली गिल द्वारा साँस लेते है।**",
-      "**पौधे पत्तियाँ सूक्ष्म रन्ध्रों द्वारा वायु को अंदर लेती है।**"
+      "**Respiration is necessary for all living organisms.**",
+      "**Earthworms breathe through their skin.**",
+      "**Fish breathe through gills.**",
+      "**Plant leaves take in air through tiny pores.**"
      ]
     },
     {
@@ -172,11 +190,11 @@
    "blocks": [
     {
      "type": "text",
-     "text": "सजीव में श्वसन , उत्सर्जन , उद्दिपन के प्रति अनुक्रिया ,प्रजनन , गति एवं वृद्धि , तथा मृत्यु होती हैं।"
+     "text": "Living organisms show respiration, excretion, response to stimuli, reproduction, movement, growth, and death."
     },
     {
      "type": "text",
-     "text": "अल्प अवधि में किसी एक जीव के शरीर में होने वाले ये छोटे-छोटे परिवर्तन पर्यनुकूलन कहलाते हैं।"
+     "text": "Small changes that take place in the body of a single organism over short periods are called acclimatisation."
     }
    ]
   }

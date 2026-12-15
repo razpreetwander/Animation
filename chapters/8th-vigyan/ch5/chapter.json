@@ -1,5 +1,5 @@
 {
- "title": "5. कोयला एवं पेट्रोलियम",
+ "title": "5. Coal and Petroleum",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,209 +7,209 @@
    "type": "list",
    "color": "green",
    "items": [
-    "वे ईंधन जिनका निर्माण सजीव प्रणियों के मृत अवशेषों से होता है इन्हें जीवाश्मी ईंधन कहते है। जैसे - कोयला।",
-    "मृत वनस्पति के थीमे प्रक्रम द्वारा कोयले में परिवर्तन को कार्बनीकरण कहते है|",
-    "कोक एक कठोर, सरंध्र और काला पदार्थ है। यह कार्बन का लगभग शुद्ध रूप है। कोक का उपयोग इस्पात के औद्योगिक निर्माण और बहुत से धातुओं के निष्कर्षण में किया जाता है।",
-    "कोयला का रासायनिक गुणधर्म: वायु में गर्म करने पर कोयला जलता है और मुख्य रूप से कार्बन डाईऑक्साइड गैस उत्पन्न करता है।",
-    "कोलतार: यह एक अप्रिय गंध वाला काला गाढ़ा द्रव होता है। यह लगभग दो सौ पदार्थों का मिश्रण होता है। इसका उपयोग औद्योगिक निर्माण में संल्रेषित रंग, औषधि, विस्फोटक, सुगंध, प्लास्टिक आदि कार्यों में होता है।",
-    "कोयले के प्रक्रमण द्वारा कोक बनाते समय कोयला गैस प्रास होता है। इसका उपयोग उद्योगों में ईंधन के रूप में की जाती है।",
-    "टल्‍्के वाहनों में पेट्रोल का उपयोग होता है।",
-    "बिटुमेन: पेट्रोलियम का एक उत्पाद है जिसे सडक निर्माण हेतु उपयोग में लाया जाता है |",
-    "पेट्रोलियम को काला सोना कहते है |",
-    "पेट्रोलियम का उपयोग विभिन्‍न उत्पादों में किया जाता है। इनका अपना बहुत अधिक व्यवसायिक महत्व है। इसलिए इसे काला सोना कहते है।",
-    "पेट्रोलियम गैस, पेट्रोल, डीजल, स्नेहक तेल, पैराफिन मोम, किरोसिन तेल आदि। पेट्रोलियम के विभिन्‍न संघटक हैं जो पेट्रोलियम परिष्करणी से प्राप्त होते है।",
-    "पेट्रोलियम विभिन्‍न संघटकों को पृथक करने के प्रक्रम को परिष्करणीकहते है |",
-    "पेट्रोलियम उत्पाद एक अन्य संघटक पैराफिन मोम है जिसका उपयोग मरहम, मोमबती और वैसलीन बनाने में किया जाता है।",
-    "कोयला और पेट्रोलियम जीवाश्म ईंधन है। इनके बनने मंरें लाखों वर्ष का समय लग जाता है। जबकि इसी तरह अंधाधुंध उपयोग होता रहा तो ये सौ वर्षों में ही समाप्त हो जाएगें। इनकी बनने कि प्रक्रिया जटिल है। इसलिए जीवाश्म ईंधन समास होने वाले प्राकृतिक संसाधन है।",
-    "लगभग 300 मिलियन वर्ष पूर्व जलीय क्षेत्रों के धने वन जो बाढ़ जैसे प्राकृतिक प्रक्रमों के कारण मृदा के अंदर दब गए थे। उनके उपरअधिक मृदा दब जाने के कारण ये संपिडित हो गए। जैसे जैसे वे गहरे होते गए उनकातापभीबढ़तागया, उच्च दाब और उच्च ताप पर पृथ्वी के भीतर मृत पेड पौधें धीरे धीरे कोयले में परिवर्तित हो गए। यह प्रक्रम कार्बनीकरण कहलाता है।",
-    "पेट्रोलियम का निर्माण समुद्र में रहने वाले जीवों से हुआ। जब ये जीव मृत हुए, इनके शरीर समुद्र के पेंदे में जाकर जम गए और फिर रेत तथा मिट्टी की तहों में ढक गए। लाखों वर्षों में वायु की अनुपस्थिति, उच्च ताप और उच्च दाब न मृत जीवों को पेट्रोलियम में परिवर्तित कर दिया।",
-    "भारत में पेट्रोलियम पदार्थों के संरक्षण PCRA पेट्रोलियम संरक्षण अनुसंधान समिति करता है |"
+    "Fuels that are formed from the dead remains of living organisms are called fossil fuels, such as coal.",
+    "The slow process of conversion of dead vegetation into coal is called carbonisation.",
+    "Coke is a tough, porous, and black substance. It is an almost pure form of carbon. Coke is used in the manufacture of steel and in the extraction of many metals.",
+    "Chemical property of coal: When heated in air, coal burns and produces mainly carbon dioxide gas.",
+    "Coal tar: It is a black, thick liquid with an unpleasant smell. It is a mixture of about 200 substances. It is used in the industrial manufacture of synthetic dyes, drugs, explosives, perfumes, plastics, etc.",
+    "Coal gas is obtained during the processing of coal to get coke. It is used as a fuel in many industries.",
+    "Petrol is used as fuel in light vehicles.",
+    "Bitumen: It is a petroleum product used for metalling the roads.",
+    "Petroleum is called black gold.",
+    "Petroleum is used in various products. It has great commercial importance; therefore, it is called black gold.",
+    "Petroleum gas, petrol, diesel, lubricating oil, paraffin wax, kerosene oil, etc., are various constituents of petroleum obtained from a petroleum refinery.",
+    "The process of separating the various constituents of petroleum is known as refining.",
+    "Another constituent of petroleum is paraffin wax, which is used in making ointments, candles, and vaseline.",
+    "Coal and petroleum are fossil fuels. It takes millions of years for them to form. If they continue to be used indiscriminately like this, they will be exhausted within a hundred years. Their formation process is complex. Therefore, fossil fuels are exhaustible natural resources.",
+    "About 300 million years ago, the earth had dense forests in low-lying wetland areas. Due to natural processes like flooding, these forests got buried under the soil. As more soil deposited over them, they were compressed. The temperature also rose as they sank deeper and deeper. Under high pressure and high temperature, dead plants got slowly converted to coal. This process is called carbonisation.",
+    "Petroleum was formed from organisms living in the sea. As these organisms died, their bodies settled at the bottom of the sea and got covered with layers of sand and clay. Over millions of years, absence of air, high temperature, and high pressure transformed the dead organisms into petroleum.",
+    "In India, the Petroleum Conservation Research Association (PCRA) advises people on how to save petroleum products."
    ]
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "5. कोयला एवं पेट्रोलियम",
+   "caption": "5. Coal and Petroleum",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अध्याय 5. कोयला और पेट्रोलियम"
+   "text": "Chapter 5. Coal and Petroleum"
   },
   {
    "type": "text",
-   "text": "प्रश्न - जीवाश्मी ईंधन किसे कहते है?"
+   "text": "Q - What are fossil fuels?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वे ईंधन जिनका निर्माण सजीव प्रणियों के मृत अवशेषों से होता है इन्हें जीवाश्मी ईंधन कहते है।"
+   "text": "Answer - Fuels that are formed from the dead remains of living organisms are called fossil fuels."
   },
   {
    "type": "text",
-   "text": "जैसे - कोयला।"
+   "text": "For example - coal."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कार्बनीकरण क्या है?"
+   "text": "Q - What is carbonisation?"
   },
   {
    "type": "text",
-   "text": "उत्तर - मृत वनस्पति के धीमे प्रक्रम द्वारा कोयले में परिवर्तन को कार्बनीकरण कहते है।"
+   "text": "Answer - The slow process of conversion of dead vegetation into coal is called carbonisation."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उद्योग में कोयले के प्रक्रमण द्वारा प्राप्त उत्पादों के नाम बताइए।"
+   "text": "Q - Name the products obtained by the processing of coal in industry."
   },
   {
    "type": "text",
-   "text": "उत्तर - कोक, कोलतार और कोयला गैस।"
+   "text": "Answer - Coke, coal tar, and coal gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोक के अभिलक्षणों और उपयोग का वर्णन कीजिए।"
+   "text": "Q - Describe the characteristics and uses of coke."
   },
   {
    "type": "text",
-   "text": "उत्तर - यह एक कठोर, सरंध्र और काला पदार्थ है। यह कार्बन का लगभग शुद्ध रूप है। कोक का उपयोग इस्पात के औद्योगिक निर्माण और बहुत से धातुओं के निष्कर्षण में किया जाता है।"
+   "text": "Answer - It is a tough, porous, and black substance. It is an almost pure form of carbon. Coke is used in the manufacture of steel and in the extraction of many metals."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोयला का रासायनिक गुणधर्म लिखिए।"
+   "text": "Q - Write the chemical property of coal."
   },
   {
    "type": "text",
-   "text": "उत्तर - वायु में गर्म करने पर कोयला जलता है और मुख्य रूप से कार्बन डाईऑक्साइड गैस उत्पन्न करता है।"
+   "text": "Answer - When heated in air, coal burns and produces mainly carbon dioxide gas."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोलतार क्या है? इसका उपयोग लिखों।"
+   "text": "Q - What is coal tar? Write its uses."
   },
   {
    "type": "text",
-   "text": "उत्तर - यह एक अप्रिय गंध वाला काला गाढ़ा द्रव होता है। यह लगभग दो सौ पदार्थों का मिश्रण होता है। इसका उपयोग औद्योगिक निर्माण में संल्लैषित रंग, औषधि, विस्फोटक, सुगंध, प्लास्टिक आदि कार्यों में होता है।"
+   "text": "Answer - It is a black, thick liquid with an unpleasant smell. It is a mixture of about 200 substances. It is used in the industrial manufacture of synthetic dyes, drugs, explosives, perfumes, plastics, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोयला गैस कैसे प्रास होता है? इसका एक प्रमुख उपयोग लिखों।"
+   "text": "Q - How is coal gas obtained? Write one of its major uses."
   },
   {
    "type": "text",
-   "text": "उत्तर - कोयले के प्रक्रमण द्वारा कोक बनाते समय कोयला गैस प्रास होता है।"
+   "text": "Answer - Coal gas is obtained during the processing of coal to get coke."
   },
   {
    "type": "text",
-   "text": "इसका उपयोग उदोगों में ईंधन के रूप में की जाती है।"
+   "text": "It is used as a fuel in industries."
   },
   {
    "type": "text",
-   "text": "प्रश्न - हल्के वाहनों में किस पेट्रोलियम उत्पाद का उपयोग होता है।"
+   "text": "Q - Which petroleum product is used in light vehicles?"
   },
   {
    "type": "text",
-   "text": "उत्तर - पेट्रोल का।"
+   "text": "Answer - Petrol."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट्रोलियम का कौन सा उत्पाद सडक निर्माण हेतु उपयोग में लाया जाता है ?"
+   "text": "Q - Which petroleum product is used for surfacing of roads?"
   },
   {
    "type": "text",
-   "text": "उत्तर - बिटुमेन।"
+   "text": "Answer - Bitumen."
   },
   {
    "type": "text",
-   "text": "प्रश्न - काला सोना किसे कहते है?"
+   "text": "Q - What is called black gold?"
   },
   {
    "type": "text",
-   "text": "उत्तर - पेट्रोलियम को।"
+   "text": "Answer - Petroleum."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट्रोलियम को काला सोना क्यों कहते है?"
+   "text": "Q - Why is petroleum called black gold?"
   },
   {
    "type": "text",
-   "text": "उत्तर - पेट्रोलियम का उपयोग विभिन्‍न उत्पादों में किया जाता है। इनका अपना बहुत अधिक व्यवसायिक महत्व है। इसलिए इसे काला सोना कहते है।"
+   "text": "Answer - Petroleum is used in various products. It has great commercial importance; therefore, it is called black gold."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट्रोलियम के विभिन्‍न संघटकों के नाम लिखिए जो पेट्रोलियम परिष्करणी से प्राप्त होते है।"
+   "text": "Q - Write the names of various constituents of petroleum obtained from a petroleum refinery."
   },
   {
    "type": "text",
-   "text": "उत्तर - पेट्रोलियम गैस, पेट्रोल, डीजल, स्नेहक तेल, पैराफिन मोम, किरोसिन तेल आदि।"
+   "text": "Answer - Petroleum gas, petrol, diesel, lubricating oil, paraffin wax, kerosene oil, etc."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट्रोलियम विभिन्‍न संघटकों को पृथक करने के प्रक्रम को क्या कहते है?"
+   "text": "Q - What is the process of separating various constituents of petroleum called?"
   },
   {
    "type": "text",
-   "text": "उत्तर - परिष्करणी।"
+   "text": "Answer - Refining."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट्रोलियम उत्पाद के उस संघटक का नाम बताइए जिसका उपयोग मरहम, मोमबती और वैसलीन बनाने में किया जाता है।"
+   "text": "Q - Name the constituent of petroleum used in making ointments, candles, and vaseline."
   },
   {
    "type": "text",
-   "text": "उत्तर - पैराफिन मोम।"
+   "text": "Answer - Paraffin wax."
   },
   {
    "type": "text",
-   "text": "प्रश्न - समझाइए, जीवाश्म ईंधन समाप्त होने वाले प्राकृतिक संसाधन क्यों है?"
+   "text": "Q - Explain why fossil fuels are exhaustible natural resources."
   },
   {
    "type": "text",
-   "text": "उत्तर - कोयला और पेट्रोलियम जीवाश्म ईंधन है। इनके बनने मंछें लाखों वर्ष का समय लग जाता है। जबकि इसी तरह अंधाधुंध उपयोग होता रहा तो ये सौ वर्षो में ही समाप्त हो जाएगें। इनकी बनने कि प्रक्रिया जटिल है। इसलिए जीवाश्म ईंधन समा होने वाले प्राकृतिक संसाधन है।"
+   "text": "Answer - Coal and petroleum are fossil fuels. It takes millions of years for them to form. If they continue to be used indiscriminately like this, they will be exhausted within a hundred years. Their formation process is complex. Therefore, fossil fuels are exhaustible natural resources."
   },
   {
    "type": "text",
-   "text": "प्रश्न - वर्णन कीजिए, मृत वनस्पति से कोयला किस प्रकार बनता है? यह प्रक्रम क्या कहलाता है?"
+   "text": "Q - Describe how coal is formed from dead vegetation. What is this process called?"
   },
   {
    "type": "text",
-   "text": "उत्तर - लगभग 300 मिलियन वर्ष पूर्व जलीय क्षेत्रों के धने वन जो बाढ़ जैसे प्राकृतिक प्रक्रमों के कारण मृदा के अंदर दब गए थे। उनके उपर अधिक मृदा दब जाने के कारण ये संपिडित हो गए। जैसे जैसे वे गहरे होते गए उनका ताप भी बढ़तागया, उच्च दाब और उच्च ताप पर पृथ्वी के भीतर मृत पेड पौधें धीरे धीरे कोयले में परिवर्तित हो गए। यह प्रक्रम कार्बनीकरण कहलाता है।"
+   "text": "Answer - About 300 million years ago, the earth had dense forests in low-lying wetland areas. Due to natural processes like flooding, these forests got buried under the soil. As more soil deposited over them, they were compressed. The temperature also rose as they sank deeper and deeper. Under high pressure and high temperature, dead plants got slowly converted to coal. This process is called carbonisation."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पेट्रोलियम -निर्माण के प्रक्रम को समझाइए।"
+   "text": "Q - Explain the process of formation of petroleum."
   },
   {
    "type": "text",
-   "text": "उत्तर - पेट्रोलियम का निर्माण समुद्र में रहने वाले जीवों से हुआ। जब ये जीव मृतहुए, इनके शरीर समुद्र के पेंदे में जाकर जम गए और फिर ररेत तथा मिट्टी की तहों में ढठक गए। लाखों वर्षों में वायु की अनुपस्थिति, उच्च ताप और उच्च दाब ने मृत जीवों को पेट्रोलियम मैं परिवर्तित कर दिया।"
+   "text": "Answer - Petroleum was formed from organisms living in the sea. As these organisms died, their bodies settled at the bottom of the sea and got covered with layers of sand and clay. Over millions of years, absence of air, high temperature, and high pressure transformed the dead organisms into petroleum."
   },
   {
    "type": "text",
-   "text": "प्रश्न - भारत में पेट्रोलियम पदार्थों के संरक्षण कौन करता है?"
+   "text": "Q - Who works for the conservation of petroleum products in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर - PCRA पेट्रोलियम संरक्षण अनुसंधान समिति।"
+   "text": "Answer - PCRA (Petroleum Conservation Research Association)."
   },
   {
    "type": "text",
-   "text": "प्रश्न - PCRA लोगों को क्या सलाह देती है?"
+   "text": "Q - What advice does PCRA give to people?"
   },
   {
    "type": "text",
-   "text": "उत्तर - PCRA लोगों को निम्न सलाह देती है।"
+   "text": "Answer - PCRA gives the following advice to people:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) जहाॅ तक संभव हो गाडी समान और मध्यम गति से चलाइए।",
-    "(ii) यातायात लाइटों पर अथवा जहाँ आपकों प्रतीक्षा करनी है गाडी का इंजन बंद कर दीजिए।",
-    "(iii) टायरों का दाब सही रखिए।",
-    "(iv) गाड़ी का नियमित रख रखाव सुनिश्चित कीजिए।"
+    "(i) Drive at a constant and moderate speed as far as possible.",
+    "(ii) Switch off the engine at traffic lights or at a place where you have to wait.",
+    "(iii) Ensure correct tyre pressure.",
+    "(iv) Ensure regular maintenance of the vehicle."
    ]
   },
   {
@@ -218,19 +218,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अतिरिक्त प्रश्नो"
+     "label": "Additional Questions"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

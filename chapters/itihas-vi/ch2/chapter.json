@@ -1,100 +1,100 @@
 {
- "title": "पाठ-2 आरंभिक मानव की खोज में",
+ "title": "Chapter 2: On the Trail of the Earliest People",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "आंरभिक नगर :-",
-   "text": "आखेटक – खाद्य संग्राहक – यह इस महाद्वीप में 20 लाख वर्ष पहले रहते थे इन्हे यह नाम भोजन का इंतजाम करने की विधि के आधार पर दिया गया है भोजन ( जनवरो का शिकार , मच्छलियाँ , चिड़ियाँ , फल -फूल , दाने , पौधों -पतियाँ , अंडे इत्यादि।",
+   "term": "Earliest people:",
+   "text": "Hunter-gatherers: They lived in this subcontinent as early as 2 million years ago. They are named so based on the way they got their food (hunting wild animals, catching fish and birds, gathering fruits, roots, nuts, seeds, leaves, stalks and eggs, etc.).",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "एक स्थान से दूसरे स्थान पर जाने का कारण :-",
+   "text": "Reasons for moving from place to place:",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "भोजन की तलाश में इन्हे एक स्थान से दूसरे स्थान जाना पड़ता था",
-    "चारा की तलाश में या जानवरों का शिकार करते थे हुए एक स्थान से दूसरे स्थान",
-    "अलग-अलग मौसम में फल की तलाश पानी की तलाश में",
-    "इन लोगो ने काम के लिए पत्थरो। , लकड़ियों और हड्डियों के औजार बनाए थे।"
+    "They had to move from place to place in search of food.",
+    "They moved from place to place in search of grass and leaves for animals, or while following the movements of the animals they hunted.",
+    "They moved in search of seasonal fruits and in search of water.",
+    "These people made tools of stone, wood and bone for their work."
    ]
   },
   {
    "type": "def",
-   "term": "पुरास्थल :-",
-   "text": "उस स्थान को कहते है जहाँ औजार , बर्तन और इमारतें जैसी वस्तुओं के अवशेष मिलते है",
+   "term": "Sites:",
+   "text": "Places where the remains of things like tools, pots and buildings were found.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "भीमबेटका :-",
-   "text": "मध्य प्रदेश इस पुरास्थल पर गुफाएँ व कंदराएँ मिली है जहाँ लोग रहते थे नर्मदा घाटी के पास स्थित है",
+   "term": "Bhimbetka:",
+   "text": "Madhya Pradesh: Caves and rock shelters where people lived have been found at this site, located close to the Narmada valley.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "कुरनूल गुफा :-",
-   "text": "आंध्र प्रदेश यहाँ राख के अवशेष मिले है। इसका इस्तेमाल प्रकाश , मांस , भुनने व् खतरनाक जानवरो को दूर भगाने के लिए होता था",
+   "term": "Kurnool caves:",
+   "text": "Andhra Pradesh: Traces of ash have been found here. Fire was used as a source of light, to roast meat, and to scare away dangerous animals.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "लगभग 12000 साल पहले जलवायु में बड़े बदला आए और इसके परिणामस्वरूप कई घास वाले मैदान बनने लगे और हिरण। , बारहसिंघा , भेड़ , बकरी , गाय जैसे जानवरो की संख्या में बढ़ोतरी हुई और मछली महत्वपूर्ण स्त्रोत बना"
+   "text": "Around 12,000 years ago, there were major changes in the climate of the world, leading to the development of several grasslands. This led to an increase in the number of animals like deer, antelope, goat, sheep and cattle, and fishing also became an important source of food."
   },
   {
    "type": "heading",
-   "text": "प्रारंभिक पशुपालक व कृषक के साक्ष्य",
+   "text": "Evidence of early herders and farmers",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. बुर्जहोम – कश्मीर",
-    "2. मेहरगढ़ – पाकिस्तान",
-    "3. चिरांद – बिहार",
-    "4. कोल्डिहवा – मध्य प्रदेश",
-    "5. दाओजली – असम"
+    "1. Burzahom – Kashmir",
+    "2. Mehrgarh – Pakistan",
+    "3. Chirand – Bihar",
+    "4. Koldihwa – Madhya Pradesh",
+    "5. Daojali – Assam"
    ]
   },
   {
    "type": "def",
-   "term": "बुर्जहोम :-",
-   "text": "(वर्तमान कश्मीर में ) लोग गड्ढे के निचे घर बनाते थे जिन्हे गर्तवास कहा जाता है।",
+   "term": "Burzahom:",
+   "text": "(In present-day Kashmir) People built pit-houses, which were dug into the ground.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "मेहरगढ़ :-",
-   "text": "मेहरगढ़ में बस्ती का आरंभ 8000 साल पहले यह स्थान ईरान जाने वाले रस्ते में महत्वपूर्ण था यह बोलन दर्रे के पस एक हरा भरा समतल स्थान है।",
+   "term": "Mehrgarh:",
+   "text": "Settlement at Mehrgarh began about 8,000 years ago. Located in a fertile plain near the Bolan Pass, it was one of the most important routes into Iran.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इस इलाके में सबसे पहले जौ , गेंहूँ , भेड़ , बकरी पलना सीखा – यहाँ चौकोर तथा आयताकार घरो के अवशेष भी मिले है।"
+   "text": "People in this area first learnt to grow barley and wheat, and rear sheep and goats. Remains of square or rectangular houses have also been found here."
   },
   {
    "type": "text",
-   "text": "मेहरगढ़ में कब्रों के स्थ सामान भी रखे जाते थे एक कब्र में मानव के साथ एक बकरी भी दफनाई गई है।"
+   "text": "At Mehrgarh, goods were buried along with the dead; in one burial, a dead person was buried with a goat."
   },
   {
    "type": "def",
-   "term": "पुरापाषाण :-",
-   "text": "यह दो शब्दों ” पूरा ” यानि ‘ प्राचीन ‘ पाषाण यानि ‘ पत्थर ‘ से बना है – इसे तीन भागो में बाँट सकते है। ‘ आरंभिक ‘,’ मध्य ‘,’ एवं उत्तर ‘ पुरापाषाण युग",
+   "term": "Palaeolithic:",
+   "text": "It comes from two Greek words, 'palaeo', meaning old, and 'lithos', meaning stone. It can be divided into three parts: the Lower, Middle and Upper Palaeolithic.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "**पुरापाषाण काल 20,00000 -12,000 –** आरंभिक काल को कहते है।",
-    "**मध्यपाषाण काल 12,000 -10,000 –** इस काल पर्यावरणीय बदलाव मिलते है।",
-    "**नवपाषाण 10,000 साल पहले –** अगले युग की शुरुआत"
+    "**Palaeolithic Period (2,000,000 – 12,000 years ago) –** Refers to the earliest period.",
+    "**Mesolithic Period (12,000 – 10,000 years ago) –** Environmental changes are found in this period.",
+    "**Neolithic Period (from 10,000 years ago) –** Marks the beginning of the next age."
    ]
   },
   {
@@ -108,8 +108,14 @@
    "type": "icons",
    "color": "orange",
    "items": [
-    { "icon": "stone_tool", "label": "पाषाण औजार" },
-    { "icon": "cave_fire", "label": "आग (कुरनूल)" }
+    {
+     "icon": "stone_tool",
+     "label": "Stone tools"
+    },
+    {
+     "icon": "cave_fire",
+     "label": "Fire (Kurnool)"
+    }
    ]
   }
  ]

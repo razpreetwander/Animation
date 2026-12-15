@@ -1,129 +1,129 @@
 {
- "title": "पाठ - 7 खेलों में परीक्षण तथा मापन",
+ "title": "Chapter 7: Test and Measurement in Sports",
  "subtitle": "PHYSICAL EDUCATION · GRADE 12 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिन्दु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. वसा की प्रतिशत की गणना अ स्लॉटर- लोहमेन-बच्चों का स्किन फोल्ड फार्मुला-ट्राईरप और काल्फ (पिंडली) का स्किन फोल्ड",
-    "1. लड़की 6 से 17 वर्ष % शारीरिक वसा - 0.1610 × स्किनफोल्ड का योग + 5.0",
-    "2. लड़का 6 से 17 वर्ष % शारीरिक वसा = 0.735 × स्किन फोल्ड का योग + 1.0",
-    "2. मॉसपेशीये शाकति परीक्षण - कॉस वेबर परीक्षण",
-    "3. गामक क्षमता परीक्षण - आफर परीक्षण",
-    "4. सामान्य गामक पुष्ठि क्षमता मद-बैरो-तीन सामान्य मद",
-    "1. स्टैडिग ब्रॉड कूद",
-    "2. टेड़ी-मेढ़ी दौड़",
-    "3. मेडिसिन बॉल फेंक",
-    "5. हृदय पेशीय क्षमता परीक्षण- हारर्वड स्टेप परीक्षण/रॉक/राँक फोर्ट परीक्षण",
-    "6. शारीरिक क्षमता की गणना की साख्यिकी-",
-    "7. रिकली और जोन्स परीक्षण वरिष्ठ नागरिक क्षमता परीक्षण चेयर स्टैंड परीक्षण - निचले भाग की शक्ति मापन परीक्षण शरीर के ऊपरी भाग के लिए-आर्म कल परीक्षण (बाजूमोड़ने का परीक्षण) शरीर को निचले भाग को लिए-चेयर सिट एवं रीच परीक्षण शरीर को ऊपरी भाग को लचीलेपन को लिए- बैंक स्ट्रेच परीक्षण शरीर को फुर्तीलेपन को लिए-8 फुट अप एण्ड गो परीक्षण स्वास्थ्य और स्वास्थ्य और सहनशीलता- 6 मिनट पैदल चाल परीक्षण"
+    "1. Computation of Fat Percentage: Slaughter-Lohman Children Skinfold Formula — Triceps and Calf Skinfold",
+    "1. Girls (6 to 17 years): % Body Fat = 0.1610 × Sum of skinfolds + 5.0",
+    "2. Boys (6 to 17 years): % Body Fat = 0.735 × Sum of skinfolds + 1.0",
+    "2. Muscular Strength Test — Kraus-Weber Test",
+    "3. Motor Fitness Test — AAHPER Test",
+    "4. General Motor Fitness — Barrow Three-Item Test",
+    "1. Standing Broad Jump",
+    "2. Zig-Zag Run",
+    "3. Medicine Ball Put",
+    "5. Cardiovascular Fitness Test — Harvard Step Test / Rockport Test",
+    "6. Computation of Fitness Index",
+    "7. Rikli and Jones — Senior Citizen Fitness Test: Chair Stand Test (lower body strength test); Arm Curl Test (upper body strength test); Chair Sit and Reach Test (lower body flexibility); Back Scratch Test (upper body flexibility); Eight-Foot Up and Go Test (agility); 6-Minute Walk Test (health and endurance)."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 7 खेलों में परीक्षण तथा मापन",
+   "caption": "Chapter 7: Test and Measurement in Sports",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "परीक्षण- (Test) प्रयोग किए जाने के उद्देश्य से खिलाड़ियों से संबंधित आँकड़े एकत्र करने की विधि को परीक्षण कहते हैं।"
+   "text": "Test: A method of collecting data related to athletes for the purpose of evaluation or experimentation is called a test."
   },
   {
    "type": "heading",
-   "text": "मापन- (Measurement)",
+   "text": "Measurement",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "संख्यात्मक आँकड़े एकत्र करने हेतु प्रयोग में आने वाले उपकरण तथा तकनीकों का प्रयोग किया जाता है। मापन “मापन एक उपकरण है जिसके द्वारा हम खिलाड़ियों की आवश्यकताओं, क्षमताओं, योग्यताओं तथा दृष्टिकोण के विषय में जानकारी जुटाते है।” खेलों में परीक्षण एवं मापन का महत्त्व (importance of Test & Measurement in Sports)"
+   "text": "Tools and techniques are used for collecting numerical data. Measurement: \"Measurement is an instrument through which we gather information about the needs, abilities, capabilities, and attitudes of athletes.\" Importance of Test and Measurement in Sports:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. खिलाड़ी (एथलीट) का चयन (Selection of Athlete): कौशल-परीक्षण मापन और मुल्यांकन के आधार पर खिलाड़ी का चयन किया जाता है।",
-    "2. खिलाड़ियों (एथलीटों) का चयन (Individual Games Classification of Athletes): लिंग, आयु, शारीरिक भार तथा व्यक्तिगत लम्बाई, रूचि और शारीरिक योग्यता के परीक्षण के आधार पर खिलाड़ियों का चयन किया जाता है।",
-    "3. खिलाड़ियों (एथलीटों) केके विकास का अध्ययन करना (To study the Development of Athletes): खिलाड़ियों के तंत्रिका-मांसपेशियों, सामाजिक, व्याख्यात्मक, भावनात्मक विकास आदि का अध्ययन मापन और मुल्यांकन प्रयोग करके किया जा सकता है।",
-    "4. व्यक्ति केंद्रित प्रशिक्षण कार्यक्रम म (Individually Focused Training Programme): मापन और मूल्यांकन द्वारा एक व्यक्ति की कमजोरी और शक्तिशाली गुणों का पता लगाने में मदद मिलती है। जिससे प्रशिक्षण कार्यक्रम म बनाना सरल हो जाता है।",
-    "5. एक खिलाड़ी की प्रेरणा (Motivation of an Athlete): मापन और मूल्यांकन प्रक्रियाएँ खिलाड़ियों में प्रशिक्षण के प्रति रूचि उत्पन्न करती है।",
-    "6. प्रदर्शन सम्भावना केके बारे में पहले सेसे घोषणा करना (To Predict in Advance the Performance"
+    "1. Selection of Athletes: Athletes are selected on the basis of skill testing, measurement, and evaluation.",
+    "2. Individual Games Classification of Athletes: Athletes are selected and classified on the basis of tests of gender, age, body weight, individual height, interest, and physical ability.",
+    "3. To Study the Development of Athletes: The neuromuscular, social, interpretive, and emotional development of athletes can be studied using measurement and evaluation.",
+    "4. Individually Focused Training Programme: Measurement and evaluation help in identifying an individual's weaknesses and strengths, which makes it easier to design a training programme.",
+    "5. Motivation of an Athlete: Measurement and evaluation processes generate interest in training among athletes.",
+    "6. To Predict Performance Potential in Advance:"
    ]
   },
   {
    "type": "def",
    "term": "Potential)",
-   "text": "मापन और मूल्यांकन प्रक्रियाओं की मदद से भावी प्रदर्शन सम्भावनाओं के बारे में पूर्व अनुमान लगाया जा सकता है।",
+   "text": "With the help of measurement and evaluation processes, future performance potential can be predicted in advance.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "7. मानदंड और मानक तैयार करना (To Prepare Norms and Standard): सभी प्रकार के मानदंड और मानक तैयार करने के लिए एक आवश्यक यन्त्र के रूप में प्रशिक्षण और मापन की आवश्यकता होती है।",
-    "8. वर्तमान पुष्टि (Fitness) की स्थिति मापना (To Measure Current Fitness Status): एक प्रशिक्षक को अपने खिलाड़ियों की वर्तमान तथा भविष्य में स्वास्थ्य संबंधी योग्यता की जानकारी मिलती रहती है।",
-    "9. अनुसंधान करना (To conduct Research): शारीरिक शिक्षा, खेलों और स्वास्थ्य संबंध के क्षेत्र में अनुसंधान करने के लिए मापन व मूल्यांकन का प्रयोग आवश्यक है।",
-    "10. लक्ष्य और उद्देश्य प्राप्त करना (To Achieve Objectives & Goal): मापन के द्वारा खिलाड़ियों तथा प्रशिक्षण की योग्यता गुणों तथा उद्देश्यों को निश्चित करके के प्राप्त किया जा सकता है।",
-    "1. वसा की प्रतिशत (Computation of fat percentage) की गणना स्लॉटर- लोहमेन बच्चों का स्किनफोल्ड फार्मुला- यह परीक्षण स्लॉटर-लोहमेन ने, बच्चों की उम्र आकार, शरीर की संरचना, व्यायामी की आदतो, पानी की वजन तथा त्वचा क आंकड़ो के परिणामों से विकसित किया गया है। स्किन फोल्ड समीकरण लड़की तथा लड़कियों की 6-17 वर्ष की आयु में शरीर वसा की भविष्यवाणी के लिए उपयोग किया जा सकता है।"
+    "7. To Prepare Norms and Standards: Testing and measurement are required as an essential tool for preparing all types of norms and standards.",
+    "8. To Measure Current Fitness Status: A coach continuously obtains information about the present and future health-related fitness of their athletes.",
+    "9. To Conduct Research: The use of measurement and evaluation is essential for conducting research in the fields of physical education, sports, and health.",
+    "10. To Achieve Objectives and Goals: Through measurement, the abilities, qualities, and objectives of athletes and training can be defined and achieved.",
+    "1. Computation of Fat Percentage — Slaughter-Lohman Children Skinfold Formula: This test was developed by Slaughter and Lohman from data on children's age, size, body composition, exercise habits, underwater weighing, and skinfold measurements. Skinfold equations can be used to predict body fat in boys and girls aged 6–17 years."
    ]
   },
   {
    "type": "heading",
-   "text": "ट्राइसेप्स और पिंडली (Calf) स्क्नि फोल्ड",
+   "text": "Triceps and Calf Skinfold",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. बालक (लड़का) आयु 6-17 वर्ष % शारीरिक वसा = 0.735 × स्किन फोल्ड का योग) + 1.0",
-    "2. बालिका (लड़की) आयु 6-17 वर्ष शारीरिक वसा = 0.610 × स्किन फोल्ड का योग) + 5.0",
-    "2. क्रॉस वेबर मांसपेशीये शक्ति परीक्षण क 6 अंग Administration of kraus-weber muscular fitness strength Test.",
-    "1. उदर तथा कटिलंबिनी मांसपेशी की शक्ति",
-    "2. कटिलंबिनी पेशी के अतिरिक्त उदर की शक्ति",
-    "3. कटिलंबिनी पेशी तथा निचले उदर पेशी की शक्ति",
-    "4. ऊपरी पीठ की मांसपेशियों की शक्ति",
-    "5. निचली पीठ की मांसपेशियों की शक्ति",
-    "6. शरीर के पीछे की मांसपेशी क्षमता एवं लचक का मापन",
-    "3. ऑफर गामक पुष्टि परीक्षण- Motor Fitness Test-AAPHER (अमेरिकन एलिआन्स फॉर हेल्‍थ, फिजिकल एजुकेशन एण्ड रिक्रिऐशन)- परीक्षणमद शारीरिक अंग-शारीरिक क्षमता केके घटक",
-    "1. पुल अप्स (लड़का) मांसपेशीयों की शक्ति और स्थायित्व बाँह और कंधे फलेसडआमहग ( लड़क",
-    "2. लैसड-लैग या मुडे घुटनो का सटअस उदर (धड़) कमांसपेशियकशि और लचक",
-    "3. शटल रन गति और फूति",
-    "4. टैडिग लाँग जपपैरकविफोटकमता या ताकत",
-    "5. 50 गज दौड़ नीचे क हिसेक तेजी",
-    "6. 600 गज या 9 मिनट धावन दय वाहिका का थायिव",
-    "7. सोट बॉल ोविफोटमता होना और कंधे",
-    "4. सामान्य गामक पुष्टि परीक्षण बैरो की तीन मद",
-    "1. स्टैंडिंग ब्रॉड कूद",
-    "2. जिग-जैग दौड़",
-    "3. मेडिसिन बॉल फेंक a. लड़कों को लिए-03 kg b. लड़कियों के लिए-0]8",
-    "5. हृदयवाहिका पुष्टि का मापन-हाडवर्ड स्टेप टेस्ट/रॉक/रॉक पोर्ट टेस्ट हयद वाहिका पुष्टि का अर्थ-“हृदय तथा फेफड़ो की शरीर में कार्यरत मांसपेशियों उत्तको की ऑक्सीजन (oxygen) युक्त रक्त की आपूर्ति तथा ऑक्सीजन की योग्यता से है।” अर्थात्‌ “शरीर में माँसपेशियो द्वारा विभिन्न गतिविधियों हेतु ऊर्जा उत्पन्न करने के लिए ऑक्सीजन का प्रयोग करने की योग्यता तथा हृदय तथा फेफड़ों की शरीर में काम करने वाली माँसपेशियों को आक्सीजन की आपूर्ति करने की योग्यता”"
+    "1. Boys (Age 6–17 years): % Body Fat = 0.735 × (Sum of skinfolds) + 1.0",
+    "2. Girls (Age 6–17 years): % Body Fat = 0.610 × (Sum of skinfolds) + 5.0",
+    "2. Administration of Kraus-Weber Muscular Strength Test (6 Items):",
+    "1. Strength of abdominal and psoas muscles",
+    "2. Strength of abdominal muscles without psoas",
+    "3. Strength of psoas and lower abdominal muscles",
+    "4. Strength of upper back muscles",
+    "5. Strength of lower back muscles",
+    "6. Measurement of strength and flexibility of back muscles",
+    "3. AAHPER Motor Fitness Test (American Alliance for Health, Physical Education and Recreation) — Test Items, Body Parts, and Components of Physical Fitness:",
+    "1. Pull-ups (Boys) / Flexed-Arm Hang (Girls) — Muscular strength and endurance of arms and shoulders",
+    "2. Flexed-Leg Sit-ups — Abdominal (trunk) muscular strength and flexibility",
+    "3. Shuttle Run — Speed and agility",
+    "4. Standing Long Jump — Explosive strength or power of legs",
+    "5. 50-Yard Dash — Speed of lower body",
+    "6. 600-Yard Run or 9-Minute Run — Cardiovascular endurance",
+    "7. Softball Throw — Explosive strength of arms and shoulders",
+    "4. General Motor Fitness Test — Barrow Three-Item Test",
+    "1. Standing Broad Jump",
+    "2. Zig-Zag Run",
+    "3. Medicine Ball Put: (a) For boys – 3 kg (b) For girls – 1 kg",
+    "5. Measurement of Cardiovascular Fitness — Harvard Step Test / Rockport Test. Meaning of Cardiovascular Fitness: \"Cardiovascular fitness refers to the ability of the heart and lungs to supply oxygen-rich blood to working muscle tissues and the ability of muscles to use oxygen.\" That is, \"the ability of muscles in the body to use oxygen to generate energy for various activities, and the ability of the heart and lungs to supply oxygen to the working muscles of the body.\""
    ]
   },
   {
    "type": "text",
-   "text": "A. हारवर्ड स्टेप परीक्षण- उद्देश्य-हृदय व फेफड़ों की माँसपेशियों के काम करने की क्षमता तथा काम करने के बाद पुनः शक्ति प्राप्ति की दर को मापन करना गामक सांख्यिकी B. रॉक पोर्ट फिटनेस वॉकिग टेस्ट- उद्देश्य-व्यक्ति की ऑक्सीजन की अधिकतम (V₂ max) आयतन के विकास का परीक्षण करना: अधिकतम ऑक्सीजन खपत (VO₂ max) = 132.853 - (0.0769 × भार) - 0.3877 × आयु) + 6.315 लिंग)-3.2649 × समय)-(3.2649 × समय)- (0.1565 × हृदय गति) - शरीर का भार-पौंड, लिंग-पुरूष- और महिला-0 - आयु वर्षों में - समय व मिनट के सौवे भाग में होता है।"
+   "text": "A. Harvard Step Test — Objective: To measure the working capacity of the heart and lungs and the rate of recovery after exercise (Fitness Index). B. Rockport Fitness Walking Test — Objective: To test the development of an individual's maximum volume of oxygen uptake (VO₂ max): VO₂ max = 132.853 - (0.0769 × Weight) - (0.3877 × Age) + (6.315 × Gender) - (3.2649 × Time) - (0.1565 × Heart Rate), where Body Weight is in pounds, Gender is 1 for Male and 0 for Female, Age is in years, and Time is in minutes and hundredths of a minute."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "6. पुष्टि सांख्यकी गणना",
-    "7. रिकली एंड जॉन्स-वरिष्ठ नागरिक क्षमता परीक्षण",
-    "1. कुर्सी के द्वारा निचले भाग की शक्ति मापन 1. शरीर अंग शारीरिक क्षमता के घटक-निचले भाग की शक्ति तथा टेस्ट सहनशीलता",
-    "2. बाजू मोड़ने का परीक्षण 2. शरीर के ऊपरी भाग की शक्ति",
-    "3. कुर्सी पर बैठना और पहुँचने का परीक्षण 3. वरिष्ठ नागरिक की शारीरिक क्षमता तथा लचीलापन-पैरो व कमर का लचीलापन",
-    "4. बैंक-स्ट्रेच परीक्षण ऊपरी भाग के लचीलेपन 4. ऊपर भाग का लचीलापन तथा (कंधे) को जोड़ का मापन को लिए",
-    "5. आठ फुट एण्ड गो परीक्षण 5. चलते समय गति, सन्तुलन तथा स्फूर्ती का मूल्यांकन",
-    "6. छः मिनट चाल परीक्षण 6. एरोबिक पुष्टि या एरोबिक सहन क्षमता का मुल्यांकन"
+    "6. Computation of Fitness Index",
+    "7. Rikli and Jones — Senior Citizen Fitness Test",
+    "1. Chair Stand Test (Lower Body Strength Test) — Component of Physical Fitness: Lower body strength and endurance",
+    "2. Arm Curl Test — Component of Physical Fitness: Upper body strength",
+    "3. Chair Sit and Reach Test — Component of Senior Citizen Fitness: Flexibility of legs and lower back",
+    "4. Back Scratch Test (for upper body flexibility) — Component of Physical Fitness: Upper body flexibility and measurement of shoulder joint mobility",
+    "5. Eight-Foot Up and Go Test — Component: Evaluation of speed, balance, and agility while moving",
+    "6. Six-Minute Walk Test — Component: Evaluation of aerobic fitness or aerobic endurance"
    ]
   },
   {
@@ -136,19 +136,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिन्दु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "मापन- (Measureme"
+     "label": "Measurement"
     },
     {
      "icon": "ic_3",
-     "label": "ट्राइसेप्स और पि"
+     "label": "Triceps and Calf"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

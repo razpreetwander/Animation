@@ -1,144 +1,144 @@
 {
- "title": "पाठ - 8 धर्मनिरपेक्षता",
- "subtitle": "RAJNITI SIDDHANT · GRADE 11 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 8 Secularism",
+ "subtitle": "POLITICAL THEORY · GRADE 11 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "स्मरणीय बिंदु",
+   "text": "Key Points",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 8 धर्मनिरपेक्षता",
+   "caption": "Chapter - 8 Secularism",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "आज के दौर में धर्मनिरपेक्षता का सिद्धान्त सभी समाजों में स्वीकार्य है। इसके अनुसार धर्म को व्यक्तिगत मामला माना गया है। राज्य इसमें कोई हस्तक्षेप नहीं करता। राज्य द्वारा सभी धर्मों को आदर देना तथा धर्म प्रभावी समूहों को राजनीति व सत्ता से स्वतंत्र व अलग रखना पंथनिरपेक्षता कहलाता है। स्वतंत्रता आंदोलन के दौरान ही भारत में भारत में धर्मनिरपेक्षता की अवधारणा बलवती होती चली गयी।"
+   "text": "In the present era, the principle of secularism is acceptable in all societies. According to it, religion is considered a personal matter; the state does not interfere in it. Giving respect to all religions by the state and keeping dominant religious groups independent and separate from politics and state power is called secularism. During the freedom movement itself, the concept of secularism grew stronger in India."
   },
   {
    "type": "text",
-   "text": "यह विडंबना ही थी कि मुख्यतः धर्मनिरपेक्ष तरीके से चले स्वतंत्रता आंदोलन की परिणती धर्म के आधार पर देश-विभाजन के रूप में हुई। स्वतंत्रता प्राप्ति के बाद बने भारतीय संविधान का स्वरूप पूर्णतः धर्मनिरपेक्ष था हालांकि इसमें कहीं भी धर्मनिरपेक्ष शब्द का प्रयोग नहीं हुआ था। भारत का संविधान किसी एक धर्म को राष्ट्रीय धर्म का दर्जा नहीं देता। यह सर्वधर्म समभाव की नीति को मान्यता देता है। भारतीय समाज में अनेक धर्मों को मानने वाले लोग है जैसे हिन्दू, मुस्लिम, सिख, ईसाई आदि।"
+   "text": "It was an irony that the freedom movement, which had been conducted largely in a secular manner, culminated in the partition of the country on the basis of religion. The character of the Indian Constitution framed after independence was completely secular, although the word 'secular' was not used anywhere in it. The Constitution of India does not accord the status of a national religion to any single religion. It recognises the policy of equal respect for all religions (Sarva Dharma Sambhava). In Indian society, there are followers of many religions such as Hinduism, Islam, Sikhism, Christianity, etc."
   },
   {
    "type": "text",
-   "text": "ये किसी पंथ विशेष में आस्था रखते है, अपने धर्मगुरू से प्रभावित होते है, अलग-अलग धार्मिक ग्रंथों में आस्था रखते है तथा पूजा-पाठ की विभिन्न विधियों का प्रयोग करते है। संविधान सभी को पूर्ण धार्मिक स्वतंत्रता प्रदान करता है। भारतीय संविधान में सन् 1976 में 42 वें संशोधन द्वारा प्रस्तावना में पंथनिरपेक्ष शब्द जोड़ दिया गया। धर्म और राज्यसत्ता के बीच संबंध विच्छेद धर्मनिरपेक्ष राज्यसत्ता के लिए जरूरी है, मगर केवल यही पर्याय नहीं है।"
+   "text": "They have faith in a particular sect, are influenced by their religious teachers, believe in different religious texts, and follow different methods of worship. The Constitution grants complete religious freedom to all. In 1976, through the 42nd Amendment to the Indian Constitution, the word 'Secular' was added to the Preamble. Separation between religion and state power is necessary for a secular state, but this alone is not sufficient."
   },
   {
    "type": "text",
-   "text": "धर्मनिरपेक्षता अंतः धार्मिक वर्चस्व यानि धर्म के अन्दर छुपे वर्चस्व के विरोध के साथ-साथ अंतर धार्मिक वर्चस्व का भी विरोध करता है।"
+   "text": "Secularism opposes intra-religious domination—that is, domination hidden within a religion—as well as inter-religious domination."
   },
   {
    "type": "heading",
-   "text": "धर्म निरपेक्षता का अर्थ है",
+   "text": "Meaning of Secularism",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "बिना किसी भेदभाव के सभी धर्मों को अपना धर्म मानने व प्रचार करने की स्वतंत्रता अर्थात्‌ जब राज्य धर्म को लेकर कोई भेद-भाव न करें। भारत विभिन्नताओं का देश है लोकतन्त्र को बनाए रखने के लिए सभी को समान अवसर प्रदान करने का र्य कठिन है इस लिए भारतीय संविधान के 42 वें संशोधन के द्वारा पंथ निरपेक्षता शब्द को जोड़ा गया। संविधान के घोषणा पत्र में धार्मिक वर्चवाद का विरोध करना, धर्म के अन्दर छिपे वर्चस्व का विरोध करना तथा विभिन्न धर्मों के बीच तथा उनके अन्दर समानता को बढ़ावा देना आदि की घोषणा करता है।"
+   "text": "Freedom to profess and propagate one's religion without any discrimination—that is, when the state does not discriminate on the basis of religion. India is a land of diversities; to maintain democracy, providing equal opportunities to all is a difficult task. Therefore, the word 'Secular' was added through the 42nd Amendment of the Indian Constitution. The Preamble of the Constitution proclaims opposition to religious domination, opposition to domination hidden within a religion, and promotion of equality between and within different religions."
   },
   {
    "type": "heading",
-   "text": "धर्मों के बीच वर्चस्ववाद",
+   "text": "Inter-religious Domination",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हर भरतीय नागरिक को देश के किसी भी भाग में आजादी और प्रतिष्ठा के साथ रहने का अधिकार है फिर भी भेदभाव के अनेक उदाहरण पाए जाते है जिससे धर्मों के बीच वर्चस्वाद बढ़ा क्योंकि स्वयं के धर्म को श्रेष्ठ मानते हैं।"
+   "text": "Every Indian citizen has the right to live with freedom and dignity in any part of the country; yet many examples of discrimination are found, which increased inter-religious domination because people consider their own religion superior."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. 1984 के सिख दंगो में हजारों सिख मरे गए",
-    "2. कश्मीर से कश्मीरी पंडितों को निकाल दिया |",
-    "3. 2002 में गुजरात में अनेक मुसलमान मरे गए तथा स्थान छोड़ कर चले गए |"
+    "1. Thousands of Sikhs were killed in the 1984 anti-Sikh riots.",
+    "2. Kashmiri Pandits were forced out of Kashmir.",
+    "3. Many Muslims were killed and displaced in Gujarat in 2002."
    ]
   },
   {
    "type": "heading",
-   "text": "धर्म के अन्दर वर्चस्ववाद",
+   "text": "Intra-religious Domination",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "मंदिरों में महिलाओं तथा दलितों का प्रवेश वर्जित अनेक मस्जिदों में महिलाओं का नमाज वर्जित"
+   "text": "Entry of women and Dalits barred in temples; entry of women for namaz barred in many mosques."
   },
   {
    "type": "heading",
-   "text": "धर्म निरपेक्ष राज्य",
+   "text": "Secular State",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "वह राज्य जहां सरकार की तरफ से किसी धर्म को अधिकारिक (कानूनी) मान्यता न दी गई हो। सर्व धर्म समभाव की अवधारणा को महत्व। धार्मिक समूह के वर्चस्व को रोकना धार्मिक संस्थाओं एवं राज्यसत्ता की संस्थाओं के बीच स्पष्ट अंतर होना चाहिए। तभी शांति, स्वतंत्रता और समानता स्थापित हो पाएगी। किसी भी प्रकार के धार्मिक गठजोड़ से परहेज | ऐसे लक्ष्यों व सिद्धान्तों के प्रति प्रतिबद्ध होने चाहिए जो शांति, धार्मिक स्वतंत्रता, धार्मिक उत्पीड़न, भेदभाव और वर्जनाओं से आजादी को महत्व दें।"
+   "text": "A state where no religion has been given official (legal) recognition by the government. Importance to the concept of equal respect for all religions. Preventing the domination of religious groups. There should be a clear separation between religious institutions and institutions of state power; only then can peace, freedom, and equality be established. Abstaining from any kind of religious alliance. It should be committed to goals and principles that value peace, religious freedom, and freedom from religious persecution, discrimination, and exclusion."
   },
   {
    "type": "heading",
-   "text": "धर्मनिरपेक्षता का यूरोपीय मॉडल",
+   "text": "European Model of Secularism",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "धर्म और राज्य का एक दूसरे के मामले में हस्तक्षेप न करने की अटल नीति राज्य समर्थित धार्मिक सुधार के लिए कोई जगह नहीं अमेरिकी मॉडल-धर्म और राज्य सत्ता के संबंधविच्छेद को पारस्परिक निषेध के रूप में समझा जाता है। राजसत्ता धर्म के मामले में व धर्म राजसत्ता के मामले में हस्तक्षेप नहीं करेंगे। ये संकल्पना स्वतंत्रता और समानता की व्यक्तिवादी ढंग से व्याख्या करती है। धर्मनिरपेक्षता में राज्य समर्थित धार्मिक सुधार के लिये कोई जगह नहीं है।"
+   "text": "A strict policy of non-interference by religion and the state in each other's affairs; no room for state-supported religious reform. American Model: The separation of religion and state power is understood as mutual exclusion—the state will not interfere in religious matters and religion will not interfere in state affairs. This conception interprets freedom and equality in an individualistic manner. There is no place in this secularism for state-supported religious reform."
   },
   {
    "type": "heading",
-   "text": "धर्मनिरपेक्षता का भारतीय मॉडल",
+   "text": "Indian Model of Secularism",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "अंतर धार्मिक सहिष्णुता से प्रभावित अंतः धार्मिक वर्चस्व का पुरूतोर विरोध अल्पसंख्यक समुदायों के अधिकारों की सुनिश्चितता राज्य समर्थित धार्मिक सुधार भारतीय धर्म निरपेक्षता केवल धर्म और राज्य के बीच संबंध विच्छेद पर बल नहीं देता। अप्लसंख्यक तथा सभी व्यक्तियों को धर्म अपनाने की आजादी देता है। भारतीय राज्य धार्मिक अत्याचार का विरोध करने हेतु धर्म के साथ निषेधात्मक संबंध भी बना सकता है।"
+   "text": "Influenced by inter-religious tolerance; strong opposition to intra-religious domination; ensuring the rights of minority communities; state-supported religious reform. Indian secularism does not focus solely on the separation between religion and the state. It grants minorities and all individuals the freedom to adopt any religion. The Indian state can also maintain a negative (prohibitive) relationship with religion in order to oppose religious oppression."
   },
   {
    "type": "text",
-   "text": "भारतीय संविधान ने अल्पसंख्यकों को खुद अपनी समस्याएं खोजने का अधिकार है तथा राज्यसत्ता के द्वारा सहायता भी मिल सकती हैं। भारतीय संविधान की प्रस्तावना में 42 वें संशोधन 1976 के बाद पंथ निरपेक्ष शब्द जोड़ दिया है। मौलिक अधिकारों में धार्मिक स्वतंत्रता का अधिकार, समानता का अधिकार शिक्षा व सांस्कृति का अधिकार सभी धर्मों को समान अवसर प्रदान करते हैं।"
+   "text": "The Indian Constitution gives minorities the right to address their own problems, and assistance can also be obtained from state power. After the 42nd Amendment in 1976, the word 'Secular' was added to the Preamble of the Indian Constitution. Under Fundamental Rights, the Right to Freedom of Religion, the Right to Equality, and Cultural and Educational Rights provide equal opportunities to all religions."
   },
   {
    "type": "heading",
-   "text": "धार्मिक स्वतंत्रता का अधिकार",
+   "text": "Right to Freedom of Religion",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अनुच्छेद 24 से 28 तक"
+   "text": "Articles 25 to 28"
   },
   {
    "type": "heading",
-   "text": "भारतीय धर्मनिरपेक्षता की आलोचनाएं",
+   "text": "Criticisms of Indian Secularism",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. अनु0 25 i. भारत में रहने वाला प्रत्येक व्यक्ति किसी धर्म को मान सकता है | ii. विश्वास कर सकता है | iii. प्रचार कर सकता है |",
-    "2. अनु0 26 धार्मिक मामलों के प्रबंधन की स्वतंत्रता की व्यवस्था की गई है |",
-    "3. अनु0 27 किसी व्यक्ति को ऐसा कोई कर देने के लिए मजबूर नहीं किया जाएगा जो किसी धर्म को बढ़ाने के काम आए |",
-    "4. अनु0 28 सरकारी शिक्षण संस्थाओं में धार्मिक शिक्षा पर रोक लगाईं गई है |"
+    "1. Article 25: i. Every person residing in India can profess any religion, ii. practise it, iii. propagate it.",
+    "2. Article 26: Freedom to manage religious affairs has been provided.",
+    "3. Article 27: No person shall be compelled to pay any tax the proceeds of which are used for the promotion of any particular religion.",
+    "4. Article 28: Religious instruction in government educational institutions has been prohibited."
    ]
   },
   {
    "type": "text",
-   "text": "धर्म विरोधियों के अनुसार धर्म निरपेक्षता धर्म विरोधी है तथा धार्मिक पहचान के लिए खतरा पैदा करती है। पश्चिमी से आयातित है। अल्पसंख्यक अधिकारों की पैरवी करती है। अल्पसंख्यकवाद का आरोप मढ़ा जाता है। वोट बैंक की राजनीति को बढ़ावा देती है। अतिशय हस्तक्षेपकारी क्योंकि भारतीय धर्मनिरपेक्षता राज्यसक्ता समर्थित धार्मिक सुधार की इजाजत देती है।"
+   "text": "According to critics, secularism is anti-religious and poses a threat to religious identity. It is imported from the West. It advocates minority rights and is accused of minorityism. It promotes vote-bank politics. It is excessively interventionist because Indian secularism permits state-supported religious reform."
   },
   {
    "type": "heading",
-   "text": "असंभव परियोजना",
+   "text": "An Impossible Project",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "धर्म निरपेक्षता की नीति बहुत कुछ करना चाहती है परन्तु यह परियोजना सच्चाई से दूर है जो असम्भव है। अनेक आलोचनाओं के बाद भी भारत की धर्म निरपेक्षता की नीति भविष्य की दुनिया का प्रतिबिम्ब प्रस्तुत करती हैं। भारत में महान प्रयोग किए जा रहें है। जिसे पूरा विश्व चाव से देखता है। यूरोप अमेरिका तथा मध्यपूर्व के कुछ देश धर्म संस्कृति की विविधता से भारत जैसे दिखने लगे है।"
+   "text": "The policy of secularism seeks to do too much, yet this project is far from reality and impossible. Despite many criticisms, India's policy of secularism presents a reflection of the future world. Great experiments are being conducted in India, which the whole world watches with keen interest. Countries in Europe, America, and the Middle East are beginning to resemble India in terms of religious and cultural diversity."
   },
   {
    "type": "icons",
@@ -146,19 +146,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "स्मरणीय बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "धर्म निरपेक्षता "
+     "label": "Secularism"
     },
     {
      "icon": "ic_4",
-     "label": "धर्मों के बीच वर"
+     "label": "Inter-religious Domination"
     }
    ]
   }

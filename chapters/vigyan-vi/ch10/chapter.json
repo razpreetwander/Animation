@@ -1,5 +1,5 @@
 {
- "title": "पाठ-10 गति एवं दूरियों के मापन",
+ "title": "Chapter 10: Motion and Measurement of Distances",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,31 +8,43 @@
    "blocks": [
     {
      "type": "text",
-     "text": "प्राचीन काल में लोग पैदल चलते थे , जल मार्गों में आने-जाने के लिए नावों का उपयोग करते थे ।"
+     "text": "In ancient times, people walked on foot and used boats for transport along water routes."
     },
     {
      "type": "def",
-     "term": "यातयात साधन :-",
-     "text": "आने-जाने के साधन को यातायात कहते हैं।",
+     "term": "Means of transport:",
+     "text": "The means of travelling from one place to another are called transport.",
      "color": "blue"
     },
     {
      "type": "list",
      "color": "blue",
      "items": [
-      "**सड़क परिवहन :-** साइकिल , मोटरसाइकिल , कार , बस एवं रेलगाड़ी आदि ।",
-      "**वायु परिवहन :-** हेलीकॉप्टर , जेट विमान , हवाई जहाज आदि ।",
-      "**जल परिवहन :-** नाव , स्टीमर , पानी जहाज आदि ।"
+      "**Road transport:** Bicycle, motorcycle, car, bus, and train, etc.",
+      "**Air transport:** Helicopter, jet plane, aeroplane, etc.",
+      "**Water transport:** Boat, steamer, ship, etc."
      ]
     },
     {
      "type": "icons",
      "color": "blue",
      "items": [
-      { "icon": "road_t", "label": "सड़क परिवहन" },
-      { "icon": "air_t", "label": "वायु परिवहन" },
-      { "icon": "water_t", "label": "जल परिवहन" },
-      { "icon": "foot_m", "label": "मापन" }
+      {
+       "icon": "road_t",
+       "label": "Road transport"
+      },
+      {
+       "icon": "air_t",
+       "label": "Air transport"
+      },
+      {
+       "icon": "water_t",
+       "label": "Water transport"
+      },
+      {
+       "icon": "foot_m",
+       "label": "Measurement"
+      }
      ]
     }
    ]
@@ -42,22 +54,22 @@
    "blocks": [
     {
      "type": "def",
-     "term": "मात्रक :-",
-     "text": "मापन के एक निश्चित राशि को मात्रक कहते हैं।",
+     "term": "Unit:",
+     "text": "A fixed quantity used in measurement is called a unit.",
      "color": "green"
     },
     {
      "type": "def",
-     "term": "माप के परिणाम :-",
-     "text": "1. संख्या भाग और  2. मात्रक भाग",
+     "term": "Result of measurement:",
+     "text": "1. A number part and 2. A unit part",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "orange",
      "items": [
-      "**लम्बाई मापने के प्राचीन तरीके हैं :-** पैर की लम्बाई , अंगुली की चौड़ाई , हाथ की लम्बाई , एक कदम की दूरी आदि ।",
-      "**लम्बाई मापने के आधुनिक तरीके हैं :-** मिलीमीटर , सेंटीमीटर , मीटर , तथा किलोमीटर आदि ।"
+      "**Ancient methods of measuring length:** Length of a foot, width of a finger, cubit (length of an arm), distance of a step, etc.",
+      "**Modern methods of measuring length:** Millimetre, centimetre, metre, and kilometre, etc."
      ]
     }
    ]
@@ -67,19 +79,19 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "संसार के विभिन्न भाग प्रयोग :- मात्रक के रूप",
+     "text": "Used in different parts of the world: As units",
      "color": "orange"
     },
     {
      "type": "list",
      "color": "orange",
      "items": [
-      "**1 गज में कितना फुट होता है** — एक गज में 3 फुट होता है।",
-      "**1 गज में कितना इंच होता है** — 1 गज में 36 इंच होता है।",
-      "**1 गज में कितना मीटर होता है** — 1 गज में 0.91 मीटर होता है।",
-      "**100 गज में कितने फुट होते हैं** — 100 गज में 300 फुट होता है।",
-      "**1 बीघा में कितना गज होता है** — 1 बीघा में 965 गज होता है। (अलग – अलग राज्य में ये मापन अलग आयेगा)",
-      "**1 गज में कितने स्क्वायर फुट होता है** — 1 गज में 9 स्क्वायर फुट होता है"
+      "**How many feet are in 1 yard** — There are 3 feet in one yard.",
+      "**How many inches are in 1 yard** — There are 36 inches in 1 yard.",
+      "**How many metres are in 1 yard** — There are 0.91 metres in 1 yard.",
+      "**How many feet are in 100 yards** — There are 300 feet in 100 yards.",
+      "**How many yards are in 1 bigha** — There are 965 yards in 1 bigha. (This measurement varies from state to state)",
+      "**How many square feet are in 1 yard** — There are 9 square feet in 1 square yard."
      ]
     }
    ]
@@ -89,22 +101,22 @@
    "blocks": [
     {
      "type": "def",
-     "term": "फुट क्या है :-",
-     "text": "फीट और फुट एक लम्बाई की इकाई होती है, जिसे शाही और अमेरिकी प्रथागत प्रणालियों द्वारा मान्यता प्राप्त है. साल 1959 में दोनों इकाइयों को अंतर्राष्ट्रीय समझौते द्वारा 0.3048 मीटर के बराबर माना गया है.",
+     "term": "What is a foot:",
+     "text": "Foot and feet are units of length recognised by the Imperial and US customary systems. In 1959, both units were defined by international agreement as equal to 0.3048 metres.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "फीट, फुट का बहुवचन होता है. एक फुट में 12 इंच और एक गज में 3 फ़ीट होते हैं."
+     "text": "Feet is the plural of foot. There are 12 inches in one foot and 3 feet in one yard."
     },
     {
      "type": "text",
-     "text": "1 फुट में 12 इंच, 30.48 सेंटीमीटर और 0.3048 मीटर होता है."
+     "text": "1 foot equals 12 inches, 30.48 centimetres, and 0.3048 metres."
     },
     {
      "type": "def",
-     "term": "वर्ग फीट क्या है :-",
-     "text": "1 वर्ग फीट और कुछ नहीं बल्कि 1 फुट x 1 फुट होता है, ये एक वर्ग होता हैं जिसकी चारों दीवारे 1 फुट की होती हैं और इसका क्षेत्रफल 1 वर्ग फीट होता है.",
+     "term": "What is a square foot:",
+     "text": "1 square foot is nothing but 1 foot x 1 foot; it is a square whose four sides are each 1 foot long, and its area is 1 square foot.",
      "color": "purple"
     },
     {
@@ -121,21 +133,21 @@
    "blocks": [
     {
      "type": "text",
-     "text": "1790 में , फ्रांसिसियों ने मापन की एक मानक प्रणाली की रचना की जिसे ‘ मीटर पद्धति ‘ कहते हैं।"
+     "text": "In 1790, the French created a standard unit of measurement called the 'metric system'."
     },
     {
      "type": "def",
-     "term": "S.I मात्रक :-",
-     "text": "‘ अंतर्राष्ट्रीय मात्रक प्रणाली ‘ संसार के वैज्ञानिकों ने मापन के मानक मात्रकों के एक सेट को स्वीकार कर लिया है।",
+     "term": "SI Unit:",
+     "text": "Scientists all over the world have accepted a set of standard units of measurement known as the 'International System of Units'.",
      "color": "green"
     },
     {
      "type": "list",
      "color": "green",
      "items": [
-      "**सेंटीमीटर :-** प्रत्येक मीटर (M) को 100 बराबर भागों में विभाजित किया जाता है , जिन्हें सेंटीमीटर (Cm) कहते हैं।",
-      "**मिलीमीटर :-** एक सेंटीमीटर के दस बराबर भाग होते हैं , जिन्हें मिलीमीटर (mm ) कहते हैं। 1m = 100 cm | 1cm = 10 mm",
-      "**किलोमीटर :-** लंबी दूरियों के मापन के लिए बड़े मात्रक का प्रयोग करते हैं। 1 km = 1000 m"
+      "**Centimetre:** Each metre (m) is divided into 100 equal divisions, called centimetre (cm).",
+      "**Millimetre:** Each centimetre has ten equal divisions, called millimetre (mm). 1m = 100 cm | 1cm = 10 mm",
+      "**Kilometre:** For measuring large distances, a larger unit is used. 1 km = 1000 m"
      ]
     }
    ]
@@ -145,20 +157,20 @@
    "blocks": [
     {
      "type": "def",
-     "term": "वक्र रेखा :-",
-     "text": "विभिन प्रकार की आकृतियों को मापने के लिए धागे का प्रयोग करते हैं। फिर धागे से मापक से मापना चाहिए। जैसे :- वृत्त को मापना",
+     "term": "Curved line:",
+     "text": "A thread is used to measure different kinds of curved shapes, and then the thread is measured with a scale. For example: Measuring a circle",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "गति :-",
-     "text": "समय के साथ किसी वस्तु की स्थिति में परिवर्तन को गति कहते हैं।",
+     "term": "Movement:",
+     "text": "Change in position of an object with time is called motion.",
      "color": "red"
     },
     {
      "type": "def",
-     "term": "वर्तुल गति :-",
-     "text": "जब कोई वस्तु किसी वृत्ताकार मार्ग पर गति करती है तो इसे वस्तु की वर्तुल गति कहा जाता है। जैसे :- घड़ी की सुई , पंखे की पंखुड़ियाँ आदि",
+     "term": "Circular motion:",
+     "text": "When an object moves along a circular path, it is called circular motion of the object. For example: Hands of a clock, blades of a fan, etc.",
      "color": "orange"
     },
     {
@@ -175,24 +187,24 @@
    "blocks": [
     {
      "type": "def",
-     "term": "आवर्ती गति :-",
-     "text": "जब कोई बस्तु एक निश्चित पथ पर गतिमान हो तथा T एक निश्चित समय अंतराल के बाद बार-बार अपनी पूर्व गति को दोहराती है तो इस प्रकार की गति को आवर्ती गति कहते है।",
+     "term": "Periodic motion:",
+     "text": "When an object moves along a fixed path and repeats its previous motion again and again after a fixed interval of time T, this type of motion is called periodic motion.",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "purple",
      "items": [
-      "1.प्रथ्वी का सूर्य के चारो ओर परिक्रमा करने में 365.5दिन का समय लगता है तथा इतने समय अंतराल के बाद अपनी पूर्व गति को दोहराती है। अत: 365.5 दिन उसका आवर्तकाल है",
-      "2.घडी की सुईयों की गति व घडी के पेण्डुलम की गति भी आवर्ती गति का उदाहरण है",
-      "3.झूले में झूलना ओर अणुओं में परमाणुओं के कम्पन भी आवर्ती गति है",
-      "4.ह्रदय का धडकना भी आवर्ती गति होती है"
+      "1. The Earth takes 365.5 days to revolve around the Sun and repeats its motion after this time interval. Hence, 365.5 days is its time period.",
+      "2. The motion of the hands of a clock and the motion of a pendulum of a clock are also examples of periodic motion.",
+      "3. Swinging on a swing and vibrations of atoms in molecules are also periodic motion.",
+      "4. Beating of the heart is also a periodic motion."
      ]
     },
     {
      "type": "def",
-     "term": "घूर्णन गति :-",
-     "text": "जब कोई वस्तु अपने अक्ष पर गति करती है तो इसे घूर्णन गति कहते हैं। उदाहरण :- 1. पृथ्वी के परित: चंद्रमा द्वारा गति करना , 2. हमारे शरीर मे रुधिर का परिसंचरण आदि।",
+     "term": "Rotational motion:",
+     "text": "When an object moves about its axis, it is called rotational motion. Examples: 1. Motion of the Moon around the Earth, 2. Circulation of blood in our body, etc.",
      "color": "red"
     }
    ]

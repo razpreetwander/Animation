@@ -1,140 +1,140 @@
 {
- "title": "पुनरावृति नोटस भाग-2 पाठ-5",
+ "title": "Revision Notes: Part 2, Chapter 5",
  "subtitle": "POLITICS IN INDIA II · GRADE 12 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "कांग्रेस प्रणाली: चुनौतियाँ और पुनर्स्थापना",
+   "text": "Challenges to and Restoration of the Congress System",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "स्मरणीय बिंदु- पण्डित नेहरू की मृत्यु (मई 1964) से लेकर 11 जनवरी 1966 तक लाल बहादुर शास्त्री प्रधानमंत्री रहे। शास्त्री जी के बाद कांग्रेस सिंडीकेट के मोरारजी के बजाय इन्दिरा गांधी को प्रधानमंत्री बनाया कि वे अनुभवहीन है और दिशा निर्देश हेतु सिंडिकेट पर निर्भर रहेगी।"
+   "text": "Key Points to Remember: Following Pandit Nehru's death (May 1964), Lal Bahadur Shastri served as Prime Minister until 11 January 1966. After Shastri, the Congress Syndicate chose Indira Gandhi as Prime Minister instead of Morarji Desai, believing that she was inexperienced and would depend on the Syndicate for guidance."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पुनरावृति नोटस भाग-2 पाठ-5",
+   "caption": "Revision Notes: Part 2, Chapter 5",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "चौथा आम चुनाव (1967)",
-   "text": "दो प्रधानमंत्री की मृत्यु नये प्रधानमंत्री का कम अनुभवी होना, मानसून की असफलता, खाद्य संकट, विदेशी मुद्रा कमी, सैन्य खर्चे में वृद्धि से आर्थिक स्थिति विकट होने पर विपक्षी दलों ने लामबन्द होकर जन- आन्दोलन किए। कांग्रेस - पंजाब, हरियाणा, उत्तर प्रदेश, मध्य प्रदेश, बिहार, पश्चिम बंगाल, उड़ीसा, मद्रास व केरल (9 राज्यों) में सरकार न बना सकी। इन राज्यों में कांग्रेस के अलावा दूसरे दलों की दलबदल तथा गठबंधन से सरकार बनी। द्रविड़ मुनेत्र कषगम् - इस दल को मद्रास प्रांत (तमिलनाडु) में द्रविड़ संस्कृति का समर्थन तथा हिंदी विरोधी आन्दोलन का नेतृत्व करके सत्ता प्राप्त की।",
+   "term": "Fourth General Elections (1967)",
+   "text": "Due to the death of two Prime Ministers, the relative inexperience of the new Prime Minister, failure of the monsoon, food crisis, depletion of foreign exchange reserves, and rise in military expenditure, the economic situation worsened, prompting opposition parties to mobilise public agitations. The Congress failed to form governments in 9 states: Punjab, Haryana, Uttar Pradesh, Madhya Pradesh, Bihar, West Bengal, Orissa, Madras, and Kerala. In these states, non-Congress governments were formed through defections and coalitions. Dravida Munnetra Kazhagam (DMK): This party came to power in Madras State (Tamil Nadu) by championing Dravidian culture and leading the anti-Hindi agitation.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सिंडिकेट",
-   "text": "“सिंडिकेट' कांग्रेस के भीतर ताकतवर और प्रभावशाली नेताओं का समूह था। इसमें निम्न लोग शामिल थे। i. मद्रास के पूर्व मुख्यमंत्री - के कामराज ii. बम्बई से - एस के पाटिल iii. मैसूर (कर्नाटक) - के एस निजलिंगप्पा iv. आंध्र प्रदेश - नीलम संजीव रेड्डी v. पश्चिम बंगाल - अतुल्य घोष कांग्रेस विभाजन (1969) - इंदिरागांधी ने सिंडिकेट से अलग उपराष्ट्रपति वी. वी. गिरि को प्रत्याशी बनाया। इन्दिरा गाँधी ने निर्वाचको से अं्तआत्मा की आवाजे सुनने को कहां और चुनाव में वी. वी गिरि विजयी हुए। कांग्रेस विभाजन (969)-राष्ट्रपति चुनाव में हार से खिन्न होकर सिंडिकटे ने इंदिरा गांधी को कांग्रेस से निष्कासित किया था इस प्रकार कांग्रेस का दो भागों में विभाजन",
+   "term": "Syndicate",
+   "text": "The 'Syndicate' was a group of powerful and influential leaders within the Congress. It included: i. Former Chief Minister of Madras – K. Kamaraj, ii. From Bombay – S.K. Patil, iii. Mysore (Karnataka) – S. Nijalingappa, iv. Andhra Pradesh – Neelam Sanjiva Reddy, v. West Bengal – Atulya Ghosh. Congress Split (1969): Diverging from the Syndicate, Indira Gandhi backed Vice-President V.V. Giri as a presidential candidate. Indira Gandhi called upon the electors to listen to the voice of their conscience, and V.V. Giri won the election. Congress Split (1969): Humiliated by the defeat in the presidential election, the Syndicate expelled Indira Gandhi from the Congress, resulting in the split of the Congress into two factions:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कांग्रेस आर्गनाइजेशन (O पुरानी कांग्रेस)",
-    "2. कांग्रेस रिक्विजिनिस्ट (R नई कांग्रेस) ग्रैंड अलांयस - 1971 के चुनाव से पूर्व सभी बड़े और कांग्रेसी गैर साम्यवादी दलो का गठबंधन कांग्रेस पुनस्थार्पना के प्रयास:- इंदिरा गांधी के द्वारा निम्न प्रयास किये गयें।",
-    "1. गरीबी हटाओं का नारा",
-    "2. प्रिवीपर्स की समाप्ति",
-    "3. बैंको का राष्ट्रीयकरण",
-    "4. भूमि सुधार और हदबंदी विधेयक",
-    "5. वंचितो, दलितो, अल्पसंख्यको, महिला व बेराजगारों की सहायता।",
-    "1. प्रधानमंत्री पंडित जवाहरलाल नेहरू मई 1964 में गुजर गए थे। 1960 के दशक को 'खतरनाक दशक' कहा जाता है, क्योंकि गरीबी, गैर-बराबरी, सांप्रदायिक और क्षेत्रीय विभाजन आदि के सवाल अभी अनसुलझे थे। संभव था कि इन सारी कठिनाइयों के कारण देश में लोकतंत्र की परियोजना असफल हो जाती अथवा खुद देश ही बिखर जाता।",
-    "2. भारत ने 1964 से 1966 तक लालबहादुर शास्त्री (प्रधानमंत्री रहे) के समय में दो बड़ी चुनौतियों का सामना किया, जैसे-भारत- चीन युद्ध 1962 के कारण पैदा हुई आर्थिक कठिनाइयाँ, भारत-पाक युद्ध 1965, मानसून की असफलता, सूखा, खाद्यान्न- संकट, जो कि प्रसिद्ध नारे 'जय जवान, जय किसान' के साथ इन चुनौतियों से निपटने के दृढ़ संकल्प को दर्शाता है।",
-    "3. शास्त्री जी की मृत्यु से कांग्रेस पार्टी के सामने राजनीतिक उत्तराधिकारी का सवाल उठ खड़ा हुआ। इस बार मोरार जी देसाई और इंदिरा गांधी के बीच कड़ा मुकाबला था और कांग्रेस के सांसदों ने फैसले के लिए गुप्त मतदान किया। इंदिरा गांधी ने मोराजी देसाई को हरा दिया और पार्टी में सत्ता का हस्तांतरण बड़े शांतिपूर्ण ढंग से संपन्न हो गया। इसे भारतीय लोकतंत्र की परिपक्वता के रूप में देखा गया।",
-    "4. इंदिरा गांधी की सरकार ने 1967 के आर्थिक संकट को रोकने के लिए रुपये का अवमूल्यन करने का निर्णय लिया। परिणामस्वरूप, पहले के वक्त में 1 अमरीकी डॉलर जिसकी कीमत 5 रुपये थी, अब बढ़कर 7 रुपये हो गई। लोग आवश्यक वस्तुओं की कीमतों में वृद्धि, बढ़ती हुई बेरोज़गारी और देश की दयनीय आर्थिक स्थिति को लेकर विरोध पर उतर आए। साम्यवादी और समाजवादी पार्टी ने व्यापक समानता के लिए संघर्ष छेड़ दिया।",
-    "5. कांग्रेस पार्टी के अवमूल्यन के निर्णय ने गैर-कांग्रेसवाद को जन्म दिया, जिसमें अलग-अलग नीतियाँ व आदर्श शामिल थे। इसे लोकतांत्रित कारणों के लिए जरूरी बताया गया।",
-    "6. चौथा आम चुनाव 1967 में हुआ, जो कि कांग्रेस के पक्ष में नहीं रहा। राजनीतिक नेता तमिलनाडु से कामराज, महाराष्ट्र से एस०के० पाटिल, पश्चिमी बंगाल से अतुल्य घोष और बिहार से के०बी० सहाय को हारना पड़ा और दूसरे राज्यों में भी कांग्रेस ने बहुमत खो दिया। चुनावी इतिहास में यह पहली घटना थी, जब किसी गैर-कांग्रेसी दल को किसी राज्य में पूर्ण बहुमत मिला और उनको मिलाकर एक गठबंधन बनाया गया, जिसे 'राजनीतिक भूकम्प' की संज्ञा दी गई।",
-    "7. 1967 के चुनाव ने गठबंधन की परिघटना को जन्म दिया और अनेक गैर-कांग्रेसी पार्टियों ने एकजुट होकर संयुक्त विधायक दल बनाया। बिहार में बनी संयुक्त विधायक दल की सरकार में दो समाजवादी पार्टियाँएस०एस०पी० व पी०एस०पी० शामिल थीं। जिसमें सी०पी०आई० (वामपंथी) और जनसंघ (दक्षिणपंथी) थे। पंजाब में संयुक्त विधायक दल पापुलर युनाइटेड फ्रेंट कहा गया, इसमें उस वक्त के दो परस्पर प्रतिस्पर्धी अकाली दल-संत ग्रुप व भास्कर ग्रुप शामिल थे।",
-    "8. 1967 के तुरन्त बाद, इंदिरा गांधी को दो चुनौतियों का सामना करना पड़ा। उन्हें सिंडिकेट के प्रभाव से स्वतंत्र अपना मुकाम बनाने की जरूरत थी और कांग्रेस ने 1967 के चुनाव में जो जमीन खोई थी, उसे भी उन्हें हासिल करना था। इंदिरा गांधी ने बड़ी साहसिक रणनीति अपनाई। उन्होंने एक साधारण से सत्ता-संघर्ष को विचारधारात्मक संघर्ष में बदल दिया तथा सरकार की नीतियों को वामपंथी रंग देने के लिए कई कदम उठाए। मई 1967 में दस सूत्रीय कार्यक्रम म अपनाया गया, जिसमें बैंको पर सामाजिक नियंत्रण, आम बीमा के राष्ट्रीयकरण, शहरी संपदा और आय के परिसीमन, खाद्यन्न का सरकारी वितरण, भूमि सुधार तथा ग्रामीण गरीबों को आवासीय भूखंड देने के प्रावधान शामिल थे।",
-    "9. कांग्रेसी नेताओं के एक समूह को अनौपचारिक तौर पर 'सिंडिकेट' के नाम से इंगित किया जाता था। इसमें के० कामराज,"
+    "1. Congress (Organisation), or Congress (O) – Old Congress",
+    "2. Congress (Requisitionists), or Congress (R) – New Congress. Grand Alliance: An electoral alliance of all major non-communist, non-Congress opposition parties formed prior to the 1971 elections. Efforts for the Restoration of the Congress: Indira Gandhi took the following initiatives:",
+    "1. The slogan 'Garibi Hatao'",
+    "2. Abolition of the Privy Purse",
+    "3. Nationalisation of banks",
+    "4. Land reforms and land ceiling bills",
+    "5. Support for the disadvantaged, Dalits, minorities, women, and the unemployed.",
+    "1. Prime Minister Pandit Jawaharlal Nehru passed away in May 1964. The 1960s were labelled the 'dangerous decade' because unresolved problems like poverty, inequality, and communal and regional divisions could lead to a failure of the democratic project or even the disintegration of the country.",
+    "2. From 1964 to 1966, during Lal Bahadur Shastri's tenure as Prime Minister, India faced two major challenges: economic hardships arising from the 1962 India–China War and the 1965 India–Pakistan War, along with monsoon failure, drought, and food crisis—symbolised by his famous slogan 'Jai Jawan, Jai Kisan', reflecting the firm resolve to overcome these challenges.",
+    "3. Shastri's death again raised the question of political succession before the Congress party. This time there was an intense competition between Morarji Desai and Indira Gandhi, and Congress MPs decided the contest through a secret ballot. Indira Gandhi defeated Morarji Desai, and the transition of power within the party took place very peacefully. This was seen as a sign of maturity of India's democracy.",
+    "4. Indira Gandhi's government decided to devalue the rupee to tide over the 1967 economic crisis. Consequently, one US dollar, which earlier cost Rs 5, now rose to Rs 7. People came out in protest against rising prices of essential commodities, growing unemployment, and the grim economic condition of the country. The communist and socialist parties launched struggles for greater equality.",
+    "5. The Congress party's decision to devalue the rupee gave rise to non-Congressism, bringing together parties with diverse programmes and ideologies. It was argued to be necessary for democratic reasons.",
+    "6. The fourth general elections were held in 1967, which did not go in favour of the Congress. Prominent political leaders such as Kamaraj in Tamil Nadu, S.K. Patil in Maharashtra, Atulya Ghosh in West Bengal, and K.B. Sahay in Bihar lost their seats, and the Congress lost its majority in several other states as well. For the first time in electoral history, non-Congress parties secured majorities or formed coalition governments in states, an outcome described as a 'political earthquake'.",
+    "7. The 1967 elections brought into picture the phenomenon of coalitions, as various non-Congress parties came together to form joint legislative parties known as Samyukta Vidhayak Dal (SVD). In Bihar, the SVD government included the two socialist parties—SSP and PSP—alongside the CPI (on the left) and the Jana Sangh (on the right). In Punjab, the coalition was called the Popular United Front and included the two rival Akali factions of that time—the Sant group and the Master group.",
+    "8. Soon after 1967, Indira Gandhi faced two challenges: she needed to establish her independence from the Syndicate, and she also needed to regain the ground that the Congress had lost in the 1967 elections. Indira Gandhi adopted a very bold strategy. She converted a simple power struggle into an ideological struggle and took several steps to give government policies a Left orientation. In May 1967, a Ten-Point Programme was adopted, which included social control of banks, nationalisation of general insurance, ceiling on urban property and income, public distribution of foodgrains, land reforms, and provision of house sites to the rural poor.",
+    "9. A group of Congress leaders was informally referred to as the 'Syndicate'. It included leaders such as K. Kamaraj,"
    ]
   },
   {
    "type": "text",
-   "text": "एस०के० पाटिल, एन० संजीव रेड़ी, अतुल्य घोष जैसे नेता शामिल थे, जिनका पार्टी के संगठन पर नियंत्रण था। इंदिरा गांधी के पहले मंत्रीपरिषद्‌ में इस समूह की निर्णायक भूमिका रही और इसने नीतियों के निर्माण व क्रियान्वयन में भी अहम भूमिका निभाई। कांग्रेस के विभाजित होने के बाद सिंडिकेट के नेता और उनके प्रति निष्ठावान कांग्रेसी कांग्रेस (ओ) में ही रहे, बल्कि इंदिरा गांधी की कांग्रेस (आर) ही 1971 के बाद भी लोकप्रियता की कसौटी पर सफल रही।"
+   "text": "S.K. Patil, N. Sanjiva Reddy, and Atulya Ghosh, who controlled the party organisation. This group had a decisive say in Indira Gandhi's first Council of Ministers and played an important role in policy formulation and implementation. After the split in the Congress, the leaders of the Syndicate and those loyal to them stayed with the Congress (O), while Indira Gandhi's Congress (R) proved successful on the test of popularity after 1971."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "10. सिंडिकेट और इंदिरा गांधी के बीच की गुटबाजी 1969 में राष्ट्रपति के चुनाव के समय खुलकर सामने आ गई। कूटनीतिक तरीके से इंदिरा गांधी के सांसद ने सिंडिकेट के सांसद को हरा दिया (वी०वी० गिरि ने नीलम संजीव रेड्डी को), जिसने कांग्रेस को दो पार्टियों में बाँट दिया, जैसे कांग्रेस (ओ) अर्थात्‌ ऑर्गनाइजेशन या 'पुरानी कांग्रेस', जिसका नेतृत्व सिंडिकेट ने किया और कांग्रेस (आर) अर्थात्‌ रिक्विजिनिस्ट या 'नई कांग्रेस', जिसका नेतृत्व इंदिरा गांधी ने किया।",
-    "11. हर किसी को संगठन की वास्तविक शक्ति कांग्रेस (ओ) के हाथ में मालूम पड़ती थी। दूसरी ओर, एस० एस०पी०, पी०एस०पी०, भारतीय जनसंघ, स्वतंत्र पार्टी, भारतीय क्रांति दल ने इंदिरा गांधी के खिलाफ एक बडा गठबंधन बनाया, जिसकी नीति व कार्यक्रम म था 'इंदिरा हटाओ\"।",
-    "12. इसके विपरीत इंदिरा गांधी ने लोगों के सामने एक सकारात्मक कार्यक्रम म रखा और इसे अपने मशहूर नारे 'गरीबी हटाओ' के जरिये एक शक्ल प्रदान किया। गरीबी हटाओ के नारे से इंदिरा गांधी ने वंचित तबकों खासकर भूमिहीन किसान, दलित और आदिवासी, अल्पसंख्यक, महिला और बेरोज़गार नौवजानों के बीच अपने समर्थन का आधार तैयार करने की कोशिश की। इसके सहारे वे अपने लिए 1971 के चुनावों के लिए एक देशव्यापी राजनीतिक समर्थन की बुनियाद तैयार करना चाहती थीं।",
-    "13. इंदिरा गांधी ने पुरानी कांग्रेस को पुर्वजीवित करने का काम नहीं किया, बल्कि इसे नई तर्ज पर बनाया, जिसमें कुछ सामाजिक वर्गों, जैसे-गरीब, महिला, दलित, आदिवासी, अल्पसंख्यक को स्थान मिला। इस प्रकार इंदिरा गांधी ने कांग्रेस-प्रणाली को पुनस्थापित जरूर किया, लेकिन कांग्रेस-प्रणाली– कांग्रेस-प्रणाली की प्रकृति को बदलकर।",
-    "14. 1965 के युद्ध की समाप्ति के सिलसिले में 1966 में सोवियत संघ के ताशकंद (वर्तमान में उज्बेकिस्तान की राजधानी) में भारत व पाकिस्तान के मध्य ताशकंद समझौता हुआ। ताशकंद समझौते पर भारत की तरफ से लाल बहादुर शास्त्री व पाकिस्तान की तरफ से मोहम्मद अयूब खान ने हस्ताक्षर किये।",
-    "15. जो दल अपने कार्यक्रम म व विचारधाराओं के धरातल पर एक दूसरे से अलग थे, एकजुट हुये तथा उन्होंने सीटों के मामले में चुनावी तालमेल करते हुये एक कांग्रेस विरोधी मोर्चा बनाया। समाजवादी नेता राम मनोहर लेाहिया ने इस रणनीति को गैर- कांग्रेसवाद का नाम दिया।",
-    "16. चुनावों के जनादेश को 'राजनैतिक भूकम्प' की संज्ञा दी गयी क्योंकि कांग्रेस पहली बार चुनाव हारी थी। उसे प्राप्त वोटों के प्रतिशत व सीटी की संख्या में कमी आयी थी।",
-    "17. 1967 के चुनावों से राज्यों में गठबंधन की परिघटना सामने आयी। गैर कांग्रेसी पार्टियों ने एक जुट होकर SVD (संयुक्त विधायक दल) बनाया। पंजाब में बनी SVD की सरकार को “Popular United Front कहा गया।",
-    "18. दल बदल - जब कोई जन प्रतिनिधि किसी खास दल के चुनाव चिह्न पर चुनाव जीत जाये व चुनाव जीतने के बाद उस दल को छोड़कर दूसरे दल में शामिल हो जाये तो इसे दल-बदल कहते हैं।",
-    "19. 1967 के चुनावों के बाद काग्रेस के एक विधायक (हरियाणा) गयालाल ने एक पखवाड़े में तीन बार पार्टी बदली, उनके ही नाम पर 'आयाराम-गयाराम' का जुमला बना। यह जुमला दल बदल की अवधारणा से संबंधित हैं।",
-    "20. कांग्रेस के भीतर प्रभावशाली व ताकतवर नेताओं के समूह को अनौपचारिक तौर पर सिंडिकेट कहा जाता था। इस समूह के"
+    "10. The factional rivalry between the Syndicate and Indira Gandhi came into the open in 1969 during the presidential election. Strategically, Indira Gandhi's candidate defeated the Syndicate's candidate (V.V. Giri defeated Neelam Sanjiva Reddy), which split the Congress into two parties: Congress (O), i.e., Organisation or 'Old Congress', led by the Syndicate, and Congress (R), i.e., Requisitionists or 'New Congress', led by Indira Gandhi.",
+    "11. To everyone, the real organisational strength appeared to be with the Congress (O). Meanwhile, the SSP, PSP, Bharatiya Jana Sangh, Swatantra Party, and Bharatiya Kranti Dal formed a Grand Alliance against Indira Gandhi, whose sole programme and slogan was 'Indira Hatao'.",
+    "12. In contrast, Indira Gandhi put forward a positive programme before the people and gave it a concrete shape through her famous slogan 'Garibi Hatao'. Through the 'Garibi Hatao' slogan, she sought to build a support base among the disadvantaged sections, especially landless farmers, Dalits and Adivasis, minorities, women, and unemployed youth. With this, she aimed to generate a nationwide political support base for the 1971 elections.",
+    "13. Indira Gandhi did not revive the old Congress party; rather, she rebuilt it on new lines, giving space to social groups such as the poor, women, Dalits, Adivasis, and minorities. Thus, Indira Gandhi restored the Congress system, but by changing the very nature of the Congress system itself.",
+    "14. Following the end of the 1965 war, the Tashkent Agreement was signed between India and Pakistan in 1966 at Tashkent in the Soviet Union (now the capital of Uzbekistan). The Tashkent Agreement was signed by Lal Bahadur Shastri on behalf of India and Muhammad Ayub Khan on behalf of Pakistan.",
+    "15. Parties that were different from one another in their programmes and ideologies came together and formed an anti-Congress front with electoral seat-sharing adjustments. The socialist leader Ram Manohar Lohia gave this strategy the name of 'non-Congressism'.",
+    "16. The electoral verdict was described as a 'political earthquake' because the Congress suffered setbacks for the first time, with a decline in both its vote share and number of seats.",
+    "17. The 1967 elections brought the phenomenon of coalitions to the forefront in the states. Non-Congress parties came together to form the SVD (Samyukta Vidhayak Dal). The SVD government formed in Punjab was called the 'Popular United Front'.",
+    "18. Defection: When an elected representative wins an election on the symbol of a particular party and then leaves that party after winning to join another party, it is called defection.",
+    "19. After the 1967 elections, Gaya Lal, a Congress MLA from Haryana, changed his party thrice within a fortnight; the famous expression 'Aaya Ram, Gaya Ram' originated from his name. This expression is associated with the concept of defection.",
+    "20. The group of powerful and influential leaders within the Congress was informally known as the Syndicate. The leaders of this group"
    ]
   },
   {
    "type": "text",
-   "text": "नेताओं का पार्टी के संगठन पर नियंत्रण था।"
+   "text": "had control over the party organisation."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "21. देसी रियासतों का विलय भारतीय संघ में करने से पहले सरकार ने रियासतों के तत्कालीन शासक परिवार की निश्चित मात्रा में निजी संपदा रखने का अधिकार दिया तथा सरकार की तरफ से कुछ विशेष भत्ते देने का भी आवश्वासन दिया। यह दोनों"
+    "21. Before the merger of the princely states into the Indian Union, the government assured the then ruling families that they would be allowed to retain a certain amount of private property and would also be given certain special allowances from the government. Both of these"
    ]
   },
   {
    "type": "text",
-   "text": "(निजी संपदा व भत्ते) इस बात को आधार मान कर तय की जायेगी कि उस रियासत का विस्तार, राजस्व व क्षमता कितनी है। इस व्यवस्था को प्रिवी पर्स कहा गया)"
+   "text": "(private property and allowances) were determined on the basis of the extent, revenue, and potential of the merging state. This arrangement was called the Privy Purse."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "22. इंदिरा गांधी ने 1967 के चुनावों की खोई जमीन प्राप्त करने के लिये दस वितरण, भूमि सुधार आदि शामिल थे।",
-    "23. 1971 के चुनावों में गैर-साम्यवादी तथा गैर-कांग्रेसी विपक्षी पार्टियों ने चुनावी गठबंधन 'ग्रैंड अलायंस' बनाया।",
-    "24. चुनाव परिणाम",
-    "1. कांग्रेस 'आर' व सी.पी. आई - 375 सीट",
-    "2. गठबंधन - 352 काग्रेस R+23 कप्युनिस्ट पार्टी",
-    "3. कांग्रेस 'O' - 16 सीट",
-    "4. ग्रैंड अलायंस - 40 से भी कम सीट"
+    "22. To regain the ground lost in the 1967 elections, Indira Gandhi adopted the Ten-Point Programme, which included public distribution, land reforms, etc.",
+    "23. In the 1971 elections, non-communist and non-Congress opposition parties formed an electoral alliance called the 'Grand Alliance'.",
+    "24. Election Results",
+    "1. Congress (R) and CPI – 375 seats",
+    "2. Alliance – 352 Congress (R) + 23 Communist Party",
+    "3. Congress (O) – 16 seats",
+    "4. Grand Alliance – Less than 40 seats"
    ]
   },
   {
    "type": "heading",
-   "text": "चुनौतियाँ",
+   "text": "Challenges",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "1. राजनैतिक उत्तराधिकार की चुनौती",
+   "text": "1. Challenge of Political Succession",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "1964 के मई में जवाहरलाल नेहरू की मृत्यु के बाद लाल बहादुर शास्त्री 1966 तक देश के प्रधानमंत्री रहे। शास्त्री जी का 10 जनवरी 1966 को ताशकंद में निधन हो गया। शास्त्री जी की मृत्यु के बाद मोरारजी देसाई व इंदिरा गांधी के मध्य राजनैतिक"
+   "text": "Following the death of Jawaharlal Nehru in May 1964, Lal Bahadur Shastri served as the Prime Minister of the country until 1966. Shastri passed away in Tashkent on 10 January 1966. After Shastri's death, a struggle for political"
   },
   {
    "type": "text",
-   "text": "उत्तराधिकारी के लिये संघर्ष हुआ व इंदिरा गाँधी को प्रधानमंत्री बनाया गया। सिंडिकेट ने इंदिरा गाँधी को अनुभवहीन होने के बावजूद प्रधानमंत्री बनाने में समर्थन दिया, यह मान कर वे दिशा निर्देशन के लिये सिंडीकेट पर निर्भर रहेंगी। नेतृत्व के लिये प्रतिस्पर्धा के बावजूद पार्टी में सत्ता का हस्तांतरण बड़े शांतिपूर्ण ढंग से संपन्न हो गया।"
+   "text": "succession took place between Morarji Desai and Indira Gandhi, and Indira Gandhi was made Prime Minister. Despite her inexperience, the Syndicate supported Indira Gandhi for the post, believing she would depend on the Syndicate for guidance. Despite the competition for leadership, the transition of power within the party took place peacefully."
   },
   {
    "type": "heading",
-   "text": "2. चौथा आम चुनाव 1967",
+   "text": "2. Fourth General Elections, 1967",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "मानसून की असफलता, व्यापक सूखा, विदेशी मुद्रा भंडार में कमी, नियति में गिरावट तथा सैन्य खर्चे में बढ़ोतरी से देश में आर्थिक संकट की स्थिति। विपक्षी दलों ने जनता को लामबंद करना शुरू कर दिया ऐसी स्थिति में अनुभवहीन प्रधानमंत्री का चुनावों का सामना करना भी एक बड़ी चुनौती थी। चुनावों के नतीजों को राजनैतिक भूकम्प का संज्ञा दी गयी। कांग्रेस 9 राज्यों (उत्तर प्रदेश, मध्य प्रदेश, पंजाब, हरियाणा, बिहार, पं.बंगाल, उड़ीसा, मद्रास व केरल) में सरकार नहीं बना सकी। ये राज्य भारत के किसी एक भाग में स्थित नहीं थे।"
+   "text": "Failure of the monsoon, widespread drought, decline in foreign exchange reserves, drop in exports, and rise in military expenditure created an economic crisis in the country. Opposition parties began mobilising the people; in such a situation, facing elections under an inexperienced Prime Minister was a major challenge. The election results were termed a 'political earthquake'. The Congress could not form governments in 9 states (Uttar Pradesh, Madhya Pradesh, Punjab, Haryana, Bihar, West Bengal, Orissa, Madras, and Kerala). These states were not located in any single region of India."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. कांग्रेस का विभाजनः- सिंडीकेट व इंदिरा गांधी के मध्य बढ़ते मतभेद व राष्ट्रपति चुनाव (1969) में इंदिरा गांधी समर्थित उम्मीदवार वी.वी. गिरी की जीत व कांग्रेस के अधिकारिक उम्मीदवार एन.सजीव रेड्डी की हार से कांग्रेस को 1969 में कांग्रेस को विभाजन की चुनौती झेलनी पड़ी। कांग्रेस (आर्गनाइजेशन) व कांग्रेस (रिक्विजिनिस्ट) में विभाजित हो गयी।",
-    "4. 1971 के चुनावों में इंदिरा गांधी ने अपने जनाधार की खोयी हुयी जमीन को पुनः प्राप्त करते हुये, गरीबी हटाओ के नारे से कांग्रेस को एक बार पुनः स्थापित कर दिया।"
+    "3. Split in the Congress: Growing differences between the Syndicate and Indira Gandhi, followed by the victory of Indira Gandhi-backed candidate V.V. Giri and the defeat of the official Congress candidate N. Sanjiva Reddy in the 1969 presidential election, led to the split of the Congress in 1969. The party split into Congress (Organisation) and Congress (Requisitionists).",
+    "4. In the 1971 elections, Indira Gandhi regained her lost popular support base and restored the Congress party through the 'Garibi Hatao' slogan."
    ]
   },
   {
@@ -143,19 +143,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "कांग्रेस प्रणाली"
+     "label": "The Congress System"
     },
     {
      "icon": "ic_2",
-     "label": "चुनौतियाँ"
+     "label": "Challenges"
     },
     {
      "icon": "ic_3",
-     "label": "राजनैतिक उत्तराध"
+     "label": "Political Succession"
     },
     {
      "icon": "ic_4",
-     "label": "चौथा आम चुनाव 19"
+     "label": "Fourth General Elections, 1967"
     }
    ]
   }

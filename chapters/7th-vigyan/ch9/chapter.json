@@ -1,86 +1,86 @@
 {
- "title": "पाठ-9 मृदा",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-9 Soil",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "मृदा:- पृथ्वी की ऊपरी परत है जो पौधों की वृद्धि के लिए प्राकृतिक माध्यम प्रदान करता है। एक सेंटीमीटर मृदा को बनने में सैकड़ों वर्ष लग जाता है। तथा इसके बिना इस पृथ्वी पर जीवन का अस्तित्व असंभव है। मृदा का निर्माण चट्टानों से प्राप्त खनिजों और जैव पदार्थ तथा भूमि पर पाए जाने वाले खनिजों से होता है।",
-    "मृदा की परत:- ह्यूमस, जल मृतिका, बालू, बजरी आदि।",
-    "ह्यूमस:- मृदा में उपस्थित सड़े-गले जैव पदार्थ ह्ूमस कहलाते हैं।",
-    "अपक्षय:- पवन, जल और हिम की क्रिया से चट्टानों के टूटने पर मृदा का निर्माण होता है। यह प्रक्रम अपक्षय कहलाता है।",
-    "मृदा परिच्छेदिका:- किसी स्थान की मृदा परिच्छेदिका वहाँ की मृदा की विभिन्‍न परतों का परिच्छेद होती है।",
-    "संस्तर-स्थितियाँ:- प्रत्येक परत स्पर्श, रंग, गहराई और रासायनिक संघटन में भिन्न है, जिसे संस्तर- स्थितियाँ कहते है।",
-    "शीर्षमृदा:- सबसे ऊपर वाली संस्तर-स्थिति सामान्यतः गहरे रंग की होती है, क्योंकि यह ह्यूमस और खनिजों से समृद्ध होती है।",
-    "शीर्षमृदा कृमियों, कृन्तकों, छछूंदर, अनेक जीवों को आवास प्रदान करती है। छोटे पादपों की जड़े पूरी तरह से शीर्षमृदा में ही रहती हैं।",
-    "मध्यपरत:- शीर्षमृदा से नीचे की परत में ह्यूमस कम होती है, लेकिन खनिज अधिक होते हैं। यह परत"
+    "Soil: It is the upper layer of the Earth which provides a natural medium for the growth of plants. It takes hundreds of years to form one centimetre of soil, and without it, life on Earth is impossible. Soil is formed from minerals obtained from rocks, organic matter, and minerals found on the land.",
+    "Layers of Soil: Humus, water, clay, sand, gravel, etc.",
+    "Humus: The rotting dead organic matter present in the soil is called humus.",
+    "Weathering: Soil is formed by the breaking down of rocks by the action of wind, water and ice. This process is called weathering.",
+    "Soil Profile: The soil profile of a place is a section through different layers of the soil there.",
+    "Horizons: Each layer differs in feel, colour, depth and chemical composition, which are called horizons.",
+    "Topsoil: The uppermost horizon is generally dark in colour as it is rich in humus and minerals.",
+    "Topsoil provides shelter for many organisms such as worms, rodents, moles, etc. The roots of small plants are embedded entirely in the topsoil.",
+    "Middle Layer: The layer below the topsoil has a lesser amount of humus but more of minerals. This layer is"
    ]
   },
   {
    "type": "def",
-   "term": "सामान्यतः",
-   "text": "अधिक कठोर और अधिक संहत होती है।",
+   "term": "Generally",
+   "text": "harder and more compact.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-9 मृदा",
+   "caption": "Chapter-9 Soil",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "आधार शैल:- जो दरारों और विदरोंयुक्त शैलों के छोटे ढेलों की बनी होती है। इसे फावड़े से खोदना कठिन होता है।",
-    "मृदा:- शैलों कणों और द्यूमस का मिश्रण मृदा कहलाता है। बैक्टीरिया, पादप मूल, और केंचुए आदि जीव भी मृदा के महत्वपूर्ण अंग होते है।",
-    "बलुई मृदा:- मृदा में बड़े कणों के अनुपात अधिक होता है, तो वह बलुई मृदा कहलाती है।",
-    "मृण्मय मृदा:- मृदा में बारीक (सूक्ष्म) कणों का अनुपात अधिक होता है, तो मृण्मय मृदा कहलाती है।",
-    "दुमती मृदा:- मृदा के बड़े और छोटे कणों की मात्रा लगभग समान होती है, तो यह दुमती मृदा कहलाती है।",
-    "मृत्तिका मृदा:– मृदा के कण बहुत छोटे होने के कारण परस्पर जुड़े रहते हैं।",
-    "गाद:- गाद मृदा कणों के मिश्रण होती है।",
-    "चिकनी मिंट्टी:- मृत्तिका मिट्टी का उपयोग बर्तनों, खिलौनों और मूर्तियों को बनाने के लिए किया जाता है।"
+    "Bedrock: Which is made of small lumps of rocks with cracks and crevices. It is difficult to dig with a spade.",
+    "Soil: The mixture of rock particles and humus is called soil. Living organisms like bacteria, plant roots, and earthworms are also important parts of soil.",
+    "Sandy Soil: If soil contains greater proportion of big particles, it is called sandy soil.",
+    "Clayey Soil: If the proportion of fine particles is relatively higher, it is called clayey soil.",
+    "Loamy Soil: If the amount of large and fine particles in soil is about the same, it is called loamy soil.",
+    "Clay Soil: Because the soil particles are very small, they remain joined together.",
+    "Silt: Silt is a mixture of soil particles.",
+    "Clay: Clayey soil is used to make pots, toys and statues."
    ]
   },
   {
    "type": "heading",
-   "text": "• मृदा के गुण",
+   "text": "• Properties of Soil",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "मिट्टी में पानी अवशोषित हो जाता है।",
-    "मृदा में से जल वाष्पित होकर ऊपर उठता है।",
-    "मृदा में जल अंत: अंतःस्त्रवण दर की गणना"
+    "Water is absorbed into the soil.",
+    "Water evaporates from the soil and rises upwards.",
+    "Calculation of percolation rate of water in soil"
    ]
   },
   {
    "type": "text",
-   "text": "जल की मात्रा (ml)"
+   "text": "Amount of water (mL)"
   },
   {
    "type": "def",
-   "term": "अंत",
-   "text": "अंतःस्त्रवण ( ml/min)=———",
+   "term": "Percolation",
+   "text": "Percolation rate (mL/min) = ———",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "अंत",
-   "text": "अंतःस्त्रवण (Min)",
+   "term": "Percolation",
+   "text": "Percolation time (min)",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "पवन, वर्षा, ताप, प्रकाश, और आर्द्रता द्वारा प्रभावित होता है। जलवायु कारक भी, जो मृदा परिच्छेदिका और मृदा की संरचना को परिवर्तन लाते हैं। मृदा के घटक किसी क्षेत्र विशेष में उगने वाली वनस्पति तथा फ़्सलो की किस्म का निर्धारण करते हैं।",
-    "मृदा और फसलें:- मृतिका (चिकनी मिट्टी ) और दुमट मृदा गेंहूँ, चना, और धान को उगाने के लिए उपयुक्त है। कपास को बलुई दुमट मिट्टी में उगाया जाता है। जल की निकासी आसानी से हो जाती और पर्याप्त परिमाण में वायु को धारण करती हैं।"
+    "Soil is affected by wind, rainfall, temperature, light, and humidity. These are also climatic factors which bring changes in the soil profile and soil structure. The components of soil determine the type of vegetation and crops that grow in a particular region.",
+    "Soil and Crops: Clayey and loamy soils are suitable for growing wheat, gram, and paddy. Cotton is grown in sandy-loam soil, where water drains easily and holds plenty of air."
    ]
   },
   {
@@ -89,19 +89,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• मृदा के गुण"
+     "label": "• Properties of Soil"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

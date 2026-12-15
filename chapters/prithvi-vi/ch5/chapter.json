@@ -1,98 +1,98 @@
 {
- "title": "पाठ-5 पृथ्वी के प्रमुख परिमंडल",
+ "title": "Chapter-5 Major Domains of the Earth",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "पृथ्वी के प्रमुख परिमंडल :-",
-   "text": "पृथ्वी एकमात्र ऐसा ग्रह है जहाँ जीवन है। यहाँ मानव जीवन के लिए आवश्यक तत्त्व – भूमि , जल ,तथा हवा पृथ्वी पर मौजूद हैं।",
+   "term": "Major Domains of the Earth :-",
+   "text": "The Earth is the only planet which has life. The life-sustaining elements of land, water and air are present on the Earth.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पृथ्वी की सतह ऐसी है जिसमें तीन महत्वपूर्ण घटक है 1.भूमंडल 2.वायुमंडल 3.जलमंडल"
+   "text": "The surface of the Earth is a complex zone in which three main components meet, overlap and interact: 1. Lithosphere 2. Atmosphere 3. Hydrosphere"
   },
   {
    "type": "def",
-   "term": "भूमंडल :-",
-   "text": "पृथ्वी का ठोस भाग जिस पर हम रहते उसे भूमंडल कहा जाता है। यह भूपर्पटी की चट्टानों तथा मिट्टी की पतली परतों का बना होता है जिसमें जीवों के लिए पोषक तत्त्व पाए जाते हैं।",
+   "term": "Lithosphere :-",
+   "text": "The solid portion of the Earth on which we live is called the Lithosphere. It comprises the rocks of the Earth's crust and the thin layers of soil that contain nutrient elements which sustain organisms.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "पृथ्वी की सतह को दो मुख्य भागों में बाँटा जा सकता है।"
+   "text": "There are two main divisions of the Earth's surface."
   },
   {
    "type": "text",
-   "text": "बड़े स्थलीय भूभागों को महाद्वीप तथा बड़े जलाशयों को महासागरीय बेसिन के नाम से जाना जाता है।"
+   "text": "The large landmasses are known as the continents and the huge water bodies are called the ocean basins."
   },
   {
    "type": "text",
-   "text": "विश्व के सभी महासागर आपस में एक दूसरे से जुड़े हुए है।"
+   "text": "All the oceans of the world are connected with one another."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. विश्व का सबसे ऊँचा शिखर माउंट एवरेस्ट समुद्र तल से 8,848 मीटर ऊँचा है। 2.विश्व का सबसे गहरा भाग प्रशांत महासागर का मेरियाना गर्त है , जिसकी गहराई 11,022 मीटर है।",
-    "2. न्यूजीलैंड के एडमंड हिलेरी तथा भारत के तेनजिंग नोर्गे शेरपा 29 मई , 1953 को पृथ्वी के सबसे ऊँचे शिखर माउंट एवरेस्ट पर चढ़ने वाले पहले व्यक्ति थे।",
-    "3. जापान की जुंको ताबेई विश्व की पहली महिला थी जिसने 16 मई 1975 को माउंट एवरेस्ट पर कदम रखा भारत की बचेंद्री पाल पहली महिला थी जिस ने 23 मई 1984 को माउंट एवरेस्ट पर अपना कदम रखा",
-    "1.महाद्वीप पृथ्वी – पर सात प्रमुख महाद्वीप है यह विश्व जल राशि के द्वारा एक दूसरे से अलग है यह महाद्वीप है :-"
+    "1. The highest mountain peak, Mount Everest, is 8,848 metres above the sea level. 2. The greatest depth of 11,022 metres is recorded at Mariana Trench in the Pacific Ocean.",
+    "2. Edmund Hillary (New Zealand) and Tenzing Norgay Sherpa (India) were the first men to climb the highest mountain peak Mount Everest on the planet Earth on 29th May, 1953.",
+    "3. Junko Tabei (Japan) was the first woman to reach the summit on 16th May, 1975. The first Indian woman to climb the highest peak on 23rd May, 1984 was Bachendri Pal.",
+    "1. Continents – There are seven major continents on the Earth. These are separated by large water bodies. These continents are :-"
    ]
   },
   {
    "type": "heading",
-   "text": "1.महाद्वीप :-",
+   "text": "1. Continents :-",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. एशिया विश्व का सबसे बड़ा महाद्वीप है यह पृथ्वी के कुल क्षेत्रफल के एक तिहाई भाग में फैला है यह उत्तरी गोलार्ध में स्थित है कर्क रेखा इस महाद्वीप से होकर गुजरती है एशिया के पश्चिम में यूराल पर्वत है जो यूरोप से अलग करता है यूरोप एशिया के संयुक्त भूभाग को यूरेशिया (यूरोप +एशिया) कहा जाता है",
-    "2. अफ्रीका एशिया के बाद विश्व का दूसरा सबसे बड़ा महाद्वीप है विषुवत रेखा इस महाद्वीप के लगभग मध्य भाग से होकर गुजरती है यही एक ऐसा महाद्वीप है जिससे होकर कर्क , विषुवत, मकर , तीनों रेखाएं गुजरती है सहारा का रेगिस्तान विश्व का सबसे बड़ा गर्म रेगिस्तान है जो कि अफ्रीका में स्थित है विश्व की सबसे लंबी नील नदी अफ्रीका से होकर गुजरती है",
-    "3. यूरोप यह महाद्वीप एशिया के पश्चिम में स्थित है आर्कटिक रेखा इससे होकर गुजरता है यह तीन तरफ से जल से घिरा हुआ है",
-    "4.उत्तर अमेरिका विश्व का तीसरा सबसे बड़ा महाद्वीप दक्षिण अमेरिका से एक संकरे स्थल से जुड़ा है जिसे पनामा स्थल संधि कहा जाता है यह महाद्वीप पूरी तरह से उत्तरी और पश्चिमी गोलार्ध में स्थित है",
-    "5. दक्षिण अमेरिका इसका अधिकांश भाग दक्षिणी गोलार्ध में स्थित है। विश्व की सबसे लंबी पर्वत श्रृंखला एंडीज पर्वत के दक्षिण की ओर फैली है। दक्षिण अमेरिका में विश्व की सबसे बड़ी नदी अमेजन बहती है।",
-    "6. ऑस्ट्रेलिया विश्व का सबसे छोटा महाद्वीप है , जो की पूरी तरह से दक्षिणी गोलार्ध में स्थित है। यह चारों तरफ से महासागरों तथा समुद्र से घिरा है। इसे द्विपीय महाद्वीप कहा जाता है।",
-    "7.अंटार्कटिका एक बहुत बड़ा महाद्वीप है जो कि दक्षिणी गोलार्ध में स्थित है। दक्षिण ध्रुव इस महाद्वीप के मध्य में स्थित है। यह हमेशा मोटी बर्फ के परतों से ढका रहता है। यहाँ किसी भी प्रकार का स्थायी मानव निवास नहीं है।"
+    "1. Asia is the largest continent. It covers about one-third of the total land area of the Earth. The continent lies in the Eastern Hemisphere. The Tropic of Cancer passes through this continent. Asia is separated from Europe by the Ural Mountains on the west. The combined landmass of Europe and Asia is called Eurasia (Europe + Asia).",
+    "2. Africa is the second largest continent after Asia. The Equator runs almost through the middle of the continent. It is the only continent through which the Tropic of Cancer, the Equator and the Tropic of Capricorn pass. The Sahara Desert, the world's largest hot desert, is located in Africa. The world's longest river, the Nile, flows through Africa.",
+    "3. Europe lies to the west of Asia. The Arctic Circle passes through it. It is bound by water bodies on three sides.",
+    "4. North America is the third largest continent of the world. It is linked to South America by a very narrow strip of land called the Isthmus of Panama. The continent lies completely in the Northern and Western Hemisphere.",
+    "5. South America lies mostly in the Southern Hemisphere. The Andes, world's longest mountain range, runs through its length from north to south. South America has the world's largest river, the Amazon.",
+    "6. Australia is the smallest continent that lies entirely in the Southern Hemisphere. It is surrounded on all sides by the oceans and seas. It is called an island continent.",
+    "7. Antarctica, completely in the Southern Hemisphere, is a huge continent. The South Pole lies almost at the centre of this continent. It is permanently covered with thick ice sheets. There are no permanent human settlements."
    ]
   },
   {
    "type": "text",
-   "text": "बहुत से देशों के शोध केंद्र यहाँ स्थित हैं। भारत के भी शोध संस्थान यहाँ है। उनके नाम हैं मैत्री तथा दक्षिण गंगोत्री"
+   "text": "Many countries have research stations in Antarctica. India also has research stations there. These are named as Maitri and Dakshin Gangotri."
   },
   {
    "type": "text",
-   "text": "जलमंडल पृथ्वी को नीला ग्रह कहा जाता है पृथ्वी का 71% भाग जल 29% भाग स्थलहै। जल मंडल में जल के सभी रूप उपस्थित है। इसमें महासागर एवं नदियाँ ,झीलें , हिमनदियाँ , भूमिगत जल तथा वायुमंडल की जलवाष्प सभी सम्मिलित है।"
+   "text": "Hydrosphere: The Earth is called the blue planet. More than 71 per cent of the Earth is covered with water and 29 per cent is with land. Hydrosphere consists of water in all its forms. As running water in oceans and rivers and in lakes, ice in glaciers, underground water and the water vapour in atmosphere, all comprise the hydrosphere."
   },
   {
    "type": "text",
-   "text": "महासागरों में 97% भाग पर खारा जल पाया जाता है। यह इतना अधिक खारा होता है की मानव के उपयोग में नहीं आ सकता। शेष जल का बहुत बड़ा भाग बर्फ की परतों एवं हिमनदियों तथा भूमि का जल के रूप में पाया जाता है"
+   "text": "More than 97% of the Earth's water is found in the oceans and is too salty for human use. A large proportion of the rest of the water is in the form of icesheets and glaciers or under the ground."
   },
   {
    "type": "text",
-   "text": "महासागर जलमंडल के मुख्य भाग हैं। यह आपस में एक दूसरे से जुड़े हुए हैं। महासागरीय जल हमेशा गतिशील रहता है।"
+   "text": "Oceans are the major part of hydrosphere. They are all interconnected. The ocean waters are always moving."
   },
   {
    "type": "text",
-   "text": "महासागरीय जल की तीन प्रमुख गतियाँ हैं :- 1. तरंगें 2. ज्वार-भाटा 3. महासागरीय धाराएँ"
+   "text": "The three chief movements of ocean waters are :- 1. Waves 2. Tides 3. Ocean currents"
   },
   {
    "type": "heading",
-   "text": "2. महासागर :-",
+   "text": "2. Oceans :-",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. प्रशांत महासागर सबसे बड़ा महासागर है। यह पृथ्वी के एक- तिहाई भाग पर फैला है। पृथ्वी का सबसे गहरा भाग मेरियाना गर्त प्रशांत महासागर में स्थित है। एशिया , ऑस्ट्रेलिया ,उत्तर दक्षिण अमेरिका इसके चारों ओर स्थित है।",
-    "2. अटलांटिक महासागर विश्व का दूसरा सबसे बड़ा महासागर है। अंग्रेजी भाषा के S अक्षर के आकार का है। इसके पश्चिमी किनारे पर उत्तर एवं दक्षिण अमेरिका है तथा पूर्वी किनारे पर यूरोप एवं अफ्रीका अटलांटिक महासागर के तट रेखा दंतुरित तट रेखा प्राकृतिक पोताश्रयों एवं पत्तनों के लिए आदर्श स्थिति है",
-    "3. हिंद महासागर ही एक ऐसा महासागर है जिसका नाम किसी देश के नाम पर , यानी भारत के नाम पर रखा गया है। यह महासागर लगभग त्रिभुजाकार है। इसके उत्तर में एशिया , पश्चिम में अफ्रीका तथा पूर्व में ऑस्ट्रेलिया स्थित हैं।",
-    "4 .दक्षिणी महासागर अंटार्कटिका महाद्वीप को चरों ओर से घेरता है। यह अंटार्कटिका महाद्वीप से उत्तर की ओर 60 डिग्री दक्षिणी अक्षांश तक फैला हुआ है।",
-    "5. आर्कटिक महासागर उत्तर ध्रुव वृत्त में स्थित है तथा यह उत्तर ध्रुव के चारों ओर फैला है। यह प्रशांत महासागर से छिछले जल वाले एक सँकरे भाग से जुड़ा हैजिसे बेरिंग जलसंधि के नाम से जाना जाता है।"
+    "1. The Pacific Ocean is the largest ocean. It is spread over one-third of the Earth. Mariana Trench, the deepest part of the Earth, lies in the Pacific Ocean. Asia, Australia, North and South Americas surround it.",
+    "2. The Atlantic Ocean is the second largest Ocean in the world. It is 'S' shaped. It is flanked by the North and South Americas on the western side, and Europe and Africa on the eastern side. The coastline of Atlantic Ocean is highly indented. This irregular and indented coastline provides ideal location for natural harbours and ports.",
+    "3. The Indian Ocean is the only ocean named after a country, that is, India. The shape of ocean is almost triangular. In the north, it is bound by Asia, in the west by Africa and in the east by Australia.",
+    "4. The Southern Ocean encircles the continent of Antarctica and extends northward to 60 degrees south latitude.",
+    "5. The Arctic Ocean is located within the Arctic Circle and surrounds the North Pole. It is connected with the Pacific Ocean by a narrow stretch of shallow water known as Bering Strait."
    ]
   },
   {
@@ -104,27 +104,27 @@
   },
   {
    "type": "heading",
-   "text": "3. वायुमंडल :-",
+   "text": "3. Atmosphere :-",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "वायुमंडल :-",
-   "text": "हमारी पृथ्वी ओर से गैस की एक परत से घिरी हुई है , जिसे वायुमंडल कहा जाता है। यह हमें वायु प्रदान करती है जिससे हम साँस लेते है। यह वायुमंडल सूर्य से आने हानिकारक किरणों से बचाता है।",
+   "term": "Atmosphere :-",
+   "text": "The Earth is surrounded by a layer of gas called the atmosphere. It provides us with the air we breathe and protects us from the harmful effects of sun's rays.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "वायुमंडल 16,00 किमी. की ऊँचाई तक फैला है। वायुमंडल को उसके घटकों , तापमान तथा अन्य के आधार पर पाँच परतों में बाँटा जाता है।",
-    "इन परतों को पृथ्वी की सतह से शुरू करते हुए क्षोभमंडल , समतापमंडल , मध्यमंडल , आयनमंडल , तथा बहिर्मंडल कहा जाता है।",
-    "वायुमंडल मुख्यतः आयतन के अनुसार नाइट्रोजन 78% , ऑक्सीजन 21% , कार्बन डाइऑक्साइड 0.03% , ऑर्गन 0.093% , अन्य सभी 0.04। ऑक्सीजन साँस लेने के लिए आवश्यक है , जबकि नाइट्रोजन प्राणियों की वृद्धि के लिए आवश्यक है।",
-    "ऊँचाई के साथ वायुमंडल के घनत्व में भिन्नता आती है। यह घनत्व समुद्री तल पर सबसे अधिक होता है तथा जैसे-जैसे हम ऊपर की ओर जाते हैं यह तेजी के साथ घटता जाता है।",
-    "आप जानते हैं कि पहाड़ों पर पर्वतारोहियों को हवा के घनत्व में कमी होने के कारण साँस लेने में कठिनाई होती है। ऊँचाई पर साँस लेने के लिए उन्हें अपने साथ ऑक्सीजन सिलिंडर लेकर जाना पड़ता है।",
-    "जैसे-जैसे ऊपर की ओर जाते हैं तापमान भी घटता जाता है।",
-    "वायुमंडल पृथ्वी पर दबाव डालता हैं।",
-    "वायु उच्च दाब से निम्न दाब की ओर बहती है।"
+    "The atmosphere extends up to a height of about 1,600 km. The atmosphere is divided into five layers based on composition, temperature and other properties.",
+    "These layers starting from Earth's surface are called the troposphere, the stratosphere, the mesosphere, the thermosphere and the exosphere.",
+    "The atmosphere is composed mainly of nitrogen and oxygen, which make up about 99 per cent of clean, dry air: Nitrogen 78%, Oxygen 21%, Carbon dioxide 0.03%, Argon 0.093%, and all other gases 0.04%. Oxygen is the breath of life while nitrogen helps in the growth of living organisms.",
+    "The density of the atmosphere varies with height. It is maximum at the sea level and decreases rapidly as we go up.",
+    "You know, the climbers experience problems in breathing due to this decrease in the density of air. They have to carry with them oxygen cylinders to be able to breathe at high altitudes.",
+    "The temperature also decreases as we go upwards.",
+    "The atmosphere exerts pressure on the Earth.",
+    "Air moves from high pressure to low pressure."
    ]
   },
   {
@@ -136,22 +136,22 @@
   },
   {
    "type": "heading",
-   "text": "4.जीव मंडल :-",
+   "text": "4. Biosphere :-",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "जीव मंडल :-",
-   "text": "मंडल :- स्थल , जल तथा हवा के बिच का एक सीमित भाग है। यह वह भाग है जहाँ जीवन मौजूद है।",
+   "term": "Biosphere :-",
+   "text": "Biosphere :- It is the narrow zone of contact between the land, water and air. It is in this zone that life exists.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जीवमंडल के प्राणियों को मुख्यतः दो भागों 1.जंतु-जगत और 2. पादप-जगत में विभक्त किया जा सकता है।"
+   "text": "The organisms in the biosphere may broadly be divided into two groups: 1. The animal kingdom and 2. The plant kingdom."
   },
   {
    "type": "text",
-   "text": "पृथ्वी के ये तीनों परिमंडल आपस में पारस्परिक क्रिया करते है तथा एक दूसरे को किसी न किसी रूप में प्रभावित करते है।"
+   "text": "The three domains of the Earth interact with each other and affect each other in some way or the other."
   },
   {
    "type": "icons",
@@ -159,19 +159,19 @@
    "items": [
     {
      "icon": "lithosphere",
-     "label": "भूमंडल"
+     "label": "Lithosphere"
     },
     {
      "icon": "hydrosphere",
-     "label": "जलमंडल"
+     "label": "Hydrosphere"
     },
     {
      "icon": "atmosphere_ic",
-     "label": "वायुमंडल"
+     "label": "Atmosphere"
     },
     {
      "icon": "biosphere_ic",
-     "label": "जीवमंडल"
+     "label": "Biosphere"
     }
    ]
   }

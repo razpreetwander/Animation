@@ -1,102 +1,102 @@
 {
- "title": "पाठ 6. किसान और काश्तकार",
- "subtitle": "BHARAT AUR SAMKALIN VISHVA I · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 6. Peasants and Farmers",
+ "subtitle": "INDIA AND THE CONTEMPORARY WORLD I (HISTORY) · GRADE 9 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न: अमेरिका में आए गेंहूँ की खेती में उछाल और बाद में पर्यावरणीय संकट से हम क्या सबक ले सकते है?"
+   "text": "Question: What lessons can we draw from the boom in wheat cultivation and the subsequent ecological crisis in the USA?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 6. किसान और काश्तकार",
+   "caption": "Chapter 6. Peasants and Farmers",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: हमें पारिस्थितिक संतुलन का आदर करना चाहिए। हमें वनों को अंधाधुंध काटकर अधिकतम भूमि पर कृषि नहीं करनी चाहिए। सूखें एवं उचित तापमान के लिए हमें पर्यावरण की सूरक्षा करनी चाहिए।"
+   "text": "Answer: We should respect the ecological balance. We should not indiscriminately clear forests to cultivate maximum land. We must protect the environment to prevent drought and maintain proper temperatures."
   },
   {
    "type": "text",
-   "text": "प्रश्न: इंग्लैन्ड में औद्योगिक क्रांति ने किस प्रकार कृषि को प्रभावित किया?"
+   "text": "Question: How did the Industrial Revolution in England affect agriculture?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इंग्लैन्ड में औद्योगिक क्रांति ने निम्न प्रकार से कृषि को प्रभावित किया।"
+   "text": "Answer: The Industrial Revolution in England affected agriculture in the following ways:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. औद्योगिक क्रांति ने कृषि के तकनिक को ही बदल दिया, नये कृषि उपकरणों का अविष्कार हुआ।",
-    "2. कृषि उत्पाद में बढोतरी हुई।",
-    "3. औद्योगिक क्रांति के विकास के साथ उद्योंगों पर अधारित कृषि को बढावा मिला।"
+    "1. The Industrial Revolution changed agricultural technology itself; new agricultural implements were invented.",
+    "2. Agricultural production increased.",
+    "3. With the growth of the Industrial Revolution, industry-based agriculture was promoted."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: इंग्लैण्ड के किसान थ्रेशिंग मशीनों का विरोध क्यों कर रहें थे?"
+   "text": "Question: Why were the peasants in England protesting against threshing machines?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इंग्लैण्ड के किसान थ्रेशिंग मशीनों का विरोध करने के निम्न कारण थे।"
+   "text": "Answer: The reasons why peasants in England protested against threshing machines were as follows:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. गरीब किसान समझते थे कि ये मशीनें उनकी जीविका को कम कर देंगी।",
-    "2. वे समझते थे कि बडे़ किसान और जमींदार बाडाबंदी आंदोलन को और बढ़ावा देंगें |",
-    "3. आम जनता कई हिस्सों में बंट गए इन्हें अपने रोजगार के लिए संघर्ष करना पड़ रहा था।"
+    "1. Poor peasants believed that these machines would reduce their livelihood.",
+    "2. They believed that big farmers and landlords would further promote the enclosure movement.",
+    "3. Common people were divided into many groups and had to struggle for employment."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: कैप्टन स्विंग कौन था?"
+   "text": "Question: Who was Captain Swing?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कैप्टन स्विंग एक काल्पनिक नाम था जो सर्वहारा वर्ग; थ्रेशिंग मशीनों के विरोधीयों द्व का प्रतिनिधित्व करता था। कैप्टन स्विंग के नाम से डरावने पत्र लिखें जाते थे जिसके द्वारा धनी या जमींदार लोगों को शथ्रेशिंग मशीनों के विरोध में धमकियाँ दी जाती थी।"
+   "text": "Answer: Captain Swing was a mythic name used by the working class who opposed threshing machines. Threatening letters were written in the name of Captain Swing, warning rich farmers and landlords against using threshing machines."
   },
   {
    "type": "text",
-   "text": "प्रश्न: किन कारणों से इंग्लैण्ड में कृषि उत्पादों की मॉग बढ गई?"
+   "text": "Question: What caused the demand for agricultural products to increase in England?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इंग्लैण्ड मैं कृषि उत्पादों की मॉग बढने के तीन कारण थे।"
+   "text": "Answer: There were three main reasons for the rising demand for agricultural products in England:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. बढ़ती जनसंख्या।",
-    "2. शहरीकरण।",
-    "3. फ्रांस से युद्ध।",
-    "4. औद्योगिक क्रांति"
+    "1. Growing population.",
+    "2. Urbanisation.",
+    "3. War with France.",
+    "4. Industrial Revolution."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: इंग्लैण्ड में बाडाबंदी क्यों आवश्यक हो गई? कोई दो कारण दीजिए।"
+   "text": "Question: Why did enclosures become necessary in England? Give any two reasons."
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. भूमि पर लंबी अवधि के निवेश के कारण।",
-    "2. धनी किसानों को अपने नियंत्रण की भूमि को विकसीत करने के लिए बाडाबंदी आवश्यक थी।"
+    "1. To make long-term investments on land.",
+    "2. Enclosures were necessary for rich farmers to expand and improve the land under their control."
    ]
   },
   {
@@ -105,138 +105,138 @@
   },
   {
    "type": "text",
-   "text": "उत्तर: इंग्लैण्ड में।"
+   "text": "Answer: In England."
   },
   {
    "type": "text",
-   "text": "प्रश्न: इंग्लैण्ड में हुए बाडाबंदी आंदोलन को बढावा देने वाले कारक क्या थें?"
+   "text": "Question: What were the factors that promoted the enclosure movement in England?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इंग्लैण्ड में हुए बाडाबंदी आंदोलन को बढावा देने वाले कारक निम्न थें।"
+   "text": "Answer: The factors that promoted the enclosure movement in England were as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. बढती जनसंख्या और अनाजों की बढती मॉग।",
-    "2. कृषि उत्पादों की उच्ची कीमते।",
-    "3. भूमि पर लंबी अवधि के निवेश करने के लिए।",
-    "4. धनी किसानों को अपने नियंत्रण की भूमि को विकसीत करने के लिए।"
+    "1. Growing population and increasing demand for foodgrains.",
+    "2. High prices of agricultural produce.",
+    "3. To make long-term investments on land.",
+    "4. For rich farmers to expand and improve the land under their control."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: इंग्लैण्ड में हुए बाडाबंदी आंदोलन से कया हानियोँ हुई?"
+   "text": "Question: What were the disadvantages of the enclosure movement in England?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इंग्लैण्ड में हुए बाडाबंदी आंदोलन से निम्न हानियाँ हुई।"
+   "text": "Answer: The disadvantages of the enclosure movement in England were as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. मुक्त भूमि समाप्त हो गई।",
-    "2. छोटे किसानों ने अपनी भूमि बडें किसानों को बेंच दी।",
-    "3. बडी संख्या में गरीब गॉव छोड गए।",
-    "4. इन्हें स्वयं रोजगार के लिए संघर्ष करना पडा।"
+    "1. Common land disappeared.",
+    "2. Small farmers sold their land to big farmers.",
+    "3. A large number of poor people left the villages.",
+    "4. They had to struggle for employment."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: अमेरिका में आए गेंहूँ की खेती में उछाल और बाद में किस प्रकार पर्यावरणीय संकट उत्पन्न हुए?"
+   "text": "Question: How did the boom in wheat cultivation in the USA lead to an ecological crisis later?"
   },
   {
    "type": "text",
-   "text": "उत्तर: ग्रेट प्लेन में गैंहूँ की खेती के विस्तार पे कई समस्याएँ उत्पन्न हुए।"
+   "text": "Answer: The expansion of wheat cultivation in the Great Plains created several problems:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. 1930 के दशक में घूल भरी आँधी ने दक्षिणी मैदानों का अपरदन कर दिया।",
-    "2. काले बर्फिले तूफान अक्सर चलने लगे।",
-    "3. जैसे ही धूल भरी आँधी चलती थी लोग अंधे हो जाते थे और जानवर दम घुटकर मर जाते थे।"
+    "1. In the 1930s, terrifying dust storms eroded the southern plains.",
+    "2. Black blizzards began blowing frequently.",
+    "3. Whenever dust storms blew, people were blinded and cattle suffocated to death."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: अंग्रेज अफीम की खेती के लिए भारतीय किसानों पर क्यों दबाव डाल रहे थे?"
+   "text": "Question: Why were the British forcing Indian farmers to grow opium?"
   },
   {
    "type": "text",
-   "text": "उत्तर: अंग्रेज अफीम की खेती के लिए भारतीय किसानों पर इसलिए दबाव डाल रहे थे क्योंकि अफीम के बजार का विस्तार चीन तक हो गया था। बंगाल पर अधिकार कर लेने के बाद अंग्रेजों ने अफीम की खेती करने का तो निश्चय ही कर लिया था।"
+   "text": "Answer: The British forced Indian farmers to grow opium because the market for opium had expanded up to China. After conquering Bengal, the British made a determined effort to produce opium."
   },
   {
    "type": "text",
-   "text": "प्रश्न: इच्छा न होते हुए भी अफीम की खेती करने के लिए मजबूर क्यों थें?"
+   "text": "Question: Why were farmers forced to grow opium despite being unwilling?"
   },
   {
    "type": "text",
-   "text": "उत्तर - इच्छा न होते हुए भी अफीम की खेती करने के लिए मजबूर इसलिए थें क्योंकि:-"
+   "text": "Answer: Farmers were forced to grow opium despite being unwilling because:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. गरीब किसानों के पास जीवीका कोई साधन का नहीं होना।",
-    "2. लगान और अपनी आवश्यकता पूरी करना।",
-    "3. गाँव के मूखिया द्वारा किसानों को अग्िम राशि का दिया जाना।",
-    "4. अग्रिम राशि लेकर किसान मुकर नहीं सकते थे।"
+    "1. Poor peasants had no other means of livelihood.",
+    "2. To pay rent and meet their basic needs.",
+    "3. Advances were given to peasants by village headmen.",
+    "4. Once peasants accepted the advance, they could not refuse to grow opium."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारतीय किसानों के अफीम की खेती के प्रति उदासीनता के कारणों का वर्णन कीजिए।"
+   "text": "Question: Describe the reasons for Indian farmers' reluctance towards opium cultivation."
   },
   {
    "type": "text",
-   "text": "उत्तर: भारतीय किसानों के अफीम की खेती के प्रति उदासीनता के कई कारण थे।"
+   "text": "Answer: There were several reasons for Indian farmers' reluctance towards opium cultivation:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. फसल अच्छी भूमी पर पैदा की जाती थी जो गाँव के समीप तथा उपजाऊ होती थी। इस भूमी में वे दाले पैदा करते थे अब वो अफीम पैदा करने लगे और दालें घटिया भूमी पर पैदा करने लगे जिससे उन्हे परेशानी होने लगी।",
-    "2. बहुत से किसानो के पास भूमी नहीं था, अच्छी भूमी के लिए उन्हें अधिक लगान देना पडता था।",
-    "3. अफीम की खेती एक कठिन प्रक्रिया है, इसमें अधिक परिश्रम की आवश्यकता पडती है। इससे किसान अन्य फसलों की खेती पर पूरा ध्यान नही दे पाते थें।",
-    "4. ब्रिटिश अफीम उत्पाद को बहुत कम मूल्य देती थी, जिससे केसानो को घाटा होता था।"
+    "1. Opium had to be grown on the best land, fields that lay near villages and were well manured. On this land peasants normally grew pulses; now they had to grow opium there and shift pulses to inferior land, which caused them hardship.",
+    "2. Many cultivators owned no land; to cultivate, they had to pay high rents for good land.",
+    "3. Opium cultivation was a difficult process requiring great care and labour. Because of this, peasants could not pay full attention to other crops.",
+    "4. The British paid a very low price for opium produce, which caused losses to farmers."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: अमेरिका में फसल काटने वाली मशीनों के तीन हानियों बताइए।"
+   "text": "Question: State three disadvantages of harvesting machines in the USA."
   },
   {
    "type": "text",
-   "text": "उत्तर: हानियाँ:"
+   "text": "Answer: Disadvantages:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. अमेरिका मे गरीब किसानो को इन मशीनो से दुःख पहुँचा जिन्होने उधार लेकर मशीने खरीदी थी। वे कर्ज नहीं चुका पाए।",
-    "2. नई मशीन और तकनीक के कारण हाथ से काम करने वाले मजदूरो मे बेरोजगारी बढ़ गई।",
-    "3. सैकड़ो किसानो ने भूमि छोड़ दी और नौकरी की तलाश मे निकल पड़े।"
+    "1. In the USA, poor farmers suffered because of these machines when they bought them on credit. They could not repay their debts.",
+    "2. Due to new machines and technology, unemployment increased among manual labourers.",
+    "3. Hundreds of farmers abandoned their land and set out in search of jobs."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: अमेरिका में फसल काटने वाली मशीनों के तीन लाभ बताइए।"
+   "text": "Question: State three advantages of harvesting machines in the USA."
   },
   {
    "type": "text",
-   "text": "उत्तर: लाभ:-"
+   "text": "Answer: Advantages:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. मेंहूँ उत्पादन में वृहद विस्तार हो गया।",
-    "2. फसल पकने के कुछ ही समय बाद फसल काट ली जाती थी।",
-    "3. यह मशीन एक दिन में 16 श्रमिको के बराबर फसल काटता सकता था।",
-    "4. इस मशीनों के कारण समय और श्रम की बहुत बचत होती थी।"
+    "1. There was a massive expansion in wheat production.",
+    "2. Crops could be harvested soon after ripening.",
+    "3. This machine could harvest as much crop in one day as 16 workers.",
+    "4. These machines saved a great deal of time and labour."
    ]
   },
   {
@@ -245,19 +245,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     }
    ]
   }

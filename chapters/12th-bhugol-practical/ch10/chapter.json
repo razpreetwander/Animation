@@ -1,43 +1,43 @@
 {
- "title": "पाठ – 10 परिवहन और संचार",
+ "title": "Chapter 10 – Transport and Communication",
  "subtitle": "PRACTICAL GEOGRAPHY II · GRADE 12 · NCERT · CHAPTER 10 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "परिचयः- परिवहन वह व्यवस्था है, जिसमें यंत्रों तथा संगठनों द्वारा मनुष्य और माल-भार को एक स्थान से दूसरे स्थान पर पहुँचाया जाता है। परिवहन के विकास से गतिशीलता बढ़ती है, परिवहन तंत्र में चार तत्व शामिल है - उद्गम, गतंव्य, मार्ग और वाहक। उद्गम वह बिन्दु है जहां से यातायात शुरू होता है, गतंव्य वह बिन्दु है जहां यह समाप्त होता है, मार्ग वह तल है, जिस पर आवागमन होता है तथा वाहक वह साधन जो यात्रियों और सामान को ढोता है।"
+   "text": "Introduction: Transport is a system in which humans and goods are moved from one place to another through machinery and organisations. The development of transport increases mobility. A transport system comprises four elements — origin, destination, route, and carrier. Origin is the point where traffic begins, destination is the point where it ends, route is the surface along which movement takes place, and carrier is the means that carries passengers and goods."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 10 परिवहन और संचार",
+   "caption": "Chapter 10 – Transport and Communication",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र पाठ एक नज़र में परिवहन वह व्यवस्था हैं जिसमें यन्त्रों तथा संगठनों द्वारा मनुष्य और मालभार को एक स्थान से दूसरे स्थान पर पहुँचाया जाता है। संचार वह व्यवस्था है जिसमें विचारों, संदेशों तथा दर्शन का विनिमय विभिन्न माध्यमों द्वारा एक स्थान से दूसरे स्थान तक करते हैं।"
+   "text": "Concept Map | Chapter at a Glance: Transport is a system in which humans and goods are moved from one place to another through machinery and organisations. Communication is a system in which thoughts, messages, and ideas are exchanged from one place to another through various media."
   },
   {
    "type": "text",
-   "text": "परिवहन तन्त्र भारत में सामाजिक, आर्थिक य राजनीतिक एकता को मज़बूत करता हैं | सड़कों को मुख्यतया राष्ट्रीय महामार्गों, राज्य महामार्गों जिला व ग्रामीण सड़कों में बाँटा जा सकता है | सीमांत सड़कें एवं अंतर्राष्ट्रीय महामार्ग अन्य महत्त्वपूर्ण सड़कें हैं। भारतीय राष्ट्रीय महामार्ग प्राधिकरण (एन.एच.ए.आई.) को राष्ट्रीय महामार्गों के विकास, रख-रखाव तथा प्रचालन की जिम्मेदारी सौंपी गई हैं।"
+   "text": "The transport system strengthens social, economic, and political unity in India. Roads can be broadly divided into National Highways, State Highways, District Roads, and Rural Roads. Border roads and international highways are other important roads. The National Highways Authority of India (NHAI) has been entrusted with the responsibility of development, maintenance, and operation of National Highways."
   },
   {
    "type": "text",
-   "text": "वायु परिवहन का प्रबंधन दो निगमों-एयर इंडिया तथा इन्डियन एयरलाइन द्वारा किया जाता है | इंटरनेट सर्वाधिक प्रभावी व आधुनिक वैयक्तिक संचार प्रणाली है। भारत में प्रति वर्ष सड़कों द्वारा लगभग 85% यात्री तथा 70% भार यातायात का पविहन किया जाता हैं। भारत में आधुनिक सड़कों के लिए पहला गंभीर प्रयास 1943 में नागपुर योजना बना कर किया गया परन्तु रज़वाड़ों व ब्रिटिश भारत के बीच समन्वय के अभाव में यह सफल नहीं हो सकी।"
+   "text": "Air transport is managed by two corporations — Air India and Indian Airlines. The Internet is the most effective and modern personal communication system. In India, about 85% of passenger traffic and 70% of freight traffic is transported by roads every year. The first serious attempt for modern roads in India was made in 1943 by formulating the Nagpur Plan, but it could not succeed due to a lack of coordination between the princely states and British India."
   },
   {
    "type": "text",
-   "text": "भारतीय राष्ट्रीय महामार्ग प्राधिकरण (NHAI) का प्रचलन 1995 में हुआ यह भूतल परिवहन मंत्रालय के अधीन एक स्वयत्तशासी निकाय है। मई 1960 में सीमा सिद्धक संगठन को सामरिक दृष्टि से महत्वपूर्ण सड़कों के सुधार के लिए स्थापित किया गया। भारतीय रेल की स्थापना 1853 में हुई | मुंबई से थाणे के बीच 34 कि.मी. लम्बी रेल लाइन निर्मित की गई | मेट्रो रेल ने कलकत्ता और दिल्ली नगरों में नगरीय परिवहन व्यवस्था में क्रान्ति ला दी है | सी.एन.जी."
+   "text": "The National Highways Authority of India (NHAI) was operationalised in 1995; it is an autonomous body under the Ministry of Surface Transport. In May 1960, the Border Roads Organisation was established for the improvement of strategically important roads. Indian Railways was established in 1853. A 34 km long railway line was constructed between Mumbai and Thane. Metro rail has revolutionised the urban transport system in the cities of Kolkata and Delhi. CNG"
   },
   {
    "type": "text",
-   "text": "चालित वाहनों तथा मेट्रो रेल के प्रचालन ने नगरों में प्रदुषण को नियंत्रित करने की दिशा में महत्वपूर्ण भूमिका निभाई है | जल परिवहन सबसे सस्ते, ईंधन दक्ष तथा पारिस्थितिकी अनुकूल परिवहन प्रणाली है | देश में राष्ट्रीय जल मार्गों के विकास, अनुरक्षण तथा नियमन हेतू 1986 में अतः स्थलीय जलमार्ग प्राधिकरण स्थापित किया गया | भारत में भर के अनुसार लगभग 95% तथा मूल्य के अनुसार 70% विदेशी व्यापार महासागरीय मार्गों द्वारा होता है | भारत में 1936 में आल इण्डिया रेडियो तथा 1957 में आकाशवाणी की श्तापना की गई |"
+   "text": "powered vehicles and the operation of metro rail have played an important role in controlling pollution in cities. Water transport is the cheapest, most fuel-efficient, and eco-friendly transport system. The Inland Waterways Authority was established in 1986 for the development, maintenance, and regulation of national waterways in the country. In India, about 95% of foreign trade by weight and 70% by value takes place through ocean routes. In India, All India Radio was established in 1936 and Akashvani in 1957."
   },
   {
    "type": "icons",
@@ -45,19 +45,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

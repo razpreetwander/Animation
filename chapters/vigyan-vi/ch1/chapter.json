@@ -1,6 +1,6 @@
 {
- "title": "1. भोजन : यह कहाँ से आता है",
- "subtitle": "खाद्य संघटक और स्रोत",
+ "title": "1. Food: Where Does It Come From?",
+ "subtitle": "Food Ingredients and Sources",
  "hero": "art/hero.svg",
  "blocks": [
   {
@@ -8,8 +8,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "संघटक :",
-     "text": "भोजन बनाने के लिए हमें कई चीजों की आवश्यकता होती है | जैसे- कच्ची सब्जियाँ, नमक, मसाला, तेल और पानी आदि | इन्हें ही संघटक कहते हैं |",
+     "term": "Ingredients:",
+     "text": "To prepare food, we need several items, such as raw vegetables, salt, spices, oil, and water, etc. These are called ingredients.",
      "color": "red"
     },
     {
@@ -18,23 +18,23 @@
      "items": [
       {
        "icon": "vegetables",
-       "label": "कच्ची सब्जियाँ"
+       "label": "Raw vegetables"
       },
       {
        "icon": "salt",
-       "label": "नमक"
+       "label": "Salt"
       },
       {
        "icon": "spice",
-       "label": "मसाला"
+       "label": "Spices"
       },
       {
        "icon": "oil",
-       "label": "तेल"
+       "label": "Oil"
       },
       {
        "icon": "water",
-       "label": "पानी"
+       "label": "Water"
       }
      ]
     }
@@ -42,21 +42,21 @@
   },
   {
    "type": "def",
-   "term": "खाद्य पदार्थों के स्रोत :",
-   "text": "जिन-जिन चीजों से हम अपना भोजन प्राप्त करते हैं उन्हें ही खाद्य पदार्थों का स्रोत कहते है |",
+   "term": "Sources of food items:",
+   "text": "The things from which we obtain our food are called sources of food items.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "हम खाद्य पदार्थ दो स्रोतों से प्राप्त करते हैं |"
+   "text": "We obtain food items from two sources."
   },
   {
    "type": "group",
    "blocks": [
     {
      "type": "def",
-     "term": "(i) पौधों से प्राप्त खाद्य पदार्थ :",
-     "text": "गेंहूँ, दाल, चावल, मक्का, सब्जी और वनस्पति तेल इत्यादि |",
+     "term": "(i) Food items obtained from plants:",
+     "text": "Wheat, pulses, rice, maize, vegetables, and vegetable oil, etc.",
      "color": "green"
     },
     {
@@ -65,27 +65,27 @@
      "items": [
       {
        "icon": "wheat",
-       "label": "गेंहूँ"
+       "label": "Wheat"
       },
       {
        "icon": "dal",
-       "label": "दाल"
+       "label": "Pulses"
       },
       {
        "icon": "rice",
-       "label": "चावल"
+       "label": "Rice"
       },
       {
        "icon": "maize",
-       "label": "मक्का"
+       "label": "Maize"
       },
       {
        "icon": "vegetables",
-       "label": "सब्जी"
+       "label": "Vegetables"
       },
       {
        "icon": "vegoil",
-       "label": "वनस्पति तेल"
+       "label": "Vegetable oil"
       }
      ]
     }
@@ -96,8 +96,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "(ii) जन्तुओ से प्राप्त खाद्य पदार्थ :",
-     "text": "उदाहरण - अंडा, मांस, दूध, दही, मछली और पनीर इत्यादि |",
+     "term": "(ii) Food items obtained from animals:",
+     "text": "Examples - Egg, meat, milk, curd, fish, and cottage cheese, etc.",
      "color": "orange"
     },
     {
@@ -106,27 +106,27 @@
      "items": [
       {
        "icon": "egg",
-       "label": "अंडा"
+       "label": "Egg"
       },
       {
        "icon": "meat",
-       "label": "मांस"
+       "label": "Meat"
       },
       {
        "icon": "milk",
-       "label": "दूध"
+       "label": "Milk"
       },
       {
        "icon": "curd",
-       "label": "दही"
+       "label": "Curd"
       },
       {
        "icon": "fish",
-       "label": "मछली"
+       "label": "Fish"
       },
       {
        "icon": "paneer",
-       "label": "पनीर"
+       "label": "Cottage cheese"
       }
      ]
     }
@@ -134,14 +134,14 @@
   },
   {
    "type": "def",
-   "term": "कच्ची सामग्री :",
-   "text": "खाद्य पदार्थों को बनाने के लिए जिन संघटकों का हम प्रयोग करते है, उन्हें कच्ची सामग्री कहते है | जैसे - नमक, दाल, सब्जी, पानी और मसाला इत्यादि |",
+   "term": "Raw materials:",
+   "text": "The ingredients that we use to prepare food items are called raw materials, such as salt, pulses, vegetables, water, and spices, etc.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "पौधों के खाने योग्य भाग :",
-   "text": "कुछ पौधों के दो या दो से अधिक भागों को खाया जाता है, इन्हें ही खाने योग्य भाग (edible part) कहा जाता है | जैसे - जड़, तना, फल, फुल, पत्ता इत्यादि ये सब खाने योग्य भाग होते हैं |",
+   "term": "Edible parts of plants:",
+   "text": "Two or more parts of some plants are eaten; these are called edible parts, such as root, stem, fruit, flower, leaf, etc. All these are edible parts.",
    "color": "green"
   },
   {
@@ -149,7 +149,7 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "पौधे के भाग :",
+     "text": "Parts of a plant:",
      "color": "green"
     },
     {
@@ -166,7 +166,7 @@
    "blocks": [
     {
      "type": "text",
-     "text": "जैसे-"
+     "text": "For example -"
     },
     {
      "type": "cards",
@@ -174,19 +174,19 @@
      "items": [
       {
        "svg": "art/potato.svg",
-       "text": "(i) आलु का तना खाया जाता है |"
+       "text": "(i) The stem of potato is eaten."
       },
       {
        "svg": "art/radish.svg",
-       "text": "(ii) मुली का जड़ और पत्ता दोनों खाया जाता है |"
+       "text": "(ii) Both the root and leaf of radish are eaten."
       },
       {
        "svg": "art/gourd.svg",
-       "text": "(iii) लौकी का फल खाया जाता है |"
+       "text": "(iii) The fruit of bottle gourd is eaten."
       },
       {
        "svg": "art/spinach.svg",
-       "text": "(iv) पालक का पत्ता खाया जाता है |"
+       "text": "(iv) The leaf of spinach is eaten."
       }
      ]
     }
@@ -194,8 +194,8 @@
   },
   {
    "type": "def",
-   "term": "अंकुरण :",
-   "text": "बीज से शिशु पौधे का उगना अंकुरण कहलाता है |",
+   "term": "Germination:",
+   "text": "The growth of a baby plant from a seed is called germination.",
    "color": "red"
   },
   {
@@ -203,7 +203,7 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "(i) मुंग का अंकुरण",
+     "text": "(i) Germination of green gram",
      "color": "green"
     },
     {
@@ -220,7 +220,7 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "(ii) चने का अंकुरण",
+     "text": "(ii) Germination of Bengal gram",
      "color": "orange"
     },
     {
@@ -237,8 +237,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "अंकुर (sprout) :",
-     "text": "अंकुरित बीजों से एक सफ़ेद रंग की धागे जैसी संरचना निकलती है जिसे अंकुर कहते हैं |",
+     "term": "Sprout:",
+     "text": "A white thread-like structure grows out from germinated seeds, which is called a sprout.",
      "color": "red"
     },
     {
@@ -255,8 +255,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "मकरंद (नेक्टर) :",
-     "text": "मधुमक्खियों द्वारा इक्कठा की गयी फूलों के मीठे रस को मकरंद (नेक्टर) कहते है जो बाद में शहद बन जाता है |",
+     "term": "Nectar:",
+     "text": "The sweet juice of flowers collected by honeybees is called nectar, which later turns into honey.",
      "color": "orange"
     },
     {
@@ -273,16 +273,16 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "मधुमक्खियाँ मकरंद (नेक्टर) का भण्डारण करती है क्योंकि :",
+     "text": "Honeybees store nectar because:",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "फुल और उनका मकरंद, वर्ष के केवल कुछ समय में ही उपलब्ध् होते हैं। अतः मधुमक्खियाँ इस मकरंद का भंडारण कर लेती हैं ताकि पूरे वर्ष इसका उपयोग किया जा सके।"
+     "text": "Flowers and their nectar are available only for a part of the year. Therefore, honeybees store this nectar so that it can be used throughout the year."
     },
     {
      "type": "text",
-     "text": "भंडारित शहद को मधुमक्खियाँ भोजन के रूप में प्रयोग करती हैं |"
+     "text": "Honeybees use the stored honey as food."
     }
    ]
   },
@@ -291,15 +291,15 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "खाद्य पदार्थों के ग्रहण करने के आधार पर जंतुओं के प्रकार:",
+     "text": "Types of animals based on the food they eat:",
      "color": "purple"
     },
     {
      "type": "list",
      "items": [
-      "1. शाकाहारी",
-      "2. मांसाहारी",
-      "3. सर्वाहारी"
+      "1. Herbivores",
+      "2. Carnivores",
+      "3. Omnivores"
      ],
      "color": "purple"
     }
@@ -310,8 +310,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "शाकाहारी :",
-     "text": "वे जंतु जो केवल पादप या पादप-उत्पाद खाते हैं वे शाकाहारी कहलाते हैं | जैसे - गाय, हिरण, भैस और खरगोस आदि |",
+     "term": "Herbivores:",
+     "text": "Animals that eat only plants or plant products are called herbivores, such as cow, deer, buffalo, and rabbit, etc.",
      "color": "green"
     },
     {
@@ -320,19 +320,19 @@
      "items": [
       {
        "icon": "cow",
-       "label": "गाय"
+       "label": "Cow"
       },
       {
        "icon": "deer",
-       "label": "हिरण"
+       "label": "Deer"
       },
       {
        "icon": "buffalo",
-       "label": "भैस"
+       "label": "Buffalo"
       },
       {
        "icon": "rabbit",
-       "label": "खरगोस"
+       "label": "Rabbit"
       }
      ]
     }
@@ -343,8 +343,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "मांसाहारी :",
-     "text": "वे जंतु जो केवल जंतु या जंतु-उत्पादों को ही खाते है उन्हें मांसाहारी कहते है | जैसे शेर, बाघ आदि |",
+     "term": "Carnivores:",
+     "text": "Animals that eat only animals or animal products are called carnivores, such as lion, tiger, etc.",
      "color": "red"
     },
     {
@@ -353,11 +353,11 @@
      "items": [
       {
        "icon": "lion",
-       "label": "शेर"
+       "label": "Lion"
       },
       {
        "icon": "tiger",
-       "label": "बाघ"
+       "label": "Tiger"
       }
      ]
     }
@@ -368,8 +368,8 @@
    "blocks": [
     {
      "type": "def",
-     "term": "सर्वाहारी :",
-     "text": "वे जंतु जो पादप और जंतु दोनों को खाते है वे सर्वाहारी कहलाते हैं | जैसे मनुष्य, कौवा आदि |",
+     "term": "Omnivores:",
+     "text": "Animals that eat both plants and animals are called omnivores, such as human beings, crow, etc.",
      "color": "purple"
     },
     {
@@ -378,11 +378,11 @@
      "items": [
       {
        "icon": "human",
-       "label": "मनुष्य"
+       "label": "Human beings"
       },
       {
        "icon": "crow",
-       "label": "कौवा"
+       "label": "Crow"
       }
      ]
     }

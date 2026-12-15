@@ -1,186 +1,186 @@
 {
- "title": "पाठ - 6 : विनिर्माण उद्योग",
- "subtitle": "SAMKALIN BHARAT II · GRADE 10 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 6 : Manufacturing Industries",
+ "subtitle": "CONTEMPORARY INDIA II (GEOGRAPHY) · GRADE 10 · NCERT · CHAPTER 6 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "सारांश",
+   "text": "Summary",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "1. विनिर्माण का महत्व",
+   "text": "1. Importance of Manufacturing",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 6 : विनिर्माण उद्योग",
+   "caption": "Chapter - 6 : Manufacturing Industries",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विनिर्माण उद्योग सामान्यतः विकास तथा आर्थिक विकास की रीढ़ समझे जाते है।"
+   "text": "Manufacturing sector is considered the backbone of development in general and economic development in particular."
   },
   {
    "type": "text",
-   "text": "कृषि के आधुनिकीकरण में सहायक कृषि में रोजगार की निर्भरता कम करता है। गरीबी तथा बेरोज़गारी उन्मूलन में सहायक क्षेत्रीय असमानताओं को कम करते हैं। वाणिज्य व्यापार को बढ़ावा। विकसित देश बनाने में सहायक"
+   "text": "Helps in modernising agriculture; reduces the heavy dependence of people on agricultural income; helps in eradication of unemployment and poverty; reduces regional disparities; expands trade and commerce; helps in making the country developed."
   },
   {
    "type": "heading",
-   "text": "2. लोहा तथा इस्पात उद्योग",
+   "text": "2. Iron and Steel Industry",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "एक आधारभूत उद्योग सभी भारी, हल्के, माध्यम उद्योग इनसे बनी मशीनरी पर निर्भर है। इस्पात के उत्पादन तथा खपत को प्रायः एक देश के विकास का पैमाना माना जाता है। इस उद्योग के लिए कच्चा माल लौह अयस्क कोकिंग कोल तथा चूना पत्थर का अनुपात 4:2:1 है। कठोर बनाने के लिए मैगनीज़ की आवश्यकता है। निर्मित माल को बाज़ार तक पहुँचाने के लिए सक्षम परिवहन की आवश्यकता है। सार्वजनिक क्षेत्र के सभी उपक्रम अपने इस्पात को स्टील अथोरिटी ऑफ़ इंडिया (SAIL) जबकि टिस्को TISCO टाटा स्टील के नाम से उत्पाद को बेचती है। लोहा इस्पात उद्योग का पूर्ण सामान्य का विकास नहीं कर पायें जिसके निम्नलिखित कारण है।"
+   "text": "It is the basic industry since all other industries – heavy, medium, and light – depend on it for their machinery. Production and consumption of steel is often regarded as the index of a country's development. For this industry, raw materials namely iron ore, coking coal, and limestone are required in the ratio of approximately 4:2:1. Manganese is required to harden the steel. An efficient transport network is needed for distributing finished goods to the markets. All public sector undertakings market their steel through Steel Authority of India Limited (SAIL), whereas TISCO sells its products under the name Tata Steel. India has not been able to perform to its full potential in the iron and steel industry largely due to the following reasons:"
   },
   {
    "type": "text",
-   "text": "उच्च लागत तथा कोकिंग कोयले की सिमित उपलब्धता कम श्रमिक उत्पादकता ऊर्जा की अनियमित आपूर्ति अविकसित अवसंरचना"
+   "text": "High costs and limited availability of coking coal; lower productivity of labour; irregular supply of energy; poor infrastructure."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. औद्योगिक प्रदूषण तथा पर्यावरण निम्नीकरण यद्यपि उद्योगों की हमारी अर्थ व्यवस्था के विकास में महत्वपूर्ण भूमिका है पर यह प्रदूषण को भी बढावा देते है।"
+    "3. Industrial Pollution and Environmental Degradation: Although industries contribute significantly to India's economic growth and development, they also increase pollution."
    ]
   },
   {
    "type": "def",
-   "term": "वायु प्रदूषण",
-   "text": "अधिक अनुपात में गैसों की उपस्थिति सल्फर डाइऑक्साइड तथा कार्बन मोनोऑक्साइड वायु प्रदूषण का कारण है। वायु में निलंबित कणनुमा पदार्थ, घूले, स्प्रे, कुहासा तथा धुआँ। वायु प्रदूषण मानव स्वास्थ्य पशुओं पौधों, इमारत तथा पूरे पर्यावरण पर दुष्प्रभाव डालती है।",
+   "term": "Air Pollution",
+   "text": "The presence of a high proportion of undesirable gases, such as sulphur dioxide and carbon monoxide, causes air pollution. Airborne particulate materials contain both solid and liquid particles like dust, sprays, mist, and smoke. Air pollution adversely affects human health, animals, plants, buildings, and the atmosphere as a whole.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "जल-प्रदूषण",
-   "text": "उद्योगों द्वारा कार्बनिक तथा अकार्बनिक अपशिष्ट पदार्थों के नदी में छोडने से जल प्रदूषण फैलता है। कुछ उद्योग है जो रंग अपमार्जक अम्ल, लवण तथा भारी धातुएँ, कृत्रिम रसायन आदि जल में वांछित करते है।",
+   "term": "Water Pollution",
+   "text": "Water pollution is caused by organic and inorganic industrial wastes and effluents discharged into rivers. The main culprits in this regard are industries that let out dyes, detergents, acids, salts, and heavy metals, synthetic chemicals, etc. into water bodies.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "तापीय प्रदूषण",
-   "text": "परमाणु ऊर्जा संयत्रों के अपशिष्ट व परमाणु शस्त्रा उत्पादक कारखानों से केंसर जन्मजात विकार तथा अकाल प्रसव जैसी बिमारियां होती है।",
+   "term": "Thermal Pollution",
+   "text": "Wastes from nuclear power plants, nuclear and weapon production facilities cause cancers, birth defects, and miscarriages.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "ध्वनि प्रदूषण",
-   "text": "ध्वनि प्रदूषण से खिन्नता तथा उत्तेजना ही नही बरन् श्रवण असक्षमता, हदयगति, रक्तचाप तथा अन्य कायिक व्यथाएँ भी बढती है।",
+   "term": "Noise Pollution",
+   "text": "Noise pollution not only results in irritation and anger, it can also cause hearing impairment, increased heart rate and blood pressure among other physiological effects.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "4. पर्यावरणीय निम्नीकरण की रोकथाम",
+   "text": "4. Control of Environmental Degradation",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "जल को दो या अधिक अवस्थाओं में पुनचक्रण द्वारा पुनः उपयोग।"
+   "text": "Reusing and recycling water in two or more successive stages."
   },
   {
    "type": "text",
-   "text": "पदार्थों को प्रवाछित करने से पहले उनका शोधन करें जिस के तीन चरण:-"
+   "text": "Treating hot water and effluents before releasing them in rivers and ponds in three phases:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) यांत्रिक साधनों द्वारा प्राथमिक शोधन"
+    "(i) Primary treatment by mechanical means"
    ]
   },
   {
    "type": "text",
-   "text": "()जैविक प्रक्रियाओं द्वारा द्वतियक शोधन"
+   "text": "(ii) Secondary treatment by biological process"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) जैविक, रसायनिक तथ भौतिक द्वारा तृतियक शोधन"
+    "(iii) Tertiary treatment by biological, chemical, and physical processes"
    ]
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित प्रश्नों के उत्तर दें",
+   "text": "Answer the following questions",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. देश के आर्थिक विकास में उद्योगों का कया योगदान है। विवेचना करें।",
-    "2. लोहा इस्पात उद्योग को आधारभूत उद्योग क्यों कहा जाता है?",
-    "3. लोहा इस्पात उद्योग में कौन सा कच्चा माल प्रयोग होता है?",
-    "4. पर्यावरणीय निम्नीकरण में औद्योगिक विकास किस प्रकार बढावा देता है अलोचनात्मक विवेचना करें।",
-    "5. पर्यावरण निम्नीकरण को कम करने के सुझाव दें।",
-    "6. कौन सी ऐजेंसी सार्वजनिक क्षेत्र में स्टील को बाज़ार उपलब्ध करती है।"
+    "1. What is the contribution of industries to the economic development of the country? Discuss.",
+    "2. Why is the iron and steel industry called a basic industry?",
+    "3. What raw materials are used in the iron and steel industry?",
+    "4. Critically discuss how industrial development contributes to environmental degradation.",
+    "5. Give suggestions to reduce environmental degradation.",
+    "6. Which agency markets steel for the public sector?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. देश के आर्थिक विकास में उद्योगों का योगदान निम्नलिखित है:--",
-    "१. उद्योग किसी देश के अर्थव्यवस्था और लोगों के जीवन में महत्वपूर्ण भूमिका अदा करते हैं।",
-    "२. उद्योगों द्वारा देश की एक बड़ी संख्या को काम करने के अवसर प्रदान होते हैं और उनकी जीविका चलती है।",
-    "३. को देवों के द्वारा लोगों के दैनिक जीवन में काम आने वाली वस्तुओं का निर्माण किया जाता है और उद्योग लोगों की दैनिक आवश्यकताओं को पूरा करते हैं।"
+    "1. The contribution of industries to the economic development of the country is as follows:",
+    "1. Industries play an important role in the economy of a country and the lives of its people.",
+    "2. Industries provide employment opportunities to a large number of people in the country and sustain their livelihood.",
+    "3. Industries manufacture goods used in people's daily lives and fulfil the everyday needs of the people."
    ]
   },
   {
    "type": "text",
-   "text": "[]. उद्योगों के द्वारा निर्मित वस्तुएं देश विदेश में भेज कर विदेशी मुद्रा कमाइ जा सकती हैं जिससे राष्ट्रीय धन मे वृद्धि होती है।"
+   "text": "4. By exporting goods manufactured by industries to foreign countries, foreign exchange can be earned, which increases national wealth."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "2. लोहा इस्पात उद्योग एक मूल या आधार बहुत उद्योग है इसके मुख्य कारण इस प्रकार हैं:--",
-    "१. लोहा और इस्पात उद्योग पर अनेक अन्य उद्योग निर्भर करते हैं जैसे चीनी उद्योग, सीमेंट उद्योग, कपड़ा आदि। बाकी सभी उद्योगों की मशीन है और कल पुर्ज लोहा और इस्पात उद्योग पर निर्भर करते हैं।",
-    "२. लोहा और इस्पात उद्योग पर देश की आर्थिक प्रगति निर्भर करती है।",
-    "३. लोहा और इस्पात उद्योग और इस पर निर्भर अनेक उद्योगों से हजारों लोगों को काम धन्धा मिलता है जिसके परिणाम स्वरूप उनका जीवन सुखमय और खुशहाल हो जाता है।",
-    "3. लौह अयस्क का प्रयोग लोहा इस्पात उद्योग में कच्चे माल के तौर पर किया जाता है।",
-    "4. पर्यावरणीय निम्नीकरण में उद्योग निम्नलिखित प्रकार से बढ़ावा देते हैं:--",
-    "१. हवा में धुआं और अन्य हानिकारक गैसे छोड़ना -- अपने लाभ को बढ़ाने के उद्देश्य से कारखाने दिन रात चलते रहते हैं और हवा में कूल फ्यूम धुएं और धुंध छोड़ते रहते हैं जिससे वायु में प्रदूषण बढ़ता है और पर्यावरण का क्षरण होता है।",
-    "२. पानी में एक बड़ी मात्रा में उद्योगों से निकला विषाक्त धातु युक्त कूड़ा करकट -- कारखाने हवा को ही नहीं वरण जेल को भी बुरी तरह से प्रदूषित कर देते हैं। वे दिन रात अनेक प्रकार के विषैले पदार्थ तथा धातु युक्त कूड़ा करकट पानी में मिलते रहते हैं। जब यह पानी नदी में जा मिलता है तो वह न केवल मछलियों में पक्षियों के लिए ही हानिकारक सिद्ध होता है वरन वह मनुष्य द्वारा पीने के योग्य भी नहीं रहता। पानी पीने का तो छोडो उसमें नहाने वाला भी अनेक बीमारियों का शिकार हो जाता है।",
-    "३. भूमि का क्षरण -- कारखानों से निकलने वाले विशाल द्रव्य पदार्थ और धातु युक्त कूड़ा कचरा भूमि और मिट्टी को भी प्रदूषित किये बिना नहीं छोड़ते हैं जब ऐसा विशाला पानी किसी भी स्थान पर बहुत समय तक खड़ा रहता है तो वहां करने लगता है और अपने साथ वह भूमि के शरण का भी एक बड़ा कारण सिद्ध होता है।"
+    "2. The iron and steel industry is a core or basic industry; the main reasons for this are as follows:",
+    "1. Many other industries depend on the iron and steel industry, such as the sugar industry, cement industry, textile industry, etc. The machines and parts of all other industries depend on the iron and steel industry.",
+    "2. The economic progress of the country depends on the iron and steel industry.",
+    "3. The iron and steel industry and the numerous industries dependent on it provide employment to thousands of people, as a result of which their lives become comfortable and prosperous.",
+    "3. Iron ore, coking coal, and limestone are used as raw materials in the iron and steel industry.",
+    "4. Industries contribute to environmental degradation in the following ways:",
+    "1. Releasing smoke and other harmful gases into the air: With the aim of increasing their profits, factories operate day and night and release dense fumes, smoke, and smog into the air, which increases air pollution and degrades the environment.",
+    "2. Discharging a large amount of toxic metal-laden waste from industries into water: Factories badly pollute not only the air but also water. Day and night they mix various toxic substances and metal-laden wastes into water. When this water meets a river, it not only proves harmful to fish and birds, but also ceases to be fit for human drinking. Leave alone drinking the water, even a person bathing in it falls victim to many diseases.",
+    "3. Degradation of land: Toxic liquid substances and metal-laden garbage coming out of factories do not spare the land and soil from pollution either. When such toxic water stands at a place for a long time, it starts rotting and also proves to be a major cause of land degradation."
    ]
   },
   {
    "type": "text",
-   "text": "[. भूमिगत जल को भी प्रदूषित करना -- जब कारखानों का विषेैला जल एक स्थान पर खड़ा रहता है तो उसमें से कुछ भाग रही सरकार भूमि के अंदर चला जाता है इस प्रकार धरातल के नीचे का जल्दी प्रदूषित हो जाता है और जब उसे को द्वारा बाहर निकाला जाता है तो वह सभी के स्वास्थ्य पर बुरा प्रभाव डालता है।"
+   "text": "4. Polluting groundwater as well: When toxic water from factories stagnates in one place, some portion of it percolates into the ground. In this way, underground water also gets polluted, and when it is drawn out through wells, it adversely affects the health of everyone."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "5. पर्यावरणीय निम्नीकरण के रोकथाम के उपाय निम्न लिखित है:--",
-    "१. जल शक्ति का प्रयोग -- हमें कोयले लकड़ी यानी स्टिल से पैदा की गई बिजली जो हवा को प्रदूषित करती है के स्थान पर जल्द द्वारा पैदा की गई बिजली का प्रयोग करना चाहिए ऐसे में वातावरण में कम धुआं जाएगा जिससे ही वह काफी शुद्ध रहेगा।",
-    "२. तापीय बिजली पैदा करने में अच्छी प्रकार के कोयले का प्रयोग-- बहुत से वैज्ञानिकों का ऐसा सुझाव है कि यदि कोयले से तापीय बिजली पैदा ही करनी हो तो उत्तम श्रेणी के कोयले का प्रयोग करना चाहिए जो काम दूंगा छोड़े। ऐसे में वातावरण कम प्रदूषित होगा।",
-    "३. प्रदूषित जल को नदियों में छोड़ने से पहले जेल को उपचारित करना चाहिए-- यदि फैक्ट्रियों के जल को नदियों में फेंकना ही हो"
+    "5. Measures to prevent environmental degradation are as follows:",
+    "1. Use of hydroelectricity: Instead of electricity generated from coal, wood, etc., which pollutes the air, we should use electricity generated from water. In this way, less smoke will enter the atmosphere, keeping it considerably clean.",
+    "2. Use of good quality coal in generating thermal power: Many scientists suggest that if thermal power has to be generated from coal, superior quality coal should be used which emits less smoke. This will cause less pollution in the atmosphere.",
+    "3. Treating polluted water before releasing it into rivers: If factory water has to be discharged into rivers,"
    ]
   },
   {
    "type": "text",
-   "text": "तो पहले यदि उपचारित कर लिया जाए तो प्रदूषण को नियंत्रित किया जा सकता है।"
+   "text": "pollution can be controlled if it is treated beforehand."
   },
   {
    "type": "text",
-   "text": "[. प्रदूषित जल की पुनः चक्रीय प्रक्रिया -- अच्छा हो यदि फैक्ट्री से निकले प्रदूषित जल को ही इकट्ठा कर के रासायनिक प्रक्रिया द्वारा उसे साफ किया जाए और बार प्रयोग में लाया जाए। ऐसे में नदियों और आस पास की भूमि का प्रदर्शन काफी हद तक रुक जाएगा।"
+   "text": "4. Recycling of polluted water: It is better if polluted water coming out of factories is collected, purified through chemical processes, and reused repeatedly. This will stop the pollution of rivers and surrounding land to a great extent."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "५. ध्वनि प्रदूषण -- ध्वनि प्रदूषण भी काफी हानिकारक सिद्ध होता है इससे उत्तेजना ही नहीं वरुण निर्गत एमएम शरमन अक्षमता आदि व्यथाएं भी बढ़ती हैं।ध्वनी प्रदूषण को कम करने के लिए जेनरेटरों पर साइलेंसर लगाया जा सकता। ऐसी मशीनरी का भी प्रयोग किया जा सकता है जो कम ध्वनी करें इसके साथ कानों पर शोर नियंत्रण उपकरण भी पहने जा सकते हैं।",
-    "6. सेल नामक एजेंसी सार्वजनिक क्षेत्र में स्टील को बाजार में उपलब्ध कराती है।"
+    "5. Noise pollution: Noise pollution also proves very harmful. It not only causes irritation, but also increases heart rate, blood pressure, and hearing impairment, etc. To reduce noise pollution, silencers can be fitted on generators. Machinery that makes less noise can also be used, and noise-control devices can be worn on the ears.",
+    "6. An agency named SAIL markets steel for the public sector."
    ]
   },
   {
@@ -189,19 +189,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "सारांश"
+     "label": "Summary"
     },
     {
      "icon": "ic_2",
-     "label": "विनिर्माण का महत"
+     "label": "Importance of Manufacturing"
     },
     {
      "icon": "ic_3",
-     "label": "लोहा तथा इस्पात "
+     "label": "Iron and Steel Industry"
     },
     {
      "icon": "ic_4",
-     "label": "पर्यावरणीय निम्न"
+     "label": "Environmental Degradation"
     }
    ]
   }

@@ -1,69 +1,69 @@
 {
- "title": "पाठ-1 पर्यावरण",
- "subtitle": "HAMARA PARYAVARAN · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 1: Environment",
+ "subtitle": "OUR ENVIRONMENT (GEOGRAPHY) · GRADE 7 · NCERT · CHAPTER 1 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "हमारा पर्यावरण",
-   "text": "पर्यावरण हमारे जीवन का मूल आधार है।",
+   "term": "Our Environment",
+   "text": "Environment is our basic life support system.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "यह हमें साँस लेने के लिए, पीने के लिए जल, खाने के लिए भोजन एवं रहने के लिए भूमि प्रदान करता है।"
+   "text": "It provides the air we breathe, the water we drink, the food we eat, and the land where we live."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-1 पर्यावरण",
+   "caption": "Chapter 1: Environment",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "पर्यावरण के घटक",
-   "text": "प्राकृतिक 1.जल ( जलमंडल ) 2. वायु ( वायुमंडल ) 3. स्थल ( स्थलमंडल ) 4. सजीव ( जैवमंडल )",
+   "term": "Components of Environment",
+   "text": "Natural: 1. Water (Hydrosphere) 2. Air (Atmosphere) 3. Land (Lithosphere) 4. Living Things (Biosphere)",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "मानव",
-   "text": "एक व्यक्ति, परिवार, समुदाय, धर्म, शैक्षिक, आर्थिक, राजनैतिक स्थिति।",
+   "term": "Human",
+   "text": "Individual, family, community, religion, educational, economic, political situation.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "प्राकृतिक पर्यावरण",
-   "text": "भूमि, जल, वायु, पेड़ -पौधे एवं जीव-जंतु मिलकर प्राकृतिक पर्यावरण बनाते है।",
+   "term": "Natural Environment",
+   "text": "Land, water, air, plants, and animals comprise the natural environment.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. पृथ्वी ठोस पर्पटी या कठोर ऊपरी परत को स्थलमंडल कहते है। यह चट्टानों एवं खनिजों से बना होता है।",
-    "2. जल के क्षेत्र को जलमंडल कहते हैं। यह जल के विभिन्‍न जलाशयों से मिलकर बना होता है।",
-    "3. पृथ्वी के चारों ओर फैली वायु की पतली परत को वायुमंडल कहते है। पृथ्वी का गुरुत्वाकर्षण बल अपने चारों ओर के वायुमंडल को थामे रखता हैं।",
-    "4. पादप एवं जीव-जंतु मिलकर जैवमंडल या सजीव संसार का निर्माण करते हैं। जहाँ स्थल, जल, एवं वायु मिलकर जीवन को संभव बनाते हैं।"
+    "1. Lithosphere is the solid crust or the hard top layer of the Earth. It is made up of rocks and minerals.",
+    "2. The domain of water is referred to as hydrosphere. It comprises various sources of water and different types of water bodies.",
+    "3. The atmosphere is the thin layer of air that surrounds the Earth. The gravitational force of the Earth holds the atmosphere around it.",
+    "4. Plant and animal kingdom together make biosphere or the living world. It is a narrow zone of the Earth where land, water, and air interact with each other to support life."
    ]
   },
   {
    "type": "text",
-   "text": "5 जून को ‘ विश्व पर्यावरण दिवस ‘ मनाया जाता है।"
+   "text": "On 5 June every year, 'World Environment Day' is celebrated."
   },
   {
    "type": "heading",
-   "text": "पारितंत्र",
+   "text": "Ecosystem",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "पेड़-पौधे जिव जंतु एवं मानव अपने आस-पास के पर्यावरण पर आश्रित होते है प्रया: वे एक दूसरे पर भी आश्रति हैं जीवधरियो का आपसी एवं अपने आस-पास के पर्यावरण के बीच का संबंध ही परितंत्र का निर्माण करता है।"
+   "text": "Plants, animals, and human beings depend on their immediate surroundings. Often they are also interdependent on each other. This relation between the living organisms, as well as the relation between the organisms and their surroundings form an ecosystem."
   },
   {
    "type": "text",
-   "text": "वन, घासस्थल, रेगिस्तान, पर्वत, झील, नदी, महासागर परितंत्र के उदाहरण है।"
+   "text": "Forests, grasslands, deserts, mountains, lakes, rivers, and oceans are examples of ecosystems."
   },
   {
    "type": "icons",
@@ -71,19 +71,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पारितंत्र"
+     "label": "Ecosystem"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

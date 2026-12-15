@@ -1,563 +1,563 @@
 {
- "title": "पाठ 4. जलवायु",
- "subtitle": "SAMKALIN BHARAT I · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4. Climate",
+ "subtitle": "CONTEMPORARY INDIA I (GEOGRAPHY) · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिन्दु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "मौसम तथा जलवायु के तत्त्व जैसे - तापमान वायुमंडलीय दाब पवन आद्रता तथा वर्षण एक ही होते है | मानसून शब्द कि व्युत्पत्ति अरबी शब्द मौसम से हुई है जिसका शाब्दिक अर्थ है मौसम | मानसून का अर्थ एक वर्ष के दौरान वायु कि दिशा में ऋतु के अनुसार परिवर्तन है | भारत कि के जलवायु को मानसूनी जलवायु कहा जाता है | इस प्रकार कि जलवायु मुख्यतः दक्षिण तथा दक्षिण - पूर्व एशिया भारत पाई जाती है | किसी भी क्षेत्र कि जलवायु को नियत्रित करने वाले छ: प्रमुख कारक हैं - अक्षांश तुंगता ( ऊंचाई ) वायु दाब एवं पवन तंत्र समुंद्र से दुरी महासागरीय धाराएँ तथा उच्चावच लक्षण | महासागरीय धाराएँ (रमन न्द्र से तट कि ओर चलने वाली हवाओ के साथ तटीय क्षेत्रों कि जलवायु को प्रभावित करती है"
+   "text": "The elements of weather and climate, such as temperature, atmospheric pressure, wind, humidity and precipitation are the same. The word monsoon is derived from the Arabic word 'mausim' which literally means season. 'Monsoon' refers to the seasonal reversal in the wind direction during a year. The climate of India is described as the 'monsoon' type. In Asia, this type of climate is found mainly in the south and the southeast. There are six major controls of the climate of any place: latitude, altitude, pressure and wind system, distance from the sea, ocean currents and relief features. Ocean currents along with onshore winds affect the climate of the coastal areas."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 4. जलवायु",
+   "caption": "Chapter 4. Climate",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उदाहरण के लिए कोई भी तटीय क्षेत्र जहाँ गर्म या ठंडी जलधाराएँ बहती है और वायु कि दिशा समुंद्र से तट कि ओर हो तब वह तट गर्म या ठंडा हो जाएगा | देश का लगभग आधा भाग कर्क वृत के दक्षिण में स्थित है जो उष्ण कटिबन्धीय क्षेत्र है | कर्क वृत के उत्तर में स्थित शेष भाग उपोष्ण कटिबन्धीय हैं | भारत के उत्तर में हिमालय पर्वत है इसकी औसत ऊंचाई लगभग 6,000 मीटर है | भारत का तटीय क्षेत्र भी विशाल है जहाँ अधिकतम ऊँचाई लगभग 30 मीटर है | भारत में जलवायु तथा संबधित मौसम अवस्थाएँ निम्नलिखित है:- (i) वायु दाब एवं धरातलीय पवनें (ii) ऊपरी वायु परिसंचरण (iii) पश्चिमी चक्रवाती विक्षोभ एवं उष्ण कटिबन्धीय चक्रवात"
+   "text": "For example, any coastal area with warm or cold currents flowing past it will be warmed or cooled if the winds are onshore. Almost half of the country lies south of the Tropic of Cancer, which is a tropical area. The remaining area, north of the Tropic, lies in the sub-tropics. India has mountains to the north, which have an average height of about 6,000 metres. India also has a vast coastal area where the maximum elevation is about 30 metres. The climate and associated weather conditions in India are governed by the following atmospheric conditions: (i) Pressure and surface winds, (ii) Upper air circulation, and (iii) Western cyclonic disturbances and tropical cyclones."
   },
   {
    "type": "def",
-   "term": "कोरिआलिस बल",
-   "text": "पृथ्वी के घूर्णन के कारण उत्पन्न आभासी बल को रिआलिस बल कहते है इस बल के कारण पवनें उत्तरी गोलार्द्ध में दाहिनी ओर तथा दक्षिणी गोलार्द्ध में बाईं ओर विक्षेपित हो जाती है इसे फेरेल का नियम भी कहा जाता ह|",
+   "term": "Coriolis Force",
+   "text": "The apparent force caused by the earth's rotation is called the Coriolis force. Because of this force, winds are deflected towards the right in the northern hemisphere and towards the left in the southern hemisphere. This is also known as Ferrel's Law.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "जेट धारा",
-   "text": "ये एक संकरी पट्टी में क्षीभमंडल में अत्यधिक ऊँचाई 12,000 मीटर से अधिक वाली पश्चिमी हवाएं होती हैं इनकी गति गर्मी में 110 कि.मी.मी. प्रति घंटा एवं सर्दी में 184 कि.मी.मी. प्रति घंटा होती हैं | बहुत - सी अलग - अलग जेट धाराओं को पहचान गया है | उनमें सबसे स्थिर मध्य अक्षांशीय एवं उपोष्ण कटिबंधीय जेट धाराएं हैं | जेट धाराएँ लगभग 27o से 30o उत्तर अक्षांशों के बीच स्थित होती हैं इसलिए इन्हें उपोष्ण कटिबंधीय पश्चिमी जेट धाराएं कहा जाता है | पूर्वी जेट धारा जिसे उष्ण कटिबंधीय वी जेट धारा कहा जाता है गर्मी के महीनों में प्रायट्वीपीय भारत के ऊपर लगभग 14o उत्तरी अक्षांश में प्रवाहित होती है | दाब कि अवस्था में परिवर्तन का सबंध एलनीनो से है |",
+   "term": "Jet Stream",
+   "text": "These are a narrow belt of high altitude (above 12,000 m) westerly winds in the troposphere. Their speed varies from about 110 km/h in summer to about 184 km/h in winter. A number of separate jet streams have been identified. The most constant are the mid-latitude and the sub-tropical jet streams. Jet streams are located approximately over 27° to 30° north latitude, therefore, they are known as subtropical westerly jet streams. An easterly jet stream, called the sub-tropical easterly jet stream, blows over peninsular India, approximately over 14°N during the summer months. The change in pressure conditions is connected to El Nino.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "एलनीनो",
-   "text": "ठंडी पेरू जलधारा के स्थान पर अस्थायी तौर पर गर्म जलधारा के विकास को एलनीनो का नाम दिया गया है | एलनीनो स्पैनिश शब्द है जिसका अर्थ होता है बच्चा तथा जो कि बेबी क्राइस्ट को व्यक्त करता है, क्योंकि यह धारा क्रिसमस के समय बहना शुरू करती है | एलनीनो कि उपसिथति समुंद्र कि सतह के तापमान को बढ़ा देती है | मानसिराम विश्व में सबसे अधिक वर्षा वाला क्षेत्र है तथा स्टैलेकग्माईट एवं स्टैलेकटाइट गुफाओं के लिए परसिद्ध है |",
+   "term": "El Nino",
+   "text": "The temporary development of a warm ocean current in place of the cold Peruvian current is called El Nino. El Nino is a Spanish word meaning 'the child' and refers to the baby Christ, as this current starts flowing during Christmas. The presence of El Nino leads to an increase in sea-surface temperatures. Mawsynram is the wettest place on the earth and is also reputed for its stalagmite and stalactite caves.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. नीचे दिए गए चार विकल्पों में से सही उत्तर चुनें |"
+   "text": "Q1. Choose the correct answer from the four alternatives given below."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) नीचे दिए गए स्थानों में किस स्थान पर विश्व में सबसे अधिक वर्षा होती है?"
+    "(i) Which one of the following places receives the highest rainfall in the world?"
    ]
   },
   {
    "type": "text",
-   "text": "(क) सिलचर (ख) चेरापूंजी (ग) मासिनराम (घ) गुवाहाटी"
+   "text": "(a) Silchar (b) Cherrapunji (c) Mawsynram (d) Guwahati"
   },
   {
    "type": "text",
-   "text": "उत्तर: (ग) मासिनराम"
+   "text": "Answer: (c) Mawsynram"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) ग्रीष्मक्रतू में उत्तरी मैदानों में बहने वाली पवन को निम्नलिखित में से क्या कहा जाता है?"
+    "(ii) The wind blowing in the northern plains in summers is known as:"
    ]
   },
   {
    "type": "text",
-   "text": "(क) काल वैशाखी (ख) व्यापारिक पवनें (ग) लू (घ)..........(घ)इनमेंसेकोईन्हीं से कोई नहीं"
+   "text": "(a) Kaal Baisakhi (b) Trade Winds (c) Loo (d) None of these"
   },
   {
    "type": "text",
-   "text": "उत्तर: (ग) लू"
+   "text": "Answer: (c) Loo"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(iii) निम्नलिखित में से कौन-सा कारण भारत के उत्तर-पश्चिम भाग में शीतऋतू' में होने वाली वर्षा के लिए उत्तरदायी है ?"
+    "(iii) Which one of the following causes rainfall during winters in the north-western part of India?"
    ]
   },
   {
    "type": "text",
-   "text": "(क) चक्रवातीय अवदाब (ख) पश्चिमी विक्षोभ (ग) मानसून की वापसी (घ) (या दक्षिणपश्लिम मानसून"
+   "text": "(a) Cyclonic depression (b) Western disturbances (c) Retreating monsoon (d) Southwest monsoon"
   },
   {
    "type": "text",
-   "text": "उत्तर: (ख) पश्चिमी विक्षोभ"
+   "text": "Answer: (b) Western disturbances"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iv) भारत में मानसून का आगमन निम्नलिखित में से कब होता है?"
+    "(iv) When among the following does the monsoon arrive in India?"
    ]
   },
   {
    "type": "text",
-   "text": "(क) मई के प्रारंभ में (ख) जून के प्रारंभ में (ग) जुलाई के प्रारम (घ) अगस्त के प्रारंभ में (ख) जून के प्रारंभ में"
+   "text": "(a) Early May (b) Early June (c) Early July (d) Early August; Answer: (b) Early June"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(v) निम्नलिखित में से कौन-सी भारत में शीतऋतू की विशेषता है?"
+    "(v) Which one of the following characterises the cold weather season in India?"
    ]
   },
   {
    "type": "text",
-   "text": "(क) गर्म दिन एवं गर्म रातें (ख) गर्म दिन एवं ठंडी रातें (ग) ठंडा दिन एवं ठंडी रतें (घ) ठंडा (घ) ठंडा दिन एवं गर्म रातें एवं (घ) ठंडा दिन एवं गर्म रातें"
+   "text": "(a) Warm days and warm nights (b) Warm days and cold nights (c) Cold days and cold nights (d) Cold days and warm nights"
   },
   {
    "type": "text",
-   "text": "उत्तर: (ख) गर्म दिन एवं ठंडी रातें"
+   "text": "Answer: (b) Warm days and cold nights"
   },
   {
    "type": "text",
-   "text": "Q2. निम्न प्रश्नों के उत्तर संक्षेप में दीजिए।"
+   "text": "Q2. Answer the following questions briefly."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) भारत की जलवायु को प्रभावित करने वाले कौन-कौन से कारक हैं?"
+    "(i) What are the factors affecting the climate of India?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) अक्षांश",
-    "(2) ऊँचाई",
-    "(3) वायुदाब एंव पवन तंत्र",
-    "(4) समुद्र से दुरी",
-    "(5) महासागरीय धाराएँ",
-    "(6) उच्चावच लक्षण |",
-    "(ii) भारत में मानसूनी प्रकार की जलवायु क्यों है?"
+    "(1) Latitude",
+    "(2) Altitude",
+    "(3) Pressure and wind system",
+    "(4) Distance from the sea",
+    "(5) Ocean currents",
+    "(6) Relief features.",
+    "(ii) Why does India have a monsoon type of climate?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत में मानसूनी प्रकार की जलवायु के निम्नलिखित कारण हैं:"
+   "text": "Answer: India has a monsoon type of climate due to the following reasons:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) भारत की जलवायु मानसूनी पवनों से बहुत अधिक प्रभावित है | मानसून का प्रभाव उष्ण कटिबंधीय क्षेत्रों में लगभग 20०"
+    "(i) The climate of India is strongly influenced by monsoon winds. The influence of the monsoon in tropical areas is roughly between 20°"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर एवं 20० के बीच रहता है |"
+   "text": "North and 20° South."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) स्थल तथा जल के गर्म एवं ठंडे होने की विश्रेदी प्रक्रिया के कारण भारत के स्थल भाग पर निम्न दाब का क्षेत्र उत्पन्न होता है, जबकि इसके आस-पास के समुद्रों के ऊपर उच्च दाब का क्षेत्र बनता है। ीेिोिीिेीिेैीओीै",
-    "(iii) ग्रीष्स ऋतू के दिनों में अंतः उष्ण कटिबंधीय अभिसरण क्षेत्र की स्थिति गंगा के मैदान की ओर खिसक जाती है |",
-    "(iv) हिन्द महासागर में मेडागास्कर के पूर्व लगभग 20० दक्षिण अक्षांश के ऊपर उच्च दाब वाला क्षेत्र होता है | इस उच्च दाब वाले क्षेत्र की स्थिति एवं तीव्रता भारतीय मानसून को प्रभावित करती है |",
-    "(v) ग्रीष्म ऋतू में हिमालय के उत्तर-पश्चिमी जेट धाराओं का तथा भारतीय प्रायद्वीप के ऊपर उष्ण कटिबंधीय पूर्वी जेट धाराओं का प्रभाव होता है।",
-    "(vi) एलनीनो दक्षिणी दोलन की घटना सक्रीय रहती है |",
-    "(iii) भारत के किस भाग में दैनिक तापमान अधिक होता है एवं क्यों?"
+    "(ii) Due to the differential heating and cooling of land and water, a low-pressure area is created on the landmass of India, while high pressure is formed over the surrounding seas.",
+    "(iii) During summer, the position of the Inter-Tropical Convergence Zone shifts towards the Ganga plain.",
+    "(iv) There is a high-pressure area east of Madagascar, approximately at 20° south latitude over the Indian Ocean. The position and intensity of this high-pressure area affect the Indian monsoon.",
+    "(v) In summer, there is an influence of north-westerly jet streams of the Himalayas and tropical easterly jet streams over the Indian peninsula.",
+    "(vi) The phenomenon of El Nino Southern Oscillation remains active.",
+    "(iii) Which part of India experiences a high diurnal range of temperature and why?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत के पर्वतीय भाग, पठारी भाग तथा कुछ उतरी मैदानी भाग में दैनिक तापमान अधिक होता है | इसके निम्नलिखित"
+   "text": "Answer: The mountainous regions, plateau regions and some northern plain parts of India experience high daily temperatures. It has the following"
   },
   {
    "type": "heading",
-   "text": "कारण है",
+   "text": "reasons:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) इस भाग से कर्क वृत गुजरता है | देश का लगभग आधा भाग कर्क वृत के दक्षिण में स्थित है, जो उष्ण कटिबंधीय क्षेत्र है |",
-    "(ii) समुद्र से दुरी होने के कारण इस क्षेत्र का दैनिक तापमान दिन में काफी बढ़ जाता है जबकि रात में अपने न्यूनतम स्तर पर होता है | यहाँ दैनिक तापान्तर भी अधिक होता है |",
-    "(iii) कर्क वृत के उत्तर में स्थित शेष भाग उपोष्ण कटिबंधीय है | इस वृत के आस पास दिन में तापमान अधिक होता है |",
-    "(iv) किन पवनों के कारण मालाबार तट पर वर्षा होती है?"
+    "(i) The Tropic of Cancer passes through this region. Almost half of the country lies to the south of the Tropic of Cancer, which is a tropical region.",
+    "(ii) Due to distance from the sea, the daily temperature of this region rises considerably during the day while at night it drops to its minimum level. The diurnal range of temperature is also high here.",
+    "(iii) The remaining part located to the north of the Tropic of Cancer is sub-tropical. Around this tropic, the daytime temperature is high.",
+    "(iv) Which winds cause rainfall along the Malabar coast?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: मालाबार तट केरल के दक्षिणी तटीय तथा पूर्वी तटीय भाग है जहाँ दक्षिणी-पश्चिमी मानसूनी पवनों के कारण यहाँ भारी वर्षा होती है |"
+   "text": "Answer: The Malabar coast comprises the southern coastal and eastern coastal parts of Kerala, where heavy rainfall occurs due to the south-west monsoon winds."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(v) जेट धाराएँ क्या हैं तथा वे किस प्रकार भारत की जलवायु को प्रभावित करती हैं?"
+    "(v) What are jet streams and how do they affect the climate of India?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: जेट धाराएँ एक संकरी पट्टी में स्थित क्षीभमंडल में 12000 मी0 से अधिक ऊँचाई पर प्रवाहित पश्चिमी हवाएँ होती हैं | ये लगभग 27० से 30० उत्तर अक्षांशो के बीच स्थित होती है | इसलिए इन्हें उपोष्ण कटिबंधीय पश्चिमी जेट धाराएँ भी कहा जाता है |"
+   "text": "Answer: Jet streams are a narrow belt of westerly winds flowing in the troposphere at an altitude above 12000 m. They are located approximately between 27° and 30° north latitudes. Therefore, they are also called sub-tropical westerly jet streams."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) भारत में ये जेट धाराएँ ग्रीष्म ऋतू को छोड़कर पुरे वर्ष हिमालय के दक्षिण में प्रवाहित होती है |",
-    "(ii) इस पश्चिमी प्रवाह के कारण देश के उत्तर तथा पश्चिमी भाग में पश्चिमी चक्रवाती विक्षोभ आते है |",
-    "(iii) गर्मियों में, सूर्य की आभासी गति के साथ ही उपोष्ण कटिबंधीय पश्चिमी जेट धाराएँ हिमालय के उत्तर में चली जाती है |",
-    "(vi) मानसून को परिभाषित करें। मानसून में विराम से आप क्या समझते हैं?"
+    "(i) In India, these jet streams blow south of the Himalayas throughout the year except in summer.",
+    "(ii) Due to this westerly flow, western cyclonic disturbances occur in the northern and western parts of the country.",
+    "(iii) In summer, along with the apparent movement of the sun, the sub-tropical westerly jet streams move to the north of the Himalayas.",
+    "(vi) Define monsoon. What do you understand by 'break' in monsoon?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर: एक वर्ष के दौरान वायु की दिशा में ऋतू के अनुसार परिवर्तन को मानसून कहते है | मानसून में विराम एक परिघटना है जिसमें मानसूनी वषा एक समय में कुछ दिनों तक ही होती है | इनमें वर्षा रहित अंतराल भी होते है जब वर्षा में विराम आ जाता है | इसमें दो अवस्थाएँ [क होती है एक गर्त का अक्ष मैदान क्र ऊपर होता जब वर्षा होती है दूसरी जब वर्षा रुक जाती है | यह तब होता है जब अक्ष हिमालय के समीप चला जाता है तब मैदानों में समय तक शुष्क अवस्था रहती है | इसे ही मानसून में विराम कहते है |"
+   "text": "Answer: The seasonal change in the direction of wind during a year is called monsoon. A 'break' in the monsoon is a phenomenon in which monsoon rainfall takes place only for a few days at a time. It also has rainless intervals when there is a pause in rainfall. It has two phases: one when the axis of the trough lies over the plains and rainfall occurs, and the other when rainfall stops. This happens when the axis shifts closer to the Himalayas, causing dry spells over the plains for some time. This is called a 'break' in the monsoon."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(viii) मानसून को एक सूत्र में बाँधने वाला क्यों समझा जाता है?"
+    "(viii) Why is the monsoon considered a unifying bond?"
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) भारत का प्रत्येक भाग चाहे वो जम्मू-कश्मीर से तमिलनाडू हो या गुजरात से पूर्वोत्तर भारत हो सभी मानसून का बेसब्री से प्रतीक्षा करते है | यह उनके जान-जीवन से जुड़ा चीज है |",
-    "(ii) मानसून की प्रत्येक स्थितियां जैसे मानसून का समय से आना, समय से पहले चले जाना, लम्बे समय तक रहना, अचानक गायब हो जाना आदि यहाँ के लोगों के जान जीवन को प्रभावित करता है |",
-    "(iii) भारत में वर्षा के जल का वितरण और कृषि प्रक्रिया पूर्णत: मानसून पर निर्भर है यही कारण है कि मानसून को एक सूत्र में बाँधने वाला समझा जाता है |"
+    "(i) Every part of India, whether from Jammu and Kashmir to Tamil Nadu or from Gujarat to Northeast India, eagerly awaits the monsoon. It is something linked to their lives.",
+    "(ii) Every condition of the monsoon, such as timely arrival, early withdrawal, prolonged stay, sudden disappearance, etc., affects the lives of the people here.",
+    "(iii) The distribution of rainwater and the agricultural process in India depend entirely on the monsoon; this is why the monsoon is considered a unifying bond."
    ]
   },
   {
    "type": "text",
-   "text": "Q3. उत्तर-भारत-भारत में पूर्व से पश्चिम की ओर वर्षा की मात्रा क्यों घटती जाती है?"
+   "text": "Q3. Why does the amount of rainfall decrease from east to west in Northern India?"
   },
   {
    "type": "text",
-   "text": "उत्तर: उत्तर-भारत-भारत में पूर्व से पश्चिम की ओर वर्षा की मात्रा घटने का निन्‍्मलिखित कारण है |"
+   "text": "Answer: The reasons for the decrease in the amount of rainfall from east to west in Northern India are as follows:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) भारत में वर्षा का वितरण मुख्यत: देश के आकार द्वारा नियंत्रित होती है | यह पवनों के प्रवेश और मार्ग पर निर्भर करता है |",
-    "(ii) दक्षिणी-पश्चिमी मानसून बंगाल की खाड़ी से प्रवेश कर भारत उतरी पूर्वी भाग में अधिक वर्षा लाती है, यह अपने साथ अधिक मात्रा में जलवाष्प और नमी लाती है | आगे बढ़कर जब यह उत्तर-पश्चिम की ओर जाती है तो जलवाष्प और नमी की मात्रा घटती जाती है | जिससे इन क्षेत्रों में वर्षा कम होता है |"
+    "(i) The distribution of rainfall in India is mainly controlled by the shape of the country. It depends on the entry and path of the winds.",
+    "(ii) The south-west monsoon enters from the Bay of Bengal and brings heavy rainfall to the north-eastern part of India; it carries a large amount of water vapour and moisture with it. Moving further, when it proceeds towards the north-west, the amount of water vapour and moisture goes on decreasing, due to which rainfall is less in these areas."
    ]
   },
   {
    "type": "text",
-   "text": "Q4. कारण बताएँ |"
+   "text": "Q4. Give reasons."
   },
   {
    "type": "text",
-   "text": "Q2. (i) भारतीय उपमहाद्वीप में वायु की दिशा में मौसमी परिवर्तन क्यों होता है?"
+   "text": "Q2. (i) Why does seasonal reversal of wind direction take place over the Indian subcontinent?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारतीय उपमहाद्वीप में वायु की दिशा में मौसमी परिवर्तन के निम्नलिखित कारण है |"
+   "text": "Answer: The reasons for the seasonal reversal of wind direction over the Indian subcontinent are as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) विभिन्न मौसमों में वायु दाब और पवन तंत्र भिन्न होता है | शीत ऋतू में हिमालय के उत्तर में उच्च दाब होता है | इस क्षेत्र की ठंडी शुष्क हवाएँ दक्षिण में निम्न दाब वाले महासागरीय क्षेत्र के ऊपर बहती है |",
-    "(ii) ग्रीष्म ऋतू में, आंतरिक एशिया एवं उत्तर-पूर्वी भारत के ऊपर निम्न दाब का क्षेत्र उत्पन्न होता है जिसके कारण गर्मी दिनों में वायु की दिशा पूरी तरह से परिवर्तित हो जाती है |",
-    "(iii) वर्षा ऋतू में, दक्षिण में हिन्द महासागर के उच्च दाब वाले क्षेत्र से बहते हुए वायु भारतीय उपमहाद्वीप पर स्थित निम्न दाब की ओर बहने लगती है जिसे दक्षिणी पश्चिमी मानसूनी पवनें कहा जाता है | यही कारण है कि वायु की दिशा में मौसमी परिवर्तन होते रहते है |"
+    "(i) Air pressure and wind systems vary in different seasons. In winter, there is a high-pressure area to the north of the Himalayas. Cold dry winds from this region blow over the low-pressure oceanic area in the south.",
+    "(ii) In summer, a low-pressure area develops over interior Asia and north-eastern India, due to which the direction of winds completely reverses during summer.",
+    "(iii) In the rainy season, blowing from the high-pressure area over the Indian Ocean in the south, air starts flowing towards the low-pressure area situated over the Indian subcontinent, which are called south-west monsoon winds. This is why seasonal changes in wind direction keep occurring."
    ]
   },
   {
    "type": "heading",
-   "text": "Q2. (ii) भारत में अधिकतर वर्षा कुछ ही महीने होती है?",
+   "text": "Q2. (ii) Why does most of the rainfall in India occur in just a few months?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) भारत में वर्षा का प्रमुख कारण यहाँ बहने वाली मानसूनी पवनें होती हैं जो वर्ष के कुछ ही महीने जून से सितम्बर तक ही बहती है |",
-    "(ii) इन महीनों में भारत का स्थलीय भाग बहुत गर्म होता है और महासागरीय भाग कम गर्म होता है जिससे हिन्द महासागर के ऊपर उच्च दाब उत्पन्न होता है और वायु के इस उच्च दाब से इस उपमहाद्वीप के स्थल के निम्न दाब की ओर बहने के कारण यह अपने साथ बहुत अधिक मात्रा में जलवाष्प और नमी लाती है जो इन दिनों में वर्षा का प्रमुख कारण होती है |"
+    "(i) The main reason for rainfall in India is the monsoon winds blowing here, which blow only for a few months of the year from June to September.",
+    "(ii) During these months, the landmass of India becomes very hot while the oceanic part is less hot, creating high pressure over the Indian Ocean. As air moves from this high-pressure area towards the low-pressure landmass of this subcontinent, it brings with it a very large amount of water vapour and moisture, which is the main cause of rainfall during these days."
    ]
   },
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न: जलवायु किसे कहते है?"
+   "text": "Question: What is climate?"
   },
   {
    "type": "def",
-   "term": "उतर",
-   "text": "एक विशाल क्षेत्र मे लम्बें समय तक समयाविधि (30 वर्ष से अधिक ) में मौसम की अवस्थाओ का कुल योग ही जलवायु है |",
+   "term": "Answer",
+   "text": "Climate is the sum total of weather conditions over a large area for a long period of time (more than 30 years).",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "प्रश्न: मानसून किसे कहते है?"
+   "text": "Question: What is monsoon?"
   },
   {
    "type": "heading",
-   "text": "ोि",
+   "text": "Answer:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर-- मानसून का अर्थ है एक वर्ष के दोरान वायु कि दिशा में ऋतु के अनुसार परिवर्तन है |"
+   "text": "Answer: Monsoon means the seasonal reversal in the direction of wind during a year."
   },
   {
    "type": "text",
-   "text": "प्रश्न: मौसम और जलवायु के मुख्य अव्यय कौन-कौन से है?"
+   "text": "Question: What are the main elements of weather and climate?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- ये तत्व है:- 1. तापमान 2. वायुमंडलीय दाब 3. पवन 4. आर्द्रता 5. वृष्टि |"
+   "text": "Answer: These elements are: 1. Temperature 2. Atmospheric pressure 3. Wind 4. Humidity 5. Precipitation."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत कि जलवायु को मानसूनी जलवायु क्यों कहा जाता है?"
+   "text": "Question: Why is the climate of India called a monsoon climate?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- भारत कि जलवायु को मानसूनी जलवायु कहने के निम्नलिखित कारण है:-"
+   "text": "Answer: The reasons for calling the climate of India a monsoon climate are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. भारत 20⁰ उ और 20⁰ द के बिच उष्णकटिबंधीय क्षेत्र में स्थित है |",
-    "2. भारत का उतर कि ओर आधा भाग उपोषण क्षेत्र में पड़ता है | यहाँ उतर पूर्वी व्यापारिक पवने बहती है |",
-    "3. यहाँ दाब और सतही पवने उपरितन संचार पश्चिमी विक्षोभ और उष्ण कटिबंधीय चक्रवात की दशाएँ है |",
-    "4. यहाँ एल नीनो दक्षिणी दोलन की घटना सक्रिय रहती है |"
+    "1. India is situated in the tropical region between 20° N and 20° S.",
+    "2. The northern half of India lies in the sub-tropical region. North-east trade winds blow here.",
+    "3. Here there are conditions of pressure and surface winds, upper air circulation, western disturbances and tropical cyclones.",
+    "4. The phenomenon of El Nino Southern Oscillation remains active here."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के कौन से स्थान में विश्व की अधिकतम वर्षा होती है?"
+   "text": "Question: Which place in India receives the maximum rainfall in the world?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- असम राज्य के मसिंरम में |"
+   "text": "Answer: In Mawsynram of Assam state."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत की जलवायु को प्रभावित करने वाले कारक कौन-कौन से है?"
+   "text": "Question: What are the factors affecting the climate of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- भारत की जलवायु को प्रभावित करने वाले कारक निम्नलिखित है:-"
+   "text": "Answer: The factors affecting the climate of India are as follows:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) अक्षांश",
-    "(2) ऊँचाई",
-    "(3) वायुदाब एंव पवन तंत्र",
-    "(4) समुद्र से दुरी",
-    "(5) महासागरीय धाराएँ",
-    "(6) उचचावल लखण"
+    "(1) Latitude",
+    "(2) Altitude",
+    "(3) Pressure and wind system",
+    "(4) Distance from the sea",
+    "(5) Ocean currents",
+    "(6) Relief features"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत में जलवायु संबंधित मौसमी अवस्थाएँ किन वायुमंडलीय अवस्थाओ से संचालित होती है?"
+   "text": "Question: By which atmospheric conditions are the climatic and related weather conditions in India governed?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- भारत में जलवायु संबंधित मौसमी अवस्थाएँ निम्नलिखित वायुमंडलीय अवस्थाओ से संचालित होती है:-"
+   "text": "Answer: The climatic and related weather conditions in India are governed by the following atmospheric conditions:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) वायुदाब एंव धरातलीय पवने",
-    "(2) ऊपरी वायु परिसंचरण",
-    "(3) पश्चिमी चक्रवाती विक्षीब एंव उष्णकटिबंधीय चक्रवात |"
+    "(1) Pressure and surface winds",
+    "(2) Upper air circulation",
+    "(3) Western cyclonic disturbances and tropical cyclones."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: कोरिआलिस बल क्या है?"
+   "text": "Question: What is the Coriolis force?"
   },
   {
    "type": "text",
-   "text": "उत्तर- पृथ्वी के घूर्णन के कारण उत्पन्न आभासी बल को रिआलिस बल कहते है |"
+   "text": "Answer: The apparent force caused by the rotation of the Earth is called the Coriolis force."
   },
   {
    "type": "text",
-   "text": "प्रश्न: जेट धाराएँ कितने डिग्री अक्षांशो के बीच स्थित होती है?"
+   "text": "Question: Between how many degrees of latitude are jet streams located?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- 27⁰ से 30⁰ अक्षांशो के बीच |"
+   "text": "Answer: Between 27° and 30° latitudes."
   },
   {
    "type": "text",
-   "text": "प्रश्न: जेट धाराएँ क्या है? ये भारत की जलवायु को किस तरह प्रभावित करती है?"
+   "text": "Question: What are jet streams? How do they affect the climate of India?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- ये क्षीभमंडल में 12000 मीटर कि ऊँचाई पर प्रभावित पवने है | वस्तुतः ये अत्याधिक ऊँचाई पर बहने वाली पश्चिमी जेट पवने है | ग्रीष्म में इनका वेग लगभग 110 किलोमीटर प्रति घंटा और शीत ऋतू में इनका वेग 184 किलोमीटर प्रति घंटा रहता है | ये मध्य अक्षांश तथा उपोष्ण क्षेत्र के ऊपर चलती रहती है | ये धाराएँ 27⁰ से 30⁰ उतर अक्षांश में बहती है | ये पश्चमी विश्वीभ को उत्पन्न करती है | ऐसे विक्षोभ भारत के उतर और उतरी- पश्चिमी भागो में बनते है | इन्हें उपोष्ण जेट धाराएँ कहा जाता है |"
+   "text": "Answer: These are winds blowing in the troposphere at a height of 12000 metres. In fact, these are high-altitude westerly jet winds. In summer, their speed is about 110 kilometres per hour and in winter their speed is 184 kilometres per hour. They keep blowing over mid-latitude and sub-tropical regions. These streams flow between 27° and 30° north latitude. They generate western disturbances. Such disturbances are formed in the northern and north-western parts of India. They are called sub-tropical jet streams."
   },
   {
    "type": "text",
-   "text": "प्रश्न: जेट धाराएँ क्या है?"
+   "text": "Question: What are jet streams?"
   },
   {
    "type": "text",
-   "text": "उतर- ये एक संकरी पट्टी में स्थित क्षोभमंडल अत्याधिक ऊँचाई वाली पश्चिमी हवाएं है |"
+   "text": "Answer: These are a narrow belt of high-altitude westerly winds in the troposphere."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पश्चिमी चक्रवात विक्षीभ क्या है?"
+   "text": "Question: What are western cyclonic disturbances?"
   },
   {
    "type": "text",
-   "text": "उतर- सर्दी के महीनो में उत्पन्न होने वाला पश्चिमी चक्रवातीय विक्षीभ भूमध्य सागरीय क्षेत्र से आने वाली पश्चिमी प्रवाह के कारण होता है | इन्हें ही पश्चिमी चक्रवातीय विक्षीभ कहते है |"
+   "text": "Answer: The western cyclonic disturbances occurring in the winter months are caused by the westerly flow coming from the Mediterranean region. These are called western cyclonic disturbances."
   },
   {
    "type": "text",
-   "text": "प्रश्न: मानसून का प्रवाह उष्णकटिबंधीय क्षेत्र लगभग कितना रहता है?"
+   "text": "Question: Roughly what is the extent of the monsoon flow in the tropical region?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- मानसून का प्रवाह उष्णकटिबंधीय क्षेत्र लगभग 20⁰ उतर एंव 20⁰ दक्षिण के बीच रहता है |"
+   "text": "Answer: The monsoon flow in the tropical region roughly remains between 20° north and 20° south."
   },
   {
    "type": "text",
-   "text": "प्रश्न: अंतः उष्णकटिबंधीय अभिसरण क्षेत्र क्या है?"
+   "text": "Question: What is the Inter-Tropical Convergence Zone?"
   },
   {
    "type": "text",
-   "text": "उत्तर- विषुवतीय अक्षांशो में विस्तृत गर्त एंव निम्न दाब के क्षेत्र को ही अंतः उष्णकटिबंधीय अभिसरण क्षेत्र कहते है |"
+   "text": "Answer: The broad trough of low pressure in equatorial latitudes is called the Inter Tropical Convergence Zone."
   },
   {
    "type": "text",
-   "text": "प्रश्न: एलनीनो किसे कहते है?"
+   "text": "Question: What is El Nino?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- ठंडी पेरू जल धारा के स्थान पर स्थाई तौर पर गर्म जल धारा के विकास को एलनीनो कहते है |"
+   "text": "Answer: The temporary development of a warm ocean current in place of the cold Peruvian current is called El Nino."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत में जलवायु का आगमन कब होता है?"
+   "text": "Question: When does the monsoon arrive in India?"
   },
   {
    "type": "text",
-   "text": "उत्तर-- भारत में जलवायु का आगमन जून के आरंभ से लेकर मध्य सितम्बर के बीच होता है |"
+   "text": "Answer: The arrival of the monsoon in India takes place between early June and mid-September."
   },
   {
    "type": "text",
-   "text": "प्रश्न: कल बैसाखी किसे कहते है?"
+   "text": "Question: What is Kaal Baisakhi?"
   },
   {
    "type": "text",
-   "text": "उत्तर- तीव्र हवाओ के साथ गरज वाली मुसलाधार वर्षा भी होती है तथा इसके साथ प्रायः हिमवृष्टि भी होती है | वैशाख के महीने में होने के कारण इसे कल वैशाखी कहते है |"
+   "text": "Answer: Torrential downpours accompanied by violent winds often occur with hail. Because it occurs in the month of Baisakh, it is called Kaal Baisakhi."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पश्चिमी विक्षोभ क्या है?"
+   "text": "Question: What are western disturbances?"
   },
   {
    "type": "text",
-   "text": "उत्तर,- ये प्रश्िमी और पूर्वी जेट धाराओ द्वारा लगाये गए विक्षीभ है, ये देश के उतर और उतर- पश्चिमी भागो में अपना प्रभाव डालते है |"
+   "text": "Answer: These are disturbances brought by western and eastern jet streams; they exert their influence in the northern and north-western parts of the country."
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत के द्वीप समूहों में कब वर्षा होती है?"
+   "text": "Question: When does it rain in the island groups of India?"
   },
   {
    "type": "text",
-   "text": "उतर- अप्रैल के प्रथम सप्ताह में यह मई माह के प्रथम सप्ताह तक वर्षा प्राप्त करते है |"
+   "text": "Answer: They receive rainfall from the first week of April to the first week of May."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत की जलवायु कैसी है?"
+   "text": "Question: What type of climate does India have?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत की जलवायु को मानसूनी जलवायु है |"
+   "text": "Answer: India has a monsoon type of climate."
   },
   {
    "type": "text",
-   "text": "प्रश्न: मानसूनी जलवायु विश्व के किन भागों में पाई जाती है?"
+   "text": "Question: In which parts of the world is the monsoon climate found?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मानसूनी जलवायु मुख्यतः दक्षिण तथा दक्षिण-पूर्व एशिया में पाई जाती है।"
+   "text": "Answer: Monsoon climate is mainly found in South and Southeast Asia."
   },
   {
    "type": "def",
-   "term": "प्रसं",
-   "text": "भारत जलवायु समान्य प्रतिरुप में एकरूपता होते हुए भी देश की जलवायु- अवस्था में प्रादेशिक भिन्नताएँ हैं | स्पष्ट कीजिए |",
+   "term": "Question:",
+   "text": "Despite an overall unity in the general pattern, there are perceptible regional variations in climatic conditions within the country. Explain.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर: (i) गर्मियों में, राजस्थान के मरुस्थल में कुछ स्थानों का तापमान लगभग 50० से॰ तक पहुँच जाता है, जबकि जम्मू-- कश्मीर के पहलगाम में तापमान लगभग 20० से॰ रहता है। सर्दी की रात में, जम्मू-कश्मीर में द्रास का तापमान.45० से॰ तक हो सकता है, जबकि तिरुवनंतपुरम्‌ में यह 20० से॰ हो सकता है।"
+   "text": "Answer: (i) In summer, the mercury occasionally touches 50°C in some parts of the Rajasthan desert, whereas it may be around 20°C in Pahalgam in Jammu and Kashmir. On a winter night, temperature at Drass in Jammu and Kashmir may be as low as -45°C, whereas Thiruvananthapuram may have a temperature of 20°C."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) हिमालय में वर्षण अधिकतर हिम के रूप में होता है तथा देश के अन्य शेष भाग में यह वर्षा के रूप में होता है |",
-    "(iii) तटीय क्षेत्रों के तापमान में अंतर कम होता है। देश के आंतरिक भागों में मौसमी या ऋतूनिष्ठ अंतर अधिक होता है।"
+    "(ii) In the Himalayas, precipitation is mostly in the form of snowfall, while it rains over the rest of the country.",
+    "(iii) Coastal areas experience less contrasts in temperature conditions. Seasonal contrasts are more in the interior of the country."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: किसी क्षेत्र की जलवायु को नियंत्रण करने वाले कारकों के नाम लिखिए |"
+   "text": "Question: Name the factors controlling the climate of any place."
   },
   {
    "type": "text",
-   "text": "उत्तर: (i) अक्षांश: पृथ्वी के गोलाई के कारण, पृथ्वी पर पड़ने वाली सौर ऊर्जा की मात्रा अक्षांशों के अनुसार अलग-अलग होती है | तापमान विषुवत वृत से ध्रुवों की ओर घटता जाता है |"
+   "text": "Answer: (i) Latitude: Due to the curvature of the earth, the amount of solar energy received varies according to latitude. As a result, air temperature generally decreases from the equator towards the poles."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) तुंगता (ऊँचाई): जब कोई व्यक्ति पृथ्वी की सतह से ऊँचाई की ओर जाता है, तो वायुमंडल की सघनता कम हो जाती है तथा तापमान घट जाता है। इसलिए पहाड़ियाँ गर्मी के मौसम में भी ठंडी होती हैं।",
-    "(iii) वायु दाब एवं पवन तंत्र: किसी भी क्षेत्र का वायु दाब एवं पवन तंत्रा उस स्थान के अक्षांश तथा ऊँचाई पर निर्भर करती है। इस प्रकार यह तापमान एवं वर्षा के वितरण को प्रभावित करता है।",
-    "(iv) समुद्र से दुरी: समुद्र का जलवायु पर समकारी प्रभाव पड़ता है, जैसे-जैसे समुद्र से दुरी बढती है यह प्रभाव कम हो जाता है एवं लोग विषम मौसमी अवस्थाओं को महसूस करते है |",
-    "(v) महासागरीय धाराएँ: महासागरीय धाराएँ समुद्र से तट की ओर चलने वाली हवाओं के साथ तटीय क्षेत्रों की जलवायु को प्रभावित करती हैं। उदाहरण के लिए, कोई भी तटीय क्षेत्रा जहाँ गर्म या ठंडी जलधाराएँ बहती हैं और वायु की दिशा समुद्र से तट की ओर हो, तब वह तट गर्म या ठंडा हो जाएगा।",
-    "(vi) उच्चावच लक्षण: ऊँचे पर्वत ठंडी अथवा गर्म वायु को अवरोधित करते हैं। यदि उनकी ऊँचाई इतनी हो कि वे वर्षा लाने वाली वायु के रास्तों को रोकने में सक्षम होते हैं, तो ये उस क्षेत्रा में वर्षा का कारण भी बन सकते हैं। पर्वतों के पवनविमुख ढाल सूखे रहते हैं।"
+    "(ii) Altitude: As one goes from the surface of the earth to higher altitudes, the atmosphere becomes less dense and temperature decreases. The hills are therefore cooler during summers.",
+    "(iii) Pressure and wind system: The pressure and wind system of any area depend on the latitude and altitude of the place. Thus it influences the temperature and rainfall pattern.",
+    "(iv) Distance from the sea: The sea exerts a moderating influence on climate. As the distance from the sea increases, its moderating influence decreases and the people experience extreme weather conditions.",
+    "(v) Ocean currents: Ocean currents along with onshore winds affect the climate of the coastal areas. For example, any coastal area with warm or cold currents flowing past it will be warmed or cooled if the winds are onshore.",
+    "(vi) Relief features: High mountains act as barriers for cold or hot winds; they may also cause precipitation if they are high enough and lie in the path of rain-bearing winds. The leeward side of mountains remains relatively dry."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: महाद्वीपीय अवस्था से आप क्या समझते हैं?"
+   "text": "Question: What do you understand by continentality?"
   },
   {
    "type": "text",
-   "text": "उत्तर: समुद्र का जलवायु पर समकारी प्रभाव पड़ता है, जैसे-जैसे समुद्र से दुरी बढती है यह प्रभाव कम हो जाता है एवं लोग विषम मौसमी अवस्थाओं को महसूस करते है | इसे महाद्वीपीय अवस्था कहते हैं| |"
+   "text": "Answer: The sea exerts a moderating influence on climate; as the distance from the sea increases, this influence decreases and people experience extreme weather conditions (very hot during summers and very cold during winters). This condition is known as continentality."
   },
   {
    "type": "icons",
@@ -565,19 +565,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिन्दु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_3",
-     "label": "कारण है"
+     "label": "reasons:"
     },
     {
      "icon": "ic_4",
-     "label": "Q2. (ii) भारत"
+     "label": "Q2. (ii) India"
     }
    ]
   }

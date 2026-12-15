@@ -1,83 +1,89 @@
 {
- "title": "पाठ-4 क्या बताती हैं किताबें और कब्रें",
+ "title": "Chapter 4: What Books and Burials Tell Us",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "प्राचीनतम ग्रंथ वेद :-",
-   "text": "वेद का शाब्दिक अर्थ – ज्ञान वेदो का संकलन कृष्ण द्वैपायन (वेदव्यास) ने किया",
+   "term": "The oldest texts, the Vedas:",
+   "text": "Literal meaning of Veda – Knowledge. The Vedas were compiled by Krishna Dvaipayana (Vedavyasa).",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "वेद चार है – ऋग्वेद , सामवेद , यजुर्वेद , अथर्वेद"
+   "text": "There are four Vedas – Rigveda, Samaveda, Yajurveda and Atharvaveda."
   },
   {
    "type": "def",
-   "term": "ऋग्वेद :-",
-   "text": "यह सबसे पुराना वेद है, ऋग्वेद की रचना 3,500 साल पहले हुई। ऋग्वेद में एक हज़ार से ज़्यादा प्रार्थनाएँ हैं जिन्हें , सूक्त कहा गया है। इसमें 10 मण्डल , 1028 सूक्त , 10,600 मंत्र है।",
+   "term": "Rigveda:",
+   "text": "This is the oldest Veda, composed about 3,500 years ago. The Rigveda includes more than a thousand hymns, called suktas. It consists of 10 mandalas, 1,028 hymns and 10,600 verses.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ऋग्वेद की भाषा प्राकृ संस्कृत या वैदिक संस्कृत है। इसमें तीन देवता महत्वपूर्ण है – अग्नि , इन्द्र और सोम (पौधा) भूर्ज वृक्ष :- 150 वर्ष पहले ऋग्वेद भूर्ज वृक्ष की छाल पर लिखा गया यह पाण्डुलिपि पुणे , महाराष्ट्र के एक पुस्कालय में सुरक्षित है।"
+   "text": "The Rigveda is in Old or Vedic Sanskrit. Three gods are especially important in it: Agni, Indra and Soma (a plant). Birch tree: About 150 years ago, a manuscript of the Rigveda written on birch bark was preserved in a library in Pune, Maharashtra."
   },
   {
    "type": "def",
-   "term": "प्रार्थनाएँ :-",
-   "text": "ऋग्वेद में मवेशियों ( खासकर पुत्रों ) और घोड़ों की प्राप्ति , रथ खींचने , लड़ाईयाँ के लिए अनेक प्रार्थनाएँ हैं। ऋग्वेद में अनेक नदियों का जिक्र है जैसे : व्यास , सतलुज , सरस्वती , सिंधु , तथा गंगा , यमुना का बस एक बार जिक्र मिलता है। लोगों का वर्गीकरण :- काम , भाषा , परिवार या समुदाय , निवास स्थान या सांस्कृतिक परंपरा के आधार पर किया जाता रहा है।",
+   "term": "Prayers:",
+   "text": "There are many prayers in the Rigveda for cattle, children (especially sons), and horses, to pull chariots and fight battles. Several rivers are mentioned in the Rigveda, such as the Beas, Sutlej, Sarasvati and Indus, while the Ganga and Yamuna are named only once. Classification of people: People have been described in terms of the work they did, the language they spoke, the place they belonged to, their family, their communities and cultural practices.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "लोगो के लिए शब्द : लोगो का वर्गीकरण काम, भाषा , परिवार या समुदाय निवास स्थान या संस्कृति परंपरा के आधार पर किया जाता रहा है ।"
+   "text": "Words to describe people: People are classified on the basis of the work they do, the language they speak, their family or community, place of residence, or cultural traditions."
   },
   {
    "type": "heading",
-   "text": "काम के आधार पर : ऐसे दो समूह थे समाज में",
+   "text": "On the basis of work: There were two groups in society:",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "पुरोहित : जिन्हे कभी कभी ब्राह्मण कहा जाता था यह यघ व अनुष्ठान कार्य करते थे",
-    "राजा : यह आधुनिक समय जैसे नहीं थे ये न महल में रहते थे न राजधानिया में न ही सेना रखते न कर वसूलते और उनकी मृत्यु के बाद उनका बेटा अपने आप शासक नहीं बनता था।"
+    "Priests: Sometimes called Brahmins, who performed various rituals and sacrifices.",
+    "Rajas: They were not like the ones of modern times; they did not have capital cities, palaces or armies, nor did they collect taxes, and generally, sons did not automatically succeed fathers as rajas."
    ]
   },
   {
    "type": "def",
-   "term": "जनता व पुरे समाज के लिए :",
-   "text": "जन इसका प्रयोग आज भी होता है। दूसरा शब्द था विश जिसका वैश्य शब्द निकला है।",
+   "term": "For the people or the community as a whole:",
+   "text": "Jana: This word is still used today. Another word was vish, from which the word vaishya comes.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "जिन लोगो ने प्रार्थनाओ की रचना की वे खुद को आर्य कहते थे व विरोधियो को दास या दस्यु कहते थे"
+   "text": "The people who composed the hymns described themselves as Aryas and called their opponents Dasas or Dasyus."
   },
   {
    "type": "text",
-   "text": "**समाज मुख्य रूप से 4 वर्गों में बना हुआ था** ब्राह्मण यज्ञ और अनुष्ठान वैश्य – व्यापारी श्रत्रिय – सेना शूद्र – दास"
+   "text": "**Society was mainly divided into 4 classes:** Brahmins (sacrifices and rituals), Vaishyas (traders), Kshatriyas (warriors/army), Shudras (servants/dasas)."
   },
   {
    "type": "def",
-   "term": "महापाषाण :-",
-   "text": "3000 साल पहले शुरू हुई। ये शिलाखण्ड महापाषाण ( महा : बड़ा , पाषाण : पत्थर ) ये पत्थर दफ़न करने की जगह पर लोगों द्वारा बड़े करीने से लगाए गए थे यह प्रथा दक्कन , दक्षिण भारत , उत्तर -पूर्वी भारत और कश्मीर में प्रचलित थी। मृतकों के साथ लोहे के औज़ार , हथियार , पत्थर , सोने के गहने , घोड़े के कंकाल। महापाषाण कल 3000 साल पहले लोहे क प्रयोग आरम्भ हो गया।",
+   "term": "Megaliths:",
+   "text": "Began about 3,000 years ago. These stone boulders are known as megaliths (literally big stones). These were carefully arranged by people to mark burial sites. The practice was prevalent throughout the Deccan, south India, in the north-east and Kashmir. Iron tools and weapons, stones, gold ornaments, and skeletons of horses were buried with the dead. During the Megalithic period, 3,000 years ago, the use of iron began.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "इनामगाँव :-",
-   "text": "3600 -2700 साल पहले भीमा की सहायक नदी घोड़ के किनारे एक जगह है . यहाँ वयस्क लोगों को प्रायः गड्ढे में सीधा लिटा कर दफ़नाया जाता था। उनका सिर उत्तर की ओर होता था कई बार उन्हें घर के अंदर ही दफ़नाया जाता था। खाना खाने और पानी पीने का बर्तन शव के पास रख दिए जाते थे। इनामगाँव में पुरातत्वविदों को गेंहूँ , चावल , दाल , बाजरा , मटर और तिल के बीज मिले हैं। जानवरों की हड्डियाँ मिली गाय , बैल , भैंस , बकरी , भेड़ , कुत्ता , घोड़ा। हिरण सूअर , चिड़ियाँ , कछुआ , केकड़ा और मछली की हड्डियाँ भी पाई गई हैं।",
+   "term": "Inamgaon:",
+   "text": "Occupied between 3,600 and 2,700 years ago, it is a site on the river Ghod, a tributary of the Bhima. Here, adults were generally buried in the ground, laid out straight, with the head towards the north. Sometimes burials were within the houses. Vessels that probably contained food and water were placed with the dead. At Inamgaon, archaeologists have found seeds of wheat, barley, rice, pulses, millets, peas and sesame. Bones of a number of animals have also been found: cattle, buffalo, goat, sheep, dog, horse, deer, pig, birds, tortoise, crab and fish.",
    "color": "blue"
   },
   {
    "type": "icons",
    "color": "orange",
    "items": [
-    { "icon": "veda_scroll", "label": "वेद पाण्डुलिपि" },
-    { "icon": "megalith_stones", "label": "महापाषाण कब्रें" }
+    {
+     "icon": "veda_scroll",
+     "label": "Veda manuscript"
+    },
+    {
+     "icon": "megalith_stones",
+     "label": "Megalith burials"
+    }
    ]
   }
  ]

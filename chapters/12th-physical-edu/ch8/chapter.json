@@ -1,134 +1,134 @@
 {
- "title": "पाठ - 8 शरीर क्रिया विज्ञान एवं खेल",
+ "title": "Chapter 8: Physiology and Sports",
  "subtitle": "PHYSICAL EDUCATION · GRADE 12 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "मुख्य बिन्दु",
+   "text": "Key Points",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. शारीरिक व शरीर क्रियात्मक पैरामीटर्स पर आधारित लिंग भेद",
-    "2. शारीरिक क्षमता (पुष्टि) के घटकों को निर्धारित करने वाले शरीर क्रियात्मक (फिजियोलोजिकल) कारक।",
-    "3. हृदयवाहिका तन्त्र पर व्यायाम को प्रभाव",
-    "4. श्वसन तन्त्र पर व्यायाम को प्रभाव",
-    "5. मांसपेशी तन्त्र पर व्यायाम को प्रभाव",
-    "6. बुढ़ापे में शरीर क्रियात्मक परिवर्तन",
-    "7. वृद्धावस्था की प्रक्रिया पर नियमित व्यायाम का प्रभाव",
-    "1. लिंग भेद का तुलनात्मक अध्ययन पुरुष व महिलाओं केके बीच मुख्य रचनात्मक अन्तर"
+    "1. Gender Differences Based on Physical and Physiological Parameters",
+    "2. Physiological Factors Determining Components of Physical Fitness",
+    "3. Effects of Exercise on Cardiovascular System",
+    "4. Effects of Exercise on Respiratory System",
+    "5. Effects of Exercise on Muscular System",
+    "6. Physiological Changes Due to Ageing",
+    "7. Role of Regular Exercise on Ageing Process",
+    "1. Comparative Study of Gender Differences — Major Anatomical Differences Between Males and Females"
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 8 शरीर क्रिया विज्ञान एवं खेल",
+   "caption": "Chapter 8: Physiology and Sports",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "पैरामीटसपुषी ऊँचाई यादा कम बॉडी मास यादा कम बॉडी वसा यादा कम अथसंथान सर, चेहरा बड़ा छोटा अंग पेट, गुद, लवर, थायरॉयड ंथ छोटी बड़ी शारीरिक पुष्टि केके तत्व- शि 50% से यादा कम सहनक्षमता ज्यादा कम गति ज्यादा कम लचक कम यादा तालमेल तथा समवय कम यादा शरीर क्रियात्मक (Physiological components)"
+   "text": "Parameters (Males vs Females): Height: Greater / Less; Body Mass: Greater / Less; Body Fat: More / Less; Skeletal System (Head, Face): Larger / Smaller; Organs (Stomach, Kidneys, Liver, Thyroid Gland): Smaller / Larger. Components of Physical Fitness: Strength: Over 50% higher / Less; Endurance: More / Less; Speed: More / Less; Flexibility: Less / More; Coordination and Balance: Less / More. Physiological Components:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. मांसपेशीय संस्थान मांसपेशी, मॉस, आकार ज्यादा कम चयापचय दर कम यादा",
-    "2. परिसंचरण तंत्र दय आकार बड़ा छोटा वाइटल कैपेसिटी, Vo2max स्ट्रोक आयतन, पुर्नवास ज्यादा कम रचाप कम यादा धड़कन कम (70-72/min) यादा (72–80/min)",
-    "3. शवसान तंत्र फेफड़ का आकार बड़ा छोटा वायु कोष्टिकांए, टाइडल वॉल्यूम अवशिष्ट वायु ज्यादा कम",
-    "2. शारीरिक क्षमता केके घटकों को निर्धारित करने वाले शरीर क्रियात्मक कारक शक्ति, गति, सहनक्षमता व लचक शारीरिक क्षमता के प्रमुख घटक है। इनकी शक्ति को निर्धारित करने वाले कारकों को चार्ट में दशा गया है।"
+    "1. Muscular System (Males vs Females): Muscle mass and size: More / Less; Metabolic rate: Less / More",
+    "2. Circulatory System (Males vs Females): Heart size: Larger / Smaller; Vital capacity, VO₂ max, stroke volume, and recovery: More / Less; Blood pressure: Lower / Higher; Heart rate: Lower (70–72/min) / Higher (72–80/min)",
+    "3. Respiratory System (Males vs Females): Size of lungs: Larger / Smaller; Alveoli, tidal volume, and residual air: More / Less",
+    "2. Physiological Factors Determining Components of Physical Fitness: Strength, speed, endurance, and flexibility are the main components of physical fitness. The factors determining their capacity are shown in the chart:"
    ]
   },
   {
    "type": "heading",
-   "text": "शारीरिक क्षमता",
+   "text": "Physical Fitness",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. शक्ति मांसपेशियों की मोटाई मांसपेशीय संरचना शरीर का भार तंत्रिका आवेग की प्रबलता मांसपेशी को ऊर्जा की आपूर्ति मांसपेशियों का तालमेल",
-    "2. गति"
+    "1. Strength: Size of the muscle (muscle hypertrophy/thickness), muscle composition, body weight, intensity of the nerve impulse, energy supply to muscles, and coordination of muscles.",
+    "2. Speed"
    ]
   },
   {
    "type": "text",
-   "text": "तंत्रिका तंत्र की गतिशीलता विस्फोटक शक्ति मांसपेशियों की सरंचना व तालमेल लचक जैव रासायनिक भण्डार व उपापचय शक्ति"
+   "text": "Mobility of the nervous system, explosive strength, muscle composition and coordination, flexibility, biochemical reserves and metabolic power."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. सहन क्षमता एरोविक क्षमता अनएरोविक क्षमता गति मितव्यता मांसपेशीय संरचना",
-    "4. लचक जोड़ो की बनावट लिगमेंटस मांसपेशियों का खिंचाव रमवन्य आयु व लिंग",
-    "3. हृदय वाहिका तन्त्र पर व्यायाम का प्रभाव- हृदय वाहिका संस्थान का र्य मनुष्य के शरीर में ऑक्सीजन तथा पोषक तत्वों को पहुँचाना है। ताकि ऊर्जा का निर्माण हो सके और व्यर्थ पदार्थ निकाले जा सके।"
+    "3. Endurance: Aerobic capacity, anaerobic capacity, movement economy, and muscle composition.",
+    "4. Flexibility: Joint structure, ligaments, stretchability of muscles, coordination, age and gender.",
+    "3. Effects of Exercise on Cardiovascular System: The function of the cardiovascular system is to deliver oxygen and nutrients to the human body so that energy can be produced and waste products can be removed."
    ]
   },
   {
    "type": "heading",
-   "text": "हृदय वाहिका तन्त्र (CVS) पर व्यायाम को प्रभाव",
+   "text": "Effects of Exercise on Cardiovascular System (CVS)",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. तत्कालिक प्रभाव हृदय गति में वृद्धि आघात आयतन (Strock volume) में वृद्धि हृदय निकास में वृद्धि रत्त प्रवाह में वृद्धि रक्त दाव में वृद्धि",
-    "2. दीर्घकालीन प्रभाव हृदय दर में कमी आघात आयतन व हृदय निकास में वृद्धि हृदय के आकार व वजन में वृद्धि धमनियों व महाधमनियों के व्यास में वृद्धि रक्त दाव में कमी शीघ्रक्षति पूर्ति दर हृदय रोगों का जोखिम कम"
+    "1. Immediate Effects: Increase in heart rate, increase in stroke volume, increase in cardiac output, increase in blood flow, and increase in blood pressure.",
+    "2. Long-Term Effects: Decrease in heart rate, increase in stroke volume and cardiac output, increase in size and weight of the heart, increase in diameter of arteries and major arteries, decrease in blood pressure, faster recovery rate, and reduced risk of heart diseases."
    ]
   },
   {
    "type": "text",
-   "text": "थकान का कम होना"
+   "text": "Reduction in fatigue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "4. श्वसन तन्त्र पर व्यायाम केके प्रभाव श्ववसन तत्र पर व्यायाम का प्रभाव",
-    "1. दृढ़ इच्छा शक्ति",
-    "2. टाइडल वायु की क्षमता में वृद्धि",
-    "3. श्वसन क्रिया दर में कमी",
-    "4. डायाफ़ाम और मांसपेशियों में मजबूती",
-    "5. दूसरे श्वास में देरी",
-    "6. बीमारियों से बचाव",
-    "7. सहन शक्ति में वृद्धि",
-    "8. असक्रिय वायु-कौष्ठिकाएँ सक्रिय होना",
-    "9. सहन शक्ति में वृद्धि",
-    "10. अवशिष्ट वायु के आयतन में वृद्धि",
-    "11. फेफड़ो और छाती के आकार में वृद्धि",
-    "12. प्रावधार क्षमता में वृद्धि",
-    "5. व्यायाम का मांसपेशीय तन्त्र पर प्रभाव मांसपेशीयो का आकार बढ़ता है ककांल पेशी अतिवृद्धि मांसपेशीयों की अधिक ऊर्जा की पूर्ति प्रतिक्रिया समय में सुधार कोशिका नलिकाओं का निर्माण (Capillarisation) वसा में कमी मांसपेशीय सहन क्षमता आसन अतिरिकत वसा पर नियंत्रण थकान में देरी खाद भंडारण में वृद्धि शक्ति तथा गति",
-    "6. वृद्धावस्था केके कारण शरीर क्रियात्मक परिवर्तन वृद्धावस्था// बुढ़ापा उम्र की वह अवस्था है जिसमें अंगों व तन्त्रों की कार्यक्षमताओं में अत्यन्त धीमी गति से गिरावट आती है। मांसपेशियों के तनाव, लम्बाई, आकार व शक्ति में कमी अस्थि घनत्व में कमी श्वसन प्रणाली की क्षमता में कमी"
+    "4. Effects of Exercise on Respiratory System",
+    "1. Strong willpower",
+    "2. Increase in tidal air capacity",
+    "3. Decrease in rate of respiration",
+    "4. Strengthening of diaphragm and muscles",
+    "5. Delay in second wind",
+    "6. Prevention of diseases",
+    "7. Increase in endurance",
+    "8. Unused alveoli become active",
+    "9. Increase in endurance",
+    "10. Increase in residual air volume",
+    "11. Increase in size of lungs and chest",
+    "12. Increase in vital air capacity",
+    "5. Effects of Exercise on Muscular System: Muscle size increases, skeletal muscle hypertrophy, greater energy supply to muscles, improvement in reaction time, capillarisation, reduction in fat, muscular endurance, better posture, control over extra fat, delay in fatigue, increase in food storage, and increase in strength and speed.",
+    "6. Physiological Changes Due to Ageing: Ageing / old age is the stage of life in which the functional capacities of organs and systems decline at a very slow rate. Changes include: decrease in muscle tone, length, size, and strength; decrease in bone density; and decrease in the capacity of the respiratory system."
    ]
   },
   {
    "type": "text",
-   "text": "तन्त्रिका/स्नायु/ तन्त्रिका/स्नायु तन्त्र में शिथिलता उपापचय दर में कमी हृदय वाहिका तन्त्र की क्षमता में कमी पाचन तन्त्र की क्षमताओं में कमी उत्सर्जन तन्त्र की क्षमताओं में कमी ज्ञानिन्द्रियी की क्षमताओं में कमी लचक में कमी"
+   "text": "Weakening of the nervous system, decrease in metabolic rate, decrease in the capacity of the cardiovascular system, decrease in the capacities of the digestive system, decrease in the capacities of the excretory system, decline in the capacities of sensory organs, and reduction in flexibility."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "7. वृद्धावस्था की प्रक्रिया पर व्यायाम की भूमिका",
-    "1. चवृद्धावस्था में मांसपेशी तन्त्र में परिवर्तन",
-    "2. अस्थि (ककाल) के घनत्व को बनाए रखना",
-    "3. हृदयवाहिनी तथा रक्त परिसंचरण तन्त्र रोगों से रोकथाम",
-    "4. शक्ति व लचक में सुधार",
-    "5. श्वसन तन्त्र के कार्यक्षमता में सुधार",
-    "6. तन्त्रिका या स्नायु तन्त्र की कार्य क्षमता में सुधार",
-    "7. मानसिक व सामाजिक स्वास्थ्य में सुधार",
-    "8. आयु संबंधी बीमारियों के जोखिम को कम करना",
-    "1. मधुमेह",
-    "2. मोटापा",
-    "3. उच्च रक्त-चाप",
+    "7. Role of Exercise in the Ageing Process",
+    "1. Changes in the muscular system during old age",
+    "2. Maintaining bone (skeletal) density",
+    "3. Prevention of cardiovascular and blood circulatory system diseases",
+    "4. Improvement in strength and flexibility",
+    "5. Improvement in the efficiency of the respiratory system",
+    "6. Improvement in the efficiency of the nervous system",
+    "7. Improvement in mental and social health",
+    "8. Reducing the risk of age-related diseases:",
+    "1. Diabetes",
+    "2. Obesity",
+    "3. High blood pressure",
     "4. LDL - Bad Cholesterol",
-    "9. मस्तिष्क कार्यकुशलता में वृद्धि"
+    "9. Improvement in brain efficiency"
    ]
   },
   {
@@ -137,19 +137,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "मुख्य बिन्दु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_2",
-     "label": "शारीरिक क्षमता"
+     "label": "Physical Fitness"
     },
     {
      "icon": "ic_3",
-     "label": "हृदय वाहिका तन्त"
+     "label": "Cardiovascular system"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

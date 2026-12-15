@@ -1,619 +1,619 @@
 {
- "title": "आँकड़ों का संकलन:",
+ "title": "Collection of Data:",
  "subtitle": "STATISTICS FOR ECONOMICS · GRADE 11 · NCERT · CHAPTER 2 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "ऑआँकड़ों का संकलन",
-   "text": "आँकड़ों को विभिन्‍न स्रोतों एवं विभिन्‍न तरीकों के प्रास करने की प्रक्रिया को आँकड़ों का संकलन कहते है |",
+   "term": "Collection of Data",
+   "text": "The process of obtaining data from various sources and through various methods is called collection of data.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "सांख्यिकीय अनुसंधान",
-   "text": "जब आँकड़ों के संग्रहण (००४८४०ा) से लेकर निर्वचन (पाटाफृगटधघणा ) तक की सभी क्रियाएँ अपने क्रमानुसार पूर्ण हो जाती है तो यह प्रक्रिया सांख्यिकीय अनुसंधान कहलाता है| |",
+   "term": "Statistical Investigation",
+   "text": "When all operations from the collection of data to their interpretation are completed in order, this process is called statistical investigation.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "आँकड़ों का संकलन:",
+   "caption": "Collection of Data:",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "संख्यिकीय अनुसंधान केवल उन ही समस्याओं से संबधित है जिनका"
+    "Statistical investigation is related only to those problems whose numerical"
    ]
   },
   {
    "type": "text",
-   "text": "संख्यात्मक विवेचना संभव हो| जैसे - व्यय, आय, जनसंख्या, गरीबी, बेरोजगारी इत्यादि |"
+   "text": "evaluation is possible, such as expenditure, income, population, poverty, unemployment, etc."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "सांख्यिकीय अनुसंधान केवल उन ही समस्याओं से संबधित नहीं होती है"
+    "Statistical investigation is not related to those problems"
    ]
   },
   {
    "type": "text",
-   "text": "जिनका संख्यात्मक विवेचना संभव न हो| जैसे - बुद्धिमता, सुन्दरता, लालच आदि |"
+   "text": "whose numerical evaluation is not possible, such as intelligence, beauty, greed, etc."
   },
   {
    "type": "def",
-   "term": "आँकड़ा",
-   "text": "किसी समस्या से सम्बंधित संख्यात्मक तथ्यों के समूह के विस्तृत रूप को आँकड़ा कहते है |",
+   "term": "Data",
+   "text": "The detailed form of numerical facts related to a problem is called data.",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "ऑआँकड़ों के प्रकार (Data types)",
+   "text": "Types of Data",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) प्राथमिक ऑआँकड़ा (एफाशर Data): वे आंकर्डे जिसे अनुसंधान कर्ता सर्वप्रथम"
+    "(i) Primary Data: The data collected by the investigator for the first time"
    ]
   },
   {
    "type": "text",
-   "text": "स्वयं सम्बंधित स्थान से संग्रह करता है एवं उपयोग करता है तो इस प्रकार के प्राप्त आँकड़ों को प्राथमिक आंकर्डे कहते हैं |"
+   "text": "themselves from the concerned source and used by them are called primary data."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) द्वितीयक या गौण औआँकड़ा (5००णावक्ष Data): वे आंकड़ें जो किसी दुसरे के"
+    "(ii) Secondary Data: Data that have already been collected by someone else,"
    ]
   },
   {
    "type": "text",
-   "text": "द्वारा पहले ही एकत्रित किये जा चुके है, यदि कोई दूसरा विशेषज्ञ इन आँकड़ों का उपयोग करता है तो ये आँकड़ें द्वितीयक आँकड़ें कहलाते हैं |"
+   "text": "if used by another specialist, are called secondary data."
   },
   {
    "type": "heading",
-   "text": "प्राथमिक तथा द्वितीय आँकड़ों में अंतर",
+   "text": "Difference between Primary and Secondary Data",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्राथमिक ऑआँकड़ा द्वितीयक आँकड़ा"
+   "text": "Primary Data | Secondary Data"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. इसे अनुसंधान करता स्वर्या"
+    "1. It is collected by the investigator"
    ]
   },
   {
    "type": "text",
-   "text": "त्रित करता है |"
+   "text": "themselves."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "2. इसे एकत्रित करने में अधिक"
+    "2. It takes more time, labor, and money"
    ]
   },
   {
    "type": "text",
-   "text": "समय, श्रम और धन लगता है |"
+   "text": "to collect."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "3. ये औआँक़ें उदेश्य के अनुकूल"
+    "3. These data are collected according to the objective."
    ]
   },
   {
    "type": "text",
-   "text": "त्रित किये जाते है |"
+   "text": "collected."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "4. इन औआँकड़ों से किया. गया"
+    "4. Research based on these data"
    ]
   },
   {
    "type": "text",
-   "text": "धान सही एवं उदेश्यपूर्ण होते हैं4. |"
+   "text": "is accurate and purposeful."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. ये ऑआक्डे किसी दुसरे अनुसंधान"
+    "1. These data are taken from data collected by another investigator."
    ]
   },
   {
    "type": "text",
-   "text": "द्वारा एकत्रित आँकडों से लिए जाते है |"
+   "text": "collected by another investigator."
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "2. इन आँकड़ों के संग्रह में कम समय, श्रम"
+    "2. Collection of these data requires less time, labor, and money."
    ]
   },
   {
    "type": "text",
-   "text": "और धन लगता है |"
+   "text": "labor, and money."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "3. ये ऑँकर्डे किसी अन्य उदेश्य से लिए"
+    "3. These data may be taken for some other purpose, hence they are not suitable for the current purpose."
    ]
   },
   {
    "type": "text",
-   "text": "हो सकते है, इसलिए ये वर्तमान उदेश्य क अनुकूल नहीं होते हैं |"
+   "text": "suitable for the current purpose."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "4. इन आँकड़ों से किया गया अनुसंधान"
+    "4. Research based on these data"
    ]
   },
   {
    "type": "text",
-   "text": "सदेहास्प"
+   "text": "may be doubtful."
   },
   {
    "type": "heading",
-   "text": "प्राथमिक आँकड़ों का संकलन विधियाँ",
+   "text": "Methods of collection of primary data",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) प्रत्यक्ष व्यक्तिगत अनुसंधान द्वारा |",
-    "(ii) अप्रत्यक्ष मॉखिक जाँच द्वारा |",
-    "(iii) स्थानीय व्यक्तियों या नियुक्त संवादाता द्वारा |",
-    "(iv) प्रश्नावली विधि द्वरा |",
-    "(a) डाक-पत्र द्वारा",
-    "(b) गणकों द्वारा अनुसूचियाँ भरना",
-    "(1) प्रत्यक्ष व्यक्तिगत अनुसंधान द्वारा: यह वह विधि है जिसमें एक अनुसंधान"
+    "(i) Direct personal investigation.",
+    "(ii) Indirect oral investigation.",
+    "(iii) Information through local persons or correspondents.",
+    "(iv) Questionnaire method.",
+    "(a) By mail",
+    "(b) Filling of schedules by enumerators",
+    "(1) Direct personal investigation: This is a method in which an investigator"
    ]
   },
   {
    "type": "text",
-   "text": "कर्ता स्वयं अनुसंधान क्षेत्र में जाकर सुचना देने वालों से प्रत्यक्ष तथा सीधा संपर्क स्थापित करता है और आंकड़े एकत्र करता है |"
+   "text": "goes personally to the field of investigation, establishes direct and personal contact with informants, and collects data."
   },
   {
    "type": "heading",
-   "text": "उपयुक्तता (Suitability)",
+   "text": "Suitability",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) उस क्षेत्र के लिए यह उपयुक्त है जहाँ क्षेत्र छोटा हो |",
-    "(ii) जहाँ ऑँकड़ों की मौलिकता (originality) अधिक जरुरी हो |",
-    "(iii) जहाँ ऑँकड़ों की शुद्धता अधिक महत्त्वपूर्ण हो |",
-    "(iv) जहाँ आँकड़ों को गोपनीय रखना हो |",
-    "(v) जहाँ अनुसंधान में गहन अध्ययन की आवश्यकता हो |",
-    "(vi) जहाँ सुचना देने वाले से संपर्क करना आवश्यक हो |"
+    "(i) Suitable when the area of investigation is small.",
+    "(ii) Where originality of data is most essential.",
+    "(iii) Where accuracy of data is more important.",
+    "(iv) Where data are to be kept confidential.",
+    "(v) Where intensive study is required in the investigation.",
+    "(vi) Where contact with the informant is necessary."
    ]
   },
   {
    "type": "heading",
-   "text": "गुण (Merits)",
+   "text": "Merits",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) इससे प्राप्त आँकड़ों में परिशुद्धता अधिक पाई जाती है |",
-    "(ii) एक ही व्यक्ति द्वारा आंकड़े लिए जाने के कारण आँकड़ों में एकरूपता पाई"
+    "(i) Greater accuracy is found in the data obtained.",
+    "(ii) Uniformity is found in data as they are collected by a single person."
    ]
   },
   {
    "type": "text",
-   "text": "जाती है |"
+   "text": "found."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iii) इस विधि द्वारा एकत्रित ऑआँकड़ों में मौलिकता (originality) पाई जाती है |",
-    "(iv) ये ऑआँकड़ें अधिक विश्वसनीय होते हैं |",
-    "(v) यह विधि लोचदार (#८.ा0ा«) होता है, जरूरत के अनुसार अनुसंधान कर्ता प्रश्नों"
+    "(iii) Originality is found in data collected through this method.",
+    "(iv) These data are more reliable.",
+    "(v) This method is flexible, and the investigator can reduce or increase questions according to need."
    ]
   },
   {
    "type": "text",
-   "text": "को घटा या बढ़ा सकता है |"
+   "text": "questions as needed."
   },
   {
    "type": "heading",
-   "text": "अवगुण (Demerits)",
+   "text": "Demerits",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) यह विधि बड़े क्षेत्र के लिए अनुपयुक्त है |",
-    "(ii) इसमें व्यक्तिगत पक्षपात होने का डर बना होता है |",
-    "(iii) विस्तृत क्षेत्र होने पर इस विधि से अच्छे परिणाम नहीं आते हैं |",
-    "(vi) श्रम शक्ति और अधिक धन का प्रयोग होता है |",
-    "(v) इस विधि में समय अधिक लगता है |",
-    "2. अप्रत्यक्ष मॉखिक जाँच द्वारा: यह वह विधि है जिसमें किसी समस्या से संबंध"
+    "(i) This method is unsuitable for large areas.",
+    "(ii) There is a risk of personal bias.",
+    "(iii) Good results are not obtained if the area is wide.",
+    "(iv) It involves high labor force and money.",
+    "(v) This method takes more time.",
+    "2. Indirect oral investigation: This is a method in which information is"
    ]
   },
   {
    "type": "text",
-   "text": "रखने वाले व्यक्तियों से अप्रत्यक्ष रूप से कुछ तैयार प्रश्नों के द्वारा पूछताछ कर औकर्डे प्राप्त किये जाते हैं | बड़े एवं विस्तृत क्षेत्र क्षेत्र के लिए यह विधि उपयुक्त है |"
+   "text": "obtained by questioning persons related to the problem indirectly through prepared questions. This method is suitable for large and wide areas."
   },
   {
    "type": "heading",
-   "text": "उपयुक्तता (Suitability)",
+   "text": "Suitability",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) जहाँ अनुसंधान संबधी क्षेत्र बड़ा एवं विस्तृत हो |",
-    "(ii) जहाँ सुचना देने वालों से प्रत्यक्ष संपर्क संभव न हो |",
-    "(iii) जहाँ सुचना देने वालों में अज्ञानता की संभावना हो |",
-    "(iv) जहाँ प्रत्येक व्यक्ति से प्रश्न पूछकर आँक्डे संग्रह करना संभव नहीं हो |",
-    "(4) प्रश्नावली एवं अनुसूचियों के द्वारा सूचनाएँ: इस विधि में अनुसंधान करता"
+    "(i) Where the area related to investigation is large and wide.",
+    "(ii) Where direct contact with informants is not possible.",
+    "(iii) Where there is a possibility of ignorance among informants.",
+    "(iv) Where it is not possible to collect data by questioning every individual.",
+    "(4) Information through questionnaires and schedules: In this method, the investigator"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्नावली तैयार करता है और उन्ही प्रश्नों के माध्यम से सूचनाएं एकत्रित करता है | यह दो प्रकार से की जाती है |"
+   "text": "prepares a questionnaire and collects information through those questions. This is done in two ways."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) डाक विधि: इस विधि में तैयार प्रश्नावली कुछ सुचना देने वाले व्यक्तियों के"
+    "(1) Mailing method: In this method, the prepared questionnaire is sent"
    ]
   },
   {
    "type": "text",
-   "text": "पास भेज दी जाती है, जब यह सूचना अनुसंधान कर्ता के पास पहुँचाता है तो उसकी इन सूचनाओं को गुप्त रखा जाता है |"
+   "text": "to informants, and when they return the information to the investigator, their information is kept confidential."
   },
   {
    "type": "heading",
-   "text": "उपयुक्तता",
+   "text": "Suitability",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) जब अनुसंधान का क्षेत्र काफी विस्तृत हो |",
-    "(ii) जब सुचना देने वाला व्यक्ति शिक्षित हो |"
+    "(i) When the area of investigation is quite wide.",
+    "(ii) When informants are educated."
    ]
   },
   {
    "type": "heading",
-   "text": "गुण (Merits)",
+   "text": "Merits",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) इस विधि में समय, श्रम और धन क बचत होती है |",
-    "(ii) ये ऑआँकड़े मौलिक एवं विश्वसनीय होते है |",
-    "(ii) इस विधि द्वारा बड़े क्षेत्र से भी ऑँकडे संग्रह किये जा सकते है |"
+    "(i) This method saves time, labor, and money.",
+    "(ii) These data are original and reliable.",
+    "(iii) Data can be collected from a large area through this method."
    ]
   },
   {
    "type": "heading",
-   "text": "अवगुण (Demerits)",
+   "text": "Demerits",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) इस विधि द्वारा प्रास सूचनाओं में सूचना भरते समय की बहुत सी त्रुटिया रह"
+    "(i) Information obtained through this method may contain many errors while filling in information."
    ]
   },
   {
    "type": "text",
-   "text": "जाती है |"
+   "text": "found."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) इस विधि में उदासीनता के कारण कई व्यक्ति फार्म भरकर वापस नहीं भेज"
+    "(ii) Due to indifference, many individuals fail to fill and return forms."
    ]
   },
   {
    "type": "text",
-   "text": "पाते है!"
+   "text": "return them!"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iii) इस विधि में लोचशीलता का आभाव होता है |",
-    "(iv) पक्षपात होने की सम्भावना रहती है |",
-    "(2) गणक या अनुसूची विधि: अनुसंधान के उदेश्य की पूर्ति को ध्यान में"
+    "(iii) There is a lack of flexibility in this method.",
+    "(iv) There is a possibility of bias.",
+    "(2) Enumerator or schedule method: Keeping the objective of investigation in mind,"
    ]
   },
   {
    "type": "text",
-   "text": "रखकर पहले प्रश्नावली तैयार की जाती है, फिर गणक (अनुसंधान कर्ता का सहायक) उसे लेकर सुचना देने वाले व्यक्ति के पास के पास जाते है | वे सूचकों से"
+   "text": "a questionnaire is prepared first, and then enumerators (assistants of the investigator) go to the informant. They ask questions to respondents and fill them themselves."
   },
   {
    "type": "text",
-   "text": "प्रश्न पूछकर स्वयं भरते है |"
+   "text": "fill them themselves."
   },
   {
    "type": "heading",
-   "text": "उपयुक्तता",
+   "text": "Suitability",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) जहाँ गणक सूचकों के भाषा, रीती-रिवाज से परिचित हो और निपुण हो |",
-    "(ii) जिनका क्षेत्र विस्तृत हो |"
+    "(i) Where enumerators are familiar with the language and customs of respondents and are skilled.",
+    "(ii) Where the area is wide."
    ]
   },
   {
    "type": "heading",
-   "text": "गुण (Merits)",
+   "text": "Merits",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) इस विधि द्वारा निरक्षर व्यक्तियों से भी सुचना प्राप्त की जा सकती है |",
-    "(ii) इस विधि द्वारा प्राप्त सूचनाओं में शुद्धता पाई जाती है |",
-    "(iii) इस विधि में व्यक्तिगत पक्षपात का डर कम होता है, क्योंकि कुछ गणक पक्ष"
+    "(i) Information can be obtained from illiterate persons also through this method.",
+    "(ii) Accuracy is found in information obtained through this method.",
+    "(iii) The fear of personal bias is less in this method because some enumerators are"
    ]
   },
   {
    "type": "text",
-   "text": "में या कुछ विपक्ष में होते है |"
+   "text": "in favor or some against."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(iv) इस विधि में सूचनाएँ पूर्ण होती है, क्योंकि गणक स्वयं सूचनाएँ इकठठा"
+    "(iv) Information is complete in this method because enumerators collect information themselves."
    ]
   },
   {
    "type": "text",
-   "text": "करता है |"
+   "text": "and angle D."
   },
   {
    "type": "heading",
-   "text": "अवगुण (Demerits)",
+   "text": "Demerits",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) यह काफी खर्चीली होती है, क्योंकि इसमें प्रशिक्षित गणक प्रयोग में लाये जाते"
+    "(i) It is quite expensive because trained enumerators are employed."
    ]
   },
   {
    "type": "text",
-   "text": "है| |"
+   "text": "employed."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(ii) यह अधिक समय लेता है |",
-    "(iii) यदि उचित संख्या में गणक उपलब्ध नहीं हो तो अनुसंधान पूर्ण नहीं हो"
+    "(ii) It takes more time.",
+    "(iii) If an adequate number of enumerators are not available, investigation cannot be completed."
    ]
   },
   {
    "type": "text",
-   "text": "सकता है |"
+   "text": "completed."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(iv) पक्षपात पूर्ण गणकों की सूचनाओं में शुद्धता नहीं रहती है |"
+    "(iv) Information collected by biased enumerators lacks accuracy."
    ]
   },
   {
    "type": "heading",
-   "text": "एक अच्छी प्रश्नावली के गुण",
+   "text": "Qualities of a good questionnaire",
    "color": "red"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) प्रश्न शुद्ध, सरल एवं स्पष्ट हो |",
-    "(ii) प्रश्नों की संख्या कम हो |",
-    "(iii) प्रश्न अनुसंधान से सम्बंधित होने चाहिए |",
-    "(iv) प्रश्नावली मैं सूचकों को गणना करना पड़े ऐसे प्रश्न नहीं होने चाहिए |",
-    "(v) प्रश्न उचित क्रम में होने चाहिए |",
-    "(vi) प्रश्नावली में ऐसे भी प्रश्न होने चाहिए जिससे पूछे गए प्रश्नों की सत्यता की"
+    "(i) Questions should be precise, simple, and clear.",
+    "(ii) Number of questions should be small.",
+    "(iii) Questions should be related to the investigation.",
+    "(iv) Questionnaires should not contain questions that require respondents to perform calculations.",
+    "(v) Questions should be in a proper sequence.",
+    "(vi) The questionnaire should also contain questions to check the truthfulness"
    ]
   },
   {
    "type": "text",
-   "text": "जाँच हो सके |"
+   "text": "of answers given."
   },
   {
    "type": "heading",
-   "text": "द्वितीयक या गौण आँकड़ों की संकलन विधियाँ",
+   "text": "Methods of collection of secondary or auxiliary data",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "इस प्रकार के ऑकड़ों का दो प्रकार से संकलन किया जाता है |"
+   "text": "Data of this type are collected in two ways:"
   },
   {
    "type": "heading",
-   "text": "(1) प्रकाशित स्रोत से",
+   "text": "(1) Published sources",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "(a) सरकारी स्रोत",
+   "text": "(a) Government sources",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(b) अंतराष्ट्रीय प्रकाशन",
-    "(c) पत्र-पत्रिकाएँ",
-    "(d) व्यक्तिगत अनुसंधान कर्ताओं के प्रकाशन से",
-    "(e) अनुसंधान संस्थाओं के प्रकाशन से",
-    "(f) आयोग एवं समितियों के रिपोर्ट से",
-    "(g) व्यापारिक संघों के प्रकाशन से",
-    "(2) अप्रकाशित स्रोत से"
+    "(b) International publications",
+    "(c) Newspapers and magazines",
+    "(d) Publications of individual researchers",
+    "(e) Publications of research institutions",
+    "(f) Reports of commissions and committees",
+    "(g) Publications of trade associations",
+    "(2) Unpublished sources"
    ]
   },
   {
    "type": "text",
-   "text": "आंकड़ों के वे सभी स्रोत जो किसी अन्य अनुसंधान कर्ता द्वारा संकलित किए गए है, और जिन्हें प्रकाशित नहीं किया गया है अप्रकाशित स्रोत के आँक्डे कहलाते हैं |"
+   "text": "All those sources of data that have been collected by some other researcher and have not been published are called data from unpublished sources."
   },
   {
    "type": "text",
-   "text": "ये आँक्ड़ें सरकार, विश्वविद्यालय, निजी संस्थाएँ तथा व्यक्तिगत अनुसंधान कर्ता आदि से प्रात किए जा सकते है जो विभिन्‍न उद्देश्यों के लिए आँकर्डे संकलित करते रहते हैं | ये वे ऑकड़े होते है जिन्हें प्रकाशित नहीं कराया जाता |"
+   "text": "These data can be obtained from governments, universities, private institutions, and individual researchers, etc., who continuously collect data for various purposes. These are data that are not published."
   },
   {
    "type": "heading",
-   "text": "अप्रकाशित स्रोत से प्राप्त आँकड़ों की विशेषताएँ",
+   "text": "Characteristics of data obtained from unpublished sources",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) ये कम खर्चीले होते है, इनसे समय और धन की बचत होती है |",
-    "(ii) ये वर्तमान उद्देश्यों की पूर्णत: पूर्ति नहीं करती है |",
-    "(iii) इनमें कम शुद्धता पाई जाती है |"
+    "(i) These are less expensive, saving time and money.",
+    "(ii) They do not completely fulfill current objectives.",
+    "(iii) They have lower accuracy."
    ]
   },
   {
    "type": "heading",
-   "text": "जनगणना तथा प्रतिदर्श विधियाँ",
+   "text": "Census and Sample Methods",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "मद (Item)",
-   "text": "किसी समूह या जनसंख्या की एक इकाई को मद (item) कहते हैं |",
+   "term": "Item",
+   "text": "A single unit of a group or population is called an item.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "जनगणना की अवधारणा",
-   "text": "जनगणना का तात्पर्य किसी अनुसंधान क्षेत्र के समग्र मदों अथवा कुल समूह (एप्पंध्ला६९) से है | यह समग्र म्दे किसी क्षेत्र की जनसंख्या भी हो सकती है या अन्य प्रकार दूसरी मर्दे भी हो सकती हैं |",
+   "term": "Concept of Census",
+   "text": "Census refers to the aggregate of all items or total population related to an area of investigation. These aggregate items can be the population of an area or other types of items.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उदाहरण: यदि किसी कारखाने में 0000 व्यक्ति कार्य करते है तो जनगणना की अवधारणा के अनुसार 0000 व्यक्ति को कारखाने की जनसंख्या कहा जायेगा | और इन सभी मदों को लेकर किया गया अनुसंधान जनगणना विधि कहलाएगी |"
+   "text": "Example: If 1000 persons work in a factory, according to the concept of census, 1000 persons will be called the population of the factory, and an investigation conducted taking all these items will be called the census method."
   },
   {
    "type": "def",
-   "term": "प्रतिदर्श की अवधारणा",
-   "text": "समग्र में से चुने उन मदों को प्रतिदर्श कहते हैं जो समग्र का प्रतिनिधित्व करते हैं | प्रतिदर्श की सभी विशेषताओं से समय्र की सभी विशेषताओं के प्रतिनिधित्व की अपेक्षा की जाती है | जैसे - मान लीजिये कि हमें। वीं कक्षा के विद्यार्थियों की विभिन्‍न विषयों में रूचि का पता लगाना हैं | जिसमें कला, वाणिज्य एवं विज्ञान के छात्र शामिल है | तो इसके लिए हमें कला से एक विद्यार्थी, वाणिज्य से एक विद्यार्थी और विज्ञान से एक विद्यार्थी लेते है तो यह अपेक्षा की जाती है की ये चुने गए प्रत्येक विद्यार्थी अपने अपने विषय की विभिन्‍न विशेषताओं का प्रतिनिधित्व करते हैं| |",
+   "term": "Concept of Sample",
+   "text": "Items chosen from the population that represent the population are called a sample. A sample is expected to represent all characteristics of the population. For example — suppose we want to find out the interest of 11th-grade students in various subjects, which include arts, commerce, and science students. For this, if we take one student from arts, one from commerce, and one from science, it is expected that each of these chosen students represents the various characteristics of their respective subjects.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. जनगणना विधि: जनगणना विधि वह विधि है जिसमें जिसमें किसी अनुसंधान"
+    "1. Census Method: Census method is the method in which data are collected"
    ]
   },
   {
    "type": "text",
-   "text": "से संबंधित समग्र या सभी मदों से ऑकर्डे एकत्र किए जाते हैं और इसके आधार पर निष्कर्ष निकाले जाते हैं |"
+   "text": "from the entire population or all items related to an investigation, and conclusions are drawn based on them."
   },
   {
    "type": "heading",
-   "text": "जनगणना विधि की उपयुक्तता (suitability)",
+   "text": "Suitability of census method",
    "color": "green"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) जहाँ अनुसंधान का क्षेत्र सिमित हो |",
-    "(2) जिनमें गुणों में विभिन्‍्नता अधिक हो |",
-    "(3) जहाँ अनुसंधान में अधिक शुद्धता और विश्वश्नियता की जरुरत हो |",
-    "(4) जहाँ गहन अध्ययन की आवश्यकता हो |",
-    "(5) जहाँ सभी आँकड़े समान महत्व के हो और प्रत्येक मद का अध्ययन करना"
+    "(1) Where the area of investigation is limited.",
+    "(2) Where there is high diversity in qualities.",
+    "(3) Where greater accuracy and reliability are required in investigation.",
+    "(4) Where intensive study is required.",
+    "(5) Where all data are of equal importance and study of every item is necessary."
    ]
   },
   {
    "type": "text",
-   "text": "आवश्यक हो |"
+   "text": "necessary."
   },
   {
    "type": "heading",
-   "text": "जनगणना विधि के गुण (Merits)",
+   "text": "Merits of census method",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) इस विधि में पक्षपात की संभावना कम रहती है क्योंकि इसमें ऑँकड़े सभी"
+    "(1) The possibility of bias is less in this method because data are taken from all"
    ]
   },
   {
    "type": "text",
-   "text": "मदों से लिए जाते हैं |"
+   "text": "items."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(2) इसमें विश्वसनीयता और शुद्धता अधिक पाई जाती है |",
-    "(3) जनगणना विधि से आंकड़ों के विषय विस्तृत सुचना प्रात होती है क्योंकि"
+    "(2) Higher reliability and accuracy are found in it.",
+    "(3) Detailed information on subjects is obtained through census method because"
    ]
   },
   {
    "type": "text",
-   "text": "इसमें अनेक विषयों पर प्रश्न पूछे जाते हैं |"
+   "text": "questions are asked on various topics."
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(4) अप्रत्यक्ष जाँच के लिए जहाँ सीधे तौर पर कुछ विषयों का अध्ययन संभव"
+    "(4) For indirect investigation where direct study of some topics is not possible,"
    ]
   },
   {
    "type": "text",
-   "text": "नहीं हो | जैसे बेरोजगारी और भ्रष्टाचार आदि"
+   "text": "such as unemployment and corruption, etc."
   },
   {
    "type": "icons",
@@ -621,19 +621,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "ऑआँकड़ों के प्रक"
+     "label": "Data."
     },
     {
      "icon": "ic_2",
-     "label": "प्राथमिक तथा द्व"
+     "label": "Primary and."
     },
     {
      "icon": "ic_3",
-     "label": "प्राथमिक आँकड़ों"
+     "label": "Primary data"
     },
     {
      "icon": "ic_4",
-     "label": "उपयुक्तता (Suita"
+     "label": "Suitability."
     }
    ]
   }

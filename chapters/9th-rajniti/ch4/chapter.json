@@ -1,351 +1,351 @@
 {
- "title": "पाठ 4. चुनावी राजनीति",
- "subtitle": "LOKTANTRIK RAJNITI I · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 4. Electoral Politics",
+ "subtitle": "DEMOCRATIC POLITICS I (CIVICS) · GRADE 9 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1: हमे चुनाव की जरूरत क्यों होती है?"
+   "text": "Question 1: Why do we need elections?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 4. चुनावी राजनीति",
+   "caption": "Chapter 4. Electoral Politics",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर: हमें चुनाव की जरूरत इसलिए होती है क्योकि चुनाव के दूवारा हम अपने शासक खुद चुन सकते है/ इसलिए ज्यादातर लोकतांत्रिक शासन व्यवस्थाओं में लोग अपने प्रतिनिधियो के माध्यम से ही शासन करते है|"
+   "text": "Answer: We need elections because through elections we can choose our own rulers. Therefore, in most democracies people rule through their representatives."
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: चुनाव कया है?"
+   "text": "Question 2: What is an election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जिससे लोग एक नियमित अंतराल पर अपने प्रतिनिधियों को चुन सके तथा यदि इच्छा हो तो उन्हें बदल भी दे | इसी व्यवस्था का नाम चुनाव है |"
+   "text": "Answer: A mechanism by which people can choose their representatives at regular intervals and change them if they wish to do so. This mechanism is called an election."
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: चुनाव में मतदाता किस प्रकार से चुनाव करते है?"
+   "text": "Question 3: In what ways do voters make their choice in an election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनाव में मतदाता कई प्रकार से चुनाव करते है:"
+   "text": "Answer: In an election, voters make many choices:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) वे सरकार बनाने और बड़े फैसले करने वाले का चुनाव कर सकते है |",
-    "(2) वे अपने लिए कानून बनाने वाले का चुनाव कर सकते है |",
-    "(3) वे सरकार तथा उसके दूवारा बनाने वाले कानूनों का दिशा निर्दीश करने वाली पार्टी का चुनाव कर सकते है |"
+    "(1) They can choose who will make laws for them.",
+    "(2) They can choose who will form the government and take major decisions.",
+    "(3) They can choose the party whose policies will guide the government and law making."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 4: लोकतंत्र चुनाव की न्यूनतम शर्तें कया - क्या है?"
+   "text": "Question 4: What are the minimum conditions of a democratic election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतंत्र चुनाव की न्यूनतम शर्तें निम्न है -"
+   "text": "Answer: The minimum conditions of a democratic election are as follows:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) पहला, हर किसी को चुनाव करने की सुविधा हो यानी हर किसी को मताधिकार प्राप्त हो (तथा हर किसी को मताधिकार को मत का समान मोल हो |",
-    "(2) दूसरा, चुनाव में कुछ विकल्प उपलब्ध हो| पार्टियों तथा उम्मीवारों को चुनाव में उतरने की पूरी आजादी हो तथा वे मतदाताओं के लिए विकल्प पेश करे |",
-    "(3) तीसरा, चुनाव का अक्सर नियमित अंतराल पर उपलब्ध होता रहे | नए चुनाव कुछ वर्षों में जरूर कराए जाने चाहिए |",
-    "(4) चौथा, लोग जिसे चाहे वास्तव में चुनाव उसी का होना चाहिए |",
-    "(5) पांचवां, चुनाव निष्पक्ष एवं स्वतंत्र ढंग से कराए जाने चाहिए, जिससे लोग सचमुच अपनी इच्छा से अपने उम्मीदवार का चुनाव कर सके |"
+    "(1) First, everyone should be able to choose, that is, everyone should have one vote and every vote should have equal value.",
+    "(2) Second, there should be something to choose from. Parties and candidates should be free to contest elections and should offer some real choice to the voters.",
+    "(3) Third, the choice should be offered at regular intervals. Elections must be held regularly after every few years.",
+    "(4) Fourth, the candidate preferred by the people should get elected.",
+    "(5) Fifth, elections should be conducted in a free and fair manner where people can choose as they really wish."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 5: लोकसभा तथा विधानसभा के चुनाव कितने वर्षों बाद होते है?"
+   "text": "Question 5: After how many years are Lok Sabha and Vidhan Sabha elections held?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पाँच वर्षो बाद |"
+   "text": "Answer: After five years."
   },
   {
    "type": "text",
-   "text": "प्रश्न 6: आम चुनाव किसे कहते है?"
+   "text": "Question 6: What is a general election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सभी चुनाव क्षेत्रो में एक ही दिन अथवा एक छोटे अंतराल में अलग - अलग दिन चुनाव होते है, इसे आम चुनाव कहते है |"
+   "text": "Answer: Elections held in all constituencies at the same time, either on the same day or within a few days, are called a general election."
   },
   {
    "type": "text",
-   "text": "प्रश्न 7: उपचुनाव किसे कहते है?"
+   "text": "Question 7: What is a by-election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कई बार केवल एक क्षेत्र में चुनाव जो किसी सदस्य की मृत्यु अथवा इस्तीफे से खाली हुआ होता है, इसे उपचुनाव कहते है |"
+   "text": "Answer: Sometimes election is held only for one constituency to fill the vacancy caused by death or resignation of a member. This is called a by-election."
   },
   {
    "type": "text",
-   "text": "प्रश्न 8: निर्वाचन क्षेत्र किसे कहते है?"
+   "text": "Question 8: What is a constituency?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनाव के उद्देश्य से पूरे देश को अनेक क्षेत्रो में बाँट लिया गया है, जिन्हें निर्वाचन क्षेत्र कहते है |"
+   "text": "Answer: For the purpose of elections, the whole country is divided into different areas, which are called constituencies."
   },
   {
    "type": "text",
-   "text": "प्रश्न 9: लोकसभा चुनाव के लिए भारत को कितने निर्वाचन क्षेत्र में बाँट लिया गया है?"
+   "text": "Question 9: Into how many constituencies is India divided for Lok Sabha elections?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 543 निर्वाचन क्षेत्र |"
+   "text": "Answer: 543 constituencies."
   },
   {
    "type": "text",
-   "text": "प्रश्न 10: संसद - सदस्य किसे कहते है?"
+   "text": "Question 10: Who is called a Member of Parliament?"
   },
   {
    "type": "text",
-   "text": "उत्तर: प्रत्येक क्षेत्र से चुने गए प्रतिनिधियों को संसद - सदस्य कहते है |"
+   "text": "Answer: The representative elected from each constituency is called a Member of Parliament."
   },
   {
    "type": "text",
-   "text": "प्रश्न 11: लोकतांत्रिक चुनाव की एक महत्त्वपूर्ण विशेषता लिखो?"
+   "text": "Question 11: Write one important feature of a democratic election."
   },
   {
    "type": "text",
-   "text": "उत्तर: हर वोट का बराबर मूल्य |"
+   "text": "Answer: Equal value of every vote."
   },
   {
    "type": "text",
-   "text": "प्रश्न 12: विधायक किसे कहते है?"
+   "text": "Question 12: Who is called an MLA?"
   },
   {
    "type": "text",
-   "text": "उत्तर: विधानसभा की सीटो से निर्वाचित प्रतिनिधियो को विधायक कहते है |"
+   "text": "Answer: The representatives elected from Assembly constituencies are called Members of Legislative Assembly (MLAs)."
   },
   {
    "type": "text",
-   "text": "प्रश्न 13: निर्वाचन क्षत्रो को सीट क्यों कहा जाता है?"
+   "text": "Question 13: Why are constituencies called seats?"
   },
   {
    "type": "text",
-   "text": "उत्तर: क्योकि हर क्षेत्र संसद अथवा विधानसभा की एक सीट का प्रतिनिधित्व करता है |"
+   "text": "Answer: Because each area represents one seat in the Parliament or the Legislative Assembly."
   },
   {
    "type": "text",
-   "text": "प्रश्न 14: लोकसभा की अनुसूचित जातियो तथा अनुसूचित जनजातियों के लिए कितनी सीटे आरक्षित की है?"
+   "text": "Question 14: How many seats are reserved in the Lok Sabha for the Scheduled Castes and Scheduled Tribes?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकसभा की अनुसूचित जातियों के लिए 79 तथा अनुसूचित जनजातियो के लिए 41 सीटे आरक्षित की है |"
+   "text": "Answer: In the Lok Sabha, 79 seats are reserved for the Scheduled Castes and 41 seats for the Scheduled Tribes."
   },
   {
    "type": "text",
-   "text": "प्रश्न 15: मतदाता सूची या वोटर लिस्ट किसे कहते है?"
+   "text": "Question 15: What is an electoral roll or voters' list?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लोकतांत्रिक चुनाव में मतदान की योग्यता रखने वाले लोगो की सूची चुनाव से काफी पहले बना ली जाती है तथा हर किसी को दे दी जाती है | इसे अधिकारिक रूप से मतदाता सूची कहते है | आम बोल चाल मैं इसे वोटर लिस्ट कहते है |"
+   "text": "Answer: In a democratic election, the list of those who are eligible to vote is prepared much before the election and given to everyone. This list is officially called the Electoral Roll and is commonly known as the Voters' List."
   },
   {
    "type": "text",
-   "text": "प्रश्न 16: क्या कारण है हर चुनाव से पहले मतदाता सूची को सुधारा जाता है?"
+   "text": "Question 16: Why is the voters' list revised before every election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: सभी सक्षम मतदाताओ का नाम मतदाता सूची में शामिल हो, यह व्यवस्था करना सरकार की जिम्मेदारी है | चूंकि हर अगले चुनाव में नए लोग मतदाता बनने की उम्र में आ जाते है इसलिए हर चुनाव से पहले मतदाता सूची को सुधारा जाता है |"
+   "text": "Answer: It is the responsibility of the government to get the names of all eligible voters put on the voters' list. As new persons attain voting age before every subsequent election, the voters' list is revised before every election."
   },
   {
    "type": "text",
-   "text": "प्रश्न17: वोट डालने का अधिकारी होने के लिए व्यक्ति की उम्र कितनी होनी चाहिए?"
+   "text": "Question 17: What should be the minimum age of a person to be eligible to vote?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 18 वर्ष |"
+   "text": "Answer: 18 years."
   },
   {
    "type": "text",
-   "text": "प्रश्न।8:18: उम्मीदवार बनने की न्यूनतम उम्र कितनी होनी चाहिए?"
+   "text": "Question 18: What should be the minimum age to become a candidate?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 25 वर्ष |"
+   "text": "Answer: 25 years."
   },
   {
    "type": "text",
-   "text": "प्रश्न19: टिकट किसे कहते है?"
+   "text": "Question 19: What is a ticket?"
   },
   {
    "type": "text",
-   "text": "उत्तर: पार्टी के मनोनयन को सामान्य भाषा में टिकट कहते है |"
+   "text": "Answer: Party's nomination is often called a party ticket."
   },
   {
    "type": "text",
-   "text": "प्रश्न 20: प्रत्येक उम्मीदवार को चुनाव में खड़े होने के लिए किन चीजों का विवरण देना पड़ता है?"
+   "text": "Question 20: What details does every candidate have to declare to contest an election?"
   },
   {
    "type": "text",
-   "text": "उत्तर: प्रत्येक उम्मीदवार को चुनाव में खड़े होने के लिए निम्न चीजो का विवरण देना पड़ता है (1) उम्मीदवार के खिलाफ चल रहे गंभीर अपराधिक मामले |"
+   "text": "Answer: Every candidate has to make a legal declaration giving full details of: (1) Serious criminal cases pending against the candidate."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(2) उम्मीदवार की शैक्षिक योग्यता |",
-    "(3) उम्मीदवार तथा उसके परिवार के सदस्यो की संपति और देनदारियो का ब्यौरा |"
+    "(2) Educational qualifications of the candidate.",
+    "(3) Details of the assets and liabilities of the candidate and their family."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 21: हमारे देश में उम्मीवारो की अंतिम सूची की घोषणा होने तथा मतदान की तारीख के बीच कितना समय चुनाव प्रचार के लिए दिया जाता है?"
+   "text": "Question 21: How much time is given for election campaigning between the announcement of the final list of candidates and the date of polling in our country?"
   },
   {
    "type": "text",
-   "text": "उत्तर: लगभग दो सप्ताह |"
+   "text": "Answer: About two weeks."
   },
   {
    "type": "text",
-   "text": "प्रश्न 22: इंदिरा गाँधी के नेतृत्व करने वाली कॉग्रेस पार्टी के 1971 के लोकसभा चुनाव के दौरान कौन - सा नारा दिया था?"
+   "text": "Question 22: What slogan was given by the Congress party led by Indira Gandhi during the 1971 Lok Sabha elections?"
   },
   {
    "type": "text",
-   "text": "उत्तर: \" \"गरीबी हटाओ\" नारा दिया था |"
+   "text": "Answer: They gave the slogan \"Remove Poverty\"."
   },
   {
    "type": "text",
-   "text": "प्रश्न 23: 1977 में हुए अगले लोकसभा चुनावो में जनता पार्टी ने कौन - सा नारा दिया था?"
+   "text": "Question 23: What slogan was given by the Janata Party in the next Lok Sabha elections held in 1977?"
   },
   {
    "type": "text",
-   "text": "उत्तर: \" \"लोकतंत्र बचाओ \" |"
+   "text": "Answer: \"Save Democracy\"."
   },
   {
    "type": "text",
-   "text": "प्रश्न 24: वामपंथी दलों ने 1977 में हुए पश्चिम बंगाल विधानसभा चुनावो में किसको नारा दिया था?"
+   "text": "Question 24: What slogan did the Left Front give in the West Bengal Assembly elections held in 1977?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जीमन जोतने वाले को |"
+   "text": "Answer: Land to the Tiller."
   },
   {
    "type": "text",
-   "text": "प्रश्न 25:1983 के आंध्रप्रदेश के विधानसभा चुनाव के दौरान तेलुगु देशम पार्टी के नेता एन. टी.रामाराव.रामाराव ने किस का नारा दिया था?"
+   "text": "Question 25: What slogan was given by N. T. Rama Rao, the leader of the Telugu Desam Party, during the 1983 Andhra Pradesh Assembly elections?"
   },
   {
    "type": "text",
-   "text": "उत्तर: तेलुगु स्वाभिमान |"
+   "text": "Answer: Protect the Self-Respect of the Telugus."
   },
   {
    "type": "text",
-   "text": "प्रश्न 26: चुनाव के कानूनों के अनुसार कोई भी उम्मीदवार अथवा पार्टी कौन - से काम नहीं कर सकता है?"
+   "text": "Question 26: According to election laws, which acts can no candidate or party perform?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनाव के कानूनों के अनुसार कोई भी उम्मीदवार अथवा पार्टी ये सब काम नहीं कर सकता -"
+   "text": "Answer: According to election laws, no party or candidate can:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) मतदाता को प्रलोभन देना, घूस देना अथवा धमकी देना |",
-    "(2) उनसे जाति अथवा धर्म के नाम पर वोट मांगना |",
-    "(3) चुनाव अभियान में सरकारी साधनों का उपयोग करना |",
-    "(4) लोकसभा चुनाव में एक निर्वाचन क्षेत्र में 25 लाख या फिर विधानसभा चुनाव में 10 लाख रुपये से ज्यादा खर्च करना |"
+    "(1) Bribe or threaten voters.",
+    "(2) Appeal to them in the name of caste or religion.",
+    "(3) Use government resources for election campaign.",
+    "(4) Spend more than Rs. 25 lakh in a constituency for a Lok Sabha election or Rs. 10 lakh in a constituency in an Assembly election."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 27: हमारे देश के सभी आदर्श आचार संहिता के अनुसार पार्टी को किन चीजो को करने की मनाही है?"
+   "text": "Question 27: According to the Model Code of Conduct in our country, what are parties forbidden from doing?"
   },
   {
    "type": "text",
-   "text": "उत्तर: इन सभी चीजो की मनाही है -"
+   "text": "Answer: All of these are forbidden:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) सरकारी वाहन, विमान या आधिकारियो का चुनाव में उपयोग |",
-    "(2) चुनाव प्रचार के लिए किसी धर्मस्थलर का उपयोग |",
-    "(3) चुनाव की आधिघोषणा हो जाने के बाद मंत्री किसी बड़ी योजना का शिलान्यास बड़े नीतिगत फैसले अथवा लोगो की सुविधाए देने वाले वायदे नहीं कर सकते |"
+    "(1) Using government vehicles, aircrafts and officials for elections.",
+    "(2) Using any place of worship for election propaganda.",
+    "(3) Once elections are announced, ministers shall not lay foundation stones of any projects, take any big policy decisions, or make any promises of providing public facilities."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 28: मुख्य चुनाव आयुक्त कि नियुक्ति कौन करता है?"
+   "text": "Question 28: Who appoints the Chief Election Commissioner?"
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत के राष्ट्रपति |"
+   "text": "Answer: The President of India."
   },
   {
    "type": "text",
-   "text": "प्रश्न 29: चुनाव संरचना का वर्णन करो?"
+   "text": "Question 29: Describe the polling process."
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनाव का अंतिम चरण है मतदाताओ द्वारा वोट देना | इस दिन को आमभाषा मैं चुनाव कहते है | मतदाता सूची में शामिल नाम वाला हर व्यक्ति अपने इलाके मे शामिल मतदान केंद्र पर जाता है | यह केंद्र अस्थायी तौर पर स्थानीय स्कूल अथवा सरकारी इमारत में बना होता हैं | जब मतदाता मतदान केंद्र जाता हैं तो चुनाव अधिकारी उसे पहचान कर उसकी अंगुली पर एक काला निशान लगा देते है और उसे वोट डालने की अनुमति प्रदान करता है | मतदान के लिए इलेक्ट्रॉनिक वॉटिंग मशीन का प्रयोग किया जाता है | मशीन के ऊपर विभिन्‍न उम्मीदवारो के नाम और चुनाव चिहन बने होते है | निर्दलीय उम्मीदवारों को भी चुनाव अधिकारी अलग चुनाव चिहन देते है | मतदाता को जिस भी उम्मीदवार को अपना वोट देना होता है | उसके चुनाव चिहन के आगे बटन को केवल एक बार दबाना होता है | मतदान पूर्ण हो जाने के बाद सभी वोटिंग मशीन को सील बंद करके एक सुरक्षित जगह पंहुचा दिया जाता है |"
+   "text": "Answer: The final stage of an election is the day when the voters cast or poll their vote. That day is usually called the election day. Every person whose name is on the voters' list goes to a nearby polling booth, situated usually in a local school or a government office. Once the voter goes inside the booth, the election officials identify them, put a mark on their finger and allow them to cast their vote. Electronic Voting Machines (EVMs) are used to record votes. The machine shows the names of the candidates and the party symbols. Independent candidates too have their own symbols, allotted by election officials. All that the voter has to do is to press the button against the name of the candidate they want to give their vote to. Once the polling is over, all the EVMs are sealed and taken to a secure place."
   },
   {
    "type": "text",
-   "text": "प्रश्न 30: चुनाव के दिन आधिकांश खबर में किस प्रकार की गड़बड़ियो की सूचना होती है?"
+   "text": "Question 30: What kinds of malpractices are reported in most news reports on election day?"
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनाव के दिन आधिकांश खबरों में निम्न प्रकार की गड़बड़ियो की सूचना होती है -"
+   "text": "Answer: On election day, most news reports mention the following kinds of malpractices:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(1) मतदाता सूची में फर्जी नाम डालने और असली नाम को गायब करनें की |",
-    "(2) अमीर उमीदवारो की बड़ी पार्टियों द्वारा ब्दे पैमानें पर धन करनें की |",
-    "(3) शासक दल द्वारा सरकारी सुविधाओ और अधिकारियो के दुरूपयोग की |",
-    "(4) मतदान के दिन चुनावी धांधल्ली, मतदाताओ को डराना और फर्जी मतदान करना |"
+    "(1) Inclusion of false names and exclusion of genuine names in the voters' list.",
+    "(2) Excessive use of money by rich candidates and big parties.",
+    "(3) Misuse of government facilities and officials by the ruling party.",
+    "(4) Intimidation of voters and rigging on the polling day."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 31: भारत के चुनाव आयोग के अधिकार लिखिए?"
+   "text": "Question 31: Write the powers of the Election Commission of India."
   },
   {
    "type": "text",
-   "text": "उत्तर: भारत के चुनाव आयोग के अधिकार निम्नलिखित है:"
+   "text": "Answer: The powers of the Election Commission of India are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) चुनाव आयोग की अधिसूचना जारी करने से लेकर चुनावी नतीजो की घोषणा तक, पूरी चुनाव प्रक्रिया के संचालन के प्रत्येक पहलू पर निर्णय लेता है |",
-    "(2) यह आदर्श चुनाव संहिता लागू करता है और इसका उलंघन करनें वाली पार्टियों और उम्मीदवारों को सजा देता है |",
-    "(3) चुनाव आयोग चुनाव के दौरान सरकार को दिशा निर्देश मानने का आदेश दे सकता है इसमे सरकार द्वारा चुनाव जीतनें के लिए चुनाव मैं सरकारी मशीनरी का दुरूपयोग रोकना अथवा अधिकारियों का तबादला करना भी शामिल है |",
-    "(4) चुनावी इयूटी पर तैनात अधिकारी सरकार के नियंत्रण में न रहकर चुनाव आयोग के अधीन काम करता है |"
+    "(1) The Election Commission takes decisions on every aspect of conduct and control of elections from the announcement of elections to the declaration of results.",
+    "(2) It implements the Code of Conduct and punishes any candidate or party that violates it.",
+    "(3) During the election period, the Election Commission can order the government to follow some guidelines, to prevent use and misuse of governmental power to enhance its chances to win elections, or to transfer some government officials.",
+    "(4) When on election duty, government officers work under the control of the Election Commission and not the government."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 32: चुनाव में लोगो की भागीदारी का वर्णन करो?"
+   "text": "Question 32: Describe people's participation in elections."
   },
   {
    "type": "text",
-   "text": "उत्तर: चुनाव में लोगो की भागीदारी का वर्णन निम्नलिखित है:"
+   "text": "Answer: People's participation in elections is described as follows:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(1) चुनाव में लोगो की भागीदारी का पैमाना मुख्यतः मतदान करनें वालें लोगो के आकड़े को बनाया जाता है मतदान की योग्यता रखनें वाले कितनें प्रतिशत लोगो नैं वास्तव में मतदान किया वह हिसाब लगाना मुश्किल नहीं है पिछलें पच्चास वर्षों में यूरोप और उत्तरी अमेरिका के लोकतांत्रिक देशो में मतदान का प्रतिशत काफ़ी गिरा है भारत में यह या तो स्थिर रहा था फिर ऊपर गया |",
-    "(2) भारत में अमीर और बढद्दे लोगो की अपेक्षा गरीब, निरक्षर और कमजोर लोग ज्यादा संख्या में मतदान करतें है |",
-    "(3) भारत में आम लोग चुनाव को बहुत ज्यादा महत्त्व देतें है उन्हें लगता है की चुनाव के जरिए ही वे राजनितिक दलों पर अपनें अनुकूल निति तथा को बहुत | के लिए दबाव डाल सकतें है उन्हें लगता है की देश के शासन संचालन के तरीके निर्धारित करनें मैं उनकें वोट महत्त्व देतें है |",
-    "(4) चुनाव में ज्यादा मतदाताओ नैं किसी न किसी प्रकार की भागीदारी जरूर की है आधें से ज्यादा लोगो नैं स्वयं को किसी न किसी दल के नजदीक बताया है |"
+    "(1) People's participation in election is usually measured by voter turnout figures. Turnout indicates the percent of eligible voters who actually cast their vote. Over the last fifty years, the turnout in Europe and North America has declined. In India the turnout has either remained stable or actually gone up.",
+    "(2) In India the poor, illiterate and underprivileged people vote in larger proportion as compared to the rich and privileged sections.",
+    "(3) Common people in India attach a lot of importance to elections. They feel that through elections they can bring pressure on political parties to adopt policies and programmes favourable to them. They also feel that their vote matters in the way things are run in the country.",
+    "(4) Most voters have participated in some form or the other in elections. More than half of the people have identified themselves as being close to one or the other political party."
    ]
   },
   {
@@ -354,19 +354,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     }
    ]
   }

@@ -1,65 +1,65 @@
 {
- "title": "पाठ-18 अपशिष्ट जल की कहानी",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 18 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-18 Wastewater Story",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 18 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "अपशिष्ट",
-   "text": "किसी भी पदार्थ का प्राथमिक उपयोग करने के बाद जो शेष बचता है, उसे अपशिष्ट कहते है।",
+   "term": "Waste",
+   "text": "Whatever remains after the primary use of any substance is called waste.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उदाहरण के लिए नगरपालिका (घरेलु कचरा ), जल अपशिष्ट (सिवेज- शारीरिक मल-मूत्र ), रेडियोधर्मी अपशिष्ट इत्यादि स्वच्छ जल मानवों की मूलभूत आवश्यकता है। ” जल है तो कल है ” ” यदि जल उपलब्ध है तो आपका भविष्य सुरक्षित है ” 22 मार्च ‘ विश्व जल दिवस ‘ मनाया जाता है।"
+   "text": "For example, municipal (domestic garbage), liquid waste (sewage – human excreta), radioactive waste, etc. Clean water is a basic need of humans. \"If there is water, there is a tomorrow.\" \"If water is available, your future is safe.\" 22 March is celebrated as 'World Water Day'."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-18 अपशिष्ट जल की कहानी",
+   "caption": "Chapter-18 Wastewater Story",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "अपशिस्ट जल:- घरों का वाहित मल, उधोगों, अस्पतालों, कार्यलयों और अन्य उपयोगों के बाद प्रवाहित किए जाने वाला अपशिष्ट जल होता है।"
+    "Wastewater: Wastewater is the dirty water discharged after use from domestic sewage, industries, hospitals, offices, and other uses."
    ]
   },
   {
    "type": "heading",
-   "text": "• वाहित मल",
+   "text": "• Sewage",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. कार्बनिक अशुद्धियाँ:- मानव मल, तेल, मूत्र, फल और सब्जी का कचरा आदि।",
-    "2. अकार्बनिक अशुद्धियाँ:- नाट्रेट, फॉस्फेट, धातुएँ आदि।",
-    "3. पोषक तत्व:- फॉस्फोरस और नाइट्रोजन युक्त पदार्थ आदि",
-    "4. जीवाणु:- विब्रियो कोलर एवं स्लमानेला पैराटाइफी आदि।",
-    "5. सूक्मजीव:- प्रोटोजोआ आदि",
-    "जल शोधन:- घरों की जल की आपूर्ति के लिए सीवर बिछाया जाता हैं। घर का गंदा जल निकासी और मल विसर्जन की व्यवस्था करता है।"
+    "1. Organic impurities: Human faeces, oil, urine, fruit and vegetable waste, etc.",
+    "2. Inorganic impurities: Nitrates, phosphates, metals, etc.",
+    "3. Nutrients: Phosphorus and nitrogenous substances, etc.",
+    "4. Bacteria: Vibrio cholerae and Salmonella paratyphi, etc.",
+    "5. Microorganisms: Protozoa, etc.",
+    "Water Treatment: Sewers are laid to supply water to homes. They arrange for draining dirty water and disposing of sewage from homes."
    ]
   },
   {
    "type": "heading",
-   "text": "• प्रदूषित जल का उपचार",
+   "text": "• Treatment of Polluted Water",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "शलाका छनन",
-    "जल अपमधित्र",
-    "वातित द्रव को फिल्टर",
-    "ग्रिट और बालू अलग करने की टँकी",
-    "स्वच्छता और रोग:- स्वच्छता की कमी और संदूषित पेयजल रोगों का कारण बनते है।",
-    "रोग:- हैजा, टायफॉइड, पोलिंयों, हेपेटाइटिस और पेचिश आदि।",
-    "वाहित मल निबटान:- स्वच्छता की स्थिति के लिए, कम लागत के लिए वाहित मल निबटान तंत्रो को बढ़ावा दिया जा रहा है। अपने पर्यावरण को स्वच्छ और स्वस्थ रखने में हम सभी को भूमिका निभानी है।” मानवीय और पथ प्रदर्शक कार्य प्रारंभ करने के लिए किसी को भी किसी दूसरे का मुहँ नही देखना चाहिए। “‘"
+    "Bar screen filtration",
+    "Water clarifier (skimmer)",
+    "Filtering the aerated liquid",
+    "Grit and sand removal tank",
+    "Sanitation and Disease: Poor sanitation and contaminated drinking water are the causes of diseases.",
+    "Diseases: Cholera, typhoid, polio, hepatitis and dysentery, etc.",
+    "Sewage Disposal: For better sanitation, low-cost sewage disposal systems are being promoted. We all have to play a role in keeping our environment clean and healthy. \"No one needs to wait for anyone else to adopt a humane and enlightened course of action.\""
    ]
   },
   {
@@ -68,19 +68,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• वाहित मल"
+     "label": "• Sewage"
     },
     {
      "icon": "ic_2",
-     "label": "• प्रदूषित जल का"
+     "label": "• Treatment of polluted water"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

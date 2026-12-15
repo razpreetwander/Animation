@@ -1,372 +1,372 @@
 {
- "title": "पाठ-9 आंतरिक व्यापार",
+ "title": "Chapter-9 Internal Trade",
  "subtitle": "BUSINESS STUDIES · GRADE 11 · NCERT · CHAPTER 9 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "व्यापार - लाभ प्राप्ति के उद्देश्य से वस्तुओं के क्रय-विक्रय की प्रक्रिया को व्यापार कहा जाता है। आंतरिकत व्यापार - जब वस्तुओं एवं सेवाओं का क्रय-विक्रय एक ही देश की सीमाओं के अंदर किया जाता है तो इसे आंतरिक व्यापार कहते हैं। आतरिक व्यापार की विशेषताएं - कोई सीमा शुल्क नहीं लगाया जाता वस्तुओं का स्वतंत्र आना जाना देश की सरकारी मुद्रा में भुगतान आंतरिक व्यापार को दो भागों में बांटा जा सकता है।"
+   "text": "Trade – The process of buying and selling goods with the objective of earning profit is called trade. Internal trade – When buying and selling of goods and services takes place within the boundaries of the same country, it is called internal trade. Features of internal trade – No customs duty is levied, free movement of goods, payment in the official currency of the country. Internal trade can be divided into two parts:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. थोक व्यापार",
-    "2. फुटकर व्यापार थोक व्यापार:- पुनः विक्रय अथवा मध्यवर्ती प्रयोग के लिए बड़ी मात्रा में वस्तुओं एवं सेवाओं के क्रय-विक्रय को थोक व्यापार कहा जाता है। थोक व्यापारी निर्माताओं एवं फुटकर व्यापारियों के बीच एक महत्वपूर्ण कड़ी है।"
+    "1. Wholesale Trade",
+    "2. Retail Trade. Wholesale Trade: Buying and selling of goods and services in large quantities for resale or intermediate use is called wholesale trade. A wholesaler is an important link between manufacturers and retailers."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-9 आंतरिक व्यापार",
+   "caption": "Chapter-9 Internal Trade",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "थोक व्यापार की विशेषताएं",
+   "text": "Features of Wholesale Trade",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "निर्माताओं से बड़ी मात्रा में वस्तुओं का क्रय विशेष वस्तुओं में व्यापार वस्तुओं को छोटी-छोटी मात्रा में फुटकर व्यापारी को बेचना निर्माताओं एवं फुटकर व्यापारियों के बीच महत्वपूर्ण कड़ी"
+   "text": "Buying goods in large quantities from manufacturers; dealing in specific goods; selling goods in small quantities to retailers; an important link between manufacturers and retailers."
   },
   {
    "type": "heading",
-   "text": "थोक व्यापारियों की निर्माताओं को सेवाएं",
+   "text": "Services of Wholesalers to Manufacturers",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. थोक व्यापारी, निर्माताओं से भारी मात्रा में वस्तुएं खरीदते हैं जिसके कारण निर्माता बड़े पैमाने पर उत्पादन करते हैं जिससे उन्हें बड़े पैमाने के लाभ प्राप्त होते हैं।",
-    "2. थोक व्यापारी वस्तुओं का क्र-विक्रय अपने नाम से करते हैं तथा विभिन्न जोखिम जैसे कीमतों में कमी, चोरी, खराब होने की सम्भावना आदि वहन करता है।",
-    "3. थोक व्यापारी निर्माताओं से नकद क्रय करते हैं अत: वह उन्हें वित्तीय सहायता प्रदान करते हैं।",
-    "4. थोक व्यापारी निर्माताओं को ग्राहकों की रुचि बाजार की स्थिति आदि के बारे में महत्वपूर्ण जानकारी देते हैं।",
-    "5. थोक व्यापारी, फुटकर व्यापारियों को वस्तुएं बेचते हैं जो उन्हें उपभोक्ताओं को बेचेते हैं अतः वे निर्माताओं को विपणन क्रियाओं के भार से मुक्त कर देते हैं।",
-    "6. थोक व्यापारी माल को बड़ी मात्रा में खरीदकर अपने गोदामों में रख लेते हैं अत: निर्माताओं को संग्रहण की आवश्यकता नहीं पड़ती।",
-    "7. थोक विक्रेता माल का उत्पादन होते ही उसे खरीद लेते हैं, इस प्रकार थोक विक्रेता उत्पादन की निरंतरता में सहायक होता है।",
-    "8. थोक व्यापारी का उत्पादकों को बड़ी मात्रा में वस्तुओं के आदेश देने का उत्पादन का पैमाना बढ़ जाता है।"
+    "1. Wholesalers buy goods in bulk from manufacturers, due to which manufacturers produce on a large scale and obtain economies of scale.",
+    "2. Wholesalers buy and sell goods in their own name and bear various risks such as fall in prices, theft, possibility of spoilage, etc.",
+    "3. Wholesalers make cash purchases from manufacturers; therefore, they provide financial assistance to them.",
+    "4. Wholesalers provide important information to manufacturers about customers' tastes, market conditions, etc.",
+    "5. Wholesalers sell goods to retailers who sell them to consumers; hence, they relieve manufacturers from the burden of marketing activities.",
+    "6. Wholesalers buy goods in large quantities and keep them in their warehouses; therefore, manufacturers do not need to store them.",
+    "7. Wholesalers purchase goods as soon as they are produced; in this way, wholesalers help maintain continuity of production.",
+    "8. When wholesalers place orders for goods in large quantities with producers, the scale of production increases."
    ]
   },
   {
    "type": "text",
-   "text": "थोक व्यापारियों की फुटकर व्यापारियों को सेवाएं"
+   "text": "Services of Wholesalers to Retailers"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. थोक व्यापारी, फुटकर व्यापारियों को विभिन्न उत्पादकों की वस्तुओं को उपलब्ध कराते हैं जो उन्हें उपभोक्ताओं को बेचते हैं।",
-    "2. थोक व्यापारी विज्ञापन तथा अन्य विक्रय संवर्धन क्रियाओं के माध्यम से उपभोक्ताओं को वस्तु क्रय करने के लिए प्रेरित करते हैं अतः वे फुटकर व्यापारियों को विपणन में सहायता करते हैं।",
-    "3. थोक व्यापारी द्वारा फुटकर व्यापारियों को उधार की सुविधाएं दी जाती हैं।",
-    "4. थोक व्यापारी फुटकर व्यापारियों को छोटी-छोटी मात्राओं में वस्तुएं बेचते हैं अतः फुटकर व्यापारियों को मूल्य में गिरावट, संग्रहण, छीजन आदि से होने वाला नुकसान का जोखिम नहीं उठाना पड़ता।",
-    "5. थोक व्यापारी अपने विशिष्ट ज्ञान के द्वारा फुटकर व्यापारियों को नए उत्पादों, उनकी उपयोगिता, गुणवत्ता, मूल्य आदि सम्बन्धी सूचनाएं प्रदान करते हैं।"
+    "1. Wholesalers make available to retailers goods from various producers, which retailers then sell to consumers.",
+    "2. Wholesalers induce consumers to purchase goods through advertising and other sales promotion activities; hence, they assist retailers in marketing.",
+    "3. Credit facilities are extended by wholesalers to retailers.",
+    "4. Wholesalers sell goods to retailers in small quantities; hence, retailers do not have to bear the risk of loss arising from fall in prices, storage, wastage, etc.",
+    "5. Through their specialised knowledge, wholesalers provide retailers with information regarding new products, their uses, quality, price, etc."
    ]
   },
   {
    "type": "text",
-   "text": "फुटकर व्यापार थोक विक्रेताओं से बड़ी मात्रा में माल का क्रय कर के उन्हें अंतिम उपभोक्ताओं को थोड़ी-थोड़ी मात्रा में बेचने को फुटकर व्यापार कहा जाता है। फुटकर व्यापार की विशेषताएं थोक विक्रेताओं से विभिन्न वस्तुएँ क्रय करना अनेक वस्तुओं में व्यापार थोड़ी-थोड़ी मात्रा में उपभोक्ताओं को वस्तुएँ बेचना मध्यस्थों की श्रृंखला की अंतिम कड़ी फुटकर व्यापारियों की उत्पादकों एवं थोक विक्रेताओं को सेवाएं"
+   "text": "Retail Trade: Buying goods in large quantities from wholesalers and selling them in small quantities to final consumers is called retail trade. Features of retail trade: Buying various goods from wholesalers; trading in a variety of goods; selling goods in small quantities to consumers; the final link in the chain of middlemen. Services of Retailers to Producers and Wholesalers:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. फुटकर व्यापारी, उत्पादकों एवं थोक विक्रेताओं के उत्पादकों को अंतिम उपभोक्ताओं को उपलब्ध कराते हैं।",
-    "2. फुटकर व्यापारी, उत्पादकों एवं थोक विक्रेताओं को ग्राहक की रुचि, पसंद एवं रूझानों से अवगत कराते हैं।",
-    "3. फुटकर व्यापारी उपभोक्ताओं को छोटी-छोटी मात्राओं में माल बेचते हैं जिससे निर्माता एवं थोक विक्रेता व्यक्तिगत विक्रय के भार से मुक्त हो जाते हैं तथा अन्य महत्वपूर्ण क्रियाओं पर ध्यान केन्द्रित कर सकते हैं।",
-    "4. फूटकर व्यापारी विभिन्न विधियों का प्रयोग करके वस्तुओं के संवर्धन में सहायता करते हैं।",
-    "5. फुटकर व्यापारी, उत्पादकों को बड़े पैमाने पर उत्पादन करने में सहायता करते हैं जिससे उन्हें बड़े पैमाने की बचत प्राप्त हो सके।"
+    "1. Retailers make the products of producers and wholesalers available to final consumers.",
+    "2. Retailers keep producers and wholesalers informed about customers' tastes, preferences, and trends.",
+    "3. Retailers sell goods in small quantities to consumers, which relieves manufacturers and wholesalers from the burden of personal selling so they can focus on other important activities.",
+    "4. Retailers help in the promotion of goods by using various methods.",
+    "5. Retailers help producers undertake large-scale production so that they can achieve economies of scale."
    ]
   },
   {
    "type": "text",
-   "text": "फुटकर व्यापारियों की उपभोक्ताओं को सेवाएं"
+   "text": "Services of Retailers to Consumers"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. फुटकर व्यापारी, उपभोक्ताओं को विभिन्न वस्तुएं नियमित रूप से उपलब्ध कराते हैं।",
-    "2. उनके द्वारा उपभोक्ताओं को नये उत्पादों की सूचना दी जाती है।",
-    "3. उनके द्वारा विभिन्न किस्म की वस्तुएं उपलब्ध कराई जाती है जिससे ग्राहकों को चयन के अधिक अवसर मिलते हैं।",
-    "4. इनके द्वारा ग्राहकों को बिक्री के बाद की विभिन्न सेवाएं उपलब्ध कराई जाती हैं जैसे घर पर सुपुर्दगी, ग्राहकों की ओर ध्यान देना आदि।",
-    "5. इनके द्वारा ग्राहकों को उधार की सुविधा भी दी जाती है जिससे उपभोक्ता अधिक खरीदारी करके अपने जीवन-स्तर को ऊंचा उठा सके।",
-    "6. ये अधिकांश आवासीय क्षेत्रों के समीप होते हैं जिससे ग्राहकों को अपनी आवश्यकता की वस्तुओं को खरीदना सुविधाजनक हो जाता है।"
+    "1. Retailers make various goods regularly available to consumers.",
+    "2. Information about new products is provided by them to consumers.",
+    "3. Various varieties of goods are made available by them, giving customers wider choice.",
+    "4. Various after-sales services are provided by them to customers, such as home delivery, attending to customers, etc.",
+    "5. Credit facilities are also provided by them to customers so that consumers can purchase more and raise their standard of living.",
+    "6. They are mostly located near residential areas, making it convenient for customers to buy goods of their need."
    ]
   },
   {
    "type": "text",
-   "text": "फुटकर व्यापार क प्रकार व्यापार के निशिचत स्थान के आधार पर फुटकर व्यापारियों को निम्न दो प्रकारों में बांटा जाता है।"
+   "text": "Types of Retail Trade: On the basis of a fixed place of business, retailers are divided into the following two types:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. भ्रमणशील फुटकर विक्रेता",
-    "2. स्थायी दुकानदार भ्रमणशील फुटकर विक्रता ये वे फुटकर व्यापारी है जो किसी स्थायी स्थान से व्यापनार नहीं करते हैं। यह अपने सामान के साथ ग्राहकों की तलाश में गली- गली एवं एक स्थान से दूसरे स्थान पर घूमते रहते हैं। इनकी निम्नलिखित विशेषताएं होती हैं -",
-    "1. ये छोटे व्यापारी होते हैं जिनके पास सीमित साधन होते हैं।",
-    "2. इनके द्वारा प्रतिदिन उपयोग में आने वाली उपभोक्ता वस्तुओं जैसे फल, सब्जियां आदि का व्यापार किया जाता है।",
-    "3. इनके द्वारा ग्राहकों को उनके घर पर वस्तुएं उपलब्ध कराई जाती है।",
-    "4. इनका मुख्य व्यापारिक नियत स्थान नहीं होता है इसलिए यह माल का स्टॉक मुख्यतः घर में रखते हैं।"
+    "1. Itinerant Retailers",
+    "2. Fixed Shop Retailers. Itinerant Retailers: These are retailers who do not operate from any fixed place of business. They move from street to street and place to place with their goods in search of customers. They have the following features:",
+    "1. They are small traders who operate with limited resources.",
+    "2. They deal in consumer goods of daily use such as fruits, vegetables, etc.",
+    "3. Goods are made available by them to customers at their doorstep.",
+    "4. They do not have a fixed place of business; therefore, they mainly keep their stock of goods at home."
    ]
   },
   {
    "type": "text",
-   "text": "भारत में निम्नलिखित शभ्रमणशील फुटकर व्यापारी होते हैं"
+   "text": "The following types of itinerant retailers are found in India:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. फेरी वाले: ये छोटे व्यापारी होते हैं जो वस्तुओं को साईकिल, हाथ-ठेली, साईकिल रिक्शा या अपने सिर पर रखकर तथा जगह-जगह घूमकर, ग्राहकों के घर पर जाकर माल का विक्रय करते हैं। इनके द्वारा कम मूल्य वस्तुएं जैसे - खिलौने, फल- सब्जियां आदि बेची जाती है। फेरी वालों का मुख्य लाभ उपभोक्ताओं के लिए सुविधाजनक होना है।",
-    "2. सर्वाधिक बाजार व्यापारी: ये छोटे फुटकर व्यापारी होते हैं जो विभिन्न स्थानों पर निश्चित दिन को दुकान लगाते हैं जैसे प्रति"
+    "1. Pedlars and hawkers: These are small traders who carry goods on bicycles, handcarts, cycle rickshaws, or on their heads, moving from place to place and selling goods at customers' doorsteps. They sell low-value goods such as toys, fruits, vegetables, etc. The main advantage of pedlars and hawkers is convenience for consumers.",
+    "2. Market traders: These are small retailers who open their shops at different places on fixed days, such as every"
    ]
   },
   {
    "type": "text",
-   "text": "मंगलवार या शनिवार आदि। इनके द्वारा एक ही प्रकार का सामान बेचा जाता है जैसे - खिलौने, क्रॉकरी का सामान आदि। यह मुख्यतः कम आय वाले ग्राहकों के लिए माल बेचते हैं।"
+   "text": "Tuesday or Saturday, etc. They deal in a single line of goods such as toys, crockery items, etc. They mainly sell goods to low-income customers."
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "3. पटरी विक्रेता: ये छोटे विक्रेता होते हैं जो ऐसे स्थानों पर पाए जाते हैं जहां लोगों का भारी आवागमन रहता है जैसे बस स्टैंड, रेलवे स्टेशन आदि। इनके द्वारा साधारण रूप में उपयोग में आने वाली वस्तुओं को बेचा जाता है जैसे - स्टेशनरी का सामान, समाचार-पत्र आदि। ये अपने बिक्री के स्थान को आसानी से नहीं बदलते |",
-    "4. सस्ते दर की दुकान: ये छोटे फुटकर विक्रेता होते हैं जिनकी स्वतंत्र अस्थायी दुकान होती है इनके द्वारा उपभोक्ता वस्तुओं में व्यापार किया जाता है तथा यह व्यापार संभावनाओं के आधार पर अपना क्षेत्र बदलते हैं।"
+    "3. Street traders: These are small retailers found at places where floating population gathers in large numbers, such as bus stands, railway stations, etc. They sell items of common use such as stationery items, newspapers, etc. They do not change their place of business frequently.",
+    "4. Cheap jacks: These are small retailers who have independent temporary shops. They deal in consumer goods and keep shifting their locality depending on business prospects."
    ]
   },
   {
    "type": "heading",
-   "text": "स्थायी फुटकर दुकानदार",
+   "text": "Fixed Shop Retailers",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "ये वह फुटकर विक्रेता होते हैं जिनके विक्रय के लिए स्थायी रूप से संस्थान होते हैं।"
+   "text": "These are retailers who maintain permanent establishments to sell their merchandise."
   },
   {
    "type": "heading",
-   "text": "स्थायी फुटकर विक्रता की विशेषताएं",
+   "text": "Features of Fixed Shop Retailers",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "अधिक संसाधन विभिन्न वस्तुओं का व्यापार ग्राहकों में अधिक साख ग्राहकों को अनेकों सेवाएँ देना जैसे गारंटी प्रदान करना, मरम्मत, उधार बिक्री अादि।"
+   "text": "Greater resources; dealing in different products; higher credibility among customers; providing various services to customers such as guarantees, repairs, credit sales, etc."
   },
   {
    "type": "text",
-   "text": "आकार के आधार पर स्थायी दुकानदारों को दो प्रकार में बांटा जाता है।"
+   "text": "On the basis of size, fixed shop retailers are classified into two types:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. छोटे फुटकर विक्रेता इनके अंतर्गत निम्नलिखित फुटकर व्यापारी आते हैं। i. जनरल स्टोर: ये स्थानीय बाजार एवं आवासीय क्षेत्रों में स्थित होते हैं जो उपभोक्ताओं को प्रतिदिन आवश्यकता वाली वस्तुओं की बिक्री करते हैं। जैसे की स्टेशनरी, परचून की दुकान आदि। ii. विशिष्टकृत भंडार: इनके द्वारा एक ही प्रकार की वस्तुओं की बिक्री मे विशेषता प्राप्त की जाती है जैसे केवल पुरुषों के वस्त्रों की दुकान, महिलाओं के पर्स की दुकान आदि। iii. गली में स्टाल: ये विक्रेता गली के एक कोने मुख्यतः मुहाने पर या भीड़-भाड़ वाले क्षेत्रों में होते हैं तथा सस्ती उपभोक्ता वस्तु जैसे सिगरेट, पान, पेय पदार्थ आदि बेचते हैं। iv. पुरानी वस्तुओं की दुकान: इन विक्रेताओं द्वारा पुरानी वस्तुओं जिनका पहले ही उपयोग किया जा चुका होता है उनकी बिक्री की जाती है जैसे - पुस्तकें, कपड़े आदि।",
-    "2. बड़े स्थायी फुटकर दुकानदार"
+    "1. Small Retailers: The following retailers come under this category. i. General stores: These are located in local markets and residential areas and sell goods of daily need to consumers, such as stationery, grocery items, etc. ii. Speciality shops: They specialise in selling only one specific line of goods, such as men's clothing shops, ladies' handbag shops, etc. iii. Street stall holders: These vendors are located at street corners, mainly at entrances or crowded areas, and sell inexpensive consumer items such as cigarettes, betel leaves, soft drinks, etc. iv. Second-hand goods shops: These traders sell goods that have already been used earlier, such as books, clothes, etc.",
+    "2. Large Fixed Shop Retailers"
    ]
   },
   {
    "type": "heading",
-   "text": "इसके अन्तर्गत निम्नलिखित व्यापारियों को सम्मिलित किया है",
+   "text": "The following traders are included under this category:",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "i. विभागीय भंडार: एक विभागीय भंडार एक बड़ी इकाई होती है जो विभिन्न प्रकार के उत्पादों को एक ही छत के नीचे विभिन्न विभागों में बांट कर बिक्री करती है। इनके द्वारा ग्राहकों की लगभग सभी आवश्यकताओं को पूरा करने की कोशिश की जाती है। इनकी निम्नलिखित विशेषताएं होती है:"
+   "text": "i. Departmental stores: A departmental store is a large establishment offering a wide variety of products, divided into different departments under one roof. They aim to satisfy practically all needs of customers. They have the following features:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. ये शहर के न्द्र में स्थित होते हैं ताकि अधिक ग्राहकों की मांग की सन्तुष्टि कर सकें।",
-    "2. इनके द्वारा ग्राहकों को विभिन्न सुविधाएं जैसे जलपानगृह, विश्रामगृह, टेलीफोन बुथ आदि सुविधाएं प्रदान की जाती है।",
-    "3. इन्हें संयुक्त पूंजी कम्पनी के रूप में स्थापित किया जाता है तथा इनका प्रबंध निर्देशक मंडल द्वारा किया जाता है।",
-    "4. इनके द्वारा माल को सीधे उत्पादक से क्रय किया जाता है तथा ग्राहकों को बेचा जाता है। जिसके कारण उनके बीच अनावश्यक मध्यस्थ उत्पन्न नहीं होते |",
-    "5. इनमें माल का क्रय केन्द्रीय व्यवस्था से होते है जबकि विक्रय विभिन्न विभागों के माध्यम से किया जाता है।",
-    "6. ये उच्च श्रेणी के ग्राहकों को अधिकतम सेवाएँ प्रदान करते हैं जिनके लिए मूल्य द्वितीय महत्व की बात होती है।"
+    "1. They are located in the centre of the city so that they can satisfy the demand of a large number of customers.",
+    "2. They provide various facilities to customers such as restaurants, rest rooms, telephone booths, etc.",
+    "3. They are established as a joint stock company and are managed by a board of directors.",
+    "4. Goods are purchased by them directly from the manufacturers and sold to customers, so unnecessary middlemen between them are eliminated.",
+    "5. In these stores, purchasing of goods is done through a centralised system, while sales are carried out through different departments.",
+    "6. They provide maximum services to higher-class customers for whom price is of secondary importance."
    ]
   },
   {
    "type": "text",
-   "text": "विभागीय भांडारक लाभ"
+   "text": "Advantages of Departmental Stores"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. ये केन्द्रीय स्थलों पर स्थित होते हैं जिसके कारण बड़ी संख्या में ग्राहक आकर्षित होते हैं।",
-    "2. इनके द्वारा एक ही छत के नीचे विभिन्न वस्तुएं उपलब्ध कराई जाती है जिससे ग्राहकों की अधिकतम मांगों को सन्तुष्ट किया जा सके।",
-    "3. इनके द्वारा ग्राहकों को विभिन्न आकर्षक सेवाएं उपलब्ध कराई जाती है जैसे जलपानगृह, विश्रामगृह, टेलीफोन आदि।",
-    "4. इनके द्वारा विज्ञापनों आदि पर काफी खर्च किया जा सकता है जिससे इनकी बिक्री में वृद्धि हो सकती है।",
-    "5. ये बड़े पैमाने पर वस्तुओं को बेचने के लिए उत्पादक से क्रय करते हैं जिससे इन्हें बड़े पैमाने पर िचालन के लाभ मिलते हैं।"
+    "1. They are located at central places, due to which a large number of customers are attracted.",
+    "2. They make a variety of goods available under one roof so that maximum demands of customers can be satisfied.",
+    "3. They provide various attractive services to customers such as restaurants, rest rooms, telephones, etc.",
+    "4. They can spend considerably on advertising, etc., which helps increase their sales.",
+    "5. They purchase from producers to sell goods on a large scale, which gives them the benefits of large-scale operations."
    ]
   },
   {
    "type": "text",
-   "text": "विभागीय भडार की सीमाएं"
+   "text": "Limitations of Departmental Stores"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. इनका आकार बहुत बड़ा होता है। परिणाम स्वरूप ग्राहकों पर व्यक्तिगत ध्यान देना संभव नहीं होता।",
-    "2. इनके द्वारा अनेक आकर्षक सेवाएं उपलब्ध कराई जाती है जिसके कारण इनकी परिचालन लागत काफी अधिक होती है।",
-    "3. ऊंची परिचालन लागत एवं बड़े पैमाने पर कार्य करने के कारण इनकी हानि की संभावना अधिक होती है।",
-    "4. ये केन्द्रीय स्थलों पर स्थित होते हैं अत: तुरन्त आवश्यकता पड़ने पर किसी वस्तु को खरीदना आसान नहीं होता।"
+    "1. Their size is very large; consequently, it is not possible to give personal attention to customers.",
+    "2. They provide many attractive services, due to which their operating costs are very high.",
+    "3. Due to high operating costs and large-scale operations, the possibility of loss is high.",
+    "4. They are located at central places; therefore, it is not easy to purchase a product needed urgently."
    ]
   },
   {
    "type": "text",
-   "text": "श्रृंखला भंडार अथवा बहुसंख्यक दुकानें इस व्यवस्था के अन्तर्गत एक जैसी दिखाई देने वाली कई दुकानें देश के विभिन्न भागों में विभिन्न स्थानों पर खोली जाती है जिनको एक ही संगठन चलाता है तथा जिन पर मानकीय एवं ब्रांड की वस्तुएं बेची जाती है। जैसे बाटा, रेमण्ड्स आदि के शोरूम |"
+   "text": "Chain Stores or Multiple Shops: Under this arrangement, a number of shops with similar appearance are opened at various places in different parts of the country, operated by a single organisation, selling standardised and branded goods, such as Bata, Raymonds showrooms, etc."
   },
   {
    "type": "text",
-   "text": "श्रृंखला भंडार की विशेषताएँ - फुटकर इकाइयों के लिए उत्पादन/क्रय/ उत्पादन/क्रय करना मुख्यालय में केन्द्रित मुख्यालय द्वारा सभी शाखाओं का नियंत्रण वस्तुओं का एक ही मूल्य व विक्रय नकद प्रधान कार्यालय निरोक्षकों की नियुक्ति करता है।"
+   "text": "Features of Chain Stores – Centralised production or purchasing for retail units at the head office; control of all branches by the head office; uniform prices of goods and cash sales; the head office appoints inspectors."
   },
   {
    "type": "text",
-   "text": "श्रृंखला भंडार के लाभ"
+   "text": "Advantages of Chain Stores"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. केन्द्रीयकृत क्रय अथवा उत्पादन के कारण इन्हें बड़े पैमाने की बचत के लाभ प्राप्त होते हैं।",
-    "2. इनके द्वारा सीधे ग्राहकों को वस्तुएं बेची जाती है अतः वस्तुओं की बिक्री में मध्यस्थों को समाप्त कर दिया जाता है।",
-    "3. इनके द्वारा नकद विक्रय किया जाता है अत: अशोध्य ऋण की सम्भावना नहीं होती है।",
-    "4. यदि वस्तुओं की मांग एक स्थान पर नहीं होती तो उन्हें उस स्थान पर भेज दिया जाता है जहां उनकी मांग होती है।",
-    "5. एक दुकान की हानि की पूर्ति दूसरी दुकानों के लाभ से हो जाती है अतः संगठन का कुल जोखिम कम हो जाती है।",
-    "6. क्रय का केन्द्रीकरण मध्यस्थों की समात्ति, बड़े पैमाने पर बिक्री आदि के कारण परिचालन लागत कम होती है।"
+    "1. Due to centralised purchasing or production, they obtain the benefits of economies of scale.",
+    "2. Goods are sold directly to customers; hence, middlemen are eliminated in the sale of goods.",
+    "3. Sales are made on a cash basis; therefore, there is no possibility of bad debts.",
+    "4. If there is no demand for goods at one place, they are sent to the place where they are in demand.",
+    "5. The loss of one shop is compensated by the profits of other shops; thus, the overall risk of the organisation is reduced.",
+    "6. Centralisation of purchasing, elimination of middlemen, and large-scale sales result in lower operating costs."
    ]
   },
   {
    "type": "text",
-   "text": "श्रृंखला भण्डार की हानियां"
+   "text": "Limitations of Chain Stores"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. इन दुकानों द्वारा सीमित वस्तुओं में व्यापार किया जाता है। अत: उपभोक्ताओं को चयन के सीमित अवसर ही प्राप्त होते हैं।",
-    "2. इनके अन्तर्गत कार्यरत कर्मचारियों को प्रधान कार्यालय से प्राप्त आदेशों का पालन करना होता है जिसे उनकी पहल क्षमता समाप्त हो जाती है।",
-    "3. प्रेरणा तथा पहल क्षमता के अभाद में कर्मचारियों में उदासीनता आ जाती है जिससे व्यक्तिगत सेवा का अभाव हो जाता है।",
-    "4. इन दुकानों में बेची जाने वाली वस्तुओं की मांग में यदि कमी आ जाए तो संगठन को भारी हानि हो सकती है क्योंकि केन्द्रीय भंडार में बड़ी मात्रा में बिना बिका माल बच जाता है।"
+    "1. These shops deal in a limited range of goods; hence, consumers get only limited choice.",
+    "2. Employees working in them have to follow the orders received from the head office, which destroys their ability to take initiative.",
+    "3. Due to lack of motivation and initiative, employees become indifferent, leading to a lack of personal service.",
+    "4. If demand for the goods sold in these shops declines, the organisation may suffer heavy losses because large quantities of unsold goods remain in the central warehouse."
    ]
   },
   {
    "type": "text",
-   "text": "डाक आदेश व्यवसाय ये ऐसे फुटकर व्यवसाय होते हैं जो डाक द्वारा वस्तुओं का विक्रय करते हैं। इस प्रकार के व्यापार में विक्रेता तथा क्रेता का प्रत्यक्ष व्यक्तिगत संपर्क नहीं होता है। व्यापारी अखबारों अथवा पत्रिकाओं में विज्ञापन, परिपत्र अनुसूची के माध्यम से क्रेताओं से सम्पर्क स्थापित करते हैं। विज्ञापन में वस्तुओं से सम्बन्धित सभी सूचनाएं दी जाती है जैसे मूल्य, सुपुर्दगी की शर्त आदि।"
+   "text": "Mail Order Houses: These are retail businesses that sell goods through mail. In this type of trade, there is no direct personal contact between the seller and the buyer. Traders establish contact with buyers through advertisements in newspapers or magazines, circulars, and catalogues. All information relating to the goods, such as price, terms of delivery, etc., is given in the advertisement."
   },
   {
    "type": "heading",
-   "text": "इसके अंतर्गत भुगतान प्राप्ति के निम्नलिखित विकल्प होते हैं",
+   "text": "Under this system, the following options are available for receiving payment:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "वस्तुओं को मूल्य देय डाक के माध्यम से भेजा जाता है जिसमें भुगतान प्राप्ति के बाद ही माल को ग्राहकों को दिया जाता है। ग्राहकों को अग्रिम रूप से पूर्ण भुगतान करने को कहा जा सकता है। माल को बैंक के माध्यम से भेजा जाता है तथा पूर्ण भुगतान के बाद ही माल ग्राहक को सुपुर्द किया जाता है।"
+   "text": "Goods are sent through Value Payable Post (VPP), in which goods are handed over to customers only after receiving payment. Customers may be asked to make full payment in advance. Goods are sent through a bank and delivered to the customer only after full payment is made."
   },
   {
    "type": "text",
-   "text": "डाक आदेश व्यवसाय को लाभ"
+   "text": "Advantages of Mail Order Business"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. इसके अन्तर्गत भवन तथा अन्य आधारगत ढांचे पर भारी व्यय की आवश्यकता नहीं होती है। अतः इसे कम पूंजी से प्रारम्भ किया जा सकता है।",
-    "2. इस व्यवसाय में विक्रेता तथा क्रेता के बीच मध्यस्थों की आवश्यकता नहीं होती जिससे दोनों को लाभ होता है।",
-    "3. डाक द्वारा केवल नकद आधार पर ही माल बेचा जाता है अत: अशोध्य ऋणों की संभावना नहीं होती।",
-    "4. इस पद्धति से हर उस क्षेत्र तक माल भेजा जा सकता है जहां डाक सेवाएं उपलब्ध हैं।",
-    "5. इसके अन्तर्गत ग्राहकों को उनके घर पर माल की सुपुर्दगी की जाती है जो कि उनके लिए सुविधाजनक होता है।"
+    "1. Heavy expenditure on buildings and other infrastructure is not required under this business; hence, it can be started with less capital.",
+    "2. In this business, there is no need for middlemen between the seller and the buyer, which benefits both.",
+    "3. Goods are sold through mail only on a cash basis; therefore, there is no possibility of bad debts.",
+    "4. Under this system, goods can be sent to every area where postal services are available.",
+    "5. Under this system, goods are delivered to customers at their home, which is convenient for them."
    ]
   },
   {
    "type": "text",
-   "text": "डाक आदेश व्यवसाय की सीमाएं"
+   "text": "Limitations of Mail Order Business"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. इस व्यवसाय के क्रेता तथा विक्रेता के बीच व्यक्तिगत सम्पर्क नहीं होता जिससे उनके बीच भ्रम तथा अविश्वास पैदा होने की संभावना रहती है।",
-    "2. इस प्रणाली में ग्राहकों को उधार सुविधा उपलब्ध नहीं होती।",
-    "3. डाक द्वारा व्यवसाय में ग्राहकों को सूचित करने के लिए विज्ञापन और अन्य प्रवर्तन विधियों पर बहुत अधिक व्यय करना पड़ता है।",
-    "4. डाक द्वारा आदेश प्राप्त करने तथा उनके क्रियान्वयन में अधिक समय लगता है।",
-    "5. इस प्रणाली में बिक्री के बाद की सेवाएं प्रदान नहीं की जाती है जो कि ग्राहकों की सन्तुष्टि के लिए बहुत महत्त्वपूर्ण होती है।",
-    "6. इस प्रकार के व्यापार में बेईमान व्यापारियों द्वारा धोखा दिए जाने की अधिक संभावना रहती है।",
-    "7. डाक आदेशव्यापार की सफलता डाक सेवाओं पर निर्भर करती है। यदि डाक सेवाएं प्रभावी न हों तो यह व्यवसाय सफल नहीं हो सकता।"
+    "1. There is no personal contact between the buyer and seller in this business, due to which there is a possibility of confusion and mistrust between them.",
+    "2. Credit facilities are not available to customers in this system.",
+    "3. In mail order business, heavy expenditure has to be incurred on advertising and other promotional methods to inform customers.",
+    "4. Receiving orders by mail and executing them takes a lot of time.",
+    "5. After-sales services are not provided in this system, which are very important for customer satisfaction.",
+    "6. In this type of trade, there is a higher possibility of being cheated by dishonest traders.",
+    "7. The success of mail order business depends on postal services; if postal services are not effective, this business cannot succeed."
    ]
   },
   {
    "type": "heading",
-   "text": "विक्रय मशीने",
+   "text": "Vending Machines",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "ये सिक्कों से चलने वाली मशीनें होती हैं जिनके द्वारा दूध, सॉफ्ट ड्रिक, समाचार-पत्र आदि की बिक्री की जाती है। इस अवधारणा का नवीनतम उदाहरण आटोमेटिक टैलर मशीन (एटीएम) है जिसकी सहायता से बिना बैंक गए किसी भी समय पैसे निकाले जा सकते हैं। इन मशीनों की सहायता से कम मूल्य की एक समान आकार और भार की वस्तुओं को बेचा जा सकता है। लेकिन ऐसी मशीनों को लगाने पर प्रारंभिक व्यय तथा इनके रख-रखाव तथा मरम्मत पर भारी व्यय करना पड़ता है तथा ग्राहक वस्तु को क्रय करने से पहले उसका निरीक्षण नहीं कर सकते हैं।"
+   "text": "These are coin-operated machines through which milk, soft drinks, newspapers, etc., are sold. The latest example of this concept is the Automated Teller Machine (ATM), with the help of which money can be withdrawn at any time without going to a bank. Low-priced goods of uniform size and weight can be sold with the help of these machines. However, installing such machines involves heavy initial expenditure as well as high expenses on maintenance and repair, and customers cannot inspect the product before purchasing it."
   },
   {
    "type": "heading",
-   "text": "आन्तरिक व्यापार में प्रयोग होने वाले प्रमुख प्रपत्र",
+   "text": "Main Documents Used in Internal Trade",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. बीजक: उधार क्रय के लिए विक्रेता से प्राप्त खरीदे गये माल के विवरण को बीजक कहते हैं। बीजक में विक्रेता का नाम, पता, खरीदे गये माल का लिखा होता है। इसे बिल या मीमों भी कहते हैं।",
-    "2. प्रोफामा बीजक: प्रेषक द्वारा प्रेषणी को भेजे गये माल को विवरण को प्रोफार्मा बीजक कहते हैं। इसके अन्तर्गत माल की मात्रा, मूल्य व किये गये खचों की जानकारी दी जाती है क्योंकि प्रेषण बिक्री नहीं है और न ही प्रेषणी क्रेता। यह केवल सूचना है। इसे अंतरिम बीजक भी कहते हैं।",
-    "3. डेबिट नोट: इसका अभिप्राय: ऐस पत्र या नोट से है जो क्रेता द्वारा विक्रेता को यह सूचित करने लिए भेजा जाता है कि उसका खाता पत्र में लिखी गई राशि से माल वापस करने के कारण डेबिट कर दिया गया है।",
-    "4. क्रेडिट नोट: इसका अभिप्राय: ऐसे पत्र या नोट से है जो विक्रेता द्वारा क्रेता को यह सूचित करने के लिए भोजा जाता है कि उस का खाता पत्र में लिखी गई राशि से उसका माल वापसी का दावा स्वीकार करते हुए क्रेडिट कर दिया गया है। इसकी दो प्रतियां तैयार की जाती है। एक क्रेता को भेजते हैं, दूसरी अपने कार्यालय में रखते हैं।",
-    "5. वाहन रसीद: इसका अभिप्राय: एक ऐसी रसीद से है जो माल को एक स्थान से दुसरे स्थान पर भेजने के लिए यातायात कम्पनी द्वारा माल की स्वीकृति हेतु जारी की जाती है।",
-    "6. रेलवे रसीद: इसका अभिप्राय एक ऐसी रसीद से है जो माल को एक स्टेशन से दूसरे स्टेशन भेजने के लिए रेलवे द्वारा माल की"
+    "1. Invoice: In case of credit purchases, the statement of purchased goods received from the seller is called an invoice. The invoice states the name and address of the seller and details of the goods purchased. It is also called a bill or memo.",
+    "2. Proforma Invoice: The statement of goods sent by the consignor to the consignee is called a proforma invoice. It provides information about the quantity, value of goods, and expenses incurred, because consignment is not a sale nor is the consignee a buyer. It is only information. It is also called an interim invoice.",
+    "3. Debit Note: It refers to a letter or note sent by the buyer to the seller to inform the seller that the seller's account has been debited with the amount stated in the note on account of returning goods.",
+    "4. Credit Note: It refers to a letter or note sent by the seller to the buyer to inform the buyer that the buyer's account has been credited with the amount written in the note upon accepting the claim for returned goods. Two copies of it are prepared: one is sent to the buyer, and the other is kept in the office.",
+    "5. Lorry Receipt (LR): It refers to a receipt issued by a transport company acknowledging acceptance of goods to send them from one place to another.",
+    "6. Railway Receipt (RR): It refers to a receipt issued by the railways for sending goods from one station to another upon"
    ]
   },
   {
    "type": "text",
-   "text": "स्वीकृति हेतु जारी की जाती है।"
+   "text": "acceptance of the goods."
   },
   {
    "type": "def",
-   "term": "व्यापारीक में",
-   "text": "व्यापार में प्रयोग होने वाली मुख्य मद्दे निम्न हैं:",
+   "term": "In Trade",
+   "text": "The main terms used in trade are as follows:",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. सुपुर्दगी पर नगदी: इसका अभिप्राय: व्यवहार के उस प्रकार से है जिसके अन्तर्गत माल का भुगतान सुपुर्दगी के समय किया जाता है।",
-    "2. जहाज पर मूल्य: इसक अभिप्राय: क्रेता व विक्रेता के मध्य होने वाले उस अनुबंध से है जिसमें माल के वाहन तक सुपुर्दगी देने के सारे व्यय विक्रेता द्वारा वहन किये जाते हैं।",
-    "3. लागत बीमा व भाड़ा: इसका अभिप्राय: व्यापारिक व्यवहारों में प्रयोग होने वाली उस मद से है जिसके अन्तर्गत वस्तुओं के मूल्य में केवल लागत ही नहीं बल्कि बीमा व भाड़ा व्यय भी शामिल होते हैं।",
-    "4. ई.व.ओ.ई.: इसका अभिप्राय: उस मद से है जिसका प्रयोग प्रपत्रों में यह कहने के लिए किया जाता है, कि जो गलती हुई है और जो चीजें छूट गई हैं उन्हें भी ध्यान में रखा जायेगा।"
+    "1. Cash on Delivery (COD): It refers to that type of transaction under which payment for goods is made at the time of delivery.",
+    "2. Free on Board (FOB): It refers to that contract between the buyer and seller under which all expenses for delivering the goods up to the carrier are borne by the seller.",
+    "3. Cost, Insurance and Freight (CIF): It refers to that term used in trade transactions under which the price of goods includes not only the cost but also insurance and freight charges.",
+    "4. E.&O.E. (Errors and Omissions Excepted): It refers to that term used in documents to state that errors and omissions that may have occurred will also be taken into account."
    ]
   },
   {
    "type": "text",
-   "text": "आंतरिक व्यापार के प्रोत्साहन में चैम्बर ऑफ कॉमर्स एण्ड इण्डस्ट्रीज की भूमिका चैम्बर ऑफ कॉमर्स एंड इंडस्ट्री विभिन्न उद्योगों तथा व्यापारों से जुड़े लोगों का स्वैच्छिक संगठन है। विभिन्न क्षेत्रों, राष्ट्रों में रहने वाले पेशेवर विशेषज्ञ जैसे चार्टड एकाउन्टेन्टस, ब्रोकर बैंकर्स भी इसके सदस्य होते हैं। इसके मुख्य उद्देश्य व्यावसायिक समुदाय के हितों की देख-रेख करना तथा क्षेत्रीय स्तर पर व राष्ट्रीय स्तर पर उद्योग व वाणिज्य के विकास को बढ़ावा देना है। इसके मुख्य कार्य"
+   "text": "Role of Chambers of Commerce and Industry in Promoting Internal Trade: A Chamber of Commerce and Industry is a voluntary association of people connected with various industries and trades. Professionals living in different regions and countries, such as chartered accountants, brokers, and bankers, are also its members. Its main objectives are to look after the interests of the business community and promote the growth of industry and commerce at regional and national levels. Its main functions"
   },
   {
    "type": "heading",
-   "text": "निम्नलिखित हैं",
+   "text": "are as follows:",
    "color": "red"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. ये संघ समय-समय पर व्यवसायों तथा अर्थ व्यवस्था से संबंधित आंकड़े एकत्रित करते हैं तथा आंकड़ों के आधार पर अनेक सूचनाएं सदस्यों को प्रदान करते हैं।",
-    "2. ये अपने सदस्यों को विभिन्न प्रकार की तकनीकी, कानूनी तथा अन्य महत्वपूर्ण सूचनाएं व सलाहें देते हैं।",
-    "3. ये व्यावसायिक समुदाय के हितों को प्रोत्साहन देने के लिए औद्योगिक मेले एवं प्रदर्शनियां आयोजित करते हैं।",
-    "4. ये क्षेत्रीय औद्योगिक तथा आर्थिक विकास के मामले में सरकार को सलाह भी देते हैं",
-    "5. ये अपने सदस्यों के शिक्षण तथा प्रशिक्षण की व्यवस्था भी करते हैं।",
-    "6. ये निर्यातकों को उद्गम स्थान पर प्रमाण-पत्र भी जारी करते हैं।",
-    "7. ये सरकार के समक्ष, व्यावसायिक समुदाय के प्रवक्ता के रूप में कार्य करते हैं। समुदाय की आवश्यकताओं तथा शिकायतों को सरकार के समक्ष प्रस्तुत करते हैं।",
-    "8. सम्मेलनों व सेमिनारों के आयोजन द्वारा ये सदस्यों को विचारों के आदान-प्रदान के लिए मंच प्रदान करते हैं।",
-    "9. ये व्यापार एवं उद्योग में होने वाले झगड़ों का मध्यस्थता द्वारा निबटारा करने का प्रबन्ध करते हैं।"
+    "1. These associations collect statistics relating to business and the economy from time to time and provide various pieces of information to members based on those data.",
+    "2. They provide various types of technical, legal, and other important information and advice to their members.",
+    "3. They organise industrial fairs and exhibitions to promote the interests of the business community.",
+    "4. They also advise the government on matters of regional industrial and economic development.",
+    "5. They also arrange for the education and training of their members.",
+    "6. They also issue certificates of origin to exporters.",
+    "7. They act as spokespersons of the business community before the government and present the needs and grievances of the community before the government.",
+    "8. By organising conferences and seminars, they provide a platform for members to exchange views.",
+    "9. They arrange for the settlement of disputes arising in trade and industry through arbitration."
    ]
   },
   {
@@ -375,19 +375,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "थोक व्यापार की व"
+     "label": "Features of Wholesale Trade"
     },
     {
      "icon": "ic_2",
-     "label": "थोक व्यापारियों "
+     "label": "Wholesalers"
     },
     {
      "icon": "ic_3",
-     "label": "स्थायी फुटकर दुक"
+     "label": "Fixed Shop Retailers"
     },
     {
      "icon": "ic_4",
-     "label": "स्थायी फुटकर विक"
+     "label": "Fixed Shop Retail Traders"
     }
    ]
   }

@@ -1,171 +1,171 @@
 {
- "title": "पाठ – 4 : जाति, धर्म और लैंगिक मसले",
- "subtitle": "LOKTANTRIK RAJNITI · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter - 4 : Gender, Religion and Caste",
+ "subtitle": "DEMOCRATIC POLITICS II (CIVICS) · GRADE 10 · NCERT · CHAPTER 4 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "सारांश",
+   "text": "Summary",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "लिंग",
-   "text": "श्रम का लैंगिक विभाजन:-- काम का वह विभाजन जिसके अंदर घर के अंदर का सारा काम घर की औरतें करती हैं।",
+   "term": "Gender",
+   "text": "Sexual Division of Labour:-- A division of work in which all the work inside the home is done by the women of the family.",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 4 : जाति, धर्म और लैंगिक मसले",
+   "caption": "Chapter - 4 : Gender, Religion and Caste",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "नारीवादी आंदोलन:-- जिन आंदोलनों के द्वारा नारी के जीवन में व्यक्तिगत और पारिवारिक जीवन में बराबरी की मांग उठाई गई उन आंध्र लोगों को नारीवादी आंदोलन कहते हैं।"
+   "text": "Feminist Movement:-- Movements through which demands were raised for equality in women's personal and family life are called feminist movements."
   },
   {
    "type": "text",
-   "text": "समाज में महिलाओं की भूमिका:--"
+   "text": "Role of Women in Society:--"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "१. यह प्रचलित विश्वास है या चलन है कि औरतों का काम केवल बच्चों की देखभाल करना और घर की देखभाल करना है।",
-    "२. उनके कार्य को ज्यादा मूल्यवान नहीं माना जाता है।",
-    "३. आबादी में औरतो का हिस्सा आता है परंतु राजनीतिक जीवन या सामाजिक जीवन में उनकी भूमिका न के बराबर ही है। [. नारीवादी आंदोलनों की आवश्यकता औरतों की सामाजिक स्थिति में सुधार लाने के लिए,शिक्षा, लिए,शिक्षा के लिए, मतदान के लिए महिलाओं की राजनीतिक स्थिति एवं सामाजिक स्थिति में सुधार लाने के लिए है।इन आंदोलनों में महिलाओं के राजनीतिक और वैधानिक दर्जे को ऊँचा उठाने और उनके लिए शिक्षा तथा रोजगार के अवसर बढ़ाने की माँग की गई मूलगामी बदलाव की माँग करने वाली महिला आंदोलनों ने औरतों के व्यक्तिगत और पारिवारिक जीवन में भी बराबरी की माँग उठाई।"
+    "1. It is a prevailing belief or custom that women's job is only to take care of children and look after the home.",
+    "2. Their work is not considered very valuable.",
+    "3. Women constitute half of the population, yet their role in political life or social life is negligible. 4. Feminist movements are needed to improve the social status of women, for education, for voting rights, and to improve the political and social status of women. These movements demanded raising the political and legal status of women and increasing opportunities for education and employment for them. Radical women's movements demanded equality in women's personal and family life as well."
    ]
   },
   {
    "type": "text",
-   "text": "सार्वजनिक जीवन में महिलाओं की भूमिका का परिदृश्य बदल रहा है:--"
+   "text": "The Scenario of Women's Role in Public Life is Changing:--"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "१. आज सार्वजनिक जीवन के परिदृश्य में औरतों की भूमिकाएं काफी बदल गई हैं। वे एक वैज्ञानिक, डॉक्टर, शिक्षक आदि के रूप में सार्वजनिक जीवन में भूमिका निभाती दिखाई देती हैं।",
-    "२. सार्वजनिक जीवन में औरतों की भागीदारी फिनलैंड, स्वीडन, नार्वे जैसे देशों में अधिक है।"
+    "1. Today, women's roles in the scenario of public life have changed considerably. They are seen playing roles in public life as scientists, doctors, teachers, etc.",
+    "2. Women's participation in public life is higher in countries like Finland, Sweden, and Norway."
    ]
   },
   {
    "type": "text",
-   "text": "महिलाओं के साथ भेदभाव तथा अत्याचार होते हैं:-- महिलाओं में साक्षरता की दर 54% है जबकि पुरुषों में 76%। इसी प्रकार अब भी स्कूल पास करने वाली लड़कियों की एक सीमित संख्या ही उच्च शिक्षा की ओर कदम बढ़ा पाई है क्योंकि माँ बाप लड़कियों की जगह लड़कों की शिक्षा पर ज्यादा खर्च करना पसंद करते हैं। पहुंचे पदों तक बहुत ही कम महिलाएं पहुंच पाई है।"
+   "text": "Discrimination and Atrocities Against Women:-- The literacy rate among women is 54%, whereas among men it is 76%. Similarly, only a limited number of girls who pass school have been able to move towards higher education because parents prefer to spend more on the education of boys rather than girls. Very few women have been able to reach high positions."
   },
   {
    "type": "text",
-   "text": "उच्च भुगतान अनुपात में औरतों की संख्या बहुत ही कम है।अभी महिला सांसदों की लोकसभा में संख्या 100% तक नहीं पहुंची और प्रांतीय विधानसभाओं में उनकी संख्या 50% से भी कम है।महिलाओं को ज्यादातर काम पैसे के लिए नहीं मिलते, पुरुषों की अपेक्षा उनको मजदूरी भी कम मिलती है,भले ही दोनों ने समान कार्य किया हो। लड़की का जन्म परिवार पर एक बोझ समझा जाता है क्योंकि उसे जनम से लेकर मृत्यु तक परिवार को कुछ न कुछ देना ही पड़ता है। शिक्षा के क्षेत्र में भी लड़कियों से भेदभाव किया जाता है। जहां लड़कों को जीवन यापन करने के लिए कोई न कोई काम सिखाया जाता है वही लड़कियों को रसोई तक ही सिमित रखा जाता है।"
+   "text": "The proportion of women in high-paying jobs is very small. So far, the number of women MPs in the Lok Sabha has not reached 100%, and in state legislative assemblies their number is even less than 50%. Most of women's work is not paid, and they also receive lower wages compared to men, even though both have done the same work. The birth of a girl is considered a burden on the family because from birth to death, the family has to give something or the other. Discrimination is also practised against girls in the field of education. While boys are taught some work to earn a livelihood, girls are confined to the kitchen."
   },
   {
    "type": "text",
-   "text": "पितृ प्रधान समाज - हमारा समाज पुरूष प्रधान समाज है। दिन प्रति महिलाओं की भागीदारी बढ़ रही है, इसके बावजूद महिलाएँ अभी पीछे हैं। इसलिए हमारे समाज को पितृ प्रधान समाज माना जाता है।"
+   "text": "Patriarchal Society - Our society is a male-dominated society. Despite women's participation increasing day by day, women are still behind. Therefore, our society is considered a patriarchal society."
   },
   {
    "type": "text",
-   "text": "निजी और सार्वजनिक विभाजन श्रम के लैंगिक विभाजन अधिकतर महिलाएँ अपने घरेलू काम के अतिरिक्त अपनी आमदनी के लिए कुछ न कुछ काम करती हैं लेकिन उनके काम को ज्यादा मूल्यवान नहीं माना जाता और उन्हें दिन रात काम करके भी उसका श्रेय नहीं मिलता। मनुष्य जाति की आबादी में औरतों का हिस्सा आधा है पर सार्वजनिक जीवन में खासकर राजनीति में उनकी भूमिका नगण्य ही है। विभिन्न देश में महिलाओं को वोट का अधिकार प्रदान करने के लिए आंदोलन हुए। इन आंदोलनों को नारीवादी आंदोलन कहा जाता है।"
+   "text": "Private and Public Division: Sexual division of labour. Most women do some work or the other for their income in addition to domestic work, but their work is not considered very valuable and they do not get credit for it even after working day and night. Women constitute half of the human population, yet their role in public life, especially in politics, is negligible. Movements took place in various countries to grant voting rights to women. These movements are called feminist movements."
   },
   {
    "type": "text",
-   "text": "जीवन के विभिन्न पहलू जिनमें भारत में स्त्रियों के साथ भेदभाव होता है वे निम्नलिखित हैं:--"
+   "text": "The various aspects of life in which women are discriminated against in India are as follows:--"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "१. समाज में महिलाओं का निम्न स्थान- भारतीय समाज में महिला को सदा पुरुष के दिन ही रखा गया है उससे कभी भी स्वतंत्र रूप से रहने का अवसर नहीं दिए गए हैं।",
-    "२. बालिकाओं के प्रति उपेक्षा -आज भी बालिकाओं की अनेक प्रकार से अवहेलना की जाती है लड़के के जन्म पर आज भी सभी बड़े खुश होते हैं और अन्य जेसन बनाते हैं परन्तु लड़की के जन्म पर िवार में चुपचाप हो जाता है दूसरी लड़की का जन्म परिवार पर एक बोझ समझा जाता क्योंकि उसे जनम से लेकर मिलते हैं तो परिवार को कुछ न कुछ देना ही पड़ता है तीसरे शिक्षा के क्षेत्र में भी लड़कियों से भेदभाव किया जाता है चौथे जबकि लड़कों का जीवन यापन के लिए कोई न कोई काम सिखाया जाता है लड़कियों को रसोई तक ही सीमित रखा जाता है।"
+    "1. Low status of women in society - In Indian society, women have always been kept subordinate to men; they have never been given opportunities to live independently.",
+    "2. Neglect of girl children - Even today, girl children are neglected in many ways. Even today, everyone is very happy at the birth of a boy and celebrates, whereas at the birth of a girl, silence falls over the family. Secondly, the birth of a girl is considered a burden on the family because from birth onwards, the family has to give something or the other. Thirdly, discrimination is also practised against girls in the field of education. Fourthly, while boys are taught some work to earn a livelihood, girls are confined to the kitchen."
    ]
   },
   {
    "type": "text",
-   "text": "साक्षरता दर के आधार पर ऊँची तनख्वाह वाले और ऊँचे पदों पर पहुँचने वाली महिलाओं की संख्या कम है। महिलाओं के घर के काम को मूल्यवान नहीं माना जाता। पुरूषों की तुलना में कम मजदूरी लड़की को जन्म लेने से पहले ही खत्म कर देना। महिलाओं के उत्पीड़न, शोषण और उन पर होने वाली हिंसा।"
+   "text": "On the basis of literacy rate, the number of women in high-paying jobs and reaching high positions is small. Women's household work is not considered valuable. Lower wages compared to men. Killing a girl child before she is even born. Harassment, exploitation, and violence against women."
   },
   {
    "type": "text",
-   "text": "सांप्रदायिकता:--अपने धर्म को ऊंचा समझना तथा दूसरे धर्मों को नीचा समझना और अपने धर्म से प्यार करना और दूसरे धर्मों से घृणा करने की प्रवृत्ति को सांप्रदायिकता कहते हैं।ऐसी भावना आप से जंगलों का मुख्य कारण बन जाती है और इस प्रकार प्रजातंत्र के मार्ग में एक बड़ी बाधा उपस्थित हो जाती है देश का बटवारा इसी भावना का परिणाम था। इस बुराई को निम्नलिखित विधियों से दूर किया जा सकता है:--"
+   "text": "Communalism:-- The tendency to consider one's own religion superior and other religions inferior, and to love one's own religion while hating other religions, is called communalism. Such a feeling becomes the main cause of mutual conflicts and thus creates a major obstacle in the path of democracy. The partition of the country was the result of this feeling. This evil can be removed by the following methods:--"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "१. शिक्षा द्वारा-शिक्षा के पाठ्यक्रम में सभी धर्मों की अच्छा है बताया जाए और विद्यार्थियों को सहिष्णुता एवं सभी धर्मों के प्रति आदर भाव सिखाया जाए।",
-    "२. प्रचार द्वारा- समाचार-पत्र रेडियो टेलीविजन आदि से जनता को धार्मिक सहिष्णुता की शिक्षा दी जाए।"
+    "1. Through education - The good aspects of all religions should be taught in the educational curriculum, and students should be taught tolerance and respect towards all religions.",
+    "2. Through publicity - The public should be educated in religious tolerance through newspapers, radio, television, etc."
    ]
   },
   {
    "type": "text",
-   "text": "धर्म और सांप्रदायिकता और राजनीति लेंगिक विभाजन के विपरीत धार्मिक विभाजन अक्सर राजनीति के मैदान में अभिव्यकत होता है। धार्मिक विभाजन को सम्प्रदायवाद कहते हैं। सम्प्रदायवाद के कारण देश में झगड़े होते हैं और शांति भंग होती है।ऐसे वातावरण में लोकतंत्र पनप नहीं सकता है। समुदायवाद के कारण देश के अंदर घृणा व मतभेद उत्पन्न होते हैं और देश की एकता समाप्त हो जाती हैं। इस प्रकार लोकतंत्र को खतरा पैदा हो जाता है।"
+   "text": "Religion, Communalism and Politics: Unlike gender division, religious division is often expressed in the field of politics. Religious division is called communalism. Communalism causes quarrels in the country and disturbs peace. Democracy cannot flourish in such an environment. Communalism generates hatred and differences within the country and destroys the unity of the country. Thus, a danger arises for democracy."
   },
   {
    "type": "text",
-   "text": "जब एक धर्म के विचारों को दूसरे से श्रेष्ठ माना जाने लगता है और कोई एक धार्मिक समूह अपनी माँगों को दूसरे समूह के विरोध में खड़ा करने लगता है। इस प्रक्रिया में जब राज्य अपनी सत्ता का इस्तेमाल किसी एक धर्म के पक्ष में करने लगता है तो स्थिति और विकट होने लगती है। राजनीति से धर्म और इस तरह जोड़ना ही सांप्रदायिकता या सम्प्रदायवाद है। लोकतंत्र की सफलता का आधार है जनता में सहनशीलता, साझेदारी, बंधुत्व, सभी के विचारों के प्रति सहिष्णुता आदि।"
+   "text": "When the ideas of one religion start being considered superior to another, and a religious group places its demands in opposition to another group, and in this process when the state starts using its power in favour of one religion, the situation becomes even more severe. Connecting religion with politics in this way is communalism. The basis of the success of democracy is tolerance, sharing, brotherhood, and respect for everyone's views among the people."
   },
   {
    "type": "text",
-   "text": "परन्तु सम्प्रदायवाद के कारण इन सभी के मार्ग में बाधा उत्पन्न हो जाती है।"
+   "text": "However, due to communalism, an obstacle is created in the path of all these."
   },
   {
    "type": "text",
-   "text": "सांप्रदायिकता के रूप एक धर्म को दूसरे धर्म से श्रेष्ठ मानना। अलग राजनीतिक इकाई बनाने की इच्छा। धर्म के पवित्र प्रतिकों, धर्मगुरूओं की भावनात्मक अपीलों का प्रयोग। संप्रदाय के आधार पर हिंसा, दंगा और नरसंहार धर्मनिरपेक्ष शासन भारत का संविधान किसी धर्म को विशेष दर्जा नहीं देता। किसी भी धर्म का पालन करने और प्रचार करने की आजादी। धर्म के आधार पर किए जाने वाले किसी तरह के भेदभाव को अवैधानिक घोषित। शासन को धार्मिक मामलों में दखल देने का अधिकार संविधान में किसी भी तरह के जातिगत भेदभाव का निषेध किया गया है।"
+   "text": "Forms of Communalism: Considering one religion superior to another religion. Desire to form a separate political unit. Use of sacred symbols of religion and emotional appeals of religious leaders. Violence, riots, and massacre on the basis of community. Secular Governance: The Constitution of India does not give a special status to any religion. Freedom to follow and propagate any religion. Any kind of discrimination on the basis of religion is declared illegal. The government has the right to intervene in religious matters. Any kind of caste-based discrimination is prohibited in the Constitution."
   },
   {
    "type": "text",
-   "text": "जातिवाद:-- जाति प्रथा आज भी भारतीय समाज का अभिन्न अंग है। समय पर इसमें अनेक बदलाव आते गए और अनेक सुधार को नहीं से सुधारने का प्रयत्न किया।भारतीय संविधान ने किसी भी प्रकार के जातिगत भेदभाव का निश्चित किया है और जाति व्यवस्था से पैदा होने वाले अन्याय को समाप्त करने पर जोर दिया है।"
+   "text": "Casteism:-- The caste system is still an integral part of Indian society. Over time, many changes came into it, and many reformers tried to reform it. The Indian Constitution has prohibited any kind of caste-based discrimination and emphasised ending the injustices arising from the caste system."
   },
   {
    "type": "text",
-   "text": "परन्तु इतना सब कुछ होने पर भी समकालीन भारत से जाति प्रथा विदा नहीं हुई है जाति व्यवस्था के कुछ पुराने पहलू आज भी विद्यमान है।अभी भी अधिकतर लोग अपनी जाति या कबीले नहीं विवाह करते हैं सदियों से जिन जातियों का पढ़ाई लिखाई के क्षेत्रों में प्रभुत्व स्थापित था वह आज भी है और आधुनिक शिक्षा में उन्हीं का बोल बाला है। जिन जातियों को पहले शिक्षा से वंचित रखा गया था उनके सदस्य अभी तक स्वाभाविक रूप से पिछड़े हुए हैं।"
+   "text": "Yet, despite all this, the caste system has not departed from contemporary India. Some old aspects of the caste system still exist today. Even now, most people marry within their own caste or tribe. The castes that had established dominance in the field of education for centuries still hold it today, and they continue to dominate modern education. Members of the castes that were earlier deprived of education naturally remain backward even today."
   },
   {
    "type": "text",
-   "text": "जिन लोगों का आर्थिक क्षेत्र में प्रभुत्व स्थापित था वे आज भी थोड़े बहुत अंतर के बाद मौजूद है। जाति और आर्थिक हैसियत मे काफी निकट का संबंध माना जाता है। देश में सवैधानिक प्रावधान के बावजूद युवा छोटी प्रथा अभी पूरी तरह से समाप्त नहीं हुई है।"
+   "text": "Those who had dominance in the economic sphere still exist today with minor changes. A very close relationship is considered to exist between caste and economic status. Despite constitutional provisions in the country, the practice of untouchability has not been completely eliminated yet."
   },
   {
    "type": "text",
-   "text": "राजनीति में जाति चुनाव क्षेत्र के मतदाताओं की जातियों का हिसाब ध्यान में रखना समर्थन हासिल करने के लिए जातिगत भावनाओं को उकसाना। देश के किसी भी एक संसदीय चुनाव क्षेत्र किसी एक जाति के लोगों का बहुमत नहीं है। कोई भी पार्टी किसी एक जाति या समुदाय के सभी लोगों का वोट हासिल नहीं कर सकती।"
+   "text": "Caste in Politics: Taking into account the caste composition of voters in a constituency. Provoking caste sentiments to gain support. No single parliamentary constituency in the country has a majority of people of any one caste. No party can win the votes of all the people of any one caste or community."
   },
   {
    "type": "text",
-   "text": "प्रश्न"
+   "text": "Questions"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. लैंगिक विभाजन का क्या अर्थ है?",
-    "2. नारीवाद का क्या अर्थ हैं?",
-    "3. सांप्रदायिक राजनीति का क्या अर्थ है?",
-    "4. किन्हीं दो प्रावधानों का जिक्र करें जो भारत को धर्म निरपेक्ष बनाते है।",
-    "5. लैंगिक श्रम विभाजन का क्या अर्थ है?",
-    "6. विभिन्न तरह की सांप्रदायिक राजनीति का ब्यौरा दें और सबके साथ एक – एक उदाहरण भी दें।"
+    "1. What is meant by gender division?",
+    "2. What is meant by feminism?",
+    "3. What is meant by communal politics?",
+    "4. Mention any two provisions that make India a secular state.",
+    "5. What is meant by sexual division of labour?",
+    "6. Give an account of different forms of communal politics and also give one example with each."
    ]
   },
   {
    "type": "text",
-   "text": "उत्तर:--"
+   "text": "Answers:--"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. लैंगिक विभाजन का अर्थ है बालक और बालिकाओं की संख्या का अनुपात।",
-    "2. नारीवाद का अर्थ होता है पुरुष और महिला के समान अधिकारों और अवसरों में विश्वास रखने वाले महिला या पुरुष।",
-    "3. चुनावी राजनीति में कई राजनेता विभिन्न धार्मिक समुदायों का सहारा लेते हैं चुनाव जीतने के लिए इस को सांप्रदायिक राजनीति कहा जाता है।",
-    "4. भारत को धर्म निर्देश बनाने वाले दो प्रावधान निम्नलिखित है:--",
-    "१. यह धर्म के आधार पर भेदभाव की मनाही करता है।",
-    "२. किसी धर्म समुदाय में सभी नागरिकों को बराबरी का अधिकार देता है।",
-    "5. काम के बंटवारे का ऐसा करेगा जिसमें घर के अंदर के सारे कार्य परिवार की ओर से करती हैं या अपनी देख रेख मे नौकरों या नौकरानियों से करती हैं। इसी को श्रम का लैंगिक विभाजन कहते हैं।",
-    "6. विभिन्न तरह की सांप्रदायिक राजनीति का ब्यौरा इस प्रकार है:--",
-    "१. सांप्रदायिकता से प्रेरित व्यक्ति अपने धर्म को औरों के धर्म से श्रेष्ठ मानने लगता है। अनेक धर्म गुरुओं को अपने धर्मां का गुडगाँव करते हुए हमने अक्सर देखा होगा वह अपने धर्म के पक्ष में पुल बांध देते हैं।",
-    "२. सांप्रदायिक विचारधारा सना इस्प्रेट में रहती है कि उनका अपना धर्म किसी न किसी ढंग से अपना प्रभुत्व स्थापित कर ले। जो लोग बहुसंख्यक होते हैं उनका यही प्रयत्न रहता है कि वे अल्पसंख्यक समुदाय के लोगों पर बहुसंख्या के बाद थोक दें जो संसदीय परंपराओं के सदा विरुद्ध होता है। ऐसा श्रीलंका में हो रहा है।",
-    "३. चुनावी राजनीति में कई राजनेता विभिन्न धार्मिक समुदायों की धार्मिक भावनाओं से खेलते हुए उन्हें उल्लू बनाने का प्रयत्न करते हैं और सीधे- सीधे लोग उनके बहकावे में आ जाते हैं।"
+    "1. Gender division means the ratio of the number of boys and girls.",
+    "2. Feminism means a woman or a man who believes in equal rights and opportunities for men and women.",
+    "3. In electoral politics, many politicians take the help of various religious communities to win elections; this is called communal politics.",
+    "4. Two provisions that make India secular are as follows:--",
+    "1. It prohibits discrimination on the grounds of religion.",
+    "2. It gives equal rights to all citizens in any religious community.",
+    "5. A system of division of work in which all the work inside the home is done by the women of the family, or done under their supervision through domestic helpers. This is called the sexual division of labour.",
+    "6. An account of different forms of communal politics is as follows:--",
+    "1. A person motivated by communalism begins to consider their own religion superior to the religions of others. We have often seen many religious leaders singing praises of their own religion; they heap excessive praise in favour of their religion.",
+    "2. Communal ideology always remains in the pursuit of establishing the dominance of its own religion in one way or another. Those who are in the majority try to impose majoritarian dominance on the people of the minority community, which is always against parliamentary traditions. This is happening in Sri Lanka.",
+    "3. In electoral politics, many politicians play with the religious sentiments of different religious communities and try to deceive them, and simple people fall into their trap."
    ]
   },
   {
    "type": "text",
-   "text": ". कई बार सांप्रदायिक राजनीति सबसे गन्दा रूप ले लेती है जो वे धर्म और संप्रदाय के आधार पर लोगों में आपसी दंगे तक करवा देती है जिसमें हजारों निर्दोष लोग मारे जाते हैं। कुछ ऐसा ही 1947 ई. में देश के विभाजन के समय हुआ जब हजारों लोग घटिया साम्प्रदायिक राजनीति का शिकार हुए।"
+   "text": "4. Many times, communal politics takes its ugliest form when it even causes mutual riots among people on the basis of religion and community, in which thousands of innocent people are killed. Something similar happened in 1947 CE at the time of the partition of the country, when thousands of people became victims of ugly communal politics."
   },
   {
    "type": "icons",
@@ -173,19 +173,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "सारांश"
+     "label": "Summary"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

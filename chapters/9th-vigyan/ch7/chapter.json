@@ -1,770 +1,770 @@
 {
- "title": "पाठ 7. जीवों में विविधता",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 7. Diversity in Living Organisms",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय-समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "एक यूकैरियोटिक कोशिका में केन्द्रक समेत कुछ झिल्ली से घिरे कोशिकांग होते है जिसके कारण कोशिकीय क्रिया अलग-अलग कोशिकाओं में दक्षतापूर्वक होती रहती है | जिन कोशिकाओं में झिल्‍लीयुक्त कोशिकांग और केन्द्रक नहीं होते हैं, उनकी जैव रासायनिक प्रक्रियाएँ भिन्न होती है | केन्द्रकयुक्त कोशिकाओं में बहुकोशिक जीव की निर्माण की क्षमता होती है, क्योंकि वे किसी खास कार्यों के लिए विशिष्टीकृत हो सकते है | कोशिकीय संरचना और कार्य वर्गीकरण का आधारभूत लक्षण है | जो कोशिकाएँ एक साथ समूह बनाकर किसी जीव का निर्माण करती हैं, उनमें श्रम-विभाजन पाया जाता है | जो जीव प्रकाश-संश्लेषण करते हैं, उन्हें पौधें कहते हैं | पौधों का शरीर भोजन बनाने की क्षमता के अनुसार विकसित होता है, जबकि जंतुओं का शरीर बाहर से भोजन ग्रहण करने के लिए विकसित होता है | कुछ जीव समूहों की शारीरिक संरचना में प्राचीन काल से लेकर आज तक कोई खास परिवर्तन नहीं हुआ है ऐसे जीव आदिम अथवा निम्न जीव कहते है | कुछ जीव समूहों की शारीरिक संरचना में पर्याप्त परिवर्तन दिखाई पड़ते है | उन्हें उच्च जीव कहते है | विकास के दौरान जीवों मैं जटिलता की संभावना बनी रहती है, इसलिए पुराने जीवों को साधारण और नए जीवों को अपेक्षाकृत जटिल भी कहा जा सकता है | CECH द्वारा प्रस्तावित वर्गीकरण में पांच जगत हैं - मोनेरा, प्रॉटिस्टा, फंजाई, प्लांटी और एनिमेलिया | वर्गीकरण की आधारभूत ईकाई जाति (स्पीशीज) है | शरीर की बनावट के दौरान जो लक्षण पहले दिखाई पड़ते है, उन्हें मूल लक्षण कहते है |"
+   "text": "A eukaryotic cell has membrane-bound organelles, including a nucleus, which allow cellular processes to be carried out efficiently in isolation from each other. Cells which do not have a demarcated nucleus and membrane-bound organelles have different biochemical pathways. Nucleated cells have the capacity to participate in making a multicellular organism because they can take up specialised functions. Therefore, cell structure and function is a basic characteristic of classification. Cells that group together to form a single organism exhibit division of labour. Organisms that perform photosynthesis are called plants. The body design of plants develops according to their ability to make food, whereas the body design of animals develops to acquire food from outside. Some groups of organisms have ancient body designs that have not changed very much since ancient times; such organisms are called primitive or lower organisms. Other groups of organisms show substantial changes in their body designs; they are called higher organisms. Because there is a possibility that complexity in design will increase over evolutionary time, older organisms can also be referred to as simple and newer organisms as relatively complex. The classification proposed by Whittaker has five kingdoms: Monera, Protista, Fungi, Plantae, and Animalia. The basic unit of classification is the species. The characteristics that appear first during the development of body design are called basic characteristics."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 7. जीवों में विविधता",
+   "caption": "Chapter 7. Diversity in Living Organisms",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "पाठगत- प्रश्न",
+   "text": "In-text Questions",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न 1: हम जीवधारियों का वर्गीकरण क्यों करते हैं?"
+   "text": "Q1: Why do we classify organisms?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 2: अपने चारों ओर फैले जीव रूपों की विभिन्‍्नता के तीन उदाहरण दें |"
+   "text": "Q2: Give three examples of the range of variations that you see in life-forms around you."
   },
   {
    "type": "text",
-   "text": "प्रश्न 3: जीवों के वर्गीकरण के लिए सर्वाधिक मुलभुत लक्षण क्या हो सकता है?"
+   "text": "Q3: Which do you think is a more basic characteristic for classifying organisms?"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(a) उनका निवास स्थान",
-    "(b) उनकी कोशिका संरचना"
+    "(a) The place where they live",
+    "(b) The kind of cells they are made of"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न 4: जीवों के प्रारंकिक विभाजन के लिए किस मूल लक्षण को आधार बनाया गया?"
+   "text": "Q4: What is the primary characteristic on which the broad division of organisms is made?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 5: किस आधार पर जंतुओं और वनस्पतियों को एक-दुसरे से भिन्न वर्ग में रखा जाता है?"
+   "text": "Q5: On what bases are plants and animals put into different categories?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 6: आदिम जीव Thee कहते हैं? ये तथाकथित उन्नत जीवों से किस प्रकार भिन्न हैं?"
+   "text": "Q6: Which organisms are called primitive and how are they different from the so-called advanced organisms?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 7: क्या उन्नत जीव और जटिल जीव एक होते हैं?"
+   "text": "Q7: Will advanced organisms be the same as complex organisms?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 8: मोनेरा अथवा प्रॉटिस्टा जैसे जीवों के वर्गीकरण के मापदंड क्या है?"
+   "text": "Q8: What is the criterion for classification of organisms as belonging to kingdom Monera or Protista?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 9: प्रकाश-संश्लेषण करने वाले एककोशिक युकैरिओटिक जीव को आप किस जगत में रखेंगे?"
+   "text": "Q9: In which kingdom will you place an organism which is single-celled, eukaryotic and photosynthetic?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 10: वर्गीकरण के विभिन्‍न पदानुक्रमों में किस समूह मैं सर्वाधिक समान लक्षण वाले सबसे कम जीवों को और किस समूह में सबसे ज्यादा संख्या में जीवों को रखा जायेगा?"
+   "text": "Q10: In the hierarchy of classification, which grouping will have the smallest number of organisms with maximum common characteristics and which will have the largest number of organisms?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 11: सरलतम पौधों को किस वर्ग में रखा गया है?"
+   "text": "Q11: Which division among plants has the simplest organisms?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 12: टेरिडोफाइटा और फैनारोगैम में क्या अंतर है?"
+   "text": "Q12: How are pteridophytes different from the phanerogams?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 13: जिम्नोस्पर्म और एन्जिओस्पर्म एक-दुसरे से किस प्रकार भिन्न हैं?"
+   "text": "Q13: How do gymnosperms and angiosperms differ from each other?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 14: पोरिफेरा और सिलेंटरेटा वर्ग के जंतुओं में क्या अंतर है?"
+   "text": "Q14: How do poriferan animals differ from coelenterate animals?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 15: एनालिडा के जंतु आर्थोपोडा के जंतुओं से किस प्रकार भिन्न हैं?"
+   "text": "Q15: How do annelid animals differ from arthropods?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 16: जल- स्थलचर और सरीसूप में क्या अंतर है?"
+   "text": "Q16: How do amphibians differ from reptiles?"
   },
   {
    "type": "text",
-   "text": "प्रश्न 17: पक्षी वर्ग और स्तनपायी वर्ग के जंतुओं में कया अंतर है?"
+   "text": "Q17: How do birds differ from mammals?"
   },
   {
    "type": "heading",
-   "text": "अभ्यास",
+   "text": "Exercise",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. जीवों के वर्गीकरण से क्या लाभ है?"
+   "text": "Q1. What are the advantages of classifying organisms?"
   },
   {
    "type": "text",
-   "text": "Q2. वर्गीकरण में पदानुक्रम निर्धारण के लिए दो लक्षणों में से आप किस लक्षण का चयन करेंगे?"
+   "text": "Q2. How would you choose between two characteristics to be used for developing a hierarchy in classification?"
   },
   {
    "type": "text",
-   "text": "Q3. जीवों के पांच जगत में वर्गीकरण के आधार की व्याख्या कीजिए |"
+   "text": "Q3. Explain the basis for grouping organisms into five kingdoms."
   },
   {
    "type": "text",
-   "text": "Q4. पादप जगत के प्रमुख वर्ग कौन हैं? इस वर्गीकरण का क्या आधार हैं?"
+   "text": "Q4. What are the major divisions in the Plantae? What is the basis for these divisions?"
   },
   {
    "type": "text",
-   "text": "Q5. वर्टीब्रिटा (कशेरुकी प्राणी) को विभिन्‍न वर्गों में बाँटने के आधार की व्याख्या कीजिए |"
+   "text": "Q5. Explain how animals in Vertebrata are classified into further subgroups."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त एवं महत्त्वपूर्ण प्रश्नोत्तरः",
+   "text": "Extra and Important Questions and Answers:",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "प्रश्न: उन जीवों के नाम बताइए जो वर्गीकरण से बाहर रखा गया है |"
+   "text": "Question: Name the organisms that are kept outside classification."
   },
   {
    "type": "text",
-   "text": "उत्तर: वायरस और प्रीओन (Prion) |"
+   "text": "Answer: Viruses and prions."
   },
   {
    "type": "text",
-   "text": "प्रश्न: आदिम जीव Fed कहते हैं?"
+   "text": "Question: Which organisms are called primitive organisms?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कुछ जीव समूहों की शारीरिक संरचना में प्राचीन काल से लेकर आज तक कोई खास परिवर्तन नहीं हुआ है | ऐसे जीवों को आदिम जीव कहते हैं |"
+   "text": "Answer: Some groups of organisms have body designs that have not changed very much since ancient times. Such organisms are called primitive organisms."
   },
   {
    "type": "text",
-   "text": "प्रश्न: उन्नत जीव [hog कहते हैं?"
+   "text": "Question: Which organisms are called advanced organisms?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कुछ जीव समूहों की शारीरिक संरचना में पर्याप्त परिवर्तन दिखाई पड़ते हैं | ऐसे जीवों को उन्नत जीव कहते हैं |"
+   "text": "Answer: Some groups of organisms show substantial changes in their body designs. Such organisms are called advanced organisms."
   },
   {
    "type": "text",
-   "text": "प्रश्न: पौधें किसे कहते हैं?"
+   "text": "Question: What are plants?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जो प्रकाश संश्लेषण की क्रिया संपन्न करते हैं, वे पौधें कहलाते हैं |"
+   "text": "Answer: Organisms that perform the process of photosynthesis are called plants."
   },
   {
    "type": "text",
-   "text": "प्रश्न: उस जीव जगत का नाम लिखिए जिनमें गमन के लिए सिलिया, फ्लैंजेला नामक संरचना पाई जाती है |"
+   "text": "Question: Name the kingdom of organisms in which structures called cilia or flagella are found for locomotion."
   },
   {
    "type": "text",
-   "text": "उत्तरः: प्रॉटिस्टा जगत |"
+   "text": "Answer: Kingdom Protista."
   },
   {
    "type": "text",
-   "text": "प्रश्न: व्हिटेकर के दूवरा प्रस्तुत जीवों के पांच जगत कौन से हैं?"
+   "text": "Question: What are the five kingdoms of organisms proposed by Whittaker?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जीवों के पांच जगत निम्नलिखित हैं -"
+   "text": "Answer: The five kingdoms of organisms are as follows -"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(1) मोनेरा",
-    "(2) प्रॉटिस्टा",
-    "(3) फंजाई",
-    "(4) प्लान्टी",
-    "(5) एनिमेलिया"
+    "(1) Monera",
+    "(2) Protista",
+    "(3) Fungi",
+    "(4) Plantae",
+    "(5) Animalia"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: उस जीव को क्या कहते हैं जो अपने भोजन के लिए सड़े गले कार्बोनिक पदार्थों पर निर्भर रहते हैं?"
+   "text": "Question: What are the organisms called that depend on decaying organic material for their food?"
   },
   {
    "type": "text",
-   "text": "उत्तर: मृतजीवी |"
+   "text": "Answer: Saprotrophs."
   },
   {
    "type": "text",
-   "text": "प्रश्न: सहजीविता किसे कहते है?"
+   "text": "Question: What is symbiosis?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कवकों की कुछ प्रजातियाँ नील हरित शैवाल (साइनों बैक्टीरिया) के साथ स्थायी अंतर सम्बन्ध बनाते है जिसे सहजीविता या सहजीवी सम्बन्ध कहते हैं |"
+   "text": "Answer: Some fungal species live in permanent mutually dependent relationships with blue-green algae (cyanobacteria). Such relationships are called symbiotic relationships or symbiosis."
   },
   {
    "type": "text",
-   "text": "प्रश्न: एक सहजीवी सम्बन्ध बनाने वाले जीव का नाम लिखिए |"
+   "text": "Question: Name an organism that forms a symbiotic relationship."
   },
   {
    "type": "text",
-   "text": "उत्तर: लाईकेन |"
+   "text": "Answer: Lichen."
   },
   {
    "type": "text",
-   "text": "प्रश्न: फंजाई वर्ग के दो जीवों के नाम लिखों |"
+   "text": "Question: Name two organisms of kingdom Fungi."
   },
   {
    "type": "text",
-   "text": "उत्तर: (1) dee (2) मशरूम"
+   "text": "Answer: (1) Yeast (2) Mushroom"
   },
   {
    "type": "text",
-   "text": "प्रश्न: प्रॉटिस्टा वर्ग में किस प्रकार के जीव आते है | दो जीवों का उदाहरण दीजिए |"
+   "text": "Question: What type of organisms belong to kingdom Protista? Give examples of two organisms."
   },
   {
    "type": "text",
-   "text": "उत्तर: प्रॉटिस्टा वर्ग में एक कोशिकीय युकैरिओटिक जीव आते हैं | उदाहरण: अमीबा और पैरामिशियम |"
+   "text": "Answer: Kingdom Protista includes unicellular eukaryotic organisms. Example: Amoeba and Paramecium."
   },
   {
    "type": "text",
-   "text": "प्रश्न: प्लान्टी वर्ग को कितने भागों में बाँटा गया है?"
+   "text": "Question: Into how many divisions is kingdom Plantae divided?"
   },
   {
    "type": "text",
-   "text": "उत्तर: Collec! वर्ग को पांच भागों में बाँटा गया है -"
+   "text": "Answer: Kingdom Plantae is divided into five divisions -"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(1) थैलॉफाइटा",
-    "(2) टेरिड्रोफाइटा",
-    "(3) ब्रायॉफाइटा",
-    "(4) जिम्नोस्पर्म",
-    "(5) एन्जियोस्पर्म"
+    "(1) Thallophyta",
+    "(2) Pteridophyta",
+    "(3) Bryophyta",
+    "(4) Gymnosperms",
+    "(5) Angiosperms"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: थैलोफाईटा के जीव मुख्य रूप से कहाँ पाए जाते हैं?"
+   "text": "Question: Where are the organisms of Thallophyta mainly found?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जल में |"
+   "text": "Answer: In water."
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर 1",
+   "text": "Extra Q&A 1",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न - फेनेरोगेम्स किसे कहते हैं?"
+   "text": "Question - What are phanerogams?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वे पौधे जिनमें जनन ऊतक पूर्ण विकसित एवं विभेदित होते हैं तथा जनन प्रकिया के पश्चात्‌ बीज उत्पन्न करते हैं, फेनेरोगेम्स कहलाते हैं।"
+   "text": "Answer - Plants with well-differentiated and fully developed reproductive tissues that ultimately make seeds after the reproductive process are called phanerogams."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - क्रिप्टोगैम किसे कहते हैं?",
+   "text": "Question - What are cryptogams?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर - वे जीव जिनमे जननांग प्रत्यक्ष होते हैं तथा इनमें बीज उत्पन्न करने की क्षमता नही होती है। अंत: ये क्रिप्टोगैम कहलाते हैं।"
+   "text": "Answer - Organisms whose reproductive organs are inconspicuous and which do not have the ability to produce seeds are called cryptogams."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जिम्नोस्पर्म और एंजियोस्पर्म में कोई दो अंतर लिखो।"
+   "text": "Question - Write any two differences between gymnosperms and angiosperms."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "जिम्नोस्पर्म एजियोस्पर्म"
+   "text": "Gymnosperms | Angiosperms"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "1. ये नग्न बीज उत्पन्न करते हैं। 1. ये फल के अंदर बीज उत्पन्न करते हैं।",
-    "2. ये पौधे बहवर्षीय सदाबहार तथा काष्ठीय होते हैं। 2. इनमें पष्पी पादप होते हैं।"
+    "1. They bear naked seeds. | 1. They bear seeds enclosed inside fruits.",
+    "2. These plants are perennial, evergreen, and woody. | 2. These are flowering plants."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्न - एनीमीलिया जगत् को कितने भागो में बाँटा गया हैं?",
+   "text": "Question - Into how many groups is kingdom Animalia divided?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर - एनीमीलिया जगत् को दो भागों में बाँटा गया हैं:-"
+   "text": "Answer - Kingdom Animalia is divided into two groups:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. कशेरूकी",
-    "2. अकशेरूकी"
+    "1. Vertebrates",
+    "2. Invertebrates"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - जीवों के वर्गीकरण के क्या लाभ है?"
+   "text": "Question - What are the advantages of classifying organisms?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जीवों के वर्गीकरण के लाभ -"
+   "text": "Answer - Advantages of classifying organisms -"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. यह जीवों के विभिन्‍न समूहो के बीच संबंध बताता हैं।",
-    "2. यह जीवों के विकास के बारे में बताता है।",
-    "3. यह विविध जीवों के अध्ययन को सरल बनाता है।"
+    "1. It shows the relationship between different groups of organisms.",
+    "2. It tells us about the evolution of organisms.",
+    "3. It makes the study of diverse organisms easier."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रश्न - वर्गीकरण विज्ञान का जनक किसे कहा जाता है?",
+   "text": "Question - Who is called the father of taxonomy?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर - केरोलस लिनियस।"
+   "text": "Answer - Carolus Linnaeus."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - मनुष्य का वैज्ञानिक नाम क्या है?",
+   "text": "Question - What is the scientific name of human?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - होमो सेपियन्स।"
+   "text": "Answer - Homo sapiens."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - Hed का वैज्ञानिक नाम क्या है?",
+   "text": "Question - What is the scientific name of frog?",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर - राना टिग्रीना।"
+   "text": "Answer - Rana tigrina."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - बिल्ली का वैज्ञानिक नाम क्या है?",
+   "text": "Question - What is the scientific name of cat?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उत्तर - फेलिस डोमेस्टिका।"
+   "text": "Answer - Felis domestica."
   },
   {
    "type": "text",
-   "text": "प्रश्न: बाघ का वैज्ञानिक नाम लिखिए |"
+   "text": "Question: Write the scientific name of tiger."
   },
   {
    "type": "text",
-   "text": "उत्तर: फैलिस फोरेस्टिका |"
+   "text": "Answer: Felis forestica."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - द्वि-नाम-नाम पद्धति से आप क्या समझते है?",
+   "text": "Question - What do you understand by binomial nomenclature?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर - प्रत्येक जीवों को सही पहचान के लिए दो नाम रखे गए है। एक पहला जीनस और दूसरा स्पीशीज का होता है। जिसे वैज्ञानिक नाम से जाना जाता है। जैसे - मनुष्य का वैज्ञानिक नाम होमो सेपियन्स है। होमो - मनुष्य के जीनस (वंश ) का नाम है। सेपियन्स - मनुष्य के स्पीशीज; जाति ) का नाम है।"
+   "text": "Answer - For the proper identification of every organism, two names are assigned: the first is of the genus and the second is of the species. This is known as the scientific name. For example, the scientific name of human is Homo sapiens. Homo is the name of the genus of human, and sapiens is the name of the species of human."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - दुवि-नाम-नाम पद्धति के क्या लाभ है?",
+   "text": "Question - What are the advantages of binomial nomenclature?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर - हम जीवों को उनके THT नाम से नहीं पहचान नहीं कर सकते है। क्योंकि हर भाषा और क्षेत्र मैं जीवों का अलग नाम है। जब हमें किसी जीव की वैज्ञानिक नाम का पता हो तो हम असानी से उसकी पहचान कर सकते हैं। दूवि-नाम-नाम पद्धति में पहला नाम जीनश तथा दूसरा नाम स्पिशिज का होता है।"
+   "text": "Answer - We cannot identify organisms by their common names because organisms have different names in every language and region. When we know the scientific name of an organism, we can easily identify it. In binomial nomenclature, the first name is of the genus and the second name is of the species."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - जीव जगत का सबसे बडा फाइलम कौन सा है?",
+   "text": "Question - Which is the largest phylum in the animal kingdom?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - आर्थोपोडा।"
+   "text": "Answer - Arthropoda."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जीव जगत का वह कौन सा फाइलम है जिसमें जीवों के शरीर खण्डयुक्त और पैर जुडे हुए होता है।"
+   "text": "Question - Which phylum in the animal kingdom has organisms with segmented bodies and jointed legs?"
   },
   {
    "type": "text",
-   "text": "उत्तर - आर्थोपोडा।"
+   "text": "Answer - Arthropoda."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - उस फाइलम का नाम बताइए जिनके शरीर पर कवच होता है?",
+   "text": "Question - Name the phylum of animals that have a shell on their body.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "उत्तर - मोलस्क।"
+   "text": "Answer - Mollusca."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - स्पाइरोगाइरा FAT है?",
+   "text": "Question - What is Spirogyra?",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "उतर. - स्पाइरोगाइरा एक शैवाल है। ये मुख्य रूप से जल में पाया जाता है। यह पादप जगत के थैलोफाइटा वर्ग का जीव उतर. हैं।"
+   "text": "Answer - Spirogyra is an alga. It is mainly found in water. It is an organism of the division Thallophyta of the plant kingdom."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पादप जगत का वह कौन सा वर्ग है जिसे पादप वर्ग का उभयचर कहा जाता है?"
+   "text": "Question - Which division of the plant kingdom is called the amphibians of the plant kingdom?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ब्रायोफाइटा।"
+   "text": "Answer - Bryophyta."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - बीजाणु किसे कहते है?",
+   "text": "Question - What are spores?",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "उत्तर - थैलोफाइटा, ब्रायोफाइटा, और टेरिडोफाइटा मैं नग्न भ्रूण पाए जाते है जिन्हें बीजाणु (spore ) कहा जाता है।"
+   "text": "Answer - Naked embryos are found in Thallophyta, Bryophyta, and Pteridophyta, which are called spores."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - सरलतम पौधों को किस वर्ग में रखा गया है?",
+   "text": "Question - In which division are the simplest plants placed?",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर - थैलोफाइटा।"
+   "text": "Answer - Thallophyta."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - जीवों के वर्गीकरण में कोशिकिय संरचना का अधार क्या है?",
+   "text": "Question - What is the basis of cellular structure in the classification of organisms?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - प्रोकैरियोटी कोशिका तथा यूकैरियोटी कोशिका।"
+   "text": "Answer - Prokaryotic cell and eukaryotic cell."
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्लांटी जगत के कौन से पादपों को क्रिप्टोगैम कहा जाता है। और क्यो?"
+   "text": "Question - Which plants of kingdom Plantae are called cryptogams, and why?"
   },
   {
    "type": "text",
-   "text": "उत्तर - थैलोफाइटा, ब्रायोफाइटा, और टेरिडोफाइटा को क्रिप्टोगैम कहा जाता है। क्योकि इनमें बीज उत्पन्न करने की क्षमता नही होती है।"
+   "text": "Answer - Thallophyta, Bryophyta, and Pteridophyta are called cryptogams because they do not have the ability to produce seeds."
   },
   {
    "type": "text",
-   "text": "प्रश्न - टेरिडोफाइटा और फैनरोगैम में क्या अंतर है।"
+   "text": "Question - What is the difference between Pteridophyta and Phanerogams?"
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "टेरिडोफाइटा -"
+   "text": "Pteridophyta -"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. इनमें बीज उत्पन्न करने की क्षमता नही होती है।",
-    "2. इनमें जननांग प्रत्यक्ष होते है।"
+    "1. They do not have the ability to produce seeds.",
+    "2. Their reproductive organs are inconspicuous."
    ]
   },
   {
    "type": "text",
-   "text": "फैनरोगैम -"
+   "text": "Phanerogams -"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1. जनन प्रक्रिया के पश्चात्‌ बीज उत्पन्न करते है।",
-    "2. जनन उतक पूर्ण विकसित होते हैं।"
+    "1. They produce seeds after the reproductive process.",
+    "2. Their reproductive tissues are well differentiated and fully developed."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: बाहय कंकाल एवं अंत: कंकाल में अंतर लिखिए |"
+   "text": "Question: Write the difference between exoskeleton and endoskeleton."
   },
   {
    "type": "text",
-   "text": "उत्तर: बाहय कंकाल एवं अंत:कंकाल में निम्न अंतर है |"
+   "text": "Answer: The differences between exoskeleton and endoskeleton are as follows."
   },
   {
    "type": "heading",
-   "text": "बाहय कंकाल अंत: कंकाल",
+   "text": "Exoskeleton | Endoskeleton",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. शरीर के बाहरी भाग 3 स्थित कठोर भाग को बाह्य कंकाल कहते है |",
-    "2. यह शरीर को आकार एवं रक्षा दोनों प्रदान करता है |",
-    "3. यह काईटिन एवं कैल्शियम कार्बनेट का बना होता है |",
-    "4. उदाहरण- आर्थोपोडा, इकाइनोडर्मेंटा एवं मोलस्का ON |",
-    "1. शरीर के भीतरी भाग में पाए जाने वाले कठोर भाग को अंत:कंकाल कहते है |",
-    "2. यह शरीर को केवल आकार प्रदान करता है |",
-    "3. यह अस्थि एवं उपास्थि का बना होता है |",
-    "4. उदाहरण- आदि, उभयचर, सरसृप, पक्षी एवं पायी OC आदि |"
+    "1. The hard part located on the outer part of the body is called the exoskeleton.",
+    "2. It provides both shape and protection to the body.",
+    "3. It is made up of chitin and calcium carbonate.",
+    "4. Examples - Phylum Arthropoda, Echinodermata, and Mollusca.",
+    "1. The hard part found in the inner part of the body is called the endoskeleton.",
+    "2. It only provides shape to the body.",
+    "3. It is made up of bone and cartilage.",
+    "4. Examples - Pisces, amphibians, reptiles, birds, and mammals, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: एक बीजपत्री तथा दुविबीजपत्री में क्या अंतर है?"
+   "text": "Question: What is the difference between monocots and dicots?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "heading",
-   "text": "एक बीजपत्री दूवि बीजपत्री",
+   "text": "Monocots | Dicots",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. इसमें एक बीजपत्र होता है | 1. इसमें दो बीजपत्र होते हैं |",
-    "2. उदाहरण: पेफियोपेडिलम 2. उदाहरण: आइपोमिया"
+    "1. It has one cotyledon. | 1. It has two cotyledons.",
+    "2. Example: Paphiopedilum | 2. Example: Ipomoea"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - पोरिफेरा जीवों में अनेक Dg पाये जाते हैं। इन जीवों में इन Bg का क्या कार्य है?"
+   "text": "Question - Many pores are found in Porifera organisms. What is the function of these pores in these organisms?"
   },
   {
    "type": "text",
-   "text": "उत्तर - इन छिद्रों के माध्यम से ये जीव जल, ऑक्सिजन और भोज्य पदार्थों का संचरण करते है?"
+   "text": "Answer - Through these pores, these organisms circulate water, oxygen, and food materials."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पोरिफेरा समुह के जीव समायतः कहाँ पाये जाते है? इनकी शरीर की बनावट कैसी होती है?"
+   "text": "Question - Where are organisms of group Porifera generally found? What is their body structure like?"
   },
   {
    "type": "text",
-   "text": "उत्तर - ये समुद्री अवास में पाये जाते हैं। इनका शरीर कठोर आवरण अथवा बाह्य कंकाल से ढका होता हैं।"
+   "text": "Answer - They are found in marine habitats. Their body is covered with a hard outer covering or exoskeleton."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पोरिफेरा समुह के जीवों को समान्यतः किस नाम से जाना जाता है?"
+   "text": "Question - By what name are the organisms of group Porifera commonly known?"
   },
   {
    "type": "text",
-   "text": "उत्तर - स्पांज के नाम से।"
+   "text": "Answer - Sponges."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जीवों के उस समुह का नाम बताइए जिनकी त्वाचा शल्क और प्लेटों से ढकी रहती हैं।"
+   "text": "Question - Name the group of organisms whose skin is covered with scales and plates."
   },
   {
    "type": "text",
-   "text": "उत्तर - मत्स्य वर्ग।"
+   "text": "Answer - Class Pisces."
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्राणी जगत के उस वर्ग का नाम लिखिए जिनमें नवजात के पोषण के लिए दुग्ध ग्रंथियाँ पाई जाती है।"
+   "text": "Question - Write the name of the class in the animal kingdom in which mammary glands are found for the nourishment of the newborn."
   },
   {
    "type": "text",
-   "text": "उत्तर - स्तनधारी वर्ग।"
+   "text": "Answer - Class Mammalia."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - उस स्तनधारी का नाम बताओं जो अंडे देते है?",
+   "text": "Question - Name the mammals that lay eggs.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "उत्तर - इकिइना और प्लेटिपस।"
+   "text": "Answer - Echidna and platypus."
   },
   {
    "type": "heading",
-   "text": "प्रश्न - सभी कशेरूकी जीवों में कौन से लक्षण पाये जाते है?",
+   "text": "Question - Which characteristics are found in all vertebrates?",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - सभी कशेरूकी जीवों में निम्नलिखित लक्षण पाये जाते है।"
+   "text": "Answer - The following characteristics are found in all vertebrates:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. नोटोकाड",
-    "2. पृष्ठनलनीय कशेरूक दंड एवं मेरूरज्जु",
-    "3. त्रिकोरिक शरीर",
-    "4. युग्मित FA थैली",
-    "5. देहगुहा"
+    "1. Notochord",
+    "2. Dorsal nerve cord and vertebral column",
+    "3. Triploblastic body",
+    "4. Paired gill pouches",
+    "5. Coelom"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - व्हेल किस अंग से साँस लेता है?"
+   "text": "Question - Through which organ does a whale breathe?"
   },
   {
    "type": "text",
-   "text": "उत्तर - फेफडे से।"
+   "text": "Answer - Through lungs."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पक्षी वर्ग एवं स्तनधारी में अंतर लिखिए।"
+   "text": "Question - Write the difference between class Aves and Mammalia."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "पक्षी स्तनधारी"
+   "text": "Aves | Mammalia"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. इनका शरीर पंखो से ढके रहते है।",
-    "2. आगे के दो पैर पंख में परिवर्तित हो जाते है। और ग्ध ग्रंथियाँ नहीं पाई जाती है |",
-    "3. ये अंडे देते हैं।",
-    "4. उदाहरण: कबूतर, मुर्गी आदि |",
-    "1. शरीर पर बाल युक्त त्वाचा पाया जाता है।",
-    "2. इनमें नवजात के पोषण के लिए दुग्ध ग्रंथियाँ पाई जाती है |",
-    "3. ये अपने जैेसे शिशु को जन्म देते है।",
-    "4. उदाहरण: मनुष्य, गाय, चूहा, बिल्ली आदि |"
+    "1. Their body is covered with feathers.",
+    "2. The two forelimbs are modified into wings, and mammary glands are not found.",
+    "3. They lay eggs.",
+    "4. Examples: Pigeon, hen, etc.",
+    "1. Skin with hair is found on the body.",
+    "2. Mammary glands are found in them for the nourishment of the newborn.",
+    "3. They give birth to young ones like themselves.",
+    "4. Examples: Human, cow, rat, cat, etc."
    ]
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर 2",
+   "text": "Extra Questions and Answers 2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "प्रश्न - थैलोपफाइटा समुह के जीवों का गुण लिखों।"
+   "text": "Question - Write the characteristics of organisms of group Thallophyta."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) इन पौधों की शारीरिक संरचना में विभेदीकरण नहीं पाया जाता है।",
-    "(ii) इस वर्ग के पौधें को समान्यतया शैवाल कहा जाता है।"
+    "(i) These plants do not have well-differentiated body design.",
+    "(ii) The plants in this group are commonly called algae."
    ]
   },
   {
    "type": "text",
-   "text": "(iii)यह जलीय पौधे होते है।"
+   "text": "(iii) These are aquatic plants."
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) (५४)उदाहरणार्थ, यूलोश्चिक्स, स्पाइरोगाइरा, कारा इत्यादि |"
+    "(iv) For example, Ulothrix, Spirogyra, Chara, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - ब्रायोपफाइटा समुह के जीवों का गुण लिखों।"
+   "text": "Question - Write the characteristics of organisms of group Bryophyta."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) इस प्रकार के पौधे जल्लीय तथा स्थल्लीय दोनों होते हैं, इसलिए इन्हें पादप वर्ग का उभयचर कहा जाता है।",
-    "(ii) यह पादप, तना और पत्तों जैसी संरचना में विभाजित होता है।",
-    "(iii) इसमें पादप शरीर के एक भाग से दूसरे भाग तक जल तथा दूसरी चीजों के संवहन के लिए विशिष्ट उतक नहीं पाए जाते हैं।",
-    "(iv) उदाहरणार्थ, मॉस; फ्रयूनेरियाद्ध, मार्वेकशिया आदि।"
+    "(i) Plants of this type are both aquatic and terrestrial; therefore, they are called the amphibians of the plant kingdom.",
+    "(ii) The plant body is commonly differentiated to form stem and leaf-like structures.",
+    "(iii) There is no specialised tissue for the conduction of water and other substances from one part of the plant body to another.",
+    "(iv) For example, moss (Funaria), Marchantia, etc."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - टेरिड्रॉपफाइटा समुह के जीवों का गुण लिखों।"
+   "text": "Question - Write the characteristics of organisms of group Pteridophyta."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "green"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) इस वर्ग के पौधें का शरीर जड़, तना तथा पत्ती में विभाजित होता है।",
-    "(ii) जल तथा अन्य पदार्थों के संवहन के लिए संवहन ऊतक भी पाए जाते हैं।",
-    "(iii) उदाहरणार्थ- मार्सीलिया, फर्न, हॉर्स-टेल-टेल इत्यादि।",
-    "(iv) नग्न भ्रूण पाए जाते हैं, जिन्हें बीजाणु;ऐचवतमद्ध कहते हैं।",
-    "(v) इसमें में जननांग अप्रत्यक्ष होते हैं।",
-    "(vi) इनमें बीज उत्पन्न करने की क्षमता नहीं होती है।"
+    "(i) The plant body of this group is differentiated into roots, stem, and leaves.",
+    "(ii) Specialised tissue is also found for the conduction of water and other substances.",
+    "(iii) For example - Marsilea, ferns, and horse-tails, etc.",
+    "(iv) Naked embryos are found, which are called spores.",
+    "(v) In them, the reproductive organs are hidden.",
+    "(vi) They do not have the ability to produce seeds."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - जिम्नॉस्पर्म के गुण लिखों।"
+   "text": "Question - Write the characteristics of Gymnosperms."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) इनमें नग्न बीज पाया जाता हैं।",
-    "(ii) ये बहुवर्षिय तथा काष्ठिय पौधे होते है।",
-    "(iii) उदहिरणार्थ-- पाइनस तथा साइकस।"
+    "(i) They bear naked seeds.",
+    "(ii) These are perennial and woody plants.",
+    "(iii) For example - Pinus and Cycas."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - जिम्नॉस्पर्म के गुण लिखों।"
+   "text": "Question - Write the characteristics of Gymnosperms."
   },
   {
    "type": "heading",
-   "text": "उत्तर",
+   "text": "Ans.",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) इन पौधें के बीज फलों के अंदर ढके होते हैं।",
-    "(ii) इन्हैं पुष्पी पादप भी कहा जाता है।",
-    "(iii) इनमें भोजन का संचय या तो बीजपत्रों में होता है या फिर भ्रूणपोष में।"
+    "(i) The seeds of these plants are enclosed inside fruits.",
+    "(ii) They are also called flowering plants.",
+    "(iii) Food is stored either in cotyledons or in the endosperm."
    ]
   },
   {
@@ -773,19 +773,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय-समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "पाठगत- प्रश्न"
+     "label": "In-text Questions"
     },
     {
      "icon": "ic_3",
-     "label": "अभ्यास"
+     "label": "Exercise"
     },
     {
      "icon": "ic_4",
-     "label": "अतिरिक्त एवं"
+     "label": "Extra and"
     }
    ]
   }

@@ -1,5 +1,5 @@
 {
- "title": "पाठ-7 हमारा देश : भारत",
+ "title": "Chapter-7 Our Country : India",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,11 +8,11 @@
    "blocks": [
     {
      "type": "text",
-     "text": "भारत एक बहुत बड़े भौगोलिक विस्तार वाला देश है। उत्तर में यह हिमालय के ऊँचे शिखरों से घिरा है। पश्चिम में अरब सागर , पूर्व में यह बंगाल की खाड़ी तथा दक्षिण में हिंद महासागर भारतीय प्रायद्वीप के तटों पर लहराते हैं।"
+     "text": "India is a country of vast geographical expanse. In the north, it is bound by the lofty Himalayas. The Arabian Sea in the west, the Bay of Bengal in the east and the Indian Ocean in the south, wash the shores of the Indian peninsula."
     },
     {
      "type": "text",
-     "text": "भारत का क्षेत्र फल 32.8 लाख किमी. है। उत्तर में कश्मीर से लेकर दक्षिण में कन्याकुमारी तक इसका विस्तार लगभग 32,00 किमी. है तथा पूर्व में अरुणाचल प्रदेश प्रदेश से लेकर पश्चिम में कच्छ तक इसका विस्तार लगभग 29,00 किमी. तक है।"
+     "text": "India has an area of about 3.28 million sq. km. The north-south extent from Kashmir to Kanyakumari is about 3,200 km. And the east-west extent from Arunachal Pradesh to Kuchchh is about 2,900 km."
     }
    ]
   },
@@ -21,16 +21,16 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "भारत की स्थिति :-",
+     "text": "Location Setting :-",
      "color": "orange"
     },
     {
      "type": "list",
      "color": "orange",
      "items": [
-      "भारत उत्तरी गोलार्ध में स्थित है। कर्क रेखा (23.30° उ.) देश के लगभग मध्य भाग से होकर गुजरती है। दक्षिण स उत्तर की ओर भारत की मुख्य भूमि का विस्तार 8.4 ° उ. तथा 37.6 ° उ. अक्षांशो के बीच है। पश्चिम से लेकर पूर्व तक भारत का विस्तार 68.7 ° पू. तथा 97.25 ° पू. देशांतरों के बीच है।",
-      "देशांतरीय विस्तार लगभग 29 के कारण यहाँ के दो छोर पर पर स्थित स्थानों के स्थानीय समय में बहुत अधिक अंतर् हो सकता था। इस तरह की दुरी पर स्थित दो स्थानों के बीच समय का अंतर् लगभग दो घंटे का होगा। प्रत्येक 1 देशांतर के लिए स्थानीय समय में 4 मिनट का अंतर होता है।",
-      "पश्चिम में गुजरात के अपेक्षा पूर्व के अरुणाचल प्रदेश में सूर्योदय लगभग दो घंटे पहले होता है।"
+      "India is located in the northern hemisphere. The Tropic of Cancer (23°30' N) passes almost halfway through the country. From south to north, main land of India extends between 8°4' N and 37°6' N latitudes. From west to east, India extends between 68°7' E and 97°25' E longitudes.",
+      "Due to great longitudinal extent of about 29°, there could be wide differences in local time of places located at two extreme points of India. The difference between these two points would be of about two hours. The local time changes by four minutes for every one degree of longitude.",
+      "The sun rises about two hours earlier in the east (Arunachal Pradesh) than in the west (Gujarat)."
      ]
     }
    ]
@@ -40,37 +40,37 @@
    "blocks": [
     {
      "type": "heading",
-     "text": "राजनीतिक एवं प्रशासनिक विभाजन :-",
+     "text": "Political and Administrative Divisions :-",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "भारत एक विशाल देश है। प्रशासनिक क्रियाकलापों के लिए देश को 28 राज्यों एवं 8 केन्द्रशसित प्रदशों में बाँटा गया है। 2 जून 2014 को तेलंगाना भारत का 29 वां राज्य बना। पहले यह आंध्र प्रदेश का एक भाग था।"
+     "text": "India is a vast country. For administrative purposes, the country is divided into 28 States and 8 Union Territories. Telangana became the 29th state of India on 2 June 2014. Earlier it was a part of Andhra Pradesh."
     },
     {
      "type": "text",
-     "text": "भारत की राजधानी – नई दिल्ली है। राज्यों का निर्माण मुख्यतः भाषाओं के आधार पर हुआ है। क्षेत्रफल की दृष्टि से सबसे बड़ा राज्य राजस्थान तथा सबसे छोटा राज्य गोवा है। राज्यों को जिलों में बाँटा गया है।"
+     "text": "Delhi is the national capital of India. The states have been formed mainly on the basis of languages. Rajasthan is the largest state and Goa is the smallest state in terms of area. The states are further divided into districts."
     }
    ]
   },
   {
    "type": "heading",
-   "text": "भौतिक विभाजन :-",
+   "text": "Physical Divisions :-",
    "color": "green"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "भारत में भौतिक आकृतियाँ विभिन्न प्रकार की है ; जैसे – पर्वत , पठार , मैदान , तट तथा द्वीपसमूह।",
-    "भारत के उत्तर में हिमालय है। हिम +आलय का मतलब होता है बर्फ का घर।",
-    "भारत के पश्चिमी भाग में भारतीय महामरुस्थल स्थित है।",
-    "उत्तरी मैदानों के दक्षिण में प्रायद्वीपीय पठार स्थित है।",
-    "पश्चिमी घाट के पश्चिम में तथा पूर्वी घाट के पूर्व में तटीय मैदान स्थित हैं।",
-    "गंगा एवं ब्रह्मपुत्र नदियाँ विश्व के सबसे बड़े डेल्टा का निर्माण करती है , जिसे सुंदरबन डेल्टा कहा जाता है।",
-    "भारत में दो द्वीपसमूह हैं :-",
-    "लक्षद्वीप द्वीपसमूह अरब सागर में स्थित हैं।",
-    "अंडमान एवं निकोबार द्वीपसमूह भारत से दक्षिण-पूर्व दिशा में बंगाल की खाड़ी में स्थित हैं।"
+    "India is marked by a diversity of physical features such as mountains, plateaus, plains, coasts and islands.",
+    "Standing as sentinels in the north are the lofty snow-capped Himalayas. Him+alaya means 'the abode of snow'.",
+    "In the western part of India lies the Great Indian Desert.",
+    "To the south of northern plains lies the Peninsular plateau.",
+    "To the West of the Western Ghats and the East of Eastern Ghats lie the Coastal plains.",
+    "The rivers Ganga and Brahmaputra form the world's largest delta, the Sundarbans delta.",
+    "Two groups of islands also form part of India :-",
+    "Lakshadweep Islands are located in the Arabian Sea.",
+    "The Andaman and the Nicobar Islands lie to the southeast of the Indian mainland in the Bay of Bengal."
    ]
   },
   {
@@ -82,115 +82,115 @@
   },
   {
    "type": "heading",
-   "text": "क्र. सं. राज्य        राजधानी",
+   "text": "S. No. State        Capital",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1 आंध्रप्रदेश   – अमरावती",
-    "2 अरुणाचल प्रदेश – ईटानगर",
-    "3 असम     – दिसपुर",
-    "4 बिहार    – पटना",
-    "5 छत्तीसगढ़   – रायपुर",
-    "6 गोवा     – पणजी",
-    "7 गुजरात    – गांधी नगर",
-    "8 हरियाणा    – चण्डीगढ़",
-    "9 हिमाचल प्रदेश  – शिमला",
-    "10 झारखंड   – रांची",
-    "11 कर्नाटक   – बेंगलुरु",
-    "12 केरल     – तिरुवनंतपुरम",
-    "13 मध्य प्रदेश  – भोपाल",
-    "14 महाराष्ट्र   -मुंबई",
-    "15 मणिपुर    – इम्फाल",
-    "16 मेघालय    – शिलोंग",
-    "17 मिज़ोरम    – आइज़ोल",
-    "18 नागालैंड   -कोहिमा",
-    "19 ओडिशा    -भुवनेश्वर",
-    "20 पंजाब    -चण्डीगढ़",
-    "21 राजस्थान   – जयपुर",
-    "22 सिक्किम   – गगंटोक",
-    "23 तमिलनाडु   – चेन्नई",
-    "24 तेलंगाना   – हैदराबाद",
-    "25 त्रिपुरा   – अगरतला",
-    "26 उत्तरप्रदेश  -लखनऊ",
-    "27 उत्तराखंड  – देहरादून",
-    "28 पश्चिम बंगाल   – कोलकाता"
+    "1 Andhra Pradesh – Amaravati",
+    "2 Arunachal Pradesh – Itanagar",
+    "3 Assam – Dispur",
+    "4 Bihar – Patna",
+    "5 Chhattisgarh – Raipur",
+    "6 Goa – Panaji",
+    "7 Gujarat – Gandhinagar",
+    "8 Haryana – Chandigarh",
+    "9 Himachal Pradesh – Shimla",
+    "10 Jharkhand – Ranchi",
+    "11 Karnataka – Bengaluru",
+    "12 Kerala – Thiruvananthapuram",
+    "13 Madhya Pradesh – Bhopal",
+    "14 Maharashtra - Mumbai",
+    "15 Manipur – Imphal",
+    "16 Meghalaya – Shillong",
+    "17 Mizoram – Aizawl",
+    "18 Nagaland - Kohima",
+    "19 Odisha - Bhubaneswar",
+    "20 Punjab - Chandigarh",
+    "21 Rajasthan – Jaipur",
+    "22 Sikkim – Gangtok",
+    "23 Tamil Nadu – Chennai",
+    "24 Telangana – Hyderabad",
+    "25 Tripura – Agartala",
+    "26 Uttar Pradesh - Lucknow",
+    "27 Uttarakhand – Dehradun",
+    "28 West Bengal – Kolkata"
    ]
   },
   {
    "type": "heading",
-   "text": "क्र. सं. केंद्र शासित प्रदेश राजधानी",
+   "text": "S. No. Union Territory Capital",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "1 अंडमान और निकोबार द्वीप – पोर्ट ब्लेयर",
-    "2 चंडीगढ़      – चंडीगढ़",
-    "3 दिल्ली      – दिल्ली",
-    "4 लद्दाख      – लेह",
-    "5 लक्षद्वीप     – कवरत्ती",
-    "6 पुडुचेरी     – पुडुचेरी",
-    "7 दादरा और नगर हवेली और दमन और दीव दमन",
-    "8 जम्मू और कश्मीर (गर्मियों में) **श्रीनगर** और (सर्दियों में) **जम्मू**"
+    "1 Andaman and Nicobar Islands – Port Blair",
+    "2 Chandigarh – Chandigarh",
+    "3 Delhi – Delhi",
+    "4 Ladakh – Leh",
+    "5 Lakshadweep – Kavaratti",
+    "6 Puducherry – Puducherry",
+    "7 Dadra and Nagar Haveli and Daman and Diu - Daman",
+    "8 Jammu and Kashmir (in summer) **Srinagar** and (in winter) **Jammu**"
    ]
   },
   {
    "type": "text",
-   "text": "देश के अन्य नाम – **हिन्दुस्तान, इंडिया, आर्यव्रत , भारत**"
+   "text": "Other names of the country – **Hindustan, India, Aryavarta, Bharat**"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "देश की राजधानी – **नई दिल्ली**",
-    "देश का क्षेत्रफल – **32,87,263**",
-    "भारत की राष्ट्रभाषा – **हिंदी**",
-    "कुल राज्य – **29**",
-    "केंद्र शासित प्रदेश – **7**",
-    "कुल जिले – **640**",
-    "कुल गाँव – **6.40 लाख (लगभग)**",
-    "देश का अक्षांशीय विस्तार – **84०उत्तरी अक्षांश से 37०6’ उत्तरी अक्षांश तक**",
-    "देश का देशान्तरीय विस्तार – **68०7’ पूर्वी देशांतर से 97०25’पूर्वी देशांतर तक**",
-    "पूर्व से पश्चिम तक देश का विस्तार – **2,934 कि. मी.**",
-    "उत्तर से दक्षिण तक देश का विस्तार – **3,21,4 कि. मी.**",
-    "मानक समय के लिए चयनित स्थान – **इलाहबाद**",
-    "देश के दक्षिण छोर से भूमध्य रेखा की दूरी – **876 कि.मी.**",
-    "देश की मुख्य भूमि पर सबसे दक्षिणी छोर – **कन्याकुमारी**",
-    "भारत की स्थलीय सीमा कुल लम्बाई – **15,200 कि. मी.**",
-    "भारत की सीमा से सटे देश – **नेपाल, भूटान, चीन, श्रीलंका, बांग्लादेश, म्यांमार, पाकिस्तान**",
-    "भारतीय सीमा को स्पर्श करनेवाला सागर तथा समुद्र – **हिन्द महासागर, अरब सागर , बंगाल की खाड़ी**",
-    "राष्ट्रीय आदर्श शब्द – **सत्यमेव जयते**",
-    "राष्ट्रीय फल – **आम**",
-    "राष्ट्रीय फूल – **कमल**",
-    "राष्ट्रीय खेल – **हॉकी**"
+    "Capital of the country – **New Delhi**",
+    "Area of the country – **32,87,263**",
+    "National language of India – **Hindi**",
+    "Total States – **29**",
+    "Union Territories – **7**",
+    "Total Districts – **640**",
+    "Total Villages – **6.40 lakh (approx.)**",
+    "Latitudinal extent of the country – **8°4' North latitude to 37°6' North latitude**",
+    "Longitudinal extent of the country – **68°7' East longitude to 97°25' East longitude**",
+    "East-west extent of the country – **2,934 km**",
+    "North-south extent of the country – **3,214 km**",
+    "Place selected for Standard Time – **Allahabad**",
+    "Distance from the southern tip of the country to the Equator – **876 km**",
+    "Southernmost point of the Indian mainland – **Kanyakumari**",
+    "Total length of India's land boundary – **15,200 km**",
+    "Countries sharing borders with India – **Nepal, Bhutan, China, Sri Lanka, Bangladesh, Myanmar, Pakistan**",
+    "Oceans and seas touching the Indian border – **Indian Ocean, Arabian Sea, Bay of Bengal**",
+    "National Motto – **Satyameva Jayate**",
+    "National Fruit – **Mango**",
+    "National Flower – **Lotus**",
+    "National Sport – **Hockey**"
    ]
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "सबसे अधिक वर्षा का स्थान – **मसिनाराम (मेघालय)**",
-    "सर्वाधिक घनी आबादी वाला राज्य – **बिहार**",
-    "सबसे अधिक वनों वाला राज्य – **असम**",
-    "सबसे अधिक जनसंख्या वाला नगर – **मुम्बई**",
-    "सबसे पूर्वी राज्य – **अरुणाचल प्रदेश**",
-    "सबसे पश्चिमी राज्य – **गुजरात**",
-    "सबसे उत्तरी राज्य – **कश्मीर**",
-    "सबसे दक्षिणी राज्य – **तमिलनाडू**",
-    "सर्वाधिक गानों वाली फिल्म – **इन्द्रसभा (1933)**",
-    "सबसे तेज गति से चलनेवाली रेलगाड़ी – **शताब्दी एक्सप्रेस (नई दिल्ली से भोपाल)**",
-    "सबसे महँगा नगर – **बैंगलोर**",
-    "सर्वाधिकार प्रदूषण फ़ैलाने वाला शहर – **कलकाता**",
-    "भारत की कुल भाषाएँ – **1952 (लगभग)**",
-    "सर्वोच्च राष्ट्रीय सम्मान – **भारत रत्न**",
-    "सर्वाधिकार अनूसूचित जाति वाला राज्य – **उत्तर प्रदेश**",
-    "सर्वाधिकार अनूसूचित जनजाति वाला राज्य – **मध्यप्रदेश**",
-    "सर्वाधिक साक्षरता वाला राज्य – **केरल (93.91 प्रतिशत)**",
-    "सबसे कम वर्ष का स्थान – **लेह**"
+    "Place with highest rainfall – **Mawsynram (Meghalaya)**",
+    "Most densely populated state – **Bihar**",
+    "State with the most forests – **Assam**",
+    "Most populous city – **Mumbai**",
+    "Easternmost state – **Arunachal Pradesh**",
+    "Westernmost state – **Gujarat**",
+    "Northernmost state – **Kashmir**",
+    "Southernmost state – **Tamil Nadu**",
+    "Film with the highest number of songs – **Indrasabha (1933)**",
+    "Fastest running train – **Shatabdi Express (New Delhi to Bhopal)**",
+    "Most expensive city – **Bengaluru**",
+    "Most polluted city – **Kolkata**",
+    "Total languages of India – **1952 (approx.)**",
+    "Highest National Honour – **Bharat Ratna**",
+    "State with largest Scheduled Caste population – **Uttar Pradesh**",
+    "State with largest Scheduled Tribe population – **Madhya Pradesh**",
+    "State with highest literacy rate – **Kerala (93.91 percent)**",
+    "Place with lowest rainfall – **Leh**"
    ]
   },
   {
@@ -199,19 +199,19 @@
    "items": [
     {
      "icon": "tricolor_flag",
-     "label": "भारत"
+     "label": "India"
     },
     {
      "icon": "lotus_flower",
-     "label": "राष्ट्रीय फूल: कमल"
+     "label": "National Flower: Lotus"
     },
     {
      "icon": "mango_fruit",
-     "label": "राष्ट्रीय फल: आम"
+     "label": "National Fruit: Mango"
     },
     {
      "icon": "hockey_stick",
-     "label": "राष्ट्रीय खेल: हॉकी"
+     "label": "National Sport: Hockey"
     }
    ]
   }

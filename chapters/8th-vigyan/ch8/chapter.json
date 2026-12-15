@@ -1,5 +1,5 @@
 {
- "title": "8. कोशिका-संरचना एवं प्रकार्य",
+ "title": "8. Cell - Structure and Functions",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
@@ -7,308 +7,308 @@
    "type": "list",
    "color": "green",
    "items": [
-    "सजीवों के संरचनात्मक एवं क्रियात्मक इकाई को कोशिका कहते है।",
-    "माइक्रोस्कोप एक यंत्र है जिससे कोशिका को देखा जा सकता है।",
-    "वह जीव जो एक ही कोशिका से बना हो वह एक कोशिकीय जीव कहलाता है। जैसे - - अमीबा और पारामिशियम।",
-    "कोशिका के साइटोप्लाज्म में कोशिकांग पाए जाते है |",
-    "एक ही प्रकार के कार्य करने वाले कोशिकाओं के समुह को उतक कहते है।",
-    "पादप कोशिका: इसमें कोशिका भिति उपस्थित रहता है, इसमें हरितलवक पाया जाता है। तथा केन्द्रक झिल्ली अनुपस्थित रहती है।",
-    "जंतु कोशिका: इसमें कोशिका भिति अनुपस्थित रहता है, इसमें हरितलवक नहीं पाया जाता है तथा केन्द्रक झिल्ली उपस्थित रहती है।",
-    "कोशिका के मुख्य अंगक कोशिका झ्लिलल्‍्ली, कोशिका द्रव्य और केन्द्रक है।",
-    "जीन क्रोमोसोम या गुणसूत्रा के द्वारा वहन किया जाता है यह अनुवांशिक गुणों को माता पिता से संतति में स्थांतरण को नियंत्रित करता हैं।",
-    "जीवित कोशिका के अंदर के सभी भागों को प्रोटोप्लाज्म कहा जाता हैं।",
-    "कॉमोसोम या गुणसूत्रा केवल कोशिका विभाजन के समय ही देखा जा सकता कॉमोसोम",
-    "कोशिका के प्रोटोप्लाज्म को कोशि का जीवित पदार्थ कहा जाता है?",
-    "हरे रंग के प्लास्टीड को क्लोरोप्लास्ट कहते है। कार्य: (i) यह पतों को हरा रंग प्रदान करता है। (ii) यह प्रकाशसंल्रेषण के लिए आवश्यक है।",
-    "फ्दक में धागे जैसी संरचना पाई जाती है जिन्हे क्रोमोसोम या गुणसूत्र फ्दक कहते है।",
-    "वे जीव जिनकी कोशिकाओं के केन्द्रक झ्लिल्‍्ली होती है उन्हे युकैरियोट्स कहते है।",
-    "वे जीव जिनकी कोशिकाओं के केन्द्रक, झिल्ली विद्ीन होती है उन्हे प्रोकेरियोट्स कहते है।",
-    "कोशिका द्रव्य में पाए जाने वाले कोशिकांगों के नाम: () माइटोकॉड्रिया (॥) गाल्जी बॉडी (iii) रिक्तिका (iv) राइबोसोम (v) लाइसोसोम |",
-    "जिस प्रकार विभिन्‍न ईटों को जोड कर भवन का निर्माण किया जाता है। उसी प्रकार विभिन्‍न कोशिकाएं एक दूसरे से जुड॒ कर प्रत्येक शरीर का निर्माण करती है। ईट भवन का संरचनात्मक इकाई होता है ठीक उसी प्राकर कोशिका उतक का, उतक अंगों का, और कई अंग मिलकर एक शरीर बनाती है। इस प्रकार कोशिका सजीवों में कोशिका मूलभूत संरचनात्मक इकाई है।"
+    "The structural and functional unit of living organisms is called a cell.",
+    "A microscope is an instrument with which a cell can be seen.",
+    "An organism made up of a single cell is called a unicellular organism, such as Amoeba and Paramecium.",
+    "Cell organelles are found in the cytoplasm of a cell.",
+    "A group of similar cells performing a specific function is called a tissue.",
+    "Plant cell: Cell wall is present in it, chloroplasts are found in it, and the nuclear membrane is absent.",
+    "Animal cell: Cell wall is absent in it, chloroplasts are not found in it, and the nuclear membrane is present.",
+    "The main components of a cell are cell membrane, cytoplasm, and nucleus.",
+    "Gene is carried by chromosomes; it controls the transfer of hereditary characteristics from parents to offspring.",
+    "The entire content of a living cell is known as protoplasm.",
+    "Chromosomes can be seen only when the cell divides.",
+    "The protoplasm of a cell is called the living substance of the cell.",
+    "Green coloured plastids are called chloroplasts. Functions: (i) They provide green colour to the leaves. (ii) They are essential for photosynthesis.",
+    "Thread-like structures are found in the nucleus, which are called chromosomes.",
+    "Organisms whose cells have a nuclear membrane are called eukaryotes.",
+    "Organisms whose cells have nuclear material without a nuclear membrane are called prokaryotes.",
+    "Names of cell organelles found in cytoplasm: (i) Mitochondria (ii) Golgi bodies (iii) Vacuole (iv) Ribosome (v) Lysosome.",
+    "Just as different bricks are assembled to make a building, similarly, different cells are assembled to make the body of every organism. Bricks are the structural units of a building; in the same way, cells form tissues, tissues form organs, and several organs together form a body. Thus, the cell is the basic structural unit of living organisms."
    ]
   },
   {
    "type": "heading",
-   "text": "अतिरिक्त प्रश्नोत्तर",
+   "text": "Additional Questions and Answers",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "8. कोशिका-संरचना एवं प्रकार्य",
+   "caption": "8. Cell - Structure and Functions",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका क्या है?"
+   "text": "Q - What is a cell?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सजीवों के संरचनात्मक एवं क्रियात्मक इकाई को कोशिका कहते है।"
+   "text": "Answer - The structural and functional unit of living organisms is called a cell."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस यंत्रा का नाम बताइए जिससे कोशिका को देखा जा सकता है।"
+   "text": "Q - Name the instrument with which a cell can be seen."
   },
   {
    "type": "text",
-   "text": "उत्तर - माइक्रोस्कोप।"
+   "text": "Answer - Microscope."
   },
   {
    "type": "text",
-   "text": "प्रश्न - एक कोशिकीय जीव क्या होते है?"
+   "text": "Q - What are unicellular organisms?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वह जीव जो एक ही कोशिका से बना हो वह एक कोशिकीय जीव कहलाता है। जैसे - - अमीबा और पारामिशियम।"
+   "text": "Answer - An organism made up of a single cell is called a unicellular organism, such as Amoeba and Paramecium."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका के किस भाग में कोशिकांग पाए जाते है?"
+   "text": "Q - In which part of the cell are cell organelles found?"
   },
   {
    "type": "text",
-   "text": "उत्तर - साइटोप्लाज्म में।"
+   "text": "Answer - In the cytoplasm."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उतक क्या है?"
+   "text": "Q - What is a tissue?"
   },
   {
    "type": "text",
-   "text": "उत्तर -एक ही प्रकार के कार्य करने वाले कोशिकाओं के समुह को उतक कहते है।"
+   "text": "Answer - A group of similar cells performing a specific function is called a tissue."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका के मुख्य अंगक या भाग कौन कौन से है?"
+   "text": "Q - What are the main components or parts of a cell?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कोशिका के मुख्य अंगक कोशिका झिल्ली, कोशिका द्रव्य और केन्द्रक है।"
+   "text": "Answer - The main components of a cell are cell membrane, cytoplasm, and nucleus."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका झिल्ली के अंदर पाए जाने वाले कोशिका अंगकों का नाम बताइए।"
+   "text": "Q - Name the cell organelles found inside the cell membrane."
   },
   {
    "type": "text",
-   "text": "उत्तर - कोशिका द्रव्य और केन्द्रक।"
+   "text": "Answer - Cytoplasm and nucleus."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जीन क्या है?"
+   "text": "Q - What is a gene?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जीन क्रोमोसोम या गुणसूत्रा के द्वारा वहन किया जाता है यह अनुवांशिक गुणों को माता पिता से संतति में स्थांतरण को नियंत्रित करता हैं।"
+   "text": "Answer - Gene is carried by chromosomes; it controls the transfer of hereditary characteristics from parents to offspring."
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्रोटोप्लाज्म कया है?"
+   "text": "Q - What is protoplasm?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जीवित कोशिका के अंदर के सभी भागों को प्रोटोप्लाज्म कहा जाता हैं।"
+   "text": "Answer - The entire content of a living cell is known as protoplasm."
   },
   {
    "type": "text",
-   "text": "प्रश्न - क्रोमोसोम या गुणसूत्रा कब देखा जा सकता है?"
+   "text": "Q - When can chromosomes be seen?"
   },
   {
    "type": "text",
-   "text": "उत्तर - क्रोमोसोम या गुणसूत्रा केवल कोशिका विभाजन के समय ही देखा जा सकता है।"
+   "text": "Answer - Chromosomes can be seen only when the cell divides."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका के किस भाग को कोशि का जीवित पदार्थ कहा जाता है?"
+   "text": "Q - Which part of the cell is called the living substance of the cell?"
   },
   {
    "type": "text",
-   "text": "उत्तर - प्रोटोप्लाज्म को।"
+   "text": "Answer - Protoplasm."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका क्या है?"
+   "text": "Q - What is a cell?"
   },
   {
    "type": "text",
-   "text": "उत्तर - सजीवों के संरचनात्मक एवं क्रियात्मक इकाई को कोशिका कहते है।"
+   "text": "Answer - The structural and functional unit of living organisms is called a cell."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उस यंत्रा का नाम बताइए जिससे कोशिका को देखा जा सकता है।"
+   "text": "Q - Name the instrument with which a cell can be seen."
   },
   {
    "type": "text",
-   "text": "उत्तर - माइक्रोस्कोप।"
+   "text": "Answer - Microscope."
   },
   {
    "type": "text",
-   "text": "प्रश्न - एक कोशिकीय जीव क्या होते है?"
+   "text": "Q - What are unicellular organisms?"
   },
   {
    "type": "text",
-   "text": "उत्तर - वह जीव जो एक ही कोशिका से बना हो वह एक कोशिकीय जीव कहलाता है। जैसे - - अमीबा और पारामिशियम।"
+   "text": "Answer - An organism made up of a single cell is called a unicellular organism, such as Amoeba and Paramecium."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका के किस भाग में कोशिकांग पाए जाते है?"
+   "text": "Q - In which part of the cell are cell organelles found?"
   },
   {
    "type": "text",
-   "text": "उत्तर - साइटोप्लाज्म में।"
+   "text": "Answer - In the cytoplasm."
   },
   {
    "type": "text",
-   "text": "प्रश्न - उतक क्या है?"
+   "text": "Q - What is a tissue?"
   },
   {
    "type": "text",
-   "text": "उत्तर -एक ही प्रकार के कार्य करने वाले कोशिकाओं के समुह को उतक कहते है।"
+   "text": "Answer - A group of similar cells performing a specific function is called a tissue."
   },
   {
    "type": "text",
-   "text": "प्रश्न - पादप कोशिका और जन्तु कोशिका में तीन अंतर लिखों।"
+   "text": "Q - Write three differences between a plant cell and an animal cell."
   },
   {
    "type": "text",
-   "text": "उत्तर - पादप कोशिका और जन्तु कोशिका में तीन अंतरः- पादप कोशिका जंतु कोशिका"
+   "text": "Answer - Three differences between a plant cell and an animal cell: Plant cell | Animal cell"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. इसमें _ कोशिका उपस्थित रहता है।",
-    "2. इसमें हरितलवक पाया टै।",
-    "3. केन्द्रक झिल्ली अनुपस्थित रहती ह है।",
-    "1. इसमें _ कोशिका पस्थित रहता है।",
-    "2. इसमें हरितलवक नहीं पाया जाता दर",
-    "3. केन्द्रक झिल्ली उपस्थित रहती टै।"
+    "1. Cell wall is present in it.",
+    "2. Chloroplasts are found in it.",
+    "3. Nuclear membrane is absent.",
+    "1. Cell wall is absent in it.",
+    "2. Chloroplasts are not found in it.",
+    "3. Nuclear membrane is present."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका के मुख्य अंगक या भाग कौन कौन से है?"
+   "text": "Q - What are the main components or parts of a cell?"
   },
   {
    "type": "text",
-   "text": "उत्तर - कोशिका के मुख्य अंगक कोशिका झिल्ली, कोशिका द्रव्य और केन्द्रक है।"
+   "text": "Answer - The main components of a cell are cell membrane, cytoplasm, and nucleus."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका झिल्ली के अंदर पाए जाने वाले कोशिका अंगकों का नाम बताइए।"
+   "text": "Q - Name the cell organelles found inside the cell membrane."
   },
   {
    "type": "text",
-   "text": "उत्तर - कोशिका द्रव्य और केन्द्रक।"
+   "text": "Answer - Cytoplasm and nucleus."
   },
   {
    "type": "text",
-   "text": "प्रश्न - जीन क्या है?"
+   "text": "Q - What is a gene?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जीन क्रोमोसोम या गुणसूत्रा के द्वारा वहन किया जाता है यह अनुवांशिक गुणों को माता पिता से संतति में स्थांतरण को नियंत्रित करता हैं।"
+   "text": "Answer - Gene is carried by chromosomes; it controls the transfer of hereditary characteristics from parents to offspring."
   },
   {
    "type": "text",
-   "text": "प्रश्न - प्रोटोप्लाज्म क्या है?"
+   "text": "Q - What is protoplasm?"
   },
   {
    "type": "text",
-   "text": "उत्तर - जीवित कोशिका के अंदर के सभी भागों को प्रोटोप्लाज्म कहा जाता हैं।"
+   "text": "Answer - The entire content of a living cell is known as protoplasm."
   },
   {
    "type": "text",
-   "text": "प्रश्न - क्रोमोसोम या गुणसूत्रा कब देखा जा सकता है?"
+   "text": "Q - When can chromosomes be seen?"
   },
   {
    "type": "text",
-   "text": "उत्तर - क्रोमोसोम या गुणसूत्रा केवल कोशिका विभाजन के समय ही देखा जा सकता है।"
+   "text": "Answer - Chromosomes can be seen only when the cell divides."
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका के किस भाग को कोशि का जीवित पदार्थ कहा जाता है?"
+   "text": "Q - Which part of the cell is called the living substance of the cell?"
   },
   {
    "type": "text",
-   "text": "उत्तर - प्रोटोप्लाज्म को।"
+   "text": "Answer - Protoplasm."
   },
   {
    "type": "text",
-   "text": "प्रश्न - क्लोरोप्लास्ट किसे कहते है? इसका कार्य लिखों।"
+   "text": "Q - What are chloroplasts? Write their functions."
   },
   {
    "type": "text",
-   "text": "उत्तर - हरे रंग के प्लास्टीड को क्लोरोप्लास्ट कहते है।"
+   "text": "Answer - Green coloured plastids are called chloroplasts."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) यह पतों को हरा रंग प्रदान करता है।",
-    "(ii) यह प्रकाशसंल्षेषण के लिए आवश्यक है।"
+    "(i) They provide green colour to the leaves.",
+    "(ii) They are essential for photosynthesis."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - क्रोमोसोम या गुणसूत्र कया है?"
+   "text": "Q - What are chromosomes?"
   },
   {
    "type": "text",
-   "text": "उत्तर - केनद्रक में धागे जैसी संरचना पाई जाती है जिन्हे क्रोमोसोम या गुणसूत्र कहते है।"
+   "text": "Answer - Thread-like structures found in the nucleus are called chromosomes."
   },
   {
    "type": "text",
-   "text": "प्रश्न - युकैरियोटिक और प्रोकैरियोटिक कोशिकाओं में अंतर लिखिए।"
+   "text": "Q - Write the differences between eukaryotic and prokaryotic cells."
   },
   {
    "type": "text",
-   "text": "उत्तर - युकैरियोटिक और प्रोकैरियोटिक कोशिकाओं में अंतरः युकरयटककशिकाकरयटककशिका"
+   "text": "Answer - Differences between eukaryotic and prokaryotic cells: Eukaryotic Cell | Prokaryotic Cell"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "1. वे जीव जिनकी कोशिकाओं के केन्द्रक 1. वे जीव जिनकी कोशिकाओं के केन्द्रक, झिल्ली होती है उन्हे युकैरियोट्स कहते झिल्ली विहीन होती है उन्हे प्रोकैरियोट्स है। है।",
-    "2. सभी बहुकोशिकिय जीव। 2. उदाहरण: जीवाणु और नील हरित शैवाल।"
+    "1. Organisms whose cells have a nuclear membrane are called eukaryotes. | 1. Organisms whose cells lack a nuclear membrane are called prokaryotes.",
+    "2. All multicellular organisms. | 2. Examples: Bacteria and blue-green algae."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - कोशिका द्रव्य पाए जाने वाले कोशिकागों के नाम लिखिए।|"
+   "text": "Q - Write the names of cell organelles found in cytoplasm."
   },
   {
    "type": "text",
-   "text": "उत्तर - कोशिका द्रव्य पाए जाने वाले कोशिकांगों के नाम:-"
+   "text": "Answer - Names of cell organelles found in cytoplasm:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) माइटोकॉड्रिया",
-    "(ii) गाल्जी बॉडी",
-    "(iii) रिक्तिका",
-    "(iv) राइबोसोम",
-    "(v) लाइसोसोम"
+    "(i) Mitochondria",
+    "(ii) Golgi bodies",
+    "(iii) Vacuole",
+    "(iv) Ribosome",
+    "(v) Lysosome"
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न - समझाइए, क्लोरोप्लास्ट पादप कोशिकाओ में क्यों पाया जाता है?"
+   "text": "Q - Explain why chloroplasts are found only in plant cells."
   },
   {
    "type": "text",
-   "text": "उत्तर - पादप अपना भोजन स्वयं प्रकाश संल्लैषण की क्रिया द्वारा बनाता है। जबकि प्रकाश संल्लैषण में क्लोरोफिल की आवश्यकता होती है जिसे क्लोरोप्लास्ट कहते है। यह पौधो और उसकी पतियों को हरा रंग प्रदान करता है। इसलिए यह पौधों के लिए महत्त्वपूर्ण है।"
+   "text": "Answer - Plants make their own food by the process of photosynthesis. Photosynthesis requires chlorophyll, which is contained in chloroplasts. They provide green colour to plants and their leaves. Therefore, they are important for plants."
   },
   {
    "type": "text",
-   "text": "प्रश्न - सजीवों में कोशिका मूलभूत संरचनात्मक इकाई है। समझाइए।"
+   "text": "Q - Cells are the basic structural units of living organisms. Explain."
   },
   {
    "type": "text",
-   "text": "उत्तर - जिस प्रकार विभिन्‍न ईटों को जोड कर भवन का निर्माण किया जाता है। उसी प्रकार विभिन्‍न कोशिकाएं एक दूसरे से जुड॒ कर प्रत्येक शरीर का निर्माण करती है। ईट भवन का संरचनात्मक इकाई होता है ठीक उसी प्राकर कोशिका उतकका, उतक अंगों का, और कई अंग मिलकर एक शरीर बनाती है। इस प्रकार कोशिका सजीवों में कोशिका मूलभूत संरचनात्मक इकाई है।"
+   "text": "Answer - Just as different bricks are assembled to make a building, similarly, different cells are assembled to make the body of every organism. Bricks are the structural units of a building; in the same way, cells form tissues, tissues form organs, and several organs together form a body. Thus, the cell is the basic structural unit of living organisms."
   },
   {
    "type": "icons",
@@ -316,19 +316,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अतिरिक्त प्रश्नो"
+     "label": "Additional Questions"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

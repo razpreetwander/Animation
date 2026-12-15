@@ -1,93 +1,93 @@
 {
- "title": "पाठ-8 खुशहाल गाँव और समृद्ध शहर",
+ "title": "Chapter 8: Vital Villages, Thriving Towns",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "def",
-   "term": "लोहे के औज़ार और खेती :-",
-   "text": "उपमहाद्वीप में लोहे का प्रयोग लगभग 3,000 साल पहले शुरू हुआ। महापाषाण कब्रों में लोहे के औज़ार और हथियार बड़ी संख्या में मिले हैं।जंगलों को साफ करने के लिए कुल्हाड़ियाँ , जुताई के लिए हलों के फाल का इस्तेमाल शामिल है।",
+   "term": "Iron tools and agriculture:",
+   "text": "The use of iron began in the subcontinent around 3,000 years ago. Some of the largest collections of iron tools and weapons were found in the megalithic burials. These included axes for clearing forests, and the iron ploughshare for ploughing.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "कृषि उत्पादन बढ़ाने के लिए उठाए गए कुछ कदम :-",
-   "text": "कृषि के विकास में नए औज़ार तथा रोपाई महत्वपूर्ण कदम थे , उसी तरह सिंचाई के लिए नहरें , तालाब , कत्रीम जलाशय बनाए गए।",
+   "term": "Steps to increase agricultural production:",
+   "text": "While new tools and the system of transplantation increased production, irrigation was also used. Things that were built for irrigation included canals, wells, tanks, and artificial lakes.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "गाँवों में कौन रहते थे :-",
+   "text": "Who lived in the villages:",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इस उपमहाद्वीप के दक्षिणी तथा उत्तरी हिस्सों के अधिकांश गाँवों में कम से कम तीन तरह के लोग रहते थे।"
+   "text": "There were at least three different kinds of people living in most villages in the southern and northern parts of the subcontinent."
   },
   {
    "type": "def",
-   "term": "तमिल क्षेत्र में –",
-   "text": "बड़े भूस्वामियों जो वेल्लला कहलाते थे। साधारण हलवाहों को उणवारऔर भूमिहीन मजदूर , दास कडैसियार और आदिमई कहलाते थे।",
+   "term": "In the Tamil region:",
+   "text": "Large landowners were known as vellalar, ordinary ploughmen were known as uzhavar, and landless labourers, including slaves, were known as kadaisiyar and adimai.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "देश के उत्तरी हिस्से में –",
+   "text": "In the northern part of the country:",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "ग्राम भोजक –",
-   "text": "गाँव का प्रधान व्यक्ति ग्राम -भोजक कहलाता था। यह गांव का प्रधान होता था और अक्सर यह एक ही परिवार के लोग इस पद पर कई पीढ़ियों तक रहते थे , यह एक अनुवांशिक पद था यह गांव का बड़ा भू स्वामी होता था अपनी जमीं पर दास , मजदुर से काम लेता था यह गांव में कर वसूलता और राजा को देता था यह कभी कभी न्यायधीश और पुलिस का काम भी करता था",
+   "term": "Grama Bhojaka:",
+   "text": "The village headman was known as the grama bhojaka. Usually, men from the same family held the position for generations, so the post was hereditary. The grama bhojaka was often the largest landowner. Generally, he had slaves and hired workers to cultivate the land. Besides, as he was powerful, the king often used him to collect taxes from the village. He also functioned as a judge, and sometimes as a policeman.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "स्वतंत्र कृषक –",
-   "text": "ग्राम-भोजकों के आलावा अन्य स्वतंत्र कृषक भी होते थे , जिन्हे गृहपति कहते थे। इन में ज्यादातर छोटे किसान ही होते थे ।",
+   "term": "Independent farmers:",
+   "text": "Apart from the gramabhojaka, there were other independent farmers, known as grihapatis, most of whom were smaller landowners.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "दास या कर्मकार –",
-   "text": "इनके पास स्वयं की जमींन नहीं होती थी और यह दुसरो की जमीं पर कार्य करते थे कछ लोहार , कुम्हार , बढ़ई , बुनकर , शिल्पकार तथा कुछ दास कर्मकार भी थे।",
+   "term": "Dasa or Karmakara:",
+   "text": "And then there were men and women such as the dasa karmakara, who did not own land, and had to earn a living working on the fields owned by others. In most villages there were also some crafts persons such as the blacksmith, potter, carpenter and weaver.",
    "color": "purple"
   },
   {
    "type": "figure",
    "svg": "art/village_tiers.svg",
    "width": 58,
-   "caption": "गाँवों के प्रमुख वर्ग: तमिल और उत्तरी भारत",
+   "caption": "Main classes in villages: Tamil region and Northern India",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "संगम साहित्य –",
-   "text": "तमिल की प्राचीन रचनाओं को संगम साहित्य कहते है इनकी रचना 2,300 साल पहले की गई, संगम साहित्य इसलिए कहा जाता है क्योकि मदुरै के कवियों के सम्मेलन में इनका संकलन किया गया है।",
+   "term": "Sangam literature:",
+   "text": "Some of the earliest works in Tamil, known as Sangam literature, were composed around 2,300 years ago. These texts were called Sangam because they were supposed to have been composed and compiled in assemblies (known as sangams) of poets that were held in the city of Madurai.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "आहात सिक्के :-",
-   "text": "सबसे पुराने आहत सिक्के थे , जो करीब 500 साल चले। चाँदी या ताँबे के सिक्को पर विभिन्न आकृतियों को आहत क्र बनाए जाने के कारण इन्हे आहत सिक्का कहा जाता था।",
+   "term": "Punch-marked coins:",
+   "text": "The earliest coins which were in use for about 500 years were punch-marked coins. They have been given this name because the designs were punched on to the metal — silver or copper.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "नगर :-",
-   "text": "अनेक गतिविधियों के केंद्र अक्सर कई कारणों से महत्वपूर्ण हो जाते थे , उदाहरण के लिए मथुरा 2500 साल से भी ज़्यादा समय से एक महत्वपूर्ण नगर रह है। 2,000 साल पहले मथुरा कुषाणों की दूसरी राजधानी बनी। मथुरा बेहतरीन मूर्तियाँ बनाने का केंद्र था। मथुरा एक धर्मिक केंद्र बह रहा है।",
+   "term": "Towns:",
+   "text": "Often, a single town was important for a variety of reasons. For example, Mathura has been an important settlement for more than 2,500 years. Around 2,000 years ago, Mathura became the second capital of the Kushanas. Mathura was a centre where some extremely fine sculpture was produced. Mathura has also been a religious centre.",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "शिल्प तथा शिल्पकार :-",
-   "text": "पुरास्थलों से शिल्पों के नमूने मिले हैं। इनमें मिट्टी के बहुत ही पतले और सुंदर बर्तन मिले , जिन्हें उत्तरी काले चमकीले पात्र कहा जाता है क्योंकि ये ज़्यादातर उपमहाद्वीप के ऊपरी भाग में मिले हैं। अनेक शिल्पकार तथा व्यापारी अपने-अपने संघ बनाने लगे थे जिन्हे श्रेणी कहते थे। काम प्रशिक्षण देना , कच्चा मॉल उपलब्ध करना , मेल का वितरण करना था।",
+   "term": "Crafts and craftspersons:",
+   "text": "We have archaeological evidence for crafts from sites. These include extremely fine pottery, known as the Northern Black Polished Ware, as it is generally found in the northern part of the subcontinent. Many crafts persons and merchants now formed associations known as shrenis. These shrenis provided training, procured raw material, and distributed the finished product.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "सूक्ष्म निरीक्षण :-",
-   "text": "अरिकामेडु (पुदुच्चेरी) 2,200 से 1,900 साल पहले एक पत्तन था , यहाँ दूर-दूर से आए जहाजों से सामान उतारे जाते थे। इस स्थान से भू-मध्ये सागरिये एफोरा जैसे पात्र मिले है। इनमे तेल या शराब जैसे तरल रखे जा सकते थे।",
+   "term": "A closer look:",
+   "text": "Between 2,200 and 1,900 years ago, Arikamedu (in Puducherry) was a coastal settlement where ships unloaded goods from distant lands. Mediterranean pottery such as amphorae (tall double-handled jars that contained liquids such as wine or oil) have been found here.",
    "color": "red"
   },
   {
@@ -96,15 +96,15 @@
    "items": [
     {
      "icon": "iron_plow",
-     "label": "लोहे के औज़ार"
+     "label": "Iron tools"
     },
     {
      "icon": "punch_coin",
-     "label": "आहत सिक्के"
+     "label": "Punch-marked coins"
     },
     {
      "icon": "nbpw_pot",
-     "label": "उत्तरी काले चमकीले पात्र"
+     "label": "Northern Black Polished Ware"
     }
    ]
   }

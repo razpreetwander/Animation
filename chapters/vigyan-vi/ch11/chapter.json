@@ -1,5 +1,5 @@
 {
- "title": "पाठ-11 प्रकाश-छायाएँ एवं परावर्तन",
+ "title": "Chapter 11: Light, Shadows and Reflections",
  "subtitle": "",
  "hero": "art/hero.svg",
  "blocks": [
@@ -8,18 +8,30 @@
    "blocks": [
     {
      "type": "def",
-     "term": "दीप्त वस्तुएं :-",
-     "text": "जो वस्तुएं स्वयं प्रकाश उत्सर्जित करती हैं, उन्हें दीप्त वस्तुएं कहते हैं। जैसे—सूर्य, तारे, जुगनू, विद्युत् का बल्ब आदि।",
+     "term": "Luminous objects:",
+     "text": "Objects that emit light of their own are called luminous objects. For example—the Sun, stars, firefly, electric bulb, etc.",
      "color": "orange"
     },
     {
      "type": "icons",
      "color": "orange",
      "items": [
-      { "icon": "sun_glow", "label": "सूर्य" },
-      { "icon": "bulb", "label": "विद्युत् बल्ब" },
-      { "icon": "glass_ic", "label": "काँच (पारदर्शी)" },
-      { "icon": "wood_ic", "label": "लकड़ी (अपारदर्शी)" }
+      {
+       "icon": "sun_glow",
+       "label": "Sun"
+      },
+      {
+       "icon": "bulb",
+       "label": "Electric bulb"
+      },
+      {
+       "icon": "glass_ic",
+       "label": "Glass (transparent)"
+      },
+      {
+       "icon": "wood_ic",
+       "label": "Wood (opaque)"
+      }
      ]
     }
    ]
@@ -29,20 +41,20 @@
    "blocks": [
     {
      "type": "def",
-     "term": "पारदर्शी वस्तु :-",
-     "text": "जिस वस्तु के आर-पार देख सकते हैं, उस वस्तु को पारदर्शी वस्तु कहते हैं जैसे :- शीश , काँच , पानी आदि।",
+     "term": "Transparent object:",
+     "text": "Objects through which we can see are called transparent objects, such as glass, mirror pane, water, etc.",
      "color": "blue"
     },
     {
      "type": "def",
-     "term": "अपारदर्शी वस्तु :-",
-     "text": "जिस वस्तु को आर-पार नहीं देख सकते, उस वस्तु को अपारदर्शी वस्तु कहते हैं। जैसे :- दीवार , लकड़ी , पुस्तक आदि।",
+     "term": "Opaque object:",
+     "text": "Objects through which we cannot see at all are called opaque objects, such as wall, wood, book, etc.",
      "color": "red"
     },
     {
      "type": "def",
-     "term": "पारभासी वस्तु :-",
-     "text": "जिन वस्तुओं के आर-पार देख तो सकते हैं परंतु बहुत स्पष्ट नहीं, ऐसी वस्तुओं को पारभासी वस्तुएं कहते हैं। जैसे :- धुआँ, कोहरा, और तेल लगा कागज़ आदि।",
+     "term": "Translucent object:",
+     "text": "Objects through which we can see, but not very clearly, are called translucent objects, such as smoke, fog, and oiled paper, etc.",
      "color": "orange"
     },
     {
@@ -59,16 +71,16 @@
    "blocks": [
     {
      "type": "def",
-     "term": "छाया वस्तु:-",
-     "text": "हम जानते हैं कि प्रकाश सरल रेखा में गमन करता है। जब कोई अपारदर्शी वस्तु इसे रोकती है तो उस वस्तु की छाया बनती है। जैसे :- कमरे की दीवार , इमारतें , सतह जो छाया की तरह कार्य करते हैं।",
+     "term": "Shadow:",
+     "text": "We know that light travels in a straight line. When an opaque object comes in its path, a shadow of that object is formed, such as a room wall, buildings, or a surface that acts like a screen for the shadow.",
      "color": "purple"
     },
     {
      "type": "list",
      "color": "red",
      "items": [
-      "हमें सूर्य को सीधे कदापि नही देखना चाहिए। ये हमारी आंखों के लिए अत्यंत हानिकारक हो सकता हैं।",
-      "**प्रकाश :-** हम प्रकाश के बिना वस्तुएं नहीं देख सकते हैं। प्रकाश वस्तुओं को । देखने में सहायता करता है।"
+      "We should never look directly at the Sun. It can be extremely harmful to our eyes.",
+      "**Light:** We cannot see objects without light. Light helps us to see objects."
      ]
     }
    ]
@@ -78,20 +90,20 @@
    "blocks": [
     {
      "type": "def",
-     "term": "दर्पण :-",
-     "text": "वह वस्तु जिसमें किसी वस्तु का प्रतिबिंब बनता है दर्पण कहलाता है।",
+     "term": "Mirror:",
+     "text": "An object in which the reflection of an object is formed is called a mirror.",
      "color": "blue"
     },
     {
      "type": "text",
-     "text": "दर्पण दो प्रकार के होते है।"
+     "text": "Mirrors are of two types."
     },
     {
      "type": "list",
      "color": "green",
      "items": [
-      "**1. समतल दर्पण :-** जिस दर्पण की परावर्तन सतह समतल होती है, उसे समतल दर्पण कहते हैं। जैसे :-इसका उपयोग घरों में चेहरा देखने के काम आता है।",
-      "**2. गोलीय दर्पण :-** गोलीय दर्पण कांच के खोखले गोले का भाग होता है , जिसकी एक सतह पर पॉलिश की जाती है । गोलीय दर्पण दो प्रकार के होते है। (1.अवतल दर्पण , 2. उतल दर्पण)"
+      "**1. Plane Mirror:** A mirror whose reflecting surface is flat is called a plane mirror. For example, it is used at home to see our face.",
+      "**2. Spherical Mirror:** A spherical mirror is part of a hollow sphere of glass, one surface of which is polished. Spherical mirrors are of two types: (1. Concave mirror, 2. Convex mirror)."
      ]
     },
     {
@@ -108,14 +120,14 @@
    "blocks": [
     {
      "type": "def",
-     "term": "परावर्तन :-",
-     "text": "किसी समतल सतह से टकरा कर प्रकाश के वापिस उसी माध्यम में लौट जाने को परावर्तन कहते हैं। जैसे :- झील अथवा तालाब के पानी में पेड़ो , इमारतों तथा अन्य वस्तुओं का प्रवर्तन देखते हैं।",
+     "term": "Reflection:",
+     "text": "The bouncing back of light into the same medium after striking a smooth/plane surface is called reflection. For example, we see the reflection of trees, buildings, and other objects in the water of a lake or pond.",
      "color": "green"
     },
     {
      "type": "def",
-     "term": "सूची छिद्र कैमरा :-",
-     "text": "सूची छिद्र प्रतिबिंब तब संभव है जब प्रकाश केवल सरल रेखा में गमन करे। सूची छिद्र कैमरे से सूर्य के तीव्र प्रकाश में सड़क पर गतिमान वाहनों एवं व्यक्तियों को देखें ।",
+     "term": "Pinhole Camera:",
+     "text": "A pinhole image is possible only when light travels in a straight line. Observe moving vehicles and people on the road in bright sunlight using a pinhole camera.",
      "color": "orange"
     }
    ]

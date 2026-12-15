@@ -1,68 +1,68 @@
 {
- "title": "पाठ 7. त्रिभुज",
- "subtitle": "GANIT · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 7. Triangles",
+ "subtitle": "MATHEMATICS · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 7.1",
+   "text": "Exercise 7.1",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q1. चतुर्भुज ACBD में, AC = AD है और AB, 2AA को समद्धविभाजित करता है | (see Fig."
+   "text": "Q1. In quadrilateral ACBD, AC = AD and AB bisects ∠A (see Fig."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 7. त्रिभुज",
+   "caption": "Chapter 7. Triangles",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "7.16). दर्शाइए Δ ABC = Δ ABD है |"
+   "text": "7.16). Show that ΔABC ≅ ΔABD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "fo है",
-   "text": "AC = AD और AB ∠A को समद्धविभाजित करता है |",
+   "term": "Given",
+   "text": "AC = AD and AB bisects ∠A.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना",
+   "term": "To prove",
    "text": "Δ ABC ≅ Δ ABD.",
    "color": "green"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Δ ABC तथा Δ ABD में,"
+   "text": "In ΔABC and ΔABD,"
   },
   {
    "type": "text",
-   "text": "AC = AD [ [RT है]"
+   "text": "AC = AD [Given]"
   },
   {
    "type": "text",
-   "text": "∠CAB = ∠BAD [AB ∠A समद्धविभाजित करता है ]"
+   "text": "∠CAB = ∠BAD [AB bisects ∠A]"
   },
   {
    "type": "text",
-   "text": "AB = AB [ [उभयनिष्ठ]]"
+   "text": "AB = AB [Common]"
   },
   {
    "type": "heading",
-   "text": "SAS सर्वांगसमता नियम से",
+   "text": "By SAS congruence rule",
    "color": "purple"
   },
   {
@@ -75,11 +75,11 @@
   },
   {
    "type": "text",
-   "text": "Q2. ABCD एक चतुर्भुज है जिसमें AD = BC है और ८ DAB = ८ CBA (see Fig.7.17) है"
+   "text": "Q2. ABCD is a quadrilateral in which AD = BC and ∠DAB = ∠CBA (see Fig. 7.17)."
   },
   {
    "type": "heading",
-   "text": "| सिद्ध कीजिए कि",
+   "text": "Prove that",
    "color": "red"
   },
   {
@@ -88,22 +88,22 @@
    "items": [
     "(i) Δ ABD = Δ BAC",
     "(ii) BD = AC",
-    "(iii) ८ ABD = ८ BAC"
+    "(iii) ∠ABD = ∠BAC"
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCD एक चतुर्भुज है जिसमें AD = BC और ∠ DAB = ∠ CBA है |",
+   "term": "Given",
+   "text": "ABCD is a quadrilateral in which AD = BC and ∠DAB = ∠CBA.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "green"
   },
   {
@@ -117,27 +117,27 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) Δ ABD तथा Δ BAC में,"
+    "(i) In ΔABD and ΔBAC,"
    ]
   },
   {
    "type": "text",
-   "text": "AD = BC [ [दिया है]"
+   "text": "AD = BC [Given]"
   },
   {
    "type": "text",
-   "text": "∠ DAB = ∠ CBA [ [दिया है]"
+   "text": "∠DAB = ∠CBA [Given]"
   },
   {
    "type": "text",
-   "text": "AB = AB [ उभयनि] SAS सर्वांगसमता नियम से Δ ABD ≅ Δ BAC"
+   "text": "AB = AB [Common] By SAS congruence rule, ΔABD ≅ ΔBAC"
   },
   {
    "type": "list",
@@ -149,48 +149,48 @@
   },
   {
    "type": "text",
-   "text": "Q3. एक रेखाखंड AB पर AD और BC दो बराबर लंब रेखाखंड हैं (देखिये आकृति 7.18) | दर्शाइए कि CD, AB रेखाखंड को समद्धविभाजित करता है |"
+   "text": "Q3. AD and BC are equal perpendiculars to a line segment AB (see Fig. 7.18). Show that CD bisects AB."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दया है",
-   "text": "AD ⊥ AB और BC ⊥ AB है और AD = BC है |",
+   "term": "Given",
+   "text": "AD ⊥ AB and BC ⊥ AB, and AD = BC.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "AO = BO अर्थात CD, AB रेखाखंड को समद्धिभाजित करता है |"
+   "text": "AO = BO, i.e., CD bisects line segment AB."
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "∆AOD तथा ∆BOC",
+   "text": "In ΔAOD and ΔBOC,",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "∠AOD = ∠ BOC (शी्षभिमुख कोण)"
+   "text": "∠AOD = ∠BOC (Vertically opposite angles)"
   },
   {
    "type": "text",
-   "text": "∠DAO = ∠CBO (प्रत्येक 90º)"
+   "text": "∠DAO = ∠CBO (Each 90°)"
   },
   {
    "type": "text",
-   "text": "BC = AD (दिया है) ASA सर्वांगसमता नियम से ∆AOD ≅ ∆BOC"
+   "text": "BC = AD (Given) By ASA congruence rule, ΔAOD ≅ ΔBOC"
   },
   {
    "type": "text",
@@ -198,66 +198,66 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "CD, AB रेखाखंड को समद्धविभाजित करता है |",
+   "term": "Therefore,",
+   "text": "CD bisects line segment AB.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q4. l और m दो समांतर रेखाएँ हैं जिन्हें समांतर रेखाओं p और q का एक अन्य TH प्रतिच्छेद"
+   "text": "Q4. l and m are two parallel lines intersected by another pair of parallel lines p and q"
   },
   {
    "type": "text",
-   "text": "करता है | दर्शाइए कि ∆ABC = ∆CDA है |"
+   "text": "Show that ΔABC ≅ ΔCDA."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "l || m और p || q है जो एक दुसरे को A, B, C तथा D पर प्रतिच्छेद करते हैं |",
+   "term": "Given",
+   "text": "l || m and p || q, which intersect each other at A, B, C and D.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "∆ABC ≅ ∆CDA",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "l || m........ (1) दिया है |"
+   "text": "l || m. (1) Given."
   },
   {
    "type": "text",
-   "text": "p || q.........(2) दिया है |"
+   "text": "p || q.(2) Given."
   },
   {
    "type": "text",
-   "text": "समी० (1) तथा (2) से ABCD एक समांतर चतुर्भुज है |"
+   "text": "From Eqs. (1) and (2), ABCD is a parallelogram."
   },
   {
    "type": "text",
-   "text": "अब, ∆ABC तथा ∆CDA में,"
+   "text": "Now, in ΔABC and ΔCDA,"
   },
   {
    "type": "text",
-   "text": "BC = AD [समांतर चतुर्भुज की सम्मुख भुजा ]"
+   "text": "BC = AD [Opposite sides of a parallelogram]"
   },
   {
    "type": "text",
-   "text": "∠B = ∠D [समांतर चतुर्भुज की सम्पुख कोण ]"
+   "text": "∠B = ∠D [Opposite angles of a parallelogram]"
   },
   {
    "type": "text",
-   "text": "AC = AC [ [दिया है ] िे SAS सर्वागसमता नियम से"
+   "text": "AC = AC [Given] By SAS congruence rule"
   },
   {
    "type": "heading",
@@ -266,32 +266,32 @@
   },
   {
    "type": "text",
-   "text": "Q5. रेखा l कोण A को समद्विभाजित करती है और B रेखा l पर स्थित कोई बिंदु है | BP और BQ कोण A की भुजाओं पर B से डाले गए लम्ब हैं (देखिये आकृति 7.20) दर्शाइए कि:"
+   "text": "Q5. Line l is the bisector of an angle ∠A and B is any point on l. BP and BQ are perpendiculars from B to the arms of ∠A (see Fig. 7.20). Show that:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
     "(i) Δ APB = Δ AQB",
-    "(ii) BP = BQ हैं, अर्थात बिंदु B कोण की भुजाओं से समदूरथ है"
+    "(ii) BP = BQ or B is equidistant from the arms of ∠A."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "दिया है: ∠PAQ को रेखा l समद्विभाजित करती है",
+   "text": "Given: Line l bisects ∠PAQ",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "और BP तथा BQ, AP तथा AQ पर क्रमश: लंब है |"
+   "text": "and BP and BQ are perpendiculars on AP and AQ respectively."
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "purple"
   },
   {
@@ -304,58 +304,58 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "red"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) Δ APB तथा Δ AQB में,"
+    "(i) In ΔAPB and ΔAQB,"
    ]
   },
   {
    "type": "text",
-   "text": "∠APB = ∠AQB (90० प्रत्येक)"
+   "text": "∠APB = ∠AQB (90° each)"
   },
   {
    "type": "text",
-   "text": "∠PAB = ∠QAB (दिया है)"
+   "text": "∠PAB = ∠QAB (Given)"
   },
   {
    "type": "text",
-   "text": "AB = AB ( उभयनि) ASA सर्वांगसमता नियम से Δ APB ≅ Δ AQB"
+   "text": "AB = AB (Common) By ASA congruence rule, ΔAPB ≅ ΔAQB"
   },
   {
    "type": "text",
-   "text": "∴ (ii) BP = BQ (By CPCT) ि औै ि"
+   "text": "∴ (ii) BP = BQ (By CPCT)"
   },
   {
    "type": "text",
-   "text": "Q6. आकृति 7.21 में, AC = AE, AB = AD और ८ BAD = ८ EAC है | दर्शाइए कि BC = DE है |"
+   "text": "Q6. In Fig. 7.21, AC = AE, AB = AD and ∠BAD = ∠EAC. Show that BC = DE."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "AC = AE, AB = AD और ∠ BAD = ∠ EAC है |",
+   "term": "Given",
+   "text": "AC = AE, AB = AD and ∠BAD = ∠EAC.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: BC = DE"
+   "text": "To prove: BC = DE"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "∠ BAD = ∠ EAC......... (1) दिया है समी० के दोनों पक्षों में ∠ CAD जोड़ने पर"
+   "text": "∠BAD = ∠EAC. (1) Given. Adding ∠CAD to both sides of the equation,"
   },
   {
    "type": "text",
@@ -363,28 +363,28 @@
   },
   {
    "type": "text",
-   "text": "या ∠ BAC = ∠ EAD....... (2)"
+   "text": "or ∠BAC = ∠EAD. (2)"
   },
   {
    "type": "heading",
-   "text": "Δ BAC तथा Δ DAE में",
+   "text": "In ΔBAC and ΔDAE,",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "AC = AE (fea है)"
+   "text": "AC = AE (Given)"
   },
   {
    "type": "text",
-   "text": "AB = AD (दिया है)"
+   "text": "AB = AD (Given)"
   },
   {
    "type": "text",
-   "text": "∠ BAC = ∠ EAD....... gHlo (2) से"
+   "text": "∠BAC = ∠EAD. From Eq. (2)"
   },
   {
    "type": "heading",
-   "text": "SAS सर्वागसमता नियम से",
+   "text": "By SAS congruence rule",
    "color": "orange"
   },
   {
@@ -394,19 +394,19 @@
   },
   {
    "type": "text",
-   "text": "∴ BC = DE (By CPCT) Proved औ िै औे ीओ"
+   "text": "∴ BC = DE (By CPCT). Proved."
   },
   {
    "type": "text",
-   "text": "Q7. AB एक रेखाखंड है और P इसका मध्य-बिंदु है | D और E रेखाखंड AB के एक ही ओर"
+   "text": "Q7. AB is a line segment and P is its mid-point. D and E are points on the same side of AB"
   },
   {
    "type": "text",
-   "text": "स्थित दो बिंदु इस प्रकार हैं कि ८ BAD = «८ ABE और «८ EPA = ८ DPB है | (देखिए आकृति 7.22) |"
+   "text": "such that ∠BAD = ∠ABE and ∠EPA = ∠DPB (see Fig. 7.22)."
   },
   {
    "type": "heading",
-   "text": "दर्शाइए कि",
+   "text": "Show that",
    "color": "red"
   },
   {
@@ -419,17 +419,17 @@
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "AB एक रेखाखंड है और P इसका मध्य--",
+   "term": "Given",
+   "text": "AB is a line segment and P is its mid-",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "बिंदु है | ∠ BAD = ∠ ABE और ∠ EPA = ∠ DPB है |"
+   "text": "point. ∠BAD = ∠ABE and ∠EPA = ∠DPB."
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "green"
   },
   {
@@ -442,16 +442,16 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "∠ EPA = ∠ DPB.....(1) दिया है |"
+   "text": "∠EPA = ∠DPB.(1) Given."
   },
   {
    "type": "text",
-   "text": "समी० (1) के दोनों पक्षीं में ∠ EPD जोड़ने पर"
+   "text": "Adding ∠EPD to both sides of Eq. (1),"
   },
   {
    "type": "text",
@@ -459,26 +459,26 @@
   },
   {
    "type": "text",
-   "text": "या ∠ DPA = ∠ EPB......... (2)"
+   "text": "or ∠DPA = ∠EPB . (2)"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(1) Δ DAP तथा Δ EBP में"
+    "(1) In ΔDAP and ΔEBP"
    ]
   },
   {
    "type": "text",
-   "text": "AP = BP....... (दिया है )"
+   "text": "AP = BP . (Given)"
   },
   {
    "type": "text",
-   "text": "∠ BAD = ∠ ABE..( दिया है )"
+   "text": "∠BAD = ∠ABE . (Given)"
   },
   {
    "type": "text",
-   "text": "∠ DPA = ∠ EPB.... समी० (2) से ASA सर्वांगसमता नियम से Δ DAP ≅ Δ EBP"
+   "text": "∠DPA = ∠EPB . from Eq. (2); by ASA congruence rule, ΔDAP ≅ ΔEBP"
   },
   {
    "type": "list",
@@ -489,34 +489,34 @@
   },
   {
    "type": "heading",
-   "text": "अभ्यास 7.2",
+   "text": "Exercise 7.2",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "Q1. एक समबाहू « त्रिभुज ABC में जिसमें AB = AC है, ८ B और «८ C के समद्धिभाजक परस्पर बिंदु O पर प्रतिच्छेद करते हैं | A और O को जोडिए | दर्शाइए कि:"
+   "text": "Q1. In an isosceles triangle ABC, with AB = AC, the bisectors of ∠B and ∠C intersect each other at point O. Join A to O. Show that:"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
     "(i) OB = OC",
-    "(ii) AO कोण 2 A को समद्विभाजित करता है |"
+    "(ii) AO bisects ∠A."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "समद्धिबाह त्रिभुज ABC में, जिसमें AB = AC, और ∠ B और ∠ C कोण समद्धविभाजक O पर मिलते A |",
+   "term": "Given",
+   "text": "In isosceles triangle ABC, in which AB = AC, and the angle bisectors of ∠B and ∠C meet at O.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "purple"
   },
   {
@@ -524,12 +524,12 @@
    "color": "green",
    "items": [
     "(i) OB = OC",
-    "(ii) AO कोण ∠ A को समद्धविभाजित करता है |"
+    "(ii) AO bisects ∠A."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण: ΔABC में हमें प्राप्त है",
+   "text": "Proof: In ΔABC, we have",
    "color": "red"
   },
   {
@@ -538,32 +538,32 @@
   },
   {
    "type": "text",
-   "text": "∠ B = ∠ C [ बराबर भुजाओं के सम्मुख कोण बराबर होते हैं | ]"
+   "text": "∠B = ∠C [Angles opposite to equal sides are equal.]"
   },
   {
    "type": "text",
-   "text": "अथवा ½∠ B = ½∠C"
+   "text": "or ½∠B = ½∠C"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠OBC = ∠OCB […1]"
+   "text": "Therefore, ∠OBC = ∠OCB [.1]"
   },
   {
    "type": "heading",
-   "text": "ΔABO and ΔACO में",
+   "text": "In ΔABO and ΔACO",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "AB = AC [ [fRaT®] है ]"
+   "text": "AB = AC [Given]"
   },
   {
    "type": "text",
-   "text": "∠OBC = ∠OCB [समी0 1 से ]"
+   "text": "∠OBC = ∠OCB [From Eq. 1]"
   },
   {
    "type": "text",
-   "text": "AO = AO [ उभयनि] SAS सर्वांगसमता नियम से"
+   "text": "AO = AO [Common] By SAS congruence rule"
   },
   {
    "type": "heading",
@@ -580,91 +580,91 @@
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "AO कोण ∠A को समद्विभाजित करता है |",
+   "term": "Therefore,",
+   "text": "AO bisects ∠A.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q2. Δ ABC में, AD भुजा BC का लम्ब सम्द्रिभाजक है (देखिये आकृति 7.30). दर्शाइए कि Δ"
+   "text": "Q2. In ΔABC, AD is the perpendicular bisector of BC (see Fig. 7.30). Show that Δ"
   },
   {
    "type": "text",
-   "text": "ABC एक समद्विबाहु त्रिभुज है, जिसमें AB = AC है |."
+   "text": "ABC is an isosceles triangle in which AB = AC."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दया है",
-   "text": "Δ ABC में, AD, BC का लंब सम्द्रिभाजक है |.",
+   "term": "Given",
+   "text": "In ΔABC, AD is the perpendicular bisector of BC.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "Δ ABC एक समद्विबाहु त्रिभुज है जिसमें AB = AC है.",
+   "term": "To prove",
+   "text": "ΔABC is an isosceles triangle in which AB = AC.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "Δ ABD तथा Δ ACD में,",
+   "term": "Proof",
+   "text": "In ΔABD and ΔACD,",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "DB = DC [चूँकि D BC को समद्विभाजित करता है ]"
+   "text": "DB = DC [since D bisects BC]"
   },
   {
    "type": "text",
-   "text": "∠ BDA = ∠CDA [90० प्रत्येक]."
+   "text": "∠BDA = ∠CDA [90° each]."
   },
   {
    "type": "text",
-   "text": "AD = AD [ [उभयनिष्ठ'] SAS सर्वांगसमता नियम से Δ ABD ≅ Δ ACD"
+   "text": "AD = AD [Common] By SAS congruence rule, ΔABD ≅ ΔACD"
   },
   {
    "type": "text",
-   "text": "AB =AC [by CPCT] अत:, Δ ABC समद्विबाहु त्रिभुज है"
+   "text": "AB = AC [by CPCT] Therefore, ΔABC is an isosceles triangle."
   },
   {
    "type": "text",
-   "text": "Q3. ABC एक समद्विबाहु त्रिभुज है, जिसमें बराबर भुजाओं BE और CF पर क्रमश: शीर्षलम्ब AC और AB खींचे गए हैं (देखिए आकृति 7.31)। दर्शाइए कि ये शीर्षलम्ब बराबर हैं।"
+   "text": "Q3. ABC is an isosceles triangle in which altitudes BE and CF are drawn to equal sides AC and AB respectively (see Fig. 7.31). Show that these altitudes are equal."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक समद्धिबाहु त्रिभुज है जिसमें BE ⊥ AC और CF ⊥ AB जहाँ AB = AC है |",
+   "term": "Given",
+   "text": "ABC is an isosceles triangle in which BE ⊥ AC and CF ⊥ AB where AB = AC.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: BE = CF."
+   "text": "To prove: BE = CF."
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "यहाँ, BE ⊥ AC और CF ⊥ AB (दिया है ) ΔABE और Δ ACF में",
+   "term": "Proof",
+   "text": "Here, BE ⊥ AC and CF ⊥ AB (Given) In ΔABE and ΔACF",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "∠ AEB = ∠ AFC (90० प्रत्येक)"
+   "text": "∠AEB = ∠AFC (90° each)"
   },
   {
    "type": "text",
-   "text": "∠ A = ∠ A (उभयनिष्ठ)"
+   "text": "∠A = ∠A (Common)"
   },
   {
    "type": "text",
-   "text": "AB = AC (दिया है ) ASA सर्वांगसमता कसौटी नियम से ΔABE ≅ Δ ACF"
+   "text": "AB = AC (Given) By ASA congruence criterion, ΔABE ≅ ΔACF"
   },
   {
    "type": "text",
@@ -672,33 +672,33 @@
   },
   {
    "type": "text",
-   "text": "Q4. ABC एक त्रिभुज है जिसमें AC और AB पर खींचे गए शीर्षलंब BE और CF बराबर हैं (देखिए आकृति. 7.32). दर्शाइए कि"
+   "text": "Q4. ABC is a triangle in which altitudes BE and CF to sides AC and AB are equal (see Fig. 7.32). Show that"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
     "(i) Δ ABE = Δ ACF",
-    "(ii) AB = AC, अर्थात, ΔABC एक समद्विबाहु त्रिभुज है |"
+    "(ii) AB = AC, i.e., ΔABC is an isosceles triangle."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक त्रिभुज है जिसमें",
+   "term": "Given",
+   "text": "ABC is a triangle in which",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "BE ⊥ AC और CF ⊥ AB है और BE = CF है |"
+   "text": "BE ⊥ AC and CF ⊥ AB, and BE = CF."
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "orange"
   },
   {
@@ -706,32 +706,32 @@
    "color": "red",
    "items": [
     "(i) Δ ABE ≅ Δ ACF",
-    "(ii) AB = AC, 3fufd, ΔABC एक समद्विबाहु त्रिभुज है |"
+    "(ii) AB = AC, i.e., ΔABC is an isosceles triangle."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(i) Δ ABE तथा Δ ACF में"
+    "(i) In ΔABE and ΔACF"
    ]
   },
   {
    "type": "text",
-   "text": "BE = CF (दिया है )"
+   "text": "BE = CF (Given)"
   },
   {
    "type": "text",
-   "text": "∠ AEB = ∠ AFC (90० प्रत्येक )"
+   "text": "∠AEB = ∠AFC (90° each)"
   },
   {
    "type": "text",
-   "text": "∠ A = ∠ A (उभयनिष्ठ) ASA सर्वांगसमता नियम के उपयोग से Δ ABE ≅ Δ ACF सत्यापित -I"
+   "text": "∠A = ∠A (Common) Using ASA congruence rule, ΔABE ≅ ΔACF (Proved)"
   },
   {
    "type": "list",
@@ -742,53 +742,53 @@
   },
   {
    "type": "text",
-   "text": "इसलिए, ABC एक समद्विबाहु त्रिभुज है |"
+   "text": "Therefore, ABC is an isosceles triangle."
   },
   {
    "type": "text",
-   "text": "Q5. ABC और DBC सामान आधार BC पर स्थित दो समद्धिबाहु त्रिभुज हैं (देखिए"
+   "text": "Q5. ABC and DBC are two isosceles triangles on the same base BC (see"
   },
   {
    "type": "text",
-   "text": "आकृति 7.33). दर्शाइए कि ८ ABD = 2 ACD है |"
+   "text": "Fig. 7.33). Show that ∠ABD = ∠ACD."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC और DBC सामान आधार BC पर बने दो समद्धिबाहु त्रिभुज हैं |",
+   "term": "Given",
+   "text": "ABC and DBC are two isosceles triangles on the same base BC.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "∠ ABD = ∠ ACD",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ABC एक समद्विबाहु त्रिभुज है |",
+   "term": "Proof",
+   "text": "ABC is an isosceles triangle.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "AB = AC (दिया है )"
+   "text": "AB = AC (Given)"
   },
   {
    "type": "text",
-   "text": "∴ ∠ ABC = ∠ ACB.......... (1) (बराबर भुजाओं के सम्पुख कोण बराबर होते हैं) इसीप्रकार, BCD भी एक समद्धिबाहु त्रिभुज है |"
+   "text": "∴ ∠ABC = ∠ACB . (1) (Angles opposite to equal sides are equal) Similarly, BCD is also an isosceles triangle."
   },
   {
    "type": "text",
-   "text": "BD = CD (दिया है)"
+   "text": "BD = CD (Given)"
   },
   {
    "type": "text",
-   "text": "∴ ∠ DBC = ∠ DCB.......... (2) (बराबर भुजाओं के सम्मुख कोण बराबर होते हैं) समीकरण (1) तथा (2) को जोड़ने पर"
+   "text": "∴ ∠DBC = ∠DCB . (2) (Angles opposite to equal sides are equal) Adding equations (1) and (2)"
   },
   {
    "type": "text",
@@ -796,84 +796,84 @@
   },
   {
    "type": "text",
-   "text": "Or, ∠ ABD = ∠ ACD Proved िैि"
+   "text": "or ∠ABD = ∠ACD (Proved)"
   },
   {
    "type": "text",
-   "text": "Q6. ΔABC एक समद्विबाह त्रिभुज है जिसमें AB = AC है | भुजा BA बिंदु D तक इस प्रकार"
+   "text": "Q6. ΔABC is an isosceles triangle in which AB = AC. Side BA is produced to D such that"
   },
   {
    "type": "text",
-   "text": "बढाया गया है कि AD = AB है (देखिए आकृति. 7.34) | दर्शाइए कि ८ BCD एक समकोण है |"
+   "text": "AD = AB (see Fig. 7.34). Show that ∠BCD is a right angle."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ΔABC समद्विबाहु त्रिभुज है जिसमें AB = AC है |",
+   "term": "Given",
+   "text": "ΔABC is an isosceles triangle in which AB = AC.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "भुजा BA को बिंदु D तक बढाई गयी है जिससे AD = AB है |"
+   "text": "Side BA is produced to point D such that AD = AB."
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
-   "text": "∠ BCD = 90०",
+   "term": "To prove",
+   "text": "∠BCD = 90°",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "AB = AC.............. (1) (दिया है)"
+   "text": "AB = AC . (1) (Given)"
   },
   {
    "type": "text",
-   "text": "और AB = AD.............. (2) (दिया है) समीकरण (1) तथा (2) से हमें प्राप्त होता है |"
+   "text": "and AB = AD . (2) (Given) From equations (1) and (2), we get"
   },
   {
    "type": "text",
-   "text": "AC = AD...............(3)"
+   "text": "AC = AD.(3)"
   },
   {
    "type": "text",
-   "text": "∴ ∠3 = ∠4.... (4) (बराबर भुजाओं के सम्मुख कोण..)"
+   "text": "∴ ∠3 = ∠4 . (4) (Angles opposite to equal sides)"
   },
   {
    "type": "text",
-   "text": "अब, AB = AC समी० (1) से"
+   "text": "Now, AB = AC from Eq. (1)"
   },
   {
    "type": "text",
-   "text": "∴ ∠1 = ∠2.... (5) (बराबर भुजाओं के सम्मुख कोण..) ΔABC में"
+   "text": "∴ ∠1 = ∠2 . (5) (Angles opposite to equal sides) In ΔABC,"
   },
   {
    "type": "text",
-   "text": "बहिष्कोण ∠5 = ∠1 + ∠2 (बहिष्कोण अत:अभिमुख कोणों के योग के बराबर होता है )"
+   "text": "Exterior angle ∠5 = ∠1 + ∠2 (An exterior angle is equal to the sum of the two interior opposite angles)"
   },
   {
    "type": "text",
-   "text": "अथवा, ∠5 = ∠2 + ∠2 समी० (5) से"
+   "text": "or ∠5 = ∠2 + ∠2 from Eq. (5)"
   },
   {
    "type": "text",
-   "text": "अथवाr, ∠5 = 2∠2....... (6) इसीप्रकार,"
+   "text": "or ∠5 = 2∠2 . (6) Similarly,"
   },
   {
    "type": "text",
-   "text": "बहिष्कोण ∠6 = ∠3 + ∠4"
+   "text": "Exterior angle ∠6 = ∠3 + ∠4"
   },
   {
    "type": "text",
-   "text": "अथवा, ∠6 = 2∠3 समी० (7) से समीकरण (6) तथा (7) को जोड़ने पर"
+   "text": "or ∠6 = 2∠3 from Eq. (7). Adding equations (6) and (7)"
   },
   {
    "type": "text",
@@ -885,57 +885,57 @@
   },
   {
    "type": "text",
-   "text": "अथवा, 180० = 2(∠2 + ∠3) [ ∵ ∠BAC + ∠DAC = 180० ]"
+   "text": "or 180° = 2(∠2 + ∠3) [∵ ∠BAC + ∠DAC = 180°]"
   },
   {
    "type": "text",
-   "text": "अथवा, ∠2 + ∠3 = 180० / 2"
+   "text": "or ∠2 + ∠3 = 180° / 2"
   },
   {
    "type": "text",
-   "text": "अथवा, ∠BCD = 90० Proved ोिैि औ ो औ"
+   "text": "or ∠BCD = 90° (Proved)"
   },
   {
    "type": "text",
-   "text": "Q7. ABC एक समकोण त्रिभुज है जिसमें 2 A = 90° और AB = AC. तो ८ B और 2 C ज्ञात कीजिए |"
+   "text": "Q7. ABC is a right angled triangle in which ∠A = 90° and AB = AC. Find ∠B and ∠C."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABCएक समकोण त्रिभुज है जिसमें",
+   "term": "Given",
+   "text": "ABC is a right-angled triangle in which",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "∠ A = 90° और AB = AC है |"
+   "text": "∠A = 90° and AB = AC."
   },
   {
    "type": "text",
-   "text": "ज्ञात करना है: ∠B and ∠C"
+   "text": "To find: ∠B and ∠C"
   },
   {
    "type": "text",
-   "text": "AB = AC (दिया है)"
+   "text": "AB = AC (Given)"
   },
   {
    "type": "text",
-   "text": "∴ ∠B = ∠C............(1) (बराबर भुजाओं के सम्मुख कोण) त्रिभुज ABC में,"
+   "text": "∴ ∠B = ∠C . (1) (Angles opposite to equal sides) In triangle ABC,"
   },
   {
    "type": "text",
-   "text": "∠A + ∠B + ∠C = 180० (त्रिभुज के तीनों कोणों का योग)"
+   "text": "∠A + ∠B + ∠C = 180° (Sum of the three angles of a triangle)"
   },
   {
    "type": "text",
-   "text": "90° + ∠B + ∠B = 180० समीकरण (1) के प्रयोग से"
+   "text": "90° + ∠B + ∠B = 180° using equation (1)"
   },
   {
    "type": "text",
-   "text": "2 ∠B = 180० - 90°"
+   "text": "2∠B = 180° - 90°"
   },
   {
    "type": "text",
@@ -955,16 +955,16 @@
   },
   {
    "type": "text",
-   "text": "Q8. दर्शाइए कि समबाहु त्रिभुज का प्रत्येक कोण 60° का होता है |"
+   "text": "Q8. Show that the angles of an equilateral triangle are 60° each."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक समबाहु त्रिभुज है जिसमें",
+   "term": "Given",
+   "text": "ABC is an equilateral triangle in which",
    "color": "purple"
   },
   {
@@ -973,7 +973,7 @@
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "green"
   },
   {
@@ -982,36 +982,36 @@
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "AB = AC (Rag) है )"
+   "text": "AB = AC (Given)"
   },
   {
    "type": "text",
-   "text": "∠B = ∠C....................... (1) [बराबर भुजाओं के भुजाओं सम्मुख कोण]"
+   "text": "∠B = ∠C . (1) [Angles opposite to equal sides]"
   },
   {
    "type": "text",
-   "text": "AB = BC (दिया है)"
+   "text": "AB = BC (Given)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠C....................... (2) [बराबर भुजाओं के सम्मुख कोण]"
+   "text": "∠A = ∠C . (2) [Angles opposite to equal sides]"
   },
   {
    "type": "text",
-   "text": "AC = BC (दिया है)"
+   "text": "AC = BC (Given)"
   },
   {
    "type": "text",
-   "text": "∠A = ∠B....................... (3) [बराबर भुजाओं के भुजाओं सम्पुख कोण] समीकरण (1), (2) और (3) से हमें प्राप्त होता है |"
+   "text": "∠A = ∠B . (3) [Angles opposite to equal sides] From equations (1), (2) and (3), we get"
   },
   {
    "type": "text",
-   "text": "∠A = ∠B = ∠C.............. (4) त्रिभुज ABC में"
+   "text": "∠A = ∠B = ∠C . (4) In triangle ABC"
   },
   {
    "type": "text",
@@ -1039,17 +1039,17 @@
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 7.3",
+   "text": "Exercise 7.3",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "Q1. ΔABC और ΔDBC एक ही आधार BC पर बने दो समबाहु त्रिभुज इस प्रकार हैं कि A और",
+   "text": "Q1. ΔABC and ΔDBC are two isosceles triangles on the same base BC and vertices A and",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "D भुजा BC के एक ही ओर स्थित हैं (देखिए आकृति 7.39) | यदि AD बढ़ाने पर BC को P पर प्रतिच्छेद करे, तो दर्शाइए कि"
+   "text": "D are on the same side of BC (see Fig. 7.39). If AD is extended to intersect BC at P, show that"
   },
   {
    "type": "list",
@@ -1057,36 +1057,36 @@
    "items": [
     "(i) ΔABD ≅ ΔACD",
     "(ii) ΔABP ≅ ΔACP",
-    "(iii) AP कोण A और कोण D दोनों को समद्धविभाजित"
+    "(iii) AP bisects both angle A"
    ]
   },
   {
    "type": "text",
-   "text": "करता है |"
+   "text": "and angle D."
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(iv) AP रेखाखंड BC का लम्ब समद्धिभाजक है |"
+    "(iv) AP is the perpendicular bisector of line segment BC."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "heading",
-   "text": "दिया है: ΔABC और ΔDBC दो समबाहु त्रिभुज हैं और AD को",
+   "text": "Given: ΔABC and ΔDBC are two isosceles triangles and AD",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "बढ़ाने पर BC को P पर प्रतिच्छेद करता है |"
+   "text": "when extended intersects BC at P."
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "green"
   },
   {
@@ -1095,7 +1095,7 @@
    "items": [
     "(i) ΔABD ≅ ΔACD",
     "(ii) ΔABP ≅ ΔACP",
-    "(iii) AP कोण A और कोण D दोनों को समद्धविभाजित करता है"
+    "(iii) AP bisects both angle A and angle D"
    ]
   },
   {
@@ -1106,45 +1106,45 @@
    "type": "list",
    "color": "purple",
    "items": [
-    "(iv) AP रेखाखंड BC का लम्ब समद्धविभाजक है |"
+    "(iv) AP is the perpendicular bisector of line segment BC."
    ]
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "ABC आधार BC पर बना GAGE त्रिभुज है |",
+   "term": "Proof",
+   "text": "ABC is an isosceles triangle on base BC.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "इसलिए, AB = AC................ (i) इसी प्रकार, DBC भी एक समद्धिबाहु त्रिभुज है |"
+   "text": "Therefore, AB = AC . (i) Similarly, DBC is also an isosceles triangle."
   },
   {
    "type": "text",
-   "text": "इसलिए, BD = CD ........... (ii)"
+   "text": "Therefore, BD = CD . (ii)"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(I) ΔABD और ΔACD में"
+    "(I) In ΔABD and ΔACD"
    ]
   },
   {
    "type": "text",
-   "text": "AB = AC ... (i) से"
+   "text": "AB = AC . from (i)"
   },
   {
    "type": "text",
-   "text": "BD = CD ... (ii) से"
+   "text": "BD = CD . from (ii)"
   },
   {
    "type": "text",
-   "text": "AD = AD (उभयनिष्ठ)"
+   "text": "AD = AD (Common)"
   },
   {
    "type": "heading",
-   "text": "SSS सर्वांगसमता नियम से",
+   "text": "By SSS congruence rule",
    "color": "blue"
   },
   {
@@ -1160,24 +1160,24 @@
    "type": "list",
    "color": "red",
    "items": [
-    "(II) अब, ΔABP और ΔACP में"
+    "(II) Now, in ΔABP and ΔACP"
    ]
   },
   {
    "type": "text",
-   "text": "AB = AC ... (i) से"
+   "text": "AB = AC . from (i)"
   },
   {
    "type": "text",
-   "text": "∠BAD = ∠CAD समी० (iii) से"
+   "text": "∠BAD = ∠CAD from Eq. (iii)"
   },
   {
    "type": "text",
-   "text": "AP = AP (उभयनिष्ठ)"
+   "text": "AP = AP (Common)"
   },
   {
    "type": "heading",
-   "text": "SAS सर्वांगसमता नियम से",
+   "text": "By SAS congruence rule",
    "color": "purple"
   },
   {
@@ -1189,177 +1189,177 @@
    "type": "list",
    "color": "green",
    "items": [
-    "(III) अब, ΔBDP और ΔCDP में"
+    "(III) Now, in ΔBDP and ΔCDP"
    ]
   },
   {
    "type": "text",
-   "text": "BD = CD (ii) से समीकरण (iii) और (iv) से स्पष्ट है कि AP कोण A और कोण D दोनों को समद्धविभाजित करता है | Proved (III)"
+   "text": "BD = CD from (ii) From equations (iii) and (iv), it is clear that AP bisects both angle A and angle D. Proved (III)"
   },
   {
    "type": "text",
-   "text": "चूँकि ∠DPB = 90° हैं और BP = CP समी० (vi) से यह सिद्ध होता है कि AP रेखाखंड BC का लम्ब समद्धविभाजक है | Proved (IV)"
+   "text": "Since ∠DPB = 90° and BP = CP from Eq. (vi), it is proved that AP is the perpendicular bisector of line segment BC. Proved (IV)"
   },
   {
    "type": "text",
-   "text": "Q2. AD एक समद्विबाहु त्रिभुज ABC का एक शीर्षलम्ब है, जिसमें AB = AC है। दर्शाइए कि"
+   "text": "Q2. AD is an altitude of an isosceles triangle ABC in which AB = AC. Show that"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) AD रेखाखंड BC को समद्धिभाजित करता है।"
+    "(i) AD bisects line segment BC."
    ]
   },
   {
    "type": "heading",
-   "text": "ोिै",
+   "text": "—",
    "color": "green"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "(ii) AD कोण A को समद्धविभाजित करता है।"
+    "(ii) AD bisects ∠A."
    ]
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "AD एक समद्विबाहु त्रिभुज ABC का एक शीर्षलम्ब है, जिसमें AB = AC है।",
+   "term": "Given",
+   "text": "AD is an altitude of an isosceles triangle ABC in which AB = AC.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) AD रेखाखंड BC को समद्धिभाजित करता है।",
-    "(ii) AD कोण A को समद्धिभाजित करता है।"
+    "(i) AD bisects line segment BC.",
+    "(ii) AD bisects ∠A."
    ]
   },
   {
    "type": "heading",
-   "text": "प्रमाण",
+   "text": "Proof",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "समीकरण (i) से सिद्ध होता है कि AD रेखाखंड BC को समद्धविभाजित करता है।"
+   "text": "From equation (i), it is proved that AD bisects line segment BC."
   },
   {
    "type": "text",
-   "text": "और समीकरण (ii) से यह सिद्ध होता है कि AD कोण A को समद्धविभाजित करता है।"
+   "text": "and from equation (ii), it is proved that AD bisects ∠A."
   },
   {
    "type": "text",
-   "text": "Q3. एक त्रिभुज ABC की दो भुजाएँ AB और BC तथा माध्यिका AM क्रमशः एक दूसरे त्रिभुज की भुजाओं PQ और QR तथा माध्यिका PN के बराबर हैं (देखिए आकृति 7.40)। दर्शाइए कि"
+   "text": "Q3. Two sides AB and BC and median AM of one triangle ABC are respectively equal to sides PQ and QR and median PN of a second triangle (see Fig. 7.40). Show that"
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "Pre ABC की दो भुजाएँ AB और BC तथा माध्यिका AM क्रमशः एक दूसरे त्रिभुज की भुजाओं PQ और QR तथा माध्यिका PN के बराबर हैं |",
+   "term": "Given",
+   "text": "Two sides AB and BC and median AM of ΔABC are respectively equal to sides PQ and QR and median PN of a second triangle.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q4. BE और CF एक Ay ABC के दो बराबर शीर्षलंब हैं | RHS सर्वागसमता नियम का प्रयोग करके सिद्ध कीजिए कि DABC एक समद्धिबाह त्रिभुज हैं |"
+   "text": "Q4. BE and CF are two equal altitudes of a triangle ABC. Using RHS congruence rule, prove that the triangle ABC is isosceles."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "त्रिभुज ABC में दो बराबर शीर्षलंब BE और CF हैं |",
+   "term": "Given",
+   "text": "BE and CF are two equal altitudes of triangle ABC.",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "BE = CF है, BE ⊥ AC और CF ⊥ AB है |",
+   "term": "Therefore,",
+   "text": "BE = CF, BE ⊥ AC and CF ⊥ AB.",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q5. ABC एक समद्विबाहु त्रिभुज है जिसमें AB = AC है | AP ⊥ BC खींच कर दर्शाइए कि ∠B"
+   "text": "Q5. ABC is an isosceles triangle with AB = AC. Draw AP ⊥ BC to show that ∠B"
   },
   {
    "type": "text",
-   "text": "= ∠C है |"
+   "text": "= ∠C."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक समद्धिबाहु त्रिभुज है जिसमें AB = AC है | जिसमें AP ⊥ BC हैं |",
+   "term": "Given",
+   "text": "ABC is an isosceles triangle with AB = AC, in which AP ⊥ BC.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "प्रश्नावली 7.4",
+   "text": "Exercise 7.4",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "Q1. दर्शाइए कि समकोण त्रिभुज में कर्ण सबसे लंबी भुजा होती है |"
+   "text": "Q1. Show that in a right angled triangle, the hypotenuse is the longest side."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ABC एक समकोण त्रिभुज है जिसका कोण B समकोण है और AC कर्ण है |",
+   "term": "Given",
+   "text": "ABC is a right angled triangle whose angle B is a right angle and AC is the hypotenuse.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "Δ ABC का ∠B समकोण है |",
+   "term": "Proof",
+   "text": "∠B of ΔABC is a right angle.",
    "color": "green"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠A और ∠C न्यूनकोण है |",
+   "term": "Therefore,",
+   "text": "∠A and ∠C are acute angles.",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠B > ∠C [ [क्योंकि B समकोण है और C न्यूनकोण है ] ∴ AC > AB (i) (बड़े कोण की सम्मुख भुजा बड़ी होती है)"
+   "text": "Therefore, ∠B > ∠C [since B is a right angle and C is an acute angle] ∴ AC > AB (i) (Side opposite to the larger angle is longer)"
   },
   {
    "type": "def",
-   "term": "पुन",
-   "text": "∠B समकोण है और ∠A न्यूनकोण है |",
+   "term": "Again,",
+   "text": "∠B is a right angle and ∠A is an acute angle.",
    "color": "purple"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠B > ∠A [ [क्योंकि B समकोण है और C न्यूनकोण है ] ∴ AC > BC (ii) (बड़े कोण की सम्मुख भुजा बड़ी होती है) समी० (i) तथा (ii) से कर्ण AC सबसे बड़ी भुजा है |"
+   "text": "Therefore, ∠B > ∠A [since B is a right angle and A is an acute angle] ∴ AC > BC (ii) (Side opposite to the larger angle is longer) From Eq. (i) and (ii), hypotenuse AC is the longest side."
   },
   {
    "type": "heading",
@@ -1368,96 +1368,96 @@
   },
   {
    "type": "text",
-   "text": "Q2. आकृति 7.48 में, ΔABC की भुजाओं AB और AC को क्रमश: बिन्द ओं P तथा Q तक बढाया गया है | साथ ही,.PBC < ८0८8४QCB है | दर्शाइए कि AC > AB है |"
+   "text": "Q2. In Fig. 7.48, sides AB and AC of ΔABC are extended to points P and Q respectively. Also, ∠PBC < ∠QCB. Show that AC > AB."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "ΔABC की भुजाओं AB और AC को क्रमश: बिन्दुओं P तथा Q तक बढाया गया है जिसमें, ∠PBC < ∠QCB है |",
+   "term": "Given",
+   "text": "Sides AB and AC of ΔABC are extended to points P and Q respectively, in which ∠PBC < ∠QCB.",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "िै",
+   "text": "—",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: AC > AB"
+   "text": "To prove: AC > AB"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "AB और AC को क्रमश: बिन्दुओं P तथा Q तक बढाया गया है,",
+   "term": "Proof",
+   "text": "AB and AC are extended to points P and Q respectively,",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "इसलिए, ∠ABC + ∠PBC = 180°...... (1) रैखिक gH"
+   "text": "Therefore, ∠ABC + ∠PBC = 180° . (1) Linear pair"
   },
   {
    "type": "text",
-   "text": "और ∠ACB + ∠QCB = 180°...... (2) रैखिक gH समीकरण (1) तथा (2) से"
+   "text": "and ∠ACB + ∠QCB = 180° . (2) Linear pair From equations (1) and (2)"
   },
   {
    "type": "text",
-   "text": "∠ABC + ∠PBC = ∠ACB + ∠QCB (चूँकि दोनों समी० का मान समान है) जबकि ∠PBC < ∠QCB (दिया है)"
+   "text": "∠ABC + ∠PBC = ∠ACB + ∠QCB (since both equations have the same value) whereas ∠PBC < ∠QCB (Given)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "स्पष्ट है कि ∠ABC > ∠ACB Proved",
+   "term": "Therefore,",
+   "text": "It is clear that ∠ABC > ∠ACB (Proved)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q3. आकृति 7.49 में, ८8B < LAA और ८८C < ८0D है |"
+   "text": "Q3. In Fig. 7.49, ∠B < ∠A and ∠C < ∠D."
   },
   {
    "type": "text",
-   "text": "दर्शाइए कि AD < BC है |"
+   "text": "Show that AD < BC."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "Δ AOB और Δ COD AAOB3RACODH ∠B < ∠A और ∠C < ∠D है |",
+   "term": "Given",
+   "text": "In ΔAOB and ΔCOD, ∠B < ∠A and ∠C < ∠D.",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "सिद्ध करना है: AD < BC"
+   "text": "To prove: AD < BC"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "Δ AOB में, ∠B < ∠A (दिया है) ∴ AO < BO.... (1) (बड़े कोण की सम्मुख भुजा बड़ी होती है) अब, Δ COD में, ∠C < ∠D (दिया है) ∴ DO < CO.... (2) (बड़े कोण की सम्पुख भुजा बड़ी होती है) समीकरण (1) तथा (2) को जोड़ने पर AO + DO < BO + CO या AD < BC Proved",
+   "term": "Proof",
+   "text": "In ΔAOB, ∠B < ∠A (Given) ∴ AO < BO . (1) (Side opposite to the larger angle is longer) Now, in ΔCOD, ∠C < ∠D (Given) ∴ DO < CO . (2) (Side opposite to the larger angle is longer) Adding equations (1) and (2), AO + DO < BO + CO or AD < BC (Proved)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q4. AB और CD क्रमश: एक चतुर्भुज ABCD की सबसे छोटी और सबसे बड़ी भुजा हैं (देखिये आकृति 7.50) | दर्शाइए कि 2AA > ८0C और ८8B > ८0D है |"
+   "text": "Q4. AB and CD are respectively the smallest and longest sides of a quadrilateral ABCD (see Fig. 7.50). Show that ∠A > ∠C and ∠B > ∠D."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "AB और CD क्रमश: एक चतुर्भुज ABCD की सबसे छोटी और सबसे बड़ी भुजा हैं |",
+   "term": "Given",
+   "text": "AB and CD are respectively the smallest and longest sides of a quadrilateral ABCD.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "सिद्ध करना है",
+   "text": "To prove",
    "color": "orange"
   },
   {
@@ -1470,64 +1470,64 @@
   },
   {
    "type": "def",
-   "term": "रचना",
-   "text": "A को C से और B को D से मिलाया |",
+   "term": "Construction",
+   "text": "Joined A to C and B to D.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "(i) ΔABC में, AB सबसे छोटी भुजा है, (दिया है) अत:, BC > AB ीोीोीै ∴ ∠2 > ∠5...... (1) (बड़े भुजा की सम्पुख कोण बड़ी होती है) अब, ΔACD में, CD सबसे बड़ी भुजा है, (दिया है) अत:, CD > AD ∴ ∠1 > ∠6...... (2) (बड़े भुजा की सम्मुख कोण बड़ी होती है) समी० (1) तथा (2) को जोड़ने पर ∠1 + ∠2 > ∠5 + ∠6 या ∠A > ∠C Proved,",
+   "term": "Proof",
+   "text": "(i) In ΔABC, AB is the smallest side (Given). Therefore, BC > AB ∴ ∠2 > ∠5 . (1) (Angle opposite to the longer side is larger) Now, in ΔACD, CD is the longest side (Given). Therefore, CD > AD ∴ ∠1 > ∠6 . (2) (Angle opposite to the longer side is larger) Adding Eq. (1) and (2), ∠1 + ∠2 > ∠5 + ∠6 or ∠A > ∠C (Proved),",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(ii) इसी प्रकार ΔABD में,"
+    "(ii) Similarly, in ΔABD,"
    ]
   },
   {
    "type": "text",
-   "text": "AD > AB (क्योंकि AB सबसे छोटी भुजा है) ∴ ∠3 > ∠8...... (3) और ΔBCD में, CD > BC (क्योंकि CD सबसे बड़ी भुजा है) ∴ ∠4 > ∠7...... (4) समी० (3) तथा (4) को जोड़ने पर ∠3 + ∠4 > ∠7 + ∠8 या ∠B > ∠D Proved,"
+   "text": "AD > AB (since AB is the smallest side) ∴ ∠3 > ∠8 . (3) and in ΔBCD, CD > BC (since CD is the longest side) ∴ ∠4 > ∠7 . (4) Adding Eq. (3) and (4), ∠3 + ∠4 > ∠7 + ∠8 or ∠B > ∠D (Proved),"
   },
   {
    "type": "text",
-   "text": "Q5. आकृति 7.51 में PR > PQ है और PS कोण QPR समद्धविभाजित करता है | सिद्ध कीजिए किPSR > ८?50PSQ है |"
+   "text": "Q5. In Fig. 7.51, PR > PQ and PS bisects ∠QPR. Prove that ∠PSR > ∠PSQ."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दया है",
-   "text": "PR > PQ और PS कोण QPR समद्धविभाजित करता है |",
+   "term": "Given",
+   "text": "PR > PQ and PS bisects ∠QPR.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "∠PSR > ∠PSQ",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "PS कोण QPR समद्धविभाजित करता है | (दिया है )",
+   "term": "Proof",
+   "text": "PS bisects ∠QPR. (Given)",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "∴ ∠QPS = ∠RPS …… (1) और, PR > PQ (दिया है) ∴ ∠PQS > ∠PRS.……(2) ΔPQS में,"
+   "text": "∴ ∠QPS = ∠RPS . (1) and PR > PQ (Given) ∴ ∠PQS > ∠PRS . (2) In ΔPQS,"
   },
   {
    "type": "text",
-   "text": "∠QPS + ∠PQS + ∠PSQ = 180°..... (3) (Δ के तीनों कोणों का योग) इसीप्रकार, ΔPRS में,"
+   "text": "∠QPS + ∠PQS + ∠PSQ = 180° . (3) (Sum of the three angles of a Δ) Similarly, in ΔPRS,"
   },
   {
    "type": "text",
-   "text": "∠PRS + ∠RPS + ∠PSR = 180°..... (4) (Δ के तीनों कोणों का योग) समीकरण (3) और (4) से हम पाते है कि.."
+   "text": "∠PRS + ∠RPS + ∠PSR = 180° . (4) (Sum of the three angles of a Δ) From equations (3) and (4), we get."
   },
   {
    "type": "text",
@@ -1535,53 +1535,53 @@
   },
   {
    "type": "text",
-   "text": "या ∠PQS + ∠PSQ = ∠PRS + ∠PSR जबकि ∠PQS > ∠PRS समी० (2) से"
+   "text": "or ∠PQS + ∠PSQ = ∠PRS + ∠PSR whereas ∠PQS > ∠PRS from Eq. (2)"
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "स्पष्ट है कि ∠PSQ < ∠PSR Proved",
+   "term": "Therefore,",
+   "text": "It is clear that ∠PSQ < ∠PSR (Proved)",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "Q6. दर्शाइए कि एक रेखा पर एक दिए हुए बिंदु से, जो उस रेखा पर स्थित नहीं है, जितने रेखाखंड खींचे जा सकते हैं उनमें लम्ब रेखाखंड सबसे छोटा होता है।"
+   "text": "Q6. Show that of all line segments drawn from a given point not on it, the perpendicular line segment is the shortest."
   },
   {
    "type": "text",
-   "text": "हल:"
+   "text": "Solution:"
   },
   {
    "type": "def",
-   "term": "दिया है",
-   "text": "m एक रेखा है और O एक बिंदु है",
+   "term": "Given",
+   "text": "m is a line and O is a point",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "जो m पर स्थित नहीं है | OP ⊥ m",
+   "text": "which does not lie on m. OP ⊥ m",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "सिद्ध करना है",
+   "term": "To prove",
    "text": "OP < OQ < OR < OS",
    "color": "blue"
   },
   {
    "type": "def",
-   "term": "प्रमाण",
-   "text": "OP ⊥ m दिया है |",
+   "term": "Proof",
+   "text": "OP ⊥ m is given.",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "∴ ∠OPQ = 90° और ∠OQP, ∠ORP, ∠OSP न्यूनकोण हैं |"
+   "text": "∴ ∠OPQ = 90° and ∠OQP, ∠ORP, ∠OSP are acute angles."
   },
   {
    "type": "def",
-   "term": "अत",
-   "text": "∠OQP < ∠OPQ ोीोीै ∴ OP < OQ..... (1) (बड़े कोण की सम्मुख भुजा बड़ी होती है) इसीप्रकार, ∠ORP < ∠OPQ ∴ OP < OR..... (2) (बड़े कोण की सम्मुख भुजा बड़ी होती है) समी० (1) तथा (2) से OP < OQ < OR OP जो लंब है सबसे छोटी भुजा है |",
+   "term": "Therefore,",
+   "text": "∠OQP < ∠OPQ ∴ OP < OQ . (1) (Side opposite to the larger angle is longer) Similarly, ∠ORP < ∠OPQ ∴ OP < OR . (2) (Side opposite to the larger angle is longer) From Eq. (1) and (2), OP < OQ < OR; OP, which is perpendicular, is the shortest side.",
    "color": "red"
   },
   {
@@ -1590,19 +1590,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 7.1"
+     "label": "Exercise 7.1"
     },
     {
      "icon": "ic_2",
-     "label": "प्रमाण"
+     "label": "Proof"
     },
     {
      "icon": "ic_3",
-     "label": "SAS सर्वांगसमता"
+     "label": "SAS Congruence"
     },
     {
      "icon": "ic_4",
-     "label": "| सिद्ध कीजिए कि"
+     "label": "Prove that"
     }
    ]
   }

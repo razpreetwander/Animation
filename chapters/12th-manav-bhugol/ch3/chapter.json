@@ -1,43 +1,43 @@
 {
- "title": "पाठ - 3 जनसंख्या संघटन",
+ "title": "Chapter 3 - Population Composition",
  "subtitle": "HUMAN GEOGRAPHY · GRADE 12 · NCERT · CHAPTER 3 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र पाठ एक नज़र में जनसंख्या की आयु संरचना से तात्पर्य विभिन्न आयु वर्ग में बांटी जाने वाली जनसंख्या से है। यह आयु समूह (1) युवक/ तरूण (0- 14 वर्ष) (2) प्रौढ़/व्यसक/ प्रौढ़/व्यसक (15-59) (3) वृद्ध (60 से अधिक) आयु-लिंग पिरामिड का आकार तीन प्रकार की जनसंख्या स्थितियों को दर्शाता है। लिगांनुपात से हमारा तात्पर्य पुरूष-स्त्री की संख्या के अनुपात से है। इसके अन्तर्गत प्रति हजार पुरूषों की संख्या पर स्त्रियों की संख्या की गणना की जाती है।"
+   "text": "Concept Map At a Glance: Population age structure refers to the distribution of population into different age groups. These age groups are (1) Young/Youth (0-14 years), (2) Adult (15-59 years), (3) Aged (60 years and above). The shape of age-sex pyramids indicates three types of population conditions. Sex ratio refers to the ratio of male and female population. It is calculated as the number of females per thousand males."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ - 3 जनसंख्या संघटन",
+   "caption": "Chapter 3 - Population Composition",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "विकसित देशों में लिंग अनुपात महिलाओं के पक्ष में होता है। जबकि विकासशील और अविकसित देशों में यह पुरूषों के पक्ष में है।"
+   "text": "In developed countries, the sex ratio is favorable to women, whereas in developing and underdeveloped countries, it is favorable to men."
   },
   {
    "type": "text",
-   "text": "कुछ देशों में लिंग अनुपात प्रति हजार स्त्रियों पर पुरुषों की संख्या के रूप में परिकलित किया जाता है जबकि भारत में लिंग अनुपात प्रति हजार पुरुषों पर स्त्रियों की संख्या के रूप में परिकलित किया जाता है | आयु संरचना विभिन्न आयु वर्गों में लोगों की संख्या को प्रदर्शित करती है | यह जनसंख्या संघटन का एक महत्त्वपूर्ण सूचक है | विकास योजनाओं में इसकी महत्त्वपूर्ण भूमिका होती है | 15-59 आयुवर्ग की जनसंख्या को कार्यशील जनसंख्या कहते हैं जबकि 60 वर्ष से अधिक आयु की जनसंख्या का वर्ग वृद्ध जनसंख्या की श्रेणी में आता है | यदि इसमें 0-14 आयु वर्ग की जनसंख्या को जोड़ दिया जाए तो वह आश्रित जनसंख्या कहलाता है | आयुलिंग पिरामिड का आकर तीन प्रकार की जनसंख्या स्थितियों को दर्शाता है:- विस्तारित होती जनसंख्या, स्थिर जनसंख्या व हासमान जनसंख्या | निवास स्थान के आधार पर जनसंख्या का नगरीय और ग्रामीण में विभाजन ग्रामीण नगरीय संयोजन कहलाता है।"
+   "text": "In some countries, the sex ratio is calculated as the number of males per thousand females, whereas in India, the sex ratio is calculated as the number of females per thousand males. Age structure displays the number of people in various age groups. It is an important indicator of population composition and plays a crucial role in development planning. The 15-59 age group population is called working-age population, while the 60+ age group falls into the aged category. If the 0-14 age group is added to this, it is called dependent population. Age-sex pyramids show three types of population conditions: expanding population, stable population, and declining population. Classification of population into urban and rural based on place of residence is called rural-urban composition."
   },
   {
    "type": "text",
-   "text": "विकसित देशों में नगरीय जनसंख्या का अधिक (उच्च) प्रतिशत इस बात का द्योतक है कि द्वितीयक और तृतीयक क्षेत्र अधिक विकसित है जबकि विकासशील देशों में इसका विपरीत सत्य है। वह व्यक्ति साक्षर कहलाता है जो कि अपने रोज के जीवन में एक सरल वाक्य समझ, लिख और पढ़ सके। आर्थिक विकास साक्षरता का कारण और परिणाम है।"
+   "text": "A high percentage of urban population in developed countries indicates that secondary and tertiary sectors are highly developed, whereas the opposite is true for developing countries. A person is considered literate if they can understand, write, and read a simple sentence in daily life. Economic development is both a cause and a consequence of literacy."
   },
   {
    "type": "text",
-   "text": "आर्थिक क्रियाओं के अन्तर्गत सक्रिय जनसंख्या के अनुपात का वितरण व्यावसायिक संरचना कहलाता है। सभी आर्थिक क्रियाओं को चार भागों में बांटा जा सकता है, प्राथमिक, द्वितीयक, तृतीयक और चतुर्थक व्यवसाय। अविकसित और विकासशील देशों में अधिकतर जनसंख्या प्राथमिक व्यवसायों में कार्यरत है जबकि विकसित देशों में अधिकतर जनसंख्या, द्वितीयक, तृतीयक तथा चतुर्थक व्यवसाय में सलंग्र होती है।"
+   "text": "The distribution of active population engaged in economic activities is called occupational structure. All economic activities can be divided into four categories: primary, secondary, tertiary, and quaternary occupations. In underdeveloped and developing countries, most of the population is engaged in primary occupations, whereas in developed countries, most of the population is engaged in secondary, tertiary, and quaternary occupations."
   },
   {
    "type": "text",
-   "text": "पोषित किये जाने वाले मूल्य"
+   "text": "Values to be nurtured"
   },
   {
    "type": "icons",
@@ -45,19 +45,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

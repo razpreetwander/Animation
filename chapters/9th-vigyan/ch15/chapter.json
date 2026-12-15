@@ -1,95 +1,95 @@
 {
- "title": "पाठ 15. खादृध्य संसाधनों में सुधार",
- "subtitle": "VIGYAN · GRADE 9 · NCERT · CHAPTER 15 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 15. Improvement in Food Resources",
+ "subtitle": "SCIENCE · GRADE 9 · NCERT · CHAPTER 15 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अतिरिक्त-प्रश्न",
+   "text": "Additional Questions",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "weeTl:1: कृषि क्षेत्र में लोगों की आय बढ़ाने या अधिक पैदावार प्राप्त करने के लिए कौन सी प्रणालियाँ अपनानी चाहिए |"
+   "text": "Q1. What practices should be adopted to increase income or obtain higher yields in the agricultural sector?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 15. खादृध्य संसाधनों में सुधार",
+   "caption": "Chapter 15. Improvement in Food Resources",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तरः:"
+   "text": "Answer:"
   },
   {
    "type": "list",
    "color": "purple",
    "items": [
-    "(i) मिश्रित खेती |",
-    "(ii) अंतराफसलीकरण",
-    "(iii) संघटीय JUTE अपनाकर"
+    "(i) Mixed farming.",
+    "(ii) Intercropping.",
+    "(iii) Adopting integrated farming practices."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: पशुधन के रूप में उपयोग की जाने वाली फसलों का नाम बताइए |"
+   "text": "Q. Name the crops used as fodder."
   },
   {
    "type": "text",
-   "text": "उत्तर: (i) वर्मिस (ii) जई (iii) सूडान घास"
+   "text": "Answer: (i) Berseem (ii) Oats (iii) Sudan grass"
   },
   {
    "type": "text",
-   "text": "प्रश्न: विभिन्‍न फसलों के लिए जलवायु संबंधी कौन सी परिस्थितियों की आवश्यकता होती है?"
+   "text": "Q. What are the climatic conditions required for different crops?"
   },
   {
    "type": "text",
-   "text": "उत्तर: तापमान और दिप्तिकाल"
+   "text": "Answer: Temperature and photoperiod."
   },
   {
    "type": "text",
-   "text": "प्रश्न: खरीफ फसल किसे कहते है?"
+   "text": "Q. What is a kharif crop?"
   },
   {
    "type": "text",
-   "text": "उत्तर: कुछ ऐसी फसलें जिन्हें वर्षा ऋतू मैं उगाते है उन्हें खरीफ फसल कहते हैं | जैसे - धान, मक्का, अरहर और बाजरा आदि |"
+   "text": "Answer: Crops that are grown in the rainy season are called kharif crops, e.g., paddy, soyabean, pigeon pea, maize, cotton, green gram, and black gram."
   },
   {
    "type": "text",
-   "text": "प्रश्न: रबी फसल किसे कहते है?"
+   "text": "Q. What is a rabi crop?"
   },
   {
    "type": "text",
-   "text": "उत्तर: जिन फसलों को शीत ऋतू में उगाते है उन्हें रबी फसल कहते हैं | जैसे - Ig, चना, मटर, उड़द और सरसों"
+   "text": "Answer: Crops grown in the winter season are called rabi crops, e.g., wheat, gram, peas, mustard, and linseed."
   },
   {
    "type": "text",
-   "text": "उत्तर आ |"
+   "text": "Answer:"
   },
   {
    "type": "text",
-   "text": "प्रश्न: संकरण विधि क्या है?"
+   "text": "Q. What is hybridization?"
   },
   {
    "type": "text",
-   "text": "उत्तर: संकरण विधि में विभिन्‍न अनुवांशिक गुणों वाले पौधों में संकरण करवाते हैं | यह संकरण अंतराकिस्मीय (विभिन्‍न किस्मों से), अंतरास्पिसिज (विभिन्‍न प्रजातियों से) अथवा अंतरवंशीय (विभिन्‍न वंशों से) से हो सकता है | इस विधि से दो किस्मों को मिलाकर एक नई किस्म पैदा किया जाता है | इसलिए इस विधि को संकरण विधि कहते हैं |"
+   "text": "Answer: Hybridization refers to crossing between genetically dissimilar plants. This crossing may be intervarietal (between different varieties), interspecific (between different species), or intergeneric (between different genera). This method is used to develop new crop varieties with desirable characters."
   },
   {
    "type": "text",
-   "text": "प्रश्न: जैविक और अजैविक कारक फसल उत्पादन को प्रभावित करते हैं | कैसे?"
+   "text": "Q. How do biotic and abiotic factors affect crop production?"
   },
   {
    "type": "text",
-   "text": "उत्तरः:"
+   "text": "Answer:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "(i) जैविक कारक जैसे - रोग किट, तथा निमोटोड़ आदि फसल को नुकसान पहुँचाने वाले जैविक कारक है जो खड़ी फसल को नुकसान ही नहीं पहुँचाते वरन उत्पादन क्षमता भी कम कर देते हैं | फसलों में इन कीटों के कारण होने वाले रोग यदि फुल फूल लगने के समय लगती है तो सारे फूल नष्ट हो जाते हैं और उत्पादन बिलकुल ही कम हो जाता है |",
-    "(ii) अजैविक कारक के अंतर्गत जलवायु संबंधी परिस्थितियाँ जैसे सुखा, बाढ़, क्षारता, जलाक्रन्ति, eT, गर्मी और पाला के कारण फसल उत्पादन कम हो जाता है |"
+    "(i) Biotic factors such as pests, insects, and nematodes damage the standing crop and reduce production capacity. If pest infestation occurs at the flowering stage, flowers are destroyed, drastically reducing yield.",
+    "(ii) Abiotic factors such as drought, salinity, waterlogging, heat, cold, and frost reduce crop production."
    ]
   },
   {
@@ -98,19 +98,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अतिरिक्त-प्रश्न"
+     "label": "Additional Questions"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     }
    ]
   }

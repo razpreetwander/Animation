@@ -1,70 +1,70 @@
 {
- "title": "पाठ-16 जल एक बहुमूल्य संसाधन",
- "subtitle": "VIGYAN · GRADE 7 · NCERT · CHAPTER 16 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter-16 Water: A Precious Resource",
+ "subtitle": "SCIENCE · GRADE 7 · NCERT · CHAPTER 16 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "list",
    "color": "green",
    "items": [
-    "जल:- जल एक महत्वपूर्ण नवीकरणीय प्राकृतिक संसाधन है, भूपृष्ठ का तीन-चौथाई भाग जल से ढका है। लगभग 3.5 अरब वर्ष पहले जीवन, आदि महासागरों में ही प्रार॑ंम हुआ था। आज भी ही महासागर पृथ्वी की सतह के दो-तिहाई भाग को ढके हुए हैं। पृथ्वी की सतह के लगभग 71% भाग जल से ढका है। जो लवणीय रूप में महासागरों में उपलब्ध है।"
+    "Water: Water is an important renewable natural resource; three-fourths of the Earth's surface is covered with water. Life originated in the primitive oceans about 3.5 billion years ago. Even today, oceans cover two-thirds of the Earth's surface. About 71% of the Earth's surface is covered with water, which is available in saline form in the oceans."
    ]
   },
   {
    "type": "text",
-   "text": "” जल है तो कल है ” ” यदि जल उपलब्ध है तो आपका भविष्य सुरक्षित है ” 22 मार्च ‘ विश्व जल दिवस ‘ मनाया जाता है।"
+   "text": "\"If there is water, there is a tomorrow.\" \"If water is available, your future is safe.\" 22 March is celebrated as 'World Water Day'."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ-16 जल एक बहुमूल्य संसाधन",
+   "caption": "Chapter-16 Water: A Precious Resource",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "अलवण जल:- अलवणीय जल 2.7 प्रतिशत ही है। – 70 प्रतिशत भाग बर्फ़ के रूप में अंटाकर्टिका, ग्रीनलैंड, और पर्वतीय प्रदेशों में पाया जाता है। – 1 प्रतिशत जल मानव उपभोग के लिए उपयुक्त है। यह भौम जल, नदियों और झीलों और वायुमंडल में जलवाष्प के रूप में पाया जाता है। नदियों, झीलों, तालाबों, ध्रुवीय बर्फ़, भौमजल और वायुमंडल में पाया जाता है।",
-    "वर्ष 2000 में बढ़कर 6000 घन कि.मी/ वर्ष से भी अधिक हो गई है।",
-    "एक टपकता नल एक वर्ष में 1,200 लीटर जल व्यर्थ करता है।",
-    "जल की अवस्थाएँ:- तीन अवस्थाओं में उपलब्ध है। • ठोस अवस्था में जल बर्फ़, हिम के रूप में उपलब्ध हैं। • द्रव अवस्था में झीलों, नदियों, भौमजल के रूप में उपलब्ध हैं। • गैसीय अवस्था में वायु में जलवाष्प के रूप में उपस्थित हैं।",
-    "जल प्रबंधन:- वर्षा के पानी का बाद में उत् पादक कामों में तेमाल के लिए इकट्ठा करने को वर्षा जल संग्रहण कहा जाता है।"
+    "Freshwater: Freshwater is only 2.7 percent. – 70 percent is found as ice in Antarctica, Greenland, and mountain regions. – 1 percent water is suitable for human consumption. It is found as groundwater, in rivers and lakes, and as water vapour in the atmosphere. It is found in rivers, lakes, ponds, polar ice, groundwater, and the atmosphere.",
+    "In the year 2000, it increased to more than 6000 cubic km/year.",
+    "A dripping tap wastes 1,200 litres of water in a year.",
+    "States of Water: Available in three states. • In solid state, water is available as ice and snow. • In liquid state, it is available in lakes, rivers, and groundwater. • In gaseous state, it is present in the air as water vapour.",
+    "Water Management: Collecting rainwater for later use in productive activities is called rainwater harvesting."
    ]
   },
   {
    "type": "def",
-   "term": "भौमजल",
-   "text": "भौमजल स्तर के नीचे पाया जाने वाला जल भौमजल कहलाता है।",
+   "term": "Groundwater",
+   "text": "The water found below the water table is called groundwater.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "जल संरक्षण",
-   "text": "जल का विवेकपूर्ण उपयोग किया जाए और सावधनी बरतें, जिससे जल व्यर्थ न",
+   "term": "Water conservation",
+   "text": "Water should be used judiciously and care should be taken so that water is not wasted.",
    "color": "red"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "जलभर:– संचित भौमजल के भंडारों को जलभर कहते हैं।"
+    "Aquifer: Reservoirs of stored groundwater are called aquifers."
    ]
   },
   {
    "type": "heading",
-   "text": "• जल महत्वपूर्ण स्त्रोत",
+   "text": "• Important Sources of Water",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "जनसंख्या प्रसार",
-    "बढ़ते हुए उधोग",
-    "खेतों की सिंचाई",
-    "पीने के जल",
-    "जीव-जंतु के लिए"
+    "Population growth",
+    "Increasing industries",
+    "Irrigation of fields",
+    "Drinking water",
+    "For living beings"
    ]
   },
   {
@@ -73,19 +73,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "• जल महत्वपूर्ण "
+     "label": "• Important uses of water"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,122 +1,122 @@
 {
- "title": "(भाग-1) पाठ-8 नियंत्रण",
+ "title": "(Part-1) Chapter-8 Controlling",
  "subtitle": "BUSINESS STUDIES I · GRADE 12 · NCERT · CHAPTER 8 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "text",
-   "text": "नियंत्रण से तात्पर्य, नियोजन के अनुसार क्रियाओं के निष्पादन से है। नियंत्रण इस बात का आश्वासन है कि संगठन के पूर्व निर्धारित लक्ष्यों को प्राप्त करने के लिए सभी संसाधनों का उपयोग प्रभावी एवं दक्षतापूर्ण ढंग से हो रहा है। नियंत्रण कार्य को वास्तविक निष्पादन की पूर्व निर्धारित कार्य से तुलना के रूप में पारिभाषित किया जा सकता है। नियंत्रण से निष्पादन एवं मानकों के विचलन का ज्ञान होता है, यह विचलनों का विश्लेषण करता है तथा उन्हीं के आधार पर उसके सुधार के लिए कार्य करता है।"
+   "text": "Controlling refers to the execution of activities in accordance with plans. Controlling is the assurance that all resources are being used effectively and efficiently to achieve the pre-determined goals of the organization. The controlling function can be defined as the comparison of actual performance with pre-determined standards. Controlling provides knowledge of deviations between performance and standards, analyzes these deviations, and takes corrective action based upon them."
   },
   {
    "type": "heading",
-   "text": "नियंत्रण की प्रकृति",
+   "text": "Nature of Controlling",
    "color": "blue"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "(भाग-1) पाठ-8 नियंत्रण",
+   "caption": "(Part-1) Chapter-8 Controlling",
    "color": "green"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. नियंत्रण एक उद्देश्यपूर्ण कार्य हैहै:- नियंत्रण, एक प्रबंधन कार्य के रूप मे, यह सुनिश्चित करता है कि व्यक्तियों और समूहों के द्वारा किये जाने वाले सभी कार्य संगठन के अल्पकालीन एवं दीर्घकालीन योजनाओं के अनुरूप हो। इस प्रकार नियंत्रण एक उद्देश्यपूर्ण क्रिया है।",
-    "2. नियंत्रण एक सर्वव्यापक क्रिया हैहै:- नियंत्रण एक ऐसा कार्य है जो सभी प्रकार के संगठनों व्यावसायिक तथा गैर- व्यावसायिक एवं सभी स्तरों पर लागू होता है।",
-    "3. नियंत्रण सतत् कार्य हैहै:- नियंत्रण एक बार किया जाने वाला कार्य नहीं है, अपितु यह एक गतिशील प्रक्रिया है जिसमें वास्तविक एवं नियोजित निष्पादन का निरंतर विश्लेषण निहित है। इस प्रक्रिया द्वारा परिणामी विचलन, यदि कोई हो, को परिस्थितियों के अनुसार दूर किया जाता है। उदाहरण के लिए, एक फर्म ‘X Ltd’ जो कि रेडीमेड कपड़े बनाने के व्यवसाय में संलग्न है, प्रति माह 10,000 प्रीमियम शर्ट तैयार करने का लक्ष्य निर्धारित करती है परन्तु केवल 8,000 शर्ट ही तैयार कर पाती है। ऐसी स्थिति में नियंत्रण प्रक्रिया इस प्रकार के विचलन के कारणों को पहचानने में सहायता करती है और यह प्रतिदिन, प्रतिमाह एवं प्रतिवर्ष चलती रहती है।",
-    "4. नियंत्रण एक पीछे की ओर देखने की (Backward Looking) एवं आगे कि ओर देखने की (Forward Looking) प्रक्रिया है। भूतकाल में कि गई त्रुटियों का विश्लेषण किये बिना वर्मन में प्रभावी नियंत्रण संभव नहीं हो सकता। अतः इस प्रकार नियंत्रण एक पीछे कि ओर देखने की प्रक्रिया है। लेकिन दूसरी तरफ व्यवसायिक वातावरण निरंतर बदलता रहता है और नियंत्रण प्रक्रिया इस प्रकार के परिवर्तनों के अनुकूल संगठन को ढालने में सहायता करती है। अतः इस प्रकार आगे कि ओर देखने के पक्ष को नज़र अंदाज़ नह किया जा सकता।",
-    "5. नियंत्रण एक गतिशील प्रक्रिया हैहै:- नियंत्रण प्रक्रिया द्वारा बदलते व्यावसायिक वातावरण एवं नियोजित एवं वास्तविक परिणामों में विचलनों के अनुसार निरंतर सुधारात्मक कदम उठाये जाते है। अतः यह एक गतिशील प्रक्रिया है।",
-    "6. नियंत्रण एक सकारात्मक प्रक्रिया हैहै:- जोर्ज टेरी ने नियंत्रण को एक सकारात्मक कार्य बताया है। उनके अनुसार नियंत्रण नियोजित कार्य को वास्तविक कार्य के रूप में करना है। नियंत्रण को एक नकारात्मक प्रक्रिया के रूप में कभी नही देखा जाना चाहिए अर्थात्‌ उद्देश्यों की प्राप्ति में एक बाधक के रूप में। नियंत्रण एक प्रबंधकीय अनिवार्यता एवं एक सहायता है न कि एक बाधक।"
+    "1. Controlling is a Goal-Oriented Function: As a management function, controlling ensures that all activities performed by individuals and groups are in accordance with short-term and long-term plans of the organization. Thus, controlling is a goal-oriented activity.",
+    "2. Controlling is a Pervasive Function: Controlling is a function that applies to all types of organizations—business as well as non-business—and at all levels.",
+    "3. Controlling is a Continuous Function: Controlling is not a one-time activity, but a dynamic process involving continuous analysis of actual and planned performance. Through this process, resulting deviations, if any, are removed according to circumstances. For example, a firm 'X Ltd' engaged in manufacturing readymade shirts sets a target of producing 10,000 premium shirts per month but is able to produce only 8,000 shirts. In such a situation, the controlling process helps identify the causes of such deviation, and this continues daily, monthly, and annually.",
+    "4. Controlling is a Backward-Looking as well as Forward-Looking Process: Effective control in the present is not possible without analyzing errors committed in the past. Thus, controlling is a backward-looking process. On the other hand, the business environment is continuously changing, and the controlling process helps adapt the organization to such changes. Therefore, the forward-looking aspect cannot be ignored.",
+    "5. Controlling is a Dynamic Process: Through the controlling process, continuous corrective steps are taken according to the changing business environment and deviations between planned and actual results. Hence, it is a dynamic process.",
+    "6. Controlling is a Positive Process: George Terry described controlling as a positive function. According to him, controlling is about making planned work actual work. Controlling should never be viewed as a negative process, i.e., as an obstacle in achieving objectives. Controlling is a managerial necessity and an aid, not an obstacle."
    ]
   },
   {
    "type": "heading",
-   "text": "नियंत्रण की प्रकृति / नियंत्रण की विशेषताएँ",
+   "text": "Nature of Controlling / Characteristics of Controlling",
    "color": "orange"
   },
   {
    "type": "heading",
-   "text": "नियंत्रण का महत्व",
+   "text": "Importance of Controlling",
    "color": "purple"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. नियंत्रण संगठनात्मक लक्ष्यों को प्राप्त करने में सहायता करता हैहै:- नियंत्रण, संगठन के लक्ष्यों की ओर प्रगति का मापन करके विचलनों का पता लगाता है। यदि कोई विचलन प्रकाश में आता है तो उसका सुधार करता है।",
-    "2. मानकों की यथार्थता को आँकना:- एक अच्छी नियन्त्रण प्रणाली द्वारा निर्धारित मानकों की यथार्थता तथा उद्देश्य को सत्यापित कर सकता है। नियंत्रण संगठन में होने वाले परिवर्तनों को सावधानीपूर्वक जाँच करता है।",
-    "3. संसाधन का कुशलतम प्रयोग करने में सहायता:- नियंत्रण प्रक्रिया द्वारा एक प्रबन्धक संसाधनों का व्यर्थ जाना कम कर सकता है।",
-    "4. कर्मचारियों कि अभिप्रेरणा में सुधार:- एक अच्छी नियंत्रण प्रणाली में कर्मचारियों को पहले से यह ज्ञात होता है कि उन्हें क्या करना है। जिनके आधार पर उनका निष्पादन मूल्यांकन होगा। इससे कर्मचारी अभिप्रेरित होते हैं। नियंत्रण प्रक्रिया: -",
-    "1. निष्पादन मानकों का निर्धारण:- मानक एक मापदंड है। जिसके तहत वास्तविक निष्पादन की माप की जाती है। नियंत्रण प्रक्रिया में सर्वप्रथम मानक निर्धारित होते है। मानको को परिणामात्मक तथा गुणात्मक दोनों रूप में निर्धारित किया जा सकता है। यह महत्वपूर्ण है कि मानक इतने लचीले हो कि आवश्यकतानुसार सुधारे जा सकें। प्रमाप प्राप्त करने योग्य तथा समयबद्ध भी होने चाहिए।",
-    "2. वास्तविक निष्पादन कि माप:- निष्पादन कि माप उन बातों को ध्यान में रखकर करनी चाहिए, जिन्हें प्रमाप करते समय रखा गया था। इस चरण में वास्तविक कार्य को मापा जाता है।",
-    "3. वास्तविक निष्पादन की मानकों सेसे तुलना:- इस कार्यवाही में वास्तविक निष्पादनक की तुलना निर्धारित मानकों से की जाती है। ऐसी तुलना में अंतर हो सकता है। यदि ये दोनों समान हो तो ये माना जायेगा कि नियंत्रण का स्तर ठीक है।",
-    "4. विचलन विश्लेषण:- मानकों द्वारा विचलनों का पता लगाया जाता है तथा विश्लेषण किया जाता है ताकि विचलनों के कारणों को पहचाना जा सके। विचलन को पूर्व निर्धारित विचलन सहल सीमा एवं मुख्य परिणाम क्षेत्रों के सन्दर्भ में देखा जाता है।",
-    "1. महत्वपूर्ण बिन्दुओं पर नियंत्रण:- सभी क्रियाओं पर नियंत्रण रखना न तो वयतपूर्ण है और न ही सरल। अतः प्रबंधकों को उन क्रियाओं पर अधिक ध्यान देना चाहिए जिनकी संगठन की सफलता में महत्वपूर्ण भूमिका हो सकती है। इन्हें मुख्य परिणाम क्षेत्र कहते है।",
-    "2. अपवाद द्वारा प्रबंध:- एक प्रबन्धक को महत्वपूर्ण विचलन स्वीकार्य स्तर से बाहर हो जाए। जो विचलन स्वीकार्य स्तर के अंदर हो उन्हें अनदेखा किया जा सकता है।",
-    "5. सुधारात्मक कार्यवाही करना:- यह नियंत्रण प्रक्रिया का अंतिम चरण है। यदि विचलन अपनी निर्धारित सीमा के अन्दर है तो किसी सुधारात्मक कार्यवाही आवश्यकता नहीं पड़ती, परन्तु यदि अंतर अधिक हो तो योजनाओं से सुधार किये जाने चाहिए।"
+    "1. Controlling Helps in Achieving Organizational Goals: Controlling measures progress toward organizational goals and identifies deviations. If any deviation comes to light, it takes corrective action.",
+    "2. Judging Accuracy of Standards: A good control system can verify the accuracy and purpose of set standards. Controlling carefully checks changes taking place in the organization.",
+    "3. Helping in Optimal Use of Resources: Through the controlling process, a manager can minimize wastage of resources.",
+    "4. Improving Employee Motivation: In a good control system, employees know in advance what they are expected to do and on what basis their performance will be evaluated. This motivates employees. Controlling Process:",
+    "1. Setting Performance Standards: Standards are criteria against which actual performance is measured. Standards are set at the very beginning of the controlling process. Standards can be set in both quantitative and qualitative terms. It is important that standards be flexible enough to be modified when necessary. Benchmarks should also be achievable and time-bound.",
+    "2. Measurement of Actual Performance: Measurement of performance should be carried out keeping in view the factors that were considered while setting standards. Actual work is measured in this step.",
+    "3. Comparison of Actual Performance with Standards: In this action, actual performance is compared with established standards. Such a comparison may reveal differences. If both are equal, it will be considered that the level of control is proper.",
+    "4. Analyzing Deviations: Deviations are identified and analyzed through standards so that the causes of deviations can be identified. Deviations are examined in the context of pre-determined deviation tolerance limits and critical point control.",
+    "1. Critical Point Control: Controlling all activities is neither practical nor simple. Therefore, managers should pay more attention to those activities that play a vital role in the success of the organization. These are called Key Result Areas (KRAs).",
+    "2. Management by Exception: A manager should focus on significant deviations that fall outside acceptable limits. Deviations falling within acceptable limits can be ignored.",
+    "5. Taking Corrective Action: This is the final step in the controlling process. If deviations are within their prescribed limits, no corrective action is required, but if differences are large, modifications should be made in plans."
    ]
   },
   {
    "type": "heading",
-   "text": "नियंत्रण की सीमाए / दोष",
+   "text": "Limitations / Disadvantages of Controlling",
    "color": "red"
   },
   {
    "type": "def",
-   "term": "बाह्य घटकों पर अल्प नियन्त्रण",
-   "text": "सामान्य तौर पर एक संगठन बाहरी घटकों जैसी सरकारी नीतियाँ, तकनीकी नियंत्रण प्रतियोगिता आदि पर नियन्त्रण नहीं रख पता।",
+   "term": "Little Control Over External Factors",
+   "text": "Generally, an organization cannot control external factors such as government policies, technical control, competition, etc.",
    "color": "orange"
   },
   {
    "type": "def",
-   "term": "कर्मचारियों सेसे प्रतिरोध",
-   "text": "अधिकतर कर्मचारी नियंत्रण का विरोध करते हैं उनके अनुसार नियन्त्रण उनकी सवतंत्रता पर प्रतिबंध है। उदाहरण के लिए यदि कर्मचारियों की गतिविधियों पर नियंत्रण करने के लिए CCTV Camera लगा दिए जाये तो वे निश्चित रूप से इसका विरोध करेंगे।",
+   "term": "Resistance from Employees",
+   "text": "Most employees resist control; according to them, control is a restriction on their freedom. For example, if CCTV cameras are installed to control employee activities, they will certainly oppose it.",
    "color": "purple"
   },
   {
    "type": "def",
-   "term": "महंगा सौदा",
-   "text": "नियंन्त्रण में खर्चा, समय तथा प्रयास की मात्रा अधिक होने के कारण यह एक महंगा सौदा है। परिमाणात्मक मानकों को निर्धारण में कठिनाई:- जब मानकों को परिणात्मक शब्दों में व्यक्त नही किया जा सकता तो नियंत्रण प्रणाली का प्रभाव कम हो जाता है।",
+   "term": "Costly Affair",
+   "text": "Due to high amounts of expenditure, time, and effort involved in controlling, it is a costly affair. Difficulty in Setting Quantitative Standards: When standards cannot be expressed in quantitative terms, the effectiveness of the control system decreases.",
    "color": "red"
   },
   {
    "type": "heading",
-   "text": "नियोजन एवं नियंत्रण में संबंध",
+   "text": "Relationship Between Planning and Controlling",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "नियोजन और नियंत्रण दोनों ही परस्पर संबंधित हैं तथा दोनों ही एक दूसरे को बल प्रदान करते है। जैसे:-"
+   "text": "Planning and controlling are interrelated and both reinforce each other. For example:"
   },
   {
    "type": "list",
    "color": "orange",
    "items": [
-    "1. योजनाएँ नियंत्रण हेतु प्रमाप उपलब्ध कराती है। अतएवं नियोजन के बिना नियंत्रण अन्धा है। यदि पूर्व निर्धारित लक्ष्य तय नही किये जाते है तो प्रबन्धक के पास नियंत्रण के लिए कुछ नहीं होगा। इसलिए नियोजन की प्रथम आवश्यकता माना जाता है।",
-    "2. नियोजन प्रमपो को निर्धारित करता है तथा नियंत्रण इन प्रमापों से विचलनों का अवलोकन करके सुधारात्मक कदम उठाता है।",
-    "3. नियोजन कि प्रभावशीलता को नियंत्रण कि सहायता को मापा जा सकता है। इस प्रकार नियोजन एवं नियंत्रण अपृथक्करणी है। वे एक दूसरे को लागू करते है।",
-    "4. नियोजन निर्धारित किये जाने वाली गतिविधि है तथा नियंत्रण मूल्यांकनकारी।"
+    "1. Plans provide standards for controlling. Therefore, controlling without planning is blind. If pre-determined targets are not set, managers have nothing to control. Hence, planning is considered a primary requirement.",
+    "2. Planning sets benchmarks, and controlling observes deviations from these benchmarks and takes corrective steps.",
+    "3. The effectiveness of planning can be measured with the help of controlling. Thus, planning and controlling are inseparable. They imply each other.",
+    "4. Planning is a prescriptive activity, and controlling is an evaluative one."
    ]
   },
   {
    "type": "heading",
-   "text": "5. (क) नियोजन एवं नियंत्रण आगे देखना हैहै",
+   "text": "5. (a) Planning and Controlling are Forward-Looking",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "नियोजन भविष्य अधिमुखी कार्य है, क्योंकि इसमें अग्रिम रूप से नीतियाँ बनाई जाती हैं तथा भविष्य के लिए योजनाएँ बनाई जाती हैं। नियंत्रण भी आगे देखने का र्य है क्योंकि वह यह सुनिश्चित करता है कि भविष्य में भावी निष्पादन, नियोजित निष्पादन के अनुरूप है।"
+   "text": "Planning is a future-oriented function because policies and plans are formulated in advance for the future. Controlling is also a forward-looking function because it ensures that future performance conforms to planned performance."
   },
   {
    "type": "heading",
-   "text": "(ख) नियोजन एवं नियंत्रण पीछे देखना हैहै",
+   "text": "(b) Planning and Controlling are Backward-Looking",
    "color": "orange"
   },
   {
    "type": "text",
-   "text": "नियोजन का निर्माण भूतकाल में हुई घटनाओं एवं प्राप्त अनुभवों के आधार पर ही किया जाता है इसलिए नियोजन पीछे देखना है। नियंत्रण के अंतर्गत प्रबन्धक कुछ कार्य पूरा हो जाने के बाद ही यह देखना है कि कार्य प्रमापों के अनुसार हुआ अथवा नही, अतः नियंत्रण भूतकाल में देखता है।"
+   "text": "Planning is formulated on the basis of past events and experiences; therefore, planning is looking backward. Under controlling, a manager checks whether work was done according to benchmarks only after some work is completed; hence, controlling looks backward."
   },
   {
    "type": "icons",
@@ -124,19 +124,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "नियंत्रण की प्रक"
+     "label": "Nature of Controlling"
     },
     {
      "icon": "ic_2",
-     "label": "नियंत्रण की प्रक"
+     "label": "Nature of Controlling"
     },
     {
      "icon": "ic_3",
-     "label": "नियंत्रण का महत्"
+     "label": "Importance of Controlling"
     },
     {
      "icon": "ic_4",
-     "label": "नियंत्रण की सीमा"
+     "label": "Limitations of Controlling"
     }
    ]
   }

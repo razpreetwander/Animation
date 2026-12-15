@@ -1,90 +1,90 @@
 {
- "title": "पाठ 7. इतिहास और खेल: क्रिकेट की कहानी",
- "subtitle": "BHARAT AUR SAMKALIN VISHVA I · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 7. History and Sport: The Story of Cricket",
+ "subtitle": "INDIA AND THE CONTEMPORARY WORLD I (HISTORY) · GRADE 9 · NCERT · CHAPTER 7 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "महत्त्वपूर्ण प्रश्नोत्तर",
+   "text": "Important Q&A",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "प्रश्न - औधोगिक क्रांति का क्रिकेट पर क्या प्रभाव पडा?"
+   "text": "Question: What impact did the Industrial Revolution have on cricket?"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 7. इतिहास और खेल: क्रिकेट की कहानी",
+   "caption": "Chapter 7. History and Sport: The Story of Cricket",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "उत्तर - इसने क्रिकेट का समय निश्चित करने मैं बडी भूमिका निभाई क्योकि अब लोगों को घण्टों, दिहाडी, या हप्ते के हिसाब से पैसे मिलने लगे।"
+   "text": "Answer: It played a major role in fixing the duration of cricket matches because people were now paid by the hour, the day, or the week."
   },
   {
    "type": "text",
-   "text": "प्रश्न - भारत की पहली क्रिकेट क्लब कौन सी थी और वह कब स्थापित हुई?"
+   "text": "Question: Which was the first cricket club in India and when was it established?"
   },
   {
    "type": "text",
-   "text": "उत्तर - भारत की पहली क्रिकेट क्लब कलकता क्लब थी जिसकी स्थापना 1792 ई0 को हुई।"
+   "text": "Answer: The first cricket club in India was the Calcutta Cricket Club, established in 1792 CE."
   },
   {
    "type": "text",
-   "text": "प्रश्न - टेस्ट क्रिकट कई मायनो में एक अनुठा खेल है। इस बारे चार्चा कीजिए कि यह किन किन अर्था में बाकी खेलो से भिन्न है।"
+   "text": "Question: Test cricket is a unique game in many ways. Discuss how it differs from other games."
   },
   {
    "type": "text",
-   "text": "उत्तर - टेस्ट क्रिकेट का अनुठापन तथा अन्य खेलो से इसकी भिन्‍्नता- टेस्ट क्रिकेट एक अनुठा खेल है जिसकी अन्य खेलो से अनेक भिन्‍्नताएँ है यह एक ऐसा अनुठा खेल है जो पांच दिन तक लगातार चले और फिर भी कोइ परिणाम न निकले। फुटबाल और हाकी जैसे अन्य अपसी खेलों कुछ घण्टे ही चलते ही और उनका कोइ न कोइ नतीजा अवश्य निकल जाता है | इस खेल मैं खिलाडियो को अपना अनुभव और हुनर दिखाने का पूरा मौका मिलता है। अन्य खेलो के मुकाबले खेल लंबा चलने से रोमांच बढ जाता है, और इस खेल में कितने उतार - चढाव देखने को मिलते है जिससें दर्शको का उत्सुकता बढ जाता है।"
+   "text": "Answer: Uniqueness of Test cricket and its differences from other games: Test cricket is a unique game with many differences from other sports. A Test match can go on for five days and still end in a draw. No other modern team sport takes even half as much time to complete; games like football and hockey last only a couple of hours and produce a definite result. In this game, players get full opportunity to display their experience and skill. Compared to other sports, the longer duration increases excitement, and the many ups and downs seen in the game heighten spectators' curiosity."
   },
   {
    "type": "text",
-   "text": "प्रश्न: 19 वीं शताब्दी में क्रिकेट के खेल में कौन-से बदलाव हुए?"
+   "text": "Question: What changes took place in the game of cricket in the 19th century?"
   },
   {
    "type": "text",
-   "text": "उत्तर: 19 वीं शताब्दी में भी क्रिकेट के खेल मैं अनेक बदलाव हुए जो निम्नलिखित है |"
+   "text": "Answer: Many changes took place in the game of cricket in the 19th century, which are as follows:"
   },
   {
    "type": "list",
    "color": "red",
    "items": [
-    "(i) वाइड बॉल का नियम लागु हुआ |",
-    "(ii) चोट से बचाव के लिए पैड और दस्ताने जैसे सुरक्षा उपकरणों का उपयोग होना शुरू हो गया |",
-    "(iii) गेंद का सटीक ब्यास निश्चित हुआ |",
-    "(iv) ओवर आर्म बौलिंग को क़ानूनी जामा पहनाया गया और उसे उचित मान लिया गया |",
-    "(v) बाउंड्री अर्थात चौके और छक्के की शुरुआत हुई |"
+    "(i) The rule of wide balls was applied.",
+    "(ii) Protective equipment like pads and gloves began to be used to prevent injury.",
+    "(iii) The exact circumference of the ball was specified.",
+    "(iv) Over-arm bowling was legalised and accepted as proper.",
+    "(v) Boundaries, i.e., fours and sixes, were introduced."
    ]
   },
   {
    "type": "text",
-   "text": "प्रश्न: भारत और वेस्ट इंडीज में ही क्रिकेट क्यों इतना लोकप्रिय हुआ? यह खेल दक्षिणी अमेरिका में इतना लोकप्रिय क्यों नहीं हुआ?"
+   "text": "Question: Why did cricket become so popular only in India and the West Indies? Why did this game not become so popular in South America?"
   },
   {
    "type": "text",
-   "text": "उत्तर: क्रिकेट अन्तराष्ट्रीय खेल नहीं बल्कि औपनिवेशिक खेल है | यह खेल उन्ही देशों तक सिमित होकर रह गया जहाँ ब्रिटिश साम्राज्य के अंग थे | जिसमें भारत और वेस्ट इंडीज भी शामिल है | वेस्ट इंडीज में बसने वाले गोरे लोग यह खेल अपने साथ ले गए जबकि भारत में यह खेल यहाँ के अमीरों और उंच वर्ग ने अपनाया क्योंकि भारत में यह खेल सामाजिक श्रेष्ठता का प्रतिक बना रहा और भारतीय इसमें पीछे नहीं रहना चाहते थे |"
+   "text": "Answer: Cricket is not an international game but a colonial game. It remained confined to countries that were part of the British Empire, including India and the West Indies. In the West Indies, white settlers took the game with them, whereas in India it was adopted by the rich and upper classes because in India the game became a symbol of superior social status and Indians did not want to lag behind."
   },
   {
    "type": "text",
-   "text": "दक्षिणी अमेरिकी देश कभी भी अंग्रेजी हुकूमत के संपर्क में नहीं आ पाए ये देश फ्रांस और हॉलैंड आदि देशों के आधीन रहे जहाँ क्रिकेट फलफूल नहीं पाया | क्रिकेट पूर्णत: अंग्रेजी खेल था | वर्त्तमान मैं इन देशों की कोई भी क्रिकेट टीम विश्वस्तर की नहीं है | एक अन्य कारण और भी है कि क्रिकेट का खेल बहुत लंबा चलता है जिसे हर कोई पसंद भी नहीं करता इन देशों के लोग कम समय में पूरा होने वाला खेल जैसे हॉकी और फुटबॉल अधिक पसंद करते है |"
+   "text": "South American countries never came under British rule; these countries were ruled by France, Holland, etc., where cricket could not flourish. Cricket was purely an English game. Even today, none of these countries has a world-class cricket team. Another reason is that cricket is a very long game which not everyone likes; people in these countries prefer shorter games like hockey and football."
   },
   {
    "type": "text",
-   "text": "प्रश्न: शौकिया खिलाडियों और पेशेवर खिलाडियों में क्या अन्तर था?"
+   "text": "Question: What was the difference between Amateurs and Professionals?"
   },
   {
    "type": "text",
-   "text": "उत्तर:"
+   "text": "Ans:"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "(i) शौकिया खिलाडी मजे के लिए क्रिकेट खेलते थे, जबकि पेशेवर खिलाडी अपनी रोजी- रोटी के लिए खेलते थे |",
-    "(ii) शौक़ीन खिलाडी प्राय: बल्लेबाज होते थे जबकि पेशेवर खिलाडी गेंदबाज होते थे |",
-    "(iii) शौकिया खिलाडियों को जेंटलमैन की उपाधि दी जाती थी जबकि पेशेवरों को केवल खिलाडी कहा जाता था |"
+    "(i) Amateurs played cricket for pleasure, whereas Professionals played for a living.",
+    "(ii) Amateurs were generally batsmen, whereas Professionals were bowlers.",
+    "(iii) Amateurs were called Gentlemen, whereas Professionals were simply called Players."
    ]
   },
   {
@@ -93,19 +93,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "महत्त्वपूर्ण"
+     "label": "Important"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य सारांश"
+     "label": "Key Summary"
     },
     {
      "icon": "ic_3",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_4",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     }
    ]
   }

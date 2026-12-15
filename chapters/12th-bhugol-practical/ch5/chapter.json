@@ -1,51 +1,51 @@
 {
- "title": "पाठ – 5 भू संसाधन तथा कृषि",
+ "title": "Chapter 5: Land Resources and Agriculture",
  "subtitle": "PRACTICAL GEOGRAPHY II · GRADE 12 · NCERT · CHAPTER 5 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "पुनरावृति नोटस",
+   "text": "Revision Notes",
    "color": "blue"
   },
   {
    "type": "text",
-   "text": "अवधारणा मानचित्र पाठ एक नजर में महत्त्वपूर्ण बिंदु किसी क्षेत्र में भू-उपयोग, अधिकतर वहां की आर्थिक क्रियाओं की प्रवृत्ति पर निर्भर है। यद्यपि समय के साथ आर्थिक क्रियाओं में बदलाव आता रहता है लेकिन भूमि अन्य बहुत से संसाधनों की भांति क्षेत्रफल की दृष्टि से स्थायी है। कृषि भारतीय अर्थव्यस्था का एक महत्त्वपूर्ण अंग है। देश की लगभग 53 प्रतिशत जनसंख्या कृषि पर निर्भर है।"
+   "text": "Concept Map | Chapter at a Glance | Important Points: Land use in a region largely depends on the nature of economic activities carried out there. Although economic activities change over time, land—unlike many other resources—is fixed in terms of area. Agriculture is an important sector of the Indian economy, with about 53 percent of the country's population dependent on it."
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ – 5 भू संसाधन तथा कृषि",
+   "caption": "Chapter 5: Land Resources and Agriculture",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "हमारे देश के 57 प्रतिशत भू-भाग पर कृषि की जाती है जबकि विश्व में कुल भूमि में केवल 12 प्रतिशत भू-भाग पर कृषि की जाती है। भारत का एक बड़ा भू-भाग कृषि के अंतर्गत होने के बावजूद यहां भूमि पर दबाव अधिक है। यहाँ प्रति व्यक्ति कृषि भूमि का अनुपात केवल 0.31 हैक्टेयर है जो विश्व औसत (0.59 हैक्टेयर प्रति व्यक्ति) से लगभग आधा है।"
+   "text": "In our country, agriculture is practised on 57 percent of the total land area, whereas globally only 12 percent of the total land is under cultivation. Despite a large proportion of land being under agriculture in India, pressure on land is high. Here, the per capita agricultural land ratio is only 0.31 hectare, which is nearly half of the world average of 0.59 hectare per person."
   },
   {
    "type": "text",
-   "text": "पिछले कुछ दशकों में बदलती हुई भारतीय अर्थव्यवस्था का प्रभाव भू उपयोग पर पड़ा है | भू-संसाधन को इसके स्वामित्व के आधार पर 2 प्रकारों में रख सकते है निजी एवं साझा संपत्ति | साझा संपत्ति संसाधन का उपयोग चरागाह एवं ईंधन की जरूरतों को पूरा करने के लिये होता है | भूमि की उपलब्धता का सीधा संबंध ग्रामीण भारत की सम्पन्नता या विपन्नता से होता है क्योंकि भूमि कृषि का आधार है | भूमिहीन लोग अधिकतर गरीबी का शिकार है | भारत धरातल एवं जलवायु विविधता से भरपूर है अतः यहाँ कृषीय फसलों की विशाल विविधता पाई जाति है | स्वतंत्रता के पश्चात्‌ कृषि की तमाम समस्याओं का समाधान कर लिया गया है | हरित क्रांति एक बहुत बड़ा सोपान थी | भारत के भूमि उपयोग सम्बन्धी प्रपत्र विवरण भूराजस्व द्वारा तैयार किये जाते है | निवल बोये गये क्षेत्र में बढ़ोतरी के लिये \"भूमि बचत प्रौद्योगिकी\" को अपनाना चाहिये | इसके अंतर्गत प्रति इकाई भूमि में फसल विशेष की उत्पादकता को बढ़ाना तथा एक कृषि वर्ष में गहन भू उपयोग से सभी फसलों का उत्पादन बढ़ाना सम्मिलित है |"
+   "text": "The changing Indian economy over the past few decades has affected land use. On the basis of ownership, land resources can be divided into 2 categories: private land and common property resources. Common property resources are used to meet pasture and fuelwood needs. The availability of land is directly linked to prosperity or poverty in rural India because land is the basis of agriculture, and landless people are mostly victims of poverty. India is endowed with great relief and climatic diversity, so a wide variety of agricultural crops are grown here. After independence, many agricultural problems were addressed, and the Green Revolution was a major milestone. Land-use records in India are maintained by the land revenue department. To increase the net sown area and output, 'land-saving technologies' should be adopted, which involve raising the productivity of a particular crop per unit of land and increasing total crop production through intensive land use within one agricultural year."
   },
   {
    "type": "heading",
-   "text": "कुछ तथ्य",
+   "text": "Some Facts",
    "color": "orange"
   },
   {
    "type": "list",
    "color": "green",
    "items": [
-    "1. खाद्दान्नों के उत्पादन में भारत का विश्व में स्थान - तृतीय (चीन एवं U.S.A के बाद)",
-    "2. विश्व के चावल उत्पादक में भारत का उत्पादन:- 22%",
-    "3. सिंचाई पर निर्भर रहने वाले चावल उत्पादक क्षेत्र है:- पंजाब, हरियाणा, तमिलनाडु, आन्ध्र प्रदेश,",
-    "4. रबी एवं खरीफ़ की मुख्य फसल:- रबी-गेहूँ, खरीफ़-चावल",
-    "5. गेहूँ उत्पादन में अग्रणी राज्य:- उत्तर प्रदेश, पंजाब हरियाणा, राजस्थान",
-    "6. किन फसलों के उत्पादन में विश्व में भारत अग्रणी (प्रथम स्थान) है:- दालें, चाय",
-    "7. हरित क्रान्ति का आधार:- अच्छे बीज, उर्वरक एवं सिंचाई",
-    "8. चावल का प्रमुख उत्पादक राज्य:- पश्चिम बंगाल",
-    "9. मूंगफली का प्रमुख उत्पादक राज्य:- गुजरात",
-    "10. जुट उत्पादन का प्रमुख राज्य:- पश्चिम बंगाल"
+    "1. India's rank in the world in foodgrain production: Third, after China and the U.S.A.",
+    "2. India's share in world rice production: 22%",
+    "3. Rice-producing regions dependent on irrigation: Punjab, Haryana, Tamil Nadu, Andhra Pradesh",
+    "4. Major crops of Rabi and Kharif: Rabi - Wheat; Kharif - Rice",
+    "5. Leading wheat-producing states: Uttar Pradesh, Punjab, Haryana, Rajasthan",
+    "6. Crops in whose production India ranks first in the world: Pulses, Tea",
+    "7. Basis of the Green Revolution: High-yielding seeds, fertilisers, and irrigation",
+    "8. Leading rice-producing state: West Bengal",
+    "9. Leading groundnut-producing state: Gujarat",
+    "10. Leading jute-producing state: West Bengal"
    ]
   },
   {
@@ -54,19 +54,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "पुनरावृति नोटस"
+     "label": "Revision Notes"
     },
     {
      "icon": "ic_2",
-     "label": "कुछ तथ्य"
+     "label": "Some Facts"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

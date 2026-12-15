@@ -1,90 +1,90 @@
 {
- "title": "पाठ 11. रचनाएँ",
- "subtitle": "GANIT · GRADE 10 · NCERT · CHAPTER 11 · DETAILED TEXTBOOK NOTES",
+ "title": "Chapter 11. Constructions",
+ "subtitle": "MATHEMATICS · GRADE 10 · NCERT · CHAPTER 11 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "प्रश्नावली 11.1",
+   "text": "Exercise 11.1",
    "color": "blue"
   },
   {
    "type": "heading",
-   "text": "निम्न में से प्रत्येक के लिए रचना का औचित्य भी दीजिए",
+   "text": "In each of the following, give the justification of the construction also:",
    "color": "orange"
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "पाठ 11. रचनाएँ",
+   "caption": "Chapter 11. Constructions",
    "color": "green"
   },
   {
    "type": "text",
-   "text": "Q1. 7.6 cm लंबा एक रेखाखंड खींचिए और इसे 5: 8 अनुपात में विभाजित कीजिए | दोनों को मापिए |"
+   "text": "Q1. Draw a line segment of length 7.6 cm and divide it in the ratio 5 : 8. Measure the two parts."
   },
   {
    "type": "text",
-   "text": "Q2. 4cm, 5cm और 6cm भुजाओं वाले एक त्रिभुज की रचना कीजिए और फिर इसके समरूप एक अन्य त्रिभुज की रचना कीजिए, जिसकी भुजाएँ दिए हुए त्रिभुज की संगत भुजाओं की 2/3 गुनी हों |"
+   "text": "Q2. Construct a triangle of sides 4 cm, 5 cm and 6 cm and then a triangle similar to it whose sides are 2/3 of the corresponding sides of the first triangle."
   },
   {
    "type": "text",
-   "text": "Q3. 5 cm, 6cm और 7cm भुजाओं वाले एक त्रिभुज की रचना कीजिए और फिर एक अन्य त्रिभुज की रचना कीजिए, जिसकी भुजाएँ दिए हुए त्रिभुज की संगत भुजाओं की 7/5 गुनी हो|"
+   "text": "Q3. Construct a triangle with sides 5 cm, 6 cm and 7 cm and then another triangle whose sides are 7/5 of the corresponding sides of the first triangle."
   },
   {
    "type": "text",
-   "text": "Q4. आधार 8cm तथा ऊँचाई 4cm के एक समझिबाहू त्रिभुज निभज की रचना कीजिए और फिर एक अन्य त्रिभुज की रचना कीजिए जिसकी भुजाएँ इस समद्धिबाहू त्रिभुज की संगत भुजाओं की 1,1/2 गुनी हों|"
+   "text": "Q4. Construct an isosceles triangle whose base is 8 cm and altitude 4 cm and then another triangle whose sides are 1½ times the corresponding sides of the isosceles triangle."
   },
   {
    "type": "text",
-   "text": "Q5. एक त्रिभुज ABC बनाइए जिसमें BC = 6 cm, AB = 5 cm और angle = 60o हो | फिर एक त्रिभुज की रचना कीजिए, जिसकी भुजाएँ त्रिभुज ABC की संगत भुजाओं की 3/4 गुनी हों|"
+   "text": "Q5. Draw a triangle ABC with side BC = 6 cm, AB = 5 cm and ∠ABC = 60°. Then construct a triangle whose sides are 3/4 of the corresponding sides of the triangle ABC."
   },
   {
    "type": "text",
-   "text": "Q6. एक त्रिभुज ABC बनाइए, जिसमें BC = 7 cm, angle B = 45o, angle A = 105o हो| फिर एक अन्य त्रिभुज की रचना कीजिए, जिसकी भुजाएँ त्रिभुज ABC की संगत भुजाओं की 4/3 गुनी हों |"
+   "text": "Q6. Draw a triangle ABC with side BC = 7 cm, ∠B = 45°, ∠A = 105°. Then, construct a triangle whose sides are 4/3 times the corresponding sides of ΔABC."
   },
   {
    "type": "text",
-   "text": "Q7. एक समकोण त्रिभुज की रचना कीजिए, जिसकी भुजाएँ (कर्ण के अतिरिक्त) 4 cm तथा 3 cm लंबाई की हों | फिर एक अन्य त्रिभुज की रचना कीजिए, जिसकी भुजाएँ दिए हुए त्रिभुज की संगत भुजाओं की 5/3 गुनी हों |"
+   "text": "Q7. Draw a right triangle in which the sides (other than hypotenuse) are of lengths 4 cm and 3 cm. Then construct another triangle whose sides are 5/3 times the corresponding sides of the given triangle."
   },
   {
    "type": "heading",
-   "text": "प्रश्नावत्ली 11.2",
+   "text": "Exercise 11.2",
    "color": "purple"
   },
   {
    "type": "heading",
-   "text": "निम्न में से प्रत्येक के लिए रचना का औचित्य भी दीजिए",
+   "text": "In each of the following, give the justification of the construction also:",
    "color": "red"
   },
   {
    "type": "text",
-   "text": "Q1. 6 cm त्रिज्या का एक वृत्त खींचिए | केंद्र से 10 cm दूरी स्थित एक बिन्दु से वृत्त पर स्पर्श रेखा युग्म की रचना कीजिए और उनकी लंबाइयाँ मापिए |"
+   "text": "Q1. Draw a circle of radius 6 cm. From a point 10 cm away from its centre, construct the pair of tangents to the circle and measure their lengths."
   },
   {
    "type": "text",
-   "text": "Q2. 4 cm त्रिज्या के एक वृत्त पर 6 cm त्रिज्या के एक सकेंद्रीय वृत्त के किसी बिन्दु से एक स्पर्श रेखा की रचना कीजिए और उसकी लंबाई मापिए | परिकलन से इस माप की जाँच भी कीजिए |"
+   "text": "Q2. Construct a tangent to a circle of radius 4 cm from a point on the concentric circle of radius 6 cm and measure its length. Also verify the measurement by actual calculation."
   },
   {
    "type": "text",
-   "text": "Q3. 3 cm त्रिज्या का एक वृत्त खींचिए | इसके किसी भी बढाए गए व्यास पर केंद्र से 7 cm की दूरी पर स्थित दो बिन्दु P और Q वृत्त | इन दोनों बिन्दुओं से वृत्त पर स्पर्श रेखाएँ खींचिए |"
+   "text": "Q3. Draw a circle of radius 3 cm. Take two points P and Q on one of its extended diameter each at a distance of 7 cm from its centre. Draw tangents to the circle from these two points P and Q."
   },
   {
    "type": "text",
-   "text": "Q4. 5 cm त्रिज्या के एक वृत्त पर ऐसी दो पार्ष रेखाएँ खींचिए, जो परस्पर 60o के कोण पर झुकी हों |"
+   "text": "Q4. Draw a pair of tangents to a circle of radius 5 cm which are inclined to each other at an angle of 60°."
   },
   {
    "type": "text",
-   "text": "Q5. 8 cm लंबा एक रेखाखंड AB खींचिए | A को केंद्र मान कर 4 cm त्रिज्या का एक वृत्त तथा B को केंद्र लेकर 3 cm त्रिज्या का एक अन्य वृत्त खींचिए | प्रत्येक वृत्त पर दूसरे वृत्त के ंद्र से स्पर्श रेखाओं की रचना कीजिए |"
+   "text": "Q5. Draw a line segment AB of length 8 cm. Taking A as centre, draw a circle of radius 4 cm and taking B as centre, draw another circle of radius 3 cm. Construct tangents to each circle from the centre of the other circle."
   },
   {
    "type": "text",
-   "text": "Q6. माना ABC एक समकोण त्रिभुज है, जिसमें AB = 6 cm, BC cm तथा angle =B = 90o है | B से AC पर BD लंब है | बिन्दुओं B,C,D से होकर जाने वाला एक वृत्त खींचा गया है | A से इस वृत्त पर स्पर्श रेखा की रचना कीजिए |"
+   "text": "Q6. Let ABC be a right triangle in which AB = 6 cm, BC = 8 cm and ∠B = 90°. BD is the perpendicular from B on AC. The circle through B, C, D is drawn. Construct the tangents from A to this circle."
   },
   {
    "type": "text",
-   "text": "Q7. किसी चूड़ी की सहायता से एक वृत्त खींचिए | वृत्त के बाहर एक बिन्दुओं लीजिए | इस बबिन्‍्दु से वृत्त पर स्पर्श रेखाओं की रचना कीजिए |"
+   "text": "Q7. Draw a circle with the help of a bangle. Take a point outside the circle. Construct the pair of tangents from this point to the circle."
   },
   {
    "type": "icons",
@@ -92,19 +92,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "प्रश्नावली 11.1"
+     "label": "Exercise 11.1"
     },
     {
      "icon": "ic_2",
-     "label": "निम्न में से प्र"
+     "label": "In each of the following"
     },
     {
      "icon": "ic_3",
-     "label": "प्रश्नावत्ली 11."
+     "label": "Exercise 11."
     },
     {
      "icon": "ic_4",
-     "label": "निम्न में से प्र"
+     "label": "In each of the following"
     }
    ]
   }

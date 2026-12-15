@@ -1,48 +1,48 @@
 {
- "title": "18. वायु तथा जल का प्रदुषण",
+ "title": "18. Pollution of Air and Water",
  "subtitle": "SCIENCE · GRADE 8 · NCERT · CHAPTER 18 · DETAILED TEXTBOOK NOTES",
  "hero": "art/hero.svg",
  "blocks": [
   {
    "type": "heading",
-   "text": "अध्याय समीक्षा",
+   "text": "Chapter Review",
    "color": "blue"
   },
   {
    "type": "list",
    "color": "blue",
    "items": [
-    "वायु गैसों का मिश्रण है, जिसमें 78% नाइट्रोजन, लगभग 2% ऑक्सीजन, तथा शेष में कार्बन डाइऑक्साइड, ऑर्गन, मीथेन, तथा जलवाष्प अल्प मात्रा में उपस्थित हैं |",
-    "वायु प्रदुषण से श्वसन संबंधी बीमारियाँ उत्पन्न होती हैं | जैसे- दमा, खाँसी, ब्रॉंकाइटिस इत्यादि |",
-    "वाहन अधिक मात्रा में कार्बन मोनोऑक्साइड, कार्बन डाइऑक्साइड, नाइट्रोजन ऑक्साइड तथा धुआँ उत्पन्न करते हैं |",
-    "पेट्रोल तथा डीजल जैसे ईंधनों के अपूर्ण दहन से कार्बन मोनोऑक्साइड उत्पन्न होती है। यह एक विषेली गैस है। यह रुधिर में ऑक्सीजन- वाहक क्षमता को घटा देती है।",
-    "वायु प्रदुषण का कारण: (i) फैक्ट्री से निकला धुआँ (0) जीवाश्मी ईंधन जैसे डीजल, पेट्रोल एवं कोयला इत्यादि का दहन इत्यादि (0) स्वचालित वाहनों से निकला थुआँ |",
-    "सर्दियों में वायुमंडल में दिखने वाली कोहरे जैसी मोटी परत जो धुएँ तथा कोहरे से बनता है | धूम-कोहरा कहलाता है |",
-    "कोहरा होता है जो धुएँ तथा कोहरे से बनता है। धुएँ में नाइट्रोजन के ऑक्साइड उपस्थित हो सकते हैं जो अन्य वायु प्रदूषकों तथा कोहरे के संयोग से धूम कोहरा बनाते हैं।",
-    "पेट्रोलियम. परिष्करणशालाएँ सल्फर डाइऑक्साइड तथा नाइट्रोजन डाइऑक्साइड जैसे गैसीय प्रदूषकों की प्रमुख स्रोत हैं। विदुत संयंत्रों मैं कोयला जैसे ईंधन के दहन से सल्फर डाइऑक्साइड उत्पन्न होती है। यह फेफड़ों को स्थायी रूप से क्षतिग्रस्त करने के साथ-साथ श्वसन समस्याएँ भी उत्पन्न कर सकती है।",
-    "अन्य प्रकार के प्रदूषक क्लोरोफ़लोरो कार्बन (0) हैं जिनका उपयोग रेफ्रीजेरेटरों एयर कण्डीशनरों तथा ऐरोसॉल फुहारा में होता है।",
-    "(CFC) के द्वारा वायुमंडल की ओजोन परत क्षतिग्रस्त हो जाती है।",
-    "ओजोन परत सूर्य से आने वाली हानिकर पराबैंगनी किरणों से हमें बचाती है।",
-    "डीजल तथा पेट्रोल के दहन से चलने वाले स्वचालित वाहनों द्वारा अत्यन्त छोटे कण भी उत्पन्न होते हैं जो अत्यधिक समय तक वायु में निलंबित रहते हैं तथा ये दृश्यता (visibility) को घटा देते हैं।",
-    "वायु प्रदूषण द्वारा केवल सजीव ही प्रभावित नहीं होते किन्तु भवन, स्मारक तथा प्रतिमाएँ जैसी निर्जीव वस्तुएँ भी प्रभावित होती हैं। जैसे- आगराका ताजमहल इसका उदाहरण है |",
-    "सल्फर डाइऑक्साइड तथा नाइट्रोजन डाइऑक्साइड जैसे प्रदूषक गैसें वायुमंडल में",
-    "उपस्थित जलवाष्प से अभिक्रिया करके सल्फ्रयूरिक अम्ल तथा नाइट्रिक अम्ल बनाती हैं। ये वर्षा को अम्लीय बनाकर वर्षा के साथ पृथ्वी पर बरस जाते हैं। इसे अम्ल वर्षा कहते हैं।",
-    "अम्ल वर्षा के कारण स्मारक के संगमरमर का संक्षारण होता है। इस परिघटना को संगमरमर कैंसर भी कहते हैं।",
-    "मथुरा तेल परिष्करणी से उत्सर्जित काजल कण जैसे निलंबित कणों का संगमरमर को पीला करने में योगदान है।",
-    "CFC का पूरा नाम क्लोरोफ्लुरो कार्बन है |",
-    "CNG का पूरा नाम कंप्रेस्ड नेचुरल गैस (संपीडित प्राकृतिक गैस ) है |",
-    "LPG का पूरा नाम लिक्विड पेट्रोलियम गैस (द्रवित पेट्रोलियम गैस है |",
-    "सूर्य की किरणें वायुमंडल से गुजरने के पश्चात्‌ पृथ्वी की सतह को गरम करती हैं। पृथ्वी पर पड़ने वाले सूर्य के विकिरणों का कुछ भाग पृथ्वी अवशोषित कर लिया जाता है और कुछ भाग परावर्तित होकर वापस अंतरिक्ष में लौट जाता है परन्तु उसका कुछ भाग वायुमंडल में भीतर ही रुक जाता है | यही रुका हुआ विकिरण पृथ्वी को गरम करता रहता है |",
-    "जब सूर्य की ऊष्मा पौध-घर में प्रवेश तो करती है तो ऊष्मा इससे बाहर नहीं निकल पाती। यही रुकी हुई ऊष्मा पौधा-घर को गरम करती है। पृथ्वी के वायुमंडल द्वारा रोके गए विकिरण यही कार्य करते हैं। यही कारण है कि उसे पौध-घर प्रभाव (Green House effect) कहते हैं।",
-    "CO2, मीथेन और कार्बन मोनोऑक्साइड आदि को green हाउस गैस कहा जाता है | क्योंकि इन्ही गैसों के कारण विश्व उष्मन (ग्लोबल वार्मिंग) तेजी से बढ़ रहा है | इन गैसों का गुण है कि ये ऊष्मा को अवशोषित कर लेती हैं| |",
-    "वायुमंडल में CO2 की मात्रा तेजी से बढ़ रही है |"
+    "Air is a mixture of gases, containing 78% nitrogen, about 21% oxygen, and carbon dioxide, argon, methane, and water vapour in very small quantities.",
+    "Air pollution causes respiratory problems such as asthma, cough, bronchitis, etc.",
+    "Vehicles produce high levels of pollutants like carbon monoxide, carbon dioxide, nitrogen oxides, and smoke.",
+    "Carbon monoxide is produced from incomplete burning of fuels such as petrol and diesel. It is a poisonous gas. It reduces the oxygen-carrying capacity of the blood.",
+    "Causes of air pollution: (i) Smoke emitted from factories (ii) Burning of fossil fuels like diesel, petrol, and coal, etc. (iii) Smoke emitted from automobiles.",
+    "The thick fog-like layer in the atmosphere, especially during winters, made up of smoke and fog, is called smog.",
+    "Smog is made up of smoke and fog. Smoke may contain oxides of nitrogen which combine with other air pollutants and fog to form smog.",
+    "Petroleum refineries are a major source of gaseous pollutants like sulphur dioxide and nitrogen dioxide. Sulphur dioxide is produced by combustion of fuels like coal in power plants. It can cause respiratory problems, including permanent lung damage.",
+    "Other kinds of pollutants are chlorofluorocarbons (CFCs), which are used in refrigerators, air conditioners, and aerosol sprays.",
+    "CFCs damage the ozone layer of the atmosphere.",
+    "The ozone layer protects us from harmful ultraviolet rays of the sun.",
+    "Automobiles which burn diesel and petrol also produce tiny particles which remain suspended in air for long periods. They reduce visibility.",
+    "Air pollution affects not only living organisms, but also non-living things like buildings, monuments, and statues. The Taj Mahal at Agra is an example of this.",
+    "Pollutant gases like sulphur dioxide and nitrogen dioxide react with the",
+    "water vapour present in the atmosphere to form sulphuric acid and nitric acid. The acids drop down with rain, making the rain acidic. This is called acid rain.",
+    "Acid rain corrodes the marble of monuments. This phenomenon is also called marble cancer.",
+    "Suspended particulate matter, such as the soot particles emitted by Mathura oil refinery, has contributed towards yellowing of the marble.",
+    "The full form of CFC is Chlorofluorocarbon.",
+    "The full form of CNG is Compressed Natural Gas.",
+    "The full form of LPG is Liquefied Petroleum Gas.",
+    "The sun's rays warm the earth's surface after passing through the atmosphere. A part of the radiation that falls on the earth is absorbed by it and a part is reflected back into space. A part of the reflected radiation is trapped by the atmosphere. The trapped radiations further warm the earth.",
+    "When the sun's heat enters a greenhouse, it is not allowed to go out. The trapped heat warms the greenhouse. The trapping of radiations by the earth's atmosphere performs a similar function. That is why it is called the Greenhouse effect.",
+    "CO2, methane, and carbon monoxide, etc., are called greenhouse gases, because global warming is increasing rapidly due to these gases. A property of these gases is that they trap heat.",
+    "The amount of CO2 in the atmosphere is increasing rapidly."
    ]
   },
   {
    "type": "figure",
    "svg": "art/concept_map.svg",
    "width": 64,
-   "caption": "18. वायु तथा जल का प्रदुषण",
+   "caption": "18. Pollution of Air and Water",
    "color": "green"
   },
   {
@@ -51,19 +51,19 @@
    "items": [
     {
      "icon": "ic_1",
-     "label": "अध्याय समीक्षा"
+     "label": "Chapter Review"
     },
     {
      "icon": "ic_2",
-     "label": "मुख्य बिंदु"
+     "label": "Key Points"
     },
     {
      "icon": "ic_3",
-     "label": "महत्त्वपूर्ण तथ्य"
+     "label": "Important Facts"
     },
     {
      "icon": "ic_4",
-     "label": "त्वरित पुनरावृत्ति"
+     "label": "Quick Revision"
     }
    ]
   }

@@ -1,0 +1,164 @@
+name: Build & Publish Final 6th-12th Master ZIPs (Hindi + English)
+
+on:
+  push:
+    branches:
+      - notes
+    paths:
+      - '.github/workflows/publish_master_6_12.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+jobs:
+  build-hindi-6th:
+    name: Build Class 6th Hindi PDFs & ZIP (114 chapters)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout notes branch
+        uses: actions/checkout@v4
+
+      - name: Setup Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install system PDF tools (poppler-utils)
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq poppler-utils
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
+          fi
+
+      - name: Cache Playwright browsers & Python deps
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/ms-playwright
+            .venv
+          key: aceyourexaam-notes-v2-${{ runner.os }}-${{ hashFiles('.github/workflows/notes.yml') }}
+
+      - name: Install Python dependencies & Chromium
+        run: |
+          if [ ! -x .venv/bin/playwright ]; then
+            python3 -m venv .venv
+            .venv/bin/pip install --upgrade pip -q
+            .venv/bin/pip install -q playwright pypdf reportlab Pillow
+            .venv/bin/playwright install chromium
+          fi
+          .venv/bin/playwright install-deps chromium
+
+      - name: Build Class 6th Visual Notes PDFs, Contact Sheets & ZIPs
+        run: |
+          set -euo pipefail
+          .venv/bin/python scripts/build_notes.py build --class "6th" --workers 4 --manifest-out "outputs/manifest_6th.txt"
+          ls -lh outputs/
+
+      - name: Upload Class 6th Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: aceyourexaam-notes-6th
+          path: |
+            outputs/**/*.pdf
+            outputs/**/*.sheet.jpg
+            outputs/**/*.zip
+            outputs/*.zip
+          if-no-files-found: error
+          retention-days: 30
+
+  publish-master-zips:
+    name: Bundle & Publish 6th-12th Hindi & English Master ZIPs
+    needs: build-hindi-6th
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download built Class 6th Hindi Artifact
+        uses: actions/download-artifact@v4
+        with:
+          name: aceyourexaam-notes-6th
+          path: dl_6th
+
+      - name: Assemble Hindi (773 PDFs) & English (394 PDFs) 6th-12th Master ZIPs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          mkdir -p zips_hi zips_en stage_hi stage_en final_rel
+
+          # 1. Fetch Hindi 7th-12th Class All_Notes ZIPs
+          for cls in 7th 8th 10th 11th 12th; do
+            gh release download notes-classes-7-12 -p "AceYourExaam_${cls}_All_Notes.zip" -D zips_hi -R "${{ github.repository }}"
+          done
+          gh release download notes-class-9th -p "AceYourExaam_9th_All_Notes.zip" -D zips_hi -R "${{ github.repository }}"
+
+          # 2. Fetch English 6th-12th Class EN All_Notes ZIPs
+          for cls in 6th 7th 8th 9th 10th 11th 12th; do
+            gh release download notes-en-6-12 -p "AceYourExaam_${cls}_EN_All_Notes.zip" -D zips_en -R "${{ github.repository }}"
+          done
+
+          python3 - <<'PY'
+          import pathlib, shutil, zipfile
+
+          # Stage Class 6th Hindi PDFs from dl_6th artifact
+          hi_stage = pathlib.Path('stage_hi')
+          hi6_dir = hi_stage / '6th'
+          hi6_pdfs = 0
+          for pdf in sorted(pathlib.Path('dl_6th').rglob('*_notes.pdf')):
+              book = pdf.parent.name
+              dst = hi6_dir / book / pdf.name
+              dst.parent.mkdir(parents=True, exist_ok=True)
+              shutil.copy2(pdf, dst)
+              hi6_pdfs += 1
+
+          # Stage Hindi 7th-12th PDFs
+          for cls in ('7th', '8th', '9th', '10th', '11th', '12th'):
+              zp = pathlib.Path('zips_hi') / f'AceYourExaam_{cls}_All_Notes.zip'
+              with zipfile.ZipFile(zp) as z:
+                  z.extractall(hi_stage / cls)
+
+          hi_all_pdfs = sorted(hi_stage.rglob('*_notes.pdf'))
+          print(f'Hindi 6th-12th PDFs: 6th={hi6_pdfs}, total={len(hi_all_pdfs)}', flush=True)
+          assert hi6_pdfs == 114, f'Expected 114 6th Hindi PDFs, got {hi6_pdfs}'
+          assert len(hi_all_pdfs) == 773, f'Expected 773 total Hindi PDFs, got {len(hi_all_pdfs)}'
+
+          hi_master = pathlib.Path('final_rel/AceYourExaam_Hindi_Medium_6th_to_12th_Master_Notes.zip')
+          with zipfile.ZipFile(hi_master, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=3) as z:
+              for p in hi_all_pdfs:
+                  z.write(p, arcname=str(p.relative_to(hi_stage)))
+
+          # Stage English 6th-12th PDFs
+          en_stage = pathlib.Path('stage_en')
+          for cls in ('6th', '7th', '8th', '9th', '10th', '11th', '12th'):
+              zp = pathlib.Path('zips_en') / f'AceYourExaam_{cls}_EN_All_Notes.zip'
+              with zipfile.ZipFile(zp) as z:
+                  z.extractall(en_stage / cls)
+
+          en_all_pdfs = sorted(en_stage.rglob('*_notes.pdf'))
+          print(f'English 6th-12th PDFs: total={len(en_all_pdfs)}', flush=True)
+          assert len(en_all_pdfs) == 394, f'Expected 394 total English PDFs, got {len(en_all_pdfs)}'
+
+          en_master = pathlib.Path('final_rel/AceYourExaam_English_Medium_6th_to_12th_Master_Notes.zip')
+          with zipfile.ZipFile(en_master, 'w', compression=zipfile.ZIP_DEFLATED, compresslevel=3) as z:
+              for p in en_all_pdfs:
+                  z.write(p, arcname=str(p.relative_to(en_stage)))
+          PY
+          ls -lh final_rel/
+
+      - name: Publish Hindi & English 6th-12th Master ZIPs to GitHub Release notes-master-6-12
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          TAG="notes-master-6-12"
+          if gh release view "$TAG" -R "${{ github.repository }}" >/dev/null 2>&1; then
+            gh release upload "$TAG" final_rel/*.zip --clobber -R "${{ github.repository }}"
+          else
+            gh release create "$TAG" final_rel/*.zip \
+              --target notes \
+              --title "AceYourExaam Master Final ZIPs — Classes 6th to 12th (Hindi + English)" \
+              --notes "Complete 6th-12th Master ZIP bundles: Hindi Medium (75 books, 773 PDFs) & English Medium Core Subjects (43 books, 394 PDFs)." \
+              -R "${{ github.repository }}"
+          fi
+          gh release view "$TAG" -R "${{ github.repository }}" --json tagName,url,assets -q '.assets[] | "\(.name)\t\(.size)\t\(.url)"'

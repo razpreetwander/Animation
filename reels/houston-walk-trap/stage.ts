@@ -1,5 +1,5 @@
 // Frame-driven character & prop choreography for 'Why the Airport Made Passengers Walk 6x Farther'
-import {shotAt, W, cl, type V3} from '../../engine/core/clock';
+import {shotAt, W, cl} from '../../engine/core/clock';
 import {autoGaze} from '../../engine/core/staging';
 import {PersonP, seq} from '../../engine/chars/rig';
 import type {CarP, MeterP, Things} from '../../engine/kits/downtown/street';
@@ -27,35 +27,37 @@ export function stage(f: number): Stage {
 
   switch (name) {
     case 'hook': {
-      // Travelers already trekking far across the long corridor while boss gestures proudly
       const wx1 = -11.5 + t * 6.5;
       const wx2 = -13.0 + t * 6.5;
+      const c1 = Math.max(8, W('hook', 'छह'));
+      const c2 = Math.max(c1 + 6, W('hook', 'पैदल'));
       P.push({
         who: 'boss',
         p: [0.6, 0, 4.7],
-        ...seq(lf, [[0, 'present', 'proud'], [Math.max(8, W('hook', 'छह')), 'point', 'smirk'], [Math.max(18, W('hook', 'पैदल')), 'present', 'grin']]),
+        ...seq(lf, [[0, 'present', 'proud'], [c1, 'point', 'smirk'], [c2, 'present', 'grin']]),
         gaze: 'cam',
       });
       P.push({who: 'youngman', p: [wx1, 0, 4.4], act: 'tiredWalk', expr: 'tired', pace: 1.35, dir: 1, view: 'side'});
       P.push({who: 'woman', p: [wx2, 0, 5.5], act: 'tiredWalk', expr: 'worried', pace: 1.3, dir: 1, view: 'side'});
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'tired', gaze: 'cam'});
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired', gaze: 'cam'});
       break;
     }
 
     case 'claims': {
-      // Impatient crowd stuck waiting 8 minutes at Claim 4 staring at empty belt & red complaints board
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'slump', expr: 'tired', gaze: [3.0, 1.0, 1.2]});
+      const c1 = Math.max(10, W('claims', 'आठ'));
+      const c2 = Math.max(c1 + 6, W('claims', 'शिकायतों'));
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'slump', expr: 'tired', gaze: [3.0, 1.0, 1.2]});
       P.push({
         who: 'man',
-        p: [-3.9, 0, 4.7],
-        ...seq(lf, [[0, 'cross', 'angry'], [Math.max(12, W('claims', 'आठ')), 'point', 'angry']]),
+        p: [-5.6, 0, 4.7],
+        ...seq(lf, [[0, 'cross', 'angry'], [c1, 'point', 'angry']]),
         pointUp: true,
         gaze: [3.0, 2.45, -3.86],
       });
       P.push({
         who: 'boss',
         p: [0.5, 0, 4.7],
-        ...seq(lf, [[0, 'think', 'worried'], [Math.max(20, W('claims', 'शिकायतों')), 'lookSide', 'worried']]),
+        ...seq(lf, [[0, 'think', 'worried'], [c2, 'lookSide', 'worried']]),
         gaze: [6.5, 1.95, -3.86],
       });
       P.push({who: 'youngwoman', p: [2.4, 0, 4.6], act: 'idle', expr: 'smirk', gaze: [0.5, 1.2, 4.7]});
@@ -64,32 +66,32 @@ export function stage(f: number): Stage {
     }
 
     case 'mock': {
-      // Operations manager mocks the boss in lively quoted Hindi dialogue
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'tired'});
+      const m1 = Math.max(14, W('mock', 'थके'));
+      const m2 = Math.max(m1 + 8, W('mock', 'इंतज़ार'));
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired'});
       P.push({who: 'boss', p: [0.5, 0, 4.7], act: 'idle', expr: 'worried', gaze: [2.4, 1.2, 4.6]});
       P.push({
         who: 'youngwoman',
         p: [2.4, 0, 4.6],
-        ...seq(lf, [[0, 'idle', 'smirk'], [4, 'talk', 'smug'], [Math.max(16, W('mock', 'थके')), 'shrug', 'smirk'], [Math.max(30, W('mock', 'इंतज़ार')), 'talk', 'smug']]),
-        talk: lf >= W('mock', 'थके') - 4,
+        ...seq(lf, [[0, 'idle', 'smirk'], [4, 'talk', 'smug'], [m1, 'shrug', 'smirk'], [m2, 'talk', 'smug']]),
+        talk: lf >= m1 - 4,
         gaze: [0.5, 1.2, 4.7],
       });
-      P.push({who: 'man', p: [-3.9, 0, 4.7], act: 'cross', expr: 'angry', gaze: [3.0, 2.45, -3.86]});
+      P.push({who: 'man', p: [-5.6, 0, 4.7], act: 'cross', expr: 'angry', gaze: [3.0, 2.45, -3.86]});
       P.push({who: 'shopper2', p: [4.2, 0, 4.8], act: 'tired', expr: 'angry', gaze: [2.4, 1.2, 4.6]});
       break;
     }
 
     case 'double': {
-      // Extra crew hustle fast across the middle aisle (z=3.4), yet complaints screen stays stuck high!
       const hx1 = -1.6 + Math.sin(lf * 0.14) * 1.1;
       const hx2 = 5.4 - Math.sin(lf * 0.14) * 1.1;
       P.push({who: 'man', p: [hx1, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) >= 0 ? 1 : -1});
       P.push({who: 'cop', p: [hx2, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'tired'});
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired'});
       P.push({
         who: 'boss',
         p: [0.5, 0, 4.7],
-        ...seq(lf, [[0, 'think', 'worried'], [Math.max(18, W('double', 'स्क्रीन')), 'lookSide', 'sad']]),
+        ...seq(lf, [[0, 'think', 'worried'], [Math.max(16, W('double', 'स्क्रीन')), 'lookSide', 'sad']]),
         gaze: [6.5, 1.95, -3.86],
       });
       P.push({who: 'youngwoman', p: [2.4, 0, 4.6], act: 'cross', expr: 'smug', gaze: [6.5, 1.95, -3.86]});
@@ -98,8 +100,7 @@ export function stage(f: number): Stage {
     }
 
     case 'ask': {
-      // Viewer question beat: boss ponders deeply then eyes catch a bright idea spark!
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'tired'});
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired'});
       P.push({
         who: 'boss',
         p: [0.5, 0, 4.7],
@@ -111,10 +112,9 @@ export function stage(f: number): Stage {
     }
 
     case 'shift': {
-      // Eureka moment: boss points excitedly at the terminal map shifting Gate 6x farther; youngwoman SHOCKED!
-      const sw = W('shift', 'अराइवल');
-      const gw = W('shift', 'छह');
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'surprised'});
+      const sw = Math.max(8, W('shift', 'अराइवल'));
+      const gw = Math.max(sw + 8, W('shift', 'छह'));
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'surprised'});
       P.push({
         who: 'boss',
         p: [0.6, 0, 4.7],
@@ -124,7 +124,7 @@ export function stage(f: number): Stage {
       });
       P.push({
         who: 'youngwoman',
-        p: [2.5, 0, 4.6],
+        p: [2.6, 0, 4.6],
         ...seq(lf, [[0, 'idle', 'smirk'], [sw, 'lookSide', 'surprised'], [gw, 'shrug', 'shock']]),
         gaze: [-0.6, 1.95, -3.86],
       });
@@ -132,7 +132,6 @@ export function stage(f: number): Stage {
     }
 
     case 'walk': {
-      // Monday arrival: travelers walk briskly 6 minutes through sunlit shops toward Claim 4 carousel
       const prog = cl(t, 0, 1);
       const yx = -14.8 + prog * 14.0;
       const wx = -15.9 + prog * 14.0;
@@ -147,33 +146,33 @@ export function stage(f: number): Stage {
     }
 
     case 'yousee': {
-      // Psychological insight shot beside Waiting Psychology diagram + celebrating passengers
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'cheer', expr: 'happy'});
+      const y1 = Math.max(10, W('yousee', 'दस'));
+      const y2 = Math.max(y1 + 8, W('yousee', 'टाइम'));
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'cheer', expr: 'happy'});
       P.push({
         who: 'boss',
         p: [0.6, 0, 4.7],
-        ...seq(lf, [[0, 'present', 'happy'], [Math.max(12, W('yousee', 'दस')), 'point', 'proud'], [Math.max(24, W('yousee', 'टाइम')), 'present', 'grin']]),
+        ...seq(lf, [[0, 'present', 'happy'], [y1, 'point', 'proud'], [y2, 'present', 'grin']]),
         pointUp: true,
         gaze: 'cam',
       });
-      P.push({who: 'youngwoman', p: [2.5, 0, 4.6], act: 'idle', expr: 'happy', gaze: [0.6, 1.2, 4.7]});
-      P.push({who: 'youngman', p: [-0.8, 0, 4.4], act: 'idle', expr: 'grin', gaze: [3.0, 0.8, 1.2]});
+      P.push({who: 'youngwoman', p: [2.6, 0, 4.6], act: 'idle', expr: 'happy', gaze: [0.6, 1.2, 4.7]});
+      P.push({who: 'youngman', p: [-1.1, 0, 4.4], act: 'idle', expr: 'grin', gaze: [3.0, 0.8, 1.2]});
       break;
     }
 
     case 'sting':
     default: {
-      // Final punchline: clock still reads 8:00, complaints are 0%, everyone beams!
-      const iw = W('sting', 'इंतज़ार');
-      P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'happy'});
-      P.push({who: 'youngman', p: [-0.8, 0, 4.4], act: 'cheer', expr: 'grin', gaze: [3.0, 0.8, 1.2]});
+      const iw = Math.max(8, W('sting', 'इंतज़ार'));
+      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'happy'});
+      P.push({who: 'youngman', p: [-1.1, 0, 4.4], act: 'cheer', expr: 'grin', gaze: [3.0, 0.8, 1.2]});
       P.push({
         who: 'boss',
         p: [0.6, 0, 4.7],
         ...seq(lf, [[0, 'proud', 'proud'], [iw, 'wink', 'grin']]),
         gaze: 'cam',
       });
-      P.push({who: 'youngwoman', p: [2.5, 0, 4.6], act: 'cheer', expr: 'grin', gaze: 'cam'});
+      P.push({who: 'youngwoman', p: [2.6, 0, 4.6], act: 'cheer', expr: 'grin', gaze: 'cam'});
       break;
     }
   }

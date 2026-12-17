@@ -161,9 +161,11 @@ const Caption: React.FC<{f: number; width: number; height: number}> = ({f, width
   const [a, b] = CAPS[ci], end = WORDS[b][2] + 0.6, next = CAPS[ci + 1] ? WORDS[CAPS[ci + 1][0]][1] : 1e9;
   if (t > Math.min(end, next)) return null;
   const txt = WORDS.slice(a, b + 1).map((w) => w[0]).join(' ').replace(/["\u201d\u201c]/g, '').toLowerCase();
-  const k = width / 1080;
+  const wide = width > height;
+  const k = wide ? (height / 1080) * 0.88 : width / 1080;
+  const topY = wide ? height * 0.85 : height * 0.703;
   return (
-    <div style={{position: 'absolute', left: 0, right: 0, top: height * 0.703, transform: 'translateY(-50%)', textAlign: 'center',
+    <div style={{position: 'absolute', left: 0, right: 0, top: topY, transform: 'translateY(-50%)', textAlign: 'center',
       fontFamily: '"Archivo Black", "Noto Sans Devanagari", Impact, sans-serif', fontWeight: 800, fontSize: 70 * k, lineHeight: 1.15, color: '#fff', letterSpacing: 0.4 * k,
       WebkitTextStroke: `${10 * k}px #000`, paintOrder: 'stroke fill', textShadow: `0 ${4 * k}px 0 rgba(0,0,0,.55)`, padding: `0 ${50 * k}px`}}>{txt}</div>
   );

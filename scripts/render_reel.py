@@ -359,6 +359,8 @@ PREP_WEB_FILES = ('words.js', 'lines.js', 'warp.js')
 def _stick_env(folder: Path, workers: int, manifest: dict | None = None) -> dict[str, str]:
     opts = manifest if manifest is not None else (load_manifest(folder) or {})
     env = {'NODE_PATH': str(KIT / 'node_modules'), 'WORKERS': str(workers)}
+    if opts.get('fish_model'):
+        env['FISH_MODEL'] = str(opts['fish_model'])
     for k, v in (opts.get('env') or {}).items():
         env[str(k)] = str(v)
     return env
@@ -600,9 +602,11 @@ def _remotion_context(
     if not py_bin.is_file():
         py_bin = Path(sys.executable)
     look_tier = str((extra_env or {}).get('REMOTION_LOOK') or opts.get('look') or 'full')
+    fish_model = str((extra_env or {}).get('FISH_MODEL') or opts.get('fish_model') or 's3-pro-free')
     env = {
         'VIDEO': story_id,
         'REMOTION_LOOK': look_tier,
+        'FISH_MODEL': fish_model,
         'ANIM_ASPECT': aspect,
         'GL': 'swangle',
         'PYTHONIOENCODING': 'utf-8',
@@ -650,6 +654,11 @@ def _remotion_prepare_stage(
     if script_json.is_file():
         cfg = json.loads(script_json.read_text(encoding='utf-8'))
         lang = cfg.get('lang', 'hi') if isinstance(cfg, dict) else 'en'
+        if isinstance(cfg, dict) and cfg.get('fish_model') and not (extra_env or {}).get('FISH_MODEL') and not (opts or {}).get('fish_model'):
+            env['FISH_MODEL'] = str(cfg['fish_model'])
+        cfg_voice = str(cfg.get('voice') or '').strip() if isinstance(cfg, dict) else ''
+        if voice in ('keep', 'auto', None) and cfg_voice:
+            voice = cfg_voice
         if lang == 'en' and voice in ('kokoro', 'keep'):
             fh = kit_code / '.faceless-home'
             (fh / 'kokoro').mkdir(parents=True, exist_ok=True)
@@ -809,7 +818,7 @@ def render_animated_shorts(
 def _remotion_prepare(folder: Path, voice: str, aspect: str) -> tuple[Path, Path]:
     manifest = load_manifest(folder) or {}
     eff_aspect = aspect or manifest.get('aspect', '9:16')
-    eff_voice = voice or manifest.get('voice', 'edge')
+    eff_voice = voice or manifest.get('voice', 'keep')
     kit_code, story_id, story_dir, pub_dir, data_dir, _py, env, protected, total_frames = _remotion_prepare_stage(
         folder, eff_voice, eff_aspect, manifest.get('env'), manifest,
     )
@@ -1084,7 +1093,7 @@ def cmd_prepare_stick(args: argparse.Namespace) -> int:
     folder = (ROOT / args.target).resolve()
     manifest = load_manifest(folder) or {}
     if is_animated_shorts_dir(folder):
-        voice = (None if args.voice in (None, 'auto') else args.voice) or manifest.get('voice', 'edge')
+        voice = (None if args.voice in (None, 'auto') else args.voice) or manifest.get('voice', 'keep')
         aspect = (None if args.aspect in (None, 'auto') else args.aspect) or manifest.get('aspect', '9:16')
         prep_web, prep_audio = _remotion_prepare(folder, voice, aspect)
         print(f'Prepared Remotion bundles -> {prep_web}, {prep_audio}')

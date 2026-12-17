@@ -37,9 +37,33 @@ from tts_edge import (  # noqa: E402
 
 DEFAULT_REF_ID = os.environ.get('FISH_REFERENCE_ID', '015e4f0be89c4c7b834ac30876597fc0')
 FISH_MODEL = os.environ.get('FISH_MODEL', 's3-pro-free')
-FISH_FALLBACK_MODEL = os.environ.get('FISH_FALLBACK_MODEL', 's3-pro')
+FISH_FALLBACK_MODEL = os.environ.get('FISH_FALLBACK_MODEL', 's2.1-pro-free')
 FISH_TEMPO = float(os.environ.get('FISH_TEMPO', '1.05'))
 FISH_WORKERS = int(os.environ.get('FISH_WORKERS', '2'))
+
+
+def _resolve_free_models() -> list[str]:
+    if os.environ.get('FISH_ALLOW_PAID', '').strip() == '1':
+        out = [FISH_MODEL]
+        if FISH_FALLBACK_MODEL and FISH_FALLBACK_MODEL != FISH_MODEL:
+            out.append(FISH_FALLBACK_MODEL)
+        return out
+    alias = {
+        's3': ['s3-pro-free'], 's3-pro': ['s3-pro-free'], 's3-pro-free': ['s3-pro-free'],
+        's2.5': ['s2.1-pro-free', 's2-pro-free'], 's2.5-pro': ['s2.1-pro-free', 's2-pro-free'],
+        's2.5-pro-free': ['s2.1-pro-free', 's2-pro-free'], 's2.1-pro': ['s2.1-pro-free'],
+        's2.1-pro-free': ['s2.1-pro-free'], 's2-pro': ['s2-pro-free'], 's2-pro-free': ['s2-pro-free'],
+    }
+    models: list[str] = []
+    for tok in (FISH_MODEL, FISH_FALLBACK_MODEL):
+        if tok:
+            for c in alias.get(tok.strip().lower(), [tok.strip() if tok.strip().endswith('-free') else f'{tok.strip()}-free']):
+                if c not in models:
+                    models.append(c)
+    for m in ('s3-pro-free', 's2.1-pro-free', 's2-pro-free'):
+        if m not in models:
+            models.append(m)
+    return models
 
 
 def load_voice_map(total_lines: int) -> list[dict]:
@@ -104,10 +128,8 @@ def synth_one_line(args: tuple[int, str, dict, str]) -> tuple[str, np.ndarray, f
     tag = (vcfg.get('tag') or '').strip()
     spoken = f'{tag} {raw_line}'.strip() if tag else raw_line
 
-    # Try free fair-use tier first, then credit fallback model, with gentle backoff on 429
-    models = [FISH_MODEL]
-    if FISH_FALLBACK_MODEL and FISH_FALLBACK_MODEL != FISH_MODEL:
-        models.append(FISH_FALLBACK_MODEL)
+    # Strictly free fair-use tiers by default (s3-pro-free -> s2.1-pro-free -> s2-pro-free)
+    models = _resolve_free_models()
 
     if api_key:
         for model in models:

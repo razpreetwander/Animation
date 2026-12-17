@@ -301,7 +301,7 @@ export class InkPass extends Pass {
     this.maskRT.setSize(width, height);
     this.tmpRT.setSize(width, height);
     (this.maskMat.uniforms.texel.value as THREE.Vector2).set(1 / width, 1 / height);
-    this.maskMat.uniforms.pxScale.value = height / 1920; // widths are specified at 1080x1920
+    this.maskMat.uniforms.pxScale.value = Math.min(width, height) / 1080; // widths are specified relative to 1080 short edge
   }
 
   override render(renderer: THREE.WebGLRenderer, inputBuffer: THREE.WebGLRenderTarget) {
@@ -400,7 +400,7 @@ float distAt(vec2 uv) { return -getViewZ(readDepth(uv)); }
 
 void mainImage(const in vec4 inputColor, const in vec2 uv, const in float depth, out vec4 outputColor) {
   if (cInf < 0.25) { outputColor = inputColor; return; }
-  float s = resolution.y / 1920.0;             // output px per 1080x1920 px
+  float s = min(resolution.x, resolution.y) / 1080.0; // output px per 1080 short edge
   float d0 = -getViewZ(depth);
   float r0 = abs(cocAt(d0, s));
   float R = r0 * SPREAD;

@@ -38,6 +38,11 @@ from scipy.io import wavfile
 
 SR = 48000
 KIT_CODE = Path(__file__).resolve().parent.parent
+TOOLS_DIR = Path(__file__).resolve().parent
+if str(TOOLS_DIR) not in sys.path:
+    sys.path.insert(0, str(TOOLS_DIR))
+from fish_voices import resolve_fish_models  # noqa: E402
+
 DEFAULT_EDGE_VOICE = 'hi-IN-MadhurNeural'
 DEFAULT_EDGE_QUOTE_VOICE = 'hi-IN-SwaraNeural'
 DEFAULT_FISH_REF = os.environ.get('FISH_REFERENCE_ID', '015e4f0be89c4c7b834ac30876597fc0')
@@ -221,16 +226,14 @@ def synth_segment(
     lang: str,
     tmp_dir: Path,
     api_key: str,
+    fish_model: str | None = None,
 ) -> tuple[str, np.ndarray, float, list[dict]]:
     mp3 = tmp_dir / f'seg_{idx:02d}_{part_idx:02d}.mp3'
 
-    # 1. Fish Audio (when requested and key available)
+    # 1. Fish Audio FREE tier first (when requested and key available)
     if backend == 'fish' and api_key:
         tagged = f'{fish_tag} {spoken}'.strip() if fish_tag else spoken
-        models = [os.environ.get('FISH_MODEL', 's3-pro-free')]
-        fb = os.environ.get('FISH_FALLBACK_MODEL', 's3-pro')
-        if fb and fb not in models:
-            models.append(fb)
+        models = resolve_fish_models(fish_model)
         for mod in models:
             for att in range(3):
                 try:
@@ -289,16 +292,21 @@ def main() -> int:
 
     voice_arg = args.voice
     explicit_edge_voice = None
+    explicit_fish_ref = None
     if voice_arg.startswith('edge:'):
         backend = 'edge'
         explicit_edge_voice = voice_arg.split(':', 1)[1]
+    elif voice_arg.startswith('fish:'):
+        backend = 'fish'
+        explicit_fish_ref = voice_arg.split(':', 1)[1]
     elif voice_arg in ('fish', 'edge', 'auto'):
         backend = voice_arg
     else:
         backend = 'edge'
 
     base_edge_voice = explicit_edge_voice or (cfg.get('edge_voice', DEFAULT_EDGE_VOICE) if isinstance(cfg, dict) else DEFAULT_EDGE_VOICE)
-    base_fish_ref = cfg.get('fish_ref', DEFAULT_FISH_REF) if isinstance(cfg, dict) else DEFAULT_FISH_REF
+    base_fish_ref = explicit_fish_ref or (cfg.get('fish_ref', DEFAULT_FISH_REF) if isinstance(cfg, dict) else DEFAULT_FISH_REF)
+    base_fish_model = cfg.get('fish_model', os.environ.get('FISH_MODEL', 's3-pro-free')) if isinstance(cfg, dict) else os.environ.get('FISH_MODEL', 's3-pro-free')
     api_key = os.environ.get('FISH_API_KEY', '').strip()
 
     pub_dir = KIT_CODE / 'public' / args.story_id
@@ -325,6 +333,7 @@ def main() -> int:
         gap_s = float(ln.get('gap', default_gap))
         ev = ln.get('edge_voice', base_edge_voice)
         fref = ln.get('fish_ref', base_fish_ref)
+        fmod = ln.get('fish_model', base_fish_model)
         ftag = ln.get('tag', '')
 
         pre_buf = np.zeros(int(pre_s * SR), dtype=np.float64)
@@ -353,9 +362,10 @@ def main() -> int:
                 p_pause = float(pr.get('pause', 0.08))
                 p_ev = pr.get('edge_voice', ev)
                 p_fref = pr.get('fish_ref', fref)
+                p_fmod = pr.get('fish_model', fmod)
                 p_ftag = pr.get('tag', ftag)
                 used_backend, sx, tr, bnd = synth_segment(
-                    p_say, li, pi, backend, p_ev, p_fref, p_ftag, p_sp, p_pt, lang, tmp_dir, api_key
+                    p_say, li, pi, backend, p_ev, p_fref, p_ftag, p_sp, p_pt, lang, tmp_dir, api_key, p_fmod
                 )
                 sx = sx * p_gn
                 for b in bnd:
@@ -374,7 +384,7 @@ def main() -> int:
         else:
             spoken = ln.get('say', text)
             used_backend, line_wav, trim_offset, bounds = synth_segment(
-                spoken, li, 0, backend, ev, fref, ftag, line_sp, line_pitch, lang, tmp_dir, api_key
+                spoken, li, 0, backend, ev, fref, ftag, line_sp, line_pitch, lang, tmp_dir, api_key, fmod
             )
             line_wav = line_wav * line_gain
 

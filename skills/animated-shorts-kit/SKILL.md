@@ -24,22 +24,23 @@ It gets you to roughly 80% of a finished short on day one; your own taste and th
 | `references/11_VIDEO4_LESSONS.md` | Video-4 lessons (approved v7): body acting (REST arm, POSTURE, TAKE hop), seated knee bend + chair behind the cut-out, no fast jitter (arm shake), squarer RC heads, pitch black (`BLACK`) + S-curve grade + light pools (`Patch`), painted unlit ceiling, dense CC0 SFX on every cut/move/action (`tools/sfx_dense.py`), thumbnail recipe | Acting/sitting fixes, colour vs reference, SFX pass, thumbnail |
 | `references/12_POLYHAVEN.md` | Poly Haven CC0 photo textures + 3D props for the sets: pick → ask (sizes via `tools/polyhaven.py`) → download → wire in with `engine/look/ph.tsx` (`phMat`, `<Prop>`), colour gains, the ThreeCanvas redraw fix, gotchas | Building every set (step 4) |
 | `references/13_VOICE_DELIVERY.md` | Make the Kokoro voice sound human: per-line pace, phrase stress (`parts`), pitch, energy blend, character voices, beats, breaths, room; A/B with the user; keeping ~45 s | Making the voiceover (before timing) |
+| `references/14_CLOUD_AND_PITFALLS.md` | **Cloud Sharding (`shards: 16/20`), `16:9` YouTube vs `9:16` Shorts, Free Fish Audio (`s3-pro-free` / `s2.1-pro-free`), Character Voice Search (`fish_voices.py`), & All 3D/Framing/Devanagari Pitfalls** | **Always read before building a scene or triggering CI render** |
 | `library/characters/` | 20 characters (JSON + description) | Casting |
 | `library/environments/` | Grocery store, workshop, downtown street, cars, props, base palette | Building the set |
 | `code/` | A working mini studio (tested): characters/rig, sets, camera, checkers, premium render with two light tiers (Lite / Full), `render.command` | Building the video — read `code/CODE_README.md` |
 
 ## How to work with the user
 1. Ask what the story is (or help pick one). Pick a hidden mechanism, not a fact: run the 4-question topic test in `02_STORY_FORMULA.md`. Fact-check the mechanism, and check nobody has already made the same short.
-2. Write the script with `02_STORY_FORMULA.md` (~45 s, one-sentence hook, no year/"once upon a time" opening): rival mocks, evidence goes against the hero first, "You see," explains with an everyday analogy, end on impact or a sting line.
+2. Write the script with `02_STORY_FORMULA.md` (~45 s for Shorts/Reels, or structured multi-beat for `16:9` YouTube, one-sentence hook, no year/"once upon a time" opening): rival mocks, evidence goes against the hero first, "You see," explains with an everyday analogy, end on impact or a sting line.
 3. Plan shots with `03_CAMERA_GRAMMAR.md` and the camera rules in `10_RICKS_CRAFT.md`: write one line per narration line (camera, angle, subject, action) first; every thing the narrator names gets a push-in on that word and an ease-out after; use at least one low and one high angle. Reuse what the kit already has as much as possible: cast from the 20 characters in `library/characters`, build sets from `library/environments` and the code kits (grocery store, 1930s downtown street, cars, parking meters, props). Only build something new when the story really goes somewhere the kit doesn't cover — and build it in the same style.
-4. Build with `code/` (see `code/CODE_README.md`): copy `src/videos/01_example`, edit timeline/stage/takes/set. Missing pieces: write them in the same style (flat toon materials, dark ink outlines, white ball heads). **Dress every set with Poly Haven CC0 textures and 3D props** (`12_POLYHAVEN.md`): photo textures on walls and wood, real pots, baskets, crates, lamps and rocks near the action, always with the user's OK on the download list first. Characters stay flat 2D cut-outs.
-5. Type-check the story (`npx tsc --noEmit -p src/videos/<id>/tsconfig.json`; the gates don't), then run the checks in `06_CHECKS.md` with code, not by eye. Ask the user where to render: on their own computer (recommended — much faster: `render.command`) or in your cloud sandbox (slow; previews and stills only). Ask which light: Lite, Full, or both to compare (`08_PREMIUM_LIGHT.md`).
-6. Watch the WHOLE preview (contact sheets every ~0.5 s), fix, and keep every version (v1, v2, v3…) in an archive. If the sets look plainer than the reference, run the set-detail pass in `10_RICKS_CRAFT.md` §D and `11_VIDEO4_LESSONS.md` §C. Check bodies too (`11` §A): hands, sitting, idle shake, head shapes.
-7. Voice: never read the script flat. Give every line a delivery (`13_VOICE_DELIVERY.md`) and let the user A/B it before timing anything. Real sound effects on the exact words (`10_RICKS_CRAFT.md`; one on almost every cut, camera move and action, `11_VIDEO4_LESSONS.md` §D): only after the user OKs each download (filename, source, size). Add the soft background music bed (`code/tools/music.py`). Approved levels on video 5: bed about 13 LU under the voice; bed and SFX together about 8 LU under; effects about +6 dB over the old base; the loudest impacts (−9 dBFS) left alone and make the thumbnail inside the 3:4 safe area — both in `09_AFTER_V6.md`; thumbnail recipe in `11_VIDEO4_LESSONS.md` §E.
-8. The user is the final judge: an agent checks everything word for word; cartoon magic (a chair becoming a cart) is fine.
+4. Build with `code/` (see `code/CODE_README.md`): copy `src/videos/01_example`, edit timeline/stage/takes/set. Missing pieces: write them in the same style (flat toon materials, dark ink outlines, white ball heads). Enclose **all 4 walls + ceiling** far outside hero bounds and register them in `solids.ts` so `check_framing.ts` catches any void or occlusion BEFORE rendering (see `14_CLOUD_AND_PITFALLS.md`). **Dress every set with Poly Haven CC0 textures and 3D props** (`12_POLYHAVEN.md`). Characters stay flat 2D cut-outs.
+5. Type-check the story (`npx tsc --noEmit -p src/videos/<id>/tsconfig.json`) and run `check_logic` + `check_framing` (`06_CHECKS.md`) — `0` errors before cloud render. **Always render via GitHub Actions cloud with `shards: 16` (or `20`) and `"look": "full"`** in `reel.json` (never render heavy jobs slowly on local PC / Termux!). Support both `16:9` YouTube (`1920×1080`) and `9:16` Shorts (`1080×1920`).
+6. Inspect the lightweight `< 1.5 MB` contact sheets artifact (`x-supreme-sheets-*`, frames every ~0.5 s) BEFORE delivering. Check white-voids, cropped faces, lighting, captions, and set detail (`10_RICKS_CRAFT.md` §D & `11_VIDEO4_LESSONS.md`).
+7. Voice: never read the script flat. Use **Fish Audio FREE models only** (`s3-pro-free` default, `s2.1-pro-free` / `s2-pro-free` backup — search character voices like Oggy via `code/tools/fish_voices.py --search "<name>"`) with inline expression tags (`[excited]`, `[whispers]`, `[sighs]`, `[laughs]`), or `edge` fallback / `kokoro` for English. Real sound effects on exact words (`sfx_dense.py` / `sfx.py`) + soft background music bed (`music.py`).
+8. The user is the final judge: deliver the public zero-login **GitHub Release `.mp4` download link** once verified cleanly.
 
 ## Light
-Version 2 of this kit includes the premium light from our second video: two tiers, **Lite** (premium light + colour) and **Full** (Lite + sun-following face shading + brush line weight). Recommend trying both on the first preview. After v1, use the method in `08_PREMIUM_LIGHT.md`: measure against the reference, fix the biggest difference, measure again. After that, polish with `09_AFTER_V6.md` (ink, shadows, colour, music, thumbnail).
+Version 2 of this kit includes the premium light from our second video: two tiers, **Lite** (premium light + colour) and **Full** (Lite + sun-following face shading + brush line weight). Always use **`"look": "full"`** in `reel.json` for final renders. Polish with `09_AFTER_V6.md` (ink, shadows, colour, music, thumbnail).
 
 ## Sets: Poly Haven CC0 textures + 3D props (every short, from video 5)
 Dress every set with real CC0 assets from polyhaven.com. Full guide: `references/12_POLYHAVEN.md`. **Characters stay flat 2D cut-outs**; never use 3D characters.
@@ -54,22 +55,18 @@ Dress every set with real CC0 assets from polyhaven.com. Full guide: `references
   - Render a close still of every new prop and check its era and look. `Barrel_01` is a red metal drum.
 - **Expect a modest gain.** The bigger gap to Rick's Clips is modelled building detail.
 
-## Voice: performed, not read (every short, from video 5)
-Kokoro read flat at one speed sounds robotic. Give every line a delivery in `script.json` and run `code/tools/voice.py`. Full guide: `references/13_VOICE_DELIVERY.md`; example: `code/tools/voice_example_script.json`.
-- **Pace:** quick build-up and montage lines (1.3–1.4); slow, louder reveals (0.8–1.0, gain 1.1–1.2) with a 0.3–0.5 s `pre` beat before them.
-- **Phrase stress:** `parts` reads a line as phrases with their own pace, pitch and pause, which stresses the key words. This is the strongest lever.
-- **Pitch and energy:** `pitch` within ±2.5 semitones (up for surprise, down for weight); `energy` blends toward the livelier `am_puck` voice.
-- **Characters:** quoted lines get the character's own `voice`.
-- **Texture:** light `breath`s, `"room": 0.1` and `"vary": 0.02`.
-- **Workflow:**
-  1. Send the user an A/B mp3 (old take, silence, new take) and wait for their verdict. You can't hear it yourself.
-  2. Keep the total near **45 s**. If the expressive take runs long, quicken only the non-reveal lines and cut the small pauses.
-  3. Then run `words.py`, `timeline.py`, the music bed and the SFX, then the gates. Loosen any close-up that now crops (CU → MCU).
-- **Ceiling:** Kokoro's pitch range barely grows. Only with the user's OK, go beyond it with Chatterbox (local, about 3 GB) or ElevenLabs v3.
+## Voice: performed, not read (Free Fish Audio / Kokoro / Edge)
+Give every line expressive delivery in `script.json` (`13_VOICE_DELIVERY.md` & `14_CLOUD_AND_PITFALLS.md`).
+- **Fish Audio (Free-Tier Enforced)**: Set `"voice": "fish:<reference_id>"` (or `"voices": {...}` per speaker) and `"fish_model": "s3-pro-free"` (or `"s2.1-pro-free"` / `"s2-pro-free"`). `tools/fish_voices.py` searches character voices (`--search "Oggy"`) and strictly maps requests to `-free` models so no paid credits are consumed.
+- **Pace & Stress:** quick build-up lines (1.2–1.4); slow, louder reveals (0.85–1.0, gain 1.1–1.2) with a `0.3–0.5 s` pause before reveals. Add inline Fish expression tags (`[excited]`, `[whispers]`, `[sighs]`, `[laughs]`) or `parts` stress.
+- **Characters:** use `"voices": {"charA": "<id1>", "narrator": "<id2>"}` + `"speaker"` per line.
+- **Local Pre-Check & Cloud Secrets:** Put `FISH_API_KEY` in GitHub Repository Secrets (`Settings -> Secrets -> Actions`) for CI; locally keep keys outside git (`~/.config/hardeep-studio/config.json` or env var).
 
 ## X SUPREME Cloud Studio Integration (`reels/<project-name>/`)
 1. Save every new project under `reels/<project-name>/` (never modify `skills/animated-shorts-kit/code/src/videos/01_example` or `_template` directly).
-2. Include `reel.json` (`{"skill": "animated-shorts-kit", "look": "full", "aspect": "9:16", "voice": "edge"}`), `script.json`, `script.txt`, `stage.ts`, `takes.ts`, `set.tsx`, `look.ts`, `solids.ts`, and optional `music.py` / `sfx.py`.
-3. Hindi & Hinglish voiceover is supported via `tools/voice_multilang.py` (`edge` `hi-IN-MadhurNeural`/`hi-IN-SwaraNeural` or `fish`) with `NotoSansDevanagari-Variable.ttf` bundled in `public/fonts/` and Unicode Devanagari word matching in `clock.ts` + `timeline.py`.
-4. `scripts/render_reel.py render reels/<project-name>` (auto-triggered on push to `main` via `.github/workflows/render.yml`) validates TypeScript, enforces zero hard gates in `gates.ts`, synthesizes VO + music + SFX, and renders Full HD via Remotion (`--gl=swangle` on Linux CI).
+2. Standard `reel.json` for fast parallel cloud rendering (`~6-10 min` instead of `90 min`):
+   `{"skill": "animated-shorts-kit", "look": "full", "aspect": "9:16", "voice": "fish", "fish_model": "s3-pro-free", "shards": 16, "workers": 2}`
+   Use `"aspect": "16:9"` for YouTube widescreen (`1920×1080`) or `"aspect": "9:16"` for Shorts/Reels (`1080×1920`). Use `"shards": 20` for longer YouTube scripts (`60s–180s`).
+3. Hindi, Hinglish & multi-voice audio is handled via `code/tools/voice_multilang.py` (with `fish` free models -> automatic `edge` `hi-IN-MadhurNeural` / `hi-IN-SwaraNeural` fallback), `NotoSansDevanagari-Variable.ttf` bundled in `public/fonts/`, and Devanagari word matching in `clock.ts` + `timeline.py`.
+4. Read `references/14_CLOUD_AND_PITFALLS.md` before finishing every project to verify zero white voids, enclosed `solids.ts`, valid `Who` character literals, `'FS'` instead of `'WS'` indoors, SwiftShader-safe caps, and final zero-login Release link verification.
 

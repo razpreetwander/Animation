@@ -42,7 +42,7 @@ export const TAKES: Take[] = [
     name: 'double',
     why: 'Low-angle extra handlers rushing -> push to complaints screen still stuck red',
     keys: [
-      K(R.double, ['man', 'mechanic'], 'WS', -14, -6, 44, {push: 1.05}),
+      K(R.double, ['man', 'cop'], 'WS', -14, -6, 44, {push: 1.05}),
       K(T('double', 'स्क्रीन'), ['shopper2', 'prop:complaints'], 'MS', 18, 4, 40, {move: 'pullpush', dur: 0.7, push: 1.08}),
     ],
   },

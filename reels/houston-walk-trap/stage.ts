@@ -84,7 +84,7 @@ export function stage(f: number): Stage {
       const hx1 = -1.6 + Math.sin(lf * 0.14) * 1.1;
       const hx2 = 5.4 - Math.sin(lf * 0.14) * 1.1;
       P.push({who: 'man', p: [hx1, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) >= 0 ? 1 : -1});
-      P.push({who: 'mechanic', p: [hx2, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
+      P.push({who: 'cop', p: [hx2, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
       P.push({who: 'grandma', p: [-2.2, 0, 5.0], sit: true, act: 'idle', expr: 'tired'});
       P.push({
         who: 'boss',

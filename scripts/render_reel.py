@@ -704,7 +704,7 @@ def render_animated_shorts(
                 out_png = stills_dir / f'f{fr:04d}.png'
                 run_cmd([
                     'npx', '--no-install', 'remotion', 'still', 'src/index.ts', 'Video', str(out_png),
-                    f'--frame={fr}', '--gl=swangle', '--log=error', *extra_props,
+                    f'--frame={fr}', '--gl=swangle', '--timeout=240000', '--log=error', *extra_props,
                 ], cwd=kit_code, env=env)
                 outputs.append(out_png)
             # Combine stills into a compact 0-wait inspection grid
@@ -732,10 +732,21 @@ def render_animated_shorts(
 
         out_mp4 = folder / f'{folder.name}.mp4'
         raw_mp4 = folder / f'{folder.name}.remotion.mp4'
-        conc = max(1, min(4, workers))
+        bench_png = folder / '.bench_f0.png'
+        import time as _time
+        _t0 = _time.monotonic()
+        try:
+            run_cmd([
+                'npx', '--no-install', 'remotion', 'still', 'src/index.ts', 'Video', str(bench_png),
+                '--frame=0', '--gl=swangle', '--timeout=240000',
+            ], cwd=kit_code, env=env)
+            print(f'Frame 0 warmup still completed in {_time.monotonic() - _t0:.1f}s', flush=True)
+        finally:
+            bench_png.unlink(missing_ok=True)
+        conc = int(os.environ.get('REMOTION_CONCURRENCY') or max(1, min(2, workers)))
         run_cmd([
             'npx', '--no-install', 'remotion', 'render', 'src/index.ts', 'Video', str(raw_mp4),
-            '--codec=h264', '--crf=17', '--gl=swangle', f'--concurrency={conc}',
+            '--codec=h264', '--crf=17', '--gl=swangle', '--timeout=240000', f'--concurrency={conc}',
         ], cwd=kit_code, env=env)
         # Ensure clean -14 LUFS audio normalization + faststart container
         run_cmd([

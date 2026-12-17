@@ -592,8 +592,8 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
         })}
       </group>
 
-      {/* Passenger Waiting Bench right behind grandma (z=4.6 -> grandma at z=4.9) */}
-      <group position={[-4.0, 0, 4.6]}>
+      {/* Passenger Waiting Bench right behind grandma (z=3.0 -> grandma at z=3.3) */}
+      <group position={[-4.0, 0, 3.0]}>
         <B m={m.benchSeat} p={[0, 0.41, 0]} s={[1.65, 0.07, 0.42]} />
         <B m={m.benchSeat} p={[0, 0.66, -0.18]} s={[1.65, 0.22, 0.06]} />
         {[-0.65, 0.65].map((lx) => (

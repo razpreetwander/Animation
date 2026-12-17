@@ -40,27 +40,27 @@ export const TAKES: Take[] = [
   },
   {
     name: 'double',
-    why: 'Extra handlers rushing -> pull/pan onto complaints screen stuck red',
+    why: 'Extra handlers rushing -> pull/pan smoothly onto red complaints monitor',
     keys: [
       K(R.double, ['man', 'cop'], 'WS', -10, 4, 44, {push: 1.05}),
-      K(T('double', 'स्क्रीन'), ['shopper2', 'prop:complaints'], 'FS', 14, 6, 42, {move: 'pullpush', dur: 0.7, push: 1.06}),
+      K(T('double', 'स्क्रीन'), 'prop:complaints', 'MS', 12, 4, 38, {move: 'pullpush', dur: 0.7, push: 1.08}),
     ],
   },
   {
     name: 'ask',
-    why: 'Viewer question beat on boss & manager -> push onto boss right before revelation',
+    why: 'Viewer question beat on boss & manager -> push onto puzzling boss',
     keys: [
-      K(R.ask, ['boss', 'youngwoman'], 'MS', 18, 6, 40, {push: 1.06}),
-      K(T('ask', 'मशीन'), 'boss', 'MCU', -16, 2, 38, {move: 'arc', dur: 0.6, push: 1.08}),
+      K(R.ask, ['boss', 'youngwoman'], 'MS', 16, 6, 40, {push: 1.06}),
+      K(T('ask', 'मशीन'), 'boss', 'MCU', 8, 2, 38, {move: 'arc', dur: 0.6, push: 1.08}),
     ],
   },
   {
     name: 'shift',
-    why: 'Boss reveals shifted Gate map (aligned 22deg so zero crop) -> dolly map -> shock manager MCU',
+    why: 'Boss reveals shifted Gate map -> dolly straight onto 6x map -> shock manager MCU',
     keys: [
-      K(R.shift, ['boss', 'prop:map'], 'FS', 22, 8, 44, {push: 1.04}),
-      K(T('shift', 'अराइवल'), 'prop:map', 'MS', 8, 5, 38, {move: 'dolly', dur: 0.55, push: 1.09}),
-      K(T('shift', 'छह'), 'arms:youngwoman', 'MCU', -20, 3, 38, {move: 'pullpush', dur: 0.6, push: 1.08}),
+      K(R.shift, ['boss', 'youngwoman'], 'MS', 14, 6, 42, {push: 1.05}),
+      K(T('shift', 'अराइवल'), 'prop:map', 'MS', 6, 5, 38, {move: 'dolly', dur: 0.55, push: 1.09}),
+      K(T('shift', 'छह'), 'arms:youngwoman', 'MCU', -18, 3, 38, {move: 'pullpush', dur: 0.6, push: 1.08}),
     ],
   },
   {
@@ -74,11 +74,11 @@ export const TAKES: Take[] = [
   },
   {
     name: 'yousee',
-    why: 'Boss beside Psychology diagram & happy passengers -> dolly diagram -> push onto smiling boss',
+    why: 'Boss & happy passengers -> dolly onto Psychology diagram -> push onto smiling boss',
     keys: [
-      K(R.yousee, ['boss', 'prop:map'], 'FS', 22, 7, 44, {push: 1.04}),
+      K(R.yousee, ['boss', 'youngwoman'], 'MS', 12, 6, 42, {push: 1.04}),
       K(T('yousee', 'दस'), 'prop:map', 'MS', 6, 4, 38, {move: 'dolly', dur: 0.6, push: 1.08}),
-      K(T('yousee', 'टाइम'), 'arms:boss', 'MCU', -16, 4, 38, {move: 'arc', dur: 0.65, push: 1.06}),
+      K(T('yousee', 'टाइम'), 'arms:boss', 'MCU', -14, 4, 38, {move: 'arc', dur: 0.65, push: 1.06}),
     ],
   },
   {

@@ -39,14 +39,14 @@ export function stage(f: number): Stage {
       });
       P.push({who: 'youngman', p: [wx1, 0, 4.4], act: 'tiredWalk', expr: 'tired', pace: 1.35, dir: 1, view: 'side'});
       P.push({who: 'woman', p: [wx2, 0, 5.5], act: 'tiredWalk', expr: 'worried', pace: 1.3, dir: 1, view: 'side'});
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired', gaze: 'cam'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired', gaze: 'cam'});
       break;
     }
 
     case 'claims': {
       const c1 = Math.max(10, W('claims', 'आठ'));
       const c2 = Math.max(c1 + 6, W('claims', 'शिकायतों'));
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'slump', expr: 'tired', gaze: [3.0, 1.0, 1.2]});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'slump', expr: 'tired', gaze: [3.0, 1.0, 1.2]});
       P.push({
         who: 'man',
         p: [-5.6, 0, 4.7],
@@ -68,7 +68,7 @@ export function stage(f: number): Stage {
     case 'mock': {
       const m1 = Math.max(14, W('mock', 'थके'));
       const m2 = Math.max(m1 + 8, W('mock', 'इंतज़ार'));
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired'});
       P.push({who: 'boss', p: [0.5, 0, 4.7], act: 'idle', expr: 'worried', gaze: [2.4, 1.2, 4.6]});
       P.push({
         who: 'youngwoman',
@@ -87,7 +87,7 @@ export function stage(f: number): Stage {
       const hx2 = 5.4 - Math.sin(lf * 0.14) * 1.1;
       P.push({who: 'man', p: [hx1, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) >= 0 ? 1 : -1});
       P.push({who: 'cop', p: [hx2, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired'});
       P.push({
         who: 'boss',
         p: [0.5, 0, 4.7],
@@ -100,7 +100,7 @@ export function stage(f: number): Stage {
     }
 
     case 'ask': {
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'tired'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired'});
       P.push({
         who: 'boss',
         p: [0.5, 0, 4.7],
@@ -114,7 +114,7 @@ export function stage(f: number): Stage {
     case 'shift': {
       const sw = Math.max(8, W('shift', 'अराइवल'));
       const gw = Math.max(sw + 8, W('shift', 'छह'));
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'surprised'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'surprised'});
       P.push({
         who: 'boss',
         p: [0.6, 0, 4.7],
@@ -148,7 +148,7 @@ export function stage(f: number): Stage {
     case 'yousee': {
       const y1 = Math.max(10, W('yousee', 'दस'));
       const y2 = Math.max(y1 + 8, W('yousee', 'टाइम'));
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'cheer', expr: 'happy'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'cheer', expr: 'happy'});
       P.push({
         who: 'boss',
         p: [0.6, 0, 4.7],
@@ -164,7 +164,7 @@ export function stage(f: number): Stage {
     case 'sting':
     default: {
       const iw = Math.max(8, W('sting', 'इंतज़ार'));
-      P.push({who: 'grandma', p: [-4.0, 0, 4.9], sit: true, act: 'idle', expr: 'happy'});
+      P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'happy'});
       P.push({who: 'youngman', p: [-1.1, 0, 4.4], act: 'cheer', expr: 'grin', gaze: [3.0, 0.8, 1.2]});
       P.push({
         who: 'boss',

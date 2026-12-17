@@ -387,10 +387,13 @@ jobs:
         with:
           python-version: '3.12'
 
-      - name: Ensure ffmpeg
+      - name: Ensure ffmpeg and Chrome userns
         run: |
           if ! command -v ffmpeg >/dev/null 2>&1; then
             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+          if [ -f /proc/sys/kernel/apparmor_restrict_unprivileged_userns ]; then
+            echo 0 | sudo tee /proc/sys/kernel/apparmor_restrict_unprivileged_userns >/dev/null || true
           fi
 
       - name: Cache kit dependencies & browser binaries
@@ -416,10 +419,28 @@ jobs:
       - name: Run kit/setup.sh --voice
         run: bash kit/setup.sh --voice
 
-      - name: Synthesize voiceover & audio mix
-        run: python3 scripts/render_reel.py prepare-stick "${{ needs.plan.outputs.reel_rel }}" --voice "${{ github.event.inputs.voice || 'auto' }}"
+      - name: Cache animated-shorts-kit (Remotion) dependencies
+        if: needs.plan.outputs.need_remotion == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            skills/animated-shorts-kit/code/node_modules
+            ~/.cache/remotion
+          key: xsupreme-remotion-node22-v1-${{ runner.os }}-${{ hashFiles('skills/animated-shorts-kit/code/package.json') }}
 
-      - name: Upload prepared web timing bundle (<250KB)
+      - name: Setup animated-shorts-kit (Remotion + Pillow)
+        if: needs.plan.outputs.need_remotion == 'true'
+        run: |
+          set -euo pipefail
+          (cd skills/animated-shorts-kit/code && npm install --no-audit --no-fund && npx --no-install remotion browser ensure)
+          if [ -x kit/.venv/bin/python ]; then
+            kit/.venv/bin/python -m pip install -q --timeout 30 --retries 3 pillow
+          fi
+
+      - name: Synthesize voiceover & audio mix
+        run: python3 scripts/render_reel.py prepare-stick "${{ needs.plan.outputs.reel_rel }}" --voice "${{ github.event.inputs.voice || 'auto' }}" --aspect "${{ github.event.inputs.aspect || 'auto' }}"
+
+      - name: Upload prepared web timing bundle
         uses: actions/upload-artifact@v4
         with:
           name: prep-web-${{ github.run_id }}
@@ -468,6 +489,7 @@ jobs:
           fi
 
       - name: Cache kit dependencies & Chromium
+        if: needs.plan.outputs.need_remotion != 'true'
         uses: actions/cache@v4
         with:
           path: |
@@ -480,10 +502,26 @@ jobs:
           key: xsupreme-kit-node22-v2-${{ runner.os }}-${{ hashFiles('kit/package-lock.json', 'kit/setup.sh') }}
 
       - name: Setup Playwright Chromium
+        if: needs.plan.outputs.need_remotion != 'true'
         run: |
           set -euo pipefail
           bash kit/setup.sh
           (cd kit && npx --yes playwright install-deps chromium)
+
+      - name: Cache animated-shorts-kit (Remotion) dependencies
+        if: needs.plan.outputs.need_remotion == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            skills/animated-shorts-kit/code/node_modules
+            ~/.cache/remotion
+          key: xsupreme-remotion-node22-v1-${{ runner.os }}-${{ hashFiles('skills/animated-shorts-kit/code/package.json') }}
+
+      - name: Setup animated-shorts-kit (Remotion)
+        if: needs.plan.outputs.need_remotion == 'true'
+        run: |
+          set -euo pipefail
+          (cd skills/animated-shorts-kit/code && npm install --no-audit --no-fund && npx --no-install remotion browser ensure)
 
       - name: Download prepared web bundle
         uses: actions/download-artifact@v4
@@ -528,6 +566,10 @@ jobs:
             sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           fi
 
+      - name: Install Python imaging tools (when Remotion sheet needed)
+        if: needs.plan.outputs.need_remotion == 'true'
+        run: python3 -m pip install -q --timeout 30 --retries 3 numpy pillow
+
       - name: Download prepared audio bundle
         if: needs.plan.outputs.reuse_run_id == ''
         uses: actions/download-artifact@v4
@@ -561,7 +603,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p build-artifacts
-          python3 scripts/render_reel.py assemble-stick "${{ needs.plan.outputs.reel_rel }}" --aspect "${{ github.event.inputs.aspect || 'auto' }}" --manifest-out build-artifacts/manifest.txt
+          python3 scripts/render_reel.py assemble-stick "${{ needs.plan.outputs.reel_rel }}" --aspect "${{ github.event.inputs.aspect || 'auto' }}" --shards "${{ needs.plan.outputs.shard_count }}" --manifest-out build-artifacts/manifest.txt
 
       - name: Upload rendered outputs as GitHub Actions artifact
         uses: actions/upload-artifact@v4
@@ -570,6 +612,7 @@ jobs:
           path: |
             ${{ needs.plan.outputs.reel_rel }}/*.mp4
             ${{ needs.plan.outputs.reel_rel }}/*.sheet.jpg
+            ${{ needs.plan.outputs.reel_rel }}/stills/*
           if-no-files-found: error
           retention-days: 14
 

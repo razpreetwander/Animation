@@ -201,11 +201,13 @@ const Inner: React.FC<{f: number; rt: number; width: number; height: number}> = 
   setCharTint(new THREE.Color(LOOK_CHAR_TINT[tod]).lerp(new THREE.Color('#a3aedb'), k));
   { const sh = shotAt(f), sw = st.extra.includes('sunsweep') ? (sh.t - 0.5) * 2 : 0; setFaceLight(tod, k, sunOffset(LOOK_LIGHT[tod].sunOff, sw)); }   // engine v2
   const bg = new THREE.Color(LOOK_BG[tod]).lerp(new THREE.Color('#1a2350'), k), fogC = new THREE.Color(FG.color).lerp(new THREE.Color('#1a2350'), k);
-  const voice = (getInputProps() as any).voice !== false;
+  const inputProps = getInputProps() as any;
+  const voice = inputProps.voice !== false;
+  const muted = inputProps.muted === true;
   return (
     <AbsoluteFill style={{backgroundColor: '#000'}}>
-      {voice && AUDIO.voice && <Audio src={staticFile(AUDIO.voice)} />}
-      {AUDIO.bed && <Audio src={staticFile(AUDIO.bed)} />}
+      {!muted && voice && AUDIO.voice && <Audio src={staticFile(AUDIO.voice)} />}
+      {!muted && AUDIO.bed && <Audio src={staticFile(AUDIO.bed)} />}
       <div style={{position: 'absolute', inset: 0, filter: cc.blur > 0.5 ? `blur(${cc.blur}px)` : undefined, transform: cc.blur > 0.5 ? `scale(${1 + cc.blur * 0.004})` : undefined}}>
       <ThreeCanvas width={width} height={height} shadows="percentage" gl={{antialias: false}} camera={{fov: 38, near: 0.05, far: 450}}>
         <color attach="background" args={[bg]} />

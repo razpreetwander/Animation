@@ -18,11 +18,13 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import os
 import re
 import shutil
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -581,6 +583,148 @@ def render_zach(
     return outputs
 
 
+def _remotion_context(
+    folder: Path,
+    aspect: str = '9:16',
+    extra_env: dict | None = None,
+    opts: dict | None = None,
+) -> tuple[Path, str, Path, Path, Path, Path, dict[str, str], set[str]]:
+    opts = opts or {}
+    kit_code = SKILLS / 'animated-shorts-kit' / 'code'
+    story_id = folder.name
+    protected = {'01_example', '_template', '03_example_dressing', '04_example_campus'}
+    story_dir = kit_code / 'src' / 'videos' / story_id
+    pub_dir = kit_code / 'public' / story_id
+    data_dir = kit_code / 'data' / story_id
+    py_bin = KIT / '.venv' / 'bin' / 'python'
+    if not py_bin.is_file():
+        py_bin = Path(sys.executable)
+    look_tier = str((extra_env or {}).get('REMOTION_LOOK') or opts.get('look') or 'full')
+    env = {
+        'VIDEO': story_id,
+        'REMOTION_LOOK': look_tier,
+        'ANIM_ASPECT': aspect,
+        'GL': 'swangle',
+        'PYTHONIOENCODING': 'utf-8',
+    }
+    if extra_env:
+        env.update({str(k): str(v) for k, v in extra_env.items()})
+    return kit_code, story_id, story_dir, pub_dir, data_dir, py_bin, env, protected
+
+
+def _remotion_cleanup(story_id: str, protected: set[str], story_dir: Path, pub_dir: Path, data_dir: Path) -> None:
+    if story_id not in protected:
+        shutil.rmtree(story_dir, ignore_errors=True)
+    shutil.rmtree(pub_dir, ignore_errors=True)
+    shutil.rmtree(data_dir, ignore_errors=True)
+
+
+def _remotion_prepare_stage(
+    folder: Path,
+    voice: str,
+    aspect: str,
+    extra_env: dict | None,
+    opts: dict | None,
+) -> tuple[Path, str, Path, Path, Path, Path, dict[str, str], set[str], int]:
+    """Copy story sources into animated-shorts-kit, build VO/timeline/music/sfx, check tsc & gates."""
+    kit_code, story_id, story_dir, pub_dir, data_dir, py_bin, env, protected = _remotion_context(
+        folder, aspect=aspect, extra_env=extra_env, opts=opts,
+    )
+    if story_id not in protected and story_dir.exists():
+        shutil.rmtree(story_dir)
+    shutil.copytree(
+        folder, story_dir, dirs_exist_ok=True,
+        ignore=shutil.ignore_patterns('*.mp4', '*.sheet.jpg', 'stills', 'seg', 'prep', 'prep-web', 'prep-audio', 'node_modules', '__pycache__', '.git'),
+    )
+    tsconfig = story_dir / 'tsconfig.json'
+    if not tsconfig.is_file():
+        tsconfig.write_text(
+            '{"extends": "../../../tsconfig.json", "compilerOptions": {"paths": {"@story/*": ["./*"]}, "noEmit": true}, "include": ["../../engine/**/*", "./**/*", "../../Root.tsx", "../../index.ts"]}\n',
+            encoding='utf-8',
+        )
+    pub_dir.mkdir(parents=True, exist_ok=True)
+    data_dir.mkdir(parents=True, exist_ok=True)
+
+    # 1. Generate voiceover & word timings
+    script_json = story_dir / 'script.json'
+    if script_json.is_file():
+        cfg = json.loads(script_json.read_text(encoding='utf-8'))
+        lang = cfg.get('lang', 'hi') if isinstance(cfg, dict) else 'en'
+        if lang == 'en' and voice in ('kokoro', 'keep'):
+            fh = kit_code / '.faceless-home'
+            (fh / 'kokoro').mkdir(parents=True, exist_ok=True)
+            for mf in ('kokoro-v1.0.onnx', 'voices-v1.0.bin'):
+                src_m = KIT / 'models' / mf
+                dst_m = fh / 'kokoro' / mf
+                if src_m.is_file() and not dst_m.exists():
+                    ensure_symlink(src_m, dst_m)
+            kok_env = {**env, 'FACELESS_HOME': str(fh)}
+            data_dir_tmp = story_dir / 'data'
+            data_dir_tmp.mkdir(parents=True, exist_ok=True)
+            run_cmd([py_bin, kit_code / 'tools' / 'voice.py', f'src/videos/{story_id}'], cwd=kit_code, env=kok_env)
+            run_cmd([py_bin, kit_code / 'tools' / 'words.py', f'src/videos/{story_id}'], cwd=kit_code, env=kok_env)
+            shutil.copy2(data_dir_tmp / 'narration.wav', pub_dir / 'voice.wav')
+            shutil.copy2(data_dir_tmp / 'words.json', data_dir / 'words.json')
+        else:
+            v_arg = 'edge' if voice in ('keep', 'auto', None) else voice
+            run_cmd([py_bin, kit_code / 'tools' / 'voice_multilang.py', story_id, '--voice', v_arg], cwd=kit_code, env=env)
+
+    # 2. Rebuild timeline.ts from actual word timings when script.txt is present
+    script_txt = story_dir / 'script.txt'
+    if script_txt.is_file() and (data_dir / 'words.json').is_file() and (pub_dir / 'voice.wav').is_file():
+        run_cmd([
+            py_bin, kit_code / 'src' / 'engine' / 'tools' / 'timeline.py',
+            script_txt, data_dir / 'words.json', pub_dir / 'voice.wav', story_dir / 'timeline.ts',
+        ], cwd=kit_code, env=env)
+
+    # 3. TypeScript check scoped to story files
+    tsc_res = subprocess.run(
+        ['npx', '--no-install', 'tsc', '--noEmit', '-p', f'src/videos/{story_id}/tsconfig.json'],
+        cwd=str(kit_code), capture_output=True, text=True, check=False,
+    )
+    story_prefix = f'src/videos/{story_id}/'
+    story_ts_errs = [
+        ln for ln in (tsc_res.stdout + '\n' + tsc_res.stderr).splitlines()
+        if ln.startswith(story_prefix) and 'IntrinsicElements' not in ln
+    ]
+    if story_ts_errs:
+        print('\n'.join(story_ts_errs))
+        raise RuntimeError(f'TypeScript errors in {story_prefix}')
+
+    # 4. Engine hard gates & camera/music/SFX preparation
+    run_cmd(['npx', '--no-install', 'tsx', '--tsconfig', f'src/videos/{story_id}/tsconfig.json', 'src/engine/check/gates.ts'], cwd=kit_code, env=env)
+    run_cmd(['npx', '--no-install', 'tsx', '--tsconfig', f'src/videos/{story_id}/tsconfig.json', 'tools/dump_keys.ts', f'data/{story_id}/keys.json'], cwd=kit_code, env=env)
+    if (story_dir / 'music.py').is_file():
+        run_cmd([py_bin, story_dir / 'music.py', story_id], cwd=kit_code, env=env)
+    if (story_dir / 'sfx.py').is_file():
+        run_cmd([py_bin, story_dir / 'sfx.py', story_id], cwd=kit_code, env=env)
+
+    tl_text = (story_dir / 'timeline.ts').read_text(encoding='utf-8')
+    m_dur = re.search(r'VOICE_END\s*=\s*([0-9.]+)', tl_text)
+    total_frames = max(30, math.ceil(float(m_dur.group(1)) * 30)) if m_dur else 900
+    return kit_code, story_id, story_dir, pub_dir, data_dir, py_bin, env, protected, total_frames
+
+
+def _remotion_finalize_outputs(folder: Path, out_mp4: Path, py_bin: Path, kit_code: Path, env: dict[str, str]) -> list[Path]:
+    outputs = [out_mp4] if out_mp4.exists() else []
+    if not out_mp4.exists():
+        return outputs
+    sheet = folder / f'{folder.name}.sheet.jpg'
+    run_cmd([sys.executable, KIT / 'anim.py', 'sheet', out_mp4, sheet])
+    if sheet.exists():
+        outputs.append(sheet)
+    try:
+        run_cmd([py_bin, kit_code / 'src' / 'engine' / 'tools' / 'sheet.py', str(out_mp4), str(folder / 'stills'), '0.5'], cwd=folder, env=env)
+        motion_p = folder / 'stills' / 'motion.txt'
+        if motion_p.is_file():
+            print('=== Motion Check ===\n' + motion_p.read_text(encoding='utf-8')[:2000])
+            outputs.extend(sorted((folder / 'stills').glob('sheet_*.jpg')))
+            outputs.append(motion_p)
+    except Exception as exc:
+        print(f'note: motion sheet skipped ({exc})')
+    return outputs
+
+
 def render_animated_shorts(
     folder: Path,
     mode: str,
@@ -592,108 +736,11 @@ def render_animated_shorts(
     opts: dict | None = None,
 ) -> list[Path]:
     """Build voice/timeline/music/sfx, verify logic+framing hard gates, and render animated-shorts-kit via Remotion."""
-    opts = opts or {}
-    kit_code = SKILLS / 'animated-shorts-kit' / 'code'
-    story_id = folder.name
-    protected = {'01_example', '_template', '03_example_dressing', '04_example_campus'}
-    story_dir = kit_code / 'src' / 'videos' / story_id
-    pub_dir = kit_code / 'public' / story_id
-    data_dir = kit_code / 'data' / story_id
-    py_bin = KIT / '.venv' / 'bin' / 'python'
-    if not py_bin.is_file():
-        py_bin = Path(sys.executable)
-
-    look_tier = str((extra_env or {}).get('REMOTION_LOOK') or opts.get('look') or 'full')
-    env = {
-        'VIDEO': story_id,
-        'REMOTION_LOOK': look_tier,
-        'ANIM_ASPECT': aspect,
-        'GL': 'swangle',
-        'PYTHONIOENCODING': 'utf-8',
-    }
-    if extra_env:
-        env.update({str(k): str(v) for k, v in extra_env.items()})
-
-    if story_id not in protected and story_dir.exists():
-        shutil.rmtree(story_dir)
-    shutil.copytree(
-        folder, story_dir, dirs_exist_ok=True,
-        ignore=shutil.ignore_patterns('*.mp4', '*.sheet.jpg', 'stills', 'node_modules', '__pycache__', '.git'),
-    )
-    tsconfig = story_dir / 'tsconfig.json'
-    if not tsconfig.is_file():
-        tsconfig.write_text(
-            '{"extends": "../../../tsconfig.json", "compilerOptions": {"paths": {"@story/*": ["./*"]}, "noEmit": true}, "include": ["../../engine/**/*", "./**/*", "../../Root.tsx", "../../index.ts"]}\n',
-            encoding='utf-8',
-        )
-
     outputs: list[Path] = []
+    kit_code, story_id, story_dir, pub_dir, data_dir, py_bin, env, protected, total_frames = _remotion_prepare_stage(
+        folder, voice, aspect, extra_env, opts,
+    )
     try:
-        pub_dir.mkdir(parents=True, exist_ok=True)
-        data_dir.mkdir(parents=True, exist_ok=True)
-
-        # 1. Generate voiceover & word timings
-        script_json = story_dir / 'script.json'
-        if script_json.is_file():
-            cfg = json.loads(script_json.read_text(encoding='utf-8'))
-            lang = cfg.get('lang', 'hi') if isinstance(cfg, dict) else 'en'
-            if lang == 'en' and voice in ('kokoro', 'keep'):
-                # Bridge kokoro models from kit/models without re-downloading
-                fh = kit_code / '.faceless-home'
-                (fh / 'kokoro').mkdir(parents=True, exist_ok=True)
-                for mf in ('kokoro-v1.0.onnx', 'voices-v1.0.bin'):
-                    src_m = KIT / 'models' / mf
-                    dst_m = fh / 'kokoro' / mf
-                    if src_m.is_file() and not dst_m.exists():
-                        ensure_symlink(src_m, dst_m)
-                kok_env = {**env, 'FACELESS_HOME': str(fh)}
-                data_dir_tmp = story_dir / 'data'
-                data_dir_tmp.mkdir(parents=True, exist_ok=True)
-                run_cmd([py_bin, kit_code / 'tools' / 'voice.py', f'src/videos/{story_id}'], cwd=kit_code, env=kok_env)
-                run_cmd([py_bin, kit_code / 'tools' / 'words.py', f'src/videos/{story_id}'], cwd=kit_code, env=kok_env)
-                shutil.copy2(data_dir_tmp / 'narration.wav', pub_dir / 'voice.wav')
-                shutil.copy2(data_dir_tmp / 'words.json', data_dir / 'words.json')
-            else:
-                v_arg = 'edge' if voice in ('keep', 'auto', None) else voice
-                run_cmd([py_bin, kit_code / 'tools' / 'voice_multilang.py', story_id, '--voice', v_arg], cwd=kit_code, env=env)
-
-        # 2. Rebuild timeline.ts from actual word timings when script.txt is present
-        script_txt = story_dir / 'script.txt'
-        if script_txt.is_file() and (data_dir / 'words.json').is_file() and (pub_dir / 'voice.wav').is_file():
-            run_cmd([
-                py_bin, kit_code / 'src' / 'engine' / 'tools' / 'timeline.py',
-                script_txt, data_dir / 'words.json', pub_dir / 'voice.wav', story_dir / 'timeline.ts',
-            ], cwd=kit_code, env=env)
-
-        # 3. TypeScript check scoped to story files (ignore React 19 JSX/R3F noise)
-        tsc_res = subprocess.run(
-            ['npx', '--no-install', 'tsc', '--noEmit', '-p', f'src/videos/{story_id}/tsconfig.json'],
-            cwd=str(kit_code), capture_output=True, text=True, check=False,
-        )
-        story_prefix = f'src/videos/{story_id}/'
-        story_ts_errs = [
-            ln for ln in (tsc_res.stdout + '\n' + tsc_res.stderr).splitlines()
-            if ln.startswith(story_prefix) and 'IntrinsicElements' not in ln
-        ]
-        if story_ts_errs:
-            print('\n'.join(story_ts_errs))
-            raise RuntimeError(f'TypeScript errors in {story_prefix}')
-
-        # 4. Run engine hard gates (LOGIC, FLOOR, CAMIN, CAMFACE, CROP, OCCL, FGBLOCK)
-        run_cmd(['npx', '--no-install', 'tsx', '--tsconfig', f'src/videos/{story_id}/tsconfig.json', 'src/engine/check/gates.ts'], cwd=kit_code, env=env)
-
-        # 5. Dump resolved camera keys & build music bed + SFX mix
-        run_cmd(['npx', '--no-install', 'tsx', '--tsconfig', f'src/videos/{story_id}/tsconfig.json', 'tools/dump_keys.ts', f'data/{story_id}/keys.json'], cwd=kit_code, env=env)
-        if (story_dir / 'music.py').is_file():
-            run_cmd([py_bin, story_dir / 'music.py', story_id], cwd=kit_code, env=env)
-        if (story_dir / 'sfx.py').is_file():
-            run_cmd([py_bin, story_dir / 'sfx.py', story_id], cwd=kit_code, env=env)
-
-        # 6. Render stills or Full HD video
-        tl_text = (story_dir / 'timeline.ts').read_text(encoding='utf-8')
-        m_dur = re.search(r'VOICE_END\s*=\s*([0-9.]+)', tl_text)
-        total_frames = max(30, int(round(float(m_dur.group(1)) * 30))) if m_dur else 900
-
         if mode == 'stills':
             stills_dir = folder / 'stills'
             stills_dir.mkdir(parents=True, exist_ok=True)
@@ -707,7 +754,6 @@ def render_animated_shorts(
                     f'--frame={fr}', '--gl=swangle', '--timeout=240000', '--log=error', *extra_props,
                 ], cwd=kit_code, env=env)
                 outputs.append(out_png)
-            # Combine stills into a compact 0-wait inspection grid
             if len(outputs) > 1:
                 try:
                     from PIL import Image, ImageDraw
@@ -733,14 +779,13 @@ def render_animated_shorts(
         out_mp4 = folder / f'{folder.name}.mp4'
         raw_mp4 = folder / f'{folder.name}.remotion.mp4'
         bench_png = folder / '.bench_f0.png'
-        import time as _time
-        _t0 = _time.monotonic()
+        _t0 = time.monotonic()
         try:
             run_cmd([
                 'npx', '--no-install', 'remotion', 'still', 'src/index.ts', 'Video', str(bench_png),
                 '--frame=0', '--gl=swangle', '--timeout=240000',
             ], cwd=kit_code, env=env)
-            print(f'Frame 0 warmup still completed in {_time.monotonic() - _t0:.1f}s', flush=True)
+            print(f'Frame 0 warmup still completed in {time.monotonic() - _t0:.1f}s', flush=True)
         finally:
             bench_png.unlink(missing_ok=True)
         conc = int(os.environ.get('REMOTION_CONCURRENCY') or max(1, min(2, workers)))
@@ -748,7 +793,6 @@ def render_animated_shorts(
             'npx', '--no-install', 'remotion', 'render', 'src/index.ts', 'Video', str(raw_mp4),
             '--codec=h264', '--crf=17', '--gl=swangle', '--timeout=240000', f'--concurrency={conc}',
         ], cwd=kit_code, env=env)
-        # Ensure clean -14 LUFS audio normalization + faststart container
         run_cmd([
             'ffmpeg', '-v', 'error', '-y', '-i', str(raw_mp4),
             '-c:v', 'copy',
@@ -757,26 +801,162 @@ def render_animated_shorts(
             '-movflags', '+faststart', str(out_mp4),
         ], cwd=folder)
         raw_mp4.unlink(missing_ok=True)
-        outputs.append(out_mp4)
-
-        sheet = folder / f'{folder.name}.sheet.jpg'
-        run_cmd([sys.executable, KIT / 'anim.py', 'sheet', out_mp4, sheet])
-        if sheet.exists():
-            outputs.append(sheet)
-        try:
-            run_cmd([py_bin, kit_code / 'src' / 'engine' / 'tools' / 'sheet.py', str(out_mp4), str(folder / 'stills'), '0.5'], cwd=folder, env=env)
-            motion_p = folder / 'stills' / 'motion.txt'
-            if motion_p.is_file():
-                print('=== Motion Check ===\n' + motion_p.read_text(encoding='utf-8')[:2000])
-                outputs.extend(sorted((folder / 'stills').glob('sheet_*.jpg')))
-        except Exception as exc:
-            print(f'note: motion sheet skipped ({exc})')
-        return outputs
+        return _remotion_finalize_outputs(folder, out_mp4, py_bin, kit_code, env)
     finally:
-        if story_id not in protected:
-            shutil.rmtree(story_dir, ignore_errors=True)
-        shutil.rmtree(pub_dir, ignore_errors=True)
-        shutil.rmtree(data_dir, ignore_errors=True)
+        _remotion_cleanup(story_id, protected, story_dir, pub_dir, data_dir)
+
+
+def _remotion_prepare(folder: Path, voice: str, aspect: str) -> tuple[Path, Path]:
+    manifest = load_manifest(folder) or {}
+    eff_aspect = aspect or manifest.get('aspect', '9:16')
+    eff_voice = voice or manifest.get('voice', 'edge')
+    kit_code, story_id, story_dir, pub_dir, data_dir, _py, env, protected, total_frames = _remotion_prepare_stage(
+        folder, eff_voice, eff_aspect, manifest.get('env'), manifest,
+    )
+    try:
+        prep_web = folder / 'prep-web'
+        prep_audio = folder / 'prep-audio'
+        for d in (prep_web, prep_audio):
+            if d.exists():
+                shutil.rmtree(d)
+        (prep_web / 'data').mkdir(parents=True, exist_ok=True)
+        (prep_audio / 'audio').mkdir(parents=True, exist_ok=True)
+
+        shutil.copytree(
+            story_dir, prep_web / 'story',
+            ignore=shutil.ignore_patterns('data', 'node_modules', '__pycache__'),
+        )
+        for fname in ('words.json', 'keys.json'):
+            src = data_dir / fname
+            if src.is_file():
+                shutil.copy2(src, prep_web / 'data' / fname)
+        (prep_web / 'meta.json').write_text(json.dumps({
+            'story_id': story_id,
+            'total_frames': total_frames,
+            'aspect': eff_aspect,
+            'look': env['REMOTION_LOOK'],
+            'env': env,
+        }, indent=2), encoding='utf-8')
+
+        voice_wav = pub_dir / 'voice.wav'
+        bed_wav = pub_dir / 'bed_sfx.wav'
+        if not bed_wav.is_file():
+            bed_wav = pub_dir / 'bed.wav'
+        mix_flac = prep_audio / 'audio' / 'mix.flac'
+        if voice_wav.is_file() and bed_wav.is_file():
+            run_cmd([
+                'ffmpeg', '-v', 'error', '-y', '-i', voice_wav, '-i', bed_wav,
+                '-filter_complex', '[0:a]aformat=sample_rates=48000:channel_layouts=stereo[v];[1:a]aformat=sample_rates=48000:channel_layouts=stereo[b];[v][b]amix=inputs=2:duration=longest:normalize=0',
+                '-c:a', 'flac', mix_flac,
+            ], cwd=folder)
+        elif voice_wav.is_file() or bed_wav.is_file():
+            src_a = voice_wav if voice_wav.is_file() else bed_wav
+            run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', src_a, '-ar', '48000', '-ac', '2', '-c:a', 'flac', mix_flac], cwd=folder)
+
+        bench_png = folder / '.bench_f0.png'
+        _t0 = time.monotonic()
+        try:
+            run_cmd([
+                'npx', '--no-install', 'remotion', 'still', 'src/index.ts', 'Video', str(bench_png),
+                '--frame=0', '--gl=swangle', '--timeout=240000', '--props={"muted":true}',
+            ], cwd=kit_code, env=env)
+            print(f'Frame 0 warmup still completed in {time.monotonic() - _t0:.1f}s ({total_frames} total frames)', flush=True)
+        finally:
+            bench_png.unlink(missing_ok=True)
+        return prep_web, prep_audio
+    finally:
+        _remotion_cleanup(story_id, protected, story_dir, pub_dir, data_dir)
+
+
+def _remotion_render_shard(folder: Path, shard: int, shards: int, workers: int) -> int:
+    meta = json.loads((folder / 'prep-web' / 'meta.json').read_text(encoding='utf-8'))
+    total_frames = int(meta['total_frames'])
+    base, rem = divmod(total_frames, shards)
+    start = shard * base + min(shard, rem)
+    count = base + (1 if shard < rem else 0)
+    if count <= 0:
+        print(f'Remotion shard {shard}/{shards}: no frames assigned.')
+        return 0
+    end = start + count - 1
+
+    manifest = load_manifest(folder) or {}
+    kit_code, story_id, story_dir, pub_dir, data_dir, _py, env, protected = _remotion_context(
+        folder, aspect=meta['aspect'], extra_env=manifest.get('env'), opts=manifest,
+    )
+    if isinstance(meta.get('env'), dict):
+        env.update({str(k): str(v) for k, v in meta['env'].items()})
+    if story_id not in protected and story_dir.exists():
+        shutil.rmtree(story_dir)
+    try:
+        shutil.copytree(folder / 'prep-web' / 'story', story_dir, dirs_exist_ok=True)
+        data_dir.mkdir(parents=True, exist_ok=True)
+        pub_dir.mkdir(parents=True, exist_ok=True)
+        prep_data = folder / 'prep-web' / 'data'
+        if prep_data.is_dir():
+            for f in prep_data.iterdir():
+                if f.is_file():
+                    shutil.copy2(f, data_dir / f.name)
+
+        seg_dir = folder / 'seg'
+        seg_dir.mkdir(parents=True, exist_ok=True)
+        out_seg = seg_dir / f'shard_{shard:04d}.mp4'
+        conc = int(os.environ.get('REMOTION_CONCURRENCY') or max(1, min(2, workers)))
+        _t0 = time.monotonic()
+        run_cmd([
+            'npx', '--no-install', 'remotion', 'render', 'src/index.ts', 'Video', str(out_seg),
+            f'--frames={start}-{end}', '--codec=h264', '--crf=17', '--gl=swangle', '--timeout=240000',
+            f'--concurrency={conc}', '--props={"muted":true}',
+        ], cwd=kit_code, env=env)
+        print(f'Remotion shard {shard}/{shards} frames {start}-{end} ({count}f) completed in {time.monotonic() - _t0:.1f}s', flush=True)
+        return 0
+    finally:
+        _remotion_cleanup(story_id, protected, story_dir, pub_dir, data_dir)
+
+
+def _remotion_assemble(folder: Path, shard_count: int, aspect: str) -> list[Path]:
+    manifest = load_manifest(folder) or {}
+    seg_dir = folder / 'seg'
+    segs: list[Path] = []
+    missing: list[int] = []
+    for i in range(shard_count):
+        p = seg_dir / f'shard_{i:04d}.mp4'
+        if p.is_file():
+            segs.append(p)
+        else:
+            missing.append(i)
+    if missing:
+        raise FileNotFoundError(f'Missing {len(missing)} Remotion shard segments: {missing[:10]}')
+
+    list_file = seg_dir / 'list.txt'
+    list_file.write_text(''.join(f"file '{p.resolve()}'\n" for p in segs), encoding='utf-8')
+    silent = folder / 'silent.mp4'
+    run_cmd(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', list_file, '-an', '-c:v', 'copy', silent], cwd=folder)
+
+    audio_mix = folder / 'prep-audio' / 'audio' / 'mix.flac'
+    if not audio_mix.is_file():
+        audio_mix = folder / 'audio' / 'mix.flac'
+    out_mp4 = folder / f'{folder.name}.mp4'
+    part_mp4 = folder / f'{folder.name}.part.mp4'
+    if audio_mix.is_file():
+        run_cmd([
+            'ffmpeg', '-v', 'error', '-y',
+            '-i', silent, '-i', audio_mix,
+            '-map', '0:v', '-map', '1:a', '-c:v', 'copy',
+            '-af', 'alimiter=limit=0.85:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9,apad',
+            '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart',
+            part_mp4,
+        ], cwd=folder)
+    else:
+        run_cmd(['ffmpeg', '-v', 'error', '-y', '-i', silent, '-c:v', 'copy', '-movflags', '+faststart', part_mp4], cwd=folder)
+    part_mp4.replace(out_mp4)
+    silent.unlink(missing_ok=True)
+    for dname in ('prep', 'prep-web', 'prep-audio', 'seg'):
+        d = folder / dname
+        if d.exists():
+            shutil.rmtree(d)
+
+    kit_code, _, _, _, _, py_bin, env, _ = _remotion_context(folder, aspect=aspect, extra_env=manifest.get('env'), opts=manifest)
+    return _remotion_finalize_outputs(folder, out_mp4, py_bin, kit_code, env)
 
 
 def git_changed_files(base: str, head: str) -> list[str]:
@@ -882,7 +1062,7 @@ def cmd_shard_info(args: argparse.Namespace) -> int:
     if len(jobs) == 1 and args.mode == 'video':
         folder, opts = jobs[0][1], jobs[0][2]
         req = int(opts.get('shards', 1) or 1)
-        if req > 1 and folder.is_dir() and is_stick_figure_dir(folder):
+        if req > 1 and folder.is_dir() and (is_stick_figure_dir(folder) or is_animated_shorts_dir(folder)):
             use_shards = True
             shard_count = req
             reel_rel = str(folder.relative_to(ROOT)) if folder.is_relative_to(ROOT) else str(folder)
@@ -903,6 +1083,12 @@ def cmd_shard_info(args: argparse.Namespace) -> int:
 def cmd_prepare_stick(args: argparse.Namespace) -> int:
     folder = (ROOT / args.target).resolve()
     manifest = load_manifest(folder) or {}
+    if is_animated_shorts_dir(folder):
+        voice = (None if args.voice in (None, 'auto') else args.voice) or manifest.get('voice', 'edge')
+        aspect = (None if args.aspect in (None, 'auto') else args.aspect) or manifest.get('aspect', '9:16')
+        prep_web, prep_audio = _remotion_prepare(folder, voice, aspect)
+        print(f'Prepared Remotion bundles -> {prep_web}, {prep_audio}')
+        return 0
     voice = (None if args.voice in (None, 'auto') else args.voice) or manifest.get('voice', 'keep')
     env = _stick_env(folder, 1, manifest)
     _stick_prepare_audio(folder, voice, env)
@@ -913,6 +1099,8 @@ def cmd_prepare_stick(args: argparse.Namespace) -> int:
 
 def cmd_render_shard(args: argparse.Namespace) -> int:
     folder = (ROOT / args.target).resolve()
+    if is_animated_shorts_dir(folder):
+        return _remotion_render_shard(folder, args.shard, args.shards, args.workers)
     _stick_restore_prep(folder)
     manifest = load_manifest(folder) or {}
     workers = max(1, args.workers)
@@ -956,9 +1144,21 @@ def cmd_render_shard(args: argparse.Namespace) -> int:
 
 def cmd_assemble_stick(args: argparse.Namespace) -> int:
     folder = (ROOT / args.target).resolve()
-    _stick_restore_prep(folder)
     manifest = load_manifest(folder) or {}
     aspect = (None if args.aspect in (None, 'auto') else args.aspect) or manifest.get('aspect', '9:16')
+    if is_animated_shorts_dir(folder):
+        shard_count = int(args.shards or manifest.get('shards') or 1)
+        rendered = _remotion_assemble(folder, shard_count, aspect)
+        if args.manifest_out:
+            Path(args.manifest_out).write_text(
+                '\n'.join(str(p.relative_to(ROOT)) if p.is_relative_to(ROOT) else str(p) for p in rendered) + '\n',
+                encoding='utf-8',
+            )
+        print('\n=== Assembled Remotion Outputs ===')
+        for p in rendered:
+            print(p)
+        return 0
+    _stick_restore_prep(folder)
     total_shots = _stick_shot_count(folder)
     seg_dir = folder / 'seg'
     segs: list[Path] = []
@@ -1092,9 +1292,10 @@ def build_parser() -> argparse.ArgumentParser:
     ps = sub.add_parser('prepare-stick', help='Generate VO and mixed audio bundle for sharded rendering')
     ps.add_argument('target')
     ps.add_argument('--voice', default='auto')
+    ps.add_argument('--aspect', default='auto')
     ps.set_defaults(func=cmd_prepare_stick)
 
-    rs = sub.add_parser('render-shard', help='Render one shard slice of stick-figure shots')
+    rs = sub.add_parser('render-shard', help='Render one shard slice of shots or Remotion frames')
     rs.add_argument('target')
     rs.add_argument('--shard', type=int, required=True)
     rs.add_argument('--shards', type=int, required=True)
@@ -1104,6 +1305,7 @@ def build_parser() -> argparse.ArgumentParser:
     asmb = sub.add_parser('assemble-stick', help='Concatenate rendered shards, mux audio, and generate sheet')
     asmb.add_argument('target')
     asmb.add_argument('--aspect', default='auto', choices=['auto', '9:16', '16:9'])
+    asmb.add_argument('--shards', type=int, default=None)
     asmb.add_argument('--manifest-out', default=None)
     asmb.set_defaults(func=cmd_assemble_stick)
 

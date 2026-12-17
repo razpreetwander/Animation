@@ -29,23 +29,23 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-FREE_MODEL_ORDER = ['s3-pro-free', 's2.1-pro-free', 's2-pro-free']
+FREE_MODEL_ORDER = ['s3-pro-free', 's2.1-pro-free']
 
 FREE_ALIAS_MAP = {
     's3': ['s3-pro-free'],
     's3pro': ['s3-pro-free'],
     's3-pro': ['s3-pro-free'],
     's3-pro-free': ['s3-pro-free'],
-    's2.5': ['s2.1-pro-free', 's2-pro-free'],
-    's2.5pro': ['s2.1-pro-free', 's2-pro-free'],
-    's2.5-pro': ['s2.1-pro-free', 's2-pro-free'],
-    's2.5-pro-free': ['s2.1-pro-free', 's2-pro-free'],
+    's2.5': ['s2.1-pro-free'],
+    's2.5pro': ['s2.1-pro-free'],
+    's2.5-pro': ['s2.1-pro-free'],
+    's2.5-pro-free': ['s2.1-pro-free'],
     's2.1': ['s2.1-pro-free'],
     's2.1-pro': ['s2.1-pro-free'],
     's2.1-pro-free': ['s2.1-pro-free'],
-    's2': ['s2-pro-free'],
-    's2-pro': ['s2-pro-free'],
-    's2-pro-free': ['s2-pro-free'],
+    's2': ['s2.1-pro-free'],
+    's2-pro': ['s2.1-pro-free'],
+    's2-pro-free': ['s2.1-pro-free'],
 }
 
 
@@ -76,23 +76,32 @@ def resolve_fish_models(requested: str | None = None, fallback: str | None = Non
     return out
 
 
+def _find_studio_config() -> dict:
+    cur = Path.cwd().resolve()
+    candidates = [d / '.hardeep-studio.json' for d in (cur, *cur.parents)]
+    candidates.append(Path(__file__).resolve().parents[4] / '.hardeep-studio.json')
+    candidates.append(Path.home() / '.config' / 'hardeep-studio' / 'config.json')
+    candidates.append(Path.home() / '.config' / 'xs-studio' / 'config.json')
+    for cfg_path in candidates:
+        if cfg_path.is_file():
+            try:
+                data = json.loads(cfg_path.read_text(encoding='utf-8'))
+                if isinstance(data, dict):
+                    return data
+            except Exception:
+                pass
+    return {}
+
+
 def load_api_key(explicit: str | None = None) -> str:
     if explicit and explicit.strip():
         return explicit.strip()
     env_key = os.environ.get('FISH_API_KEY', '').strip()
     if env_key:
         return env_key
-    for cfg_path in (
-        Path.home() / '.config' / 'hardeep-studio' / 'config.json',
-        Path.home() / '.config' / 'xs-studio' / 'config.json',
-    ):
-        if cfg_path.is_file():
-            try:
-                data = json.loads(cfg_path.read_text(encoding='utf-8'))
-                if data.get('fish_api_key'):
-                    return str(data['fish_api_key']).strip()
-            except Exception:
-                pass
+    cfg = _find_studio_config()
+    if cfg.get('fish_api_key'):
+        return str(cfg['fish_api_key']).strip()
     return ''
 
 
@@ -131,7 +140,10 @@ def synthesize_sample(text: str, ref_id: str, out_mp3: Path, api_key: str, model
     models = resolve_fish_models(model)
     last_err: Exception | None = None
     for mod in models:
-        payload = json.dumps({'text': text, 'reference_id': ref_id, 'format': 'mp3'}).encode('utf-8')
+        body: dict[str, str] = {'text': text, 'format': 'mp3'}
+        if ref_id and ref_id.strip().lower() not in ('default', 'none', 'auto'):
+            body['reference_id'] = ref_id.strip()
+        payload = json.dumps(body).encode('utf-8')
         req = urllib.request.Request(
             'https://api.fish.audio/v1/tts',
             data=payload,
@@ -155,13 +167,29 @@ def synthesize_sample(text: str, ref_id: str, out_mp3: Path, api_key: str, model
     raise RuntimeError(f'All Fish free models failed ({models}): {last_err}')
 
 
-def upload_github_secret(repo_slug: str, gh_token: str, secret_name: str, secret_value: str) -> None:
-    """Encrypt & upload a GitHub Actions Repository Secret (requires PyNaCl)."""
+def _seal_secret(pub_key_b64: str, secret_value: str) -> str:
+    raw_msg = secret_value.encode('utf-8')
     try:
         from nacl import encoding, public
-    except ImportError as exc:
-        raise RuntimeError('PyNaCl missing: run `pip install pynacl` or use `gh secret set`.') from exc
+        pub_key = public.PublicKey(pub_key_b64.encode('utf-8'), encoding.Base64Encoder())
+        return base64.b64encode(public.SealedBox(pub_key).encrypt(raw_msg)).decode('utf-8')
+    except ImportError:
+        import ctypes, ctypes.util
+        lib_name = ctypes.util.find_library('sodium')
+        if not lib_name:
+            raise RuntimeError('Neither pynacl nor libsodium shared library is available; run `pip install pynacl`.')
+        sod = ctypes.CDLL(lib_name)
+        sod.sodium_init()
+        pk = base64.b64decode(pub_key_b64)
+        out = ctypes.create_string_buffer(len(raw_msg) + 48)
+        rc = sod.crypto_box_seal(out, raw_msg, ctypes.c_ulonglong(len(raw_msg)), pk)
+        if rc != 0:
+            raise RuntimeError(f'crypto_box_seal failed with code {rc}')
+        return base64.b64encode(out.raw).decode('utf-8')
 
+
+def upload_github_secret(repo_slug: str, gh_token: str, secret_name: str, secret_value: str) -> None:
+    """Encrypt & upload a GitHub Actions Repository Secret via PyNaCl or libsodium."""
     headers = {
         'Authorization': f'Bearer {gh_token}',
         'Accept': 'application/vnd.github+json',
@@ -171,9 +199,7 @@ def upload_github_secret(repo_slug: str, gh_token: str, secret_name: str, secret
     with urllib.request.urlopen(pk_req, timeout=20) as resp:
         pk = json.loads(resp.read().decode('utf-8'))
 
-    pub_key = public.PublicKey(pk['key'].encode('utf-8'), encoding.Base64Encoder())
-    encrypted = base64.b64encode(public.SealedBox(pub_key).encrypt(secret_value.encode('utf-8'))).decode('utf-8')
-
+    encrypted = _seal_secret(pk['key'], secret_value)
     body = json.dumps({'encrypted_value': encrypted, 'key_id': pk['key_id']}).encode('utf-8')
     put_req = urllib.request.Request(
         f'https://api.github.com/repos/{repo_slug}/actions/secrets/{secret_name}',

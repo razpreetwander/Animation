@@ -125,7 +125,10 @@ async def _edge_one(text: str, out_mp3: Path, voice: str, rate_str: str) -> list
 
 
 def _fish_one(text: str, ref_id: str, out_mp3: Path, api_key: str, model: str) -> None:
-    payload = json.dumps({'text': text, 'reference_id': ref_id, 'format': 'mp3'}).encode('utf-8')
+    body: dict[str, str] = {'text': text, 'format': 'mp3'}
+    if ref_id and ref_id.strip().lower() not in ('default', 'none', 'auto'):
+        body['reference_id'] = ref_id.strip()
+    payload = json.dumps(body).encode('utf-8')
     req = urllib.request.Request(
         'https://api.fish.audio/v1/tts',
         data=payload,
@@ -304,10 +307,14 @@ def main() -> int:
     else:
         backend = 'edge'
 
-    base_edge_voice = explicit_edge_voice or (cfg.get('edge_voice', DEFAULT_EDGE_VOICE) if isinstance(cfg, dict) else DEFAULT_EDGE_VOICE)
-    base_fish_ref = explicit_fish_ref or (cfg.get('fish_ref', DEFAULT_FISH_REF) if isinstance(cfg, dict) else DEFAULT_FISH_REF)
+    lang_default_edge = 'en-US-AndrewNeural' if lang == 'en' else DEFAULT_EDGE_VOICE
+    base_edge_voice = explicit_edge_voice or (cfg.get('edge_voice', lang_default_edge) if isinstance(cfg, dict) else lang_default_edge)
+    default_fref = '' if lang == 'en' else DEFAULT_FISH_REF
+    base_fish_ref = explicit_fish_ref or (cfg.get('fish_ref', default_fref) if isinstance(cfg, dict) else default_fref)
+    voices_map = (cfg.get('voices') or {}) if isinstance(cfg, dict) else {}
     base_fish_model = cfg.get('fish_model', os.environ.get('FISH_MODEL', 's3-pro-free')) if isinstance(cfg, dict) else os.environ.get('FISH_MODEL', 's3-pro-free')
-    api_key = os.environ.get('FISH_API_KEY', '').strip()
+    from fish_voices import load_api_key
+    api_key = load_api_key()
 
     pub_dir = KIT_CODE / 'public' / args.story_id
     data_dir = KIT_CODE / 'data' / args.story_id
@@ -332,7 +339,8 @@ def main() -> int:
         pre_s = float(ln.get('pre', 0.0))
         gap_s = float(ln.get('gap', default_gap))
         ev = ln.get('edge_voice', base_edge_voice)
-        fref = ln.get('fish_ref', base_fish_ref)
+        spk = ln.get('speaker')
+        fref = ln.get('fish_ref') or (voices_map.get(spk) if spk else None) or base_fish_ref
         fmod = ln.get('fish_model', base_fish_model)
         ftag = ln.get('tag', '')
 
@@ -361,7 +369,8 @@ def main() -> int:
                 p_gn = float(pr.get('gain', line_gain))
                 p_pause = float(pr.get('pause', 0.08))
                 p_ev = pr.get('edge_voice', ev)
-                p_fref = pr.get('fish_ref', fref)
+                p_spk = pr.get('speaker')
+                p_fref = pr.get('fish_ref') or (voices_map.get(p_spk) if p_spk else None) or fref
                 p_fmod = pr.get('fish_model', fmod)
                 p_ftag = pr.get('tag', ftag)
                 used_backend, sx, tr, bnd = synth_segment(

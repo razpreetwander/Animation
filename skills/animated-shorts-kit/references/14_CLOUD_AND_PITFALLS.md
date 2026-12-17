@@ -52,21 +52,20 @@ This pipeline **strictly enforces Fish Audio FREE models** by default (`resolve_
 
 | Preferred Tier | Requested Alias | Exact Header Sent | Notes |
 |---|---|---|---|
-| **Primary (Default)** | `s3-pro-free` / `s3-pro` | `s3-pro-free` | Best expressiveness, natural Hindi + English + pauses |
-| **Fallback / S2 Family** | `s2.1-pro-free` / `s2.5-pro` / `s2-pro` | `s2.1-pro-free` -> `s2-pro-free` | Classic S2/S2.5 style, reliable backup |
+| **Primary (Default)** | `s3-pro-free` / `s3-pro` | `s3-pro-free` | Best expressiveness, verified HTTP 200 free on Hindi + English |
+| **Fallback / S2 Family** | `s2.1-pro-free` / `s2.5-pro` / `s2-pro` | `s2.1-pro-free` | Verified HTTP 200 free S2-family voice (`s2-pro-free` is paywalled HTTP 402, auto-routed cleanly) |
 
-> Any non-`-free` model string is automatically mapped to its `-free` equivalent unless `FISH_ALLOW_PAID=1` is explicitly exported. Paid models are NEVER billed by accident.
+> Any non-`-free` model string is automatically mapped to its verified free equivalent (`s3-pro-free` / `s2.1-pro-free`) unless `FISH_ALLOW_PAID=1` is explicitly exported. Paid models are NEVER billed by accident.
 
 ### Finding Character Voices (Oggy, Cartoon, Narrator, etc.)
-Run from `skills/animated-shorts-kit/code/` (requires `FISH_API_KEY` env var or `~/.config/hardeep-studio/config.json`):
+Run from `skills/animated-shorts-kit/code/` (requires `FISH_API_KEY` env var or `.hardeep-studio.json` / `~/.config/hardeep-studio/config.json`):
 
 ```bash
-# Search public community voice models on Fish Audio (use keyword like "Oggy" or "hindi narrator")
-python tools/fish_voices.py --search "Oggy" --limit 8
-python tools/fish_voices.py --search "hindi narrator" --limit 8
+# Search and live-test public community voice models on Fish Audio Free
+python tools/cloud_studio.py --search "Oggy" --limit 8
 
-# Quick 2-second smoke test using s3-pro-free
-python tools/fish_voices.py --test <reference_id> "नमस्ते भाई!" --model s3-pro-free --out sample.mp3
+# Quick 2-second voice demo MP3 using s3-pro-free
+python tools/cloud_studio.py --demo <reference_id> "नमस्ते भाई!" --model s3-pro-free --out sample.mp3
 ```
 
 ### Multi-Character Dialogue or Single Narrator in `script.json`
@@ -123,7 +122,7 @@ Every single item below caused a broken/wasted render in real production tests. 
 
 5. **Only Use Valid `Who` Character Types (`charparts.ts`)**
    - TypeScript (`tsc --noEmit`) rejects unknown character roles (e.g. `'mechanic'`, `'student'`).
-   - Always check `src/engine/chars/charparts.ts` for the valid 22 `Who` types (e.g. `'man'`, `'woman'`, `'boy'`, `'girl'`, `'boss'`, `'cop'`, `'doctor'`, `'guard'`, `'clerk'`, `'waitress'`, `'coach'`, etc.) and customize colors/hair/hats via stage overrides.
+   - Only use the 22 valid `Who` literals in `src/engine/chars/charparts.ts`: `'goldman'`, `'woman'`, `'man'`, `'grandma'`, `'youngman'`, `'youngwoman'`, `'shopper'`, `'shopper2'`, `'kid'`, `'magee'`, `'preacher'`, `'rancher'`, `'cop'`, `'teen'`, `'judge'`, `'gamer'`, `'boss'`, `'george'`, `'georgepj'`, `'george47'`, `'prof'`, `'anne'` — and customize colors/hair/hats via `LOOKS` overrides or stage options.
 
 6. **Monotonic `seq()` Keyframes & Exact Devanagari Word Cues (`W` / `T`)**
    - All `[time, value]` keyframes in `seq()` MUST be strictly increasing in time (`t0 < t1 < t2`).

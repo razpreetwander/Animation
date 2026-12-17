@@ -57,10 +57,10 @@ Dress every set with real CC0 assets from polyhaven.com. Full guide: `references
 
 ## Voice: performed, not read (Free Fish Audio / Kokoro / Edge)
 Give every line expressive delivery in `script.json` (`13_VOICE_DELIVERY.md` & `14_CLOUD_AND_PITFALLS.md`).
-- **Fish Audio (Free-Tier Enforced)**: Set `"voice": "fish:<reference_id>"` (or `"voices": {...}` per speaker) and `"fish_model": "s3-pro-free"` (or `"s2.1-pro-free"` / `"s2-pro-free"`). `tools/fish_voices.py` searches character voices (`--search "Oggy"`) and strictly maps requests to `-free` models so no paid credits are consumed.
+- **Fish Audio (Free-Tier Enforced)**: Set `"voice": "fish:<reference_id>"` (or `"voices": {...}` per speaker) and `"fish_model": "s3-pro-free"` (or `"s2.1-pro-free"`). `tools/cloud_studio.py` & `tools/fish_voices.py` search + live-verify character voices (`--search "Oggy"`) and strictly route requests to verified free models (`s3-pro-free`, `s2.1-pro-free`).
 - **Pace & Stress:** quick build-up lines (1.2–1.4); slow, louder reveals (0.85–1.0, gain 1.1–1.2) with a `0.3–0.5 s` pause before reveals. Add inline Fish expression tags (`[excited]`, `[whispers]`, `[sighs]`, `[laughs]`) or `parts` stress.
 - **Characters:** use `"voices": {"charA": "<id1>", "narrator": "<id2>"}` + `"speaker"` per line.
-- **Local Pre-Check & Cloud Secrets:** Put `FISH_API_KEY` in GitHub Repository Secrets (`Settings -> Secrets -> Actions`) for CI; locally keep keys outside git (`~/.config/hardeep-studio/config.json` or env var).
+- **Local Pre-Check & Cloud Secrets:** Put `FISH_API_KEY` in GitHub Repository Secrets (`Settings -> Secrets -> Actions`) for CI; locally keep keys outside git (`.hardeep-studio.json` / `~/.config/hardeep-studio/config.json` or env var).
 
 ## X SUPREME Cloud Studio Integration (`reels/<project-name>/`)
 1. Save every new project under `reels/<project-name>/` (never modify `skills/animated-shorts-kit/code/src/videos/01_example` or `_template` directly).

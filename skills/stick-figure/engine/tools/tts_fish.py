@@ -50,9 +50,10 @@ def _resolve_free_models() -> list[str]:
         return out
     alias = {
         's3': ['s3-pro-free'], 's3-pro': ['s3-pro-free'], 's3-pro-free': ['s3-pro-free'],
-        's2.5': ['s2.1-pro-free', 's2-pro-free'], 's2.5-pro': ['s2.1-pro-free', 's2-pro-free'],
-        's2.5-pro-free': ['s2.1-pro-free', 's2-pro-free'], 's2.1-pro': ['s2.1-pro-free'],
-        's2.1-pro-free': ['s2.1-pro-free'], 's2-pro': ['s2-pro-free'], 's2-pro-free': ['s2-pro-free'],
+        's2.5': ['s2.1-pro-free'], 's2.5-pro': ['s2.1-pro-free'],
+        's2.5-pro-free': ['s2.1-pro-free'], 's2.1': ['s2.1-pro-free'],
+        's2.1-pro': ['s2.1-pro-free'], 's2.1-pro-free': ['s2.1-pro-free'],
+        's2': ['s2.1-pro-free'], 's2-pro': ['s2.1-pro-free'], 's2-pro-free': ['s2.1-pro-free'],
     }
     models: list[str] = []
     for tok in (FISH_MODEL, FISH_FALLBACK_MODEL):
@@ -60,7 +61,7 @@ def _resolve_free_models() -> list[str]:
             for c in alias.get(tok.strip().lower(), [tok.strip() if tok.strip().endswith('-free') else f'{tok.strip()}-free']):
                 if c not in models:
                     models.append(c)
-    for m in ('s3-pro-free', 's2.1-pro-free', 's2-pro-free'):
+    for m in ('s3-pro-free', 's2.1-pro-free'):
         if m not in models:
             models.append(m)
     return models

@@ -27,3 +27,8 @@ skills/animated-shorts-kit/code/out/
 skills/animated-shorts-kit/code/.remotion/
 skills/animated-shorts-kit/code/data/
 skills/animated-shorts-kit/code/.faceless-home/
+dist/
+*.zip
+.hardeep-studio.json
+config.local.json
+

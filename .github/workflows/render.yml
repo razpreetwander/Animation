@@ -616,6 +616,26 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+      - name: Publish direct download Release asset
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          REL="${{ needs.plan.outputs.reel_rel }}"
+          NAME=$(basename "$REL")
+          TAG="reel-${NAME}"
+          FILES=()
+          for f in "$REL"/*.mp4 "$REL"/*.sheet.jpg; do
+            [ -f "$f" ] && FILES+=("$f")
+          done
+          if [ "${#FILES[@]}" -gt 0 ]; then
+            if gh release view "$TAG" >/dev/null 2>&1; then
+              gh release upload "$TAG" "${FILES[@]}" --clobber
+            else
+              gh release create "$TAG" "${FILES[@]}" --title "Reel: $NAME" --notes "Rendered by X SUPREME Cloud Studio (Run ${{ github.run_number }})"
+            fi
+          fi
+
       - name: Commit rendered outputs back to branch (optional)
         if: github.event.inputs.commit_outputs == 'true'
         run: |

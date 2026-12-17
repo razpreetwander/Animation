@@ -60,7 +60,7 @@ export const TAKES: Take[] = [
     keys: [
       K(R.shift, ['boss', 'youngwoman'], 'MS', 14, 6, 42, {push: 1.05}),
       K(T('shift', 'अराइवल'), 'prop:map', 'MS', 6, 5, 38, {move: 'dolly', dur: 0.55, push: 1.09}),
-      K(T('shift', 'छह'), 'arms:youngwoman', 'MCU', -18, 3, 38, {move: 'pullpush', dur: 0.6, push: 1.08}),
+      K(T('shift', 'छह'), 'youngwoman', 'MS', 8, 3, 38, {move: 'pullpush', dur: 0.6, push: 1.06}),
     ],
   },
   {

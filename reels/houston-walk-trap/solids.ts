@@ -2,10 +2,10 @@
 type Box = [number, number, number, number, number, number, string];
 
 export const SOLIDS: Box[] = [
-  [-18.6, 10.6, 0, 5.6, -4.5, -4.05, 'terminal north wall'],
-  [-18.6, -17.95, 0, 5.6, -4.2, 10.2, 'terminal west wall'],
-  [10.05, 10.6, 0, 5.6, -4.2, 10.2, 'terminal east wall'],
-  [-18.6, 10.6, 5.5, 6.0, -4.5, 10.2, 'terminal ceiling'],
+  [-24.4, 16.4, 0, 6.2, -4.5, -4.05, 'terminal north wall'],
+  [-24.4, -23.8, 0, 6.2, -5.0, 24.5, 'terminal west wall'],
+  [15.8, 16.4, 0, 6.2, -5.0, 24.5, 'terminal east wall'],
+  [-24.4, 16.4, 6.1, 6.6, -5.0, 24.5, 'terminal ceiling'],
   [0.35, 5.65, 0, 0.7, 0.0, 2.4, 'carousel unit'],
   [1.45, 4.55, 3.25, 4.05, 0.85, 1.55, 'claim gantry'],
   [-12.6, -9.2, 0, 2.35, -3.95, -2.75, 'coffee kiosk'],

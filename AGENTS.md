@@ -5,8 +5,8 @@ Maintained by **razpreetwander (X SUPREME)** (`https://github.com/razpreetwander
 1. **Always use the workspace animation skills**: Whenever creating any animation video, reel, short, or motion graphic in this repository, ALWAYS read and follow the matching skill under `skills/<name>/SKILL.md` (auto-discovered via `.agents/skills/<name>/SKILL.md`):
    - **Quick Spec-Driven 2D/3D Animations** (JSON spec → `build.py` → HyperFrames → `9:16` `1080×1920` or `16:9` `1920×1080` MP4 + `.sheet.jpg`):
      `graph`, `minimalistic-graphics`, `dan-koe`, `kurzgesagt`, `map-route`, `breakdown`, `low-poly`, `minecraft`, `2d-exotic`.
-   - **Full Voiceover + Multi-Shot Explainer Engines** (Playwright + Three.js/Canvas + Edge/Kokoro/ElevenLabs/custom VO + alignment):
-     `stick-figure`, `zach-d-films` (and alias `zach-3d-films`).
+   - **Full Voiceover + Multi-Shot Explainer Engines** (Playwright/Remotion + Three.js/Canvas + Edge/Fish/Kokoro/ElevenLabs/custom VO + alignment):
+     `stick-figure`, `zach-d-films` (and alias `zach-3d-films`), `animated-shorts-kit`.
 2. **Scene-by-Scene Visual Direction & Output Aspect (`9:16` & `16:9`)**:
    - Design custom **scene-by-scene color palettes, lighting, props, and character acting** matching every beat of the script's mood and story progression — never use generic uniform colors across scenes.
    - Support both **`9:16` (`1080×1920`)** vertical Reels/Shorts and **`16:9` (`1920×1080`)** landscape videos via `"aspect": "9:16"` or `"aspect": "16:9"` in spec JSON / `reel.json` (or `--aspect` / `workflow_dispatch` `aspect` input).

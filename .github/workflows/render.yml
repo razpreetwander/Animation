@@ -31,6 +31,7 @@ on:
           - stick-figure
           - zach-d-films
           - zach-3d-films
+          - animated-shorts-kit
       mode:
         description: 'Render full video or quick PNG stills'
         required: false
@@ -54,7 +55,7 @@ on:
           - '9:16'
           - '16:9'
       voice:
-        description: 'Voice mode for stick-figure / zach-d-films (auto reads reel.json, or keep/fish/edge/kokoro/elevenlabs)'
+        description: 'Voice mode for stick-figure / zach-d-films / animated-shorts-kit (auto reads reel.json, or keep/fish/edge/kokoro/elevenlabs)'
         required: false
         default: 'auto'
         type: choice
@@ -107,6 +108,7 @@ jobs:
       has_targets: ${{ steps.plan.outputs.has_targets }}
       is_smoke: ${{ steps.plan.outputs.is_smoke }}
       need_voice: ${{ steps.plan.outputs.need_voice }}
+      need_remotion: ${{ steps.plan.outputs.need_remotion }}
       targets: ${{ steps.plan.outputs.targets }}
       use_shards: ${{ steps.plan.outputs.use_shards }}
       shard_count: ${{ steps.plan.outputs.shard_count }}
@@ -129,6 +131,7 @@ jobs:
           VOICE_SETUP="${{ github.event.inputs.voice_setup || 'auto' }}"
           REUSE_RUN_ID="${{ github.event.inputs.reuse_run_id || '' }}"
           echo "reuse_run_id=$REUSE_RUN_ID" >> "$GITHUB_OUTPUT"
+          NEED_REMOTION="false"
 
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             if [ "$TARGET" = "__smoke_test__" ]; then
@@ -149,6 +152,7 @@ jobs:
               else
                 NEED_VOICE="$VOICE_SETUP"
               fi
+              NEED_REMOTION=$(python3 scripts/render_reel.py check-remotion "$TARGET" --skill "$SKILL")
               python3 scripts/render_reel.py shard-info "$TARGET" --skill "$SKILL" --mode "$MODE" --github-output "$GITHUB_OUTPUT"
             fi
           else
@@ -181,10 +185,12 @@ jobs:
                 echo "EOF"
               } >> "$GITHUB_OUTPUT"
               NEED_VOICE=$(python3 scripts/render_reel.py check-voice "${FILTERED[@]}")
+              NEED_REMOTION=$(python3 scripts/render_reel.py check-remotion "${FILTERED[@]}")
               python3 scripts/render_reel.py shard-info "${FILTERED[@]}" --mode "$MODE" --github-output "$GITHUB_OUTPUT"
             fi
           fi
           echo "need_voice=$NEED_VOICE" >> "$GITHUB_OUTPUT"
+          echo "need_remotion=$NEED_REMOTION" >> "$GITHUB_OUTPUT"
           cat "$GITHUB_OUTPUT"
 
   render:
@@ -259,6 +265,24 @@ jobs:
           (cd kit && npx --yes playwright install-deps chromium)
           npx --yes hyperframes@0.8.34 browser ensure || true
           npx --yes hyperframes@0.8.34 doctor || true
+
+      - name: Cache animated-shorts-kit (Remotion) dependencies
+        if: needs.plan.outputs.need_remotion == 'true'
+        uses: actions/cache@v4
+        with:
+          path: |
+            skills/animated-shorts-kit/code/node_modules
+            ~/.cache/remotion
+          key: xsupreme-remotion-node22-v1-${{ runner.os }}-${{ hashFiles('skills/animated-shorts-kit/code/package.json') }}
+
+      - name: Setup animated-shorts-kit (Remotion + Pillow)
+        if: needs.plan.outputs.need_remotion == 'true'
+        run: |
+          set -euo pipefail
+          (cd skills/animated-shorts-kit/code && npm install --no-audit --no-fund && npx --no-install remotion browser ensure)
+          if [ -x kit/.venv/bin/python ]; then
+            kit/.venv/bin/python -m pip install -q --timeout 30 --retries 3 pillow
+          fi
 
       - name: Execute smoke render (2D + 3D WebGL)
         if: needs.plan.outputs.is_smoke == 'true'

@@ -40,7 +40,7 @@ QUICK_SKILLS = {
     'minecraft',
     '2d-exotic',
 }
-ENGINE_SKILLS = {'stick-figure', 'zach-d-films', 'zach-3d-films'}
+ENGINE_SKILLS = {'stick-figure', 'zach-d-films', 'zach-3d-films', 'animated-shorts-kit'}
 ALL_SKILLS = QUICK_SKILLS | ENGINE_SKILLS
 
 SUFFIX_TO_SKILL = {
@@ -87,6 +87,10 @@ def is_zach_dir(path: Path) -> bool:
     return (path / 'src' / 'shots.js').is_file() and (path / 'render.mjs').is_file() and (path / 'index.html').is_file()
 
 
+def is_animated_shorts_dir(path: Path) -> bool:
+    return (path / 'stage.ts').is_file() and (path / 'takes.ts').is_file() and (path / 'set.tsx').is_file()
+
+
 def load_manifest(folder: Path) -> dict | None:
     manifest = folder / 'reel.json'
     if not manifest.is_file():
@@ -128,13 +132,18 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
             for parent in p.parents:
                 if parent == ROOT or parent == parent.parent:
                     break
-                if is_stick_figure_dir(parent) or is_zach_dir(parent):
+                if is_stick_figure_dir(parent) or is_zach_dir(parent) or is_animated_shorts_dir(parent):
                     manifest = load_manifest(parent) or {}
-                    skill = 'stick-figure' if is_stick_figure_dir(parent) else 'zach-d-films'
                     if skill_override != 'auto':
                         skill = skill_override
                     elif manifest.get('skill'):
                         skill = manifest['skill']
+                    elif is_stick_figure_dir(parent):
+                        skill = 'stick-figure'
+                    elif is_animated_shorts_dir(parent):
+                        skill = 'animated-shorts-kit'
+                    else:
+                        skill = 'zach-d-films'
                     add_job(skill, parent, manifest)
                     bubbled = True
                     break
@@ -147,8 +156,8 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
                 spec_rel = manifest.get('spec')
                 if skill in QUICK_SKILLS and spec_rel:
                     add_job(skill, p.parent / spec_rel, manifest)
-                elif skill in ENGINE_SKILLS or is_stick_figure_dir(p.parent):
-                    add_job(skill, p.parent, manifest)
+                elif skill in ENGINE_SKILLS or is_stick_figure_dir(p.parent) or is_animated_shorts_dir(p.parent):
+                    add_job(skill or 'animated-shorts-kit', p.parent, manifest)
                 continue
 
             parent_manifest = load_manifest(p.parent) or {}
@@ -172,14 +181,16 @@ def resolve_targets(raw_targets: list[str], skill_override: str = 'auto') -> lis
             if skill in QUICK_SKILLS and manifest.get('spec'):
                 add_job(skill, p / manifest['spec'], manifest)
                 continue
-            if skill in ENGINE_SKILLS or is_stick_figure_dir(p):
-                add_job(skill, p, manifest)
+            if skill in ENGINE_SKILLS or is_stick_figure_dir(p) or is_animated_shorts_dir(p):
+                add_job(skill or 'animated-shorts-kit', p, manifest)
                 continue
 
         if is_stick_figure_dir(p):
             add_job('stick-figure' if skill_override == 'auto' else skill_override, p, manifest)
         elif is_zach_dir(p):
             add_job('zach-d-films' if skill_override == 'auto' else skill_override, p, manifest)
+        elif is_animated_shorts_dir(p):
+            add_job('animated-shorts-kit' if skill_override == 'auto' else skill_override, p, manifest)
         else:
             specs = sorted(f for f in p.rglob('*.json') if infer_skill_from_filename(f))
             for spec in specs:
@@ -570,6 +581,193 @@ def render_zach(
     return outputs
 
 
+def render_animated_shorts(
+    folder: Path,
+    mode: str,
+    snap_times: str | None,
+    voice: str,
+    workers: int,
+    aspect: str = '9:16',
+    extra_env: dict | None = None,
+    opts: dict | None = None,
+) -> list[Path]:
+    """Build voice/timeline/music/sfx, verify logic+framing hard gates, and render animated-shorts-kit via Remotion."""
+    opts = opts or {}
+    kit_code = SKILLS / 'animated-shorts-kit' / 'code'
+    story_id = folder.name
+    protected = {'01_example', '_template', '03_example_dressing', '04_example_campus'}
+    story_dir = kit_code / 'src' / 'videos' / story_id
+    pub_dir = kit_code / 'public' / story_id
+    data_dir = kit_code / 'data' / story_id
+    py_bin = KIT / '.venv' / 'bin' / 'python'
+    if not py_bin.is_file():
+        py_bin = Path(sys.executable)
+
+    look_tier = str((extra_env or {}).get('REMOTION_LOOK') or opts.get('look') or 'full')
+    env = {
+        'VIDEO': story_id,
+        'REMOTION_LOOK': look_tier,
+        'ANIM_ASPECT': aspect,
+        'GL': 'swangle',
+        'PYTHONIOENCODING': 'utf-8',
+    }
+    if extra_env:
+        env.update({str(k): str(v) for k, v in extra_env.items()})
+
+    if story_id not in protected and story_dir.exists():
+        shutil.rmtree(story_dir)
+    shutil.copytree(
+        folder, story_dir, dirs_exist_ok=True,
+        ignore=shutil.ignore_patterns('*.mp4', '*.sheet.jpg', 'stills', 'node_modules', '__pycache__', '.git'),
+    )
+    tsconfig = story_dir / 'tsconfig.json'
+    if not tsconfig.is_file():
+        tsconfig.write_text(
+            '{"extends": "../../../tsconfig.json", "compilerOptions": {"paths": {"@story/*": ["./*"]}, "noEmit": true}, "include": ["../../engine/**/*", "./**/*", "../../Root.tsx", "../../index.ts"]}\n',
+            encoding='utf-8',
+        )
+
+    outputs: list[Path] = []
+    try:
+        pub_dir.mkdir(parents=True, exist_ok=True)
+        data_dir.mkdir(parents=True, exist_ok=True)
+
+        # 1. Generate voiceover & word timings
+        script_json = story_dir / 'script.json'
+        if script_json.is_file():
+            cfg = json.loads(script_json.read_text(encoding='utf-8'))
+            lang = cfg.get('lang', 'hi') if isinstance(cfg, dict) else 'en'
+            if lang == 'en' and voice in ('kokoro', 'keep'):
+                # Bridge kokoro models from kit/models without re-downloading
+                fh = kit_code / '.faceless-home'
+                (fh / 'kokoro').mkdir(parents=True, exist_ok=True)
+                for mf in ('kokoro-v1.0.onnx', 'voices-v1.0.bin'):
+                    src_m = KIT / 'models' / mf
+                    dst_m = fh / 'kokoro' / mf
+                    if src_m.is_file() and not dst_m.exists():
+                        ensure_symlink(src_m, dst_m)
+                kok_env = {**env, 'FACELESS_HOME': str(fh)}
+                data_dir_tmp = story_dir / 'data'
+                data_dir_tmp.mkdir(parents=True, exist_ok=True)
+                run_cmd([py_bin, kit_code / 'tools' / 'voice.py', f'src/videos/{story_id}'], cwd=kit_code, env=kok_env)
+                run_cmd([py_bin, kit_code / 'tools' / 'words.py', f'src/videos/{story_id}'], cwd=kit_code, env=kok_env)
+                shutil.copy2(data_dir_tmp / 'narration.wav', pub_dir / 'voice.wav')
+                shutil.copy2(data_dir_tmp / 'words.json', data_dir / 'words.json')
+            else:
+                v_arg = 'edge' if voice in ('keep', 'auto', None) else voice
+                run_cmd([py_bin, kit_code / 'tools' / 'voice_multilang.py', story_id, '--voice', v_arg], cwd=kit_code, env=env)
+
+        # 2. Rebuild timeline.ts from actual word timings when script.txt is present
+        script_txt = story_dir / 'script.txt'
+        if script_txt.is_file() and (data_dir / 'words.json').is_file() and (pub_dir / 'voice.wav').is_file():
+            run_cmd([
+                py_bin, kit_code / 'src' / 'engine' / 'tools' / 'timeline.py',
+                script_txt, data_dir / 'words.json', pub_dir / 'voice.wav', story_dir / 'timeline.ts',
+            ], cwd=kit_code, env=env)
+
+        # 3. TypeScript check scoped to story files (ignore React 19 JSX/R3F noise)
+        tsc_res = subprocess.run(
+            ['npx', '--no-install', 'tsc', '--noEmit', '-p', f'src/videos/{story_id}/tsconfig.json'],
+            cwd=str(kit_code), capture_output=True, text=True, check=False,
+        )
+        story_prefix = f'src/videos/{story_id}/'
+        story_ts_errs = [
+            ln for ln in (tsc_res.stdout + '\n' + tsc_res.stderr).splitlines()
+            if ln.startswith(story_prefix) and 'IntrinsicElements' not in ln
+        ]
+        if story_ts_errs:
+            print('\n'.join(story_ts_errs))
+            raise RuntimeError(f'TypeScript errors in {story_prefix}')
+
+        # 4. Run engine hard gates (LOGIC, FLOOR, CAMIN, CAMFACE, CROP, OCCL, FGBLOCK)
+        run_cmd(['npx', '--no-install', 'tsx', '--tsconfig', f'src/videos/{story_id}/tsconfig.json', 'src/engine/check/gates.ts'], cwd=kit_code, env=env)
+
+        # 5. Dump resolved camera keys & build music bed + SFX mix
+        run_cmd(['npx', '--no-install', 'tsx', '--tsconfig', f'src/videos/{story_id}/tsconfig.json', 'tools/dump_keys.ts', f'data/{story_id}/keys.json'], cwd=kit_code, env=env)
+        if (story_dir / 'music.py').is_file():
+            run_cmd([py_bin, story_dir / 'music.py', story_id], cwd=kit_code, env=env)
+        if (story_dir / 'sfx.py').is_file():
+            run_cmd([py_bin, story_dir / 'sfx.py', story_id], cwd=kit_code, env=env)
+
+        # 6. Render stills or Full HD video
+        tl_text = (story_dir / 'timeline.ts').read_text(encoding='utf-8')
+        m_dur = re.search(r'VOICE_END\s*=\s*([0-9.]+)', tl_text)
+        total_frames = max(30, int(round(float(m_dur.group(1)) * 30))) if m_dur else 900
+
+        if mode == 'stills':
+            stills_dir = folder / 'stills'
+            stills_dir.mkdir(parents=True, exist_ok=True)
+            times_csv = snap_times or '0.8,3.2,6.5,11.0,15.5,20.0,25.0,30.0,35.5,41.0'
+            frames = sorted({min(total_frames - 2, max(0, int(round(float(x.strip()) * 30)))) for x in times_csv.split(',') if x.strip()})
+            extra_props = ['--props={"exp":"nocap"}'] if (extra_env or {}).get('STILLS_NOCAP') == '1' else []
+            for fr in frames:
+                out_png = stills_dir / f'f{fr:04d}.png'
+                run_cmd([
+                    'npx', '--no-install', 'remotion', 'still', 'src/index.ts', 'Video', str(out_png),
+                    f'--frame={fr}', '--gl=swangle', '--log=error', *extra_props,
+                ], cwd=kit_code, env=env)
+                outputs.append(out_png)
+            # Combine stills into a compact 0-wait inspection grid
+            if len(outputs) > 1:
+                try:
+                    from PIL import Image, ImageDraw
+                    imgs = [Image.open(p).convert('RGB') for p in outputs]
+                    tw, th = 360, int(round(360 * imgs[0].height / imgs[0].width))
+                    cols = min(5, len(imgs))
+                    rows = (len(imgs) + cols - 1) // cols
+                    grid = Image.new('RGB', (cols * tw, rows * th), (14, 14, 20))
+                    draw = ImageDraw.Draw(grid)
+                    for idx, (im, p) in enumerate(zip(imgs, outputs)):
+                        x0, y0 = (idx % cols) * tw, (idx // cols) * th
+                        grid.paste(im.resize((tw, th), Image.Resampling.LANCZOS), (x0, y0))
+                        fr_num = int(p.stem[1:])
+                        draw.rectangle([x0 + 4, y0 + 4, x0 + 96, y0 + 24], fill=(0, 0, 0))
+                        draw.text((x0 + 8, y0 + 7), f'{fr_num/30:.1f}s (f{fr_num})', fill=(255, 224, 90))
+                    grid_p = stills_dir / f'{folder.name}.stills.jpg'
+                    grid.save(grid_p, quality=88)
+                    outputs.append(grid_p)
+                except Exception as exc:
+                    print(f'note: stills grid skipped ({exc})')
+            return outputs
+
+        out_mp4 = folder / f'{folder.name}.mp4'
+        raw_mp4 = folder / f'{folder.name}.remotion.mp4'
+        conc = max(1, min(4, workers))
+        run_cmd([
+            'npx', '--no-install', 'remotion', 'render', 'src/index.ts', 'Video', str(raw_mp4),
+            '--codec=h264', '--crf=17', '--gl=swangle', f'--concurrency={conc}',
+        ], cwd=kit_code, env=env)
+        # Ensure clean -14 LUFS audio normalization + faststart container
+        run_cmd([
+            'ffmpeg', '-v', 'error', '-y', '-i', str(raw_mp4),
+            '-c:v', 'copy',
+            '-af', 'alimiter=limit=0.85:attack=2:release=60,loudnorm=I=-14:TP=-1.5:LRA=9',
+            '-c:a', 'aac', '-b:a', '192k', '-ar', '48000',
+            '-movflags', '+faststart', str(out_mp4),
+        ], cwd=folder)
+        raw_mp4.unlink(missing_ok=True)
+        outputs.append(out_mp4)
+
+        sheet = folder / f'{folder.name}.sheet.jpg'
+        run_cmd([sys.executable, KIT / 'anim.py', 'sheet', out_mp4, sheet])
+        if sheet.exists():
+            outputs.append(sheet)
+        try:
+            run_cmd([py_bin, kit_code / 'src' / 'engine' / 'tools' / 'sheet.py', str(out_mp4), str(folder / 'stills'), '0.5'], cwd=folder, env=env)
+            motion_p = folder / 'stills' / 'motion.txt'
+            if motion_p.is_file():
+                print('=== Motion Check ===\n' + motion_p.read_text(encoding='utf-8')[:2000])
+                outputs.extend(sorted((folder / 'stills').glob('sheet_*.jpg')))
+        except Exception as exc:
+            print(f'note: motion sheet skipped ({exc})')
+        return outputs
+    finally:
+        if story_id not in protected:
+            shutil.rmtree(story_dir, ignore_errors=True)
+        shutil.rmtree(pub_dir, ignore_errors=True)
+        shutil.rmtree(data_dir, ignore_errors=True)
+
+
 def git_changed_files(base: str, head: str) -> list[str]:
     try:
         res = subprocess.run(
@@ -627,6 +825,13 @@ def cmd_render(args: argparse.Namespace) -> int:
                 aspect=requested_aspect or '9:16',
                 extra_env=opts.get('env'),
             ))
+        elif skill == 'animated-shorts-kit':
+            rendered.extend(render_animated_shorts(
+                target, mode, snap, voice, args.workers,
+                aspect=requested_aspect or '9:16',
+                extra_env=opts.get('env'),
+                opts=opts,
+            ))
         else:
             raise ValueError(f'Unsupported skill: {skill}')
 
@@ -647,6 +852,13 @@ def cmd_check_voice(args: argparse.Namespace) -> int:
         skill in ENGINE_SKILLS or ((target if target.is_dir() else target.parent) / 'script.json').is_file()
         for skill, target, _ in jobs
     )
+    print('true' if need else 'false')
+    return 0
+
+
+def cmd_check_remotion(args: argparse.Namespace) -> int:
+    jobs = resolve_targets(args.targets, args.skill)
+    need = any(skill == 'animated-shorts-kit' for skill, _, _ in jobs)
     print('true' if need else 'false')
     return 0
 
@@ -853,6 +1065,11 @@ def build_parser() -> argparse.ArgumentParser:
     cv.add_argument('targets', nargs='+')
     cv.add_argument('--skill', default='auto')
     cv.set_defaults(func=cmd_check_voice)
+
+    cr = sub.add_parser('check-remotion', help='Print true if any target uses animated-shorts-kit Remotion engine')
+    cr.add_argument('targets', nargs='+')
+    cr.add_argument('--skill', default='auto')
+    cr.set_defaults(func=cmd_check_remotion)
 
     si = sub.add_parser('shard-info', help='Inspect target manifest for distributed shard rendering')
     si.add_argument('targets', nargs='+')

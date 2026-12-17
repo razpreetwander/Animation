@@ -22,3 +22,8 @@ reels/**/silent.mp4
 *.part
 render-summary.md
 build-artifacts/
+skills/animated-shorts-kit/code/node_modules/
+skills/animated-shorts-kit/code/out/
+skills/animated-shorts-kit/code/.remotion/
+skills/animated-shorts-kit/code/data/
+skills/animated-shorts-kit/code/.faceless-home/

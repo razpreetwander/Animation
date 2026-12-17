@@ -248,7 +248,7 @@ function drawComplaintsScreen(levelPct: number, label: string, happy: boolean) {
   g.fillRect(0, 0, 512, 320);
   g.fillStyle = happy ? '#1c4d40' : '#4a1c22';
   g.fillRect(14, 14, 484, 58);
-  txt(g, 'PASSENGER COMPLAINTS', 256, 44, 28, '#fbf4dc');
+  txt(g, 'PASSENGER COMPLAINTS', 256, 44, 22, '#fbf4dc');
   const bars = 8;
   const filled = Math.round((levelPct / 100) * bars);
   for (let i = 0; i < bars; i++) {
@@ -275,26 +275,26 @@ function drawTerminalMap(shiftK: number, psychMode: boolean) {
   if (psychMode) {
     g.fillStyle = '#243a4d';
     g.fillRect(0, 0, 512, 54);
-    txt(g, 'WAITING PSYCHOLOGY', 256, 27, 26, '#fff3d6');
+    txt(g, 'WAITING PSYCHOLOGY', 256, 27, 23, '#fff3d6');
     g.fillStyle = '#fde2dc';
     g.fillRect(24, 72, 220, 224);
     ink(g, 4);
     g.strokeRect(24, 72, 220, 224);
     txt(g, 'IDLE STAND', 134, 108, 24, RED);
     txt(g, '1 MIN', 134, 166, 46, INKC);
-    txt(g, 'FEELS LIKE 10!', 134, 238, 22, RED);
+    txt(g, 'FEELS LIKE 10!', 134, 238, 21, RED);
 
     g.fillStyle = '#dbf5eb';
     g.fillRect(268, 72, 220, 224);
     g.strokeRect(268, 72, 220, 224);
     txt(g, 'ACTIVE WALK', 378, 108, 24, TEAL);
     txt(g, '6 MIN', 378, 166, 46, INKC);
-    txt(g, 'FLIES RIGHT BY', 378, 238, 22, TEAL);
+    txt(g, 'FLIES RIGHT BY', 378, 238, 21, TEAL);
     return tx(c);
   }
   g.fillStyle = '#223044';
   g.fillRect(0, 0, 512, 54);
-  txt(g, shiftK > 0.2 ? 'TERMINAL MAP: 6X WALK' : 'TERMINAL MAP: OLD GATE', 256, 27, 26, GOLD);
+  txt(g, shiftK > 0.2 ? 'TERMINAL MAP: 6X WALK' : 'TERMINAL MAP: OLD GATE', 256, 27, 22, GOLD);
   // Claim box at right
   g.fillStyle = TEAL;
   g.fillRect(380, 120, 104, 108);
@@ -500,9 +500,9 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
 
   return (
     <group>
-      {/* Main terrazzo floor & coffered unlit vaulted ceiling (enclosed beyond widest camera frustum) */}
-      <B m={m.floor} p={[-4.0, -0.05, 8.0]} s={[52.0, 0.1, 34.0]} cast={false} />
-      <B m={m.ceil} p={[-4.0, 6.2, 8.0]} s={[52.0, 0.12, 34.0]} cast={false} />
+      {/* Main terrazzo floor & coffered grand concourse atrium ceiling */}
+      <B m={m.floor} p={[-4.0, -0.05, 12.0]} s={[60.0, 0.1, 42.0]} cast={false} />
+      <B m={m.ceil} p={[-4.0, 8.4, 12.0]} s={[60.0, 0.14, 42.0]} cast={false} />
 
       {/* Floor light pools under skylights and lamps */}
       {[-13.5, -8.5, -3.5, 2.5, 7.2].map((px, idx) => (
@@ -526,23 +526,23 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
       />
 
       {/* Walls: back terminal wall + west/east/south enclosing walls */}
-      <B m={m.wall} p={[-4.0, 3.1, -4.2]} s={[42.0, 6.2, 0.18]} />
-      <B m={m.wall} p={[-4.0, 3.1, 24.5]} s={[42.0, 6.2, 0.18]} />
-      <B m={m.wall} p={[-24.0, 3.1, 10.0]} s={[0.2, 6.2, 30.0]} />
-      <B m={m.wall} p={[16.0, 3.1, 10.0]} s={[0.2, 6.2, 30.0]} />
-      <B m={m.walnut} p={[-4.0, 0.08, -4.08]} s={[40.0, 0.16, 0.06]} />
+      <B m={m.wall} p={[-4.0, 4.2, -4.2]} s={[48.0, 8.4, 0.18]} />
+      <B m={m.wall} p={[-4.0, 4.2, 28.5]} s={[48.0, 8.4, 0.18]} />
+      <B m={m.wall} p={[-27.0, 4.2, 12.0]} s={[0.2, 8.4, 34.0]} />
+      <B m={m.wall} p={[19.0, 4.2, 12.0]} s={[0.2, 8.4, 34.0]} />
+      <B m={m.walnut} p={[-4.0, 0.08, -4.08]} s={[46.0, 0.16, 0.06]} />
 
       {/* Panoramic terminal glass windows along north wall */}
       {[-13.5, -8.5, -3.8, 3.0, 8.0].map((wx, i) => (
-        <group key={'win' + i} position={[wx, 3.1, -4.06]}>
-          <B m={m.darkFrame} p={[0, 0, -0.02]} s={[3.2, 2.25, 0.06]} />
-          <Q m={winM} p={[0, 0, 0.02]} s={[3.0, 2.08]} />
+        <group key={'win' + i} position={[wx, 3.4, -4.06]}>
+          <B m={m.darkFrame} p={[0, 0, -0.02]} s={[3.2, 2.4, 0.06]} />
+          <Q m={winM} p={[0, 0, 0.02]} s={[3.0, 2.22]} />
         </group>
       ))}
 
-      {/* Wall structural columns between windows & clear of Map/Complaints displays */}
-      {[-16.2, -11.0, -6.2, -2.05, 4.95, 10.2].map((cx, i) => (
-        <B key={'col' + i} m={m.steel} p={[cx, 3.1, -3.95]} s={[0.38, 6.2, 0.35]} />
+      {/* Wall structural columns between windows & completely clear of Map/Complaints displays */}
+      {[-16.2, -11.0, -6.2, -2.1, 4.95, 10.2].map((cx, i) => (
+        <B key={'col' + i} m={m.steel} p={[cx, 4.2, -4.0]} s={[0.34, 8.4, 0.28]} />
       ))}
 
       {/* Hero Info Boards & Clock mounted cleanly above dado rail */}
@@ -572,8 +572,8 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
         <C m={m.darkFrame} p={[3.0, 0.85, 1.2]} s={[0.08, 0.45, 0.08]} />
         <C m={flashBeacon ? m.beaconOn : m.beaconOff} p={[3.0, 1.12, 1.2]} s={[0.14, 0.16, 0.14]} g={sph} />
         {/* Overhead CLAIM 4 gantry */}
-        <B m={m.darkFrame} p={[2.1, 5.05, 1.2]} s={[0.06, 2.3, 0.06]} />
-        <B m={m.darkFrame} p={[3.9, 5.05, 1.2]} s={[0.06, 2.3, 0.06]} />
+        <B m={m.darkFrame} p={[2.1, 6.15, 1.2]} s={[0.06, 4.5, 0.06]} />
+        <B m={m.darkFrame} p={[3.9, 6.15, 1.2]} s={[0.06, 4.5, 0.06]} />
         <B m={m.darkFrame} p={[3.0, 3.62, 1.2]} s={[2.8, 0.66, 0.26]} />
         <Q m={m.claimSign} p={[3.0, 3.62, 1.34]} s={[2.65, 0.56]} />
 
@@ -665,10 +665,10 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
 
       {/* Overhead Hanging Terminal Pendant Lights */}
       {[-13.5, -9.0, -4.5, 0.5, 5.2].map((lx, i) => (
-        <group key={'lmp' + i} position={[lx, 6.2, 2.2]}>
-          <C m={m.darkFrame} p={[0, -1.15, 0]} s={[0.02, 2.3, 0.02]} />
-          <C m={m.steel} p={[0, -2.32, 0]} s={[0.24, 0.16, 0.24]} g={cone} />
-          <C m={m.skyGlow} p={[0, -2.4, 0]} s={[0.09, 0.09, 0.09]} g={sph} />
+        <group key={'lmp' + i} position={[lx, 8.4, 2.2]}>
+          <C m={m.darkFrame} p={[0, -2.2, 0]} s={[0.02, 4.4, 0.02]} />
+          <C m={m.steel} p={[0, -4.42, 0]} s={[0.24, 0.16, 0.24]} g={cone} />
+          <C m={m.skyGlow} p={[0, -4.5, 0]} s={[0.09, 0.09, 0.09]} g={sph} />
         </group>
       ))}
     </group>

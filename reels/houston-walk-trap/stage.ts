@@ -27,18 +27,18 @@ export function stage(f: number): Stage {
 
   switch (name) {
     case 'hook': {
-      const wx1 = -11.5 + t * 6.5;
-      const wx2 = -13.0 + t * 6.5;
+      const wx1 = -2.9 + t * 2.2;
+      const wx2 = -2.0 + t * 1.4;
       const c1 = Math.max(8, W('hook', 'छह'));
       const c2 = Math.max(c1 + 6, W('hook', 'पैदल'));
       P.push({
         who: 'boss',
-        p: [0.6, 0, 4.7],
+        p: [0.7, 0, 4.7],
         ...seq(lf, [[0, 'present', 'proud'], [c1, 'point', 'smirk'], [c2, 'present', 'grin']]),
         gaze: 'cam',
       });
-      P.push({who: 'youngman', p: [wx1, 0, 4.4], act: 'tiredWalk', expr: 'tired', pace: 1.35, dir: 1, view: 'side'});
-      P.push({who: 'woman', p: [wx2, 0, 5.5], act: 'tiredWalk', expr: 'worried', pace: 1.3, dir: 1, view: 'side'});
+      P.push({who: 'youngman', p: [wx1, 0, 3.6], act: 'tiredWalk', expr: 'tired', pace: 1.35, dir: 1, view: 'side'});
+      P.push({who: 'woman', p: [wx2, 0, 2.6], act: 'tiredWalk', expr: 'worried', pace: 1.3, dir: 1, view: 'side'});
       P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired', gaze: 'cam'});
       break;
     }
@@ -83,19 +83,19 @@ export function stage(f: number): Stage {
     }
 
     case 'double': {
-      const hx1 = -1.6 + Math.sin(lf * 0.14) * 1.1;
-      const hx2 = 5.4 - Math.sin(lf * 0.14) * 1.1;
-      P.push({who: 'man', p: [hx1, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) >= 0 ? 1 : -1});
-      P.push({who: 'cop', p: [hx2, 0, 3.4], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
+      const hx1 = 0.0 + Math.sin(lf * 0.14) * 0.7;
+      const hx2 = 2.4 - Math.sin(lf * 0.14) * 0.7;
+      P.push({who: 'man', p: [hx1, 0, 3.6], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) >= 0 ? 1 : -1});
+      P.push({who: 'cop', p: [hx2, 0, 3.6], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
       P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired'});
       P.push({
         who: 'boss',
-        p: [0.5, 0, 4.7],
+        p: [-1.5, 0, 4.7],
         ...seq(lf, [[0, 'think', 'worried'], [Math.max(16, W('double', 'स्क्रीन')), 'lookSide', 'sad']]),
         gaze: [6.5, 1.95, -3.86],
       });
-      P.push({who: 'youngwoman', p: [2.4, 0, 4.6], act: 'cross', expr: 'smug', gaze: [6.5, 1.95, -3.86]});
-      P.push({who: 'shopper2', p: [4.2, 0, 4.8], act: 'slump', expr: 'angry', gaze: [6.5, 1.95, -3.86]});
+      P.push({who: 'youngwoman', p: [4.0, 0, 4.6], act: 'cross', expr: 'smug', gaze: [6.5, 1.95, -3.86]});
+      P.push({who: 'shopper2', p: [5.4, 0, 4.8], act: 'slump', expr: 'angry', gaze: [6.5, 1.95, -3.86]});
       break;
     }
 
@@ -133,15 +133,15 @@ export function stage(f: number): Stage {
 
     case 'walk': {
       const prog = cl(t, 0, 1);
-      const yx = -14.8 + prog * 14.0;
-      const wx = -15.9 + prog * 14.0;
-      const sx = -13.4 + prog * 14.0;
-      const kx = -17.1 + prog * 13.8;
+      const yx = -13.6 + prog * 12.6;
+      const wx = -14.8 + prog * 12.6;
+      const sx = -5.8 + prog * 7.6;
+      const kx = -15.9 + prog * 12.2;
       P.push({who: 'shopper2', p: [sx, 0, 3.5], act: 'walk', expr: 'happy', pace: 1.45, dir: 1, view: 'side', gaze: [3.0, 0.8, 1.2]});
       P.push({who: 'youngman', p: [yx, 0, 4.4], act: 'walk', expr: 'happy', pace: 1.45, dir: 1, view: 'side', gaze: [-10.9, 1.8, -3.2]});
       P.push({who: 'kid', p: [kx, 0, 5.0], act: 'walk', expr: 'grin', pace: 1.65, dir: 1, view: 'side'});
       P.push({who: 'woman', p: [wx, 0, 5.7], act: 'walk', expr: 'happy', pace: 1.4, dir: 1, view: 'side'});
-      P.push({who: 'boss', p: [4.3, 0, 4.8], act: 'proud', expr: 'grin', gaze: [0.6, 1.2, 4.4]});
+      P.push({who: 'boss', p: [3.2, 0, 4.7], act: 'proud', expr: 'grin', gaze: [0.6, 1.2, 4.4]});
       break;
     }
 

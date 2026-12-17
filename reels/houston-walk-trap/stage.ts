@@ -49,7 +49,7 @@ export function stage(f: number): Stage {
       P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'slump', expr: 'tired', gaze: [3.0, 1.0, 1.2]});
       P.push({
         who: 'man',
-        p: [-5.6, 0, 4.7],
+        p: [-1.4, 0, 4.7],
         ...seq(lf, [[0, 'cross', 'angry'], [c1, 'point', 'angry']]),
         pointUp: true,
         gaze: [3.0, 2.45, -3.86],
@@ -60,8 +60,8 @@ export function stage(f: number): Stage {
         ...seq(lf, [[0, 'think', 'worried'], [c2, 'lookSide', 'worried']]),
         gaze: [6.5, 1.95, -3.86],
       });
-      P.push({who: 'youngwoman', p: [2.4, 0, 4.6], act: 'idle', expr: 'smirk', gaze: [0.5, 1.2, 4.7]});
-      P.push({who: 'shopper2', p: [4.2, 0, 4.8], act: 'slump', expr: 'angry', gaze: [6.5, 1.95, -3.86]});
+      P.push({who: 'youngwoman', p: [2.3, 0, 4.6], act: 'idle', expr: 'smirk', gaze: [0.5, 1.2, 4.7]});
+      P.push({who: 'shopper2', p: [3.6, 0, 4.8], act: 'slump', expr: 'angry', gaze: [6.5, 1.95, -3.86]});
       break;
     }
 
@@ -77,8 +77,8 @@ export function stage(f: number): Stage {
         talk: lf >= m1 - 4,
         gaze: [0.5, 1.2, 4.7],
       });
-      P.push({who: 'man', p: [-5.6, 0, 4.7], act: 'cross', expr: 'angry', gaze: [3.0, 2.45, -3.86]});
-      P.push({who: 'shopper2', p: [4.2, 0, 4.8], act: 'tired', expr: 'angry', gaze: [2.4, 1.2, 4.6]});
+      P.push({who: 'man', p: [-1.4, 0, 4.7], act: 'cross', expr: 'angry', gaze: [3.0, 2.45, -3.86]});
+      P.push({who: 'shopper2', p: [3.8, 0, 4.8], act: 'tired', expr: 'angry', gaze: [2.4, 1.2, 4.6]});
       break;
     }
 

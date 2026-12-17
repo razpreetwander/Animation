@@ -616,6 +616,16 @@ jobs:
           if-no-files-found: error
           retention-days: 14
 
+      - name: Upload lightweight inspection contact sheets (<1.5MB)
+        uses: actions/upload-artifact@v4
+        with:
+          name: x-supreme-sheets-${{ github.run_number }}
+          path: |
+            ${{ needs.plan.outputs.reel_rel }}/*.sheet.jpg
+            ${{ needs.plan.outputs.reel_rel }}/stills/*
+          if-no-files-found: ignore
+          retention-days: 7
+
       - name: Publish direct download Release asset
         env:
           GH_TOKEN: ${{ github.token }}

@@ -501,8 +501,8 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
   return (
     <group>
       {/* Main terrazzo floor & coffered grand concourse atrium ceiling */}
-      <B m={m.floor} p={[-4.0, -0.05, 12.0]} s={[60.0, 0.1, 42.0]} cast={false} />
-      <B m={m.ceil} p={[-4.0, 8.4, 12.0]} s={[60.0, 0.14, 42.0]} cast={false} />
+      <B m={m.floor} p={[-4.0, -0.05, 22.0]} s={[68.0, 0.1, 60.0]} cast={false} />
+      <B m={m.ceil} p={[-4.0, 9.0, 22.0]} s={[68.0, 0.14, 60.0]} cast={false} />
 
       {/* Floor light pools under skylights and lamps */}
       {[-13.5, -8.5, -3.5, 2.5, 7.2].map((px, idx) => (
@@ -526,11 +526,11 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
       />
 
       {/* Walls: back terminal wall + west/east/south enclosing walls */}
-      <B m={m.wall} p={[-4.0, 4.2, -4.2]} s={[48.0, 8.4, 0.18]} />
-      <B m={m.wall} p={[-4.0, 4.2, 28.5]} s={[48.0, 8.4, 0.18]} />
-      <B m={m.wall} p={[-27.0, 4.2, 12.0]} s={[0.2, 8.4, 34.0]} />
-      <B m={m.wall} p={[19.0, 4.2, 12.0]} s={[0.2, 8.4, 34.0]} />
-      <B m={m.walnut} p={[-4.0, 0.08, -4.08]} s={[46.0, 0.16, 0.06]} />
+      <B m={m.wall} p={[-4.0, 4.5, -4.2]} s={[58.0, 9.0, 0.18]} />
+      <B m={m.wall} p={[-4.0, 4.5, 48.0]} s={[58.0, 9.0, 0.18]} />
+      <B m={m.wall} p={[-32.0, 4.5, 22.0]} s={[0.2, 9.0, 54.0]} />
+      <B m={m.wall} p={[24.0, 4.5, 22.0]} s={[0.2, 9.0, 54.0]} />
+      <B m={m.walnut} p={[-4.0, 0.08, -4.08]} s={[56.0, 0.16, 0.06]} />
 
       {/* Panoramic terminal glass windows along north wall */}
       {[-13.5, -8.5, -3.8, 3.0, 8.0].map((wx, i) => (
@@ -542,7 +542,7 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
 
       {/* Wall structural columns between windows & completely clear of Map/Complaints displays */}
       {[-16.2, -11.0, -6.2, -2.1, 4.95, 10.2].map((cx, i) => (
-        <B key={'col' + i} m={m.steel} p={[cx, 4.2, -4.0]} s={[0.34, 8.4, 0.28]} />
+        <B key={'col' + i} m={m.steel} p={[cx, 4.5, -4.0]} s={[0.34, 9.0, 0.28]} />
       ))}
 
       {/* Hero Info Boards & Clock mounted cleanly above dado rail */}
@@ -572,8 +572,8 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
         <C m={m.darkFrame} p={[3.0, 0.85, 1.2]} s={[0.08, 0.45, 0.08]} />
         <C m={flashBeacon ? m.beaconOn : m.beaconOff} p={[3.0, 1.12, 1.2]} s={[0.14, 0.16, 0.14]} g={sph} />
         {/* Overhead CLAIM 4 gantry */}
-        <B m={m.darkFrame} p={[2.1, 6.15, 1.2]} s={[0.06, 4.5, 0.06]} />
-        <B m={m.darkFrame} p={[3.9, 6.15, 1.2]} s={[0.06, 4.5, 0.06]} />
+        <B m={m.darkFrame} p={[2.1, 6.45, 1.2]} s={[0.06, 5.1, 0.06]} />
+        <B m={m.darkFrame} p={[3.9, 6.45, 1.2]} s={[0.06, 5.1, 0.06]} />
         <B m={m.darkFrame} p={[3.0, 3.62, 1.2]} s={[2.8, 0.66, 0.26]} />
         <Q m={m.claimSign} p={[3.0, 3.62, 1.34]} s={[2.65, 0.56]} />
 
@@ -665,10 +665,10 @@ export const AirportSet: React.FC<{m: AirportMats; f: number; st: Stage; tod: st
 
       {/* Overhead Hanging Terminal Pendant Lights */}
       {[-13.5, -9.0, -4.5, 0.5, 5.2].map((lx, i) => (
-        <group key={'lmp' + i} position={[lx, 8.4, 2.2]}>
-          <C m={m.darkFrame} p={[0, -2.2, 0]} s={[0.02, 4.4, 0.02]} />
-          <C m={m.steel} p={[0, -4.42, 0]} s={[0.24, 0.16, 0.24]} g={cone} />
-          <C m={m.skyGlow} p={[0, -4.5, 0]} s={[0.09, 0.09, 0.09]} g={sph} />
+        <group key={'lmp' + i} position={[lx, 9.0, 2.2]}>
+          <C m={m.darkFrame} p={[0, -2.5, 0]} s={[0.02, 5.0, 0.02]} />
+          <C m={m.steel} p={[0, -5.02, 0]} s={[0.24, 0.16, 0.24]} g={cone} />
+          <C m={m.skyGlow} p={[0, -5.1, 0]} s={[0.09, 0.09, 0.09]} g={sph} />
         </group>
       ))}
     </group>

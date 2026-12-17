@@ -83,8 +83,8 @@ export function stage(f: number): Stage {
     }
 
     case 'double': {
-      const hx1 = 0.0 + Math.sin(lf * 0.14) * 0.7;
-      const hx2 = 2.4 - Math.sin(lf * 0.14) * 0.7;
+      const hx1 = 0.1 + Math.sin(lf * 0.14) * 0.55;
+      const hx2 = 2.3 - Math.sin(lf * 0.14) * 0.55;
       P.push({who: 'man', p: [hx1, 0, 3.6], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) >= 0 ? 1 : -1});
       P.push({who: 'cop', p: [hx2, 0, 3.6], act: 'walk', expr: 'worried', pace: 1.75, view: 'side', dir: Math.cos(lf * 0.14) <= 0 ? 1 : -1});
       P.push({who: 'grandma', p: [-4.0, 0, 3.3], sit: true, act: 'idle', expr: 'tired'});

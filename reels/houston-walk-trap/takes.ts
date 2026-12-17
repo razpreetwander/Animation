@@ -42,7 +42,7 @@ export const TAKES: Take[] = [
     name: 'double',
     why: 'Extra handlers rushing in concourse -> pull/pan cleanly onto red complaints monitor',
     keys: [
-      K(R.double, ['man', 'cop'], 'FS', 0, 5, 48, {push: 1.04}),
+      K(R.double, ['man', 'cop'], 'FS', 0, 5, 48, {push: 0.94}),
       K(T('double', 'स्क्रीन'), 'prop:complaints', 'MS', 4, 4, 40, {move: 'pullpush', dur: 0.7, push: 1.0}),
     ],
   },
@@ -67,7 +67,7 @@ export const TAKES: Take[] = [
     name: 'walk',
     why: 'Gate A-12 start -> dolly beside relaxed walker past Coffee & News -> Claim 4 suitcases payoff',
     keys: [
-      K(R.walk, ['prop:gate', 'youngman'], 'FS', 20, 8, 48, {push: 1.04}),
+      K(R.walk, ['prop:gate', 'youngman'], 'WS', 22, 8, 48, {push: 1.02}),
       K(T('walk', 'तीन'), 'youngman', 'FS', 18, 6, 44, {move: 'dolly', dur: 0.95, push: 1.05}),
       K(T('walk', 'बेल्ट'), ['shopper2', 'boss'], 'FS', 12, 6, 48, {move: 'dolly', dur: 1.0, push: 1.05}),
     ],
